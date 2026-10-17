@@ -180,10 +180,11 @@ function withGender(ex: Exercise): Exercise {
  * Gives each writing lesson its `wordPool`: the words taught on intro cards before it
  * (those word review takes too: up to three words, no lists), once each, on one timeline
  * through the courses: called for each course in order, so A2's pools reach back into A1.
- * Words taught since the previous writing lesson weigh 1; older ones fade, strictly
- * backward: a word taught in the d-th lesson before that boundary weighs 1/d (½ two
- * lessons back, 1/24 at 24). The lesson player deals its memorize rounds from the pool by
- * weight, and leaves out the rounds it can't fill.
+ * Words taught since the previous writing lesson are the lesson's own; older ones carry a
+ * `weight`, fading strictly backward: a word taught in the d-th lesson before that
+ * boundary weighs 1/d (½ two lessons back, 1/24 at 24). The lesson player deals about
+ * 30 % of its memorize rounds' words from the older ones, by weight (lib/memorize-deal),
+ * and leaves out the rounds the pool can't fill.
  */
 function wordPools(): (units: Unit[]) => Unit[] {
   // Each word, by its lowercase Slovak, with the (non-writing) lesson that last taught it.
@@ -204,10 +205,9 @@ function wordPools(): (units: Unit[]) => Unit[] {
           }
           return lesson;
         }
-        const wordPool = [...taught.values()].map(({ word, at }) => ({
-          ...word,
-          weight: at > boundary ? 1 : Number((1 / (1 + boundary - at)).toPrecision(3)),
-        }));
+        const wordPool = [...taught.values()].map(({ word, at }) =>
+          at > boundary ? word : { ...word, weight: Number((1 / (1 + boundary - at)).toPrecision(3)) },
+        );
         boundary = lessons;
         return { ...lesson, wordPool };
       }),

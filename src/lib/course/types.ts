@@ -98,8 +98,8 @@ export type SpellExercise = {
 
 /**
  * A word to memorize in writing practice: Slovak, and its meaning in the learner's language.
- * In a lesson's `wordPool`, `weight` says how likely it is to be dealt (1: taught since the
- * previous writing lesson; less the further back it was taught).
+ * In a lesson's `wordPool`, a word taught before the previous writing lesson carries a
+ * `weight` (1/d, d lessons back); the lesson's own words carry none.
  */
 export type MemoWord = { sk: string; en: string; weight?: number };
 

@@ -8,6 +8,9 @@ const ROUND = { letters: 36, minWords: 2, maxWords: 5 };
 const ROUND_LETTERS: Partial<Record<CourseId, number>> = { a1: 24, a2: 28 };
 export const roundLetters = (course: CourseId) => ROUND_LETTERS[course] ?? ROUND.letters;
 
+/** About this share of a writing lesson's dealt words come from before the previous writing lesson. */
+export const OLDER_SHARE = 0.3;
+
 /**
  * The indexes of `weights` in a random order where heavier ones tend to come first: taking
  * from the front draws without repeats, by weight (Efraimidis–Spirakis).
@@ -24,29 +27,43 @@ export const typingCost = (text: string) => (text.match(/[\p{L}\p{N}]/gu) ?? [])
 
 /**
  * A writing lesson with its memorize rounds' words, dealt from the pool in the order
- * `deal` gives (a weighted order: see `weightedOrder` and `MemoWord.weight`). Each round
- * gets about the same typing, `letters`: more short words ("byt"), fewer long ones
- * ("Koľko máš rokov?"). Weight and length meet like this: each pick is the first word in
- * the order that keeps the round within a tenth over its letters, so the order decides
- * which words come and the letters only whether one fits now; a word that doesn't fit
- * keeps its place for the next round. Only a round still short of two words, with
- * nothing that fits, takes the next word anyway. A round closes once within a tenth
- * under. Rounds the pool can't fill with two words are left out.
+ * `deal` gives (a weighted order, see `weightedOrder`), as two lines: the lesson's own
+ * words, and the older ones (those with a `weight`, 1/d back). Each pick comes from the
+ * older line with chance `OLDER_SHARE`, else from the lesson's own, so about that share
+ * of every lesson after the first is review, whatever the pool sizes; within the older
+ * line the order keeps their 1/d shape. Each round gets about the same typing, `letters`:
+ * more short words ("byt"), fewer long ones ("Koľko máš rokov?"). A pick is the first word
+ * in its line that keeps the round within a tenth over its letters (or, if none does, in
+ * the other line), so a word that doesn't fit keeps its place for the next round. Only a
+ * round still short of two words, with nothing that fits, takes the next word anyway. A
+ * round closes once within a tenth under. Rounds the pool can't fill with two words are
+ * left out.
  */
-export function dealWords(lesson: Lesson, deal: number[], letters: number): Lesson {
+export function dealWords(lesson: Lesson, deal: number[], letters: number, random: () => number = Math.random): Lesson {
   const pool = lesson.wordPool;
   if (!pool?.length) return lesson;
-  const left = deal.map((i) => pool[i]);
+  const dealt = deal.map((i) => pool[i]);
+  const own = dealt.filter((w) => w.weight === undefined);
+  const older = dealt.filter((w) => w.weight !== undefined);
   const round = () => {
     const words: MemoWord[] = [];
     let cost = 0;
-    while (words.length < ROUND.maxWords && left.length) {
-      let k = left.findIndex((w) => cost + typingCost(w.sk) <= letters * 1.1);
+    const fit = (line: MemoWord[]) => line.findIndex((w) => cost + typingCost(w.sk) <= letters * 1.1);
+    while (words.length < ROUND.maxWords && (own.length || older.length)) {
+      const first = random() < OLDER_SHARE ? older : own;
+      const second = first === older ? own : older;
+      let line = first;
+      let k = fit(first);
+      if (k < 0) {
+        line = second;
+        k = fit(second);
+      }
       if (k < 0) {
         if (words.length >= ROUND.minWords) break;
+        line = first.length ? first : second;
         k = 0;
       }
-      const [word] = left.splice(k, 1);
+      const [word] = line.splice(k, 1);
       words.push(word);
       cost += typingCost(word.sk);
       if (words.length >= ROUND.minWords && cost >= letters * 0.9) break;
