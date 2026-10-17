@@ -732,6 +732,50 @@
     "en": "I get up at seven in the morning.",
     "t": "Вранці я встаю о сьомій."
   },
+  "u7-citanie-oznam.titleEn": {
+    "en": "For students",
+    "t": "Для студентів"
+  },
+  "u7-citanie-oznam.read-pre-studentov.questions": {
+    "en": [
+      "Can pani Horváthová come this morning?",
+      "Is there a lecture at ten today?",
+      "When is the seminar?",
+      "When is the exam?",
+      "Can the students study in the library in the morning?"
+    ],
+    "t": [
+      "Пані Горватова може прийти сьогодні до обіду?",
+      "Сьогодні є лекція о десятій?",
+      "Коли семінар?",
+      "Коли іспит?",
+      "Студенти можуть учитися в бібліотеці до обіду?"
+    ]
+  },
+  "u7-citanie-oznam.read-pre-studentov.questions.2.options": {
+    "en": [
+      "at one",
+      "at nine",
+      "at ten"
+    ],
+    "t": [
+      "о першій",
+      "о дев'ятій",
+      "о десятій"
+    ]
+  },
+  "u7-citanie-oznam.read-pre-studentov.questions.3.options": {
+    "en": [
+      "tomorrow at half past eight",
+      "today at half past eight",
+      "tomorrow at nine"
+    ],
+    "t": [
+      "завтра о пів на дев'яту",
+      "сьогодні о пів на дев'яту",
+      "завтра о дев'ятій"
+    ]
+  },
   "u7-l4.titleEn": {
     "en": "Sleep, meet, see",
     "t": "Сплю, зустріну, бачу"

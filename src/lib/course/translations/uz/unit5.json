@@ -837,6 +837,60 @@
     "en": "I want a black T-shirt.",
     "t": "Men qora futbolka xohlayman."
   },
+  "u5-citanie-akcia.titleEn": {
+    "en": "Everything's cheap!",
+    "t": "Hammasi arzon!"
+  },
+  "u5-citanie-akcia.read-vsetko-je-lacne.questions": {
+    "en": [
+      "Is there a sale on today?",
+      "How much is the white T-shirt?",
+      "What costs twenty euros?",
+      "Is the skirt red?",
+      "Do they have yellow shirts too?"
+    ],
+    "t": [
+      "Bugun chegirmali savdo bormi?",
+      "Oq futbolka qancha turadi?",
+      "Nima yigirma yevro turadi?",
+      "Yubka qizilmi?",
+      "Sariq koʻylaklar ham bormi?"
+    ]
+  },
+  "u5-citanie-akcia.read-vsetko-je-lacne.questions.1.options": {
+    "en": [
+      "five euros",
+      "fifteen euros",
+      "twenty euros"
+    ],
+    "t": [
+      "besh yevro",
+      "oʻn besh yevro",
+      "yigirma yevro"
+    ]
+  },
+  "u5-citanie-akcia.read-vsetko-je-lacne.questions.2.options": {
+    "en": [
+      "the blue sweater",
+      "the black skirt",
+      "the white T-shirt"
+    ],
+    "t": [
+      "koʻk sviter",
+      "qora yubka",
+      "oq futbolka"
+    ]
+  },
+  "u5-citanie-akcia.read-vsetko-je-lacne.glosses": {
+    "en": [
+      "today",
+      "a sale, special low prices (akcia)"
+    ],
+    "t": [
+      "bugun",
+      "chegirma, arzon narxlar (akcia)"
+    ]
+  },
   "u5-l4.titleEn": {
     "en": "Pronouns and prepositions",
     "t": "Olmoshlar va predloglar"
@@ -2313,6 +2367,76 @@
   "u5-pisanie.listen-dnes-mame-oslavu.en": {
     "en": "We're having a party today!",
     "t": "Bugun bizda bazm!"
+  },
+  "u5-citanie-oslava.titleEn": {
+    "en": "The party",
+    "t": "Bazm"
+  },
+  "u5-citanie-oslava.read-oslava.questions": {
+    "en": [
+      "Whose birthday is it today?",
+      "Does Lucia invite only her female friends?",
+      "What will Emma buy?",
+      "When will Tomáš come?",
+      "Is the present a yellow T-shirt?",
+      "Who says “Cheers!”?"
+    ],
+    "t": [
+      "Bugun kimning tugʻilgan kuni?",
+      "Lusiya faqat qiz dugonalarini taklif qiladimi?",
+      "Emma nima sotib oladi?",
+      "Tomash qachon keladi?",
+      "Sovgʻa sariq futbolkami?",
+      "Kim «Salomatlik uchun!» deydi?"
+    ]
+  },
+  "u5-citanie-oslava.read-oslava.questions.0.options": {
+    "en": [
+      "Lucia's",
+      "Emma's",
+      "Marek's"
+    ],
+    "t": [
+      "Lusiyaning",
+      "Emmaning",
+      "Marekning"
+    ]
+  },
+  "u5-citanie-oslava.read-oslava.questions.2.options": {
+    "en": [
+      "a cake and candles",
+      "wine and juice",
+      "a bouquet"
+    ],
+    "t": [
+      "tort va shamlar",
+      "vino va sharbat",
+      "guldasta"
+    ]
+  },
+  "u5-citanie-oslava.read-oslava.questions.3.options": {
+    "en": [
+      "in an hour",
+      "tomorrow",
+      "at ten"
+    ],
+    "t": [
+      "bir soatdan keyin",
+      "ertaga",
+      "soat oʻnda"
+    ]
+  },
+  "u5-citanie-oslava.read-oslava.questions.5.options": {
+    "en": [
+      "Marek",
+      "Tomáš",
+      "Emma"
+    ],
+    "t": [
+      "Marek",
+      "Tomash",
+      "Emma"
+    ]
   },
   "u5-l7.titleEn": {
     "en": "Review",

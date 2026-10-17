@@ -322,6 +322,70 @@
     "en": "What's the weather like today?",
     "t": "როგორი ამინდია დღეს?"
   },
+  "u10-citanie-inzeraty.titleEn": {
+    "en": "Small ads",
+    "t": "განცხადებები"
+  },
+  "u10-citanie-inzeraty.read-inzeraty.questions": {
+    "en": [
+      "Where is the company that needs a programmer?",
+      "Who is the restaurant looking for?",
+      "Is the student looking for an expensive room?",
+      "Is the flat offered to a student big and bright?",
+      "When does the tennis player play?"
+    ],
+    "t": [
+      "სად არის ფირმა, რომელსაც პროგრამისტი სჭირდება?",
+      "ვის ეძებს რესტორანი?",
+      "სტუდენტი გოგო ძვირ ოთახს ეძებს?",
+      "ბინა, რომელსაც სტუდენტ გოგოს სთავაზობენ, დიდი და ნათელია?",
+      "როდის თამაშობს ის, ვინც ჩოგბურთის პარტნიორს ეძებს?"
+    ]
+  },
+  "u10-citanie-inzeraty.read-inzeraty.questions.0.options": {
+    "en": [
+      "in Košice",
+      "in Bratislava",
+      "in the Tatras"
+    ],
+    "t": [
+      "კოშიცეში",
+      "ბრატისლავაში",
+      "ტატრებში"
+    ]
+  },
+  "u10-citanie-inzeraty.read-inzeraty.questions.1.options": {
+    "en": [
+      "a young cook",
+      "a waiter",
+      "a programmer"
+    ],
+    "t": [
+      "ახალგაზრდა მზარეულს",
+      "მიმტანს",
+      "პროგრამისტს"
+    ]
+  },
+  "u10-citanie-inzeraty.read-inzeraty.questions.4.options": {
+    "en": [
+      "on Saturday morning",
+      "on Sunday evening",
+      "on Friday"
+    ],
+    "t": [
+      "შაბათს დილით",
+      "კვირას საღამოს",
+      "პარასკევს"
+    ]
+  },
+  "u10-citanie-inzeraty.read-inzeraty.glosses": {
+    "en": [
+      "the town centre (centrum)"
+    ],
+    "t": [
+      "ქალაქის ცენტრი (centrum)"
+    ]
+  },
   "u10-l3.titleEn": {
     "en": "The cases at a glance",
     "t": "ბრუნვები ერთი შეხედვით"
@@ -1441,6 +1505,62 @@
   "u10-pisanie.listen-vcera-sme-nikde.en": {
     "en": "We didn't go anywhere yesterday.",
     "t": "გუშინ არსად წავსულვართ."
+  },
+  "u10-citanie-vikend.titleEn": {
+    "en": "At the weekend",
+    "t": "შაბათ-კვირას"
+  },
+  "u10-citanie-vikend.read-cez-vikend.questions": {
+    "en": [
+      "What's the weather like today?",
+      "What did Emma read in the morning?",
+      "Will Tomáš be in Košice at the weekend?",
+      "Will Emma and Lucia go away for the weekend?",
+      "Where are Emma and Lucia going on Sunday evening?"
+    ],
+    "t": [
+      "როგორი ამინდია დღეს?",
+      "რა წაიკითხა ემამ დილით?",
+      "ტომაში შაბათ-კვირას კოშიცეში იქნება?",
+      "ემა და ლუცია შაბათ-კვირას სადმე გაემგზავრებიან?",
+      "სად მიდიან ემა და ლუცია კვირას საღამოს?"
+    ]
+  },
+  "u10-citanie-vikend.read-cez-vikend.questions.0.options": {
+    "en": [
+      "nice",
+      "rainy",
+      "cold"
+    ],
+    "t": [
+      "კარგი",
+      "წვიმიანი",
+      "ცივი"
+    ]
+  },
+  "u10-citanie-vikend.read-cez-vikend.questions.1.options": {
+    "en": [
+      "an article about Lucia",
+      "an article about Tomáš",
+      "a book about Slovakia"
+    ],
+    "t": [
+      "სტატია ლუციაზე",
+      "სტატია ტომაშზე",
+      "წიგნი სლოვაკეთზე"
+    ]
+  },
+  "u10-citanie-vikend.read-cez-vikend.questions.4.options": {
+    "en": [
+      "to the cinema",
+      "to the theatre",
+      "to a café"
+    ],
+    "t": [
+      "კინოში",
+      "თეატრში",
+      "კაფეში"
+    ]
   },
   "u10-l6.titleEn": {
     "en": "The big review",

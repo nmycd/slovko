@@ -1208,6 +1208,70 @@
     "en": "My birthday is in summer.",
     "t": "Mening tugʻilgan kunim yozda."
   },
+  "u8-citanie-staz.titleEn": {
+    "en": "An internship",
+    "t": "Amaliyot"
+  },
+  "u8-citanie-staz.read-staz.questions": {
+    "en": [
+      "Who is the company looking for?",
+      "When does the internship start?",
+      "Does the intern work on Thursdays?",
+      "Do you have to speak English?",
+      "When are the interviews?"
+    ],
+    "t": [
+      "Firma kimni qidiryapti?",
+      "Amaliyot qachon boshlanadi?",
+      "Amaliyotchi payshanba kunlari ishlaydimi?",
+      "Inglizcha gapirish kerakmi?",
+      "Ish suhbatlari qachon?"
+    ]
+  },
+  "u8-citanie-staz.read-staz.questions.0.options": {
+    "en": [
+      "a student",
+      "a programmer",
+      "a cook"
+    ],
+    "t": [
+      "talabani",
+      "dasturchini",
+      "oshpazni"
+    ]
+  },
+  "u8-citanie-staz.read-staz.questions.1.options": {
+    "en": [
+      "in September",
+      "in August",
+      "in December"
+    ],
+    "t": [
+      "sentyabrda",
+      "avgustda",
+      "dekabrda"
+    ]
+  },
+  "u8-citanie-staz.read-staz.questions.4.options": {
+    "en": [
+      "on 10 August",
+      "on 10 September",
+      "on 3 August"
+    ],
+    "t": [
+      "10-avgustda",
+      "10-sentyabrda",
+      "3-avgustda"
+    ]
+  },
+  "u8-citanie-staz.read-staz.glosses": {
+    "en": [
+      "lasts (trvať = to last, to take time)"
+    ],
+    "t": [
+      "davom etadi (trvať = davom etmoq)"
+    ]
+  },
   "u8-l4.titleEn": {
     "en": "Nobody, nothing, never",
     "t": "Hech kim, hech narsa, hech qachon"
@@ -2460,6 +2524,72 @@
   "u8-pisanie.listen-po-porade-nikto.en": {
     "en": "After the meeting, nobody was in the office.",
     "t": "Yigʻilishdan keyin ofisda hech kim yoʻq edi."
+  },
+  "u8-citanie-pohovor.titleEn": {
+    "en": "Emma's job interview",
+    "t": "Emmaning ish suhbati"
+  },
+  "u8-citanie-pohovor.read-emma-ma-pohovor.questions": {
+    "en": [
+      "What is Emma looking for?",
+      "When did Emma write her CV?",
+      "Was the interview in the afternoon?",
+      "Was Emma nervous?",
+      "What did Emma talk about?",
+      "Did Emma speak only English at the interview?"
+    ],
+    "t": [
+      "Emma nimani qidiryapti?",
+      "Emma rezyumeni qachon yozdi?",
+      "Ish suhbati tushdan keyin boʻldimi?",
+      "Emma hayajonlandimi?",
+      "Emma nima haqida gapirdi?",
+      "Ish suhbatida Emma faqat inglizcha gapirdimi?"
+    ]
+  },
+  "u8-citanie-pohovor.read-emma-ma-pohovor.questions.0.options": {
+    "en": [
+      "an internship",
+      "a flat",
+      "a job in a restaurant"
+    ],
+    "t": [
+      "amaliyot",
+      "kvartira",
+      "restoranda ish"
+    ]
+  },
+  "u8-citanie-pohovor.read-emma-ma-pohovor.questions.1.options": {
+    "en": [
+      "on Monday",
+      "on Wednesday",
+      "on Friday"
+    ],
+    "t": [
+      "dushanba kuni",
+      "chorshanba kuni",
+      "juma kuni"
+    ]
+  },
+  "u8-citanie-pohovor.read-emma-ma-pohovor.questions.4.options": {
+    "en": [
+      "about herself and Ireland",
+      "about Lucia",
+      "about her teacher"
+    ],
+    "t": [
+      "oʻzi va Irlandiya haqida",
+      "Lusiya haqida",
+      "oʻqituvchisi haqida"
+    ]
+  },
+  "u8-citanie-pohovor.read-emma-ma-pohovor.glosses": {
+    "en": [
+      "nervous (of a woman)"
+    ],
+    "t": [
+      "hayajonda, asabiy (ayol haqida)"
+    ]
   },
   "u8-l7.titleEn": {
     "en": "Review: in the company",

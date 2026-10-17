@@ -1217,6 +1217,70 @@
     "en": "My birthday is in summer.",
     "t": "დაბადების დღე ზაფხულში მაქვს."
   },
+  "u8-citanie-staz.titleEn": {
+    "en": "An internship",
+    "t": "სტაჟირება"
+  },
+  "u8-citanie-staz.read-staz.questions": {
+    "en": [
+      "Who is the company looking for?",
+      "When does the internship start?",
+      "Does the intern work on Thursdays?",
+      "Do you have to speak English?",
+      "When are the interviews?"
+    ],
+    "t": [
+      "ვის ეძებს ფირმა?",
+      "როდის იწყება სტაჟირება?",
+      "სტაჟიორი ხუთშაბათობით მუშაობს?",
+      "ინგლისურად ლაპარაკი აუცილებელია?",
+      "როდის არის გასაუბრებები?"
+    ]
+  },
+  "u8-citanie-staz.read-staz.questions.0.options": {
+    "en": [
+      "a student",
+      "a programmer",
+      "a cook"
+    ],
+    "t": [
+      "სტუდენტს",
+      "პროგრამისტს",
+      "მზარეულს"
+    ]
+  },
+  "u8-citanie-staz.read-staz.questions.1.options": {
+    "en": [
+      "in September",
+      "in August",
+      "in December"
+    ],
+    "t": [
+      "სექტემბერში",
+      "აგვისტოში",
+      "დეკემბერში"
+    ]
+  },
+  "u8-citanie-staz.read-staz.questions.4.options": {
+    "en": [
+      "on 10 August",
+      "on 10 September",
+      "on 3 August"
+    ],
+    "t": [
+      "10 აგვისტოს",
+      "10 სექტემბერს",
+      "3 აგვისტოს"
+    ]
+  },
+  "u8-citanie-staz.read-staz.glosses": {
+    "en": [
+      "lasts (trvať = to last, to take time)"
+    ],
+    "t": [
+      "გრძელდება (trvať = გაგრძელება, ხანგრძლივობა)"
+    ]
+  },
   "u8-l4.titleEn": {
     "en": "Nobody, nothing, never",
     "t": "არავინ, არაფერი, არასდროს"
@@ -2479,6 +2543,72 @@
   "u8-pisanie.listen-po-porade-nikto.en": {
     "en": "After the meeting, nobody was in the office.",
     "t": "თათბირის შემდეგ ოფისში არავინ იყო."
+  },
+  "u8-citanie-pohovor.titleEn": {
+    "en": "Emma's job interview",
+    "t": "ემას გასაუბრება"
+  },
+  "u8-citanie-pohovor.read-emma-ma-pohovor.questions": {
+    "en": [
+      "What is Emma looking for?",
+      "When did Emma write her CV?",
+      "Was the interview in the afternoon?",
+      "Was Emma nervous?",
+      "What did Emma talk about?",
+      "Did Emma speak only English at the interview?"
+    ],
+    "t": [
+      "რას ეძებს ემა?",
+      "როდის წერდა ემა რეზიუმეს?",
+      "გასაუბრება შუადღის შემდეგ იყო?",
+      "ემა ნერვიულობდა?",
+      "რაზე ისაუბრა ემამ?",
+      "გასაუბრებაზე ემა მხოლოდ ინგლისურად ლაპარაკობდა?"
+    ]
+  },
+  "u8-citanie-pohovor.read-emma-ma-pohovor.questions.0.options": {
+    "en": [
+      "an internship",
+      "a flat",
+      "a job in a restaurant"
+    ],
+    "t": [
+      "სტაჟირებას",
+      "ბინას",
+      "სამსახურს რესტორანში"
+    ]
+  },
+  "u8-citanie-pohovor.read-emma-ma-pohovor.questions.1.options": {
+    "en": [
+      "on Monday",
+      "on Wednesday",
+      "on Friday"
+    ],
+    "t": [
+      "ორშაბათს",
+      "ოთხშაბათს",
+      "პარასკევს"
+    ]
+  },
+  "u8-citanie-pohovor.read-emma-ma-pohovor.questions.4.options": {
+    "en": [
+      "about herself and Ireland",
+      "about Lucia",
+      "about her teacher"
+    ],
+    "t": [
+      "თავის თავზე და ირლანდიაზე",
+      "ლუციაზე",
+      "თავის მასწავლებელზე"
+    ]
+  },
+  "u8-citanie-pohovor.read-emma-ma-pohovor.glosses": {
+    "en": [
+      "nervous (of a woman)"
+    ],
+    "t": [
+      "ნერვიული, აღელვებული (ქალზე)"
+    ]
   },
   "u8-l7.titleEn": {
     "en": "Review: in the company",

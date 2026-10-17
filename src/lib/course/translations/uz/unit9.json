@@ -575,6 +575,62 @@
     "en": "I'm really looking forward to it!",
     "t": "Katta intiqlik bilan kutyapman!"
   },
+  "u9-citanie-pozvanka.titleEn": {
+    "en": "An invitation",
+    "t": "Taklifnoma"
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions": {
+    "en": [
+      "What is the conference about?",
+      "On which days is the conference?",
+      "Does it start in the afternoon?",
+      "When is the coffee break?",
+      "Do you have to fill in a registration form?"
+    ],
+    "t": [
+      "Konferensiya nima haqida?",
+      "Konferensiya qaysi kunlari?",
+      "U tushdan keyin boshlanadimi?",
+      "Qahva tanaffusi qachon?",
+      "Roʻyxatdan oʻtish shaklini toʻldirish kerakmi?"
+    ]
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions.0.options": {
+    "en": [
+      "computers",
+      "doctors",
+      "Slovakia"
+    ],
+    "t": [
+      "kompyuterlar haqida",
+      "shifokorlar haqida",
+      "Slovakiya haqida"
+    ]
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions.1.options": {
+    "en": [
+      "Friday and Saturday",
+      "Saturday and Sunday",
+      "Monday and Tuesday"
+    ],
+    "t": [
+      "juma va shanba",
+      "shanba va yakshanba",
+      "dushanba va seshanba"
+    ]
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions.3.options": {
+    "en": [
+      "at ten",
+      "at nine",
+      "at one"
+    ],
+    "t": [
+      "soat oʻnda",
+      "soat toʻqqizda",
+      "soat birda"
+    ]
+  },
   "u9-lekar.titleEn": {
     "en": "At the doctor's",
     "t": "Shifokor qabulida"
@@ -1466,6 +1522,64 @@
   "u9-pisanie.listen-subor-som-poslal.en": {
     "en": "I sent the file by e-mail.",
     "t": "Faylni elektron pochta orqali yubordim."
+  },
+  "u9-citanie-konferencia.titleEn": {
+    "en": "Emma at the conference",
+    "t": "Emma konferensiyada"
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions": {
+    "en": [
+      "When was Emma at the conference?",
+      "What was Tomáš's talk about?",
+      "Did Emma have a coffee in the break?",
+      "Did Emma feel well on Saturday?",
+      "What did the doctor give Emma?",
+      "Did Emma like the conference?"
+    ],
+    "t": [
+      "Emma konferensiyada qachon boʻldi?",
+      "Tomashning maʼruzasi nima haqida edi?",
+      "Emma tanaffusda qahva ichdimi?",
+      "Shanba kuni Emmaning ahvoli yaxshi edimi?",
+      "Shifokor Emmaga nima berdi?",
+      "Konferensiya Emmaga yoqdimi?"
+    ]
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions.0.options": {
+    "en": [
+      "on Friday",
+      "on Monday",
+      "on Sunday"
+    ],
+    "t": [
+      "juma kuni",
+      "dushanba kuni",
+      "yakshanba kuni"
+    ]
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions.1.options": {
+    "en": [
+      "computers",
+      "Slovakia",
+      "doctors"
+    ],
+    "t": [
+      "kompyuterlar haqida",
+      "Slovakiya haqida",
+      "shifokorlar haqida"
+    ]
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions.4.options": {
+    "en": [
+      "medicine and a prescription",
+      "a coffee",
+      "a registration form"
+    ],
+    "t": [
+      "dori va retsept",
+      "qahva",
+      "roʻyxatdan oʻtish shakli"
+    ]
   },
   "u9-l6.titleEn": {
     "en": "Review",

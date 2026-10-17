@@ -576,6 +576,62 @@
     "en": "I'm really looking forward to it!",
     "t": "ძალიან ველოდები!"
   },
+  "u9-citanie-pozvanka.titleEn": {
+    "en": "An invitation",
+    "t": "მოსაწვევი"
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions": {
+    "en": [
+      "What is the conference about?",
+      "On which days is the conference?",
+      "Does it start in the afternoon?",
+      "When is the coffee break?",
+      "Do you have to fill in a registration form?"
+    ],
+    "t": [
+      "რას ეხება კონფერენცია?",
+      "რომელ დღეებშია კონფერენცია?",
+      "შუადღის შემდეგ იწყება?",
+      "როდის არის ყავის შესვენება?",
+      "სარეგისტრაციო ფორმის შევსება საჭიროა?"
+    ]
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions.0.options": {
+    "en": [
+      "computers",
+      "doctors",
+      "Slovakia"
+    ],
+    "t": [
+      "კომპიუტერებს",
+      "ექიმებს",
+      "სლოვაკეთს"
+    ]
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions.1.options": {
+    "en": [
+      "Friday and Saturday",
+      "Saturday and Sunday",
+      "Monday and Tuesday"
+    ],
+    "t": [
+      "პარასკევს და შაბათს",
+      "შაბათს და კვირას",
+      "ორშაბათს და სამშაბათს"
+    ]
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions.3.options": {
+    "en": [
+      "at ten",
+      "at nine",
+      "at one"
+    ],
+    "t": [
+      "ათ საათზე",
+      "ცხრა საათზე",
+      "პირველ საათზე"
+    ]
+  },
   "u9-lekar.titleEn": {
     "en": "At the doctor's",
     "t": "ექიმთან"
@@ -1469,6 +1525,64 @@
   "u9-pisanie.listen-subor-som-poslal.en": {
     "en": "I sent the file by e-mail.",
     "t": "ფაილი ელფოსტით გავგზავნე."
+  },
+  "u9-citanie-konferencia.titleEn": {
+    "en": "Emma at the conference",
+    "t": "ემა კონფერენციაზე"
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions": {
+    "en": [
+      "When was Emma at the conference?",
+      "What was Tomáš's talk about?",
+      "Did Emma have a coffee in the break?",
+      "Did Emma feel well on Saturday?",
+      "What did the doctor give Emma?",
+      "Did Emma like the conference?"
+    ],
+    "t": [
+      "როდის იყო ემა კონფერენციაზე?",
+      "რაზე იყო ტომაშის მოხსენება?",
+      "ემამ შესვენებაზე ყავა დალია?",
+      "შაბათს ემა კარგად გრძნობდა თავს?",
+      "რა მისცა ექიმმა ემას?",
+      "ემას მოეწონა კონფერენცია?"
+    ]
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions.0.options": {
+    "en": [
+      "on Friday",
+      "on Monday",
+      "on Sunday"
+    ],
+    "t": [
+      "პარასკევს",
+      "ორშაბათს",
+      "კვირას"
+    ]
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions.1.options": {
+    "en": [
+      "computers",
+      "Slovakia",
+      "doctors"
+    ],
+    "t": [
+      "კომპიუტერებზე",
+      "სლოვაკეთზე",
+      "ექიმებზე"
+    ]
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions.4.options": {
+    "en": [
+      "medicine and a prescription",
+      "a coffee",
+      "a registration form"
+    ],
+    "t": [
+      "წამალი და რეცეპტი",
+      "ყავა",
+      "სარეგისტრაციო ფორმა"
+    ]
   },
   "u9-l6.titleEn": {
     "en": "Review",

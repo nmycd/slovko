@@ -903,6 +903,52 @@
     "en": "Those bridges are new.",
     "t": "Ті мости нові."
   },
+  "u4-citanie-nase-mesto.titleEn": {
+    "en": "Our town",
+    "t": "Наше місто"
+  },
+  "u4-citanie-nase-mesto.read-nase-mesto.questions": {
+    "en": [
+      "Is the town big?",
+      "What is in the middle?",
+      "Is the church tall?",
+      "Where is the theatre?",
+      "Are the cafés expensive?",
+      "Is the castle up above the town?"
+    ],
+    "t": [
+      "Місто велике?",
+      "Що посередині?",
+      "Костел високий?",
+      "Де театр?",
+      "Кав'ярні дорогі?",
+      "Замок стоїть угорі, над містом?"
+    ]
+  },
+  "u4-citanie-nase-mesto.read-nase-mesto.questions.1.options": {
+    "en": [
+      "a square",
+      "a castle",
+      "a church"
+    ],
+    "t": [
+      "площа",
+      "замок",
+      "костел"
+    ]
+  },
+  "u4-citanie-nase-mesto.read-nase-mesto.questions.3.options": {
+    "en": [
+      "on the right",
+      "on the left",
+      "opposite"
+    ],
+    "t": [
+      "праворуч",
+      "ліворуч",
+      "навпроти"
+    ]
+  },
   "u4-rodina.titleEn": {
     "en": "My family",
     "t": "Моя родина"
@@ -1785,6 +1831,58 @@
   "u4-pisanie.listen-ti-kuchari-su.en": {
     "en": "Those cooks are from Slovakia.",
     "t": "Ті кухарі зі Словаччини."
+  },
+  "u4-citanie-emmina-rodina.titleEn": {
+    "en": "Emma's family",
+    "t": "Сім'я Емми"
+  },
+  "u4-citanie-emmina-rodina.read-emmina-rodina.questions": {
+    "en": [
+      "Where are Emma's photos from?",
+      "Does Emma show Lucia her parents?",
+      "What is Emma's brother like?",
+      "Is Emma's sister tall?",
+      "Does Lucia like Emma's family?"
+    ],
+    "t": [
+      "Звідки фотографії Емми?",
+      "Емма показує Луції своїх батьків?",
+      "Який брат Емми?",
+      "Сестра Емми висока?",
+      "Луції подобається сім'я Емми?"
+    ]
+  },
+  "u4-citanie-emmina-rodina.read-emmina-rodina.questions.0.options": {
+    "en": [
+      "Ireland",
+      "Slovakia",
+      "Germany"
+    ],
+    "t": [
+      "з Ірландії",
+      "зі Словаччини",
+      "з Німеччини"
+    ]
+  },
+  "u4-citanie-emmina-rodina.read-emmina-rodina.questions.2.options": {
+    "en": [
+      "tall and strong",
+      "small and clever",
+      "old and kind"
+    ],
+    "t": [
+      "високий і сильний",
+      "маленький і розумний",
+      "старий і добрий"
+    ]
+  },
+  "u4-citanie-emmina-rodina.read-emmina-rodina.glosses": {
+    "en": [
+      "photos"
+    ],
+    "t": [
+      "фотографії"
+    ]
   },
   "u4-l7.titleEn": {
     "en": "Review",

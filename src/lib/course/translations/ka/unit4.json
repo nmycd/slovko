@@ -901,6 +901,52 @@
     "en": "Those bridges are new.",
     "t": "ის ხიდები ახალია."
   },
+  "u4-citanie-nase-mesto.titleEn": {
+    "en": "Our town",
+    "t": "ჩვენი ქალაქი"
+  },
+  "u4-citanie-nase-mesto.read-nase-mesto.questions": {
+    "en": [
+      "Is the town big?",
+      "What is in the middle?",
+      "Is the church tall?",
+      "Where is the theatre?",
+      "Are the cafés expensive?",
+      "Is the castle up above the town?"
+    ],
+    "t": [
+      "ქალაქი დიდია?",
+      "რა არის შუაში?",
+      "ეკლესია მაღალია?",
+      "სად არის თეატრი?",
+      "კაფეები ძვირია?",
+      "ციხესიმაგრე ზემოთ, ქალაქის თავზეა?"
+    ]
+  },
+  "u4-citanie-nase-mesto.read-nase-mesto.questions.1.options": {
+    "en": [
+      "a square",
+      "a castle",
+      "a church"
+    ],
+    "t": [
+      "მოედანი",
+      "ციხესიმაგრე",
+      "ეკლესია"
+    ]
+  },
+  "u4-citanie-nase-mesto.read-nase-mesto.questions.3.options": {
+    "en": [
+      "on the right",
+      "on the left",
+      "opposite"
+    ],
+    "t": [
+      "მარჯვნივ",
+      "მარცხნივ",
+      "პირდაპირ, მოპირდაპირე მხარეს"
+    ]
+  },
   "u4-rodina.titleEn": {
     "en": "My family",
     "t": "ჩემი ოჯახი"
@@ -1787,6 +1833,58 @@
   "u4-pisanie.listen-ti-kuchari-su.en": {
     "en": "Those cooks are from Slovakia.",
     "t": "ის მზარეულები სლოვაკეთიდან არიან."
+  },
+  "u4-citanie-emmina-rodina.titleEn": {
+    "en": "Emma's family",
+    "t": "ემას ოჯახი"
+  },
+  "u4-citanie-emmina-rodina.read-emmina-rodina.questions": {
+    "en": [
+      "Where are Emma's photos from?",
+      "Does Emma show Lucia her parents?",
+      "What is Emma's brother like?",
+      "Is Emma's sister tall?",
+      "Does Lucia like Emma's family?"
+    ],
+    "t": [
+      "საიდანაა ემას ფოტოები?",
+      "ემა ლუციას თავის მშობლებს აჩვენებს?",
+      "როგორია ემას ძმა?",
+      "ემას და მაღალია?",
+      "ლუციას მოსწონს ემას ოჯახი?"
+    ]
+  },
+  "u4-citanie-emmina-rodina.read-emmina-rodina.questions.0.options": {
+    "en": [
+      "Ireland",
+      "Slovakia",
+      "Germany"
+    ],
+    "t": [
+      "ირლანდიიდან",
+      "სლოვაკეთიდან",
+      "გერმანიიდან"
+    ]
+  },
+  "u4-citanie-emmina-rodina.read-emmina-rodina.questions.2.options": {
+    "en": [
+      "tall and strong",
+      "small and clever",
+      "old and kind"
+    ],
+    "t": [
+      "მაღალი და ძლიერი",
+      "პატარა და ჭკვიანი",
+      "მოხუცი და კეთილი"
+    ]
+  },
+  "u4-citanie-emmina-rodina.read-emmina-rodina.glosses": {
+    "en": [
+      "photos"
+    ],
+    "t": [
+      "ფოტოები"
+    ]
   },
   "u4-l7.titleEn": {
     "en": "Review",

@@ -695,6 +695,72 @@
     "en": "The lamp is on the left.",
     "t": "Лампа слева."
   },
+  "u3-citanie-internat.titleEn": {
+    "en": "Welcome to the dorm!",
+    "t": "Добро пожаловать в общежитие!"
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions": {
+    "en": [
+      "Is the front desk upstairs?",
+      "Who is at the front desk?",
+      "Where is the kitchen?",
+      "What is the room like?",
+      "Is the bed on the left?",
+      "Is the wardrobe at the back?"
+    ],
+    "t": [
+      "Вахта наверху?",
+      "Кто на вахте?",
+      "Где кухня?",
+      "Какая комната?",
+      "Кровать слева?",
+      "Шкаф сзади?"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions.1.options": {
+    "en": [
+      "pán Kováč",
+      "Marek",
+      "Tomáš"
+    ],
+    "t": [
+      "пан Ковач",
+      "Марек",
+      "Томаш"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions.2.options": {
+    "en": [
+      "downstairs",
+      "upstairs",
+      "on the balcony"
+    ],
+    "t": [
+      "внизу",
+      "наверху",
+      "на балконе"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions.3.options": {
+    "en": [
+      "small but nice",
+      "big and bright",
+      "old and dark"
+    ],
+    "t": [
+      "маленькая, но красивая",
+      "большая и светлая",
+      "старая и тёмная"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.glosses": {
+    "en": [
+      "there"
+    ],
+    "t": [
+      "там"
+    ]
+  },
   "u3-l4.titleEn": {
     "en": "Whose is it?",
     "t": "Чьё это?"
@@ -1410,6 +1476,58 @@
   "u3-pisanie.listen-jeho-postel-je-2.en": {
     "en": "His bed is old.",
     "t": "Его кровать старая."
+  },
+  "u3-citanie-marekov-byt.titleEn": {
+    "en": "Marek's flat",
+    "t": "Квартира Марека"
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.questions": {
+    "en": [
+      "Is Marek's flat new?",
+      "What is in the middle of the flat?",
+      "Is the bedroom on the left?",
+      "Which room is small?",
+      "Is the flat cheap?"
+    ],
+    "t": [
+      "Квартира Марека новая?",
+      "Что в середине квартиры?",
+      "Спальня слева?",
+      "Какая комната маленькая?",
+      "Квартира дешёвая?"
+    ]
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.questions.1.options": {
+    "en": [
+      "the hallway",
+      "the kitchen",
+      "the bedroom"
+    ],
+    "t": [
+      "прихожая",
+      "кухня",
+      "спальня"
+    ]
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.questions.3.options": {
+    "en": [
+      "the bedroom",
+      "the living room",
+      "the hallway"
+    ],
+    "t": [
+      "спальня",
+      "гостиная",
+      "прихожая"
+    ]
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.glosses": {
+    "en": [
+      "brother"
+    ],
+    "t": [
+      "брат"
+    ]
   },
   "u3-l7.titleEn": {
     "en": "Review",

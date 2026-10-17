@@ -322,6 +322,70 @@
     "en": "What's the weather like today?",
     "t": "Какая сегодня погода?"
   },
+  "u10-citanie-inzeraty.titleEn": {
+    "en": "Small ads",
+    "t": "Объявления"
+  },
+  "u10-citanie-inzeraty.read-inzeraty.questions": {
+    "en": [
+      "Where is the company that needs a programmer?",
+      "Who is the restaurant looking for?",
+      "Is the student looking for an expensive room?",
+      "Is the flat offered to a student big and bright?",
+      "When does the tennis player play?"
+    ],
+    "t": [
+      "Где фирма, которой нужен программист?",
+      "Кого ищет ресторан?",
+      "Студентка ищет дорогую комнату?",
+      "Квартира, которую предлагают студентке, большая и светлая?",
+      "Когда играет тот, кто ищет партнёра по теннису?"
+    ]
+  },
+  "u10-citanie-inzeraty.read-inzeraty.questions.0.options": {
+    "en": [
+      "in Košice",
+      "in Bratislava",
+      "in the Tatras"
+    ],
+    "t": [
+      "в Кошице",
+      "в Братиславе",
+      "в Татрах"
+    ]
+  },
+  "u10-citanie-inzeraty.read-inzeraty.questions.1.options": {
+    "en": [
+      "a young cook",
+      "a waiter",
+      "a programmer"
+    ],
+    "t": [
+      "молодого повара",
+      "официанта",
+      "программиста"
+    ]
+  },
+  "u10-citanie-inzeraty.read-inzeraty.questions.4.options": {
+    "en": [
+      "on Saturday morning",
+      "on Sunday evening",
+      "on Friday"
+    ],
+    "t": [
+      "в субботу утром",
+      "в воскресенье вечером",
+      "в пятницу"
+    ]
+  },
+  "u10-citanie-inzeraty.read-inzeraty.glosses": {
+    "en": [
+      "the town centre (centrum)"
+    ],
+    "t": [
+      "центр города (centrum)"
+    ]
+  },
   "u10-l3.titleEn": {
     "en": "The cases at a glance",
     "t": "Обзор падежей"
@@ -1439,6 +1503,62 @@
   "u10-pisanie.listen-vcera-sme-nikde.en": {
     "en": "We didn't go anywhere yesterday.",
     "t": "Вчера мы нигде не были."
+  },
+  "u10-citanie-vikend.titleEn": {
+    "en": "At the weekend",
+    "t": "На выходных"
+  },
+  "u10-citanie-vikend.read-cez-vikend.questions": {
+    "en": [
+      "What's the weather like today?",
+      "What did Emma read in the morning?",
+      "Will Tomáš be in Košice at the weekend?",
+      "Will Emma and Lucia go away for the weekend?",
+      "Where are Emma and Lucia going on Sunday evening?"
+    ],
+    "t": [
+      "Какая сегодня погода?",
+      "Что Эмма читала утром?",
+      "Томаш будет на выходных в Кошице?",
+      "Эмма и Луция уедут куда-нибудь на выходные?",
+      "Куда Эмма и Луция идут в воскресенье вечером?"
+    ]
+  },
+  "u10-citanie-vikend.read-cez-vikend.questions.0.options": {
+    "en": [
+      "nice",
+      "rainy",
+      "cold"
+    ],
+    "t": [
+      "хорошая",
+      "дождливая",
+      "холодная"
+    ]
+  },
+  "u10-citanie-vikend.read-cez-vikend.questions.1.options": {
+    "en": [
+      "an article about Lucia",
+      "an article about Tomáš",
+      "a book about Slovakia"
+    ],
+    "t": [
+      "статью о Луции",
+      "статью о Томаше",
+      "книгу о Словакии"
+    ]
+  },
+  "u10-citanie-vikend.read-cez-vikend.questions.4.options": {
+    "en": [
+      "to the cinema",
+      "to the theatre",
+      "to a café"
+    ],
+    "t": [
+      "в кино",
+      "в театр",
+      "в кафе"
+    ]
   },
   "u10-l6.titleEn": {
     "en": "The big review",

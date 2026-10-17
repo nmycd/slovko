@@ -694,6 +694,72 @@
     "en": "The lamp is on the left.",
     "t": "ლამპა მარცხნივაა."
   },
+  "u3-citanie-internat.titleEn": {
+    "en": "Welcome to the dorm!",
+    "t": "კეთილი იყოს თქვენი მობრძანება საერთო საცხოვრებელში!"
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions": {
+    "en": [
+      "Is the front desk upstairs?",
+      "Who is at the front desk?",
+      "Where is the kitchen?",
+      "What is the room like?",
+      "Is the bed on the left?",
+      "Is the wardrobe at the back?"
+    ],
+    "t": [
+      "რეცეფცია ზემოთაა?",
+      "ვინ არის რეცეფციაზე?",
+      "სად არის სამზარეულო?",
+      "როგორია ოთახი?",
+      "საწოლი მარცხნივაა?",
+      "კარადა უკანაა?"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions.1.options": {
+    "en": [
+      "pán Kováč",
+      "Marek",
+      "Tomáš"
+    ],
+    "t": [
+      "ბატონი კოვაჩი",
+      "მარეკი",
+      "ტომაში"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions.2.options": {
+    "en": [
+      "downstairs",
+      "upstairs",
+      "on the balcony"
+    ],
+    "t": [
+      "ქვემოთ",
+      "ზემოთ",
+      "აივანზე"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions.3.options": {
+    "en": [
+      "small but nice",
+      "big and bright",
+      "old and dark"
+    ],
+    "t": [
+      "პატარა, მაგრამ ლამაზი",
+      "დიდი და ნათელი",
+      "ძველი და ბნელი"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.glosses": {
+    "en": [
+      "there"
+    ],
+    "t": [
+      "იქ"
+    ]
+  },
   "u3-l4.titleEn": {
     "en": "Whose is it?",
     "t": "ვისია?"
@@ -1410,6 +1476,58 @@
   "u3-pisanie.listen-jeho-postel-je-2.en": {
     "en": "His bed is old.",
     "t": "მისი საწოლი ძველია."
+  },
+  "u3-citanie-marekov-byt.titleEn": {
+    "en": "Marek's flat",
+    "t": "მარეკის ბინა"
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.questions": {
+    "en": [
+      "Is Marek's flat new?",
+      "What is in the middle of the flat?",
+      "Is the bedroom on the left?",
+      "Which room is small?",
+      "Is the flat cheap?"
+    ],
+    "t": [
+      "მარეკის ბინა ახალია?",
+      "რა არის ბინის შუაში?",
+      "საძინებელი მარცხნივაა?",
+      "რომელი ოთახია პატარა?",
+      "ბინა იაფია?"
+    ]
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.questions.1.options": {
+    "en": [
+      "the hallway",
+      "the kitchen",
+      "the bedroom"
+    ],
+    "t": [
+      "დერეფანი",
+      "სამზარეულო",
+      "საძინებელი"
+    ]
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.questions.3.options": {
+    "en": [
+      "the bedroom",
+      "the living room",
+      "the hallway"
+    ],
+    "t": [
+      "საძინებელი",
+      "მისაღები ოთახი",
+      "დერეფანი"
+    ]
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.glosses": {
+    "en": [
+      "brother"
+    ],
+    "t": [
+      "ძმა"
+    ]
   },
   "u3-l7.titleEn": {
     "en": "Review",

@@ -841,6 +841,60 @@
     "en": "I want a black T-shirt.",
     "t": "Я хочу чёрную футболку."
   },
+  "u5-citanie-akcia.titleEn": {
+    "en": "Everything's cheap!",
+    "t": "Всё дёшево!"
+  },
+  "u5-citanie-akcia.read-vsetko-je-lacne.questions": {
+    "en": [
+      "Is there a sale on today?",
+      "How much is the white T-shirt?",
+      "What costs twenty euros?",
+      "Is the skirt red?",
+      "Do they have yellow shirts too?"
+    ],
+    "t": [
+      "Сегодня распродажа?",
+      "Сколько стоит белая футболка?",
+      "Что стоит двадцать евро?",
+      "Юбка красная?",
+      "Есть ещё и жёлтые рубашки?"
+    ]
+  },
+  "u5-citanie-akcia.read-vsetko-je-lacne.questions.1.options": {
+    "en": [
+      "five euros",
+      "fifteen euros",
+      "twenty euros"
+    ],
+    "t": [
+      "пять евро",
+      "пятнадцать евро",
+      "двадцать евро"
+    ]
+  },
+  "u5-citanie-akcia.read-vsetko-je-lacne.questions.2.options": {
+    "en": [
+      "the blue sweater",
+      "the black skirt",
+      "the white T-shirt"
+    ],
+    "t": [
+      "синий свитер",
+      "чёрная юбка",
+      "белая футболка"
+    ]
+  },
+  "u5-citanie-akcia.read-vsetko-je-lacne.glosses": {
+    "en": [
+      "today",
+      "a sale, special low prices (akcia)"
+    ],
+    "t": [
+      "сегодня",
+      "распродажа, скидки (akcia)"
+    ]
+  },
   "u5-l4.titleEn": {
     "en": "Pronouns and prepositions",
     "t": "Местоимения и предлоги"
@@ -2321,6 +2375,76 @@
   "u5-pisanie.listen-dnes-mame-oslavu.en": {
     "en": "We're having a party today!",
     "t": "Сегодня у нас вечеринка!"
+  },
+  "u5-citanie-oslava.titleEn": {
+    "en": "The party",
+    "t": "Праздник"
+  },
+  "u5-citanie-oslava.read-oslava.questions": {
+    "en": [
+      "Whose birthday is it today?",
+      "Does Lucia invite only her female friends?",
+      "What will Emma buy?",
+      "When will Tomáš come?",
+      "Is the present a yellow T-shirt?",
+      "Who says “Cheers!”?"
+    ],
+    "t": [
+      "У кого сегодня день рождения?",
+      "Луция приглашает только подруг?",
+      "Что купит Эмма?",
+      "Когда придёт Томаш?",
+      "Подарок — жёлтая футболка?",
+      "Кто говорит «За здоровье!»?"
+    ]
+  },
+  "u5-citanie-oslava.read-oslava.questions.0.options": {
+    "en": [
+      "Lucia's",
+      "Emma's",
+      "Marek's"
+    ],
+    "t": [
+      "у Луции",
+      "у Эммы",
+      "у Марека"
+    ]
+  },
+  "u5-citanie-oslava.read-oslava.questions.2.options": {
+    "en": [
+      "a cake and candles",
+      "wine and juice",
+      "a bouquet"
+    ],
+    "t": [
+      "торт и свечи",
+      "вино и сок",
+      "букет"
+    ]
+  },
+  "u5-citanie-oslava.read-oslava.questions.3.options": {
+    "en": [
+      "in an hour",
+      "tomorrow",
+      "at ten"
+    ],
+    "t": [
+      "через час",
+      "завтра",
+      "в десять"
+    ]
+  },
+  "u5-citanie-oslava.read-oslava.questions.5.options": {
+    "en": [
+      "Marek",
+      "Tomáš",
+      "Emma"
+    ],
+    "t": [
+      "Марек",
+      "Томаш",
+      "Эмма"
+    ]
   },
   "u5-l7.titleEn": {
     "en": "Review",

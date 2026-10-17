@@ -659,6 +659,37 @@ export const unit8: Unit = {
       ],
     },
     {
+      id: "u8-citanie-staz",
+      title: "Stáž",
+      titleEn: "An internship",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-staz",
+          type: "read",
+          title: "Stáž",
+          text: [
+            "Naša firma hľadá študenta alebo študentku na stáž.",
+            "Stáž začína v septembri a trvá tri mesiace.",
+            "Pracujete v pondelok, v utorok a v stredu.",
+            "Musíte hovoriť po slovensky a po anglicky.",
+            "Pohovory sú desiateho augusta.",
+          ],
+          questions: [
+            { question: "Who is the company looking for?", options: ["a student", "a programmer", "a cook"], answer: 0, sentence: 0 },
+            { question: "When does the internship start?", options: ["in September", "in August", "in December"], answer: 0, sentence: 1 },
+            { question: "Does the intern work on Thursdays?", answer: false, sentence: 2 },
+            { question: "Do you have to speak English?", answer: true, sentence: 3 },
+            { question: "When are the interviews?", options: ["on 10 August", "on 10 September", "on 3 August"], answer: 0, sentence: 4 },
+          ],
+          glosses: [
+            { sk: "trvá", en: "lasts (trvať = to last, to take time)" },
+          ],
+        },
+      ],
+    },
+    {
       id: "u8-l4",
       title: "Nikto, nič, nikdy",
       titleEn: "Nobody, nothing, never",
@@ -1310,6 +1341,51 @@ export const unit8: Unit = {
         { id: "listen-tomas-rad-cita", type: "listen", sk: "Tomáš rád číta o počítačoch.", en: "Tomáš likes reading about computers." },
         { id: "listen-studujem-na-univerzite", type: "listen", sk: "Študujem na univerzite v Bratislave.", en: "I study at the university in Bratislava." },
         { id: "listen-po-porade-nikto", type: "listen", sk: "Po porade nikto nebol v kancelárii.", en: "After the meeting, nobody was in the office." },
+      ],
+    },
+    {
+      id: "u8-citanie-pohovor",
+      title: "Emma má pohovor",
+      titleEn: "Emma's job interview",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-emma-ma-pohovor",
+          type: "read",
+          title: "Emma má pohovor",
+          text: [
+            "Emma hľadá stáž vo veľkej firme.",
+            "V pondelok písala životopis.",
+            "V stredu o desiatej mala pohovor.",
+            "Pohovor bol na treťom poschodí.",
+            "Emma bola veľmi nervózna.",
+            "Na pohovore hovorila o sebe a o Írsku.",
+            "Hovorila po slovensky aj po anglicky.",
+            "Teraz čaká, kedy firma zavolá.",
+          ],
+          questions: [
+            {
+              question: "What is Emma looking for?",
+              options: ["an internship", "a flat", "a job in a restaurant"],
+              answer: 0,
+              sentence: 0,
+            },
+            { question: "When did Emma write her CV?", options: ["on Monday", "on Wednesday", "on Friday"], answer: 0, sentence: 1 },
+            { question: "Was the interview in the afternoon?", answer: false, sentence: 2 },
+            { question: "Was Emma nervous?", answer: true, sentence: 4 },
+            {
+              question: "What did Emma talk about?",
+              options: ["about herself and Ireland", "about Lucia", "about her teacher"],
+              answer: 0,
+              sentence: 5,
+            },
+            { question: "Did Emma speak only English at the interview?", answer: false, sentence: 6 },
+          ],
+          glosses: [
+            { sk: "nervózna", en: "nervous (of a woman)" },
+          ],
+        },
       ],
     },
     {

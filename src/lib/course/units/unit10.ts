@@ -242,6 +242,52 @@ export const unit10: Unit = {
       ],
     },
     {
+      id: "u10-citanie-inzeraty",
+      title: "Inzeráty",
+      titleEn: "Small ads",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-inzeraty",
+          type: "read",
+          title: "Inzeráty",
+          text: [
+            "Firma v Košiciach hľadá programátora.",
+            "Malá reštaurácia v centre hľadá mladého kuchára.",
+            "Študentka hľadá lacnú izbu na internáte.",
+            "Máme veľký a svetlý byt a hľadáme študentku.",
+            "Hľadám kamaráta na tenis, hrám v sobotu ráno.",
+          ],
+          questions: [
+            {
+              question: "Where is the company that needs a programmer?",
+              options: ["in Košice", "in Bratislava", "in the Tatras"],
+              answer: 0,
+              sentence: 0,
+            },
+            {
+              question: "Who is the restaurant looking for?",
+              options: ["a young cook", "a waiter", "a programmer"],
+              answer: 0,
+              sentence: 1,
+            },
+            { question: "Is the student looking for an expensive room?", answer: false, sentence: 2 },
+            { question: "Is the flat offered to a student big and bright?", answer: true, sentence: 3 },
+            {
+              question: "When does the tennis player play?",
+              options: ["on Saturday morning", "on Sunday evening", "on Friday"],
+              answer: 0,
+              sentence: 4,
+            },
+          ],
+          glosses: [
+            { sk: "centre", en: "the town centre (centrum)" },
+          ],
+        },
+      ],
+    },
+    {
       id: "u10-l3",
       title: "Štyri pády",
       titleEn: "The cases at a glance",
@@ -869,6 +915,46 @@ export const unit10: Unit = {
         { id: "listen-dnes-je-slnecno", type: "listen", sk: "Dnes je slnečno a teplo.", en: "Today it's sunny and warm." },
         { id: "listen-dnes-musim-ist", type: "listen", sk: "Dnes musím ísť na univerzitu.", en: "Today I have to go to the university." },
         { id: "listen-vcera-sme-nikde", type: "listen", sk: "Včera sme nikde neboli.", en: "We didn't go anywhere yesterday." },
+      ],
+    },
+    {
+      id: "u10-citanie-vikend",
+      title: "Cez víkend",
+      titleEn: "At the weekend",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-cez-vikend",
+          type: "read",
+          title: "Cez víkend",
+          text: [
+            "Dnes je piatok a počasie je pekné.",
+            "Ráno Emma kúpila noviny a čítala článok o Lucii.",
+            "Lucia je v novinách!",
+            "Cez víkend bude Tomáš v Košiciach.",
+            "Marek bude v sobotu variť v reštaurácii.",
+            "Emma a Lucia budú doma a budú sa učiť.",
+            "V nedeľu večer idú do kina.",
+          ],
+          questions: [
+            { question: "What's the weather like today?", options: ["nice", "rainy", "cold"], answer: 0, sentence: 0 },
+            {
+              question: "What did Emma read in the morning?",
+              options: ["an article about Lucia", "an article about Tomáš", "a book about Slovakia"],
+              answer: 0,
+              sentence: 1,
+            },
+            { question: "Will Tomáš be in Košice at the weekend?", answer: true, sentence: 3 },
+            { question: "Will Emma and Lucia go away for the weekend?", answer: false, sentence: 5 },
+            {
+              question: "Where are Emma and Lucia going on Sunday evening?",
+              options: ["to the cinema", "to the theatre", "to a café"],
+              answer: 0,
+              sentence: 6,
+            },
+          ],
+        },
       ],
     },
     {

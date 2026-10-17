@@ -664,6 +664,62 @@
     "en": "Coffee with milk, please.",
     "t": "ყავა რძით, თუ შეიძლება."
   },
+  "u6-citanie-dnes-varime.titleEn": {
+    "en": "On the menu today",
+    "t": "დღეს მენიუში"
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions": {
+    "en": [
+      "What soup is there today?",
+      "Does the fish come with chips?",
+      "How much are the chicken and chips?",
+      "Is the cake fresh?",
+      "What costs two euros, like the soup?"
+    ],
+    "t": [
+      "რა წვნიანია დღეს?",
+      "თევზს ფრი კარტოფილი მოყვება?",
+      "რა ღირს ქათამი ფრი კარტოფილით?",
+      "ტორტი ახალია?",
+      "რა ღირს ორი ევრო, ისევე როგორც წვნიანი?"
+    ]
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions.0.options": {
+    "en": [
+      "chicken soup",
+      "fish soup",
+      "vegetable soup"
+    ],
+    "t": [
+      "ქათმის წვნიანი",
+      "თევზის წვნიანი",
+      "ბოსტნეულის წვნიანი"
+    ]
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions.2.options": {
+    "en": [
+      "eight euros",
+      "nine euros",
+      "two euros"
+    ],
+    "t": [
+      "რვა ევრო",
+      "ცხრა ევრო",
+      "ორი ევრო"
+    ]
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions.4.options": {
+    "en": [
+      "coffee with milk",
+      "the fish with rice",
+      "the chicken and chips"
+    ],
+    "t": [
+      "ყავა რძით",
+      "თევზი ბრინჯით",
+      "ქათამი ფრი კარტოფილით"
+    ]
+  },
   "u6-l4.titleEn": {
     "en": "Paying and going home",
     "t": "ვიხდით და სახლში მივდივართ"
@@ -1909,6 +1965,84 @@
   "u6-pisanie.listen-tomas-pije-pivo.en": {
     "en": "Tomáš is drinking beer with Marek.",
     "t": "ტომაში მარეკთან ერთად ლუდს სვამს."
+  },
+  "u6-citanie-vecera.titleEn": {
+    "en": "Out to dinner",
+    "t": "მივდივართ სავახშმოდ"
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions": {
+    "en": [
+      "Who invites Emma and Lucia to dinner?",
+      "Is the food good?",
+      "What does Emma eat?",
+      "Does Emma drink coffee?",
+      "Who pays the bill?",
+      "How do Emma and Lucia get home?"
+    ],
+    "t": [
+      "ვინ პატიჟებს ემას და ლუციას ვახშამზე?",
+      "საჭმელი გემრიელია?",
+      "რას ჭამს ემა?",
+      "ემა ყავას სვამს?",
+      "ვინ იხდის ანგარიშს?",
+      "რით მიდიან ემა და ლუცია სახლში?"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.0.options": {
+    "en": [
+      "Tomáš",
+      "Marek",
+      "pani Horváthová"
+    ],
+    "t": [
+      "ტომაში",
+      "მარეკი",
+      "ქალბატონი ჰორვატოვა"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.2.options": {
+    "en": [
+      "fish with rice",
+      "chicken",
+      "soup"
+    ],
+    "t": [
+      "თევზს ბრინჯით",
+      "ქათამს",
+      "წვნიანს"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.4.options": {
+    "en": [
+      "Tomáš",
+      "Emma",
+      "Lucia"
+    ],
+    "t": [
+      "ტომაში",
+      "ემა",
+      "ლუცია"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.5.options": {
+    "en": [
+      "by tram",
+      "by taxi",
+      "on foot"
+    ],
+    "t": [
+      "ტრამვაით",
+      "ტაქსით",
+      "ფეხით"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.glosses": {
+    "en": [
+      "I'll pay (zaplatiť = to pay)"
+    ],
+    "t": [
+      "მე გადავიხდი (zaplatiť = გადახდა)"
+    ]
   },
   "u6-l7.titleEn": {
     "en": "Review",

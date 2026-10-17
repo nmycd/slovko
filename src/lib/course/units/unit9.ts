@@ -364,6 +364,40 @@ export const unit9: Unit = {
       ],
     },
     {
+      id: "u9-citanie-pozvanka",
+      title: "Pozvánka",
+      titleEn: "An invitation",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-pozvanka",
+          type: "read",
+          title: "Pozvánka",
+          text: [
+            "Pozývame vás na konferenciu o počítačoch.",
+            "Konferencia je v piatok a v sobotu.",
+            "Začína v piatok o deviatej.",
+            "Prestávka na kávu je o desiatej.",
+            "Musíte vypísať prihlášku.",
+            "Tešíme sa na vás!",
+          ],
+          questions: [
+            { question: "What is the conference about?", options: ["computers", "doctors", "Slovakia"], answer: 0, sentence: 0 },
+            {
+              question: "On which days is the conference?",
+              options: ["Friday and Saturday", "Saturday and Sunday", "Monday and Tuesday"],
+              answer: 0,
+              sentence: 1,
+            },
+            { question: "Does it start in the afternoon?", answer: false, sentence: 2 },
+            { question: "When is the coffee break?", options: ["at ten", "at nine", "at one"], answer: 0, sentence: 3 },
+            { question: "Do you have to fill in a registration form?", answer: true, sentence: 4 },
+          ],
+        },
+      ],
+    },
+    {
       id: "u9-lekar",
       title: "U lekára",
       titleEn: "At the doctor's",
@@ -974,6 +1008,42 @@ export const unit9: Unit = {
         { id: "listen-ake-je-vase", type: "listen", sk: "Aké je vaše trvalé bydlisko?", en: "What is your permanent address?" },
         { id: "listen-stretli-sme-sa", type: "listen", sk: "Stretli sme sa na prestávke.", en: "We met during the break." },
         { id: "listen-subor-som-poslal", type: "listen", sk: "Súbor som poslal e-mailom.", en: "I sent the file by e-mail." },
+      ],
+    },
+    {
+      id: "u9-citanie-konferencia",
+      title: "Emma na konferencii",
+      titleEn: "Emma at the conference",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-emma-na-konferencii",
+          type: "read",
+          title: "Emma na konferencii",
+          text: [
+            "V piatok som bola na konferencii.",
+            "Tomáš mal prednášku o počítačoch.",
+            "Na prestávke sme si dali kávu.",
+            "V sobotu som sa necítila dobre.",
+            "Bolela ma hlava a mala som horúčku.",
+            "Lekárka mi dala liek a recept.",
+            "Ale konferencia sa mi páčila.",
+          ],
+          questions: [
+            { question: "When was Emma at the conference?", options: ["on Friday", "on Monday", "on Sunday"], answer: 0, sentence: 0 },
+            { question: "What was Tomáš's talk about?", options: ["computers", "Slovakia", "doctors"], answer: 0, sentence: 1 },
+            { question: "Did Emma have a coffee in the break?", answer: true, sentence: 2 },
+            { question: "Did Emma feel well on Saturday?", answer: false, sentence: 3 },
+            {
+              question: "What did the doctor give Emma?",
+              options: ["medicine and a prescription", "a coffee", "a registration form"],
+              answer: 0,
+              sentence: 5,
+            },
+            { question: "Did Emma like the conference?", answer: true, sentence: 6 },
+          ],
+        },
       ],
     },
     {

@@ -693,6 +693,72 @@
     "en": "The lamp is on the left.",
     "t": "Chiroq chapda."
   },
+  "u3-citanie-internat.titleEn": {
+    "en": "Welcome to the dorm!",
+    "t": "Yotoqxonaga xush kelibsiz!"
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions": {
+    "en": [
+      "Is the front desk upstairs?",
+      "Who is at the front desk?",
+      "Where is the kitchen?",
+      "What is the room like?",
+      "Is the bed on the left?",
+      "Is the wardrobe at the back?"
+    ],
+    "t": [
+      "Qorovulxona yuqoridami?",
+      "Qorovulxonada kim bor?",
+      "Oshxona qayerda?",
+      "Xona qanaqa?",
+      "Karavot chap tomondami?",
+      "Shkaf orqadami?"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions.1.options": {
+    "en": [
+      "pán Kováč",
+      "Marek",
+      "Tomáš"
+    ],
+    "t": [
+      "janob Kovach",
+      "Marek",
+      "Tomash"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions.2.options": {
+    "en": [
+      "downstairs",
+      "upstairs",
+      "on the balcony"
+    ],
+    "t": [
+      "pastda",
+      "yuqorida",
+      "balkonda"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.questions.3.options": {
+    "en": [
+      "small but nice",
+      "big and bright",
+      "old and dark"
+    ],
+    "t": [
+      "kichkina, lekin chiroyli",
+      "katta va yorugʻ",
+      "eski va qorongʻi"
+    ]
+  },
+  "u3-citanie-internat.read-vitajte-na-internate.glosses": {
+    "en": [
+      "there"
+    ],
+    "t": [
+      "u yerda"
+    ]
+  },
   "u3-l4.titleEn": {
     "en": "Whose is it?",
     "t": "Bu kimniki?"
@@ -1408,6 +1474,58 @@
   "u3-pisanie.listen-jeho-postel-je-2.en": {
     "en": "His bed is old.",
     "t": "Uning karavoti eski."
+  },
+  "u3-citanie-marekov-byt.titleEn": {
+    "en": "Marek's flat",
+    "t": "Marekning kvartirasi"
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.questions": {
+    "en": [
+      "Is Marek's flat new?",
+      "What is in the middle of the flat?",
+      "Is the bedroom on the left?",
+      "Which room is small?",
+      "Is the flat cheap?"
+    ],
+    "t": [
+      "Marekning kvartirasi yangimi?",
+      "Kvartiraning oʻrtasida nima bor?",
+      "Yotoq xonasi chap tomondami?",
+      "Qaysi xona kichkina?",
+      "Kvartira arzonmi?"
+    ]
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.questions.1.options": {
+    "en": [
+      "the hallway",
+      "the kitchen",
+      "the bedroom"
+    ],
+    "t": [
+      "yoʻlak",
+      "oshxona",
+      "yotoq xonasi"
+    ]
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.questions.3.options": {
+    "en": [
+      "the bedroom",
+      "the living room",
+      "the hallway"
+    ],
+    "t": [
+      "yotoq xonasi",
+      "mehmonxona",
+      "yoʻlak"
+    ]
+  },
+  "u3-citanie-marekov-byt.read-marekov-byt.glosses": {
+    "en": [
+      "brother"
+    ],
+    "t": [
+      "aka yoki uka"
+    ]
   },
   "u3-l7.titleEn": {
     "en": "Review",

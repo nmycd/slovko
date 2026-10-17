@@ -664,6 +664,62 @@
     "en": "Coffee with milk, please.",
     "t": "Кофе с молоком, пожалуйста."
   },
+  "u6-citanie-dnes-varime.titleEn": {
+    "en": "On the menu today",
+    "t": "Сегодня в меню"
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions": {
+    "en": [
+      "What soup is there today?",
+      "Does the fish come with chips?",
+      "How much are the chicken and chips?",
+      "Is the cake fresh?",
+      "What costs two euros, like the soup?"
+    ],
+    "t": [
+      "Какой сегодня суп?",
+      "Рыба подаётся с картошкой фри?",
+      "Сколько стоит курица с картошкой фри?",
+      "Торт свежий?",
+      "Что стоит два евро, как и суп?"
+    ]
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions.0.options": {
+    "en": [
+      "chicken soup",
+      "fish soup",
+      "vegetable soup"
+    ],
+    "t": [
+      "куриный суп",
+      "рыбный суп",
+      "овощной суп"
+    ]
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions.2.options": {
+    "en": [
+      "eight euros",
+      "nine euros",
+      "two euros"
+    ],
+    "t": [
+      "восемь евро",
+      "девять евро",
+      "два евро"
+    ]
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions.4.options": {
+    "en": [
+      "coffee with milk",
+      "the fish with rice",
+      "the chicken and chips"
+    ],
+    "t": [
+      "кофе с молоком",
+      "рыба с рисом",
+      "курица с картошкой фри"
+    ]
+  },
   "u6-l4.titleEn": {
     "en": "Paying and going home",
     "t": "Платим и едем домой"
@@ -1908,6 +1964,84 @@
   "u6-pisanie.listen-tomas-pije-pivo.en": {
     "en": "Tomáš is drinking beer with Marek.",
     "t": "Томаш пьёт пиво с Мареком."
+  },
+  "u6-citanie-vecera.titleEn": {
+    "en": "Out to dinner",
+    "t": "Идём ужинать"
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions": {
+    "en": [
+      "Who invites Emma and Lucia to dinner?",
+      "Is the food good?",
+      "What does Emma eat?",
+      "Does Emma drink coffee?",
+      "Who pays the bill?",
+      "How do Emma and Lucia get home?"
+    ],
+    "t": [
+      "Кто приглашает Эмму и Луцию на ужин?",
+      "Еда вкусная?",
+      "Что ест Эмма?",
+      "Эмма пьёт кофе?",
+      "Кто платит по счёту?",
+      "Как Эмма и Луция едут домой?"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.0.options": {
+    "en": [
+      "Tomáš",
+      "Marek",
+      "pani Horváthová"
+    ],
+    "t": [
+      "Томаш",
+      "Марек",
+      "госпожа Горватова"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.2.options": {
+    "en": [
+      "fish with rice",
+      "chicken",
+      "soup"
+    ],
+    "t": [
+      "рыбу с рисом",
+      "курицу",
+      "суп"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.4.options": {
+    "en": [
+      "Tomáš",
+      "Emma",
+      "Lucia"
+    ],
+    "t": [
+      "Томаш",
+      "Эмма",
+      "Луция"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.5.options": {
+    "en": [
+      "by tram",
+      "by taxi",
+      "on foot"
+    ],
+    "t": [
+      "на трамвае",
+      "на такси",
+      "пешком"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.glosses": {
+    "en": [
+      "I'll pay (zaplatiť = to pay)"
+    ],
+    "t": [
+      "я заплачу (zaplatiť = заплатить)"
+    ]
   },
   "u6-l7.titleEn": {
     "en": "Review",

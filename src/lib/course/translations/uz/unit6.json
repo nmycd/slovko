@@ -663,6 +663,62 @@
     "en": "Coffee with milk, please.",
     "t": "Sut bilan qahva, iltimos."
   },
+  "u6-citanie-dnes-varime.titleEn": {
+    "en": "On the menu today",
+    "t": "Bugungi menyu"
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions": {
+    "en": [
+      "What soup is there today?",
+      "Does the fish come with chips?",
+      "How much are the chicken and chips?",
+      "Is the cake fresh?",
+      "What costs two euros, like the soup?"
+    ],
+    "t": [
+      "Bugun qanday shoʻrva bor?",
+      "Baliq kartoshka fri bilan beriladimi?",
+      "Tovuq goʻshti va kartoshka fri qancha turadi?",
+      "Tort yangimi?",
+      "Shoʻrvaga oʻxshab nima ikki yevro turadi?"
+    ]
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions.0.options": {
+    "en": [
+      "chicken soup",
+      "fish soup",
+      "vegetable soup"
+    ],
+    "t": [
+      "tovuq shoʻrva",
+      "baliq shoʻrva",
+      "sabzavotli shoʻrva"
+    ]
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions.2.options": {
+    "en": [
+      "eight euros",
+      "nine euros",
+      "two euros"
+    ],
+    "t": [
+      "sakkiz yevro",
+      "toʻqqiz yevro",
+      "ikki yevro"
+    ]
+  },
+  "u6-citanie-dnes-varime.read-dnes-varime.questions.4.options": {
+    "en": [
+      "coffee with milk",
+      "the fish with rice",
+      "the chicken and chips"
+    ],
+    "t": [
+      "sutli qahva",
+      "guruchli baliq",
+      "tovuq goʻshti va kartoshka fri"
+    ]
+  },
   "u6-l4.titleEn": {
     "en": "Paying and going home",
     "t": "Toʻlov va uyga qaytish"
@@ -1903,6 +1959,84 @@
   "u6-pisanie.listen-tomas-pije-pivo.en": {
     "en": "Tomáš is drinking beer with Marek.",
     "t": "Tomash Marek bilan pivo ichyapti."
+  },
+  "u6-citanie-vecera.titleEn": {
+    "en": "Out to dinner",
+    "t": "Kechki ovqatga boramiz"
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions": {
+    "en": [
+      "Who invites Emma and Lucia to dinner?",
+      "Is the food good?",
+      "What does Emma eat?",
+      "Does Emma drink coffee?",
+      "Who pays the bill?",
+      "How do Emma and Lucia get home?"
+    ],
+    "t": [
+      "Emma va Lusiyani kechki ovqatga kim taklif qiladi?",
+      "Ovqat mazalimi?",
+      "Emma nima yeydi?",
+      "Emma qahva ichadimi?",
+      "Hisobni kim toʻlaydi?",
+      "Emma va Lusiya uyga nima bilan ketishadi?"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.0.options": {
+    "en": [
+      "Tomáš",
+      "Marek",
+      "pani Horváthová"
+    ],
+    "t": [
+      "Tomash",
+      "Marek",
+      "Horvatova xonim"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.2.options": {
+    "en": [
+      "fish with rice",
+      "chicken",
+      "soup"
+    ],
+    "t": [
+      "guruchli baliq",
+      "tovuq goʻshti",
+      "shoʻrva"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.4.options": {
+    "en": [
+      "Tomáš",
+      "Emma",
+      "Lucia"
+    ],
+    "t": [
+      "Tomash",
+      "Emma",
+      "Lusiya"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.questions.5.options": {
+    "en": [
+      "by tram",
+      "by taxi",
+      "on foot"
+    ],
+    "t": [
+      "tramvayda",
+      "taksida",
+      "piyoda"
+    ]
+  },
+  "u6-citanie-vecera.read-ideme-na-veceru.glosses": {
+    "en": [
+      "I'll pay (zaplatiť = to pay)"
+    ],
+    "t": [
+      "men toʻlayman (zaplatiť = toʻlamoq)"
+    ]
   },
   "u6-l7.titleEn": {
     "en": "Review",

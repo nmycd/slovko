@@ -1203,6 +1203,40 @@ export const unit2: Unit = {
       ],
     },
     {
+      id: "u2-citanie-lucia",
+      title: "Ja som Lucia",
+      titleEn: "I'm Lucia",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-ja-som-lucia",
+          type: "read",
+          title: "Ja som Lucia",
+          text: [
+            "Ahoj, volám sa Lucia a som zo Slovenska.",
+            "Mám devätnásť rokov.",
+            "Nepracujem, študujem.",
+            "Hovorím po slovensky a po anglicky.",
+            "Moja kamarátka Emma je Írka a hovorí trochu po slovensky.",
+            "Tomáš je môj kamarát, pracuje ako programátor.",
+          ],
+          questions: [
+            { question: "Is Lucia from Slovakia?", answer: true, sentence: 0 },
+            { question: "How old is Lucia?", options: ["nineteen", "twenty", "thirty"], answer: 0, sentence: 1 },
+            { question: "Does Lucia work?", answer: false, sentence: 2 },
+            { question: "Does Lucia speak English?", answer: true, sentence: 3 },
+            { question: "How much Slovak does Emma speak?", options: ["a little", "very well", "none"], answer: 0, sentence: 4 },
+            { question: "What does Tomáš do?", options: ["He's a programmer.", "He's a cook.", "He's a student."], answer: 0, sentence: 5 },
+          ],
+          glosses: [
+            { sk: "Moja", en: "my (with a feminine word: moja kamarátka)" },
+            { sk: "môj", en: "my (with a masculine word: môj kamarát)" },
+          ],
+        },
+      ],
+    },
+    {
       id: "u2-l7",
       title: "Opakovanie",
       titleEn: "Review",

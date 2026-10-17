@@ -579,6 +579,49 @@ export const unit5: Unit = {
       ],
     },
     {
+      id: "u5-citanie-akcia",
+      title: "Všetko je lacné!",
+      titleEn: "Everything's cheap!",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-vsetko-je-lacne",
+          type: "read",
+          title: "Všetko je lacné!",
+          text: [
+            "Dnes máme akciu!",
+            "Biele tričko stojí päť eur.",
+            "Modrý sveter stojí dvadsať eur.",
+            "Čierna sukňa stojí pätnásť eur.",
+            "Máme aj zelené a žlté košele.",
+            "Nech sa páči, poďte ďalej!",
+          ],
+          questions: [
+            { question: "Is there a sale on today?", answer: true, sentence: 0 },
+            {
+              question: "How much is the white T-shirt?",
+              options: ["five euros", "fifteen euros", "twenty euros"],
+              answer: 0,
+              sentence: 1,
+            },
+            {
+              question: "What costs twenty euros?",
+              options: ["the blue sweater", "the black skirt", "the white T-shirt"],
+              answer: 0,
+              sentence: 2,
+            },
+            { question: "Is the skirt red?", answer: false, sentence: 3 },
+            { question: "Do they have yellow shirts too?", answer: true, sentence: 4 },
+          ],
+          glosses: [
+            { sk: "Dnes", en: "today" },
+            { sk: "akciu", en: "a sale, special low prices (akcia)" },
+          ],
+        },
+      ],
+    },
+    {
       id: "u5-l4",
       title: "Pre teba",
       titleEn: "Pronouns and prepositions",
@@ -1407,6 +1450,37 @@ export const unit5: Unit = {
         { id: "listen-vsetko-najlepsie-lucia", type: "listen", sk: "Všetko najlepšie, Lucia!", en: "Happy birthday, Lucia!" },
         { id: "listen-kupim-cerstvu-sunku", type: "listen", sk: "Kúpim čerstvú šunku a syr.", en: "I'll buy fresh ham and cheese." },
         { id: "listen-dnes-mame-oslavu", type: "listen", sk: "Dnes máme oslavu!", en: "We're having a party today!" },
+      ],
+    },
+    {
+      id: "u5-citanie-oslava",
+      title: "Oslava",
+      titleEn: "The party",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-oslava",
+          type: "read",
+          title: "Oslava",
+          text: [
+            "Dnes má Lucia narodeniny.",
+            "Na oslavu pozýva kamarátov a kamarátky.",
+            "Emma kúpi tortu a sviečky.",
+            "Tomáš ide po víno a príde o hodinu.",
+            "Emma a Tomáš majú pre Luciu darček: žlté tričko.",
+            "„Ďakujem za darček!“ hovorí Lucia.",
+            "Marek hovorí: „Všetko najlepšie! Na zdravie!“",
+          ],
+          questions: [
+            { question: "Whose birthday is it today?", options: ["Lucia's", "Emma's", "Marek's"], answer: 0, sentence: 0 },
+            { question: "Does Lucia invite only her female friends?", answer: false, sentence: 1 },
+            { question: "What will Emma buy?", options: ["a cake and candles", "wine and juice", "a bouquet"], answer: 0, sentence: 2 },
+            { question: "When will Tomáš come?", options: ["in an hour", "tomorrow", "at ten"], answer: 0, sentence: 3 },
+            { question: "Is the present a yellow T-shirt?", answer: true, sentence: 4 },
+            { question: "Who says “Cheers!”?", options: ["Marek", "Tomáš", "Emma"], answer: 0, sentence: 6 },
+          ],
+        },
       ],
     },
     {

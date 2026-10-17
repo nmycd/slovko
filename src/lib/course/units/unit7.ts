@@ -503,6 +503,39 @@ export const unit7: Unit = {
       ],
     },
     {
+      id: "u7-citanie-oznam",
+      title: "Pre študentov",
+      titleEn: "For students",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-pre-studentov",
+          type: "read",
+          title: "Pre študentov",
+          text: [
+            "Pani Horváthová dnes doobeda nemôže prísť.",
+            "Dnes o desiatej nie je prednáška.",
+            "Seminár je o jednej, nie o deviatej.",
+            "Skúška je zajtra o pol deviatej.",
+            "Doobeda sa môžete učiť v knižnici.",
+          ],
+          questions: [
+            { question: "Can pani Horváthová come this morning?", answer: false, sentence: 0 },
+            { question: "Is there a lecture at ten today?", answer: false, sentence: 1 },
+            { question: "When is the seminar?", options: ["at one", "at nine", "at ten"], answer: 0, sentence: 2 },
+            {
+              question: "When is the exam?",
+              options: ["tomorrow at half past eight", "today at half past eight", "tomorrow at nine"],
+              answer: 0,
+              sentence: 3,
+            },
+            { question: "Can the students study in the library in the morning?", answer: true, sentence: 4 },
+          ],
+        },
+      ],
+    },
+    {
       id: "u7-l4",
       title: "Spím, stretnem, vidím",
       titleEn: "Sleep, meet, see",

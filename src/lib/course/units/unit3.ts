@@ -533,6 +533,41 @@ export const unit3: Unit = {
       ],
     },
     {
+      id: "u3-citanie-internat",
+      title: "Vitajte na internáte!",
+      titleEn: "Welcome to the dorm!",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-vitajte-na-internate",
+          type: "read",
+          title: "Vitajte na internáte!",
+          text: [
+            "Vrátnica je dole, vľavo.",
+            "Tam je pán Kováč.",
+            "Kuchyňa je tiež dole.",
+            "Izba a kúpeľňa sú hore.",
+            "Izba je malá, ale pekná.",
+            "Stôl je vľavo a posteľ je vpravo.",
+            "Skriňa je vzadu a lampa je vľavo.",
+            "Okno je veľké a balkón je nový.",
+          ],
+          questions: [
+            { question: "Is the front desk upstairs?", answer: false, sentence: 0 },
+            { question: "Who is at the front desk?", options: ["pán Kováč", "Marek", "Tomáš"], answer: 0, sentence: 1 },
+            { question: "Where is the kitchen?", options: ["downstairs", "upstairs", "on the balcony"], answer: 0, sentence: 2 },
+            { question: "What is the room like?", options: ["small but nice", "big and bright", "old and dark"], answer: 0, sentence: 4 },
+            { question: "Is the bed on the left?", answer: false, sentence: 5 },
+            { question: "Is the wardrobe at the back?", answer: true, sentence: 6 },
+          ],
+          glosses: [
+            { sk: "Tam", en: "there" },
+          ],
+        },
+      ],
+    },
+    {
       id: "u3-l4",
       title: "Čí je to?",
       titleEn: "Whose is it?",
@@ -1022,6 +1057,44 @@ export const unit3: Unit = {
         { id: "listen-vratnica-je-dole", type: "listen", sk: "Vrátnica je dole, vľavo.", en: "The front desk is downstairs, on the left." },
         { id: "listen-ich-byt-je", type: "listen", sk: "Ich byt je lacný.", en: "Their flat is cheap." },
         { id: "listen-jeho-postel-je-2", type: "listen", sk: "Jeho posteľ je stará.", en: "His bed is old." },
+      ],
+    },
+    {
+      id: "u3-citanie-marekov-byt",
+      title: "Marekov byt",
+      titleEn: "Marek's flat",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-marekov-byt",
+          type: "read",
+          title: "Marekov byt",
+          text: [
+            "Marek je Luciin brat a má nový byt.",
+            "„Ahojte, Emma a Lucia! Poďte ďalej!“ hovorí Marek.",
+            "V strede je chodba.",
+            "Obývačka je vľavo a spálňa je vpravo.",
+            "Obývačka je veľká a svetlá, ale spálňa je malá.",
+            "Lucia hovorí: „Tvoj byt je pekný!“",
+            "„Áno, ale je drahý,“ hovorí Marek.",
+          ],
+          questions: [
+            { question: "Is Marek's flat new?", answer: true, sentence: 0 },
+            {
+              question: "What is in the middle of the flat?",
+              options: ["the hallway", "the kitchen", "the bedroom"],
+              answer: 0,
+              sentence: 2,
+            },
+            { question: "Is the bedroom on the left?", answer: false, sentence: 3 },
+            { question: "Which room is small?", options: ["the bedroom", "the living room", "the hallway"], answer: 0, sentence: 4 },
+            { question: "Is the flat cheap?", answer: false, sentence: 6 },
+          ],
+          glosses: [
+            { sk: "brat", en: "brother" },
+          ],
+        },
       ],
     },
     {

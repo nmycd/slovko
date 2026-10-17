@@ -575,6 +575,62 @@
     "en": "I'm really looking forward to it!",
     "t": "Чекаю не дочекаюся!"
   },
+  "u9-citanie-pozvanka.titleEn": {
+    "en": "An invitation",
+    "t": "Запрошення"
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions": {
+    "en": [
+      "What is the conference about?",
+      "On which days is the conference?",
+      "Does it start in the afternoon?",
+      "When is the coffee break?",
+      "Do you have to fill in a registration form?"
+    ],
+    "t": [
+      "Про що конференція?",
+      "У які дні конференція?",
+      "Вона починається після обіду?",
+      "Коли перерва на каву?",
+      "Треба заповнити реєстраційну форму?"
+    ]
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions.0.options": {
+    "en": [
+      "computers",
+      "doctors",
+      "Slovakia"
+    ],
+    "t": [
+      "про комп'ютери",
+      "про лікарів",
+      "про Словаччину"
+    ]
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions.1.options": {
+    "en": [
+      "Friday and Saturday",
+      "Saturday and Sunday",
+      "Monday and Tuesday"
+    ],
+    "t": [
+      "у п'ятницю і суботу",
+      "у суботу і неділю",
+      "у понеділок і вівторок"
+    ]
+  },
+  "u9-citanie-pozvanka.read-pozvanka.questions.3.options": {
+    "en": [
+      "at ten",
+      "at nine",
+      "at one"
+    ],
+    "t": [
+      "о десятій",
+      "о дев'ятій",
+      "о першій"
+    ]
+  },
   "u9-lekar.titleEn": {
     "en": "At the doctor's",
     "t": "У лікаря"
@@ -1464,6 +1520,64 @@
   "u9-pisanie.listen-subor-som-poslal.en": {
     "en": "I sent the file by e-mail.",
     "t": "Я надіслав файл електронною поштою."
+  },
+  "u9-citanie-konferencia.titleEn": {
+    "en": "Emma at the conference",
+    "t": "Емма на конференції"
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions": {
+    "en": [
+      "When was Emma at the conference?",
+      "What was Tomáš's talk about?",
+      "Did Emma have a coffee in the break?",
+      "Did Emma feel well on Saturday?",
+      "What did the doctor give Emma?",
+      "Did Emma like the conference?"
+    ],
+    "t": [
+      "Коли Емма була на конференції?",
+      "Про що була доповідь Томаша?",
+      "Емма пила каву на перерві?",
+      "Емма почувалася добре в суботу?",
+      "Що лікарка дала Еммі?",
+      "Еммі сподобалася конференція?"
+    ]
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions.0.options": {
+    "en": [
+      "on Friday",
+      "on Monday",
+      "on Sunday"
+    ],
+    "t": [
+      "у п'ятницю",
+      "у понеділок",
+      "у неділю"
+    ]
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions.1.options": {
+    "en": [
+      "computers",
+      "Slovakia",
+      "doctors"
+    ],
+    "t": [
+      "про комп'ютери",
+      "про Словаччину",
+      "про лікарів"
+    ]
+  },
+  "u9-citanie-konferencia.read-emma-na-konferencii.questions.4.options": {
+    "en": [
+      "medicine and a prescription",
+      "a coffee",
+      "a registration form"
+    ],
+    "t": [
+      "ліки та рецепт",
+      "каву",
+      "реєстраційну форму"
+    ]
   },
   "u9-l6.titleEn": {
     "en": "Review",

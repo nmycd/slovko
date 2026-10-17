@@ -1825,6 +1825,74 @@
     "en": "Lucia is nineteen.",
     "t": "Луции девятнадцать лет."
   },
+  "u2-citanie-lucia.titleEn": {
+    "en": "I'm Lucia",
+    "t": "Я Луция"
+  },
+  "u2-citanie-lucia.read-ja-som-lucia.questions": {
+    "en": [
+      "Is Lucia from Slovakia?",
+      "How old is Lucia?",
+      "Does Lucia work?",
+      "Does Lucia speak English?",
+      "How much Slovak does Emma speak?",
+      "What does Tomáš do?"
+    ],
+    "t": [
+      "Луция из Словакии?",
+      "Сколько Луции лет?",
+      "Луция работает?",
+      "Луция говорит по-английски?",
+      "Насколько хорошо Эмма говорит по-словацки?",
+      "Чем занимается Томаш?"
+    ]
+  },
+  "u2-citanie-lucia.read-ja-som-lucia.questions.1.options": {
+    "en": [
+      "nineteen",
+      "twenty",
+      "thirty"
+    ],
+    "t": [
+      "девятнадцать",
+      "двадцать",
+      "тридцать"
+    ]
+  },
+  "u2-citanie-lucia.read-ja-som-lucia.questions.4.options": {
+    "en": [
+      "a little",
+      "very well",
+      "none"
+    ],
+    "t": [
+      "немного",
+      "очень хорошо",
+      "совсем не говорит"
+    ]
+  },
+  "u2-citanie-lucia.read-ja-som-lucia.questions.5.options": {
+    "en": [
+      "He's a programmer.",
+      "He's a cook.",
+      "He's a student."
+    ],
+    "t": [
+      "Он программист.",
+      "Он повар.",
+      "Он студент."
+    ]
+  },
+  "u2-citanie-lucia.read-ja-som-lucia.glosses": {
+    "en": [
+      "my (with a feminine word: moja kamarátka)",
+      "my (with a masculine word: môj kamarát)"
+    ],
+    "t": [
+      "моя (со словом женского рода: moja kamarátka)",
+      "мой (со словом мужского рода: môj kamarát)"
+    ]
+  },
   "u2-l7.titleEn": {
     "en": "Review",
     "t": "Повторение"
