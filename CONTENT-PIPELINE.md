@@ -203,6 +203,12 @@ their meaning.
   them: yes or no (`answer: true` or `false`), or with 2–4 `options` (`answer`, the
   right one's index). Each names the `sentence` that answers it (its index in
   `text`, from 0). Mix the two kinds, and both yes and no.
+- **A dialogue** names who says each sentence in `speakers`, in step with `text`
+  ("Lucia", or null for the narrator's line). Each change of speaker starts a new
+  paragraph with the name before it, like a play, and the sentences go without
+  quotes or "hovorí": „Kto je to?“ hovorí Lucia becomes *Lucia:* Kto je to? Use it
+  for a conversation (Emma's family photos, Marek showing his flat), not for one
+  quoted line in a story. Names aren't voiced.
 - **New words**: every word the course hasn't taught by then is listed in
   `glosses`, as the text has it ("nezvonil"), with its meaning in our own words.
 - **On screen** (`ReadView` in [exercises.tsx](src/components/lesson/exercises.tsx)):

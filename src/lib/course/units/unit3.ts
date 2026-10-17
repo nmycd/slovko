@@ -1072,13 +1072,14 @@ export const unit3: Unit = {
           title: "Marekov byt",
           text: [
             "Marek je Luciin brat a má nový byt.",
-            "„Ahojte, Emma a Lucia! Poďte ďalej!“ hovorí Marek.",
+            "Ahojte, Emma a Lucia! Poďte ďalej!",
             "V strede je chodba.",
             "Obývačka je vľavo a spálňa je vpravo.",
             "Obývačka je veľká a svetlá, ale spálňa je malá.",
-            "Lucia hovorí: „Tvoj byt je pekný!“",
-            "„Áno, ale je drahý,“ hovorí Marek.",
+            "Tvoj byt je pekný!",
+            "Áno, ale je drahý.",
           ],
+          speakers: [null, "Marek", "Marek", "Marek", "Marek", "Lucia", "Marek"],
           questions: [
             { question: "Is Marek's flat new?", answer: true, sentence: 0 },
             {

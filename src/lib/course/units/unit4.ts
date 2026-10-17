@@ -1197,12 +1197,13 @@ export const unit4: Unit = {
           title: "Emmina rodina",
           text: [
             "Emma má fotky z Írska.",
-            "„Kto je to?“ hovorí Lucia.",
-            "„To sú moji rodičia,“ hovorí Emma.",
-            "„A toto je môj brat, je vysoký a silný.“",
-            "„Moja sestra je malá, ale múdra.“",
-            "„Tvoja rodina je milá!“ hovorí Lucia.",
+            "Kto je to?",
+            "To sú moji rodičia.",
+            "A toto je môj brat, je vysoký a silný.",
+            "Moja sestra je malá, ale múdra.",
+            "Tvoja rodina je milá!",
           ],
+          speakers: [null, "Lucia", "Emma", "Emma", "Emma", "Lucia"],
           questions: [
             { question: "Where are Emma's photos from?", options: ["Ireland", "Slovakia", "Germany"], answer: 0, sentence: 0 },
             { question: "Does Emma show Lucia her parents?", answer: true, sentence: 2 },

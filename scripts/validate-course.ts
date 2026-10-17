@@ -278,6 +278,11 @@ function checkExercise(where: string, ex: Exercise) {
         check(where, new RegExp(`(?<!\\p{L})${word}(?!\\p{L})`, "iu").test(whole), `gloss "${g.sk}" isn't a word of the text`);
       }
       check(where, unique((ex.glosses ?? []).map((g) => g.sk)), "a word is glossed twice");
+      if (ex.speakers) {
+        check(where, ex.speakers.length === ex.text.length, `${ex.speakers.length} speakers for ${ex.text.length} sentences`);
+        for (const s of ex.speakers) if (s !== null) slovak(where, s);
+        hint(where, new Set(ex.speakers.filter((s) => s !== null)).size >= 2, "a dialogue with fewer than two speakers");
+      }
       break;
     }
   }

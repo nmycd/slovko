@@ -375,11 +375,20 @@ function GlossWord({ text, meaning }: { text: string; meaning: string }) {
  * sentence in turn, marking the one being read. `answer` holds each question's chosen
  * option (yes 0, no 1; -1 while unanswered). Once checked, the sentence that answers a
  * missed question is marked with the question's number. Words not taught yet are
- * highlighted, with their meaning on hover or tap (`GlossWord`).
+ * highlighted, with their meaning on hover or tap (`GlossWord`). A dialogue (`speakers`)
+ * starts a paragraph at each change of speaker, with the speaker's name before it.
  */
 export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<ReadExercise> & Shuffled) {
   const { t } = useApp();
-  const { title, text, questions, glosses = [] } = exercise;
+  const { title, text, questions, glosses = [], speakers } = exercise;
+  // Runs of sentences by one speaker (null: the narrator), each a paragraph.
+  const turns: { speaker: string | null; sentences: number[] }[] = [];
+  text.forEach((_, i) => {
+    const speaker = speakers?.[i] ?? null;
+    const last = turns.at(-1);
+    if (last && last.speaker === speaker) last.sentences.push(i);
+    else turns.push({ speaker, sentences: [i] });
+  });
   const glossed = (text: string) =>
     glossRuns(text, glosses).map((run, i) =>
       run.meaning ? <GlossWord key={i} text={run.text} meaning={run.meaning} /> : <Fragment key={i}>{run.text}</Fragment>,
@@ -470,34 +479,42 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
             </h2>
           )}
         </div>
-        <p lang="sk" className="font-serif text-xl leading-relaxed sm:text-2xl sm:leading-relaxed">
-          {text.map((sentence, i) => {
-            const numbers = missed.get(i);
-            return (
-              <Fragment key={i}>
-                {i > 0 && " "}
-                {line(
-                  i + first,
-                  [sentence, ...(numbers ?? []).map((n) => t("ex.read.answerHere", { n }))].join(" "),
-                  <>
-                    {glossed(sentence)}
-                    {numbers?.map((n) => (
-                      <sup
-                        key={n}
-                        title={t("ex.read.answerHere", { n })}
-                        aria-label={t("ex.read.answerHere", { n })}
-                        className="ml-0.5 font-sans text-sm font-bold text-bad"
-                      >
-                        {n}
-                      </sup>
-                    ))}
-                  </>,
-                  numbers ? "bg-bad/15 underline decoration-bad decoration-2 underline-offset-4" : "",
-                )}
-              </Fragment>
-            );
-          })}
-        </p>
+        <div lang="sk" className="space-y-2 font-serif text-xl leading-relaxed sm:text-2xl sm:leading-relaxed">
+          {turns.map((turn) => (
+            <p key={turn.sentences[0]}>
+              {turn.speaker && (
+                <span className="mr-2 font-sans text-base font-semibold text-muted sm:text-lg">{turn.speaker}:</span>
+              )}
+              {turn.sentences.map((i, j) => {
+                const sentence = text[i];
+                const numbers = missed.get(i);
+                return (
+                  <Fragment key={i}>
+                    {j > 0 && " "}
+                    {line(
+                      i + first,
+                      [sentence, ...(numbers ?? []).map((n) => t("ex.read.answerHere", { n }))].join(" "),
+                      <>
+                        {glossed(sentence)}
+                        {numbers?.map((n) => (
+                          <sup
+                            key={n}
+                            title={t("ex.read.answerHere", { n })}
+                            aria-label={t("ex.read.answerHere", { n })}
+                            className="ml-0.5 font-sans text-sm font-bold text-bad"
+                          >
+                            {n}
+                          </sup>
+                        ))}
+                      </>,
+                      numbers ? "bg-bad/15 underline decoration-bad decoration-2 underline-offset-4" : "",
+                    )}
+                  </Fragment>
+                );
+              })}
+            </p>
+          ))}
+        </div>
         <p className="font-sans text-sm text-muted">
           {t("ex.read.tap")}
           {glosses.length > 0 && ` ${t("ex.read.newWords")}`}
