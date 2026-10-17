@@ -242,7 +242,7 @@ function checkExercise(where: string, ex: Exercise) {
     }
     case "read": {
       if (ex.title) slovak(where, ex.title);
-      check(where, ex.text.length >= 3 && ex.text.length <= 8, `the text has ${ex.text.length} sentences (3–8)`);
+      check(where, ex.text.length >= 3, `the text has ${ex.text.length} sentences (at least 3)`);
       for (const sentence of ex.text) {
         slovak(where, sentence);
         hint(where, sentence.length <= 100, `sentence over 100 characters: "${sentence.slice(0, 40)}…"`);

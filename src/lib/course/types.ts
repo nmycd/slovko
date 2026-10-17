@@ -209,7 +209,7 @@ export type ReadExercise = {
   type: "read";
   /** A heading in Slovak. */
   title?: string;
-  /** The text, a sentence per item (3–8). Each is voiced on its own; "Listen" plays them in turn. */
+  /** The text, a sentence per item. Each is voiced on its own; "Listen" plays them in turn. */
   text: string[];
   /**
    * A dialogue: who says each sentence of `text` ("Lucia"), or null for the narrator's.

@@ -195,7 +195,7 @@ their meaning.
 
 **The exercise**, `read` ([types.ts](src/lib/course/types.ts)):
 
-- **A text** of 3–8 short Slovak sentences, one per item of `text`, with an
+- **A short text** in Slovak, a sentence per item of `text`, with an
   optional Slovak `title`. Slovko's own cast (A2: its storyline,
   `research/a2-plan/story.md`). The book's reading task tells you what *kind* of
   text fits (a day told in the first person, a note, an ad), never its content.
@@ -223,7 +223,7 @@ their meaning.
   explanation that needs no translating. A miss comes back at the end of the
   lesson, like any mistake.
 - **Audio**: one phrase clip per sentence, voiced in stage 9 like any other
-  sentence (about 300 characters a text). "Listen" plays the clips in turn rather
+  sentence. "Listen" plays the clips in turn rather
   than one clip of the whole text, so a single sentence can be heard again.
 
 **Each text is a lesson of its own** (the owner's call): `kind: "reading"`, one
@@ -308,7 +308,7 @@ waits until every text is written, then one stage 9 run makes all their clips.
 
 **Checks** (`validate:course`): a reading lesson holds one `read` exercise and
 nothing else, and texts are in no other lesson (a reading lesson is exempt from
-the length and mix rules); 3–8 sentences, 3–6 questions, each pointing at a
+the length and mix rules); at least three sentences, 3–6 questions, each pointing at a
 sentence of the text, 2–4 unique options with the answer among them or a true or
 false answer; each glossed word a word of the text, once, with a meaning. Hints
 when a sentence passes 100 characters, the questions go back in the text, or every
@@ -345,14 +345,14 @@ and a second reader:
 | 9 | Pozvánka: a conference invitation (after u9-l2) | Emma na konferencii: the conference, ill on day two |
 | 10 | Inzeráty: small ads (after u10-l2) | Cez víkend: Lucia in the paper, weekend plans |
 
-**Writing the rest** (for the owner's go-ahead): one writer per unit, briefed
-with the unit's lessons, the kind of text its book lesson reads and the glossary
-words it may use; they run part 5 of the gate until it's clean. A second reader
+**Writing A2's** the same way: a writer briefed with each unit's lessons, its
+story events (`story.md`), the kind of text its book lesson reads and the glossary
+words it may use, who runs part 5 of the gate until it's clean. A second reader
 checks the Slovak, that each question has exactly one answer in the text, that
 the text tells nothing the course hasn't shown yet, and that no meaning echoes the
 book's gloss. Then translation (stage 5), all as
 drafts; the owner reads them in dev mode; approved texts lose `draft`. Their audio
-comes last, in one run for all of them (about 300 characters a text).
+comes last, in one run for all of them.
 
 Open:
 - "Listen" on phones: a browser may refuse a clip started after the one before
