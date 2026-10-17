@@ -1857,6 +1857,76 @@
     "en": "I wasn't at the seminar yesterday.",
     "t": "Kecha seminarda boʻlmadim."
   },
+  "u7-citanie-budik.titleEn": {
+    "en": "Lucia and the alarm clock",
+    "t": "Lusiya va budilnik"
+  },
+  "u7-citanie-budik.read-lucia-a-budik.questions": {
+    "en": [
+      "Does Lucia live in a dormitory?",
+      "When does Lucia usually get up?",
+      "Does Lucia have breakfast before her shower?",
+      "Where does Lucia study in the afternoon?",
+      "Does Lucia go to bed at ten?",
+      "Why wasn't Lucia at the lecture yesterday?"
+    ],
+    "t": [
+      "Lusiya yotoqxonada yashaydimi?",
+      "Lusiya odatda soat nechada turadi?",
+      "Lusiya dush qabul qilishdan oldin nonushta qiladimi?",
+      "Lusiya tushdan keyin qayerda dars qiladi?",
+      "Lusiya soat oʻnda uxlagani yotadimi?",
+      "Nega Lusiya kecha maʼruzada boʻlmadi?"
+    ]
+  },
+  "u7-citanie-budik.read-lucia-a-budik.questions.1.options": {
+    "en": [
+      "at seven",
+      "at eight",
+      "at ten"
+    ],
+    "t": [
+      "soat yettida",
+      "soat sakkizda",
+      "soat oʻnda"
+    ]
+  },
+  "u7-citanie-budik.read-lucia-a-budik.questions.3.options": {
+    "en": [
+      "in the library",
+      "in the dormitory",
+      "in a café"
+    ],
+    "t": [
+      "kutubxonada",
+      "yotoqxonada",
+      "kafeda"
+    ]
+  },
+  "u7-citanie-budik.read-lucia-a-budik.questions.5.options": {
+    "en": [
+      "Her alarm clock didn't ring.",
+      "She was ill.",
+      "She was in the library."
+    ],
+    "t": [
+      "Budilnik jiringlamadi.",
+      "U kasal edi.",
+      "U kutubxonada edi."
+    ]
+  },
+  "u7-citanie-budik.read-lucia-a-budik.glosses": {
+    "en": [
+      "usually, most days",
+      "didn't ring (zvoniť = to ring)",
+      "alarm clock"
+    ],
+    "t": [
+      "odatda, koʻpincha",
+      "jiringlamadi (zvoniť = jiringlamoq)",
+      "budilnik"
+    ]
+  },
   "u7-l7.titleEn": {
     "en": "Review",
     "t": "Takrorlash"
@@ -2015,72 +2085,6 @@
       "U kitobini unutib qoʻydi.",
       "U kitobini oʻqiyapti.",
       "U kitob yozdi."
-    ]
-  },
-  "u7-l7.read-moj-den.questions": {
-    "en": [
-      "Does Lucia live in a dormitory?",
-      "When does Lucia usually get up?",
-      "Does Lucia have breakfast before her shower?",
-      "Where does Lucia study in the afternoon?",
-      "Does Lucia go to bed at ten?",
-      "Why wasn't Lucia at the lecture yesterday?"
-    ],
-    "t": [
-      "Lusiya yotoqxonada yashaydimi?",
-      "Lusiya odatda soat nechada turadi?",
-      "Lusiya dush qabul qilishdan oldin nonushta qiladimi?",
-      "Lusiya tushdan keyin qayerda dars qiladi?",
-      "Lusiya soat oʻnda uxlagani yotadimi?",
-      "Nega Lusiya kecha maʼruzada boʻlmadi?"
-    ]
-  },
-  "u7-l7.read-moj-den.questions.1.options": {
-    "en": [
-      "at seven",
-      "at eight",
-      "at ten"
-    ],
-    "t": [
-      "soat yettida",
-      "soat sakkizda",
-      "soat oʻnda"
-    ]
-  },
-  "u7-l7.read-moj-den.questions.3.options": {
-    "en": [
-      "in the library",
-      "in the dormitory",
-      "in a café"
-    ],
-    "t": [
-      "kutubxonada",
-      "yotoqxonada",
-      "kafeda"
-    ]
-  },
-  "u7-l7.read-moj-den.questions.5.options": {
-    "en": [
-      "Her alarm clock didn't ring.",
-      "She was ill.",
-      "She was in the library."
-    ],
-    "t": [
-      "Budilnik jiringlamadi.",
-      "U kasal edi.",
-      "U kutubxonada edi."
-    ]
-  },
-  "u7-l7.read-moj-den.glosses": {
-    "en": [
-      "usually, most days",
-      "didn't ring (zvoniť = to ring)",
-      "alarm clock"
-    ],
-    "t": [
-      "odatda, koʻpincha",
-      "jiringlamadi (zvoniť = jiringlamoq)",
-      "budilnik"
     ]
   },
   "u7-l7.speak-vcera-sme-boli.en": {

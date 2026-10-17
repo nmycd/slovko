@@ -6,6 +6,7 @@ import {
   allLessons,
   courseLessons,
   findLesson,
+  isRequiredLesson,
   lessonVariants,
   nextLessonId,
 } from "@/lib/course";
@@ -54,8 +55,8 @@ async function Lesson({ params }: { params: Promise<{ lessonId: string }> }) {
         unit: found.unit.number,
         lesson: found.unit.lessons.findIndex((l) => l.id === lessonId) + 1,
       }}
-      // The course's progress leaves out the optional writing lessons.
-      courseLessonIds={courseLessons(found.course.id).filter((l) => l.kind !== "writing").map((l) => l.id)}
+      // The course's progress leaves out the optional writing lessons (and drafts).
+      courseLessonIds={courseLessons(found.course.id).filter(isRequiredLesson).map((l) => l.id)}
     />
   );
 }

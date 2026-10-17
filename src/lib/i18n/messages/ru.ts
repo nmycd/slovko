@@ -65,6 +65,7 @@ export const ru: Messages = {
   "path.kind.grammar": "Грамматика",
   "path.kind.review": "Повторение",
   "path.kind.writing": "Письмо",
+  "path.kind.reading": "Чтение",
   "path.start": "Начать",
   "path.locked": "{title} (закрыто)",
   "path.ahead.title": "Урок вперёд?",

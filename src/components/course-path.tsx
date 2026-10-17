@@ -14,8 +14,10 @@ import {
   RepeatIcon,
   RewindIcon,
   StarIcon,
+  TextIcon,
 } from "@/components/icons";
 import { courseById, type Course, type CourseId } from "@/lib/course/courses";
+import { isRequiredLesson } from "@/lib/course/helpers";
 import type { LessonKind, UnitOutline } from "@/lib/course/types";
 import { unlockAllLessons } from "@/lib/env";
 import { clockStore } from "@/lib/progress-store";
@@ -95,7 +97,7 @@ function glideTo(top: number) {
 
 /** A course's path. `outlines` holds it in each native language (titleEn = the translated title). */
 export function CoursePath({ course: courseId, outlines }: { course: CourseId; outlines: Record<Locale, UnitOutline[]> }) {
-  const { ready, progress, isPremium, premiumKnown, authEnabled, authKnown, user, locale, t } = useApp();
+  const { ready, progress, isPremium, premiumKnown, authEnabled, authKnown, user, locale, dev, t } = useApp();
   const course = courseById(courseId);
   // Which units are open depends on Premium: show the path once that's settled, not a
   // free version first.
@@ -103,7 +105,10 @@ export function CoursePath({ course: courseId, outlines }: { course: CourseId; o
   useKeptScroll(shown, course);
   // A lesson further on, picked by a Premium learner: the notice about order asks first.
   const [ahead, setAhead] = useState<string | null>(null);
-  const outline = outlines[locale];
+  // Draft lessons (a reading text not approved yet) are on dev mode's path only.
+  const outline = dev
+    ? outlines[locale]
+    : outlines[locale].map((u) => ({ ...u, lessons: u.lessons.filter((l) => !l.draft) }));
   const signedOut = authEnabled && authKnown && !user;
   // Lessons need an account; signed-out visitors go through sign-in and come back.
   const hrefFor = (lessonId: string) =>
@@ -125,21 +130,21 @@ export function CoursePath({ course: courseId, outlines }: { course: CourseId; o
 
   // The first lesson not yet completed is "current"; everything after it is locked, or for
   // Premium learners greyed but open. Writing lessons are optional, like review stops:
-  // never current, they open once reached and hold up nothing after them.
+  // never current, they open once reached and hold up nothing after them. So are drafts.
   const allLessons = outline.flatMap((u) => u.lessons);
-  const firstOpen = allLessons.findIndex((l) => l.kind !== "writing" && !progress.completed[l.id]);
+  const firstOpen = allLessons.findIndex((l) => isRequiredLesson(l) && !progress.completed[l.id]);
   const later: NodeState = unlockAllLessons ? "open" : isPremium ? "ahead" : "locked";
   const stateOf = (lessonId: string): NodeState => {
     const i = allLessons.findIndex((l) => l.id === lessonId);
     if (progress.completed[lessonId]) return "done";
-    if (allLessons[i]?.kind === "writing") return firstOpen < 0 || i < firstOpen || unlockAllLessons ? "open" : later;
+    if (allLessons[i] && !isRequiredLesson(allLessons[i])) return firstOpen < 0 || i < firstOpen || unlockAllLessons ? "open" : later;
     if (i === firstOpen) return "current";
     return later;
   };
 
   // Each unit's share of lessons done (the optional writing lessons left out).
   const units = outline.map((unit) => {
-    const required = unit.lessons.filter((l) => l.kind !== "writing");
+    const required = unit.lessons.filter(isRequiredLesson);
     const done = required.filter((l) => progress.completed[l.id]).length;
     return {
       unit,
@@ -438,12 +443,13 @@ function UnitSection({
   );
 }
 
-const kindIcon = { vocab: StarIcon, grammar: BookIcon, review: RepeatIcon, writing: PencilIcon };
+const kindIcon = { vocab: StarIcon, grammar: BookIcon, review: RepeatIcon, writing: PencilIcon, reading: TextIcon };
 const kindLabel: Record<LessonKind, MessageKey | null> = {
   vocab: null,
   grammar: "path.kind.grammar",
   review: "path.kind.review",
   writing: "path.kind.writing",
+  reading: "path.kind.reading",
 };
 
 /**

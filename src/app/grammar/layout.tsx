@@ -1,5 +1,5 @@
 import { GrammarFrame, type GrammarCourse } from "@/components/grammar/grammar-review";
-import { courseOutlines, courses, courseUnits, type CourseId } from "@/lib/course";
+import { courseOutlines, courses, courseUnits, isRequiredLesson, type CourseId } from "@/lib/course";
 import { locales, type Locale } from "@/lib/i18n/locales";
 
 // Every course's grammar lessons in order, course by course and unit by unit, in each
@@ -25,9 +25,9 @@ const grammarCourses = Object.fromEntries(
   ]),
 ) as Record<Locale, GrammarCourse[]>;
 
-// Each course's lessons that count towards finishing it (not the optional writing ones).
+// Each course's lessons that count towards finishing it (not the optional writing ones, nor drafts).
 const required = Object.fromEntries(
-  courses.map((c) => [c.id, courseUnits[c.id].flatMap((u) => u.lessons.filter((l) => l.kind !== "writing").map((l) => l.id))]),
+  courses.map((c) => [c.id, courseUnits[c.id].flatMap((u) => u.lessons.filter(isRequiredLesson).map((l) => l.id))]),
 ) as Record<CourseId, string[]>;
 
 // One frame for every grammar lesson, so the list keeps its folds and scroll from lesson to lesson.

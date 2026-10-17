@@ -215,8 +215,6 @@ export type ReadExercise = {
   questions: ReadQuestion[];
   /** Every word of the text not taught before it (`npm run course:coverage` checks). */
   glosses?: ReadGloss[];
-  /** Not approved yet: played in dev mode only, and not voiced (the browser's voice reads it). */
-  draft?: boolean;
 };
 
 export type Exercise =
@@ -232,8 +230,11 @@ export type Exercise =
   | MemorizeExercise
   | ReadExercise;
 
-/** "grammar" lessons open with grammar cards; "review" lessons mix earlier material. */
-export type LessonKind = "vocab" | "grammar" | "review" | "writing";
+/**
+ * "grammar" lessons open with grammar cards; "review" lessons mix earlier material;
+ * "writing" lessons (optional) practise spelling; a "reading" lesson is one reading text.
+ */
+export type LessonKind = "vocab" | "grammar" | "review" | "writing" | "reading";
 
 export type Lesson = {
   id: string;
@@ -248,6 +249,12 @@ export type Lesson = {
    * memorize rounds are dealt from.
    */
   wordPool?: MemoWord[];
+  /**
+   * Not approved yet (a reading text the owner hasn't read): only dev-mode accounts see it
+   * on the path and play it, it counts towards no one's progress, and it isn't voiced (the
+   * browser's voice reads it).
+   */
+  draft?: boolean;
 };
 
 export type Unit = {
@@ -262,5 +269,5 @@ export type Unit = {
 };
 
 /** What the learning path needs: units and lesson titles, without exercises. */
-export type LessonOutline = Pick<Lesson, "id" | "title" | "titleEn" | "kind">;
+export type LessonOutline = Pick<Lesson, "id" | "title" | "titleEn" | "kind" | "draft">;
 export type UnitOutline = Omit<Unit, "lessons"> & { lessons: LessonOutline[] };

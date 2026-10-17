@@ -94,11 +94,15 @@ nickname, but not the book's Zuzana Šoltýsová).
   `memorize` rounds, then the unit's dictations (`listen`), one of them early. The
   standard lessons keep very few dictations (two in unit 1, one in every later
   unit), so learners see from the start that the course asks them to write.
+- `kind: "reading"` (tentative): one reading text (`read`) and nothing else, id
+  `uN-citanie-` and a name (`u7-citanie-budik`), title the text's title. Two a unit
+  (A1 from unit 3), each after the lesson whose situation it reads, never after the
+  review lesson. See CONTENT-PIPELINE.md, "Graded reading".
 - Every unit whose book lesson has grammar gets at least 2 grammar lessons.
 
 ## Lesson rules
 
-- 10–18 exercises. Teaching cards (intro + grammar) at most ~40%.
+- 10–18 exercises (a reading lesson: its one text). Teaching cards (intro + grammar) at most ~40%.
 - Introduce before you test: every Slovak word a learner must produce or
   recognise was taught in this lesson or earlier in the course (for A2, A1
   counts as earlier). Distractors may use known words.
@@ -127,7 +131,7 @@ nickname, but not the book's Zuzana Šoltýsová).
 | `memorize` | Spelling (writing lessons only) | A bare stub, `{ id: "memorize-1", type: "memorize" }`. When the lesson starts it's dealt words from the intro cards since the previous writing lesson (those word review takes: up to three words), about 36 letters a round: 2–5 words, more short ones or fewer long ones. The learner studies them, then types each from its meaning once the rows have blurred and cleared with the meanings in a new order. Only letter-perfect words count, accents included; the score is the share of words right. Rounds the words can't fill are left out. |
 | `speak` | Pronunciation | ≤6 words, a common phrase. |
 | `match` | Vocabulary sets | 4–5 pairs; both sides unique. |
-| `read` | Reading (tentative; the unit's review lesson) | A Slovak `text` of 3–8 short sentences (one per item), optional Slovak `title`, every word taught before it, or a word of the book's glossary (this unit's book lesson or earlier) listed in `glosses` with a meaning in your own words, never the book's (`course:coverage`, part 5). 3–6 English `questions` in the text's order: yes or no (`answer: true`/`false`) or with 2–4 `options` (`answer`: index); each names the `sentence` that answers it (index from 0). `draft: true` until the owner approves it. See CONTENT-PIPELINE.md, "Graded reading". |
+| `read` | Reading (tentative; alone in a reading lesson) | A Slovak `text` of 3–8 short sentences (one per item), optional Slovak `title`, every word taught before it, or a word of the book's glossary (this unit's book lesson or earlier) listed in `glosses` with a meaning in your own words, never the book's (`course:coverage`, part 5). 3–6 English `questions` in the text's order: yes or no (`answer: true`/`false`) or with 2–4 `options` (`answer`: index); each names the `sentence` that answers it (index from 0). `draft: true` on its lesson until the owner approves it. See CONTENT-PIPELINE.md, "Graded reading". |
 
 ## Exercise ids
 

@@ -557,7 +557,7 @@ heading("5. Reading texts: each word taught before the text, or from the book's 
           for (const p of problems) flags.push(`reading ${where}: ${p}`);
           if (shown(u.number)) {
             console.log(
-              `${problems.length ? "!" : " "} ${where}${e.draft ? " (draft)" : ""}: ${e.text.length} sentences, ` +
+              `${problems.length ? "!" : " "} ${where}${l.draft ? " (draft)" : ""}: ${e.text.length} sentences, ` +
                 `${e.questions.length} questions, ${words.length} words, ${words.length - shownGlossed.length - problems.length} taught before it` +
                 (shownGlossed.length ? `, glossed: ${shownGlossed.join(", ")}` : ""),
             );

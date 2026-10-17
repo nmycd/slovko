@@ -220,16 +220,23 @@ their meaning.
   sentence (about 300 characters a text). "Listen" plays the clips in turn rather
   than one clip of the whole text, so a single sentence can be heard again.
 
-**Where it goes: the unit's review lesson**, late in it, one text per unit. A
-book lesson with two reading tasks may get a second text where the unit's words
-allow it; there's no number to aim for. The choices weighed:
+**Each text is a lesson of its own** (the owner's call): `kind: "reading"`, one
+`read` exercise and nothing else. Its id is the unit and `citanie-` with a name
+(`u7-citanie-budik`), its `title` the text's Slovak title, its `titleEn` that in
+English. On the path it shows a page icon and "Reading". It isn't optional, unlike
+the writing lesson: it counts towards the unit and the course like any lesson, so
+every learner reads (A1's can-do list asks for it).
 
-| Place | Against | For |
-| --- | --- | --- |
-| A standard lesson, mid-unit | The unit's later words and grammar aren't taught yet, so the text is thin | Closer to where the book puts it |
-| The writing lesson | Optional, and about typing: learners who skip it never read a connected text, which A1's can-do list asks for | Already optional practice |
-| Extra practice, "Reading" | Optional too, and out of sight | No lesson changes |
-| **The review lesson** | Makes the lesson a few minutes longer | Every word of the unit is taught by then, and every learner reads |
+**How many, and where.** Two texts a unit: in A1 from unit 3, in A2 in every unit.
+A1's units 1 and 2 get one each only if their words carry a text. A2's storyline
+(`research/a2-plan/story.md`) has at least two events a unit to tell (the cake
+thief and the skating in u2, Marek's fall and Emma's cold in u5…). A1 has no
+storyline, only its cast's scattered facts, so an A1 unit gets one story (Lucia's
+birthday party, Emma's interview) and one everyday text of the kind A1 reads: a
+menu, a notice, a shop ad, a timetable, a short CV, a postcard. A reading lesson
+goes after the lesson whose situation it reads, once its words are taught (the menu
+after the restaurant lesson); the unit's story text usually just before the review
+lesson. Never after the review lesson, which stays last.
 
 Extra practice can later offer the same texts again to reread, with nothing new
 to write.
@@ -264,34 +271,37 @@ options, counting from 0), and so do the new words' meanings
 (`…glosses`); `npm run i18n:sync` adds them for uk, ru, uz and ka. A translated
 question mustn't quote the text's Slovak.
 
-**Drafts.** A new text is written with `draft: true` until the owner approves it.
-Dev-mode accounts play it; everyone else's lesson leaves it out. It isn't voiced:
-`generate:audio` skips it and the TTS route refuses it, so the browser's voice
-reads it and nothing is paid for. Approving a text: remove `draft`, then run
-stage 9.
+**Drafts.** A new reading lesson is written with `draft: true` (on the lesson)
+until the owner approves it. Only dev-mode accounts see it on the path and play it
+(it's optional for them, like a writing lesson); for everyone else it isn't there,
+its URL leads back to the path, and it counts towards no one's progress. It isn't
+voiced: `generate:audio` skips it and the TTS route refuses it, so the browser's
+voice reads it and nothing is paid for. Approving a text: remove `draft`. Audio
+waits until every text is written, then one stage 9 run makes all their clips.
 
-**Checks** (`validate:course`): 3–8 sentences, 3–6 questions, each pointing at a
+**Checks** (`validate:course`): a reading lesson holds one `read` exercise and
+nothing else, and texts are in no other lesson (a reading lesson is exempt from
+the length and mix rules); 3–8 sentences, 3–6 questions, each pointing at a
 sentence of the text, 2–4 unique options with the answer among them or a true or
 false answer; each glossed word a word of the text, once, with a meaning. Hints
-when a sentence passes 100 characters, the questions go back in the text, every
-yes/no answer is the same, or the text isn't in a review lesson.
+when a sentence passes 100 characters, the questions go back in the text, or every
+yes/no answer is the same.
 
-**The prototype**: `u7-l7#read-moj-den`, "Môj deň", Lucia's day (8 sentences,
-6 questions, 33 words: 30 taught by unit 7, and väčšinou, budík and nezvonil from
-the book's lesson 7 glossary, glossed), with its questions and meanings in all
-five languages. Open to every learner since 17 October 2026 (the owner's call),
-before stage 9: its sentences play in the browser's voice until their clips are
-made (about 300 characters), except those the course already voices elsewhere.
-Straight to it, with dev mode or the unlock-all switch:
-`/lesson/u7-l7?step=read-moj-den`.
+**The prototype**: the lesson `u7-citanie-budik`, "Lucia a budík", Lucia's day
+(8 sentences, 6 questions, 31 words: 28 taught by unit 7, and väčšinou, budík and
+nezvonil from the book's lesson 7 glossary, glossed), with its questions and
+meanings in all five languages, between the writing lesson and the review. Open to
+every learner since 17 October 2026 (the owner's call), before stage 9: its
+sentences play in the browser's voice until their clips are made, except those the
+course already voices elsewhere. Unit 7's second text is still to write.
 
 **Writing the rest** (for the owner's go-ahead): one writer per unit, briefed
 with the unit's lessons, the kind of text its book lesson reads and the glossary
 words it may use; they run part 5 of the gate until it's clean. A second reader
 checks the Slovak, that each question has exactly one answer in the text, and
 that no meaning echoes the book's gloss. Then translation (stage 5), all as
-drafts; the owner reads them in dev mode; approved texts lose `draft` and get
-their audio (about 3,000 characters for A1's ten).
+drafts; the owner reads them in dev mode; approved texts lose `draft`. Their audio
+comes last, in one run for all of them (about 300 characters a text).
 
 Open:
 - "Listen" on phones: a browser may refuse a clip started after the one before

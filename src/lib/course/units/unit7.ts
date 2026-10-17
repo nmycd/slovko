@@ -1084,6 +1084,49 @@ export const unit7: Unit = {
         { id: "listen-vcera-som-nebola", type: "listen", sk: "Včera som nebola na seminári.", en: "I wasn't at the seminar yesterday." },
       ],
     },
+    // Graded reading (tentative): one text, its own lesson. CONTENT-PIPELINE.md, "Graded reading".
+    {
+      id: "u7-citanie-budik",
+      title: "Lucia a budík",
+      titleEn: "Lucia and the alarm clock",
+      kind: "reading",
+      exercises: [
+        {
+          id: "read-lucia-a-budik",
+          type: "read",
+          title: "Lucia a budík",
+          text: [
+            "Volám sa Lucia a bývam na internáte s Emmou.",
+            "Väčšinou vstávam o siedmej.",
+            "Najprv sa sprchujem, potom raňajkujem.",
+            "Doobeda mám prednášky na univerzite.",
+            "Poobede sa učím v knižnici.",
+            "Večer som unavená a o desiatej idem spať.",
+            "Včera ráno mi nezvonil budík.",
+            "Zaspala som a nebola som na prednáške!",
+          ],
+          questions: [
+            { question: "Does Lucia live in a dormitory?", answer: true, sentence: 0 },
+            { question: "When does Lucia usually get up?", options: ["at seven", "at eight", "at ten"], answer: 0, sentence: 1 },
+            { question: "Does Lucia have breakfast before her shower?", answer: false, sentence: 2 },
+            { question: "Where does Lucia study in the afternoon?", options: ["in the library", "in the dormitory", "in a café"], answer: 0, sentence: 4 },
+            { question: "Does Lucia go to bed at ten?", answer: true, sentence: 5 },
+            {
+              question: "Why wasn't Lucia at the lecture yesterday?",
+              options: ["Her alarm clock didn't ring.", "She was ill.", "She was in the library."],
+              answer: 0,
+              sentence: 6,
+            },
+          ],
+          // Words from the book's lesson 7 glossary that the course hasn't taught: meanings in our own words.
+          glosses: [
+            { sk: "Väčšinou", en: "usually, most days" },
+            { sk: "nezvonil", en: "didn't ring (zvoniť = to ring)" },
+            { sk: "budík", en: "alarm clock" },
+          ],
+        },
+      ],
+    },
     {
       id: "u7-l7",
       title: "Opakovanie",
@@ -1231,41 +1274,6 @@ export const unit7: Unit = {
           options: ["She forgot her book.", "She's reading her book.", "She wrote a book."],
           optionsLang: "en",
           answer: 0,
-        },
-        // Graded reading, the first text: CONTENT-PIPELINE.md, "Graded reading".
-        {
-          id: "read-moj-den",
-          type: "read",
-          title: "Môj deň",
-          text: [
-            "Volám sa Lucia a bývam na internáte s Emmou.",
-            "Väčšinou vstávam o siedmej.",
-            "Najprv sa sprchujem, potom raňajkujem.",
-            "Doobeda mám prednášky na univerzite.",
-            "Poobede sa učím v knižnici.",
-            "Večer som unavená a o desiatej idem spať.",
-            "Včera ráno mi nezvonil budík.",
-            "Zaspala som a nebola som na prednáške!",
-          ],
-          questions: [
-            { question: "Does Lucia live in a dormitory?", answer: true, sentence: 0 },
-            { question: "When does Lucia usually get up?", options: ["at seven", "at eight", "at ten"], answer: 0, sentence: 1 },
-            { question: "Does Lucia have breakfast before her shower?", answer: false, sentence: 2 },
-            { question: "Where does Lucia study in the afternoon?", options: ["in the library", "in the dormitory", "in a café"], answer: 0, sentence: 4 },
-            { question: "Does Lucia go to bed at ten?", answer: true, sentence: 5 },
-            {
-              question: "Why wasn't Lucia at the lecture yesterday?",
-              options: ["Her alarm clock didn't ring.", "She was ill.", "She was in the library."],
-              answer: 0,
-              sentence: 6,
-            },
-          ],
-          // Words from the book's lesson 7 glossary that the course hasn't taught: meanings in our own words.
-          glosses: [
-            { sk: "Väčšinou", en: "usually, most days" },
-            { sk: "nezvonil", en: "didn't ring (zvoniť = to ring)" },
-            { sk: "budík", en: "alarm clock" },
-          ],
         },
         { id: "speak-vcera-sme-boli", type: "speak", sk: "Včera sme boli v knižnici.", en: "Yesterday we were in the library." },
       ],

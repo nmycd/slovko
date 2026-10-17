@@ -315,15 +315,23 @@ function checkLesson(unit: Unit, lesson: Lesson, index: number) {
   );
   slovak(where, lesson.title);
   const n = lesson.exercises.length;
-  check(where, n >= 8 && n <= 22, `has ${n} exercises (8–22 allowed)`);
-  hint(where, n >= 10 && n <= 18, `has ${n} exercises (10–18 recommended)`);
+  // Graded reading (tentative): a reading lesson is one text, and texts are nowhere else.
+  const reading = lesson.kind === "reading";
+  check(
+    where,
+    reading ? n === 1 && lesson.exercises[0].type === "read" : lesson.exercises.every((e) => e.type !== "read"),
+    reading ? "a reading lesson holds one reading text and nothing else" : "reading texts belong in reading lessons",
+  );
+  // Length and mix are for the other lessons.
+  check(where, reading || (n >= 8 && n <= 22), `has ${n} exercises (8–22 allowed)`);
+  hint(where, reading || (n >= 10 && n <= 18), `has ${n} exercises (10–18 recommended)`);
 
   const teaching = lesson.exercises.filter(
     (e) => e.type === "intro" || e.type === "grammar",
   ).length;
   hint(
     where,
-    teaching <= n * 0.45,
+    reading || teaching <= n * 0.45,
     `${teaching}/${n} exercises are teaching cards; add more practice`,
   );
   const last = lesson.exercises[n - 1];
@@ -345,13 +353,6 @@ function checkLesson(unit: Unit, lesson: Lesson, index: number) {
       : "memorize rounds belong in writing lessons",
   );
 
-  // Graded reading (tentative): a unit's text goes in its review lesson, once every word is taught.
-  hint(
-    where,
-    lesson.kind === "review" || lesson.exercises.every((e) => e.type !== "read"),
-    "a reading text goes in the unit's review lesson",
-  );
-
   if (lesson.kind === "grammar") {
     const firstGrammar = lesson.exercises.findIndex(
       (e) => e.type === "grammar",
@@ -365,7 +366,7 @@ function checkLesson(unit: Unit, lesson: Lesson, index: number) {
   const practiceTypes = new Set(lesson.exercises.map((e) => e.type));
   hint(
     where,
-    practiceTypes.size >= 4,
+    reading || practiceTypes.size >= 4,
     `only ${practiceTypes.size} exercise types; mix more`,
   );
 

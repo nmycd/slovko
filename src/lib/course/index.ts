@@ -233,11 +233,11 @@ export function lessonVariants(lessonId: string): Record<Locale, Lesson> | null 
   return Object.fromEntries(variants) as Record<Locale, Lesson>;
 }
 
-/** The lesson after `lessonId` in its course, if any. */
+/** The lesson after `lessonId` in its course, if any (drafts skipped). */
 export function nextLessonId(lessonId: string): string | null {
   const lessons = courseLessons(courseOf(lessonId).id);
   const i = lessons.findIndex((l) => l.id === lessonId);
-  return i >= 0 && i + 1 < lessons.length ? lessons[i + 1].id : null;
+  return i < 0 ? null : (lessons.slice(i + 1).find((l) => !l.draft)?.id ?? null);
 }
 
 /**
@@ -358,15 +358,18 @@ export const courseOutlines: Record<CourseId, Record<Locale, UnitOutline[]>> = b
         locale,
         localizedCourses[id][locale].map(({ lessons, ...unit }) => ({
           ...unit,
-          lessons: lessons.map(({ id, title, titleEn, kind }) => ({ id, title, titleEn, kind })),
+          lessons: lessons.map(({ id, title, titleEn, kind, draft }) => ({ id, title, titleEn, kind, ...(draft && { draft }) })),
         })),
       ]),
     ) as Record<Locale, UnitOutline[]>,
 );
 
-/** A course's exercises as played, in English. */
+/** A course's exercises as played, in English: drafts left out, so they aren't voiced. */
 const playedExercises = (id: CourseId) =>
-  localizedCourses[id].en.flatMap((u) => u.lessons).flatMap((l) => l.exercises);
+  localizedCourses[id].en
+    .flatMap((u) => u.lessons)
+    .filter((l) => !l.draft)
+    .flatMap((l) => l.exercises);
 
 /** Every course's value, as one set, course after course. */
 const union = <T,>(sets: Record<CourseId, ReadonlySet<T>>): ReadonlySet<T> =>

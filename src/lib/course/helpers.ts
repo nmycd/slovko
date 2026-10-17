@@ -1,7 +1,7 @@
 // Content-free helpers, safe to import from client components (unlike
 // ./index, which pulls in every unit's lessons).
 import { toTiles } from "@/lib/answers";
-import type { Exercise, ReadQuestion } from "./types";
+import type { Exercise, Lesson, ReadQuestion } from "./types";
 
 /** Removes **highlight** markup, e.g. for audio. */
 export function stripMarkup(text: string): string {
@@ -124,11 +124,18 @@ export function speakableTexts(ex: Exercise): string[] {
       case "grammar":
         return (ex.examples ?? []).map((e) => e.sk);
       case "read":
-        // A draft isn't voiced: the browser's voice reads it until it's approved.
-        return ex.draft ? [] : [ex.title, ...ex.text];
+        return [ex.title, ...ex.text];
     }
   })();
   return texts.filter((t): t is string => Boolean(t)).map(stripMarkup);
+}
+
+/**
+ * Whether a lesson counts towards finishing its unit and course: not the optional writing
+ * lessons, nor a draft only dev mode sees.
+ */
+export function isRequiredLesson(lesson: Pick<Lesson, "kind" | "draft">): boolean {
+  return lesson.kind !== "writing" && !lesson.draft;
 }
 
 /** A reading question's right option: its index in `options`, or for yes or no, 0 (yes) or 1 (no). */

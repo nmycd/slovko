@@ -1866,6 +1866,76 @@
     "en": "I wasn't at the seminar yesterday.",
     "t": "გუშინ სემინარზე არ ვიყავი."
   },
+  "u7-citanie-budik.titleEn": {
+    "en": "Lucia and the alarm clock",
+    "t": "ლუცია და მაღვიძარა"
+  },
+  "u7-citanie-budik.read-lucia-a-budik.questions": {
+    "en": [
+      "Does Lucia live in a dormitory?",
+      "When does Lucia usually get up?",
+      "Does Lucia have breakfast before her shower?",
+      "Where does Lucia study in the afternoon?",
+      "Does Lucia go to bed at ten?",
+      "Why wasn't Lucia at the lecture yesterday?"
+    ],
+    "t": [
+      "ლუცია საერთო საცხოვრებელში ცხოვრობს?",
+      "ჩვეულებრივ რომელ საათზე დგება ლუცია?",
+      "ლუცია შხაპის მიღებამდე საუზმობს?",
+      "სად სწავლობს ლუცია შუადღის შემდეგ?",
+      "ლუცია ათ საათზე მიდის დასაძინებლად?",
+      "რატომ არ იყო ლუცია გუშინ ლექციაზე?"
+    ]
+  },
+  "u7-citanie-budik.read-lucia-a-budik.questions.1.options": {
+    "en": [
+      "at seven",
+      "at eight",
+      "at ten"
+    ],
+    "t": [
+      "შვიდ საათზე",
+      "რვა საათზე",
+      "ათ საათზე"
+    ]
+  },
+  "u7-citanie-budik.read-lucia-a-budik.questions.3.options": {
+    "en": [
+      "in the library",
+      "in the dormitory",
+      "in a café"
+    ],
+    "t": [
+      "ბიბლიოთეკაში",
+      "საერთო საცხოვრებელში",
+      "კაფეში"
+    ]
+  },
+  "u7-citanie-budik.read-lucia-a-budik.questions.5.options": {
+    "en": [
+      "Her alarm clock didn't ring.",
+      "She was ill.",
+      "She was in the library."
+    ],
+    "t": [
+      "მაღვიძარამ არ დარეკა.",
+      "ავად იყო.",
+      "ბიბლიოთეკაში იყო."
+    ]
+  },
+  "u7-citanie-budik.read-lucia-a-budik.glosses": {
+    "en": [
+      "usually, most days",
+      "didn't ring (zvoniť = to ring)",
+      "alarm clock"
+    ],
+    "t": [
+      "ჩვეულებრივ, უმეტესად",
+      "არ დარეკა (zvoniť = რეკვა)",
+      "მაღვიძარა"
+    ]
+  },
   "u7-l7.titleEn": {
     "en": "Review",
     "t": "გამეორება"
@@ -2026,72 +2096,6 @@
       "წიგნი დაავიწყდა.",
       "თავის წიგნს კითხულობს.",
       "წიგნი დაწერა."
-    ]
-  },
-  "u7-l7.read-moj-den.questions": {
-    "en": [
-      "Does Lucia live in a dormitory?",
-      "When does Lucia usually get up?",
-      "Does Lucia have breakfast before her shower?",
-      "Where does Lucia study in the afternoon?",
-      "Does Lucia go to bed at ten?",
-      "Why wasn't Lucia at the lecture yesterday?"
-    ],
-    "t": [
-      "ლუცია საერთო საცხოვრებელში ცხოვრობს?",
-      "ჩვეულებრივ რომელ საათზე დგება ლუცია?",
-      "ლუცია შხაპის მიღებამდე საუზმობს?",
-      "სად სწავლობს ლუცია შუადღის შემდეგ?",
-      "ლუცია ათ საათზე მიდის დასაძინებლად?",
-      "რატომ არ იყო ლუცია გუშინ ლექციაზე?"
-    ]
-  },
-  "u7-l7.read-moj-den.questions.1.options": {
-    "en": [
-      "at seven",
-      "at eight",
-      "at ten"
-    ],
-    "t": [
-      "შვიდ საათზე",
-      "რვა საათზე",
-      "ათ საათზე"
-    ]
-  },
-  "u7-l7.read-moj-den.questions.3.options": {
-    "en": [
-      "in the library",
-      "in the dormitory",
-      "in a café"
-    ],
-    "t": [
-      "ბიბლიოთეკაში",
-      "საერთო საცხოვრებელში",
-      "კაფეში"
-    ]
-  },
-  "u7-l7.read-moj-den.questions.5.options": {
-    "en": [
-      "Her alarm clock didn't ring.",
-      "She was ill.",
-      "She was in the library."
-    ],
-    "t": [
-      "მაღვიძარამ არ დარეკა.",
-      "ავად იყო.",
-      "ბიბლიოთეკაში იყო."
-    ]
-  },
-  "u7-l7.read-moj-den.glosses": {
-    "en": [
-      "usually, most days",
-      "didn't ring (zvoniť = to ring)",
-      "alarm clock"
-    ],
-    "t": [
-      "ჩვეულებრივ, უმეტესად",
-      "არ დარეკა (zvoniť = რეკვა)",
-      "მაღვიძარა"
     ]
   },
   "u7-l7.speak-vcera-sme-boli.en": {

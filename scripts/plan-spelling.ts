@@ -52,8 +52,7 @@ function shownText(ex: Exercise): string[] {
     case "memorize":
       return [];
     case "read":
-      // A draft is shown in dev mode only.
-      return ex.draft ? [] : [ex.title ?? "", ...ex.text];
+      return [ex.title ?? "", ...ex.text];
     case "fill":
       return [fillSentence(ex.before, ex.options[ex.answer], ex.after), ...ex.options];
     case "grammar":
@@ -75,8 +74,9 @@ function pick(word: string): number {
 // this one's (`own`), where the cards go.
 const slots = [...earlier.map((unit) => ({ unit, own: false })), ...course.map((unit) => ({ unit, own: true }))].flatMap(
   ({ unit, own }) =>
+    // A draft lesson is shown in dev mode only: no cards there, nor words first seen there.
     unit.lessons.flatMap((lesson) =>
-      lesson.exercises.map((ex) => ({ lesson: lesson.id, writing: lesson.kind === "writing", own, ex })),
+      lesson.draft ? [] : lesson.exercises.map((ex) => ({ lesson: lesson.id, writing: lesson.kind === "writing", own, ex })),
     ),
 );
 const lessonStart = new Map<string, number>();

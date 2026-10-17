@@ -187,3 +187,16 @@ export function StopIcon(props: IconProps) {
     </svg>
   );
 }
+
+/** A reading lesson on the path: a page of text. */
+export function TextIcon(props: IconProps) {
+  return (
+    <svg {...svg(props)}>
+      <path
+        fill="currentColor"
+        d="M6.5 2h8.1c.5 0 1 .2 1.4.6l3.4 3.4c.4.4.6.9.6 1.4V20a2 2 0 0 1-2 2H6.5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm1.5 8a1 1 0 1 0 0 2h8a1 1 0 1 0 0-2H8Zm0 3.5a1 1 0 1 0 0 2h8a1 1 0 1 0 0-2H8Zm0 3.5a1 1 0 1 0 0 2h5a1 1 0 1 0 0-2H8Zm0-10.5a1 1 0 0 0 0 2h4a1 1 0 1 0 0-2H8Z"
+        fillRule="evenodd"
+      />
+    </svg>
+  );
+}

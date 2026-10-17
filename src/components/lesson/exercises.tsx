@@ -422,10 +422,13 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
     });
   }
 
-  const line = (index: number, content: React.ReactNode, className = "") => (
+  // `label`: the line as a screen reader says it (the new words inside are focusable, so
+  // they'd drop out of a name taken from the content).
+  const line = (index: number, label: string, content: React.ReactNode, className = "") => (
     <span
       role="button"
       tabIndex={0}
+      aria-label={label}
       onClick={() => setReading({ line: index, all: false })}
       onKeyDown={(e) => {
         if (e.key !== "Enter" && e.key !== " ") return;
@@ -462,7 +465,7 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
           </button>
           {title && (
             <h2 lang="sk" className="font-serif text-xl font-semibold sm:text-2xl">
-              {line(0, glossed(title))}
+              {line(0, title, glossed(title))}
             </h2>
           )}
         </div>
@@ -474,6 +477,7 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
                 {i > 0 && " "}
                 {line(
                   i + first,
+                  [sentence, ...(numbers ?? []).map((n) => t("ex.read.answerHere", { n }))].join(" "),
                   <>
                     {glossed(sentence)}
                     {numbers?.map((n) => (

@@ -113,11 +113,6 @@ function solutionAudio(ex: Exercise): string | null {
   }
 }
 
-/** Draft exercises (a reading text not approved yet) are played in dev mode only. */
-function playable(lesson: Lesson, dev: boolean): Lesson {
-  return dev ? lesson : { ...lesson, exercises: lesson.exercises.filter((ex) => !(ex.type === "read" && ex.draft)) };
-}
-
 function hasAnswer(answer: Answer): boolean {
   if (answer === null) return false;
   if (Array.isArray(answer)) return answer.length > 0;
@@ -160,10 +155,16 @@ export function LessonPlayer(props: PlayerProps) {
     }
   }, [signedOut, router, lessonId]);
 
+  // A draft (a reading text not approved yet) is for dev mode only: back to the path.
+  const hidden = Boolean(props.lessons.en.draft) && ready && authKnown && !dev;
+  useEffect(() => {
+    if (hidden) router.replace(courseById(props.course).path);
+  }, [hidden, router, props.course]);
+
   // Wait for hydration (progress lives in localStorage, exercises shuffle on
   // mount) and for the profile, which decides whether premium units are open.
   const profileLoading = user !== null && profile === null;
-  if (!ready || !authKnown || signedOut || profileLoading) return <div className="min-h-dvh" />;
+  if (!ready || !authKnown || signedOut || profileLoading || hidden) return <div className="min-h-dvh" />;
   // A course not launched yet is for dev mode only (see `Course.launched`).
   const course = courseById(props.course);
   if (!courseOpen(course, dev)) {
@@ -222,8 +223,8 @@ function Player({
   // starts, by weight (the same pool in every language, so a language switch keeps the deal).
   const [deal] = useState(() => weightedOrder((lessons.en.wordPool ?? []).map((w) => w.weight ?? 1)));
   const lesson = useMemo(
-    () => playable(dealWords(lessons[locale], deal, roundLetters(courseId)), dev),
-    [lessons, locale, deal, courseId, dev],
+    () => dealWords(lessons[locale], deal, roundLetters(courseId)),
+    [lessons, locale, deal, courseId],
   );
   const lessonId = lesson.id;
 

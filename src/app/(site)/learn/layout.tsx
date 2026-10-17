@@ -1,16 +1,16 @@
 import { CourseTabs } from "@/components/course-tabs";
 import { LearnFrame } from "@/components/learn-frame";
-import { courseUnits, courses, type CourseId } from "@/lib/course";
+import { courseUnits, courses, isRequiredLesson, type CourseId } from "@/lib/course";
 
 // Word review opens once one of these sets of lessons is done (the side card is closed
 // until then): in some course, the lessons of its units before its first review stop,
 // or its first lesson when the stops start with unit 1. The optional writing lessons
-// don't count.
+// (and drafts) don't count.
 const reviewOpensAfter = courses
   .map((course) => {
     const required = courseUnits[course.id].map((u) => ({
       number: u.number,
-      lessons: u.lessons.filter((l) => l.kind !== "writing").map((l) => l.id),
+      lessons: u.lessons.filter(isRequiredLesson).map((l) => l.id),
     }));
     const before = required.filter((u) => u.number < course.reviewFromUnit).flatMap((u) => u.lessons);
     return before.length ? before : required.flatMap((u) => u.lessons).slice(0, 1);
