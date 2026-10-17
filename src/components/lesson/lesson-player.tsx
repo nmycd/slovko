@@ -92,9 +92,10 @@ function lessonClips(lesson: Lesson): Clip[] {
   });
 }
 
-/** Memorize rounds: about this many letters to type a round, in 2 to 5 words. A1's are shorter. */
+/** Memorize rounds: about this many letters to type a round (by course), in 2 to 5 words. */
 const ROUND = { letters: 36, minWords: 2, maxWords: 5 };
-const roundLetters = (course: CourseId) => (course === "a1" ? 24 : ROUND.letters);
+const ROUND_LETTERS: Partial<Record<CourseId, number>> = { a1: 24, a2: 28 };
+const roundLetters = (course: CourseId) => ROUND_LETTERS[course] ?? ROUND.letters;
 
 /** What a word costs to type: its letters and digits (spaces and punctuation aren't graded). */
 const typingCost = (text: string) => (text.match(/[\p{L}\p{N}]/gu) ?? []).length;
