@@ -96,8 +96,10 @@ nickname, but not the book's Zuzana Šoltýsová).
   unit), so learners see from the start that the course asks them to write.
 - `kind: "reading"` (tentative): one reading text (`read`) and nothing else, id
   `uN-citanie-` and a name (`u7-citanie-budik`), title the text's title. Two a unit
-  (A1 from unit 3), each after the lesson whose situation it reads, never after the
-  review lesson. See CONTENT-PIPELINE.md, "Graded reading".
+  (A1 from unit 3): one around the middle, after the lesson whose situation it reads,
+  and one at the end, just before the review lesson. Its words are those taught
+  before it; its story only what earlier lessons have shown, never a later event,
+  even in the same unit. See CONTENT-PIPELINE.md, "Graded reading".
 - Every unit whose book lesson has grammar gets at least 2 grammar lessons.
 
 ## Lesson rules

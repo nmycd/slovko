@@ -233,15 +233,22 @@ A1's units 1 and 2 get one each only if their words carry a text. A2's storyline
 thief and the skating in u2, Marek's fall and Emma's cold in u5…). A1 has no
 storyline, only its cast's scattered facts, so an A1 unit gets one story (Lucia's
 birthday party, Emma's interview) and one everyday text of the kind A1 reads: a
-menu, a notice, a shop ad, a timetable, a short CV, a postcard. A reading lesson
-goes after the lesson whose situation it reads, once its words are taught (the menu
-after the restaurant lesson); the unit's story text usually just before the review
-lesson. Never after the review lesson, which stays last.
+menu, a notice, a shop ad, a timetable, a short CV, a postcard. One reading lesson
+goes around the middle of the unit, after the lesson whose situation it reads (the
+menu after the restaurant lesson); the other at the end, just before the review
+lesson, which stays last.
+
+**What a text may tell.** Only what the course has shown by its place: events of
+earlier lessons and units, never one still to come, not even later in the same
+unit. A midpoint text knows half the unit's story. A2's order is story.md's; A1's
+facts are listed by lesson in `research/a1-digest/cast.md`. The gate can't see
+this: the writer keeps to it and the second reader checks it.
 
 Extra practice can later offer the same texts again to reread, with nothing new
 to write.
 
-**What a text may use.** The words the course has taught before it, and, as an
+**What a text may use.** The words the course has taught before the reading
+lesson's place (a midpoint text: the first half of its unit), and, as an
 extended vocabulary, the book's glossary words of the unit's book lesson and the
 earlier ones (an A2 text: all of A1's too), glossed. The glossaries are the
 inventories' `glossary-LN.tsv` (stage 1; A1's in `research/comparison/kk1/`,
@@ -298,8 +305,9 @@ course already voices elsewhere. Unit 7's second text is still to write.
 **Writing the rest** (for the owner's go-ahead): one writer per unit, briefed
 with the unit's lessons, the kind of text its book lesson reads and the glossary
 words it may use; they run part 5 of the gate until it's clean. A second reader
-checks the Slovak, that each question has exactly one answer in the text, and
-that no meaning echoes the book's gloss. Then translation (stage 5), all as
+checks the Slovak, that each question has exactly one answer in the text, that
+the text tells nothing the course hasn't shown yet, and that no meaning echoes the
+book's gloss. Then translation (stage 5), all as
 drafts; the owner reads them in dev mode; approved texts lose `draft`. Their audio
 comes last, in one run for all of them (about 300 characters a text).
 
