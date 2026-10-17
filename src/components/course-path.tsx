@@ -530,13 +530,8 @@ function LessonNode({
       className="relative grid size-[4.5rem] place-items-center rounded-full transition-transform active:translate-y-px"
       style={look}
     >
-      {state === "done" ? (
-        <CheckIcon size={34} />
-      ) : state === "locked" ? (
-        <LockIcon size={28} />
-      ) : (
-        <KindIcon size={34} />
-      )}
+      {/* A finished lesson keeps its kind's icon, on green; a locked one shows the lock. */}
+      {state === "locked" ? <LockIcon size={28} /> : <KindIcon size={34} />}
       {state === "current" && (
         // Beside the node, on its right; on a phone a node right of centre has no room
         // there, so its bubble goes on the left.
