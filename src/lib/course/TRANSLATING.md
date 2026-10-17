@@ -36,6 +36,7 @@ moved, so its translations stay with it.
 | `.answers` | For Slovak→native sentence building: accepted answers | `answers[0]` is split into word tiles, so it must be buildable from its own words. Add natural alternatives (word order, with/without pronoun). |
 | `.distractors` | Extra wrong tiles for the above | 1–3 single words, **not** in `answers[0]`, plausibly wrong (wrong case, gender, tense; in Uzbek and Georgian, a wrong ending on the same word works well). |
 | `.pairs` | Native side of a matching exercise | Same number and order; all unique. |
+| `.questions`, `.questions.N.options` | Questions about a Slovak reading text, and the options of question N (counting from 0) | Same number and order. The text itself isn't translated: don't quote its Slovak in a question. |
 | `.title`, `.body`, `.table.*`, `.examples` | Grammar card | See below. |
 
 ## Adapt, don't calque

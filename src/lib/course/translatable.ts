@@ -6,7 +6,7 @@
 //
 // Slovak text is never translated, so the audio cache is unaffected.
 
-import type { Exercise, Lesson, Unit } from "./types";
+import type { Exercise, Lesson, ReadQuestion, Unit } from "./types";
 
 export type Field = string | string[] | string[][];
 export type CatalogEntry = { en: Field; t: Field };
@@ -57,6 +57,12 @@ function exerciseFields(ex: Exercise): Record<string, Field> {
     case "memorize":
       // Its words are the intro cards', already translated there.
       return {};
+    case "read":
+      // The text stays Slovak; the questions and their options are the learner's.
+      return {
+        questions: ex.questions.map((q) => q.question),
+        ...Object.fromEntries(ex.questions.flatMap((q, i) => (q.options ? [[`questions.${i}.options`, q.options]] : []))),
+      };
     case "grammar":
       return {
         title: ex.title,
@@ -142,6 +148,16 @@ function localizeExercise(ex: Exercise, tr: <T extends Field>(field: string, fal
     }
     case "memorize":
       return ex;
+    case "read": {
+      const questions = tr("questions", ex.questions.map((q) => q.question));
+      return {
+        ...ex,
+        questions: ex.questions.map((q, i): ReadQuestion => {
+          const question = questions[i] ?? q.question;
+          return q.options ? { ...q, question, options: tr(`questions.${i}.options`, q.options) } : { ...q, question };
+        }),
+      };
+    }
     case "match": {
       const en = tr("pairs", ex.pairs.map((p) => p.en));
       return { ...ex, pairs: ex.pairs.map((p, i) => ({ ...p, en: en[i] ?? p.en })) };

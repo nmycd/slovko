@@ -51,6 +51,9 @@ function shownText(ex: Exercise): string[] {
       return ex.pairs.map((p) => p.sk);
     case "memorize":
       return [];
+    case "read":
+      // A draft is shown in dev mode only.
+      return ex.draft ? [] : [ex.title ?? "", ...ex.text];
     case "fill":
       return [fillSentence(ex.before, ex.options[ex.answer], ex.after), ...ex.options];
     case "grammar":

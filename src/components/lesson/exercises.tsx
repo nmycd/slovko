@@ -1,7 +1,7 @@
 "use client";
 
-import { Fragment, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { BookIcon, EyeIcon, EyeOffIcon, MicIcon } from "@/components/icons";
+import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { BookIcon, EyeIcon, EyeOffIcon, MicIcon, SpeakerIcon, StopIcon } from "@/components/icons";
 import { useApp } from "@/components/app-provider";
 import { AudioButton } from "@/components/lesson/audio-button";
 import { RichText } from "@/components/lesson/rich-text";
@@ -10,6 +10,8 @@ import { playSlovak, playTile, preloadLesson, stopSlovak, useSlovakPlaying } fro
 import {
   isSilentTile,
   LESSON_TILE_STYLE,
+  readAnswer,
+  readOptionCount,
   stripMarkup,
   tileStyles,
   tileWords,
@@ -27,6 +29,8 @@ import type {
   ListenExercise,
   MatchExercise,
   MemorizeExercise,
+  ReadExercise,
+  ReadQuestion,
   SpeakExercise,
   SpellExercise,
 } from "@/lib/course/types";
@@ -49,6 +53,8 @@ export type Resolution = CheckResult & {
   rule?: RuleCard;
   /** Memorize rounds: the share of words spelled right (0–100). */
   score?: number;
+  /** Reading: how many questions were answered right, of how many. */
+  tally?: { right: number; total: number };
 };
 
 type Props<E> = {
@@ -247,6 +253,169 @@ export function FillView({ exercise, order, answer, setAnswer, locked }: Props<F
           </button>
         ))}
       </div>
+    </div>
+  );
+}
+
+/** The pause between sentences when "Listen" reads a whole text. */
+const SENTENCE_GAP_MS = 350;
+
+/** The options of a reading text's questions, each as shown: `order` holds them one question after another. */
+export function readOrders(questions: ReadQuestion[], order: number[]): number[][] {
+  let at = 0;
+  return questions.map((q) => {
+    const n = readOptionCount(q);
+    const part = order.slice(at, (at += n));
+    return part.length === n ? part : Array.from({ length: n }, (_, i) => i);
+  });
+}
+
+/**
+ * Graded reading: a short Slovak text, then questions about it in the learner's language,
+ * yes or no or with options. A tapped sentence plays; "Listen" plays the heading and every
+ * sentence in turn, marking the one being read. `answer` holds each question's chosen
+ * option (yes 0, no 1; -1 while unanswered). Once checked, the sentence that answers a
+ * missed question is marked with the question's number.
+ */
+export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<ReadExercise> & Shuffled) {
+  const { t } = useApp();
+  const { title, text, questions } = exercise;
+  const picked = Array.isArray(answer) ? (answer as number[]) : questions.map(() => -1);
+  const orders = readOrders(questions, order);
+  // What "Listen" reads: the heading, then the sentences.
+  const lines = useMemo(() => (title ? [title, ...text] : text), [title, text]);
+  const first = title ? 1 : 0;
+
+  // The line being read (an index in `lines`), and whether the rest follow it.
+  const [reading, setReading] = useState<{ line: number; all: boolean } | null>(null);
+  const playing = useSlovakPlaying();
+  // Whether the line's audio has started, so its end can be told from the wait before it.
+  const started = useRef(false);
+  useEffect(() => {
+    if (!reading) return;
+    started.current = false;
+    void playSlovak(lines[reading.line]);
+  }, [reading, lines]);
+  useEffect(() => {
+    if (!reading) return;
+    if (playing) {
+      started.current = true;
+      return;
+    }
+    if (!started.current) return;
+    const next = reading.all && reading.line + 1 < lines.length ? reading.line + 1 : null;
+    const timer = setTimeout(
+      () => setReading(next === null ? null : { line: next, all: true }),
+      next === null ? 0 : SENTENCE_GAP_MS,
+    );
+    return () => clearTimeout(timer);
+  }, [playing, reading, lines.length]);
+
+  // Checked: the missed questions' numbers, by the sentence that answers them.
+  const missed = new Map<number, number[]>();
+  if (locked) {
+    questions.forEach((q, k) => {
+      if (picked[k] !== readAnswer(q)) missed.set(q.sentence, [...(missed.get(q.sentence) ?? []), k + 1]);
+    });
+  }
+
+  const line = (index: number, content: React.ReactNode, className = "") => (
+    <span
+      role="button"
+      tabIndex={0}
+      onClick={() => setReading({ line: index, all: false })}
+      onKeyDown={(e) => {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        // Not the player's Enter (check or continue).
+        e.preventDefault();
+        e.stopPropagation();
+        setReading({ line: index, all: false });
+      }}
+      className={`cursor-pointer rounded-md box-decoration-clone transition-colors hover:bg-surface-2 ${
+        reading?.line === index ? "bg-brand-soft text-brand hover:bg-brand-soft" : ""
+      } ${className}`}
+    >
+      {content}
+    </span>
+  );
+
+  return (
+    <div className="space-y-6">
+      <Title>{t("ex.read.title")}</Title>
+      <article className="space-y-3 rounded-2xl bg-surface p-4 sm:p-5">
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            onClick={() => {
+              if (reading?.all) {
+                stopSlovak();
+                setReading(null);
+              } else setReading({ line: 0, all: true });
+            }}
+            className="btn btn-soft h-12 shrink-0 gap-2 px-4"
+          >
+            {reading?.all ? <StopIcon size={22} /> : <SpeakerIcon size={22} />}
+            {t(reading?.all ? "ex.read.stop" : "ex.read.listen")}
+          </button>
+          {title && (
+            <h2 lang="sk" className="font-serif text-xl font-semibold sm:text-2xl">
+              {line(0, title)}
+            </h2>
+          )}
+        </div>
+        <p lang="sk" className="font-serif text-xl leading-relaxed sm:text-2xl sm:leading-relaxed">
+          {text.map((sentence, i) => {
+            const numbers = missed.get(i);
+            return (
+              <Fragment key={i}>
+                {i > 0 && " "}
+                {line(
+                  i + first,
+                  <>
+                    {sentence}
+                    {numbers?.map((n) => (
+                      <sup
+                        key={n}
+                        title={t("ex.read.answerHere", { n })}
+                        aria-label={t("ex.read.answerHere", { n })}
+                        className="ml-0.5 font-sans text-sm font-bold text-bad"
+                      >
+                        {n}
+                      </sup>
+                    ))}
+                  </>,
+                  numbers ? "bg-bad/15 underline decoration-bad decoration-2 underline-offset-4" : "",
+                )}
+              </Fragment>
+            );
+          })}
+        </p>
+        <p className="font-sans text-sm text-muted">{t("ex.read.tap")}</p>
+      </article>
+      <ol className="space-y-5">
+        {questions.map((q, k) => (
+          <li key={k} className="space-y-2">
+            <p className="text-lg">
+              <span className="mr-1.5 font-semibold text-muted">{k + 1}.</span>
+              {q.question}
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {orders[k].map((i) => (
+                <button
+                  key={i}
+                  type="button"
+                  disabled={locked}
+                  onClick={() => setAnswer(picked.map((p, j) => (j === k ? i : p)))}
+                  data-state={optionState(i, picked[k], readAnswer(q), locked)}
+                  className="tile min-w-20 px-4 py-2 text-base sm:text-lg"
+                >
+                  {q.options ? q.options[i] : t(i === 0 ? "ex.read.yes" : "ex.read.no")}
+                </button>
+              ))}
+            </div>
+          </li>
+        ))}
+      </ol>
     </div>
   );
 }

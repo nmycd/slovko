@@ -179,6 +179,103 @@ from the lessons that present and drill words and grammar:
 Stage 3 enforces the shape: a writing lesson holds memorize rounds (at least one)
 and dictations only, and memorize rounds appear nowhere else.
 
+### Graded reading (tentative)
+
+> **Tentative.** A design from October 2026 with one prototype text, A1 unit 7's,
+> played in dev mode only. Texts for the rest of the course wait for the owner's
+> go-ahead; expect the rules below to change.
+
+The textbook ends most lessons with a text to read and questions about it
+("Čítajte a odpovedajte": A1 lesson 7 has a singer's day and ten yes/no items).
+The course had nothing like it: every exercise is one sentence. The book's texts
+can't be copied, and there are no openly licensed graded Slovak readers to use
+(StoryWeaver has three children's stories), so we write our own, from words the
+course has already taught.
+
+**The exercise**, `read` ([types.ts](src/lib/course/types.ts)):
+
+- **A text** of 3–8 short Slovak sentences, one per item of `text`, with an
+  optional Slovak `title`. Slovko's own cast (A2: its storyline,
+  `research/a2-plan/story.md`). The book's reading task tells you what *kind* of
+  text fits (a day told in the first person, a note, an ad), never its content.
+- **3–6 questions** in the learner's language, in the order the text answers
+  them: yes or no (`answer: true` or `false`), or with 2–4 `options` (`answer`, the
+  right one's index). Each names the `sentence` that answers it (its index in
+  `text`, from 0). Mix the two kinds, and both yes and no.
+- **On screen** (`ReadView` in [exercises.tsx](src/components/lesson/exercises.tsx)):
+  the text in a card, the questions under it. Tapping a sentence plays it;
+  "Listen" plays the title and every sentence in turn, marking the one being read.
+  Options are shuffled (yes stays before no); Check needs every question answered.
+- **Graded like choice**: right only when every answer is, and the footer says
+  "4 of 6 right". After Check each question shows its right option, and the
+  sentence that answers a missed one is marked with the question's number, an
+  explanation that needs no translating. A miss comes back at the end of the
+  lesson, like any mistake.
+- **Audio**: one phrase clip per sentence, voiced in stage 9 like any other
+  sentence (about 300 characters a text). "Listen" plays the clips in turn rather
+  than one clip of the whole text, so a single sentence can be heard again.
+
+**Where it goes: the unit's review lesson**, late in it, one text per unit. A
+book lesson with two reading tasks may get a second text where the unit's words
+allow it; there's no number to aim for. The choices weighed:
+
+| Place | Against | For |
+| --- | --- | --- |
+| A standard lesson, mid-unit | The unit's later words and grammar aren't taught yet, so the text is thin | Closer to where the book puts it |
+| The writing lesson | Optional, and about typing: learners who skip it never read a connected text, which A1's can-do list asks for | Already optional practice |
+| Extra practice, "Reading" | Optional too, and out of sight | No lesson changes |
+| **The review lesson** | Makes the lesson a few minutes longer | Every word of the unit is taught by then, and every learner reads |
+
+Extra practice can later offer the same texts again to reread, with nothing new
+to write.
+
+**Keeping a text within what's taught.** Stage 3's coverage gate has a section
+for it: `npm run -s course:coverage -- u7`, part 5, checks every word of each
+text against the course's Slovak before the text (earlier lessons, the exercises
+before it in its lesson, and earlier courses for A2). Forms of one word match by
+stem (vstáva and vstávam, Emmou and Emma). A word never taught is flagged, and so
+is one only mentioned in a note (obedujem in u7-l3): rephrase with a taught word,
+or teach the word first. The gate can't see grammar: use only forms the unit and
+earlier ones drill, in the course's own phrasing (*na* internáte, as u3-l1 has
+it, not *v* internáte). A text teaches nothing new, so the gate counts none of
+its words as taught.
+
+**Translation.** The text stays Slovak and has no translation: understanding it is
+the exercise. The questions and options go into the catalogs like any English
+field (`u7-l7.read-moj-den.questions`, and `…questions.1.options` for question 1's
+options, counting from 0); `npm run i18n:sync` adds them for uk, ru, uz and ka.
+A translated question mustn't quote the text's Slovak.
+
+**Drafts.** A new text is written with `draft: true` until the owner approves it.
+Dev-mode accounts play it; everyone else's lesson leaves it out. It isn't voiced:
+`generate:audio` skips it and the TTS route refuses it, so the browser's voice
+reads it and nothing is paid for. Approving a text: remove `draft`, then run
+stage 9.
+
+**Checks** (`validate:course`): 3–8 sentences, 3–6 questions, each pointing at a
+sentence of the text, 2–4 unique options with the answer among them or a true or
+false answer. Hints when a sentence passes 100 characters, the questions go back
+in the text, every yes/no answer is the same, or the text isn't in a review
+lesson.
+
+**The prototype**: `u7-l7#read-moj-den`, "Môj deň", Lucia's day (8 sentences,
+6 questions, every word taught by unit 7), with its questions in all five
+languages. In dev mode: `/lesson/u7-l7?step=read-moj-den`.
+
+**Writing the rest** (for the owner's go-ahead): one writer per unit, briefed
+with the unit's lessons and the kind of text its book lesson reads; they run part
+5 of the gate until it's clean. A second reader checks the Slovak, and that each
+question has exactly one answer in the text. Then translation (stage 5), all as
+drafts; the owner reads them in dev mode; approved texts lose `draft` and get
+their audio (about 3,000 characters for A1's ten).
+
+Open:
+- "Listen" on phones: a browser may refuse a clip started after the one before
+  ends rather than by a tap (iOS is the likely one). A tapped sentence always
+  plays. If it fails, voice each text as one clip as well.
+- Extra practice "Reading", above.
+- A listening variant: the text hidden until Check, like `audioOnly` on choice.
+
 ## 3. Check it
 
 ```bash
@@ -203,7 +300,8 @@ npm run -s course:coverage -- u3
 ```
 
 Does the unit teach what its textbook lesson and the level's standards say it
-must? [course-coverage.ts](scripts/course-coverage.ts) answers in four parts:
+must? [course-coverage.ts](scripts/course-coverage.ts) answers in four parts,
+and a fifth checks the unit's reading texts:
 
 1. **Glossary.** The lesson's glossary (`glossary-LN.tsv`) against every word
    the course uses, overall and by everyday field: family, food, shops and
@@ -219,6 +317,8 @@ must? [course-coverage.ts](scripts/course-coverage.ts) answers in four parts:
 4. **Checklist.** Each outside-standard item is placed (`in`), the lessons named
    exist, and its probe matches in them, so the record can't go stale; `open`
    items stay flagged.
+5. **Reading texts** (tentative). Every word of each text was taught before it
+   (stage 2, "Graded reading").
 
 It exits with code 1 when anything is flagged. Without the local inventory
 (`research/` isn't in git) parts 1 and 3 are skipped with a note and the rest
@@ -626,6 +726,7 @@ These follow from the content; there's nothing to run.
 | The exercises in a lesson (add, remove, reorder) | `npm run course:ids` for new ones; `npm run plan:spelling`. Nothing else shifts: translations, `ref`s and pictures follow exercise ids. A removed exercise's picture fails `validate:course` until its entry leaves `map-uN.json` and `illustrations.json` |
 | An exercise's lesson (moving it) | Its pointers change lesson (`u1-l1#…` → `u1-l2#…`): update `ref`s and picture entries as `validate:course` says, and move its translation entries before `npm run i18n:sync` |
 | A lesson's pictures | Edit `map-uN.json`, `build-plan.ts`, then `render-plan.ts` |
+| Words a reading text uses (an intro card removed or moved after it) | `npm run -s course:coverage`, part 5: rephrase the text, or teach the word before it |
 | Lessons named in a level's checklist (renamed, moved, rewritten) | `npm run -s course:coverage`: it names each item whose lessons or probe no longer hold; update `in` in `levels/<level>.ts` |
 
 ## Never in git, never to the model

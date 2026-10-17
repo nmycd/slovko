@@ -18,6 +18,7 @@ import {
   MarkedSentence,
   MatchView,
   MemorizeView,
+  ReadView,
   SpeakView,
   SpellView,
   type Answer,
@@ -28,7 +29,7 @@ import { VolumeSlider } from "@/components/lesson/volume-slider";
 import { checkBuiltAnswer, checkMemorized, checkSpelled, checkTyped, shuffle, toTiles } from "@/lib/answers";
 import { playSlovak, preloadLesson, stopSlovak, type Clip } from "@/lib/audio";
 import { courseById, courseOpen, type CourseId } from "@/lib/course/courses";
-import { fillSentence, LESSON_TILE_STYLE, speakableTexts, tileWords } from "@/lib/course/helpers";
+import { fillSentence, LESSON_TILE_STYLE, readAnswer, speakableTexts, tileWords } from "@/lib/course/helpers";
 import type { Illustration } from "@/lib/course/illustrations";
 import { properNames } from "@/lib/course/names";
 import type { Exercise, ExerciseId, Lesson, RuleCard } from "@/lib/course/types";
@@ -76,6 +77,11 @@ function grade(ex: Exercise, answer: Answer, tiles: string[]): Resolution {
       const right = marks.filter((m) => m === "exact").length;
       return { correct: right === words.length, score: Math.round((right / Math.max(words.length, 1)) * 100) };
     }
+    case "read": {
+      const picked = Array.isArray(answer) ? (answer as number[]) : [];
+      const right = ex.questions.filter((q, i) => picked[i] === readAnswer(q)).length;
+      return { correct: right === ex.questions.length, tally: { right, total: ex.questions.length } };
+    }
     default:
       return { correct: true };
   }
@@ -105,6 +111,11 @@ function solutionAudio(ex: Exercise): string | null {
     default:
       return null;
   }
+}
+
+/** Draft exercises (a reading text not approved yet) are played in dev mode only. */
+function playable(lesson: Lesson, dev: boolean): Lesson {
+  return dev ? lesson : { ...lesson, exercises: lesson.exercises.filter((ex) => !(ex.type === "read" && ex.draft)) };
 }
 
 function hasAnswer(answer: Answer): boolean {
@@ -211,8 +222,8 @@ function Player({
   // starts, by weight (the same pool in every language, so a language switch keeps the deal).
   const [deal] = useState(() => weightedOrder((lessons.en.wordPool ?? []).map((w) => w.weight ?? 1)));
   const lesson = useMemo(
-    () => dealWords(lessons[locale], deal, roundLetters(courseId)),
-    [lessons, locale, deal, courseId],
+    () => playable(dealWords(lessons[locale], deal, roundLetters(courseId)), dev),
+    [lessons, locale, deal, courseId, dev],
   );
   const lessonId = lesson.id;
 
@@ -468,13 +479,16 @@ export function Step({
   );
   // Choice and fill options in a new order (most are written with the answer first): one
   // permutation of the indexes, so it fits the options in any language. Answers stay
-  // indexes into `ex.options`.
+  // indexes into `ex.options`. A reading text's questions, one after another, each its
+  // options shuffled (yes before no).
   const [order] = useState(() =>
     initial?.order.length
       ? initial.order
       : ex.type === "choice" || ex.type === "fill"
         ? shuffle(ex.options.map((_, i) => i))
-        : [],
+        : ex.type === "read"
+          ? ex.questions.flatMap((q) => (q.options ? shuffle(q.options.map((_, i) => i)) : [0, 1]))
+          : [],
   );
 
   // Teaching cards have no answer: just Continue.
@@ -491,7 +505,9 @@ export function Step({
   const typed = Array.isArray(answer) ? (answer as string[]) : [];
   const ready = memorize
     ? studied && typed.length === (ex.words?.length ?? 0) && typed.every((w) => w.trim())
-    : hasAnswer(answer);
+    : ex.type === "read"
+      ? Array.isArray(answer) && (answer as number[]).every((i) => i >= 0)
+      : hasAnswer(answer);
 
   const resolve = (r: Resolution) => {
     if (review) return;
@@ -578,6 +594,9 @@ export function Step({
           {ex.type === "memorize" && (
             <MemorizeView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} studied={studied} />
           )}
+          {ex.type === "read" && (
+            <ReadView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
+          )}
           {ex.type === "match" && <MatchView key={attempt} exercise={ex} onResolve={resolve} locked={locked} />}
           {ex.type === "speak" && <SpeakView key={attempt} exercise={ex} onResolve={resolve} locked={locked} />}
         </div>
@@ -659,7 +678,9 @@ function Footer({
                     ? word
                     : result.score !== undefined
                       ? t("ex.memorize.score", { score: result.score })
-                      : t("lesson.correctSolution")}
+                      : result.tally
+                        ? t("ex.read.score", result.tally)
+                        : t("lesson.correctSolution")}
                 </p>
                 {result.words ? (
                   <MarkedSentence words={result.words} />

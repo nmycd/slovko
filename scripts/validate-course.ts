@@ -240,6 +240,37 @@ function checkExercise(where: string, ex: Exercise) {
       });
       break;
     }
+    case "read": {
+      if (ex.title) slovak(where, ex.title);
+      check(where, ex.text.length >= 3 && ex.text.length <= 8, `the text has ${ex.text.length} sentences (3–8)`);
+      for (const sentence of ex.text) {
+        slovak(where, sentence);
+        hint(where, sentence.length <= 100, `sentence over 100 characters: "${sentence.slice(0, 40)}…"`);
+      }
+      check(where, ex.questions.length >= 3 && ex.questions.length <= 6, `${ex.questions.length} questions (3–6)`);
+      ex.questions.forEach((q, k) => {
+        const n = `question ${k + 1}`;
+        check(where, q.question.trim(), `${n} is empty`);
+        check(
+          where,
+          Number.isInteger(q.sentence) && q.sentence >= 0 && q.sentence < ex.text.length,
+          `${n}: sentence ${q.sentence} is not in the text (counting from 0)`,
+        );
+        if (q.options) {
+          check(where, q.options.length >= 2 && q.options.length <= 4, `${n} needs 2–4 options`);
+          check(where, unique(q.options), `${n}: options must be unique`);
+          check(where, Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length, `${n}: answer index out of range`);
+        } else check(where, typeof q.answer === "boolean", `${n}: a yes or no question's answer is true or false`);
+      });
+      hint(
+        where,
+        ex.questions.every((q, k) => k === 0 || q.sentence >= ex.questions[k - 1].sentence),
+        "questions should follow the text, in order",
+      );
+      const yesNo = ex.questions.filter((q) => !q.options).map((q) => q.answer);
+      hint(where, yesNo.length < 3 || new Set(yesNo).size > 1, "every yes or no question has the same answer");
+      break;
+    }
   }
   for (const text of speakableTexts(ex)) {
     hint(
@@ -305,6 +336,13 @@ function checkLesson(unit: Unit, lesson: Lesson, index: number) {
       : "memorize rounds belong in writing lessons",
   );
 
+  // Graded reading (tentative): a unit's text goes in its review lesson, once every word is taught.
+  hint(
+    where,
+    lesson.kind === "review" || lesson.exercises.every((e) => e.type !== "read"),
+    "a reading text goes in the unit's review lesson",
+  );
+
   if (lesson.kind === "grammar") {
     const firstGrammar = lesson.exercises.findIndex(
       (e) => e.type === "grammar",
@@ -344,6 +382,7 @@ const flatten = (f: Field): string[] =>
 // Lists whose items correspond one-to-one with the English source.
 const PARALLEL_LISTS = [
   "options",
+  "questions",
   "traps",
   "pairs",
   "body",
@@ -471,6 +510,10 @@ function checkLocalizedExercise(where: string, ex: Exercise) {
   }
   if (ex.type === "choice" && ex.optionsLang === "en")
     check(where, unique(ex.options), "options must be unique");
+  if (ex.type === "read")
+    ex.questions.forEach((q, k) => {
+      if (q.options) check(where, unique(q.options), `question ${k + 1}: options must be unique`);
+    });
   if (ex.type === "match")
     check(
       where,

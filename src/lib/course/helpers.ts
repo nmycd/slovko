@@ -1,7 +1,7 @@
 // Content-free helpers, safe to import from client components (unlike
 // ./index, which pulls in every unit's lessons).
 import { toTiles } from "@/lib/answers";
-import type { Exercise } from "./types";
+import type { Exercise, ReadQuestion } from "./types";
 
 /** Removes **highlight** markup, e.g. for audio. */
 export function stripMarkup(text: string): string {
@@ -123,7 +123,20 @@ export function speakableTexts(ex: Exercise): string[] {
         return [fillSentence(ex.before, ex.options[ex.answer], ex.after)];
       case "grammar":
         return (ex.examples ?? []).map((e) => e.sk);
+      case "read":
+        // A draft isn't voiced: the browser's voice reads it until it's approved.
+        return ex.draft ? [] : [ex.title, ...ex.text];
     }
   })();
   return texts.filter((t): t is string => Boolean(t)).map(stripMarkup);
+}
+
+/** A reading question's right option: its index in `options`, or for yes or no, 0 (yes) or 1 (no). */
+export function readAnswer(q: ReadQuestion): number {
+  return q.options ? q.answer : q.answer ? 0 : 1;
+}
+
+/** How many options a reading question shows: its own, or two (yes, no). */
+export function readOptionCount(q: ReadQuestion): number {
+  return q.options?.length ?? 2;
 }

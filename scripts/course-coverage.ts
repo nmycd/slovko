@@ -16,6 +16,7 @@
 //   3. Points: each textbook lesson's grammar, situations and functions, found by
 //      their markers (needs the local inventory).
 //   4. Checklist: the outside standard's items, each where the level says it's taught.
+//   5. Reading texts: every word of each text taught before it.
 //
 // The inventory is derived from a copyrighted book, so it lives in git-ignored
 // research/ and may be missing: then 1 and 3 are skipped with a note. Exits with
@@ -85,6 +86,9 @@ function vocabTexts(e: Exercise): string[] {
     case "match":
       return e.pairs.map((p) => p.sk);
     case "memorize":
+      return [];
+    case "read":
+      // A reading text teaches nothing new: section 5 checks it uses only what came before.
       return [];
     default:
       return [e.sk];
@@ -473,6 +477,54 @@ if (!onlyUnits.length && level.checklist.length)
   );
 if (Object.keys(level.sources).length)
   console.log(`\nSources: ${Object.entries(level.sources).map(([k, v]) => `${k} = ${v}`).join("; ")}`);
+
+// ------------------------------------------------------- 5. reading texts
+
+/**
+ * Two forms of one word, as near as letters tell: the same, or sharing all but the last
+ * two letters of the shorter one, and at least three (vstáva and vstávam, prednáške and
+ * prednášky, Emmou and Emma); or forms of one irregular word (deň, dni).
+ */
+function sameWord(a: string, b: string) {
+  if (a === b) return true;
+  let k = 0;
+  while (k < a.length && k < b.length && a[k] === b[k]) k++;
+  if (k >= Math.max(3, Math.min(a.length, b.length) - 2)) return true;
+  return Object.entries(IRREGULAR).some(([word, forms]) => [word, ...forms].includes(a) && [word, ...forms].includes(b));
+}
+
+heading("5. Reading texts: every word taught before the text (a miss is flagged)");
+{
+  // Words the learner has met so far, in course order: taught (vocabulary), and also
+  // only mentioned (in a note or a grammar card's text).
+  const taught = new Set(vocabRows.filter((r) => r.prior).flatMap((r) => tokens(r.text)));
+  const met = new Set(markRows.filter((r) => r.prior).flatMap((r) => tokens(r.text)));
+  const knownIn = (words: Set<string>, w: string) => [...words].some((t) => sameWord(t, w));
+  let texts = 0;
+  for (const u of level.units)
+    for (const l of u.lessons)
+      for (const e of l.exercises) {
+        if (e.type === "read") {
+          texts++;
+          const words = [...new Set(tokens(strip([e.title ?? "", ...e.text].join(" "))))].filter(
+            (w) => w.length >= 2 && !LITTLE.has(w),
+          );
+          const unknown = words.filter((w) => !knownIn(taught, w));
+          if (unknown.length) flags.push(`reading ${l.id}#${e.id}: ${unknown.join(", ")}`);
+          if (shown(u.number))
+            console.log(
+              `${unknown.length ? "!" : " "} ${l.id}#${e.id}${e.draft ? " (draft)" : ""}: ${e.text.length} sentences, ` +
+                `${e.questions.length} questions, ${words.length} words` +
+                (unknown.length
+                  ? `; not taught before it: ${unknown.map((w) => (knownIn(met, w) ? `${w} (only in a note)` : w)).join(", ")}`
+                  : ", all taught before it"),
+            );
+        }
+        for (const t of tokens(strip(vocabTexts(e).join(" ")))) taught.add(t);
+        for (const t of tokens(strip(markerTexts(e).join(" ")))) met.add(t);
+      }
+  if (!texts) console.log("No reading texts yet.");
+}
 
 // ------------------------------------------------------------- result
 

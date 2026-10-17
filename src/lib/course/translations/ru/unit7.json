@@ -2020,6 +2020,60 @@
       "Она написала книгу."
     ]
   },
+  "u7-l7.read-moj-den.questions": {
+    "en": [
+      "Does Lucia live in a dormitory?",
+      "When does Lucia get up?",
+      "Does Lucia have breakfast before her shower?",
+      "Where does Lucia study in the afternoon?",
+      "What does Lucia do at ten in the evening?",
+      "Was Lucia at the lecture yesterday?"
+    ],
+    "t": [
+      "Луция живёт в общежитии?",
+      "Во сколько Луция встаёт?",
+      "Луция завтракает, прежде чем принять душ?",
+      "Где Луция занимается после обеда?",
+      "Что Луция делает в десять вечера?",
+      "Луция вчера была на лекции?"
+    ]
+  },
+  "u7-l7.read-moj-den.questions.1.options": {
+    "en": [
+      "at seven",
+      "at eight",
+      "at ten"
+    ],
+    "t": [
+      "в семь",
+      "в восемь",
+      "в десять"
+    ]
+  },
+  "u7-l7.read-moj-den.questions.3.options": {
+    "en": [
+      "in the library",
+      "in the dormitory",
+      "in a café"
+    ],
+    "t": [
+      "в библиотеке",
+      "в общежитии",
+      "в кафе"
+    ]
+  },
+  "u7-l7.read-moj-den.questions.4.options": {
+    "en": [
+      "She goes to bed.",
+      "She has dinner.",
+      "She studies."
+    ],
+    "t": [
+      "Идёт спать.",
+      "Ужинает.",
+      "Занимается."
+    ]
+  },
   "u7-l7.speak-vcera-sme-boli.en": {
     "en": "Yesterday we were in the library.",
     "t": "Вчера мы были в библиотеке."

@@ -2028,6 +2028,60 @@
       "წიგნი დაწერა."
     ]
   },
+  "u7-l7.read-moj-den.questions": {
+    "en": [
+      "Does Lucia live in a dormitory?",
+      "When does Lucia get up?",
+      "Does Lucia have breakfast before her shower?",
+      "Where does Lucia study in the afternoon?",
+      "What does Lucia do at ten in the evening?",
+      "Was Lucia at the lecture yesterday?"
+    ],
+    "t": [
+      "ლუცია საერთო საცხოვრებელში ცხოვრობს?",
+      "რომელ საათზე დგება ლუცია?",
+      "ლუცია შხაპის მიღებამდე საუზმობს?",
+      "სად სწავლობს ლუცია შუადღის შემდეგ?",
+      "რას აკეთებს ლუცია საღამოს ათ საათზე?",
+      "ლუცია გუშინ ლექციაზე იყო?"
+    ]
+  },
+  "u7-l7.read-moj-den.questions.1.options": {
+    "en": [
+      "at seven",
+      "at eight",
+      "at ten"
+    ],
+    "t": [
+      "შვიდ საათზე",
+      "რვა საათზე",
+      "ათ საათზე"
+    ]
+  },
+  "u7-l7.read-moj-den.questions.3.options": {
+    "en": [
+      "in the library",
+      "in the dormitory",
+      "in a café"
+    ],
+    "t": [
+      "ბიბლიოთეკაში",
+      "საერთო საცხოვრებელში",
+      "კაფეში"
+    ]
+  },
+  "u7-l7.read-moj-den.questions.4.options": {
+    "en": [
+      "She goes to bed.",
+      "She has dinner.",
+      "She studies."
+    ],
+    "t": [
+      "დასაძინებლად მიდის.",
+      "ვახშმობს.",
+      "სწავლობს."
+    ]
+  },
   "u7-l7.speak-vcera-sme-boli.en": {
     "en": "Yesterday we were in the library.",
     "t": "გუშინ ბიბლიოთეკაში ვიყავით."

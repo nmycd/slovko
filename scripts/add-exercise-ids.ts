@@ -49,6 +49,8 @@ function idFor(ex: Exercise): string {
       return named(slug(ex.pairs[0].sk, 2));
     case "memorize":
       return ex.id;
+    case "read":
+      return named(slug(ex.title ?? ex.text[0], 3));
     case "listen":
     case "speak":
     case "spell":

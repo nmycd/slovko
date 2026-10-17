@@ -182,6 +182,34 @@ export type FillExercise = {
   rule?: RuleCard;
 };
 
+/**
+ * A question about a reading text, in the learner's language: yes or no (`answer` true
+ * or false), or with 2–4 `options` and `answer` the right one's index.
+ */
+export type ReadQuestion = {
+  question: string;
+  /** The sentence that answers it, its index in the text: marked there after a wrong answer. */
+  sentence: number;
+} & ({ answer: boolean; options?: undefined } | { options: string[]; answer: number });
+
+/**
+ * Read a short Slovak text and answer questions about it (tentative: see
+ * CONTENT-PIPELINE.md, "Graded reading"). Every word of it is taught before it
+ * (`npm run course:coverage` checks).
+ */
+export type ReadExercise = {
+  id: ExerciseId;
+  type: "read";
+  /** A heading in Slovak. */
+  title?: string;
+  /** The text, a sentence per item (3–8). Each is voiced on its own; "Listen" plays them in turn. */
+  text: string[];
+  /** 3–6, in the order the text answers them. */
+  questions: ReadQuestion[];
+  /** Not approved yet: played in dev mode only, and not voiced (the browser's voice reads it). */
+  draft?: boolean;
+};
+
 export type Exercise =
   | IntroExercise
   | ChoiceExercise
@@ -192,7 +220,8 @@ export type Exercise =
   | SpeakExercise
   | FillExercise
   | GrammarExercise
-  | MemorizeExercise;
+  | MemorizeExercise
+  | ReadExercise;
 
 /** "grammar" lessons open with grammar cards; "review" lessons mix earlier material. */
 export type LessonKind = "vocab" | "grammar" | "review" | "writing";
