@@ -182,7 +182,7 @@ and dictations only, and memorize rounds appear nowhere else.
 ### Graded reading (tentative)
 
 > **Tentative.** A design from October 2026 with one prototype text, A1 unit 7's,
-> played in dev mode only. Texts for the rest of the course wait for the owner's
+> open to every learner. Texts for the rest of the course wait for the owner's
 > go-ahead; expect the rules below to change.
 
 The textbook ends most lessons with a text to read and questions about it
@@ -279,7 +279,11 @@ yes/no answer is the same, or the text isn't in a review lesson.
 **The prototype**: `u7-l7#read-moj-den`, "Môj deň", Lucia's day (8 sentences,
 6 questions, 33 words: 30 taught by unit 7, and väčšinou, budík and nezvonil from
 the book's lesson 7 glossary, glossed), with its questions and meanings in all
-five languages. In dev mode: `/lesson/u7-l7?step=read-moj-den`.
+five languages. Open to every learner since 17 October 2026 (the owner's call),
+before stage 9: its sentences play in the browser's voice until their clips are
+made (about 300 characters), except those the course already voices elsewhere.
+Straight to it, with dev mode or the unlock-all switch:
+`/lesson/u7-l7?step=read-moj-den`.
 
 **Writing the rest** (for the owner's go-ahead): one writer per unit, briefed
 with the unit's lessons, the kind of text its book lesson reads and the glossary

@@ -1232,11 +1232,10 @@ export const unit7: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        // Graded reading, a prototype (dev mode only): CONTENT-PIPELINE.md, "Graded reading".
+        // Graded reading, the first text: CONTENT-PIPELINE.md, "Graded reading".
         {
           id: "read-moj-den",
           type: "read",
-          draft: true,
           title: "Môj deň",
           text: [
             "Volám sa Lucia a bývam na internáte s Emmou.",
