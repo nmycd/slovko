@@ -181,9 +181,9 @@ and dictations only, and memorize rounds appear nowhere else.
 
 ### Graded reading (tentative)
 
-> **Tentative.** A design from October 2026 with one prototype text, A1 unit 7's,
-> open to every learner. Texts for the rest of the course wait for the owner's
-> go-ahead; expect the rules below to change.
+> **Tentative.** A design from October 2026. A1 unit 7's end text is open to every
+> learner; A1's other texts (units 2–10) are drafts waiting for the owner's
+> approval, and A2's are still to write. Expect the rules below to change.
 
 The textbook ends most lessons with a text to read and questions about it
 ("Čítajte a odpovedajte": A1 lesson 7 has a singer's day and ten yes/no items).
@@ -228,7 +228,9 @@ the writing lesson: it counts towards the unit and the course like any lesson, s
 every learner reads (A1's can-do list asks for it).
 
 **How many, and where.** Two texts a unit: in A1 from unit 3, in A2 in every unit.
-A1's units 1 and 2 get one each only if their words carry a text. A2's storyline
+A1's units 1 and 2 get one each only if their words carry a text: unit 2's do
+(Lucia introduces herself, at the unit's end), unit 1's don't (set phrases and no
+verbs, so a text would be a dialogue of formulas its lessons already drill). A2's storyline
 (`research/a2-plan/story.md`) has at least two events a unit to tell (the cake
 thief and the skating in u2, Marek's fall and Emma's cold in u5…). A1 has no
 storyline, only its cast's scattered facts, so an A1 unit gets one story (Lucia's
@@ -243,6 +245,18 @@ earlier lessons and units, never one still to come, not even later in the same
 unit. A midpoint text knows half the unit's story. A2's order is story.md's; A1's
 facts are listed by lesson in `research/a1-digest/cast.md`. The gate can't see
 this: the writer keeps to it and the second reader checks it.
+
+**Questions that need the text.** A story retells what the course has shown, so a
+learner who remembers the lessons can answer without reading. Give each story at
+least one detail the course hasn't stated (Emma speaks a little Slovak, which room
+of Marek's flat is small, how Emma and Lucia get home) and ask about it, and don't
+ask what the title says. A wrong option is wrong by the text, not just missing
+from it: "the cake" is no wrong answer to "what costs two euros?" when the text
+never prices the cake. A place the course pictures (the dorm room, Marek's flat)
+is laid out as in its picture (`illustrations/README.md`). An invented detail is
+small and contradicts nothing: not the cast's facts, a later lesson, or the next
+course's story (an A1 text leaves Emma's internship search open, because A2
+settles it).
 
 Extra practice can later offer the same texts again to reread, with nothing new
 to write.
@@ -273,7 +287,7 @@ of its words as taught.
 
 **Translation.** The text stays Slovak and has no translation: understanding it is
 the exercise. The questions and options go into the catalogs like any English
-field (`u7-l7.read-moj-den.questions`, and `…questions.1.options` for question 1's
+field (`u7-citanie-budik.read-lucia-a-budik.questions`, and `…questions.1.options` for question 1's
 options, counting from 0), and so do the new words' meanings
 (`…glosses`); `npm run i18n:sync` adds them for uk, ru, uz and ka. A translated
 question mustn't quote the text's Slovak.
@@ -294,13 +308,36 @@ false answer; each glossed word a word of the text, once, with a meaning. Hints
 when a sentence passes 100 characters, the questions go back in the text, or every
 yes/no answer is the same.
 
-**The prototype**: the lesson `u7-citanie-budik`, "Lucia a budík", Lucia's day
+**Second reader.** Before texts ship, someone who didn't write them reads them all,
+with each unit's Slovak in course order, A1's `cast.md` and A2's `story.md`.
+They check the Slovak itself, and every form against the lesson that teaches it,
+since the gate checks words, not grammar (no locative before A1's u8-l5, no past
+before u7-l5, no budem before u10-budem). They check that each question has one
+right answer, in the sentence it names, the plot against each text's place, and
+the glosses. On A1's sixteen it found no wrong Slovak and no early form, and caught
+a text whose yes/no answers were all no, a room laid out against its picture, a
+menu that read as one main course, and questions the lessons alone answered.
+
+**A1's texts.** The prototype is `u7-citanie-budik`, "Lucia a budík", Lucia's day
 (8 sentences, 6 questions, 31 words: 28 taught by unit 7, and väčšinou, budík and
-nezvonil from the book's lesson 7 glossary, glossed), with its questions and
-meanings in all five languages, between the writing lesson and the review. Open to
-every learner since 17 October 2026 (the owner's call), before stage 9: its
-sentences play in the browser's voice until their clips are made, except those the
-course already voices elsewhere. Unit 7's second text is still to write.
+nezvonil from the book's lesson 7 glossary, glossed), between the writing lesson
+and the review. It has been open to every learner since 17 October 2026 (the
+owner's call), before stage 9: its sentences play in the browser's voice until
+their clips are made, except those the course already voices elsewhere. The other
+sixteen were written the same day as drafts, translated, and checked by the gate
+and a second reader:
+
+| Unit | Around the middle: an everyday text | At the end: a story |
+| --- | --- | --- |
+| 2 | (one text only) | Ja som Lucia: Lucia introduces herself |
+| 3 | Vitajte na internáte!: the dorm's notice (after u3-l3) | Marekov byt: Emma and Lucia at Marek's new flat |
+| 4 | Naše mesto: a town leaflet (after u4-l4) | Emmina rodina: Emma's family photos |
+| 5 | Všetko je lacné!: a clothes-shop sale (after u5-l3) | Oslava: Lucia's party |
+| 6 | Dnes varíme: a restaurant's menu board (after u6-l3) | Ideme na večeru: Tomáš takes Emma and Lucia to dinner |
+| 7 | Pre študentov: a notice of class changes (after u7-l3) | Lucia a budík (the prototype) |
+| 8 | Stáž: an internship ad (after u8-rok) | Emma má pohovor: Emma's interview |
+| 9 | Pozvánka: a conference invitation (after u9-l2) | Emma na konferencii: the conference, ill on day two |
+| 10 | Inzeráty: small ads (after u10-l2) | Cez víkend: Lucia in the paper, weekend plans |
 
 **Writing the rest** (for the owner's go-ahead): one writer per unit, briefed
 with the unit's lessons, the kind of text its book lesson reads and the glossary
