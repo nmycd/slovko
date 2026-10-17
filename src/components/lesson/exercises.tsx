@@ -6,6 +6,7 @@ import { useApp } from "@/components/app-provider";
 import { AudioButton } from "@/components/lesson/audio-button";
 import { RichText } from "@/components/lesson/rich-text";
 import { checkMemorized, checkSpoken, shuffle, toTiles, type CheckResult, type MarkedWord } from "@/lib/answers";
+import { useHint } from "@/lib/hint-pref";
 import { playSlovak, playTile, preloadLesson, stopSlovak, useSlovakPlaying } from "@/lib/audio";
 import {
   isSilentTile,
@@ -722,7 +723,8 @@ function TypedAnswer({
   target,
 }: Omit<Props<unknown>, "exercise"> & { rows: number; placeholder: string; target: string }) {
   const { t } = useApp();
-  const [hint, setHint] = useState(false);
+  // On or off as the learner last left it (on this device).
+  const [hint, setHint] = useHint();
   const input = useRef<HTMLTextAreaElement>(null);
   const caret = useRef<number | null>(null);
   const text = typeof answer === "string" ? answer : "";
@@ -959,7 +961,8 @@ export function MemorizeView({
   const typed = Array.isArray(answer) ? (answer as string[]) : words.map(() => "");
   const [phase, setPhase] = useState<"study" | "hiding" | "write">(studied ? "write" : "study");
   const [order, setOrder] = useState(() => words.map((_, i) => i));
-  const [hint, setHint] = useState(false);
+  // On or off as the learner last left it (on this device).
+  const [hint, setHint] = useHint();
   const inputs = useRef<(HTMLInputElement | null)[]>([]);
   const focused = useRef(0);
   const caret = useRef<number | null>(null);
