@@ -42,7 +42,7 @@ export const ka: Messages = {
   "dictionary.grammar": "გრამატიკა",
   "dictionary.none": "ვერაფერი მოიძებნა.",
   "practice.title": "დამატებითი პრაქტიკა",
-  "practice.grammar": "გრამატიკის გამეორება",
+  "practice.grammar": "გრამატიკული ცნობარი",
   "practice.writing": "წერის პრაქტიკა",
   "practice.speaking": "გამოთქმის პრაქტიკა",
   "practice.done.title": "ვარჯიში დასრულდა",

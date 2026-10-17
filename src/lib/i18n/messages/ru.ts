@@ -38,7 +38,7 @@ export const ru: Messages = {
   "dictionary.grammar": "Грамматика",
   "dictionary.none": "Ничего не найдено.",
   "practice.title": "Дополнительная практика",
-  "practice.grammar": "Повторение грамматики",
+  "practice.grammar": "Грамматический справочник",
   "practice.writing": "Практика письма",
   "practice.speaking": "Практика произношения",
   "practice.done.title": "Практика завершена",

@@ -14,7 +14,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/grammar/[lessonId]">): Promise<Metadata> {
   const found = findLesson((await params).lessonId);
-  return { title: found ? `${found.lesson.title} (${found.lesson.titleEn})` : "Grammar review" };
+  return { title: found ? `${found.lesson.title} (${found.lesson.titleEn})` : "Grammar reference" };
 }
 
 export default function GrammarPage({ params }: PageProps<"/grammar/[lessonId]">) {

@@ -42,7 +42,7 @@ export const en = {
   "dictionary.grammar": "Grammar",
   "dictionary.none": "Nothing found.",
   "practice.title": "Extra practice",
-  "practice.grammar": "Grammar review",
+  "practice.grammar": "Grammar reference",
   "practice.writing": "Writing practice",
   "practice.speaking": "Pronunciation practice",
   "practice.done.title": "Practice done",

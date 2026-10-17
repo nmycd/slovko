@@ -42,7 +42,7 @@ export const uz: Messages = {
   "dictionary.grammar": "Grammatika",
   "dictionary.none": "Hech narsa topilmadi.",
   "practice.title": "Qoʻshimcha mashqlar",
-  "practice.grammar": "Grammatikani takrorlash",
+  "practice.grammar": "Grammatika maʼlumotnomasi",
   "practice.writing": "Yozish mashqi",
   "practice.speaking": "Talaffuz mashqi",
   "practice.done.title": "Mashq tugadi",
