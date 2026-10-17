@@ -92,20 +92,21 @@ function lessonClips(lesson: Lesson): Clip[] {
   });
 }
 
-/** Memorize rounds: about this many letters to type a round, in 2 to 5 words. */
+/** Memorize rounds: about this many letters to type a round, in 2 to 5 words. A1's are shorter. */
 const ROUND = { letters: 36, minWords: 2, maxWords: 5 };
+const roundLetters = (course: CourseId) => (course === "a1" ? 24 : ROUND.letters);
 
 /** What a word costs to type: its letters and digits (spaces and punctuation aren't graded). */
 const typingCost = (text: string) => (text.match(/[\p{L}\p{N}]/gu) ?? []).length;
 
 /**
  * A writing lesson with its memorize rounds' words, dealt from the pool in the order
- * `deal` shuffled it to. Each round gets about the same typing, `ROUND.letters`: more
+ * `deal` shuffled it to. Each round gets about the same typing, `letters`: more
  * short words ("byt"), fewer long ones ("Koľko máš rokov?"). A round takes, first fit,
  * the next words that keep it within a tenth over, and closes once within a tenth under.
  * Rounds the pool can't fill with two words are left out.
  */
-function dealWords(lesson: Lesson, deal: number[]): Lesson {
+function dealWords(lesson: Lesson, deal: number[], letters: number): Lesson {
   const pool = lesson.wordPool;
   if (!pool?.length) return lesson;
   const left = deal.map((i) => pool[i]);
@@ -114,13 +115,13 @@ function dealWords(lesson: Lesson, deal: number[]): Lesson {
     let cost = 0;
     for (let k = 0; k < left.length && words.length < ROUND.maxWords; ) {
       const next = typingCost(left[k].sk);
-      if (words.length >= ROUND.minWords && cost + next > ROUND.letters * 1.1) {
+      if (words.length >= ROUND.minWords && cost + next > letters * 1.1) {
         k++;
         continue;
       }
       words.push(...left.splice(k, 1));
       cost += next;
-      if (words.length >= ROUND.minWords && cost >= ROUND.letters * 0.9) break;
+      if (words.length >= ROUND.minWords && cost >= letters * 0.9) break;
     }
     return words;
   };
@@ -251,7 +252,10 @@ function Player({
   // Writing practice: the memorize rounds' words are dealt afresh each time the lesson
   // starts (the same pool in every language, so a language switch keeps the deal).
   const [deal] = useState(() => shuffle((lessons.en.wordPool ?? []).map((_, i) => i)));
-  const lesson = useMemo(() => dealWords(lessons[locale], deal), [lessons, locale, deal]);
+  const lesson = useMemo(
+    () => dealWords(lessons[locale], deal, roundLetters(courseId)),
+    [lessons, locale, deal, courseId],
+  );
   const lessonId = lesson.id;
 
   const [queue, setQueue] = useState<Item[]>(() =>
