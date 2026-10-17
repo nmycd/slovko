@@ -62,6 +62,7 @@ function exerciseFields(ex: Exercise): Record<string, Field> {
       return {
         questions: ex.questions.map((q) => q.question),
         ...Object.fromEntries(ex.questions.flatMap((q, i) => (q.options ? [[`questions.${i}.options`, q.options]] : []))),
+        ...(ex.glosses?.length ? { glosses: ex.glosses.map((g) => g.en) } : {}),
       };
     case "grammar":
       return {
@@ -150,12 +151,14 @@ function localizeExercise(ex: Exercise, tr: <T extends Field>(field: string, fal
       return ex;
     case "read": {
       const questions = tr("questions", ex.questions.map((q) => q.question));
+      const glosses = ex.glosses && tr("glosses", ex.glosses.map((g) => g.en));
       return {
         ...ex,
         questions: ex.questions.map((q, i): ReadQuestion => {
           const question = questions[i] ?? q.question;
           return q.options ? { ...q, question, options: tr(`questions.${i}.options`, q.options) } : { ...q, question };
         }),
+        ...(ex.glosses && glosses ? { glosses: ex.glosses.map((g, i) => ({ ...g, en: glosses[i] ?? g.en })) } : {}),
       };
     }
     case "match": {

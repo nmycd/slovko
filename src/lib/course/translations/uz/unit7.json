@@ -2020,19 +2020,19 @@
   "u7-l7.read-moj-den.questions": {
     "en": [
       "Does Lucia live in a dormitory?",
-      "When does Lucia get up?",
+      "When does Lucia usually get up?",
       "Does Lucia have breakfast before her shower?",
       "Where does Lucia study in the afternoon?",
-      "What does Lucia do at ten in the evening?",
-      "Was Lucia at the lecture yesterday?"
+      "Does Lucia go to bed at ten?",
+      "Why wasn't Lucia at the lecture yesterday?"
     ],
     "t": [
       "Lusiya yotoqxonada yashaydimi?",
-      "Lusiya soat nechada turadi?",
+      "Lusiya odatda soat nechada turadi?",
       "Lusiya dush qabul qilishdan oldin nonushta qiladimi?",
       "Lusiya tushdan keyin qayerda dars qiladi?",
-      "Lusiya kechqurun soat oʻnda nima qiladi?",
-      "Lusiya kecha maʼruzada boʻlganmi?"
+      "Lusiya soat oʻnda uxlagani yotadimi?",
+      "Nega Lusiya kecha maʼruzada boʻlmadi?"
     ]
   },
   "u7-l7.read-moj-den.questions.1.options": {
@@ -2059,16 +2059,28 @@
       "kafeda"
     ]
   },
-  "u7-l7.read-moj-den.questions.4.options": {
+  "u7-l7.read-moj-den.questions.5.options": {
     "en": [
-      "She goes to bed.",
-      "She has dinner.",
-      "She studies."
+      "Her alarm clock didn't ring.",
+      "She was ill.",
+      "She was in the library."
     ],
     "t": [
-      "Uxlagani yotadi.",
-      "Kechki ovqat qiladi.",
-      "Dars qiladi."
+      "Budilnik jiringlamadi.",
+      "U kasal edi.",
+      "U kutubxonada edi."
+    ]
+  },
+  "u7-l7.read-moj-den.glosses": {
+    "en": [
+      "usually, most days",
+      "didn't ring (zvoniť = to ring)",
+      "alarm clock"
+    ],
+    "t": [
+      "odatda, koʻpincha",
+      "jiringlamadi (zvoniť = jiringlamoq)",
+      "budilnik"
     ]
   },
   "u7-l7.speak-vcera-sme-boli.en": {

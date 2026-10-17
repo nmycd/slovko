@@ -181,6 +181,7 @@ export const en = {
   "ex.memorize.score": "{score}% right",
   "ex.read.title": "Read and answer",
   "ex.read.tap": "Tap a sentence to hear it.",
+  "ex.read.newWords": "Highlighted words are new: point at one or tap it to see what it means.",
   "ex.read.listen": "Listen",
   "ex.read.stop": "Stop",
   "ex.read.yes": "Yes",

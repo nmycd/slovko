@@ -193,9 +193,16 @@ export type ReadQuestion = {
 } & ({ answer: boolean; options?: undefined } | { options: string[]; answer: number });
 
 /**
+ * A word of a reading text the course hasn't taught yet (one from the book's glossary), as
+ * the text has it ("nezvonil"), and its meaning in our own words: highlighted in the text,
+ * the meaning shown on hover or tap.
+ */
+export type ReadGloss = { sk: string; en: string };
+
+/**
  * Read a short Slovak text and answer questions about it (tentative: see
- * CONTENT-PIPELINE.md, "Graded reading"). Every word of it is taught before it
- * (`npm run course:coverage` checks).
+ * CONTENT-PIPELINE.md, "Graded reading"). Its words are taught before it, or come from
+ * the book's glossary and are glossed (`npm run course:coverage` checks).
  */
 export type ReadExercise = {
   id: ExerciseId;
@@ -206,6 +213,8 @@ export type ReadExercise = {
   text: string[];
   /** 3–6, in the order the text answers them. */
   questions: ReadQuestion[];
+  /** Every word of the text not taught before it (`npm run course:coverage` checks). */
+  glosses?: ReadGloss[];
   /** Not approved yet: played in dev mode only, and not voiced (the browser's voice reads it). */
   draft?: boolean;
 };

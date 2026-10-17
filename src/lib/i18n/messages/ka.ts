@@ -181,6 +181,7 @@ export const ka: Messages = {
   "ex.memorize.score": "{score}% სწორია",
   "ex.read.title": "წაიკითხეთ და უპასუხეთ",
   "ex.read.tap": "შეეხეთ წინადადებას, რომ მოისმინოთ.",
+  "ex.read.newWords": "გამოყოფილი სიტყვები ახალია: მნიშვნელობის სანახავად მიიტანეთ მასზე კურსორი ან შეეხეთ.",
   "ex.read.listen": "მოსმენა",
   "ex.read.stop": "შეჩერება",
   "ex.read.yes": "დიახ",

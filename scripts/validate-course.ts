@@ -269,6 +269,15 @@ function checkExercise(where: string, ex: Exercise) {
       );
       const yesNo = ex.questions.filter((q) => !q.options).map((q) => q.answer);
       hint(where, yesNo.length < 3 || new Set(yesNo).size > 1, "every yes or no question has the same answer");
+      // Glossed words, highlighted where they stand in the text (course:coverage checks which need one).
+      const whole = [ex.title ?? "", ...ex.text].join(" ");
+      for (const g of ex.glosses ?? []) {
+        slovak(where, g.sk);
+        check(where, g.en.trim(), `gloss "${g.sk}" has no meaning`);
+        const word = g.sk.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+        check(where, new RegExp(`(?<!\\p{L})${word}(?!\\p{L})`, "iu").test(whole), `gloss "${g.sk}" isn't a word of the text`);
+      }
+      check(where, unique((ex.glosses ?? []).map((g) => g.sk)), "a word is glossed twice");
       break;
     }
   }
@@ -383,6 +392,7 @@ const flatten = (f: Field): string[] =>
 const PARALLEL_LISTS = [
   "options",
   "questions",
+  "glosses",
   "traps",
   "pairs",
   "body",

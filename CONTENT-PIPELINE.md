@@ -189,8 +189,9 @@ The textbook ends most lessons with a text to read and questions about it
 ("Čítajte a odpovedajte": A1 lesson 7 has a singer's day and ten yes/no items).
 The course had nothing like it: every exercise is one sentence. The book's texts
 can't be copied, and there are no openly licensed graded Slovak readers to use
-(StoryWeaver has three children's stories), so we write our own, from words the
-course has already taught.
+(StoryWeaver has three children's stories), so we write our own: from words the
+course has already taught, and words of the book's glossaries, highlighted with
+their meaning.
 
 **The exercise**, `read` ([types.ts](src/lib/course/types.ts)):
 
@@ -202,10 +203,14 @@ course has already taught.
   them: yes or no (`answer: true` or `false`), or with 2–4 `options` (`answer`, the
   right one's index). Each names the `sentence` that answers it (its index in
   `text`, from 0). Mix the two kinds, and both yes and no.
+- **New words**: every word the course hasn't taught by then is listed in
+  `glosses`, as the text has it ("nezvonil"), with its meaning in our own words.
 - **On screen** (`ReadView` in [exercises.tsx](src/components/lesson/exercises.tsx)):
   the text in a card, the questions under it. Tapping a sentence plays it;
   "Listen" plays the title and every sentence in turn, marking the one being read.
   Options are shuffled (yes stays before no); Check needs every question answered.
+  A glossed word is highlighted, and its meaning shows above it on hover, or on a
+  tap or Tab (a tap on it shows the meaning instead of playing the sentence).
 - **Graded like choice**: right only when every answer is, and the footer says
   "4 of 6 right". After Check each question shows its right option, and the
   sentence that answers a missed one is marked with the question's number, an
@@ -229,22 +234,35 @@ allow it; there's no number to aim for. The choices weighed:
 Extra practice can later offer the same texts again to reread, with nothing new
 to write.
 
-**Keeping a text within what's taught.** Stage 3's coverage gate has a section
-for it: `npm run -s course:coverage -- u7`, part 5, checks every word of each
-text against the course's Slovak before the text (earlier lessons, the exercises
-before it in its lesson, and earlier courses for A2). Forms of one word match by
-stem (vstáva and vstávam, Emmou and Emma). A word never taught is flagged, and so
-is one only mentioned in a note (obedujem in u7-l3): rephrase with a taught word,
-or teach the word first. The gate can't see grammar: use only forms the unit and
-earlier ones drill, in the course's own phrasing (*na* internáte, as u3-l1 has
-it, not *v* internáte). A text teaches nothing new, so the gate counts none of
-its words as taught.
+**What a text may use.** The words the course has taught before it, and, as an
+extended vocabulary, the book's glossary words of the unit's book lesson and the
+earlier ones (an A2 text: all of A1's too), glossed. The glossaries are the
+inventories' `glossary-LN.tsv` (stage 1; A1's in `research/comparison/kk1/`,
+A2's in `research/inventory/a2/`), local only. Only their Slovak guides the
+writer: the book's English glosses never go into the course, so each meaning is
+written afresh, and the text itself is ours, never the book's. Keep the new words
+few (a handful a text), so the text stays readable.
+
+Stage 3's coverage gate checks it: `npm run -s course:coverage -- u7`, part 5,
+takes every word of each text and looks for it in the course's Slovak before the
+text (earlier lessons, the exercises before it in its lesson, earlier courses for
+A2). Forms of one word match by stem (vstáva and vstávam, Emmou and Emma), a
+negated verb without its ne- too. It flags a word that isn't taught and isn't
+glossed (one only mentioned in a note, like obedujem in u7-l3, counts as not
+taught), a glossed word the course taught before (it isn't new), and a glossed
+word in no glossary up to the unit. Fix it by rephrasing, glossing, or teaching
+the word first. Without the local inventory it still checks taught and glossed,
+and says it skipped the glossary. The gate can't see grammar: use only forms the
+unit and earlier ones drill, in the course's own phrasing (*na* internáte, as
+u3-l1 has it, not *v* internáte). A text teaches nothing, so the gate counts none
+of its words as taught.
 
 **Translation.** The text stays Slovak and has no translation: understanding it is
 the exercise. The questions and options go into the catalogs like any English
 field (`u7-l7.read-moj-den.questions`, and `…questions.1.options` for question 1's
-options, counting from 0); `npm run i18n:sync` adds them for uk, ru, uz and ka.
-A translated question mustn't quote the text's Slovak.
+options, counting from 0), and so do the new words' meanings
+(`…glosses`); `npm run i18n:sync` adds them for uk, ru, uz and ka. A translated
+question mustn't quote the text's Slovak.
 
 **Drafts.** A new text is written with `draft: true` until the owner approves it.
 Dev-mode accounts play it; everyone else's lesson leaves it out. It isn't voiced:
@@ -254,18 +272,20 @@ stage 9.
 
 **Checks** (`validate:course`): 3–8 sentences, 3–6 questions, each pointing at a
 sentence of the text, 2–4 unique options with the answer among them or a true or
-false answer. Hints when a sentence passes 100 characters, the questions go back
-in the text, every yes/no answer is the same, or the text isn't in a review
-lesson.
+false answer; each glossed word a word of the text, once, with a meaning. Hints
+when a sentence passes 100 characters, the questions go back in the text, every
+yes/no answer is the same, or the text isn't in a review lesson.
 
 **The prototype**: `u7-l7#read-moj-den`, "Môj deň", Lucia's day (8 sentences,
-6 questions, every word taught by unit 7), with its questions in all five
-languages. In dev mode: `/lesson/u7-l7?step=read-moj-den`.
+6 questions, 33 words: 30 taught by unit 7, and väčšinou, budík and nezvonil from
+the book's lesson 7 glossary, glossed), with its questions and meanings in all
+five languages. In dev mode: `/lesson/u7-l7?step=read-moj-den`.
 
 **Writing the rest** (for the owner's go-ahead): one writer per unit, briefed
-with the unit's lessons and the kind of text its book lesson reads; they run part
-5 of the gate until it's clean. A second reader checks the Slovak, and that each
-question has exactly one answer in the text. Then translation (stage 5), all as
+with the unit's lessons, the kind of text its book lesson reads and the glossary
+words it may use; they run part 5 of the gate until it's clean. A second reader
+checks the Slovak, that each question has exactly one answer in the text, and
+that no meaning echoes the book's gloss. Then translation (stage 5), all as
 drafts; the owner reads them in dev mode; approved texts lose `draft` and get
 their audio (about 3,000 characters for A1's ten).
 
@@ -317,8 +337,8 @@ and a fifth checks the unit's reading texts:
 4. **Checklist.** Each outside-standard item is placed (`in`), the lessons named
    exist, and its probe matches in them, so the record can't go stale; `open`
    items stay flagged.
-5. **Reading texts** (tentative). Every word of each text was taught before it
-   (stage 2, "Graded reading").
+5. **Reading texts** (tentative). Every word of each text was taught before it,
+   or is a book glossary word and glossed (stage 2, "Graded reading").
 
 It exits with code 1 when anything is flagged. Without the local inventory
 (`research/` isn't in git) parts 1 and 3 are skipped with a note and the rest
@@ -726,14 +746,15 @@ These follow from the content; there's nothing to run.
 | The exercises in a lesson (add, remove, reorder) | `npm run course:ids` for new ones; `npm run plan:spelling`. Nothing else shifts: translations, `ref`s and pictures follow exercise ids. A removed exercise's picture fails `validate:course` until its entry leaves `map-uN.json` and `illustrations.json` |
 | An exercise's lesson (moving it) | Its pointers change lesson (`u1-l1#…` → `u1-l2#…`): update `ref`s and picture entries as `validate:course` says, and move its translation entries before `npm run i18n:sync` |
 | A lesson's pictures | Edit `map-uN.json`, `build-plan.ts`, then `render-plan.ts` |
-| Words a reading text uses (an intro card removed or moved after it) | `npm run -s course:coverage`, part 5: rephrase the text, or teach the word before it |
+| Words a reading text uses (an intro card removed or moved after it, or a new one before it) | `npm run -s course:coverage`, part 5: rephrase the text, gloss the word, or drop a gloss for a word now taught |
 | Lessons named in a level's checklist (renamed, moved, rewritten) | `npm run -s course:coverage`: it names each item whose lessons or probe no longer hold; update `in` in `levels/<level>.ts` |
 
 ## Never in git, never to the model
 
 - The textbook PDF and its crops (`illustrations/book-refs/`).
 - The textbook inventories, points and coverage decisions (`research/`, stage 1),
-  and anything quoted from them.
+  and anything quoted from them: a reading text's glossed meanings are written
+  afresh, never taken from the glossaries' English.
 - The style references (`illustrations/style-refs/`): pages from Beatrice
   Alemagna's *On a Magical Do-Nothing Day*. Fine for finding a look; before
   commercial use, replace them with a style sheet made from our own renders

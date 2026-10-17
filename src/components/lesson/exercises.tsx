@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { BookIcon, EyeIcon, EyeOffIcon, MicIcon, SpeakerIcon, StopIcon } from "@/components/icons";
 import { useApp } from "@/components/app-provider";
 import { AudioButton } from "@/components/lesson/audio-button";
@@ -30,6 +30,7 @@ import type {
   MatchExercise,
   MemorizeExercise,
   ReadExercise,
+  ReadGloss,
   ReadQuestion,
   SpeakExercise,
   SpellExercise,
@@ -270,16 +271,118 @@ export function readOrders(questions: ReadQuestion[], order: number[]): number[]
   });
 }
 
+/** A piece of a reading text: plain, or a word the course hasn't taught yet, with its meaning. */
+type Run = { text: string; meaning?: string };
+
+/** A text cut where its glossed words are: each one where it stands as a whole word, in any case. */
+function glossRuns(text: string, glosses: ReadGloss[]): Run[] {
+  const found = glosses
+    .flatMap((g) => {
+      const word = g.sk.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      return [...text.matchAll(new RegExp(`(?<!\\p{L})${word}(?!\\p{L})`, "giu"))].map((m) => ({
+        start: m.index,
+        end: m.index + m[0].length,
+        meaning: g.en,
+      }));
+    })
+    .sort((a, b) => a.start - b.start);
+  const runs: Run[] = [];
+  let at = 0;
+  for (const f of found) {
+    if (f.start < at) continue; // overlaps the one before
+    if (f.start > at) runs.push({ text: text.slice(at, f.start) });
+    runs.push({ text: text.slice(f.start, f.end), meaning: f.meaning });
+    at = f.end;
+  }
+  if (at < text.length) runs.push({ text: text.slice(at) });
+  return runs;
+}
+
+/**
+ * A word of a reading text the course hasn't taught yet, highlighted. Its meaning shows
+ * above it while the mouse is over it, and while it has the focus: a tap or Tab gives it
+ * the focus, a tap elsewhere takes it away. A tap shows the meaning instead of playing the
+ * sentence. The bubble opens to the left when there's no room on the right.
+ */
+function GlossWord({ text, meaning }: { text: string; meaning: string }) {
+  const id = useId();
+  const word = useRef<HTMLSpanElement>(null);
+  const [hover, setHover] = useState(false);
+  const [focus, setFocus] = useState(false);
+  const [left, setLeft] = useState(false);
+  const place = () => {
+    const box = word.current?.getBoundingClientRect();
+    if (box) setLeft(box.left + 240 > window.innerWidth);
+  };
+  // Some phones keep the focus on a tap outside: take it away there.
+  useEffect(() => {
+    if (!focus) return;
+    const away = (e: PointerEvent) => {
+      if (!word.current?.contains(e.target as Node)) word.current?.blur();
+    };
+    document.addEventListener("pointerdown", away);
+    return () => document.removeEventListener("pointerdown", away);
+  }, [focus]);
+  return (
+    <span
+      ref={word}
+      tabIndex={0}
+      aria-describedby={id}
+      onPointerEnter={(e) => {
+        if (e.pointerType !== "mouse") return;
+        place();
+        setHover(true);
+      }}
+      onPointerLeave={(e) => {
+        if (e.pointerType === "mouse") setHover(false);
+      }}
+      onFocus={() => {
+        place();
+        setFocus(true);
+      }}
+      onBlur={() => setFocus(false)}
+      onClick={(e) => {
+        e.stopPropagation();
+        word.current?.focus();
+      }}
+      onKeyDown={(e) => {
+        if (e.key === "Escape") word.current?.blur();
+        if (e.key !== "Enter" && e.key !== " ") return;
+        e.preventDefault();
+        e.stopPropagation();
+      }}
+      className="relative cursor-help rounded-sm bg-gold/25 box-decoration-clone underline decoration-gold decoration-dotted decoration-2 underline-offset-4 outline-none focus-visible:ring-2 focus-visible:ring-accent"
+    >
+      {text}
+      <span
+        id={id}
+        role="tooltip"
+        hidden={!(hover || focus)}
+        className={`pointer-events-none absolute bottom-full z-10 mb-1.5 w-max max-w-56 rounded-lg bg-text px-2.5 py-1.5 font-sans text-sm leading-snug font-medium whitespace-normal text-bg no-underline shadow-lg ${
+          left ? "right-0" : "left-0"
+        }`}
+      >
+        {meaning}
+      </span>
+    </span>
+  );
+}
+
 /**
  * Graded reading: a short Slovak text, then questions about it in the learner's language,
  * yes or no or with options. A tapped sentence plays; "Listen" plays the heading and every
  * sentence in turn, marking the one being read. `answer` holds each question's chosen
  * option (yes 0, no 1; -1 while unanswered). Once checked, the sentence that answers a
- * missed question is marked with the question's number.
+ * missed question is marked with the question's number. Words not taught yet are
+ * highlighted, with their meaning on hover or tap (`GlossWord`).
  */
 export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<ReadExercise> & Shuffled) {
   const { t } = useApp();
-  const { title, text, questions } = exercise;
+  const { title, text, questions, glosses = [] } = exercise;
+  const glossed = (text: string) =>
+    glossRuns(text, glosses).map((run, i) =>
+      run.meaning ? <GlossWord key={i} text={run.text} meaning={run.meaning} /> : <Fragment key={i}>{run.text}</Fragment>,
+    );
   const picked = Array.isArray(answer) ? (answer as number[]) : questions.map(() => -1);
   const orders = readOrders(questions, order);
   // What "Listen" reads: the heading, then the sentences.
@@ -359,7 +462,7 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
           </button>
           {title && (
             <h2 lang="sk" className="font-serif text-xl font-semibold sm:text-2xl">
-              {line(0, title)}
+              {line(0, glossed(title))}
             </h2>
           )}
         </div>
@@ -372,7 +475,7 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
                 {line(
                   i + first,
                   <>
-                    {sentence}
+                    {glossed(sentence)}
                     {numbers?.map((n) => (
                       <sup
                         key={n}
@@ -390,7 +493,10 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
             );
           })}
         </p>
-        <p className="font-sans text-sm text-muted">{t("ex.read.tap")}</p>
+        <p className="font-sans text-sm text-muted">
+          {t("ex.read.tap")}
+          {glosses.length > 0 && ` ${t("ex.read.newWords")}`}
+        </p>
       </article>
       <ol className="space-y-5">
         {questions.map((q, k) => (

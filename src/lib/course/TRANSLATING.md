@@ -37,6 +37,7 @@ moved, so its translations stay with it.
 | `.distractors` | Extra wrong tiles for the above | 1–3 single words, **not** in `answers[0]`, plausibly wrong (wrong case, gender, tense; in Uzbek and Georgian, a wrong ending on the same word works well). |
 | `.pairs` | Native side of a matching exercise | Same number and order; all unique. |
 | `.questions`, `.questions.N.options` | Questions about a Slovak reading text, and the options of question N (counting from 0) | Same number and order. The text itself isn't translated: don't quote its Slovak in a question. |
+| `.glosses` | Meanings of a reading text's new words, shown when the learner points at one | Same number and order. Short: the meaning in this sentence. Keep any Slovak in brackets as is. |
 | `.title`, `.body`, `.table.*`, `.examples` | Grammar card | See below. |
 
 ## Adapt, don't calque

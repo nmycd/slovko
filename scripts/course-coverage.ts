@@ -16,7 +16,8 @@
 //   3. Points: each textbook lesson's grammar, situations and functions, found by
 //      their markers (needs the local inventory).
 //   4. Checklist: the outside standard's items, each where the level says it's taught.
-//   5. Reading texts: every word of each text taught before it.
+//   5. Reading texts: each word of a text taught before it, or from the book's glossary
+//      and glossed.
 //
 // The inventory is derived from a copyrighted book, so it lives in git-ignored
 // research/ and may be missing: then 1 and 3 are skipped with a note. Exits with
@@ -493,32 +494,75 @@ function sameWord(a: string, b: string) {
   return Object.entries(IRREGULAR).some(([word, forms]) => [word, ...forms].includes(a) && [word, ...forms].includes(b));
 }
 
-heading("5. Reading texts: every word taught before the text (a miss is flagged)");
+heading("5. Reading texts: each word taught before the text, or from the book's glossary and glossed");
 {
   // Words the learner has met so far, in course order: taught (vocabulary), and also
   // only mentioned (in a note or a grammar card's text).
   const taught = new Set(vocabRows.filter((r) => r.prior).flatMap((r) => tokens(r.text)));
   const met = new Set(markRows.filter((r) => r.prior).flatMap((r) => tokens(r.text)));
-  const knownIn = (words: Set<string>, w: string) => [...words].some((t) => sameWord(t, w));
+  // A negated verb (nebola, nezvonil) is also looked up without its ne-.
+  const forms = (w: string) => (w.startsWith("ne") && w.length > 4 ? [w, w.slice(2)] : [w]);
+  const knownIn = (words: Set<string>, w: string) => forms(w).some((f) => [...words].some((t) => sameWord(t, f)));
+
+  // The book's glossaries are a text's extended vocabulary: words from its unit's book
+  // lesson and earlier ones (an earlier level's all count), shown glossed. Only their
+  // Slovak is read: the book's English stays out of the course.
+  const glossaryWords = (dir: string | undefined, lessons: number[]) =>
+    lessons.flatMap((n) => {
+      const file = dir && join(dir, `glossary-L${n}.tsv`);
+      return file && existsSync(file) ? readTsv(file).flatMap(([sk = ""]) => tokens(sk)) : [];
+    });
+  const priorGlossary = priorLevels.flatMap((p) =>
+    p.textbook ? glossaryWords(resolve(p.textbook.inventory), p.textbook.lessons.map((l) => l.lesson)) : [],
+  );
+  const glossaryFor = new Map<number, string[]>();
+  const glossary = (unit: number) => {
+    if (!glossaryFor.has(unit)) {
+      const lessons = (level.textbook?.lessons ?? []).filter((l) => l.unit <= unit).map((l) => l.lesson);
+      const words = [...new Set([...priorGlossary, ...glossaryWords(haveInventory ? inventory! : undefined, lessons)])];
+      glossaryFor.set(unit, words.filter((w) => w.length >= 2 && !LITTLE.has(w)));
+    }
+    return glossaryFor.get(unit)!;
+  };
+  const inGlossary = (unit: number, w: string) =>
+    forms(w).some((f) => glossary(unit).some((g) => findWord(new Map([[f, undefined as unknown as Row]]), g) !== undefined || sameWord(f, g)));
+  if (!haveInventory)
+    console.log("No textbook inventory: glossed words aren't checked against the book's glossary.");
+
   let texts = 0;
   for (const u of level.units)
     for (const l of u.lessons)
       for (const e of l.exercises) {
         if (e.type === "read") {
           texts++;
+          const where = `${l.id}#${e.id}`;
           const words = [...new Set(tokens(strip([e.title ?? "", ...e.text].join(" "))))].filter(
             (w) => w.length >= 2 && !LITTLE.has(w),
           );
-          const unknown = words.filter((w) => !knownIn(taught, w));
-          if (unknown.length) flags.push(`reading ${l.id}#${e.id}: ${unknown.join(", ")}`);
-          if (shown(u.number))
+          const glossed = new Set((e.glosses ?? []).flatMap((g) => tokens(g.sk)));
+          const problems: string[] = [];
+          const shownGlossed: string[] = [];
+          for (const w of words) {
+            const isTaught = knownIn(taught, w);
+            if (isTaught && glossed.has(w)) problems.push(`${w} is glossed but taught before`);
+            else if (!isTaught && !glossed.has(w))
+              problems.push(
+                `${w} isn't taught before it${knownIn(met, w) ? " (only in a note)" : ""}: ` +
+                  (!haveInventory || inGlossary(u.number, w) ? "gloss it" : "not in the book's glossary either"),
+              );
+            else if (!isTaught && haveInventory && !inGlossary(u.number, w))
+              problems.push(`${w} is glossed, but not in the book's glossary up to this unit`);
+            else if (!isTaught) shownGlossed.push(w);
+          }
+          for (const p of problems) flags.push(`reading ${where}: ${p}`);
+          if (shown(u.number)) {
             console.log(
-              `${unknown.length ? "!" : " "} ${l.id}#${e.id}${e.draft ? " (draft)" : ""}: ${e.text.length} sentences, ` +
-                `${e.questions.length} questions, ${words.length} words` +
-                (unknown.length
-                  ? `; not taught before it: ${unknown.map((w) => (knownIn(met, w) ? `${w} (only in a note)` : w)).join(", ")}`
-                  : ", all taught before it"),
+              `${problems.length ? "!" : " "} ${where}${e.draft ? " (draft)" : ""}: ${e.text.length} sentences, ` +
+                `${e.questions.length} questions, ${words.length} words, ${words.length - shownGlossed.length - problems.length} taught before it` +
+                (shownGlossed.length ? `, glossed: ${shownGlossed.join(", ")}` : ""),
             );
+            for (const p of problems) console.log(`    ${p}`);
+          }
         }
         for (const t of tokens(strip(vocabTexts(e).join(" ")))) taught.add(t);
         for (const t of tokens(strip(markerTexts(e).join(" ")))) met.add(t);

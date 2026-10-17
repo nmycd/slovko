@@ -173,6 +173,7 @@ export const ru: Messages = {
   "ex.memorize.score": "{score}% правильно",
   "ex.read.title": "Прочитайте и ответьте",
   "ex.read.tap": "Нажмите на предложение, чтобы его услышать.",
+  "ex.read.newWords": "Выделенные слова новые: наведите на слово или нажмите на него, чтобы увидеть значение.",
   "ex.read.listen": "Слушать",
   "ex.read.stop": "Стоп",
   "ex.read.yes": "Да",

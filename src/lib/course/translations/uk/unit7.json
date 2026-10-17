@@ -2023,19 +2023,19 @@
   "u7-l7.read-moj-den.questions": {
     "en": [
       "Does Lucia live in a dormitory?",
-      "When does Lucia get up?",
+      "When does Lucia usually get up?",
       "Does Lucia have breakfast before her shower?",
       "Where does Lucia study in the afternoon?",
-      "What does Lucia do at ten in the evening?",
-      "Was Lucia at the lecture yesterday?"
+      "Does Lucia go to bed at ten?",
+      "Why wasn't Lucia at the lecture yesterday?"
     ],
     "t": [
       "Луція живе в гуртожитку?",
-      "О котрій Луція встає?",
+      "О котрій Луція зазвичай встає?",
       "Луція снідає, перш ніж прийняти душ?",
       "Де Луція вчиться після обіду?",
-      "Що Луція робить о десятій вечора?",
-      "Луція вчора була на лекції?"
+      "Луція лягає спати о десятій?",
+      "Чому Луція вчора не була на лекції?"
     ]
   },
   "u7-l7.read-moj-den.questions.1.options": {
@@ -2062,16 +2062,28 @@
       "у кафе"
     ]
   },
-  "u7-l7.read-moj-den.questions.4.options": {
+  "u7-l7.read-moj-den.questions.5.options": {
     "en": [
-      "She goes to bed.",
-      "She has dinner.",
-      "She studies."
+      "Her alarm clock didn't ring.",
+      "She was ill.",
+      "She was in the library."
     ],
     "t": [
-      "Іде спати.",
-      "Вечеряє.",
-      "Вчиться."
+      "Не задзвонив будильник.",
+      "Вона хворіла.",
+      "Вона була в бібліотеці."
+    ]
+  },
+  "u7-l7.read-moj-den.glosses": {
+    "en": [
+      "usually, most days",
+      "didn't ring (zvoniť = to ring)",
+      "alarm clock"
+    ],
+    "t": [
+      "зазвичай, здебільшого",
+      "не дзвонив (zvoniť = дзвонити)",
+      "будильник"
     ]
   },
   "u7-l7.speak-vcera-sme-boli.en": {
