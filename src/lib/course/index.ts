@@ -178,8 +178,8 @@ function withGender(ex: Exercise): Exercise {
  * Gives each writing lesson of a course its `wordPool`: the words taught on intro cards
  * before it (those word review takes too: up to three words, no lists), once each, from
  * that course only (A2's never draw on A1's). Words taught since the previous writing
- * lesson weigh 1; older ones fade, strictly backward: a word taught d lessons before that
- * boundary weighs 1/√(1+d) (0.71 just before it, 0.2 at 24 lessons back). The lesson
+ * lesson weigh 1; older ones fade, strictly backward: a word taught in the d-th lesson
+ * before that boundary weighs 1/d (½ two lessons back, 1/24 at 24). The lesson
  * player deals its memorize rounds from the pool by weight, and leaves out the rounds it
  * can't fill.
  */
@@ -203,7 +203,7 @@ function withWordPools(units: Unit[]): Unit[] {
       }
       const wordPool = [...taught.values()].map(({ word, at }) => ({
         ...word,
-        weight: at > boundary ? 1 : 1 / Math.sqrt(2 + boundary - at),
+        weight: at > boundary ? 1 : 1 / (1 + boundary - at),
       }));
       boundary = lessons;
       return { ...lesson, wordPool };
