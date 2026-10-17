@@ -480,18 +480,100 @@ if (Object.keys(level.sources).length)
   console.log(`\nSources: ${Object.entries(level.sources).map(([k, v]) => `${k} = ${v}`).join("; ")}`);
 
 // ------------------------------------------------------- 5. reading texts
+// A text's word is taught when the course used it before, in that form or another form
+// of the same word. A shared start isn't enough for that: veľmi isn't veľký, študentskú
+// isn't študentka. So a form is a stem of at least three letters plus an ending from the
+// list below (case, number, gender, person, tense, comparison), and a word made from
+// another (a -ka feminine, an adjective from a noun, a verbal noun) is a new word.
+
+const cross = (heads: string[], tails: string[]) => heads.flatMap((h) => tails.map((t) => h + t));
+/** Hard adjectives' endings, and the same shortened after a long syllable (piaty, piateho). */
+const ADJ_HARD = ["ý", "á", "é", "ého", "ému", "om", "ým", "ú", "ou", "ej", "í", "ých", "ými"];
+const ADJ_SOFT = ["í", "ia", "ie", "ieho", "iemu", "om", "ím", "iu", "ou", "ej", "ích", "ími"];
+const ENDINGS = new Set([
+  // nouns, dievča (dieťaťu), pronouns (môjho, nášmu, mojich, našim)
+  ...["", "a", "á", "e", "é", "i", "í", "o", "u", "ú", "y", "ou", "om", "ov", "ej", "ám", "am", "ách", "ach", "ami"],
+  ...["och", "ovi", "ovia", "mi", "ia", "ie", "iu", "ím", "iam", "iach", "iami"],
+  ...["aťa", "aťu", "ati", "aťom", "atá", "at", "atám", "atách", "atami", "ho", "mu", "ich", "im", "imi"],
+  // adjectives and their comparatives
+  ...ADJ_HARD, ...["y", "eho", "emu", "ym", "ych", "ymi"], ...ADJ_SOFT, ...cross(["ejš", "š"], ADJ_SOFT),
+  // verbs: infinitive, present, past, imperative. Not the past in -el of -ieť verbs
+  // (bolieť: bolí, bolela), which isn't made from the infinitive like the others.
+  ...["ť", "ať", "áť", "iť", "ieť", "uť", "úť", "ovať", "m", "š", "me", "te", "jú", "ajú", "ejú"],
+  ...["ám", "áš", "áme", "áte", "aš", "ame", "ate", "em", "eš", "eme", "ete", "ím", "íš", "íme", "íte"],
+  ...["im", "iš", "ime", "ite", "iem", "ieš", "ieme", "iete", "ujem", "uješ", "uje", "ujeme", "ujete", "ujú"],
+  ...["jem", "ješ", "je", "jeme", "jete", "núť", "nuť", "nem", "neš", "ne", "neme", "nete", "nú", "ni", "nime", "nite"],
+  ...["l", "la", "lo", "li", "al", "ala", "alo", "ali", "il", "ila", "ilo", "ili", "ol", "ul", "ula", "ulo", "uli"],
+  ...["oval", "ovala", "ovalo", "ovali", "j", "jme", "jte", "aj", "ajme", "ajte", "uj", "ujme", "ujte"],
+]);
+/** Possessives made from a name (Marekov, Emmina), paired only with the name: Marek, Emma. */
+const POSSESSIVE = new Set(cross(["ov", "in"], ["", "a", "o", "ho", "mu", "om", "ým", "u", "ou", "ej", "i", "e", "ých", "ými"]));
+/** Prepositions and other words without endings match only themselves: pred isn't predám, veľa isn't veľmi. */
+const UNINFLECTED = new Set(
+  ("bez cez pod nad pred pri pre medzi okolo oproti proti vedľa podľa počas kvôli okrem napriek namiesto blízko " +
+    "ale alebo ako kde kedy kam tam tak teraz potom dnes ešte len tiež trochu veľa veľmi spolu hneď sem von vraj").split(" "),
+);
+const irregularOf = new Map(Object.entries(IRREGULAR).flatMap(([word, forms]) => [word, ...forms].map((f) => [f, word])));
+/** Forms of one irregular word (deň, dni). */
+const irregular = (a: string, b: string) => irregularOf.has(a) && irregularOf.get(a) === irregularOf.get(b);
+/** Irregular forms of three letters (sme, bol) are too short for a stem: bol takes only -a, -o, -i (bola), so bolí isn't bol. */
+const shortIrregular = (w: string) => w.length <= 3 && irregularOf.has(w) && !(w in IRREGULAR);
+
+const SOFT: Record<string, string> = { ď: "d", ť: "t", ň: "n", ľ: "l" };
+const LONG: Record<string, string> = { í: "i", á: "a", ú: "u", ý: "y", ie: "e", ia: "a", ô: "o", é: "e" };
+const SHORTENED: Record<string, string> = { í: "i", á: "a", ú: "u", ý: "y", é: "e", ó: "o" };
 
 /**
- * Two forms of one word, as near as letters tell: the same, or sharing all but the last
- * two letters of the shorter one, and at least three (vstáva and vstávam, prednáške and
- * prednášky, Emmou and Emma); or forms of one irregular word (deň, dni).
+ * What's left of two words after their stem, when it isn't an ending on each: ď ť ň ľ
+ * spelled d t n l before e and i (učiteľ, učitelia); a fleeting vowel (pondelok, pondelka;
+ * sestra, sestier; kaviareň, kaviarne); a vowel lengthened in the genitive plural (hodina,
+ * hodín); k h ch → c z s before -i (Slovák, Slováci; všetky, všetci).
  */
-function sameWord(a: string, b: string) {
-  if (a === b) return true;
+function alternation(r1: string, r2: string) {
+  const hardened = SOFT[r1[0]] === r2[0] && /^[eií]/.test(r2.slice(1));
+  if (hardened && ENDINGS.has(r1.slice(1)) && ENDINGS.has(r2.slice(1))) return true;
+  const fleeting = /^(?:o|e|ie|ô)(\p{L})$/u.exec(r1);
+  if (fleeting && (fleeting[1] === r2[0] || (SOFT[fleeting[1]] === r2[0] && /^[eií]/.test(r2.slice(1)))) && ENDINGS.has(r2.slice(1)))
+    return true;
+  const longer = /^(í|á|ú|ý|ie|ia|ô|é)([^aáäeéiíoóôuúyý]+)$/u.exec(r1);
+  if (longer && r2.startsWith(LONG[longer[1]] + longer[2]) && ENDINGS.has(r2.slice(1 + longer[2].length))) return true;
+  return [["k", "c"], ["h", "z"], ["ch", "s"]].some(
+    ([from, to]) => r1.startsWith(from) && ENDINGS.has(r1.slice(from.length)) && r2 === `${to}i`,
+  );
+}
+
+const prefixLength = (a: string, b: string) => {
   let k = 0;
   while (k < a.length && k < b.length && a[k] === b[k]) k++;
-  if (k >= Math.max(3, Math.min(a.length, b.length) - 2)) return true;
-  return Object.entries(IRREGULAR).some(([word, forms]) => [word, ...forms].includes(a) && [word, ...forms].includes(b));
+  return k;
+};
+/** A shared start of all but the last two letters of the shorter word, and at least three. */
+const sharesStart = (a: string, b: string) => prefixLength(a, b) >= Math.max(3, Math.min(a.length, b.length) - 2);
+
+/**
+ * Two forms of one word, as near as letters tell: the same; forms of one irregular word
+ * (deň, dni); or sharing a start (above) in which a stem of three letters or more ends,
+ * followed by an ending on each (vstáva and vstávam, prednáške and prednášky, Emmou and
+ * Emma) or one of the alternations above. The stem's last vowel may differ in length
+ * (učím, učiť).
+ */
+function sameWord(a: string, b: string) {
+  if (a === b || irregular(a, b)) return true;
+  if (UNINFLECTED.has(a) || UNINFLECTED.has(b)) return false;
+  for (const [x, y] of [[a, b], [b, a]])
+    if (shortIrregular(x)) return x.endsWith("l") && y.length === x.length + 1 && y.startsWith(x) && "aoi".includes(y.at(-1)!);
+  const k = prefixLength(a, b);
+  const lengthOnly = k < a.length && k < b.length && (SHORTENED[a[k]] === b[k] || SHORTENED[b[k]] === a[k]);
+  if (lengthOnly && k + 1 >= Math.max(3, Math.min(a.length, b.length) - 2) && ENDINGS.has(a.slice(k + 1)) && ENDINGS.has(b.slice(k + 1)))
+    return true;
+  if (!sharesStart(a, b)) return false;
+  for (let s = k; s >= 3; s--) {
+    const [ra, rb] = [a.slice(s), b.slice(s)];
+    if (ENDINGS.has(ra) && ENDINGS.has(rb)) return true;
+    if ((POSSESSIVE.has(ra) && (rb === "" || rb === "a")) || (POSSESSIVE.has(rb) && (ra === "" || ra === "a"))) return true;
+    if (alternation(ra, rb) || alternation(rb, ra)) return true;
+  }
+  return false;
 }
 
 heading("5. Reading texts: each word taught before the text, or from the book's glossary and glossed");
@@ -502,7 +584,16 @@ heading("5. Reading texts: each word taught before the text, or from the book's 
   const met = new Set(markRows.filter((r) => r.prior).flatMap((r) => tokens(r.text)));
   // A negated verb (nebola, nezvonil) is also looked up without its ne-.
   const forms = (w: string) => (w.startsWith("ne") && w.length > 4 ? [w, w.slice(2)] : [w]);
-  const knownIn = (words: Set<string>, w: string) => forms(w).some((f) => [...words].some((t) => sameWord(t, f)));
+  /** The word it was met as before: itself (or a form of the same irregular word), another form of it, or none. */
+  const metAs = (words: Set<string>, w: string) => {
+    const before = [...words];
+    for (const f of forms(w)) if (words.has(f) || before.some((t) => irregular(t, f))) return { form: f };
+    for (const f of forms(w)) {
+      const stem = before.find((t) => sameWord(t, f));
+      if (stem) return { stem };
+    }
+    return undefined;
+  };
 
   // The book's glossaries are a text's extended vocabulary: words from its unit's book
   // lesson and earlier ones (an earlier level's all count), shown glossed. Only their
@@ -524,8 +615,13 @@ heading("5. Reading texts: each word taught before the text, or from the book's 
     }
     return glossaryFor.get(unit)!;
   };
+  // Looser than "taught": a word made from a glossary word (plávanie from plávať) may be glossed too.
   const inGlossary = (unit: number, w: string) =>
-    forms(w).some((f) => glossary(unit).some((g) => findWord(new Map([[f, undefined as unknown as Row]]), g) !== undefined || sameWord(f, g)));
+    forms(w).some((f) =>
+      glossary(unit).some(
+        (g) => findWord(new Map([[f, undefined as unknown as Row]]), g) !== undefined || f === g || sharesStart(f, g) || irregular(f, g),
+      ),
+    );
   if (!haveInventory)
     console.log("No textbook inventory: glossed words aren't checked against the book's glossary.");
 
@@ -543,16 +639,18 @@ heading("5. Reading texts: each word taught before the text, or from the book's 
           const problems: string[] = [];
           const shownGlossed: string[] = [];
           for (const w of words) {
-            const isTaught = knownIn(taught, w);
-            if (isTaught && glossed.has(w)) problems.push(`${w} is glossed but taught before`);
-            else if (!isTaught && !glossed.has(w))
+            // A word taught in another form may still be glossed: letters can't be sure it's
+            // the same word (bolela and bolí), so the writer decides.
+            const before = metAs(taught, w);
+            if (before?.form && glossed.has(w)) problems.push(`${w} is glossed but taught before`);
+            else if (!before && !glossed.has(w))
               problems.push(
-                `${w} isn't taught before it${knownIn(met, w) ? " (only in a note)" : ""}: ` +
+                `${w} isn't taught before it${metAs(met, w) ? " (only in a note)" : ""}: ` +
                   (!haveInventory || inGlossary(u.number, w) ? "gloss it" : "not in the book's glossary either"),
               );
-            else if (!isTaught && haveInventory && !inGlossary(u.number, w))
+            else if (glossed.has(w) && haveInventory && !inGlossary(u.number, w))
               problems.push(`${w} is glossed, but not in the book's glossary up to this unit`);
-            else if (!isTaught) shownGlossed.push(w);
+            else if (glossed.has(w)) shownGlossed.push(before?.stem ? `${w} (${before.stem} taught before)` : w);
           }
           for (const p of problems) flags.push(`reading ${where}: ${p}`);
           if (shown(u.number)) {

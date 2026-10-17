@@ -280,12 +280,21 @@ few (a handful a text), so the text stays readable.
 Stage 3's coverage gate checks it: `npm run -s course:coverage -- u7`, part 5,
 takes every word of each text and looks for it in the course's Slovak before the
 text (earlier lessons, the exercises before it in its lesson, earlier courses for
-A2). Forms of one word match by stem (vstáva and vstávam, Emmou and Emma), a
-negated verb without its ne- too. It flags a word that isn't taught and isn't
-glossed (one only mentioned in a note, like obedujem in u7-l3, counts as not
-taught), a glossed word the course taught before (it isn't new), and a glossed
-word in no glossary up to the unit. Fix it by rephrasing, glossing, or teaching
-the word first. Without the local inventory it still checks taught and glossed,
+A2). Another form of a taught word counts as taught: a shared stem of three
+letters or more, then a Slovak ending on each (vstáva and vstávam, prednáške and
+prednášky, Emmou and Emma, Marekov and Marek), with the usual changes (pondelok,
+pondelka; učiteľ, učitelia; hodina, hodín) and a negated verb without its ne-. A
+shared start alone isn't enough, so these are new words: one made from another
+(študentka, študentskú; vrátnica, vrátnik), an unrelated one (veľký, veľmi;
+chodba, chorá), the past of an -ieť verb (bolí, bolela), and anything starting with
+a preposition or another word without endings (pred, predám; spolu,
+spolubývajúca). It flags a word that isn't taught and isn't glossed (one only
+mentioned in a note, like obedujem in u7-l3, counts as not taught), a glossed word
+the course taught in that very form (it isn't new), and a glossed word in no
+glossary up to the unit (where a word made from a glossary word counts). Letters
+can't always tell, so a word taught only in another form may be glossed: the gate
+lists it as "glossed: X (Y taught before)", and the writer decides. Fix a flag by
+rephrasing, glossing, or teaching the word first. Without the local inventory it still checks taught and glossed,
 and says it skipped the glossary. The gate can't see grammar: use only forms the
 unit and earlier ones drill, in the course's own phrasing (*na* internáte, as
 u3-l1 has it, not *v* internáte). A text teaches nothing, so the gate counts none
