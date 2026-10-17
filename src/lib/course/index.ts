@@ -114,6 +114,8 @@ export const allLessons: Lesson[] = courses.flatMap((c) => courseLessons(c.id));
 export const localizedCourses: Record<CourseId, Record<Locale, Unit[]>> = (() => {
   const out = byCourse(() => ({}) as Record<Locale, Unit[]>);
   for (const locale of locales) {
+    // Writing lessons' word pools run on one timeline through the courses (A2 after A1).
+    const pools = wordPools();
     // The lessons so far, as written in this language, and where each is.
     const lessons = new Map<string, Lesson>();
     const places = new Map<string, { course: Course; unit: number; lesson: number; title: string }>();
@@ -160,7 +162,7 @@ export const localizedCourses: Record<CourseId, Record<Locale, Unit[]>> = (() =>
           exercises: withSpelling.exercises.map((ex) => withGender(withRule(withTileCase(ex, names)))),
         };
       };
-      out[course.id][locale] = withWordPools(units.map((unit) => ({ ...unit, lessons: unit.lessons.map(played) })));
+      out[course.id][locale] = pools(units.map((unit) => ({ ...unit, lessons: unit.lessons.map(played) })));
     }
   }
   return out;
@@ -175,40 +177,41 @@ function withGender(ex: Exercise): Exercise {
 }
 
 /**
- * Gives each writing lesson of a course its `wordPool`: the words taught on intro cards
- * before it (those word review takes too: up to three words, no lists), once each, from
- * that course only (A2's never draw on A1's). Words taught since the previous writing
- * lesson weigh 1; older ones fade, strictly backward: a word taught in the d-th lesson
- * before that boundary weighs 1/d (½ two lessons back, 1/24 at 24). The lesson
- * player deals its memorize rounds from the pool by weight, and leaves out the rounds it
- * can't fill.
+ * Gives each writing lesson its `wordPool`: the words taught on intro cards before it
+ * (those word review takes too: up to three words, no lists), once each, on one timeline
+ * through the courses: called for each course in order, so A2's pools reach back into A1.
+ * Words taught since the previous writing lesson weigh 1; older ones fade, strictly
+ * backward: a word taught in the d-th lesson before that boundary weighs 1/d (½ two
+ * lessons back, 1/24 at 24). The lesson player deals its memorize rounds from the pool by
+ * weight, and leaves out the rounds it can't fill.
  */
-function withWordPools(units: Unit[]): Unit[] {
+function wordPools(): (units: Unit[]) => Unit[] {
   // Each word, by its lowercase Slovak, with the (non-writing) lesson that last taught it.
   const taught = new Map<string, { word: MemoWord; at: number }>();
   let lessons = 0;
   let boundary = 0;
-  return units.map((unit) => ({
-    ...unit,
-    lessons: unit.lessons.map((lesson) => {
-      if (lesson.kind !== "writing") {
-        lessons++;
-        for (const ex of lesson.exercises) {
-          if (ex.type !== "intro" || !isReviewable(ex.sk)) continue;
-          const sk = stripMarkup(ex.sk);
-          taught.delete(sk.toLowerCase()); // taught again: it counts from here
-          taught.set(sk.toLowerCase(), { word: { sk, en: stripMarkup(ex.en) }, at: lessons });
+  return (units) =>
+    units.map((unit) => ({
+      ...unit,
+      lessons: unit.lessons.map((lesson) => {
+        if (lesson.kind !== "writing") {
+          lessons++;
+          for (const ex of lesson.exercises) {
+            if (ex.type !== "intro" || !isReviewable(ex.sk)) continue;
+            const sk = stripMarkup(ex.sk);
+            taught.delete(sk.toLowerCase()); // taught again: it counts from here
+            taught.set(sk.toLowerCase(), { word: { sk, en: stripMarkup(ex.en) }, at: lessons });
+          }
+          return lesson;
         }
-        return lesson;
-      }
-      const wordPool = [...taught.values()].map(({ word, at }) => ({
-        ...word,
-        weight: at > boundary ? 1 : 1 / (1 + boundary - at),
-      }));
-      boundary = lessons;
-      return { ...lesson, wordPool };
-    }),
-  }));
+        const wordPool = [...taught.values()].map(({ word, at }) => ({
+          ...word,
+          weight: at > boundary ? 1 : Number((1 / (1 + boundary - at)).toPrecision(3)),
+        }));
+        boundary = lessons;
+        return { ...lesson, wordPool };
+      }),
+    }));
 }
 
 export function findLesson(
