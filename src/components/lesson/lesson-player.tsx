@@ -31,11 +31,12 @@ import { courseById, courseOpen, type CourseId } from "@/lib/course/courses";
 import { fillSentence, LESSON_TILE_STYLE, speakableTexts, tileWords } from "@/lib/course/helpers";
 import type { Illustration } from "@/lib/course/illustrations";
 import { properNames } from "@/lib/course/names";
-import type { Exercise, ExerciseId, Lesson, MemoWord, RuleCard } from "@/lib/course/types";
+import type { Exercise, ExerciseId, Lesson, RuleCard } from "@/lib/course/types";
 import { setDictionaryQuery } from "@/lib/dictionary-store";
 import { taughtItemIds } from "@/lib/review/items";
 import { markSeen } from "@/lib/review/store";
 import { unlockAllLessons } from "@/lib/env";
+import { dealWords, roundLetters, weightedOrder } from "@/lib/memorize-deal";
 import type { Locale, MessageKey } from "@/lib/i18n";
 
 /** A queued exercise: its index in the lesson (so a language switch updates the text). */
@@ -90,50 +91,6 @@ function lessonClips(lesson: Lesson): Clip[] {
       ...tiles.map((text) => ({ text, in: key })),
     ];
   });
-}
-
-/** Memorize rounds: about this many letters to type a round (by course), in 2 to 5 words. */
-const ROUND = { letters: 36, minWords: 2, maxWords: 5 };
-const ROUND_LETTERS: Partial<Record<CourseId, number>> = { a1: 24, a2: 28 };
-const roundLetters = (course: CourseId) => ROUND_LETTERS[course] ?? ROUND.letters;
-
-/** What a word costs to type: its letters and digits (spaces and punctuation aren't graded). */
-const typingCost = (text: string) => (text.match(/[\p{L}\p{N}]/gu) ?? []).length;
-
-/**
- * A writing lesson with its memorize rounds' words, dealt from the pool in the order
- * `deal` shuffled it to. Each round gets about the same typing, `letters`: more
- * short words ("byt"), fewer long ones ("Koľko máš rokov?"). A round takes, first fit,
- * the next words that keep it within a tenth over, and closes once within a tenth under.
- * Rounds the pool can't fill with two words are left out.
- */
-function dealWords(lesson: Lesson, deal: number[], letters: number): Lesson {
-  const pool = lesson.wordPool;
-  if (!pool?.length) return lesson;
-  const left = deal.map((i) => pool[i]);
-  const round = () => {
-    const words: MemoWord[] = [];
-    let cost = 0;
-    for (let k = 0; k < left.length && words.length < ROUND.maxWords; ) {
-      const next = typingCost(left[k].sk);
-      if (words.length >= ROUND.minWords && cost + next > letters * 1.1) {
-        k++;
-        continue;
-      }
-      words.push(...left.splice(k, 1));
-      cost += next;
-      if (words.length >= ROUND.minWords && cost >= letters * 0.9) break;
-    }
-    return words;
-  };
-  return {
-    ...lesson,
-    exercises: lesson.exercises.flatMap((ex): Exercise[] => {
-      if (ex.type !== "memorize") return [ex];
-      const words = round();
-      return words.length >= ROUND.minWords ? [{ ...ex, words }] : [];
-    }),
-  };
 }
 
 /** The Slovak text to read aloud after an answer is checked, if any. */
@@ -251,8 +208,8 @@ function Player({
   const { isPremium, dev, completeLesson, t, locale, progress } = useApp();
   const course = courseById(courseId);
   // Writing practice: the memorize rounds' words are dealt afresh each time the lesson
-  // starts (the same pool in every language, so a language switch keeps the deal).
-  const [deal] = useState(() => shuffle((lessons.en.wordPool ?? []).map((_, i) => i)));
+  // starts, by weight (the same pool in every language, so a language switch keeps the deal).
+  const [deal] = useState(() => weightedOrder((lessons.en.wordPool ?? []).map((w) => w.weight ?? 1)));
   const lesson = useMemo(
     () => dealWords(lessons[locale], deal, roundLetters(courseId)),
     [lessons, locale, deal, courseId],

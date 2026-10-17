@@ -176,25 +176,36 @@ function withGender(ex: Exercise): Exercise {
 
 /**
  * Gives each writing lesson of a course its `wordPool`: the words taught on intro cards
- * since the previous writing lesson (those word review takes too: up to three words, no
- * lists), once each, from that course only (A2's never draw on A1's). The lesson player
- * deals its memorize rounds from it, and leaves out the rounds the pool can't fill.
+ * before it (those word review takes too: up to three words, no lists), once each, from
+ * that course only (A2's never draw on A1's). Words taught since the previous writing
+ * lesson weigh 1; older ones fade, strictly backward: a word taught d lessons before that
+ * boundary weighs 1/√(1+d) (0.71 just before it, 0.2 at 24 lessons back). The lesson
+ * player deals its memorize rounds from the pool by weight, and leaves out the rounds it
+ * can't fill.
  */
 function withWordPools(units: Unit[]): Unit[] {
-  let since = new Map<string, MemoWord>();
+  // Each word, by its lowercase Slovak, with the (non-writing) lesson that last taught it.
+  const taught = new Map<string, { word: MemoWord; at: number }>();
+  let lessons = 0;
+  let boundary = 0;
   return units.map((unit) => ({
     ...unit,
     lessons: unit.lessons.map((lesson) => {
       if (lesson.kind !== "writing") {
+        lessons++;
         for (const ex of lesson.exercises) {
           if (ex.type !== "intro" || !isReviewable(ex.sk)) continue;
           const sk = stripMarkup(ex.sk);
-          if (!since.has(sk.toLowerCase())) since.set(sk.toLowerCase(), { sk, en: stripMarkup(ex.en) });
+          taught.delete(sk.toLowerCase()); // taught again: it counts from here
+          taught.set(sk.toLowerCase(), { word: { sk, en: stripMarkup(ex.en) }, at: lessons });
         }
         return lesson;
       }
-      const wordPool = [...since.values()];
-      since = new Map();
+      const wordPool = [...taught.values()].map(({ word, at }) => ({
+        ...word,
+        weight: at > boundary ? 1 : 1 / Math.sqrt(2 + boundary - at),
+      }));
+      boundary = lessons;
       return { ...lesson, wordPool };
     }),
   }));

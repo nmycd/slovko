@@ -96,8 +96,12 @@ export type SpellExercise = {
   fromMeaning?: boolean;
 };
 
-/** A word to memorize in writing practice: Slovak, and its meaning in the learner's language. */
-export type MemoWord = { sk: string; en: string };
+/**
+ * A word to memorize in writing practice: Slovak, and its meaning in the learner's language.
+ * In a lesson's `wordPool`, `weight` says how likely it is to be dealt (1: taught since the
+ * previous writing lesson; less the further back it was taught).
+ */
+export type MemoWord = { sk: string; en: string; weight?: number };
 
 /**
  * Writing practice only: memorize how a few words are spelled, then type each from its
@@ -201,8 +205,9 @@ export type Lesson = {
   kind?: LessonKind;
   exercises: Exercise[];
   /**
-   * Writing lessons, filled as the course loads: the words taught on intro cards since
-   * the previous writing lesson, which its memorize rounds are dealt from.
+   * Writing lessons, filled as the course loads: the words taught on intro cards before
+   * it (mostly those since the previous writing lesson, see `MemoWord.weight`), which its
+   * memorize rounds are dealt from.
    */
   wordPool?: MemoWord[];
 };
