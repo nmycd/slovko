@@ -1043,6 +1043,7 @@ export const unit9: Unit = {
             },
             { question: "Did Emma like the conference?", answer: true, sentence: 6 },
           ],
+          glosses: [{ sk: "Bolela", en: "hurt (past of bolí): Bolela ma hlava = I had a headache" }],
         },
       ],
     },
