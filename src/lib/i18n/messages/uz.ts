@@ -24,7 +24,7 @@ export const uz: Messages = {
   "landing.skills.body": "Oʻqish, tinglash, gapirish va yozish, grammatika esa sizning tilingizda tushuntirilgan.",
   "landing.skills.reading.body": "Hikoyadan qisqa matnlar va dialoglar. Gapni eshitish uchun ustiga bosing. Savolga xato javob bersangiz, javobi bor gaplar belgilanadi.",
   "landing.skills.grammar.body": "Sizning tilingizda 200 dan ortiq grammatika kartochkasi, jadvallar va tinglash mumkin boʻlgan misollar bilan. Koʻp xatolardan toʻgʻridan-toʻgʻri ularni tushuntiradigan kartochkaga oʻtasiz.",
-  "landing.skills.review.body": "Oʻrgangan soʻzlaringiz oraliqli takrorlashda qaytib keladi. Soʻzni maʼnosiga qarab yozing; ishora yoqilganda har bir soʻzning shakli toʻgʻri boʻlsa yashil, bitta harf xato boʻlsa sariq boʻladi.",
+  "landing.skills.review.body": "Ichki oraliqli takrorlash tizimi oʻrgangan soʻzlaringizni kuzatib boradi va har birini unutay deb turganingizda qaytaradi.",
   "landing.story.eyebrow": "Bitta hikoya, ikki yil",
   "landing.story.title": "Slovak tilini Emma bilan birga oʻrganing",
   "landing.story.body": "Emma Bratislavada oʻqish uchun Irlandiyadan keladi. Siz slovak tilini u va uning doʻstlari bilan birga, A1 dan A2 gacha 500 dan ortiq rasm orqali oʻrganasiz.",

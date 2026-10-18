@@ -24,7 +24,7 @@ export const en = {
   "landing.skills.body": "Reading, listening, speaking and writing, with the grammar explained in your language.",
   "landing.skills.reading.body": "Short texts and dialogues from the story. Tap a sentence to hear it. Miss a question, and the sentences that answer it are marked.",
   "landing.skills.grammar.body": "More than 200 grammar cards in your language, with tables and examples you can play. Most mistakes link straight to the card that explains them.",
-  "landing.skills.review.body": "The words you learn come back in spaced review. Write them from the meaning; with the hint on, each word's outline turns green when it's right and yellow when one letter is off.",
+  "landing.skills.review.body": "Built-in spaced repetition keeps track of the words you've learned and brings each one back just before you'd forget it.",
   "landing.story.eyebrow": "One story, two years",
   "landing.story.title": "Learn Slovak alongside Emma",
   "landing.story.body": "Emma comes from Ireland to study in Bratislava. You learn Slovak with her and her friends, in more than 500 pictures from A1 to A2.",
