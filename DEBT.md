@@ -150,21 +150,20 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   its sleeping lion, and a word review card ("vianočný stromček") half typed with
   the hint on. That hint is the card's own (`HintScope` in `src/lib/hint-pref.ts`),
   so the visitor's remembered setting never changes, and the card doesn't take the
-  focus (`SpellView`'s `autoFocus`). Then a story strip and a cast row. The strip
-  shows eight lesson pictures from A1 unit 1 to A2 unit 10, each with its Slovak
-  line and a caption; the last fades out under "…and N more lessons". The cast row
-  has six portraits cropped from our pictures (`public/landing/`). The section lives
-  in `src/components/landing-story.tsx`, `landing-skills.tsx`, `landing-demo.tsx`,
-  the landing page and the `landing.try/skills/story/cast` messages. Its Uzbek and
-  Georgian captions haven't been read by a native speaker. To undo it, revert its
-  commits since the tag `pre-landing-story` (`git log pre-landing-story.. --
-  src/components/landing-demo.tsx src/components/landing-skills.tsx` lists them).
+  focus (`SpellView`'s `autoFocus`). Then a story strip: eight lesson pictures from
+  A1 unit 1 to A2 unit 10, each with its Slovak line and a caption; the last fades
+  out under "…and N more lessons". A "Meet the cast" row (six portraits cropped from
+  our pictures, in aa4a438) and the placeholder teacher quote were taken off again.
+  The section lives in `src/components/landing-story.tsx`, `landing-skills.tsx`,
+  `landing-demo.tsx`, the landing page and the `landing.try/skills/story` messages.
+  Its Uzbek and Georgian captions haven't been read by a native speaker. To undo it,
+  revert its commits since the tag `pre-landing-story`, all titled "Landing page: …"
+  (`git log --oneline --grep='^Landing page' pre-landing-story..`).
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by
   AI, plus editorial passes. As of October 2026: English read and fine,
   Ukrainian and Russian under review, Uzbek and Georgian planned. A Slovak
-  teacher should still review the Slovak before launch. The landing page's
-  teacher quote is a placeholder too.
+  teacher should still review the Slovak before launch.
 - **A1 coverage gaps.** The coverage review of the live A1 course (October
   2026) left 43 medium and 100 low gaps, 34 points the gate matched but the
   course doesn't really teach, 5 everyday word fields under 70 % and 7 open

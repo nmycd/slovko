@@ -1,16 +1,14 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect } from "react";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, MicIcon, SpeakerIcon } from "@/components/icons";
 import { TryIt, type Demo } from "@/components/landing-demo";
 import { SkillsBand, type GrammarSample, type ReadingSample, type ReviewSample } from "@/components/landing-skills";
-import { CastRow, StoryStrip, type StoryFrame } from "@/components/landing-story";
+import { StoryStrip, type StoryFrame } from "@/components/landing-story";
 import { SignedInRedirect } from "@/components/signed-in-redirect";
 import { preloadLesson } from "@/lib/audio";
-import { featuredEndorsement, type Endorsement } from "@/lib/endorsement";
 import type { MessageKey } from "@/lib/i18n";
 
 const features: { icon: typeof SpeakerIcon; title: MessageKey; body: MessageKey }[] = [
@@ -66,68 +64,16 @@ export function Landing({
 
       <SkillsBand reading={reading} grammar={grammar} review={review} />
       <StoryStrip frames={story} more={moreLessons} />
-      <CastRow />
 
-      <div className="mx-auto max-w-5xl px-4">
-        <section className="grid gap-4 pb-20 sm:grid-cols-3">
-          {features.map(({ icon: Icon, title, body }) => (
-            <div key={title} className="card p-5">
-              <Icon size={28} className="text-brand" />
-              <h2 className="mt-3 text-lg">{t(title)}</h2>
-              <p className="mt-1 text-muted">{t(body)}</p>
-            </div>
-          ))}
-        </section>
-
-        <section className="pb-20">
-          <TeacherQuote endorsement={featuredEndorsement} />
-        </section>
-      </div>
+      <section className="mx-auto grid max-w-5xl gap-4 px-4 pb-20 sm:grid-cols-3">
+        {features.map(({ icon: Icon, title, body }) => (
+          <div key={title} className="card p-5">
+            <Icon size={28} className="text-brand" />
+            <h2 className="mt-3 text-lg">{t(title)}</h2>
+            <p className="mt-1 text-muted">{t(body)}</p>
+          </div>
+        ))}
+      </section>
     </>
-  );
-}
-
-function TeacherQuote({ endorsement: e }: { endorsement: Endorsement }) {
-  const { t } = useApp();
-  // Academic titles like "Mgr." don't count towards the initials.
-  const initials = e.name
-    .split(" ")
-    .filter((part) => !part.endsWith("."))
-    .map((part) => part[0])
-    .slice(0, 2)
-    .join("");
-  return (
-    <figure className="card relative overflow-hidden p-6 sm:p-10">
-      <span
-        aria-hidden
-        className="absolute -top-8 left-4 select-none text-[10rem] font-semibold leading-none text-brand-soft"
-      >
-        “
-      </span>
-      <p className="relative text-sm font-semibold text-brand">
-        {t("landing.teachers")}
-      </p>
-      <blockquote className="relative mt-3 font-serif text-xl leading-relaxed sm:text-2xl">
-        {t("endorsement.quote")}
-      </blockquote>
-      <figcaption className="relative mt-6 flex items-center gap-4">
-        {e.photo ? (
-          <Image src={e.photo} alt="" width={56} height={56} className="size-14 rounded-full object-cover" />
-        ) : (
-          <span
-            aria-hidden
-            className="grid size-14 shrink-0 place-items-center rounded-full bg-lichen text-lg font-semibold text-brand"
-          >
-            {initials}
-          </span>
-        )}
-        <div>
-          <p className="font-semibold">{e.name}</p>
-          <p className="text-muted">
-            {t("endorsement.role")} · {t("endorsement.affiliation")}
-          </p>
-        </div>
-      </figcaption>
-    </figure>
   );
 }
