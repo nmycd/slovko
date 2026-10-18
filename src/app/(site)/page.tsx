@@ -8,6 +8,7 @@ import {
   readAnswer,
   readOptionCount,
   reviewDeck,
+  speakableTexts,
   type Exercise,
   type GrammarExercise,
   type ReadExercise,
@@ -138,6 +139,22 @@ export default function LandingPage() {
   const lessons = allLessons.filter((l) => !l.draft).length;
   const more = Math.floor((lessons - frames.length) / 10) * 10;
 
+  const reading = readingSample();
+  const grammar = grammarSample();
+  // Every clip the page can play, in the order a visitor reaches them, to fetch as soon as
+  // it opens, so nothing waits on a tap: the playable card's answer (and the grammar card a
+  // miss opens), the reading's lines, the grammar card's examples, the story's lines.
+  const first = demo.en!;
+  const audio = [
+    ...new Set([
+      ...speakableTexts(first),
+      ...(first.type === "choice" && first.rule ? speakableTexts(first.rule.card) : []),
+      ...speakableTexts(reading.exercises.en),
+      ...speakableTexts(grammar.exercises.en),
+      ...frames.map((f) => f.sk),
+    ]),
+  ];
+
   return (
     <Landing
       demo={{
@@ -146,11 +163,12 @@ export default function LandingPage() {
         level: found.course.level,
         unit: found.unit.number,
       }}
-      reading={readingSample()}
-      grammar={grammarSample()}
+      reading={reading}
+      grammar={grammar}
       review={reviewSample()}
       story={frames}
       moreLessons={more}
+      audio={audio}
     />
   );
 }

@@ -2,12 +2,14 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { useEffect } from "react";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, MicIcon, SpeakerIcon } from "@/components/icons";
 import { TryIt, type Demo } from "@/components/landing-demo";
 import { SkillsBand, type GrammarSample, type ReadingSample, type ReviewSample } from "@/components/landing-skills";
 import { CastRow, StoryStrip, type StoryFrame } from "@/components/landing-story";
 import { SignedInRedirect } from "@/components/signed-in-redirect";
+import { preloadLesson } from "@/lib/audio";
 import { featuredEndorsement, type Endorsement } from "@/lib/endorsement";
 import type { MessageKey } from "@/lib/i18n";
 
@@ -24,6 +26,7 @@ export function Landing({
   review,
   story,
   moreLessons,
+  audio,
 }: {
   demo: Demo;
   reading: ReadingSample;
@@ -31,8 +34,13 @@ export function Landing({
   review: ReviewSample;
   story: StoryFrame[];
   moreLessons: number;
+  /** Every clip the page can play, fetched as it opens. */
+  audio: string[];
 }) {
   const { t } = useApp();
+  // Fetched in the background from the start, in order and six at a time (a lesson takes
+  // three: here everything is on screen at once), so a tap plays at once.
+  useEffect(() => preloadLesson(audio, 6), [audio]);
   return (
     <>
       <SignedInRedirect to="/learn" />

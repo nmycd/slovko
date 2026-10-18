@@ -57,10 +57,10 @@ export function preloadSlovak(text: string) {
 }
 
 /**
- * Fetches a lesson's clips in the background, in lesson order and a few at a time,
- * so each one plays at once when its exercise comes up.
+ * Fetches a lesson's clips in the background, in lesson order and a few at a time
+ * (`parallel`), so each one plays at once when its exercise comes up.
  */
-export function preloadLesson(clips: Clip[]) {
+export function preloadLesson(clips: Clip[], parallel = 3) {
   const queue = [...new Map(clips.map((clip) => [query(clip), clip])).entries()]
     .filter(([key]) => !urls.has(key))
     .map(([, clip]) => clip);
@@ -69,7 +69,7 @@ export function preloadLesson(clips: Clip[]) {
     if (clip === undefined || ttsUnavailable) return Promise.resolve();
     return loadAudio(clip).then(next);
   };
-  for (let i = 0; i < 3; i++) void next();
+  for (let i = 0; i < parallel; i++) void next();
 }
 
 // Playback volume, 0–1, kept on the device.
