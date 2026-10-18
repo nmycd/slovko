@@ -24,6 +24,9 @@ export function TryIt({ demo }: { demo: Demo }) {
   const [attempt, setAttempt] = useState(0);
   const [result, setResult] = useState<Resolution | null>(null);
   const ex = demo.exercises[locale];
+  // Not shuffled as a lesson does: the options as written, the right one last. Given as the
+  // visit to restore, which is how Step takes an order (no answer yet).
+  const order = ex.type === "choice" ? [...ex.options.keys()].filter((i) => i !== ex.answer).concat(ex.answer) : [];
 
   return (
     <div className="card overflow-hidden shadow-[0_12px_32px_rgba(31,30,27,0.07)]">
@@ -48,6 +51,7 @@ export function TryIt({ demo }: { demo: Demo }) {
         <Step
           key={attempt}
           exercise={ex}
+          initial={{ answer: null, tiles: [], order, result: null }}
           frame="px-4"
           nav={null}
           nextLabel={result ? t(result.correct ? "landing.getStarted" : "landing.try.again") : undefined}
