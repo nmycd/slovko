@@ -260,7 +260,7 @@ export const uz: Messages = {
   "login.toSignIn": "Kirish",
 
   // Pricing
-  "pricing.subtitle": "Dastlabki {n} ta boʻlim har doim bepul. Premium qolganlarini ochadi.",
+  "pricing.subtitle": "Dastlabki {n} ta boʻlim bepul. Premium qolganlarini ochadi.",
   "pricing.perk1": "A1 kursining 3–10-boʻlimlari",
   "pricing.perkCourse": "{level} kursi toʻliq",
   "pricing.perk2": "Yangi darslar chiqishi bilanoq",

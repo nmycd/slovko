@@ -260,7 +260,7 @@ export const ka: Messages = {
   "login.toSignIn": "შესვლა",
 
   // Pricing
-  "pricing.subtitle": "პირველი {n} თავი სამუდამოდ უფასოა. დანარჩენს Premium ხსნის.",
+  "pricing.subtitle": "პირველი {n} თავი უფასოა. დანარჩენს Premium ხსნის.",
   "pricing.perk1": "A1 კურსის თავები 3–10",
   "pricing.perkCourse": "მთელი {level} კურსი",
   "pricing.perk2": "ახალი გაკვეთილები, როგორც კი გამოვა",

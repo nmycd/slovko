@@ -250,7 +250,7 @@ export const uk: Messages = {
   "login.toSignUp": "Створити акаунт",
   "login.toSignIn": "Увійти",
 
-  "pricing.subtitle": "Перші {n} розділи безкоштовні назавжди. Premium відкриває решту.",
+  "pricing.subtitle": "Перші {n} розділи безкоштовні. Premium відкриває решту.",
   "pricing.perk1": "Розділи 3–10 курсу A1",
   "pricing.perkCourse": "Увесь курс {level}",
   "pricing.perk2": "Нові уроки, щойно вони виходять",

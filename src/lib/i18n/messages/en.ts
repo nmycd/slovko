@@ -260,7 +260,7 @@ export const en = {
   "login.toSignIn": "Sign in",
 
   // Pricing
-  "pricing.subtitle": "The first {n} units are free forever. Premium unlocks the rest.",
+  "pricing.subtitle": "The first {n} units are free. Premium unlocks the rest.",
   "pricing.perk1": "Units 3–10 of the A1 course",
   "pricing.perkCourse": "The whole {level} course",
   "pricing.perk2": "New lessons as they're released",
