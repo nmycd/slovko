@@ -566,16 +566,51 @@ export function Step({
     if (selfGraded) setAttempt((n) => n + 1);
   };
 
+  // The footer's main action: check, or continue once checked (or on a teaching card).
+  const primary = () => {
+    if (result || isIntro || review) onNext();
+    else if (memorize && !studied) setStudied(true);
+    else if (!selfGraded) check();
+  };
+
   // Enter checks or continues. Re-subscribed every render so it sees fresh state.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if (e.key !== "Enter") return;
-      if (result || isIntro || review) onNext();
-      else if (memorize && !studied) setStudied(true);
-      else if (!selfGraded) check();
+      if (e.key === "Enter") primary();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
+  });
+
+  // Phones: a quick swipe from right to left does the same. Not from the screen's edges
+  // (the system's back and forward gestures), not in a text box (typing, selecting), not
+  // over an overlay (a rule sheet). Where it started is kept across renders.
+  const swipe = useRef<{ x: number; y: number; at: number } | null>(null);
+  useEffect(() => {
+    const onStart = (e: TouchEvent) => {
+      const touch = e.touches[0];
+      const edge = 32;
+      const inside = (e.target as Element | null)?.closest?.("input, textarea, [role='dialog'], [data-no-swipe]");
+      swipe.current =
+        e.touches.length === 1 && touch.clientX > edge && touch.clientX < window.innerWidth - edge && !inside
+          ? { x: touch.clientX, y: touch.clientY, at: Date.now() }
+          : null;
+    };
+    const onEnd = (e: TouchEvent) => {
+      const from = swipe.current;
+      swipe.current = null;
+      if (!from) return;
+      const touch = e.changedTouches[0];
+      const dx = touch.clientX - from.x;
+      const dy = touch.clientY - from.y;
+      if (Date.now() - from.at < 600 && dx < -60 && Math.abs(dy) < Math.abs(dx) / 2) primary();
+    };
+    window.addEventListener("touchstart", onStart, { passive: true });
+    window.addEventListener("touchend", onEnd, { passive: true });
+    return () => {
+      window.removeEventListener("touchstart", onStart);
+      window.removeEventListener("touchend", onEnd);
+    };
   });
 
   return (
