@@ -1797,54 +1797,56 @@
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions": {
     "en": [
-      "When did Tomáš arrive?",
+      "Why did Tomáš arrive so late?",
       "Did Emma help Tomáš put up the tent?",
-      "What was the weather like on Saturday morning?",
       "Did Emma answer the reporter in English?",
-      "When did the storm come?",
-      "Had Tomáš been looking forward to that concert all week?"
+      "How did the weather change on Saturday?",
+      "How did Tomáš take the news about the concert?",
+      "Was it wet inside the tent that night?"
     ],
     "t": [
-      "როდის ჩამოვიდა ტომაში?",
+      "რატომ ჩამოვიდა ტომაში ასე გვიან?",
       "ემა ტომაშს კარვის გაშლაში დაეხმარა?",
-      "როგორი ამინდი იყო შაბათს დილით?",
       "ემამ რეპორტიორს ინგლისურად უპასუხა?",
-      "როდის დაიწყო ჭექა-ქუხილი?",
-      "ტომაში ამ კონცერტს მთელი კვირა მოუთმენლად ელოდა?"
+      "როგორ შეიცვალა ამინდი შაბათს?",
+      "როგორ მიიღო ტომაშმა ამბავი კონცერტის შესახებ?",
+      "იმ ღამით კარავში სველი იყო?"
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.0.options": {
     "en": [
-      "at five in the afternoon",
-      "at ten in the evening",
-      "on Saturday morning"
+      "There was a crash and a big traffic jam on the motorway.",
+      "He had to work on Friday.",
+      "He came by train."
     ],
     "t": [
-      "ნაშუადღევს ხუთ საათზე",
-      "საღამოს ათ საათზე",
-      "შაბათს დილით"
+      "გზატკეცილზე ავარია და დიდი საცობი იყო.",
+      "პარასკევს მუშაობა მოუწია.",
+      "მატარებლით ჩამოვიდა."
     ]
   },
-  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.2.options": {
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.3.options": {
     "en": [
-      "sunny and warm",
-      "rainy and cold"
+      "sunny in the morning, a storm in the afternoon",
+      "rainy in the morning, sunny in the afternoon",
+      "sunny all day"
     ],
     "t": [
-      "მზიანი და თბილი",
-      "წვიმიანი და ცივი"
+      "დილით მზიანი ამინდი იყო, შუადღის შემდეგ — ჭექა-ქუხილი",
+      "დილით წვიმდა, შუადღის შემდეგ მზიანი ამინდი იყო",
+      "მთელი დღე მზიანი ამინდი იყო"
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.4.options": {
     "en": [
-      "in the morning",
-      "at four",
-      "at ten in the evening"
+      "He was very disappointed.",
+      "He was glad.",
+      "He didn't care."
     ],
     "t": [
-      "დილით",
-      "ოთხ საათზე",
-      "საღამოს ათ საათზე"
+      "ძალიან იმედგაცრუებული იყო.",
+      "გაუხარდა.",
+      "სულერთი იყო მისთვის."
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.glosses": {
@@ -3179,18 +3181,18 @@
     "en": [
       "Is Lucia bored?",
       "Where does Marek have the dice and counters?",
-      "What will Marek buy Emma if she wins?",
-      "How many times did Emma win?",
-      "What did Emma write to her mum?",
-      "Is Emma's phone still working at the end?"
+      "Who has to buy the coffee?",
+      "Will Marek go for coffee while it's raining?",
+      "Did Emma send her mum a message before her phone died?",
+      "Why does Tomáš say Emma has time for another game?"
     ],
     "t": [
       "ლუციას მოსწყინდა?",
       "სად აქვს მარეკს კამათელი და ფიგურები?",
-      "რას უყიდის მარეკი ემას, თუ ემა მოიგებს?",
-      "რამდენჯერ მოიგო ემამ?",
-      "რა მისწერა ემამ დედას?",
-      "ბოლოს ემას ტელეფონი ისევ მუშაობს?"
+      "ვინ უნდა იყიდოს ყავა?",
+      "მარეკი ყავაზე წავა, სანამ წვიმს?",
+      "ემამ დედას ესემესი გაუგზავნა, სანამ ტელეფონი დაუჯდებოდა?",
+      "რატომ ამბობს ტომაში, რომ ემას კიდევ ერთი თამაშისთვის აქვს დრო?"
     ]
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.1.options": {
@@ -3207,38 +3209,26 @@
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.2.options": {
     "en": [
-      "a coffee",
-      "a tea",
-      "a raincoat"
+      "Marek",
+      "Emma",
+      "Lucia"
     ],
     "t": [
-      "ყავას",
-      "ჩაის",
-      "საწვიმარს"
+      "მარეკმა",
+      "ემამ",
+      "ლუციამ"
     ]
   },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.3.options": {
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.5.options": {
     "en": [
-      "once",
-      "twice",
-      "three times"
+      "Her phone is dead.",
+      "It has stopped raining.",
+      "Marek has bought the coffee."
     ],
     "t": [
-      "ერთხელ",
-      "ორჯერ",
-      "სამჯერ"
-    ]
-  },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.4.options": {
-    "en": [
-      "that it was sunny by the lake",
-      "that it was raining but they were fine",
-      "that they were having a terrible time"
-    ],
-    "t": [
-      "რომ ტბასთან მზიანი ამინდია",
-      "რომ წვიმს, მაგრამ კარგად არიან",
-      "რომ საშინლად ატარებენ დროს"
+      "ტელეფონი დაუჯდა.",
+      "წვიმამ გადაიღო.",
+      "მარეკმა ყავა უკვე იყიდა."
     ]
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.glosses": {

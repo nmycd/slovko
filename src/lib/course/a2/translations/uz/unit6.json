@@ -1524,23 +1524,23 @@
   },
   "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions": {
     "en": [
-      "Was Emma a little nervous in the morning?",
       "Who was the first call for?",
-      "When will Mrs Kollárová call again?",
-      "Did the next caller want to speak to Tomáš?",
-      "Where was Tomáš that day?",
-      "Where did Emma have lunch?"
+      "Was Mr Hudák free when Mrs Kollárová called?",
+      "What was the man who phoned looking for?",
+      "Who will Tomáš call straight away?",
+      "Was Petra pleased with Emma's work?",
+      "How did Emma feel during the day?"
     ],
     "t": [
-      "Ertalab Emma biroz hayajonda edimi?",
       "Birinchi qoʻngʻiroq kimga edi?",
-      "Kollarova xonim yana qachon qoʻngʻiroq qiladi?",
-      "Keyingi qoʻngʻiroq qilgan kishi Tomash bilan gaplashmoqchi edimi?",
-      "Oʻsha kuni Tomash qayerda edi?",
-      "Emma qayerda tushlik qildi?"
+      "Kollarova xonim qoʻngʻiroq qilganda janob Hudak boʻsh edimi?",
+      "Qoʻngʻiroq qilgan kishi nimani qidirayotgan edi?",
+      "Tomash darhol kimga qoʻngʻiroq qiladi?",
+      "Petra Emmaning ishidan mamnun boʻldimi?",
+      "Kun davomida Emma oʻzini qanday his qildi?"
     ]
   },
-  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.1.options": {
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.0.options": {
     "en": [
       "Mr Hudák",
       "Tomáš",
@@ -1554,38 +1554,38 @@
   },
   "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.2.options": {
     "en": [
-      "at three",
-      "in ten minutes",
-      "tomorrow"
+      "a restaurant",
+      "Mr Hudák",
+      "Tomáš"
     ],
     "t": [
-      "soat uchda",
-      "oʻn daqiqadan keyin",
-      "ertaga"
+      "restoranni",
+      "janob Hudakni",
+      "Tomashni"
     ]
   },
-  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.4.options": {
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.3.options": {
     "en": [
-      "at home",
-      "in the office",
-      "on a business trip"
+      "Mr Hudák",
+      "Emma",
+      "Petra"
     ],
     "t": [
-      "uyda",
-      "ofisda",
-      "xizmat safarida"
+      "janob Hudakka",
+      "Emmaga",
+      "Petraga"
     ]
   },
   "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.5.options": {
     "en": [
-      "in a café next to the company",
-      "in the company kitchen",
-      "at the dorm"
+      "a little nervous in the morning, tired but happy in the evening",
+      "happy in the morning, nervous in the evening",
+      "tired all day"
     ],
     "t": [
-      "firma yonidagi kafeda",
-      "firma oshxonasida",
-      "yotoqxonada"
+      "ertalab biroz hayajonda, kechqurun charchagan, lekin baxtiyor",
+      "ertalab xursand, kechqurun hayajonda",
+      "kun boʻyi charchagan"
     ]
   },
   "a2-u6-citanie-prvy-den.read-moj-prvy-den.glosses": {
@@ -3878,17 +3878,17 @@
       "Where does Lucia want to meet?",
       "Can Tomáš come at six?",
       "Does Marek have a check-up at the hospital on Thursday morning?",
-      "How late will Emma be?",
+      "What time do they agree to meet?",
       "Why is Emma late?",
-      "Is Marek already at the café?"
+      "Who is already at the café when Emma writes?"
     ],
     "t": [
       "Lusiya qayerda uchrashmoqchi?",
       "Tomash soat oltida kela oladimi?",
       "Payshanba kuni ertalab Marekning kasalxonada qayta koʻrigi bormi?",
-      "Emma qancha kechikadi?",
+      "Ular soat nechada uchrashishga kelishib olishadi?",
       "Emma nega kechikyapti?",
-      "Marek allaqachon kafedami?"
+      "Emma xabar yozganida kafeda allaqachon kim bor?"
     ]
   },
   "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.0.options": {
@@ -3905,14 +3905,14 @@
   },
   "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.3.options": {
     "en": [
-      "ten minutes",
-      "five minutes",
-      "an hour"
+      "at seven",
+      "at six",
+      "at ten past seven"
     ],
     "t": [
-      "oʻn daqiqa",
-      "besh daqiqa",
-      "bir soat"
+      "soat yettida",
+      "soat oltida",
+      "yettidan oʻn daqiqa oʻtganda"
     ]
   },
   "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.4.options": {
@@ -3925,6 +3925,18 @@
       "janob Hudak undan yana bitta elektron xat soʻradi",
       "tramvayga ulgurmadi",
       "shifokorda edi"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.5.options": {
+    "en": [
+      "Lucia and Tomáš",
+      "Marek and Tomáš",
+      "only Marek"
+    ],
+    "t": [
+      "Lusiya va Tomash",
+      "Marek va Tomash",
+      "faqat Marek"
     ]
   },
   "a2-u6-citanie-stretneme-sa.read-stretneme-sa.glosses": {

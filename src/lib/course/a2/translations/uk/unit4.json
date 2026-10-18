@@ -2301,19 +2301,19 @@
   "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions": {
     "en": [
       "What colour is Emma's suitcase?",
-      "Where is Emma's plane ticket?",
+      "Has Emma got her passport?",
       "Who gave Emma honey and Christmas wafers for her mum?",
-      "Does Emma have to get up at four?",
-      "Is Emma going to the airport by bus?",
-      "When is Emma flying back?"
+      "Why does Emma have to get up at four?",
+      "Is Emma going by taxi because it's cheaper?",
+      "When will Emma be in Dublin?"
     ],
     "t": [
       "Якого кольору валіза Емми?",
-      "Де авіаквиток Емми?",
+      "В Емми є паспорт?",
       "Хто дав Еммі мед і облатки для її мами?",
-      "Емма мусить вставати о четвертій?",
-      "Емма поїде до аеропорту автобусом?",
-      "Коли Емма летить назад?"
+      "Чому Емма мусить вставати о четвертій?",
+      "Емма поїде таксі, бо так дешевше?",
+      "Коли Емма буде в Дубліні?"
     ]
   },
   "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.0.options": {
@@ -2328,18 +2328,6 @@
       "чорного"
     ]
   },
-  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.1.options": {
-    "en": [
-      "on her phone",
-      "in the suitcase",
-      "at the airport"
-    ],
-    "t": [
-      "у телефоні",
-      "у валізі",
-      "в аеропорту"
-    ]
-  },
   "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.2.options": {
     "en": [
       "Grandma Helena",
@@ -2352,16 +2340,28 @@
       "мама Луції"
     ]
   },
-  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.5.options": {
+  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.3.options": {
     "en": [
-      "on Monday",
-      "on Sunday",
-      "on Friday"
+      "Her plane leaves at seven in the morning.",
+      "She's taking the bus to the airport.",
+      "Lucia is driving her to the airport."
     ],
     "t": [
-      "у понеділок",
-      "у неділю",
-      "у п'ятницю"
+      "Її літак вилітає о сьомій ранку.",
+      "Вона їде в аеропорт автобусом.",
+      "Луція везе її в аеропорт."
+    ]
+  },
+  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.5.options": {
+    "en": [
+      "from Thursday to Monday",
+      "from Wednesday to Sunday",
+      "from Thursday to Sunday"
+    ],
+    "t": [
+      "з четверга до понеділка",
+      "із середи до неділі",
+      "з четверга до неділі"
     ]
   },
   "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.glosses": {
@@ -4096,34 +4096,44 @@
   "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions": {
     "en": [
       "Was Emma's flight cancelled?",
-      "Who were the presents in Emma's suitcase for?",
+      "Why was the lost suitcase bad news for Lucia?",
+      "Why did Emma have to take a taxi?",
       "How much did the taxi cost?",
       "Did Emma understand the taxi driver?",
-      "Was Mr Kováč asleep when Emma got back?",
-      "What did Lucia make for Emma?"
+      "Was Mr Kováč asleep when Emma got back?"
     ],
     "t": [
       "Рейс Емми скасували?",
-      "Для кого були подарунки у валізі Емми?",
+      "Чому для Луції було погано, що валіза загубилася?",
+      "Чому Еммі довелося їхати таксі?",
       "Скільки коштувало таксі?",
       "Емма розуміла таксиста?",
-      "Пан Ковач уже спав, коли Емма повернулася?",
-      "Що Луція приготувала Еммі?"
+      "Пан Ковач уже спав, коли Емма повернулася?"
     ]
   },
   "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.1.options": {
     "en": [
-      "Lucia",
-      "Tomáš",
-      "Mr Kováč"
+      "Emma's presents for her were in it.",
+      "It was Lucia's suitcase."
     ],
     "t": [
-      "для Луції",
-      "для Томаша",
-      "для пана Ковача"
+      "У ній були подарунки Емми для неї.",
+      "Це була валіза Луції."
     ]
   },
   "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.2.options": {
+    "en": [
+      "Her plane was late, so she missed the last bus.",
+      "Her suitcase was too heavy for the bus.",
+      "Lucia asked her to."
+    ],
+    "t": [
+      "Її літак запізнився, і вона не встигла на останній автобус.",
+      "Її валіза була заважка для автобуса.",
+      "Її попросила Луція."
+    ]
+  },
+  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.3.options": {
     "en": [
       "forty euros",
       "twelve euros",
@@ -4133,18 +4143,6 @@
       "сорок євро",
       "дванадцять євро",
       "двадцять євро"
-    ]
-  },
-  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.5.options": {
-    "en": [
-      "tea",
-      "coffee",
-      "soup"
-    ],
-    "t": [
-      "чай",
-      "каву",
-      "суп"
     ]
   },
   "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.glosses": {

@@ -248,23 +248,27 @@ function checkExercise(where: string, ex: Exercise) {
         hint(where, sentence.length <= 100, `sentence over 100 characters: "${sentence.slice(0, 40)}…"`);
       }
       check(where, ex.questions.length >= 3 && ex.questions.length <= 6, `${ex.questions.length} questions (3–6)`);
+      // A question's sentences: one, or several in text order when its answer joins them.
+      const sentences = (q: (typeof ex.questions)[number]) => [q.sentence].flat();
       ex.questions.forEach((q, k) => {
         const n = `question ${k + 1}`;
         check(where, q.question.trim(), `${n} is empty`);
-        check(
-          where,
-          Number.isInteger(q.sentence) && q.sentence >= 0 && q.sentence < ex.text.length,
-          `${n}: sentence ${q.sentence} is not in the text (counting from 0)`,
-        );
+        const s = sentences(q);
+        check(where, s.length > 0, `${n} names no sentence`);
+        for (const i of s)
+          check(where, Number.isInteger(i) && i >= 0 && i < ex.text.length, `${n}: sentence ${i} is not in the text (counting from 0)`);
+        check(where, s.every((i, j) => j === 0 || i > s[j - 1]), `${n}: its sentences go in text order, each once`);
         if (q.options) {
           check(where, q.options.length >= 2 && q.options.length <= 4, `${n} needs 2–4 options`);
           check(where, unique(q.options), `${n}: options must be unique`);
           check(where, Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length, `${n}: answer index out of range`);
         } else check(where, typeof q.answer === "boolean", `${n}: a yes or no question's answer is true or false`);
       });
+      // A question joining sentences comes once its last one is read.
+      const last = (q: (typeof ex.questions)[number]) => Math.max(...sentences(q));
       hint(
         where,
-        ex.questions.every((q, k) => k === 0 || q.sentence >= ex.questions[k - 1].sentence),
+        ex.questions.every((q, k) => k === 0 || last(q) >= last(ex.questions[k - 1])),
         "questions should follow the text, in order",
       );
       const yesNo = ex.questions.filter((q) => !q.options).map((q) => q.answer);

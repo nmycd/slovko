@@ -1221,35 +1221,23 @@
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions": {
     "en": [
-      "When did Emma go to the ice rink?",
-      "Did Emma have her own skates?",
+      "Could Emma hire skates at the rink?",
       "What did Lucia do at the rink?",
-      "How many times did Emma fall?",
-      "Could Emma skate a little after an hour?",
-      "What did the three of them have in the café afterwards?"
+      "How did Emma's skating go?",
+      "About how long were Emma and Tomáš at the rink before the café?",
+      "What did the three of them have in the café afterwards?",
+      "Did Emma give up skating after her fall?"
     ],
     "t": [
-      "როდის წავიდა ემა საციგურაო მოედანზე?",
-      "ემას საკუთარი ციგურები ჰქონდა?",
+      "ემას შეეძლო საციგურაო მოედანზე ციგურების ქირით აღება?",
       "რას აკეთებდა ლუცია საციგურაო მოედანზე?",
-      "რამდენჯერ დაეცა ემა?",
-      "ერთი საათის შემდეგ ემამ უკვე იცოდა ცოტა ციგურაობა?",
-      "მერე კაფეში რა დალიეს სამივემ?"
+      "როგორ გამოუვიდა ემას ციგურაობა?",
+      "დაახლოებით რამდენ ხანს იყვნენ ემა და ტომაში საციგურაო მოედანზე კაფეში წასვლამდე?",
+      "მერე კაფეში რა დალიეს სამივემ?",
+      "დაცემის შემდეგ ემამ ციგურაობაზე ხელი აიღო?"
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.0.options": {
-    "en": [
-      "on Thursday at six",
-      "on Saturday at four",
-      "on Sunday morning"
-    ],
-    "t": [
-      "ხუთშაბათს ექვს საათზე",
-      "შაბათს ოთხ საათზე",
-      "კვირას დილით"
-    ]
-  },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.2.options": {
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.1.options": {
     "en": [
       "She took photos.",
       "She skated with Tomáš.",
@@ -1261,19 +1249,31 @@
       "ორჯერ დაეცა."
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.3.options": {
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.2.options": {
     "en": [
-      "twice",
-      "once",
-      "five times"
+      "She fell at first, but after an hour she could skate a little.",
+      "She skated well at first and fell at the end.",
+      "She kept falling and couldn't skate at all."
     ],
     "t": [
-      "ორჯერ",
-      "ერთხელ",
-      "ხუთჯერ"
+      "თავიდან დაეცა, მაგრამ ერთი საათის შემდეგ უკვე ცოტა ციგურაობდა.",
+      "თავიდან კარგად ციგურაობდა, ბოლოს კი დაეცა.",
+      "სულ ეცემოდა და საერთოდ ვერ იციგურავა."
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.5.options": {
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.3.options": {
+    "en": [
+      "about two hours",
+      "about one hour",
+      "about four hours"
+    ],
+    "t": [
+      "დაახლოებით ორი საათი",
+      "დაახლოებით ერთი საათი",
+      "დაახლოებით ოთხი საათი"
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.4.options": {
     "en": [
       "hot tea",
       "hot chocolate",
@@ -3514,18 +3514,18 @@
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions": {
     "en": [
       "What kind of cake did Marek leave at the porter's desk?",
-      "Did Mr Kováč have to go upstairs at six?",
-      "What was Lucia doing at six?",
+      "How long was Mr Kováč away?",
+      "Was Lucia in her room at six?",
+      "Was Emma in the dorm between six and seven?",
       "According to Mr Kováč, what was the brown thing on the dog's head?",
-      "Was Mr Kováč angry?",
       "According to Mr Kováč, who will bake Lucia a new cake on Sunday?"
     ],
     "t": [
       "როგორი ტორტი დატოვა მარეკმა რეცეფციაზე?",
-      "ექვს საათზე ბატონ კოვაჩს ზემოთ ასვლა მოუწია?",
-      "რას აკეთებდა ლუცია ექვს საათზე?",
+      "რამდენ ხანს იყო ბატონი კოვაჩი წასული?",
+      "ექვს საათზე ლუცია თავის ოთახში იყო?",
+      "ემა ექვსიდან შვიდ საათამდე საერთო საცხოვრებელში იყო?",
       "ბატონი კოვაჩის აზრით, რა იყო ძაღლის თავზე ყავისფერი?",
-      "ბატონი კოვაჩი გაბრაზებული იყო?",
       "ბატონი კოვაჩის თქმით, კვირას ლუციას ახალ ტორტს ვინ გამოუცხობს?"
     ]
   },
@@ -3541,19 +3541,19 @@
       "ჩიზქეიქი"
     ]
   },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.2.options": {
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.1.options": {
     "en": [
-      "singing in her room",
-      "skating",
-      "playing chess"
+      "about an hour",
+      "about ten minutes",
+      "all evening"
     ],
     "t": [
-      "თავის ოთახში მღეროდა",
-      "ციგურაობდა",
-      "ჭადრაკს თამაშობდა"
+      "დაახლოებით ერთი საათი",
+      "დაახლოებით ათი წუთი",
+      "მთელი საღამო"
     ]
   },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.3.options": {
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.4.options": {
     "en": [
       "the cake",
       "brown fur",

@@ -2112,18 +2112,18 @@
   "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions": {
     "en": [
       "Who slept on the train?",
-      "Did the train get to Žilina in the morning?",
       "Was it Emma's first time in Žilina?",
-      "Is Lucia's house on a busy street?",
-      "What kind of cake did Grandma bake?",
+      "Who gave the girls warm tea?",
+      "What does the text say about Grandma's cake?",
+      "Is Lucia more cheerful at the dorm than at home?",
       "Where did Emma sleep?"
     ],
     "t": [
       "Хто спав у поїзді?",
-      "Поїзд приїхав до Жиліни вранці?",
       "Емма була в Жиліні вперше?",
-      "Будинок Луції стоїть на жвавій вулиці?",
-      "Який пиріг спекла бабуся?",
+      "Хто дав дівчатам теплого чаю?",
+      "Що в тексті сказано про бабусин пиріг?",
+      "У гуртожитку Луція веселіша, ніж удома?",
       "Де спала Емма?"
     ]
   },
@@ -2139,16 +2139,28 @@
       "обидві"
     ]
   },
-  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.4.options": {
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.2.options": {
     "en": [
-      "an apple cake",
-      "a chocolate cake",
-      "a cheesecake"
+      "Lucia's mum",
+      "Grandma Helena",
+      "Lucia"
     ],
     "t": [
-      "яблучний пиріг",
-      "шоколадний пиріг",
-      "чізкейк"
+      "мама Луції",
+      "бабуся Гелена",
+      "Луція"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.3.options": {
+    "en": [
+      "It was better than the cakes in Bratislava.",
+      "It wasn't as good as the cakes in Bratislava.",
+      "It was just like the cakes in Bratislava."
+    ],
+    "t": [
+      "Він був смачніший, ніж пироги в Братиславі.",
+      "Він був не такий смачний, як пироги в Братиславі.",
+      "Він був точно такий, як пироги в Братиславі."
     ]
   },
   "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.5.options": {
@@ -4250,6 +4262,7 @@
   },
   "a2-u3-citanie-email.read-email-tomasovi.questions": {
     "en": [
+      "Whose phone call made Lucia glad?",
       "Where did they decorate the Christmas tree?",
       "What did Emma get for Christmas?",
       "Does Emma miss her family a little?",
@@ -4257,6 +4270,7 @@
       "Was Tomáš with them on New Year's Eve?"
     ],
     "t": [
+      "Чий дзвінок порадував Луцію?",
       "Де вони прикрашали ялинку?",
       "Що Емма отримала на Різдво?",
       "Емма трохи сумує за родиною?",
@@ -4265,6 +4279,18 @@
     ]
   },
   "a2-u3-citanie-email.read-email-tomasovi.questions.0.options": {
+    "en": [
+      "Tomáš's",
+      "Emma's mum's",
+      "Uncle Pavol's"
+    ],
+    "t": [
+      "Томаша",
+      "мами Емми",
+      "дядька Павола"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.1.options": {
     "en": [
       "in the living room",
       "in the kitchen",
@@ -4276,7 +4302,7 @@
       "у саду"
     ]
   },
-  "a2-u3-citanie-email.read-email-tomasovi.questions.1.options": {
+  "a2-u3-citanie-email.read-email-tomasovi.questions.2.options": {
     "en": [
       "a green scarf",
       "a red scarf",
@@ -4288,7 +4314,7 @@
       "теплі капці"
     ]
   },
-  "a2-u3-citanie-email.read-email-tomasovi.questions.3.options": {
+  "a2-u3-citanie-email.read-email-tomasovi.questions.4.options": {
     "en": [
       "juice",
       "champagne",

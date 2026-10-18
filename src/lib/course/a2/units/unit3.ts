@@ -1630,15 +1630,20 @@ export const unit3: Unit = {
           ],
           questions: [
             { question: "Who slept on the train?", options: ["Lucia", "Emma", "both of them"], answer: 0, sentence: 1 },
-            { question: "Did the train get to Žilina in the morning?", answer: false, sentence: 2 },
             { question: "Was it Emma's first time in Žilina?", answer: true, sentence: 3 },
-            { question: "Is Lucia's house on a busy street?", answer: false, sentence: 5 },
             {
-              question: "What kind of cake did Grandma bake?",
-              options: ["an apple cake", "a chocolate cake", "a cheesecake"],
+              question: "Who gave the girls warm tea?",
+              options: ["Lucia's mum", "Grandma Helena", "Lucia"],
               answer: 0,
-              sentence: 10,
+              sentence: [6, 7],
             },
+            {
+              question: "What does the text say about Grandma's cake?",
+              options: ["It was better than the cakes in Bratislava.", "It wasn't as good as the cakes in Bratislava.", "It was just like the cakes in Bratislava."],
+              answer: 0,
+              sentence: [10, 11],
+            },
+            { question: "Is Lucia more cheerful at the dorm than at home?", answer: false, sentence: 12 },
             {
               question: "Where did Emma sleep?",
               options: ["in a small room upstairs", "in a big room upstairs", "in a small room downstairs"],
@@ -3192,6 +3197,12 @@ export const unit3: Unit = {
           ],
           questions: [
             {
+              question: "Whose phone call made Lucia glad?",
+              options: ["Tomáš's", "Emma's mum's", "Uncle Pavol's"],
+              answer: 0,
+              sentence: [0, 1],
+            },
+            {
               question: "Where did they decorate the Christmas tree?",
               options: ["in the living room", "in the kitchen", "in the garden"],
               answer: 0,
@@ -3204,8 +3215,13 @@ export const unit3: Unit = {
               sentence: 9,
             },
             { question: "Does Emma miss her family a little?", answer: true, sentence: 10 },
-            { question: "What did Samko drink on New Year's Eve?", options: ["juice", "champagne", "tea"], answer: 0, sentence: 14 },
-            { question: "Was Tomáš with them on New Year's Eve?", answer: false, sentence: 15 },
+            {
+              question: "What did Samko drink on New Year's Eve?",
+              options: ["juice", "champagne", "tea"],
+              answer: 0,
+              sentence: 14,
+            },
+            { question: "Was Tomáš with them on New Year's Eve?", answer: false, sentence: [0, 15] },
           ],
           glosses: [
             { sk: "salónky", en: "sweets in shiny paper, hung on the Christmas tree" },

@@ -202,7 +202,9 @@ their meaning.
 - **3–6 questions** in the learner's language, in the order the text answers
   them: yes or no (`answer: true` or `false`), or with 2–4 `options` (`answer`, the
   right one's index). Each names the `sentence` that answers it (its index in
-  `text`, from 0). Mix the two kinds, and both yes and no.
+  `text`, from 0), or the sentences, in order, when its answer joins them
+  (`sentence: [2, 6]`); it goes in the text's order by the last of them. Mix the
+  two kinds, and both yes and no.
 - **A dialogue** names who says each sentence in `speakers`, in step with `text`
   ("Lucia", or null for the narrator's line). Each change of speaker starts a new
   paragraph with the name before it, like a play, and the sentences go without
@@ -219,7 +221,7 @@ their meaning.
   tap or Tab (a tap on it shows the meaning instead of playing the sentence).
 - **Graded like choice**: right only when every answer is, and the footer says
   "4 of 6 right". After Check each question shows its right option, and the
-  sentence that answers a missed one is marked with the question's number, an
+  sentences that answer a missed one are marked with the question's number, an
   explanation that needs no translating. A miss comes back at the end of the
   lesson, like any mistake.
 - **Audio**: one phrase clip per sentence, voiced in stage 9 like any other
@@ -263,6 +265,30 @@ is laid out as in its picture (`illustrations/README.md`). An invented detail is
 small and contradicts nothing: not the cast's facts, a later lesson, or the next
 course's story (an A1 text leaves Emma's internship search open, because A2
 settles it).
+
+**Questions that need understanding (A2).** A question answered by finding the
+one sentence that holds its key word checks recognition, not reading. That suits
+A1; an A2 text should also ask, where it honestly can, about what a reader only
+knows by putting the text together:
+
+- a cause told in one place and its result in another;
+- a time or an order worked out from two sentences (who got there last, how long
+  the desk was empty);
+- a feeling or an attitude shown by what someone does or says, not named;
+- a change: a plan that moves, a guess that turns out wrong (the dog's "brown
+  head" was cake);
+- the point of a message, or who a part of it is for (why Lucia writes to the
+  group, which star sign is told to save money);
+- a contrast between two people or two moments.
+
+One step of reasoning, from the text alone: two careful readers give the same
+answer without knowledge from outside the text and without a "probably", and each
+wrong option is wrong by the text. The difficulty is in joining or understanding,
+never in a trick of wording. Not every text has such a point: a page of ads or a
+day told in order may have none, and its questions stay plain. Keep plain
+questions in every text too, where a learner finds their footing; don't turn a
+plain question into a riddle to make it deeper. A question that joins sentences
+names them all (`sentence: [2, 6]`).
 
 Extra practice can later offer the same texts again to reread, with nothing new
 to write.
@@ -381,8 +407,14 @@ text uses. The second readers found no wrong plot and no wrong answer, and caugh
 two forms the course doesn't teach (na seba, nežite), wrong options the text didn't
 rule out (where Emma slept, who had looked forward to a concert), a present tense
 slipping into past stories, an unsigned e-mail whose questions named its writer,
-and a sentence that let another flight read as Emma's. The owner reads them in dev
-mode; approved texts lose `draft`. Their audio comes last, in one run for all of
+and a sentence that let another flight read as Emma's. Their questions were then
+almost all one-sentence lookups, so a second pass reworked them to "Questions that
+need understanding": about two or three a text now join sentences, the horoscope
+fewest. A blind solver, given the texts and shuffled options without the key,
+answered all 120 as the key does; the questions it found disputable were fixed (a
+call that read as two calls, a text message not said to be sent, a win count that
+didn't rule out the other player, two times counted from different moments). The
+owner reads them in dev mode; approved texts lose `draft`. Their audio comes last, in one run for all of
 A1's and A2's.
 
 Open:

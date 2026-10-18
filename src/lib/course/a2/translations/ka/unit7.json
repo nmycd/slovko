@@ -1945,31 +1945,31 @@
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions": {
     "en": [
       "Did they have to pay for the map?",
-      "Who was always last on the trail?",
+      "Who asked the others to wait?",
       "Did Lucia spend a long time taking photos of the waterfalls?",
       "How many bowls of soup did Marek eat at the hut?",
-      "Where was Tomáš's phone all day?",
+      "Why couldn't Tomáš find his phone at the hut?",
       "Did they get back to the guesthouse in the morning?"
     ],
     "t": [
       "რუკაში ფულის გადახდა მოუწიათ?",
-      "ბილიკზე ვინ იყო სულ ბოლო?",
+      "ვინ სთხოვა დანარჩენებს, რომ დალოდებოდნენ?",
       "ლუცია დიდხანს იღებდა ჩანჩქერების ფოტოებს?",
       "რამდენი თეფში წვნიანი შეჭამა მარეკმა ქოხში?",
-      "სად იყო ტომაშის ტელეფონი მთელი დღე?",
+      "რატომ ვერ იპოვა ტომაშმა ქოხში თავისი ტელეფონი?",
       "საოჯახო სასტუმროში დილით დაბრუნდნენ?"
     ]
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.1.options": {
     "en": [
-      "Emma",
       "Marek",
+      "Lucia",
       "Tomáš"
     ],
     "t": [
-      "ემა",
-      "მარეკი",
-      "ტომაში"
+      "მარეკმა",
+      "ლუციამ",
+      "ტომაშმა"
     ]
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.3.options": {
@@ -1986,14 +1986,14 @@
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.4.options": {
     "en": [
-      "at the hut",
-      "in the forest",
-      "at the guesthouse"
+      "It was at the guesthouse.",
+      "Marek had it.",
+      "It was in the forest."
     ],
     "t": [
-      "ქოხში",
-      "ტყეში",
-      "საოჯახო სასტუმროში"
+      "საოჯახო სასტუმროში იყო.",
+      "მარეკს ჰქონდა.",
+      "ტყეში იყო."
     ]
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.glosses": {
@@ -3490,32 +3490,20 @@
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions": {
     "en": [
-      "Who was waiting for them in front of the castle after the tour?",
+      "Were Emma and her friends surprised to see Lucia's parents?",
       "What did Emma buy for Mr Kováč in Poland?",
       "Does Mr Kováč already have that stamp?",
+      "On which day did Emma get lost?",
       "Who found Emma when she got lost?",
-      "Did Mr Kováč once get lost there too?",
-      "Who is Veronika?"
+      "What does Mr Kováč understand at the end?"
     ],
     "t": [
-      "ექსკურსიის შემდეგ ვინ ელოდა მათ ციხესიმაგრის წინ?",
+      "ემა და მისი მეგობრები გაოცდნენ, როცა ლუციას მშობლები დაინახეს?",
       "რა უყიდა ემამ ბატონ კოვაჩს პოლონეთში?",
       "ბატონ კოვაჩს ეს მარკა უკვე აქვს?",
+      "რომელ დღეს აებნა ემას გზა?",
       "ვინ იპოვა ემა, როცა გზა აებნა?",
-      "ბატონ კოვაჩსაც აებნა ერთხელ იქ გზა?",
-      "ვინ არის ვერონიკა?"
-    ]
-  },
-  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.0.options": {
-    "en": [
-      "Mrs Sokolová",
-      "Lucia's mum and dad",
-      "Veronika"
-    ],
-    "t": [
-      "ქალბატონი სოკოლოვა",
-      "ლუციას დედა და მამა",
-      "ვერონიკა"
+      "ბოლოს რას ხვდება ბატონი კოვაჩი?"
     ]
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.1.options": {
@@ -3532,6 +3520,18 @@
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.3.options": {
     "en": [
+      "on Monday",
+      "on Sunday",
+      "on Friday"
+    ],
+    "t": [
+      "ორშაბათს",
+      "კვირას",
+      "პარასკევს"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.4.options": {
+    "en": [
       "Marek",
       "Lucia",
       "Tomáš"
@@ -3544,14 +3544,14 @@
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.5.options": {
     "en": [
-      "a doctor from the hospital",
-      "Lucia's cousin",
-      "a guide at the castle"
+      "that Marek likes Veronika",
+      "that Veronika is ill",
+      "that Marek's arm still hurts"
     ],
     "t": [
-      "ექიმი საავადმყოფოდან",
-      "ლუციას ბიძაშვილი",
-      "გიდი ციხესიმაგრეში"
+      "რომ მარეკს ვერონიკა მოსწონს",
+      "რომ ვერონიკა ავადაა",
+      "რომ მარეკს ხელი ისევ სტკივა"
     ]
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.glosses": {

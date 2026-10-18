@@ -1800,54 +1800,56 @@
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions": {
     "en": [
-      "When did Tomáš arrive?",
+      "Why did Tomáš arrive so late?",
       "Did Emma help Tomáš put up the tent?",
-      "What was the weather like on Saturday morning?",
       "Did Emma answer the reporter in English?",
-      "When did the storm come?",
-      "Had Tomáš been looking forward to that concert all week?"
+      "How did the weather change on Saturday?",
+      "How did Tomáš take the news about the concert?",
+      "Was it wet inside the tent that night?"
     ],
     "t": [
-      "Tomash qachon yetib keldi?",
+      "Nega Tomash bunchalik kech yetib keldi?",
       "Emma Tomashga chodir tikishga yordam berdimi?",
-      "Shanba kuni ertalab havo qanday edi?",
       "Emma muxbirga inglizcha javob berdimi?",
-      "Boʻron qachon boshlandi?",
-      "Tomash butun hafta oʻsha konsertni intiqlik bilan kutganmidi?"
+      "Shanba kuni havo qanday oʻzgardi?",
+      "Tomash konsert haqidagi xabarni qanday qabul qildi?",
+      "Oʻsha kechasi chodir ichi nam boʻldimi?"
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.0.options": {
     "en": [
-      "at five in the afternoon",
-      "at ten in the evening",
-      "on Saturday morning"
+      "There was a crash and a big traffic jam on the motorway.",
+      "He had to work on Friday.",
+      "He came by train."
     ],
     "t": [
-      "tushdan keyin soat beshda",
-      "kechqurun soat oʻnda",
-      "shanba kuni ertalab"
+      "Avtomagistralda avariya boʻlib, katta tirbandlik yuzaga keldi.",
+      "U juma kuni ishlashi kerak edi.",
+      "U poyezdda keldi."
     ]
   },
-  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.2.options": {
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.3.options": {
     "en": [
-      "sunny and warm",
-      "rainy and cold"
+      "sunny in the morning, a storm in the afternoon",
+      "rainy in the morning, sunny in the afternoon",
+      "sunny all day"
     ],
     "t": [
-      "quyoshli va iliq",
-      "yomgʻirli va sovuq"
+      "ertalab quyoshli, tushdan keyin boʻron",
+      "ertalab yomgʻirli, tushdan keyin quyoshli",
+      "kun boʻyi quyoshli"
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.4.options": {
     "en": [
-      "in the morning",
-      "at four",
-      "at ten in the evening"
+      "He was very disappointed.",
+      "He was glad.",
+      "He didn't care."
     ],
     "t": [
-      "ertalab",
-      "soat toʻrtda",
-      "kechqurun soat oʻnda"
+      "Uning hafsalasi juda pir boʻldi.",
+      "U xursand boʻldi.",
+      "Unga farqi yoʻq edi."
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.glosses": {
@@ -3183,18 +3185,18 @@
     "en": [
       "Is Lucia bored?",
       "Where does Marek have the dice and counters?",
-      "What will Marek buy Emma if she wins?",
-      "How many times did Emma win?",
-      "What did Emma write to her mum?",
-      "Is Emma's phone still working at the end?"
+      "Who has to buy the coffee?",
+      "Will Marek go for coffee while it's raining?",
+      "Did Emma send her mum a message before her phone died?",
+      "Why does Tomáš say Emma has time for another game?"
     ],
     "t": [
       "Lusiya zerikyaptimi?",
       "Marekning zari va fishkalari qayerda?",
-      "Agar Emma yutsa, Marek unga nima olib beradi?",
-      "Emma necha marta yutdi?",
-      "Emma onasiga nimani yozdi?",
-      "Oxirida Emmaning telefoni hali ishlayaptimi?"
+      "Qahvani kim olib berishi kerak?",
+      "Yomgʻir yogʻib turganda Marek qahva ichgani boradimi?",
+      "Telefonining zaryadi tugashidan oldin Emma onasiga xabar yubordimi?",
+      "Nega Tomash Emmaning yana bir oʻyin uchun vaqti bor, deydi?"
     ]
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.1.options": {
@@ -3211,38 +3213,26 @@
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.2.options": {
     "en": [
-      "a coffee",
-      "a tea",
-      "a raincoat"
+      "Marek",
+      "Emma",
+      "Lucia"
     ],
     "t": [
-      "qahva",
-      "choy",
-      "yomgʻirpoʻsh"
+      "Marek",
+      "Emma",
+      "Lusiya"
     ]
   },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.3.options": {
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.5.options": {
     "en": [
-      "once",
-      "twice",
-      "three times"
+      "Her phone is dead.",
+      "It has stopped raining.",
+      "Marek has bought the coffee."
     ],
     "t": [
-      "bir marta",
-      "ikki marta",
-      "uch marta"
-    ]
-  },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.4.options": {
-    "en": [
-      "that it was sunny by the lake",
-      "that it was raining but they were fine",
-      "that they were having a terrible time"
-    ],
-    "t": [
-      "koʻl boʻyida havo quyoshli ekanini",
-      "yomgʻir yogʻayotganini, lekin ahvollari yaxshi ekanini",
-      "ular juda yomon vaqt oʻtkazayotganini"
+      "Telefonining zaryadi tugadi.",
+      "Yomgʻir toʻxtadi.",
+      "Marek qahvani olib keldi."
     ]
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.glosses": {

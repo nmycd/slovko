@@ -1946,30 +1946,30 @@
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions": {
     "en": [
       "Did they have to pay for the map?",
-      "Who was always last on the trail?",
+      "Who asked the others to wait?",
       "Did Lucia spend a long time taking photos of the waterfalls?",
       "How many bowls of soup did Marek eat at the hut?",
-      "Where was Tomáš's phone all day?",
+      "Why couldn't Tomáš find his phone at the hut?",
       "Did they get back to the guesthouse in the morning?"
     ],
     "t": [
       "Їм довелося платити за мапу?",
-      "Хто на стежці весь час був останнім?",
+      "Хто просив інших зачекати?",
       "Луція довго фотографувала водоспади?",
       "Скільки тарілок супу з'їв Марек у притулку?",
-      "Де цілий день був телефон Томаша?",
+      "Чому Томаш не міг знайти телефон у притулку?",
       "Вони повернулися до пансіону вранці?"
     ]
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.1.options": {
     "en": [
-      "Emma",
       "Marek",
+      "Lucia",
       "Tomáš"
     ],
     "t": [
-      "Емма",
       "Марек",
+      "Луція",
       "Томаш"
     ]
   },
@@ -1987,14 +1987,14 @@
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.4.options": {
     "en": [
-      "at the hut",
-      "in the forest",
-      "at the guesthouse"
+      "It was at the guesthouse.",
+      "Marek had it.",
+      "It was in the forest."
     ],
     "t": [
-      "у притулку",
-      "у лісі",
-      "у пансіоні"
+      "Він був у пансіоні.",
+      "Він був у Марека.",
+      "Він був у лісі."
     ]
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.glosses": {
@@ -3490,32 +3490,20 @@
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions": {
     "en": [
-      "Who was waiting for them in front of the castle after the tour?",
+      "Were Emma and her friends surprised to see Lucia's parents?",
       "What did Emma buy for Mr Kováč in Poland?",
       "Does Mr Kováč already have that stamp?",
+      "On which day did Emma get lost?",
       "Who found Emma when she got lost?",
-      "Did Mr Kováč once get lost there too?",
-      "Who is Veronika?"
+      "What does Mr Kováč understand at the end?"
     ],
     "t": [
-      "Хто чекав на них перед замком після екскурсії?",
+      "Емма з друзями здивувалися, коли побачили батьків Луції?",
       "Що Емма купила панові Ковачу в Польщі?",
       "У пана Ковача вже є ця марка?",
+      "Якого дня Емма заблукала?",
       "Хто знайшов Емму, коли вона заблукала?",
-      "Пан Ковач теж колись там заблукав?",
-      "Хто така Вероніка?"
-    ]
-  },
-  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.0.options": {
-    "en": [
-      "Mrs Sokolová",
-      "Lucia's mum and dad",
-      "Veronika"
-    ],
-    "t": [
-      "пані Соколова",
-      "мама й тато Луції",
-      "Вероніка"
+      "Що наприкінці зрозумів пан Ковач?"
     ]
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.1.options": {
@@ -3532,6 +3520,18 @@
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.3.options": {
     "en": [
+      "on Monday",
+      "on Sunday",
+      "on Friday"
+    ],
+    "t": [
+      "у понеділок",
+      "у неділю",
+      "у п'ятницю"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.4.options": {
+    "en": [
       "Marek",
       "Lucia",
       "Tomáš"
@@ -3544,14 +3544,14 @@
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.5.options": {
     "en": [
-      "a doctor from the hospital",
-      "Lucia's cousin",
-      "a guide at the castle"
+      "that Marek likes Veronika",
+      "that Veronika is ill",
+      "that Marek's arm still hurts"
     ],
     "t": [
-      "лікарка з лікарні",
-      "двоюрідна сестра Луції",
-      "гід у замку"
+      "що Марекові подобається Вероніка",
+      "що Вероніка хвора",
+      "що в Марека ще болить рука"
     ]
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.glosses": {

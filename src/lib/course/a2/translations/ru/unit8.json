@@ -1802,54 +1802,56 @@
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions": {
     "en": [
-      "When did Tomáš arrive?",
+      "Why did Tomáš arrive so late?",
       "Did Emma help Tomáš put up the tent?",
-      "What was the weather like on Saturday morning?",
       "Did Emma answer the reporter in English?",
-      "When did the storm come?",
-      "Had Tomáš been looking forward to that concert all week?"
+      "How did the weather change on Saturday?",
+      "How did Tomáš take the news about the concert?",
+      "Was it wet inside the tent that night?"
     ],
     "t": [
-      "Когда приехал Томаш?",
+      "Почему Томаш приехал так поздно?",
       "Эмма помогла Томашу поставить палатку?",
-      "Какая погода была в субботу утром?",
       "Эмма ответила журналистке по-английски?",
-      "Когда началась гроза?",
-      "Томаш всю неделю с нетерпением ждал этого концерта?"
+      "Как менялась погода в субботу?",
+      "Как Томаш воспринял новость о концерте?",
+      "Ночью в палатке было мокро?"
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.0.options": {
     "en": [
-      "at five in the afternoon",
-      "at ten in the evening",
-      "on Saturday morning"
+      "There was a crash and a big traffic jam on the motorway.",
+      "He had to work on Friday.",
+      "He came by train."
     ],
     "t": [
-      "в пять часов дня",
-      "в десять вечера",
-      "в субботу утром"
+      "На автостраде была авария и огромная пробка.",
+      "В пятницу ему нужно было работать.",
+      "Он ехал на поезде."
     ]
   },
-  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.2.options": {
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.3.options": {
     "en": [
-      "sunny and warm",
-      "rainy and cold"
+      "sunny in the morning, a storm in the afternoon",
+      "rainy in the morning, sunny in the afternoon",
+      "sunny all day"
     ],
     "t": [
-      "солнечная и тёплая",
-      "дождливая и холодная"
+      "утром солнечно, после обеда гроза",
+      "утром дождь, после обеда солнечно",
+      "весь день солнечно"
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.4.options": {
     "en": [
-      "in the morning",
-      "at four",
-      "at ten in the evening"
+      "He was very disappointed.",
+      "He was glad.",
+      "He didn't care."
     ],
     "t": [
-      "утром",
-      "в четыре",
-      "в десять вечера"
+      "Он очень расстроился.",
+      "Он обрадовался.",
+      "Ему было всё равно."
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.glosses": {
@@ -3186,18 +3188,18 @@
     "en": [
       "Is Lucia bored?",
       "Where does Marek have the dice and counters?",
-      "What will Marek buy Emma if she wins?",
-      "How many times did Emma win?",
-      "What did Emma write to her mum?",
-      "Is Emma's phone still working at the end?"
+      "Who has to buy the coffee?",
+      "Will Marek go for coffee while it's raining?",
+      "Did Emma send her mum a message before her phone died?",
+      "Why does Tomáš say Emma has time for another game?"
     ],
     "t": [
       "Луции скучно?",
       "Где у Марека кубик и фишки?",
-      "Что Марек купит Эмме, если она выиграет?",
-      "Сколько раз выиграла Эмма?",
-      "Что Эмма написала маме?",
-      "В конце телефон Эммы ещё работает?"
+      "Кто должен купить кофе?",
+      "Марек пойдёт пить кофе, пока идёт дождь?",
+      "Эмма отправила маме сообщение, прежде чем у неё разрядился телефон?",
+      "Почему Томаш говорит, что у Эммы есть время ещё на одну игру?"
     ]
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.1.options": {
@@ -3214,38 +3216,26 @@
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.2.options": {
     "en": [
-      "a coffee",
-      "a tea",
-      "a raincoat"
+      "Marek",
+      "Emma",
+      "Lucia"
     ],
     "t": [
-      "кофе",
-      "чай",
-      "дождевик"
+      "Марек",
+      "Эмма",
+      "Луция"
     ]
   },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.3.options": {
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.5.options": {
     "en": [
-      "once",
-      "twice",
-      "three times"
+      "Her phone is dead.",
+      "It has stopped raining.",
+      "Marek has bought the coffee."
     ],
     "t": [
-      "один раз",
-      "два раза",
-      "три раза"
-    ]
-  },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.4.options": {
-    "en": [
-      "that it was sunny by the lake",
-      "that it was raining but they were fine",
-      "that they were having a terrible time"
-    ],
-    "t": [
-      "что у озера солнечно",
-      "что идёт дождь, но у них всё хорошо",
-      "что у них всё ужасно"
+      "У неё разрядился телефон.",
+      "Дождь закончился.",
+      "Марек уже купил кофе."
     ]
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.glosses": {

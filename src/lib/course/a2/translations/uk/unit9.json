@@ -1488,44 +1488,52 @@
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions": {
     "en": [
-      "What did Sarah do for a whole hour?",
-      "Was the lion asleep the whole time?",
-      "How long did Liam wait for the lion?",
+      "Which animals does Sarah like best?",
+      "Why did Liam go to the giraffes and the elephants?",
+      "Why did Liam change his mind about the circus?",
       "Where did they sit at the circus?",
-      "Did the clowns juggle with apples?",
+      "Did Liam enjoy the circus in the end?",
       "Does Sarah want to go home without a dog?"
     ],
     "t": [
-      "Що Сара робила цілу годину?",
-      "Лев увесь час спав?",
-      "Скільки Ліам чекав на лева?",
+      "Які тварини Сарі подобаються найбільше?",
+      "Чому Ліам пішов до жираф і слонів?",
+      "Чому Ліам передумав щодо цирку?",
       "Де вони сиділи в цирку?",
-      "Клоуни жонглювали яблуками?",
+      "Зрештою Ліамові сподобався цирк?",
       "Сара хоче їхати додому без собаки?"
     ]
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.0.options": {
     "en": [
-      "took photos of the monkeys",
-      "waited for the lion",
-      "watched the giraffes"
+      "monkeys",
+      "lions",
+      "elephants"
     ],
     "t": [
-      "фотографувала мавп",
-      "чекала на лева",
-      "дивилася на жираф"
+      "мавпи",
+      "леви",
+      "слони"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.1.options": {
+    "en": [
+      "He waited for the lion, but it was asleep.",
+      "He didn't want to see the lion."
+    ],
+    "t": [
+      "Він чекав на лева, але той спав.",
+      "Він не хотів дивитися на лева."
     ]
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.2.options": {
     "en": [
-      "half an hour",
-      "a whole hour",
-      "ten minutes"
+      "This circus has no animals.",
+      "There were no tickets for Saturday."
     ],
     "t": [
-      "пів години",
-      "цілу годину",
-      "десять хвилин"
+      "У цьому цирку немає тварин.",
+      "На суботу не було квитків."
     ]
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.3.options": {
@@ -4353,19 +4361,19 @@
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions": {
     "en": [
       "When did Marek bake the cake?",
-      "Where did Lucia lay the table?",
-      "What time did Veronika arrive?",
+      "How long after everything was ready did Veronika arrive?",
       "Did Lucia stay for dinner?",
       "Did Veronika have two pieces of cake?",
-      "What did Marek tell his grandmother on Saturday?"
+      "What did Veronika answer Marek?",
+      "Why did Marek phone Grandma Helena on Saturday?"
     ],
     "t": [
       "Коли Марек спік пиріг?",
-      "Де Луція накрила на стіл?",
-      "О котрій прийшла Вероніка?",
+      "Через скільки часу після того, як усе було готове, прийшла Вероніка?",
       "Луція залишилася на вечерю?",
       "Вероніка з'їла два шматки пирога?",
-      "Що Марек сказав бабусі в суботу?"
+      "Що Вероніка відповіла Марекові?",
+      "Навіщо Марек подзвонив бабусі Гелені в суботу?"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.0.options": {
@@ -4382,38 +4390,38 @@
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.1.options": {
     "en": [
-      "by the window in the living room",
-      "in the kitchen",
-      "in the bedroom"
+      "an hour and a half",
+      "half an hour",
+      "two hours"
     ],
     "t": [
-      "біля вікна у вітальні",
-      "на кухні",
-      "у спальні"
+      "через півтори години",
+      "через пів години",
+      "через дві години"
     ]
   },
-  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.2.options": {
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.4.options": {
     "en": [
-      "at half past eight",
-      "at seven",
-      "at half past seven"
+      "Yes, but he must cook for her every Friday.",
+      "No.",
+      "That she would think about it."
     ],
     "t": [
-      "о пів на дев'яту",
-      "о сьомій",
-      "о пів на восьму"
+      "Так, але він мусить щоп'ятниці готувати їй вечерю.",
+      "Ні.",
+      "Що вона подумає."
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.5.options": {
     "en": [
-      "that the cake was excellent",
-      "that the cake didn't taste good",
-      "that he didn't bake the cake"
+      "to tell her the cake from her recipe was excellent",
+      "to ask how to bake the cake",
+      "to tell her that Veronika hadn't come"
     ],
     "t": [
-      "що пиріг був чудовий",
-      "що пиріг був несмачний",
-      "що пиріг пік не він"
+      "щоб сказати, що пиріг за її рецептом був чудовий",
+      "щоб запитати, як спекти пиріг",
+      "щоб сказати, що Вероніка не прийшла"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.glosses": {

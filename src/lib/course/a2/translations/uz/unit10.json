@@ -1877,16 +1877,16 @@
       "Emma is a Taurus. What should she be careful with next week?",
       "Lucia is a Cancer. Does her horoscope tell her to work more?",
       "Who will Leos meet on Saturday?",
-      "Will Scorpios manage their deadline?",
-      "What should Pisces do on Friday the thirteenth?"
+      "Which sign will have a lot of work next week?",
+      "Which two signs get advice about Friday?"
     ],
     "t": [
       "Tomash — Hamal. Dushanba kuni u yaxshi xabar oladimi?",
       "Emma — Savr. Kelasi hafta u nimaga ehtiyot boʻlishi kerak?",
       "Lusiya — Saraton. Goroskop unga koʻproq ishlashni maslahat beryaptimi?",
       "Asadlar shanba kuni kim bilan uchrashadi?",
-      "Aqrablar ishni muddatida tugatishga ulgurishadimi?",
-      "13-sana, juma kuni Hutlar nima qilishi kerak?"
+      "Kelasi hafta qaysi burj vakillarining ishi koʻp boʻladi?",
+      "Qaysi ikki burjga juma kuni haqida maslahat berilgan?"
     ]
   },
   "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.1.options": {
@@ -1913,16 +1913,28 @@
       "yangi doʻst bilan"
     ]
   },
-  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.5.options": {
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.4.options": {
     "en": [
-      "stay at home",
-      "go on a trip",
-      "call a friend"
+      "Scorpio",
+      "Aries",
+      "Libra"
     ],
     "t": [
-      "uyda qolish",
-      "sayohatga chiqish",
-      "doʻstiga qoʻngʻiroq qilish"
+      "Aqrab",
+      "Hamal",
+      "Mezon"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.5.options": {
+    "en": [
+      "Sagittarius and Pisces",
+      "Aries and Leo",
+      "Scorpio and Libra"
+    ],
+    "t": [
+      "Qavs va Hut",
+      "Hamal va Asad",
+      "Aqrab va Mezon"
     ]
   },
   "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.glosses": {
@@ -2929,68 +2941,68 @@
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.questions": {
     "en": [
-      "At first, did Emma understand Mr Kováč?",
-      "How long did Emma have her bruise?",
+      "How have things changed between Emma and Mr Kováč?",
+      "Was Emma's bruise gone the next day?",
       "At Christmas, did Lucia's dad eat three pieces of carp?",
-      "Where did Marek meet Veronika?",
-      "What did Sarah write to Emma yesterday?",
+      "What good came of Marek's broken arm?",
+      "Why did Emma decide to stay another year?",
       "When will Emma and Lucia sign the contract?"
     ],
     "t": [
-      "Boshida Emma janob Kovachni tushunardimi?",
-      "Emma qancha vaqt koʻkarish bilan yurdi?",
+      "Emma bilan janob Kovach oʻrtasida nima oʻzgardi?",
+      "Ertasi kuni Emmaning koʻkarishi ketdimi?",
       "Rojdestvoda Lusiyaning dadasi uch boʻlak karp yedimi?",
-      "Marek Veronika bilan qayerda tanishdi?",
-      "Kecha Sara Emmaga nimani yozdi?",
+      "Marekning singan qoʻli qanday yaxshilik keltirdi?",
+      "Nega Emma yana bir yil qolishga qaror qildi?",
       "Emma bilan Lusiya shartnomani qachon imzolashadi?"
     ]
   },
-  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.1.options": {
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.0.options": {
     "en": [
-      "two weeks",
-      "two days",
-      "a month"
+      "At first she didn't understand a word; now they talk for hours.",
+      "At first they talked for hours; now she doesn't understand him.",
+      "She still doesn't understand him."
     ],
     "t": [
-      "ikki hafta",
-      "ikki kun",
-      "bir oy"
+      "Avvaliga u bir ogʻiz ham tushunmasdi, endi esa ular soatlab gaplashadi.",
+      "Avvaliga ular soatlab gaplashardi, endi esa Emma uni tushunmaydi.",
+      "Emma hali ham uni tushunmaydi."
     ]
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.3.options": {
     "en": [
-      "in hospital",
-      "at the festival",
-      "at the zoo"
+      "He met Veronika.",
+      "He met Liam and Sarah.",
+      "He went to Žilina for Christmas."
     ],
     "t": [
-      "kasalxonada",
-      "festivalda",
-      "hayvonot bogʻida"
+      "U Veronika bilan tanishdi.",
+      "U Liam va Sara bilan tanishdi.",
+      "U Rojdestvoga Jilinaga bordi."
     ]
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.4.options": {
     "en": [
-      "that she still wants a dog",
-      "that she has got a dog now",
-      "that she doesn't want a dog any more"
+      "It was a beautiful year.",
+      "Sarah still wants a dog.",
+      "She has to sign a contract."
     ],
     "t": [
-      "hali ham it xohlashini",
-      "endi uning iti borligini",
-      "endi it xohlamasligini"
+      "Bu goʻzal yil boʻldi.",
+      "Sara hali ham it xohlaydi.",
+      "U shartnoma imzolashi kerak."
     ]
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.5.options": {
     "en": [
-      "tomorrow at ten",
-      "today at ten",
-      "next Sunday"
+      "on Monday at ten",
+      "on Sunday at ten",
+      "on Monday evening"
     ],
     "t": [
-      "ertaga soat oʻnda",
-      "bugun soat oʻnda",
-      "kelasi yakshanba"
+      "dushanba kuni soat oʻnda",
+      "yakshanba kuni soat oʻnda",
+      "dushanba kuni kechqurun"
     ]
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.glosses": {

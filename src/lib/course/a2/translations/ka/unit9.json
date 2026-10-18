@@ -1490,44 +1490,52 @@
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions": {
     "en": [
-      "What did Sarah do for a whole hour?",
-      "Was the lion asleep the whole time?",
-      "How long did Liam wait for the lion?",
+      "Which animals does Sarah like best?",
+      "Why did Liam go to the giraffes and the elephants?",
+      "Why did Liam change his mind about the circus?",
       "Where did they sit at the circus?",
-      "Did the clowns juggle with apples?",
+      "Did Liam enjoy the circus in the end?",
       "Does Sarah want to go home without a dog?"
     ],
     "t": [
-      "რას აკეთებდა სარა მთელი საათი?",
-      "ლომს მთელი დრო ეძინა?",
-      "რამდენ ხანს ელოდა ლიამი ლომს?",
+      "რომელი ცხოველები უყვარს სარას ყველაზე მეტად?",
+      "რატომ წავიდა ლიამი ჟირაფებთან და სპილოებთან?",
+      "რატომ შეიცვალა ლიამმა აზრი ცირკზე?",
       "ცირკში სად ისხდნენ?",
-      "კლოუნები ვაშლებით ჟონგლიორობდნენ?",
+      "ბოლოს ლიამს ცირკი მოეწონა?",
       "სარას უნდა სახლში ძაღლის გარეშე წასვლა?"
     ]
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.0.options": {
     "en": [
-      "took photos of the monkeys",
-      "waited for the lion",
-      "watched the giraffes"
+      "monkeys",
+      "lions",
+      "elephants"
     ],
     "t": [
-      "მაიმუნების ფოტოებს იღებდა",
-      "ლომს ელოდა",
-      "ჟირაფებს უყურებდა"
+      "მაიმუნები",
+      "ლომები",
+      "სპილოები"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.1.options": {
+    "en": [
+      "He waited for the lion, but it was asleep.",
+      "He didn't want to see the lion."
+    ],
+    "t": [
+      "ლომს ელოდა, მაგრამ ლომს ეძინა.",
+      "ლომის ნახვა არ უნდოდა."
     ]
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.2.options": {
     "en": [
-      "half an hour",
-      "a whole hour",
-      "ten minutes"
+      "This circus has no animals.",
+      "There were no tickets for Saturday."
     ],
     "t": [
-      "ნახევარი საათი",
-      "მთელი საათი",
-      "ათი წუთი"
+      "ამ ცირკში ცხოველები არ არიან.",
+      "შაბათისთვის ბილეთები აღარ იყო."
     ]
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.3.options": {
@@ -4354,19 +4362,19 @@
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions": {
     "en": [
       "When did Marek bake the cake?",
-      "Where did Lucia lay the table?",
-      "What time did Veronika arrive?",
+      "How long after everything was ready did Veronika arrive?",
       "Did Lucia stay for dinner?",
       "Did Veronika have two pieces of cake?",
-      "What did Marek tell his grandmother on Saturday?"
+      "What did Veronika answer Marek?",
+      "Why did Marek phone Grandma Helena on Saturday?"
     ],
     "t": [
       "როდის გამოაცხო მარეკმა ნამცხვარი?",
-      "სად გაშალა ლუციამ სუფრა?",
-      "რომელ საათზე მოვიდა ვერონიკა?",
+      "როცა ყველაფერი მზად იყო, რამდენი ხნის შემდეგ მოვიდა ვერონიკა?",
       "ლუცია ვახშამზე დარჩა?",
       "ვერონიკამ ორი ნაჭერი ნამცხვარი შეჭამა?",
-      "რა უთხრა მარეკმა ბებიას შაბათს?"
+      "რა უპასუხა ვერონიკამ მარეკს?",
+      "რატომ დაურეკა მარეკმა შაბათს ბებია ჰელენას?"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.0.options": {
@@ -4383,38 +4391,38 @@
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.1.options": {
     "en": [
-      "by the window in the living room",
-      "in the kitchen",
-      "in the bedroom"
+      "an hour and a half",
+      "half an hour",
+      "two hours"
     ],
     "t": [
-      "მისაღებ ოთახში, ფანჯარასთან",
-      "სამზარეულოში",
-      "საძინებელში"
+      "საათნახევრის შემდეგ",
+      "ნახევარი საათის შემდეგ",
+      "ორი საათის შემდეგ"
     ]
   },
-  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.2.options": {
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.4.options": {
     "en": [
-      "at half past eight",
-      "at seven",
-      "at half past seven"
+      "Yes, but he must cook for her every Friday.",
+      "No.",
+      "That she would think about it."
     ],
     "t": [
-      "ცხრის ნახევარზე",
-      "შვიდ საათზე",
-      "რვის ნახევარზე"
+      "კი, მაგრამ ყოველ პარასკევს მისთვის ვახშამი უნდა მოამზადოს.",
+      "არა.",
+      "რომ ამაზე დაფიქრდება."
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.5.options": {
     "en": [
-      "that the cake was excellent",
-      "that the cake didn't taste good",
-      "that he didn't bake the cake"
+      "to tell her the cake from her recipe was excellent",
+      "to ask how to bake the cake",
+      "to tell her that Veronika hadn't come"
     ],
     "t": [
-      "რომ ნამცხვარი ძალიან გემრიელი იყო",
-      "რომ ნამცხვარი არ იყო გემრიელი",
-      "რომ ნამცხვარი თვითონ არ გამოუცხვია"
+      "უნდოდა ეთქვა, რომ მისი რეცეპტით გამომცხვარი ნამცხვარი ძალიან გემრიელი იყო",
+      "უნდოდა ეკითხა, როგორ გამოეცხო ნამცხვარი",
+      "უნდოდა ეთქვა, რომ ვერონიკა არ მოვიდა"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.glosses": {

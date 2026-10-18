@@ -1225,35 +1225,23 @@
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions": {
     "en": [
-      "When did Emma go to the ice rink?",
-      "Did Emma have her own skates?",
+      "Could Emma hire skates at the rink?",
       "What did Lucia do at the rink?",
-      "How many times did Emma fall?",
-      "Could Emma skate a little after an hour?",
-      "What did the three of them have in the café afterwards?"
+      "How did Emma's skating go?",
+      "About how long were Emma and Tomáš at the rink before the café?",
+      "What did the three of them have in the café afterwards?",
+      "Did Emma give up skating after her fall?"
     ],
     "t": [
-      "Коли Емма ходила на ковзанку?",
-      "В Емми були свої ковзани?",
+      "Емма могла взяти ковзани напрокат на ковзанці?",
       "Що робила Луція на ковзанці?",
-      "Скільки разів Емма впала?",
-      "Через годину Емма вже трохи вміла кататися на ковзанах?",
-      "Що всі троє замовили потім у кав'ярні?"
+      "Як Емма каталася на ковзанах?",
+      "Приблизно скільки часу Емма й Томаш були на ковзанці до кав'ярні?",
+      "Що всі троє замовили потім у кав'ярні?",
+      "Після падіння Емма вирішила більше не кататися?"
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.0.options": {
-    "en": [
-      "on Thursday at six",
-      "on Saturday at four",
-      "on Sunday morning"
-    ],
-    "t": [
-      "у четвер о шостій",
-      "у суботу о четвертій",
-      "у неділю вранці"
-    ]
-  },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.2.options": {
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.1.options": {
     "en": [
       "She took photos.",
       "She skated with Tomáš.",
@@ -1265,19 +1253,31 @@
       "Двічі впала."
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.3.options": {
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.2.options": {
     "en": [
-      "twice",
-      "once",
-      "five times"
+      "She fell at first, but after an hour she could skate a little.",
+      "She skated well at first and fell at the end.",
+      "She kept falling and couldn't skate at all."
     ],
     "t": [
-      "двічі",
-      "один раз",
-      "п'ять разів"
+      "Спочатку падала, але через годину вже трохи вміла кататися.",
+      "Спочатку каталася добре, а наприкінці впала.",
+      "Увесь час падала й зовсім не змогла кататися."
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.5.options": {
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.3.options": {
+    "en": [
+      "about two hours",
+      "about one hour",
+      "about four hours"
+    ],
+    "t": [
+      "близько двох годин",
+      "близько години",
+      "близько чотирьох годин"
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.4.options": {
     "en": [
       "hot tea",
       "hot chocolate",
@@ -3531,18 +3531,18 @@
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions": {
     "en": [
       "What kind of cake did Marek leave at the porter's desk?",
-      "Did Mr Kováč have to go upstairs at six?",
-      "What was Lucia doing at six?",
+      "How long was Mr Kováč away?",
+      "Was Lucia in her room at six?",
+      "Was Emma in the dorm between six and seven?",
       "According to Mr Kováč, what was the brown thing on the dog's head?",
-      "Was Mr Kováč angry?",
       "According to Mr Kováč, who will bake Lucia a new cake on Sunday?"
     ],
     "t": [
       "Який торт Марек залишив на вахті?",
-      "Пан Ковач мусив піти нагору о шостій?",
-      "Що робила Луція о шостій?",
+      "Як довго пана Ковача не було на вахті?",
+      "О шостій Луція була у своїй кімнаті?",
+      "Між шостою і сьомою Емма була в гуртожитку?",
       "Що, на думку пана Ковача, було коричневим на голові собаки?",
-      "Пан Ковач був сердитий?",
       "Хто, за словами пана Ковача, спече Луції новий торт у неділю?"
     ]
   },
@@ -3558,19 +3558,19 @@
       "чізкейк"
     ]
   },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.2.options": {
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.1.options": {
     "en": [
-      "singing in her room",
-      "skating",
-      "playing chess"
+      "about an hour",
+      "about ten minutes",
+      "all evening"
     ],
     "t": [
-      "співала у своїй кімнаті",
-      "каталася на ковзанах",
-      "грала в шахи"
+      "близько години",
+      "близько десяти хвилин",
+      "увесь вечір"
     ]
   },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.3.options": {
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.4.options": {
     "en": [
       "the cake",
       "brown fur",

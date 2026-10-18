@@ -1752,25 +1752,25 @@ export const unit4: Unit = {
           ],
           questions: [
             { question: "What colour is Emma's suitcase?", options: ["red", "blue", "black"], answer: 0, sentence: 1 },
-            {
-              question: "Where is Emma's plane ticket?",
-              options: ["on her phone", "in the suitcase", "at the airport"],
-              answer: 0,
-              sentence: 4,
-            },
+            { question: "Has Emma got her passport?", answer: true, sentence: 4 },
             {
               question: "Who gave Emma honey and Christmas wafers for her mum?",
               options: ["Grandma Helena", "Lucia", "Lucia's mum"],
               answer: 0,
               sentence: 6,
             },
-            { question: "Does Emma have to get up at four?", answer: true, sentence: 9 },
-            { question: "Is Emma going to the airport by bus?", answer: false, sentence: 11 },
             {
-              question: "When is Emma flying back?",
-              options: ["on Monday", "on Sunday", "on Friday"],
+              question: "Why does Emma have to get up at four?",
+              options: ["Her plane leaves at seven in the morning.", "She's taking the bus to the airport.", "Lucia is driving her to the airport."],
               answer: 0,
-              sentence: 17,
+              sentence: [8, 9],
+            },
+            { question: "Is Emma going by taxi because it's cheaper?", answer: false, sentence: [11, 12] },
+            {
+              question: "When will Emma be in Dublin?",
+              options: ["from Thursday to Monday", "from Wednesday to Sunday", "from Thursday to Sunday"],
+              answer: 0,
+              sentence: [0, 8, 17],
             },
           ],
           glosses: [
@@ -3032,10 +3032,16 @@ export const unit4: Unit = {
           questions: [
             { question: "Was Emma's flight cancelled?", answer: false, sentence: 1 },
             {
-              question: "Who were the presents in Emma's suitcase for?",
-              options: ["Lucia", "Tomáš", "Mr Kováč"],
+              question: "Why was the lost suitcase bad news for Lucia?",
+              options: ["Emma's presents for her were in it.", "It was Lucia's suitcase."],
               answer: 0,
               sentence: 4,
+            },
+            {
+              question: "Why did Emma have to take a taxi?",
+              options: ["Her plane was late, so she missed the last bus.", "Her suitcase was too heavy for the bus.", "Lucia asked her to."],
+              answer: 0,
+              sentence: [5, 6],
             },
             {
               question: "How much did the taxi cost?",
@@ -3045,7 +3051,6 @@ export const unit4: Unit = {
             },
             { question: "Did Emma understand the taxi driver?", answer: false, sentence: 8 },
             { question: "Was Mr Kováč asleep when Emma got back?", answer: true, sentence: 9 },
-            { question: "What did Lucia make for Emma?", options: ["tea", "coffee", "soup"], answer: 0, sentence: 11 },
           ],
           glosses: [{ sk: "čakacej", en: "waiting (čakacia hala = a waiting hall)" }],
         },

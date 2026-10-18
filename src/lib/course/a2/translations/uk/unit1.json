@@ -1265,14 +1265,16 @@
       "Is Emma in her first year at university?",
       "Where did Emma work last summer?",
       "Who in the team knows when the Slovak Republic was founded?",
-      "Does Emma's team have ten points after the first round?"
+      "Does Emma's team have ten points after the first round?",
+      "When does Martina talk to Emma?"
     ],
     "t": [
       "Де виросла Емма?",
       "Емма на першому курсі?",
       "Де Емма працювала минулого літа?",
       "Хто в команді знає, коли утворилася Словацька Республіка?",
-      "Після першого раунду в команди Емми десять балів?"
+      "Після першого раунду в команди Емми десять балів?",
+      "Коли Мартіна розмовляє з Еммою?"
     ]
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.0.options": {
@@ -1309,6 +1311,18 @@
       "тільки Крістіна",
       "тільки Даніель",
       "Емма й Луція"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.5.options": {
+    "en": [
+      "between the first and the second round",
+      "before the quiz begins",
+      "after the last round"
+    ],
+    "t": [
+      "між першим і другим раундом",
+      "перед початком вікторини",
+      "після останнього раунду"
     ]
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.glosses": {
@@ -3850,16 +3864,16 @@
       "How many teams were there at the quiz?",
       "Was the first round difficult?",
       "Who knew the answer to the question about football?",
-      "What were the questions in the last round about?",
-      "Was the prize a book about Slovakia?",
+      "Did Emma's team win the quiz?",
+      "Why does Daniel call Kristína the team's star?",
       "What did the four friends have in the café?"
     ],
     "t": [
       "Скільки команд було на вікторині?",
       "Перший раунд був складний?",
       "Хто знав відповідь на питання про футбол?",
-      "Про що були питання в останньому раунді?",
-      "Призом була книжка про Словаччину?",
+      "Команда Емми виграла вікторину?",
+      "Чому Даніель називає Крістіну зіркою команди?",
       "Що замовили четверо друзів у кав'ярні?"
     ]
   },
@@ -3887,16 +3901,16 @@
       "Емма"
     ]
   },
-  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.3.options": {
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.4.options": {
     "en": [
-      "mountains, castles and borders",
-      "football and music",
-      "rivers and the sea"
+      "She knew the answers to the hard questions.",
+      "She told jokes in the break.",
+      "She knew the answer about football."
     ],
     "t": [
-      "про гори, замки й кордони",
-      "про футбол і музику",
-      "про річки й море"
+      "Вона знала відповіді на складні питання.",
+      "Вона розповідала жарти на перерві.",
+      "Вона знала відповідь про футбол."
     ]
   },
   "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.5.options": {

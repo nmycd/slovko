@@ -1111,17 +1111,17 @@
     "en": [
       "When did Tomáš phone Emma?",
       "Did Emma say yes to Tomáš's invitation?",
-      "How long did Emma wait in the waiting room?",
-      "Did Emma have tonsillitis?",
-      "Who paid for the vitamins?",
+      "Why did Lucia make Emma tea with honey?",
+      "Did Emma have the flu?",
+      "Who paid for what at the pharmacy?",
       "Did Emma go to bed early that evening?"
     ],
     "t": [
       "როდის დაურეკა ტომაშმა ემას?",
       "ემა ტომაშის მოწვევას დათანხმდა?",
-      "რამდენ ხანს ელოდა ემა მოსაცდელ ოთახში?",
-      "ემას ანგინა ჰქონდა?",
-      "ვიტამინების ფული ვინ გადაიხადა?",
+      "რატომ გაუკეთა ლუციამ ემას თაფლიანი ჩაი?",
+      "ემას გრიპი ჰქონდა?",
+      "აფთიაქში ვინ რისი ფული გადაიხადა?",
       "იმ საღამოს ემა ადრე დაწვა დასაძინებლად?"
     ]
   },
@@ -1139,26 +1139,26 @@
   },
   "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.2.options": {
     "en": [
-      "twenty minutes",
-      "two hours",
-      "five minutes"
+      "Lucia's grandma says it helps.",
+      "The doctor told her to.",
+      "Tomáš told her to."
     ],
     "t": [
-      "ოცი წუთი",
-      "ორი საათი",
-      "ხუთი წუთი"
+      "ლუციას ბებია ამბობს, რომ ეს შველის.",
+      "ექიმმა ურჩია.",
+      "ტომაშმა ურჩია."
     ]
   },
   "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.4.options": {
     "en": [
-      "Lucia",
-      "Emma",
-      "Tomáš"
+      "Emma paid for the antibiotics, Lucia for the vitamins.",
+      "Lucia paid for everything.",
+      "Emma paid for everything."
     ],
     "t": [
-      "ლუციამ",
-      "ემამ",
-      "ტომაშმა"
+      "ემამ ანტიბიოტიკების ფული გადაიხადა, ლუციამ — ვიტამინების.",
+      "ყველაფერი ლუციამ გადაიხადა.",
+      "ყველაფერი ემამ გადაიხადა."
     ]
   },
   "a2-u5-citanie-caj-s-medom.read-caj-s-medom.glosses": {
@@ -5047,17 +5047,17 @@
     "en": [
       "What did Emma and Lucia buy for Marek?",
       "Does Marek's arm still hurt?",
-      "What does Marek do all day?",
+      "Will Marek be back at work in March?",
       "When is Marek's check-up at the hospital?",
-      "Who will Marek ask when he can cook again?",
+      "What is Lucia hinting at about Marek?",
       "Is Emma afraid of the dentist?"
     ],
     "t": [
       "რა უყიდეს ემამ და ლუციამ მარეკს?",
       "მარეკს ხელი ჯერ კიდევ სტკივა?",
-      "რას აკეთებს მარეკი მთელი დღე?",
+      "მარტში მარეკი სამსახურში დაბრუნდება?",
       "როდის აქვს მარეკს საკონტროლო ვიზიტი საავადმყოფოში?",
-      "ვის ჰკითხავს მარეკი, როდის შეეძლება ისევ საჭმლის მომზადება?",
+      "რაზე მიანიშნებს ლუცია მარეკის შესახებ?",
       "ემას კბილის ექიმის ეშინია?"
     ]
   },
@@ -5071,18 +5071,6 @@
       "წვნიანი, ვაშლი და წვენი",
       "ტორტი და ყვავილები",
       "წამლები და ვიტამინები"
-    ]
-  },
-  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.2.options": {
-    "en": [
-      "sits at home and watches TV",
-      "cooks at the restaurant",
-      "goes skiing"
-    ],
-    "t": [
-      "სახლში ზის და ტელევიზორს უყურებს",
-      "რესტორანში საჭმელს ამზადებს",
-      "თხილამურებით სრიალებს"
     ]
   },
   "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.3.options": {
@@ -5099,14 +5087,14 @@
   },
   "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.4.options": {
     "en": [
-      "Veronika",
-      "Lucia",
-      "Tomáš"
+      "He likes Veronika.",
+      "He doesn't want to work any more.",
+      "He talks too much about work."
     ],
     "t": [
-      "ვერონიკას",
-      "ლუციას",
-      "ტომაშს"
+      "ვერონიკა მოსწონს.",
+      "მუშაობა აღარ უნდა.",
+      "სამსახურზე ძალიან ბევრს ლაპარაკობს."
     ]
   },
   "a2-u5-citanie-navsteva.read-navsteva-u-mareka.glosses": {

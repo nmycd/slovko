@@ -1939,30 +1939,30 @@
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions": {
     "en": [
       "Did they have to pay for the map?",
-      "Who was always last on the trail?",
+      "Who asked the others to wait?",
       "Did Lucia spend a long time taking photos of the waterfalls?",
       "How many bowls of soup did Marek eat at the hut?",
-      "Where was Tomáš's phone all day?",
+      "Why couldn't Tomáš find his phone at the hut?",
       "Did they get back to the guesthouse in the morning?"
     ],
     "t": [
       "Xarita uchun pul toʻlashlari kerak boʻldimi?",
-      "Soʻqmoqda doim kim eng oxirida borardi?",
+      "Kim boshqalardan uni kutib turishni soʻradi?",
       "Lusiya sharsharalarni uzoq vaqt suratga oldimi?",
       "Marek togʻ uychasida necha kosa shoʻrva yedi?",
-      "Tomashning telefoni kun boʻyi qayerda edi?",
+      "Nega Tomash togʻ uychasida telefonini topa olmadi?",
       "Ular mehmon uyiga ertalab qaytib kelishdimi?"
     ]
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.1.options": {
     "en": [
-      "Emma",
       "Marek",
+      "Lucia",
       "Tomáš"
     ],
     "t": [
-      "Emma",
       "Marek",
+      "Lusiya",
       "Tomash"
     ]
   },
@@ -1980,14 +1980,14 @@
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.4.options": {
     "en": [
-      "at the hut",
-      "in the forest",
-      "at the guesthouse"
+      "It was at the guesthouse.",
+      "Marek had it.",
+      "It was in the forest."
     ],
     "t": [
-      "togʻ uychasida",
-      "oʻrmonda",
-      "mehmon uyida"
+      "Telefon mehmon uyida edi.",
+      "Telefon Marekda edi.",
+      "Telefon oʻrmonda edi."
     ]
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.glosses": {
@@ -3477,32 +3477,20 @@
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions": {
     "en": [
-      "Who was waiting for them in front of the castle after the tour?",
+      "Were Emma and her friends surprised to see Lucia's parents?",
       "What did Emma buy for Mr Kováč in Poland?",
       "Does Mr Kováč already have that stamp?",
+      "On which day did Emma get lost?",
       "Who found Emma when she got lost?",
-      "Did Mr Kováč once get lost there too?",
-      "Who is Veronika?"
+      "What does Mr Kováč understand at the end?"
     ],
     "t": [
-      "Ekskursiyadan keyin qalʼa oldida ularni kim kutib turgan edi?",
+      "Emma va doʻstlari Lusiyaning ota-onasini koʻrib hayron qolishdimi?",
       "Emma Polshada janob Kovachga nima sotib oldi?",
       "Janob Kovachda oʻsha marka allaqachon bormi?",
+      "Emma qaysi kuni adashib qoldi?",
       "Emma adashib qolganda uni kim topdi?",
-      "Janob Kovach ham bir marta u yerda adashib qolganmi?",
-      "Veronika kim?"
-    ]
-  },
-  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.0.options": {
-    "en": [
-      "Mrs Sokolová",
-      "Lucia's mum and dad",
-      "Veronika"
-    ],
-    "t": [
-      "Sokolova xonim",
-      "Lusiyaning ota-onasi",
-      "Veronika"
+      "Oxirida janob Kovach nimani tushunadi?"
     ]
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.1.options": {
@@ -3519,6 +3507,18 @@
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.3.options": {
     "en": [
+      "on Monday",
+      "on Sunday",
+      "on Friday"
+    ],
+    "t": [
+      "dushanba kuni",
+      "yakshanba kuni",
+      "juma kuni"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.4.options": {
+    "en": [
       "Marek",
       "Lucia",
       "Tomáš"
@@ -3531,14 +3531,14 @@
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.5.options": {
     "en": [
-      "a doctor from the hospital",
-      "Lucia's cousin",
-      "a guide at the castle"
+      "that Marek likes Veronika",
+      "that Veronika is ill",
+      "that Marek's arm still hurts"
     ],
     "t": [
-      "kasalxonadagi shifokor",
-      "Lusiyaning amakivachchasi",
-      "qalʼadagi gid"
+      "Marekka Veronika yoqishini",
+      "Veronika kasal ekanini",
+      "Marekning qoʻli hali ham ogʻrishini"
     ]
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.glosses": {

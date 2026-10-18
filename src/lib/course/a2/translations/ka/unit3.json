@@ -2123,18 +2123,18 @@
   "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions": {
     "en": [
       "Who slept on the train?",
-      "Did the train get to Žilina in the morning?",
       "Was it Emma's first time in Žilina?",
-      "Is Lucia's house on a busy street?",
-      "What kind of cake did Grandma bake?",
+      "Who gave the girls warm tea?",
+      "What does the text say about Grandma's cake?",
+      "Is Lucia more cheerful at the dorm than at home?",
       "Where did Emma sleep?"
     ],
     "t": [
       "მატარებელში ვის ეძინა?",
-      "მატარებელი ჟილინაში დილით ჩავიდა?",
       "ემა ჟილინაში პირველად იყო?",
-      "ლუციას სახლი ხმაურიან ქუჩაზეა?",
-      "როგორი ნამცხვარი გამოაცხო ბებიამ?",
+      "ვინ მისცა გოგონებს თბილი ჩაი?",
+      "რას ამბობს ტექსტი ბებიის ნამცხვარზე?",
+      "ლუცია საერთო საცხოვრებელში უფრო მხიარულია, ვიდრე სახლში?",
       "სად ეძინა ემას?"
     ]
   },
@@ -2150,16 +2150,28 @@
       "ორივეს"
     ]
   },
-  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.4.options": {
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.2.options": {
     "en": [
-      "an apple cake",
-      "a chocolate cake",
-      "a cheesecake"
+      "Lucia's mum",
+      "Grandma Helena",
+      "Lucia"
     ],
     "t": [
-      "ვაშლის ნამცხვარი",
-      "შოკოლადის ნამცხვარი",
-      "ჩიზქეიქი"
+      "ლუციას დედამ",
+      "ბებია ჰელენამ",
+      "ლუციამ"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.3.options": {
+    "en": [
+      "It was better than the cakes in Bratislava.",
+      "It wasn't as good as the cakes in Bratislava.",
+      "It was just like the cakes in Bratislava."
+    ],
+    "t": [
+      "ბრატისლავის ნამცხვრებზე უკეთესი იყო.",
+      "ბრატისლავის ნამცხვრებივით კარგი არ იყო.",
+      "ზუსტად ისეთი იყო, როგორიც ბრატისლავის ნამცხვრები."
     ]
   },
   "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.5.options": {
@@ -4267,6 +4279,7 @@
   },
   "a2-u3-citanie-email.read-email-tomasovi.questions": {
     "en": [
+      "Whose phone call made Lucia glad?",
       "Where did they decorate the Christmas tree?",
       "What did Emma get for Christmas?",
       "Does Emma miss her family a little?",
@@ -4274,6 +4287,7 @@
       "Was Tomáš with them on New Year's Eve?"
     ],
     "t": [
+      "ვისი ზარი გაუხარდა ლუციას?",
       "სად მორთეს ნაძვის ხე?",
       "რა აჩუქეს ემას შობაზე?",
       "ემას ოჯახი ცოტა ენატრება?",
@@ -4282,6 +4296,18 @@
     ]
   },
   "a2-u3-citanie-email.read-email-tomasovi.questions.0.options": {
+    "en": [
+      "Tomáš's",
+      "Emma's mum's",
+      "Uncle Pavol's"
+    ],
+    "t": [
+      "ტომაშის",
+      "ემას დედის",
+      "ბიძა პავოლის"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.1.options": {
     "en": [
       "in the living room",
       "in the kitchen",
@@ -4293,7 +4319,7 @@
       "ბაღში"
     ]
   },
-  "a2-u3-citanie-email.read-email-tomasovi.questions.1.options": {
+  "a2-u3-citanie-email.read-email-tomasovi.questions.2.options": {
     "en": [
       "a green scarf",
       "a red scarf",
@@ -4305,7 +4331,7 @@
       "თბილი ჩუსტები"
     ]
   },
-  "a2-u3-citanie-email.read-email-tomasovi.questions.3.options": {
+  "a2-u3-citanie-email.read-email-tomasovi.questions.4.options": {
     "en": [
       "juice",
       "champagne",

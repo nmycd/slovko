@@ -188,8 +188,11 @@ export type FillExercise = {
  */
 export type ReadQuestion = {
   question: string;
-  /** The sentence that answers it, its index in the text: marked there after a wrong answer. */
-  sentence: number;
+  /**
+   * The sentence that answers it, its index in the text, or the sentences, in order, when
+   * the answer joins them: marked there after a wrong answer.
+   */
+  sentence: number | number[];
 } & ({ answer: boolean; options?: undefined } | { options: string[]; answer: number });
 
 /**

@@ -424,11 +424,12 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
     return () => clearTimeout(timer);
   }, [playing, reading, lines.length]);
 
-  // Checked: the missed questions' numbers, by the sentence that answers them.
+  // Checked: the missed questions' numbers, by the sentences that answer them.
   const missed = new Map<number, number[]>();
   if (locked) {
     questions.forEach((q, k) => {
-      if (picked[k] !== readAnswer(q)) missed.set(q.sentence, [...(missed.get(q.sentence) ?? []), k + 1]);
+      if (picked[k] === readAnswer(q)) return;
+      for (const s of [q.sentence].flat()) missed.set(s, [...(missed.get(s) ?? []), k + 1]);
     });
   }
 

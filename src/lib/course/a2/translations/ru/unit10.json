@@ -1876,16 +1876,16 @@
       "Emma is a Taurus. What should she be careful with next week?",
       "Lucia is a Cancer. Does her horoscope tell her to work more?",
       "Who will Leos meet on Saturday?",
-      "Will Scorpios manage their deadline?",
-      "What should Pisces do on Friday the thirteenth?"
+      "Which sign will have a lot of work next week?",
+      "Which two signs get advice about Friday?"
     ],
     "t": [
       "Томаш — Овен. В понедельник он получит хорошую новость?",
       "Эмма — Телец. С чем ей нужно быть осторожной на следующей неделе?",
       "Луция — Рак. Гороскоп советует ей больше работать?",
       "С кем Львы встретятся в субботу?",
-      "Скорпионы уложатся в срок?",
-      "Что лучше сделать Рыбам в пятницу тринадцатого?"
+      "У какого знака на следующей неделе будет много работы?",
+      "Каким двум знакам гороскоп даёт совет на пятницу?"
     ]
   },
   "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.1.options": {
@@ -1912,16 +1912,28 @@
       "с новой подругой"
     ]
   },
-  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.5.options": {
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.4.options": {
     "en": [
-      "stay at home",
-      "go on a trip",
-      "call a friend"
+      "Scorpio",
+      "Aries",
+      "Libra"
     ],
     "t": [
-      "остаться дома",
-      "отправиться в поездку",
-      "позвонить другу"
+      "у Скорпиона",
+      "у Овна",
+      "у Весов"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.5.options": {
+    "en": [
+      "Sagittarius and Pisces",
+      "Aries and Leo",
+      "Scorpio and Libra"
+    ],
+    "t": [
+      "Стрельцу и Рыбам",
+      "Овну и Льву",
+      "Скорпиону и Весам"
     ]
   },
   "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.glosses": {
@@ -2929,68 +2941,68 @@
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.questions": {
     "en": [
-      "At first, did Emma understand Mr Kováč?",
-      "How long did Emma have her bruise?",
+      "How have things changed between Emma and Mr Kováč?",
+      "Was Emma's bruise gone the next day?",
       "At Christmas, did Lucia's dad eat three pieces of carp?",
-      "Where did Marek meet Veronika?",
-      "What did Sarah write to Emma yesterday?",
+      "What good came of Marek's broken arm?",
+      "Why did Emma decide to stay another year?",
       "When will Emma and Lucia sign the contract?"
     ],
     "t": [
-      "Сначала Эмма понимала пана Ковача?",
-      "Как долго у Эммы был синяк?",
+      "Как изменилось общение Эммы с паном Ковачем?",
+      "На следующий день синяк у Эммы уже прошёл?",
       "На Рождество папа Луции съел три куска карпа?",
-      "Где Марек познакомился с Вероникой?",
-      "Что Сара вчера написала Эмме?",
+      "Что хорошего вышло из того, что Марек сломал руку?",
+      "Почему Эмма решила остаться ещё на год?",
       "Когда Эмма и Луция подпишут договор?"
     ]
   },
-  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.1.options": {
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.0.options": {
     "en": [
-      "two weeks",
-      "two days",
-      "a month"
+      "At first she didn't understand a word; now they talk for hours.",
+      "At first they talked for hours; now she doesn't understand him.",
+      "She still doesn't understand him."
     ],
     "t": [
-      "две недели",
-      "два дня",
-      "месяц"
+      "Сначала она не понимала ни слова, а теперь они говорят часами.",
+      "Сначала они говорили часами, а теперь она его не понимает.",
+      "Она до сих пор его не понимает."
     ]
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.3.options": {
     "en": [
-      "in hospital",
-      "at the festival",
-      "at the zoo"
+      "He met Veronika.",
+      "He met Liam and Sarah.",
+      "He went to Žilina for Christmas."
     ],
     "t": [
-      "в больнице",
-      "на фестивале",
-      "в зоопарке"
+      "Он познакомился с Вероникой.",
+      "Он познакомился с Лиамом и Сарой.",
+      "Он поехал на Рождество в Жилину."
     ]
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.4.options": {
     "en": [
-      "that she still wants a dog",
-      "that she has got a dog now",
-      "that she doesn't want a dog any more"
+      "It was a beautiful year.",
+      "Sarah still wants a dog.",
+      "She has to sign a contract."
     ],
     "t": [
-      "что она всё ещё хочет собаку",
-      "что у неё теперь есть собака",
-      "что она больше не хочет собаку"
+      "Это был прекрасный год.",
+      "Сара всё ещё хочет собаку.",
+      "Ей нужно подписать договор."
     ]
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.5.options": {
     "en": [
-      "tomorrow at ten",
-      "today at ten",
-      "next Sunday"
+      "on Monday at ten",
+      "on Sunday at ten",
+      "on Monday evening"
     ],
     "t": [
-      "завтра в десять",
-      "сегодня в десять",
-      "в следующее воскресенье"
+      "в понедельник в десять",
+      "в воскресенье в десять",
+      "в понедельник вечером"
     ]
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.glosses": {

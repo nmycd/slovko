@@ -1264,14 +1264,16 @@
       "Is Emma in her first year at university?",
       "Where did Emma work last summer?",
       "Who in the team knows when the Slovak Republic was founded?",
-      "Does Emma's team have ten points after the first round?"
+      "Does Emma's team have ten points after the first round?",
+      "When does Martina talk to Emma?"
     ],
     "t": [
       "სად გაიზარდა ემა?",
       "ემა უნივერსიტეტში პირველ კურსზეა?",
       "სად მუშაობდა ემა გასულ ზაფხულს?",
       "გუნდში ვინ იცის, როდის შეიქმნა სლოვაკეთის რესპუბლიკა?",
-      "პირველი რაუნდის შემდეგ ემას გუნდს ათი ქულა აქვს?"
+      "პირველი რაუნდის შემდეგ ემას გუნდს ათი ქულა აქვს?",
+      "როდის ესაუბრება მარტინა ემას?"
     ]
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.0.options": {
@@ -1308,6 +1310,18 @@
       "მხოლოდ კრისტინამ",
       "მხოლოდ დანიელმა",
       "ემამ და ლუციამ"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.5.options": {
+    "en": [
+      "between the first and the second round",
+      "before the quiz begins",
+      "after the last round"
+    ],
+    "t": [
+      "პირველ და მეორე რაუნდს შორის",
+      "ვიქტორინის დაწყებამდე",
+      "ბოლო რაუნდის შემდეგ"
     ]
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.glosses": {
@@ -3848,16 +3862,16 @@
       "How many teams were there at the quiz?",
       "Was the first round difficult?",
       "Who knew the answer to the question about football?",
-      "What were the questions in the last round about?",
-      "Was the prize a book about Slovakia?",
+      "Did Emma's team win the quiz?",
+      "Why does Daniel call Kristína the team's star?",
       "What did the four friends have in the café?"
     ],
     "t": [
       "რამდენი გუნდი იყო ვიქტორინაზე?",
       "პირველი რაუნდი რთული იყო?",
       "ფეხბურთზე კითხვის პასუხი ვინ იცოდა?",
-      "რაზე იყო ბოლო რაუნდის კითხვები?",
-      "პრიზი სლოვაკეთის შესახებ წიგნი იყო?",
+      "ემას გუნდმა ვიქტორინა მოიგო?",
+      "რატომ უწოდებს დანიელი კრისტინას გუნდის ვარსკვლავს?",
       "რა დალიეს ოთხმა მეგობარმა კაფეში?"
     ]
   },
@@ -3885,16 +3899,16 @@
       "ემამ"
     ]
   },
-  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.3.options": {
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.4.options": {
     "en": [
-      "mountains, castles and borders",
-      "football and music",
-      "rivers and the sea"
+      "She knew the answers to the hard questions.",
+      "She told jokes in the break.",
+      "She knew the answer about football."
     ],
     "t": [
-      "მთებზე, ციხესიმაგრეებზე და საზღვრებზე",
-      "ფეხბურთზე და მუსიკაზე",
-      "მდინარეებზე და ზღვაზე"
+      "რთული კითხვების პასუხები იცოდა.",
+      "შესვენებაზე ანეკდოტებს ჰყვებოდა.",
+      "ფეხბურთზე კითხვის პასუხი იცოდა."
     ]
   },
   "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.5.options": {

@@ -1262,14 +1262,16 @@
       "Is Emma in her first year at university?",
       "Where did Emma work last summer?",
       "Who in the team knows when the Slovak Republic was founded?",
-      "Does Emma's team have ten points after the first round?"
+      "Does Emma's team have ten points after the first round?",
+      "When does Martina talk to Emma?"
     ],
     "t": [
       "Emma qayerda oʻsgan?",
       "Emma universitetda birinchi kursda oʻqiydimi?",
       "Oʻtgan yozda Emma qayerda ishladi?",
       "Jamoada Slovakiya Respublikasi qachon tashkil topganini kim biladi?",
-      "Birinchi turdan keyin Emmaning jamoasida oʻn ball bormi?"
+      "Birinchi turdan keyin Emmaning jamoasida oʻn ball bormi?",
+      "Martina Emma bilan qachon suhbatlashadi?"
     ]
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.0.options": {
@@ -1306,6 +1308,18 @@
       "faqat Kristina",
       "faqat Daniel",
       "Emma va Lusiya"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.5.options": {
+    "en": [
+      "between the first and the second round",
+      "before the quiz begins",
+      "after the last round"
+    ],
+    "t": [
+      "birinchi va ikkinchi tur oraligʻida",
+      "viktorina boshlanishidan oldin",
+      "oxirgi turdan keyin"
     ]
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.glosses": {
@@ -3846,16 +3860,16 @@
       "How many teams were there at the quiz?",
       "Was the first round difficult?",
       "Who knew the answer to the question about football?",
-      "What were the questions in the last round about?",
-      "Was the prize a book about Slovakia?",
+      "Did Emma's team win the quiz?",
+      "Why does Daniel call Kristína the team's star?",
       "What did the four friends have in the café?"
     ],
     "t": [
       "Viktorinada nechta jamoa bor edi?",
       "Birinchi tur qiyin boʻldimi?",
       "Futbol haqidagi savolning javobini kim bilardi?",
-      "Oxirgi turdagi savollar nima haqida edi?",
-      "Sovrin Slovakiya haqidagi kitob boʻldimi?",
+      "Emmaning jamoasi viktorinada gʻolib boʻldimi?",
+      "Nega Daniel Kristinani jamoaning yulduzi deb ataydi?",
       "Toʻrt doʻst kafeda nima ichishdi?"
     ]
   },
@@ -3883,16 +3897,16 @@
       "Emma"
     ]
   },
-  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.3.options": {
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.4.options": {
     "en": [
-      "mountains, castles and borders",
-      "football and music",
-      "rivers and the sea"
+      "She knew the answers to the hard questions.",
+      "She told jokes in the break.",
+      "She knew the answer about football."
     ],
     "t": [
-      "togʻlar, qalʼalar va chegaralar",
-      "futbol va musiqa",
-      "daryolar va dengiz"
+      "U qiyin savollarning javoblarini bilardi.",
+      "U tanaffusda latifalar aytib berdi.",
+      "U futbol haqidagi savolning javobini bilardi."
     ]
   },
   "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.5.options": {
