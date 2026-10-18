@@ -147,6 +147,7 @@ export const en = {
   "lesson.continue": "Continue",
   "lesson.check": "Check",
   "lesson.cantSpeak": "Can't speak now",
+  "lesson.swipeTip": "Swipe left to check, and again to continue",
   "lesson.done.title": "Lesson complete!",
   "lesson.done.perfect": "Perfect lesson. Bez chyby!",
   "lesson.done.keepUp": "Keep it up!",

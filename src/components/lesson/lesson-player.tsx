@@ -7,7 +7,7 @@ import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
 import { CourseComingSoon } from "@/components/course-coming-soon";
-import { BoltIcon, CheckIcon, CloseIcon, CrownIcon, StarIcon } from "@/components/icons";
+import { BoltIcon, CheckIcon, ChevronDownIcon, CloseIcon, CrownIcon, StarIcon } from "@/components/icons";
 import {
   BuildView,
   ChoiceView,
@@ -40,6 +40,7 @@ import { taughtItemIds } from "@/lib/review/items";
 import { markSeen } from "@/lib/review/store";
 import { unlockAllLessons } from "@/lib/env";
 import { dealWords, roundLetters, weightedOrder } from "@/lib/memorize-deal";
+import { swipeTipDone, useSwipeTip } from "@/lib/swipe-tip";
 import type { Locale, MessageKey } from "@/lib/i18n";
 
 /** A queued exercise: its index in the lesson (so a language switch updates the text). */
@@ -507,6 +508,7 @@ export function Step({
   onGraded: (r: Resolution, answer: Answer, tiles: string[], order: number[]) => void;
   onNext: () => void;
 }) {
+  const { t } = useApp();
   const [answer, setAnswer] = useState<Answer>(initial?.answer ?? null);
   const [result, setResult] = useState<Resolution | null>(initial?.result ?? null);
   const [tiles] = useState(() =>
@@ -586,6 +588,7 @@ export function Step({
   // (the system's back and forward gestures), not in a text box (typing, selecting), not
   // over an overlay (a rule sheet). Where it started is kept across renders.
   const swipe = useRef<{ x: number; y: number; at: number } | null>(null);
+  const swipeTip = useSwipeTip();
   useEffect(() => {
     const onStart = (e: TouchEvent) => {
       const touch = e.touches[0];
@@ -603,7 +606,10 @@ export function Step({
       const touch = e.changedTouches[0];
       const dx = touch.clientX - from.x;
       const dy = touch.clientY - from.y;
-      if (Date.now() - from.at < 600 && dx < -60 && Math.abs(dy) < Math.abs(dx) / 2) primary();
+      if (Date.now() - from.at < 600 && dx < -60 && Math.abs(dy) < Math.abs(dx) / 2) {
+        primary();
+        swipeTipDone();
+      }
     };
     window.addEventListener("touchstart", onStart, { passive: true });
     window.addEventListener("touchend", onEnd, { passive: true });
@@ -676,6 +682,18 @@ export function Step({
           {ex.type === "speak" && <SpeakView key={attempt} exercise={ex} onResolve={resolve} locked={locked} />}
         </div>
       </div>
+
+      {/* Touch screens, until the first swipe: a flat line saying the swipe exists. A tap hides it for good. */}
+      {swipeTip && (
+        <button
+          type="button"
+          onClick={swipeTipDone}
+          className="mx-auto mb-2 flex items-center gap-1.5 px-4 text-xs font-semibold text-muted"
+        >
+          <ChevronDownIcon size={14} className="rotate-90" />
+          {t("lesson.swipeTip")}
+        </button>
+      )}
 
       <Footer
         frame={frame}

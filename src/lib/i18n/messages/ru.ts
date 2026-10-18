@@ -140,6 +140,7 @@ export const ru: Messages = {
   "lesson.continue": "Дальше",
   "lesson.check": "Проверить",
   "lesson.cantSpeak": "Не могу говорить",
+  "lesson.swipeTip": "Проведите влево, чтобы проверить, и ещё раз, чтобы продолжить",
   "lesson.done.title": "Урок пройден!",
   "lesson.done.perfect": "Идеальный урок. Bez chyby!",
   "lesson.done.keepUp": "Так держать!",

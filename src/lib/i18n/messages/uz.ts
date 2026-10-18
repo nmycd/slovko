@@ -147,6 +147,7 @@ export const uz: Messages = {
   "lesson.continue": "Davom etish",
   "lesson.check": "Tekshirish",
   "lesson.cantSpeak": "Hozir gapira olmayman",
+  "lesson.swipeTip": "Tekshirish uchun chapga suring, davom etish uchun yana bir bor",
   "lesson.done.title": "Dars tugadi!",
   "lesson.done.perfect": "Xatosiz dars. Bez chyby!",
   "lesson.done.keepUp": "Shunday davom eting!",

@@ -147,6 +147,7 @@ export const ka: Messages = {
   "lesson.continue": "გაგრძელება",
   "lesson.check": "შემოწმება",
   "lesson.cantSpeak": "ახლა ვერ ვლაპარაკობ",
+  "lesson.swipeTip": "გადაასრიალეთ მარცხნივ შესამოწმებლად, ხელახლა — გასაგრძელებლად",
   "lesson.done.title": "გაკვეთილი დასრულდა!",
   "lesson.done.perfect": "იდეალური გაკვეთილი. Bez chyby!",
   "lesson.done.keepUp": "ასე გააგრძელეთ!",

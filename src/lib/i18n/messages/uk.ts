@@ -140,6 +140,7 @@ export const uk: Messages = {
   "lesson.continue": "Далі",
   "lesson.check": "Перевірити",
   "lesson.cantSpeak": "Не можу говорити",
+  "lesson.swipeTip": "Проведіть ліворуч, щоб перевірити, і ще раз, щоб продовжити",
   "lesson.done.title": "Урок пройдено!",
   "lesson.done.perfect": "Ідеальний урок. Bez chyby!",
   "lesson.done.keepUp": "Так тримати!",
