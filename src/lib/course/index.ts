@@ -388,6 +388,28 @@ export const courseSpeakable: Record<CourseId, ReadonlySet<string>> = byCourse(
 export const speakableSet: ReadonlySet<string> = union(courseSpeakable);
 
 /**
+ * Each course's reading texts, drafts too: their headings and sentences, which
+ * `generate:audio --readings` voices in one batch.
+ */
+export const courseReadings: Record<CourseId, ReadonlySet<string>> = byCourse(
+  (id) =>
+    new Set(
+      localizedCourses[id].en
+        .flatMap((u) => u.lessons)
+        .filter((l) => l.kind === "reading")
+        .flatMap((l) => l.exercises.flatMap(speakableTexts)),
+    ),
+);
+
+/**
+ * Draft reading texts no played exercise says: the TTS route plays them from the cache
+ * once a batch has voiced them, but never pays to voice one live.
+ */
+export const draftReadingSet: ReadonlySet<string> = new Set(
+  [...union(courseReadings)].filter((text) => !speakableSet.has(text)),
+);
+
+/**
  * Word-order exercises with a Slovak answer, by lesson and id ("u3-l1#build-kde-je"):
  * their tiles have clips cut from their own sentence (see `tileWords`).
  */

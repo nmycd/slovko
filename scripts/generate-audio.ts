@@ -8,6 +8,7 @@
 //   npm run generate:audio -- --prune     # also delete clips no longer used
 //                                         # (old voice/model, removed phrases)
 //   npm run generate:audio -- --course a2 # the A2 course's audio (A1's without it)
+//   npm run generate:audio -- --readings  # only the reading texts, drafts too (no tiles or words)
 //
 // The cache is every course's: --prune keeps what any course uses, whichever is named.
 //
@@ -44,9 +45,11 @@ const value = (flag: string) => {
 };
 const dryRun = args.has("--dry-run");
 const prune = args.has("--prune");
-// One step only: the word tiles, or the single words. Otherwise phrases, then both.
-const only = args.has("--tiles-only") ? "tiles" : args.has("--words-only") ? "words" : null;
-const phrasesStep = only === null;
+// One step only: the word tiles, or the single words, or the reading texts (phrases, drafts
+// included, voiced in one batch). Otherwise phrases, then tiles and words.
+const readings = args.has("--readings");
+const only = args.has("--tiles-only") ? "tiles" : args.has("--words-only") ? "words" : readings ? "readings" : null;
+const phrasesStep = only === null || only === "readings";
 const CONCURRENCY = 3;
 
 /** The styles `--styles` asks for: those named, or the free ones (cut from the sentence). */
@@ -61,7 +64,8 @@ function styles() {
 }
 
 async function main() {
-  const { allLessons, courseLessons, courseSingleWords, courseSpeakable, speakableSet } = await import("../src/lib/course");
+  const { allLessons, courseLessons, courseReadings, courseSingleWords, courseSpeakable, draftReadingSet, speakableSet } =
+    await import("../src/lib/course");
   const course = files.course.id;
   const { isElevenLabsConfigured, ttsModel, voiceId, withRetries } = await import("../src/lib/elevenlabs");
   const cache = await import("../src/lib/tts-cache");
@@ -71,11 +75,11 @@ async function main() {
   if (!cache.isTtsCacheConfigured()) throw new Error("Supabase (URL + secret key) is not configured.");
   if (!isElevenLabsConfigured()) throw new Error("ELEVENLABS_API_KEY is not set.");
 
-  const phrases = [...courseSpeakable[course]];
+  const phrases = [...(readings ? courseReadings : courseSpeakable)[course]];
   const cached = await cache.listCachedPaths();
   const missing = phrasesStep ? phrases.filter((text) => !cached.has(cache.ttsCachePath(text))) : [];
-  // Every course's, so pruning never takes another course's clips.
-  const wanted = new Set([...speakableSet].map(cache.ttsCachePath));
+  // Every course's, so pruning never takes another course's clips, nor a draft text's.
+  const wanted = new Set([...speakableSet, ...draftReadingSet].map(cache.ttsCachePath));
   const unused = [...cached].filter((path) => !wanted.has(path));
   const characters = missing.reduce((n, text) => n + text.length, 0);
 
@@ -108,8 +112,8 @@ async function main() {
     redo: value("--redo")?.split(",").filter(Boolean) ?? [],
   };
   if (dryRun) {
-    if (only !== "words") await generateTiles(allLessons, tileOptions);
-    if (only !== "tiles") await generateWords([...courseSingleWords[course]], wordOptions);
+    if (only === null || only === "tiles") await generateTiles(allLessons, tileOptions);
+    if (only === null || only === "words") await generateWords([...courseSingleWords[course]], wordOptions);
     return;
   }
 
@@ -141,8 +145,8 @@ async function main() {
   }
   if (phrasesStep) console.log(`\ngenerated ${done}, failed ${failed}`);
 
-  if (only !== "words") failed += await generateTiles(allLessons, tileOptions);
-  if (only !== "tiles") failed += await generateWords([...courseSingleWords[course]], wordOptions);
+  if (only === null || only === "tiles") failed += await generateTiles(allLessons, tileOptions);
+  if (only === null || only === "words") failed += await generateWords([...courseSingleWords[course]], wordOptions);
   if (failed) process.exit(1);
 }
 

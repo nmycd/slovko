@@ -1,4 +1,5 @@
 import {
+  draftReadingSet,
   isTileStyle,
   LESSON_TILE_STYLE,
   singleWords,
@@ -22,7 +23,8 @@ import {
 //   `v` only busts browser caches when the clips are made again)
 // GET /api/tts?text=je&in=…&style=a  (dev mode: the tile in one of `tileStyles`, no fallback)
 // GET /api/tts?text=ma&v=1  (a single word: its clip from a take of words said one at a time)
-// Only course phrases are accepted, and a tile only in its own exercise. Audio comes
+// Only course phrases are accepted, and a tile only in its own exercise; a draft reading
+// text only from the cache (`generate:audio --readings` fills it). Audio comes
 // from the Supabase Storage cache (filled ahead of time by `npm run generate:audio`); a
 // missing phrase is generated on the fly unless TTS_LIVE_GENERATION=false. A tile plays
 // its clip in `LESSON_TILE_STYLE`, or the word's own clip until that's made; tile clips
@@ -50,7 +52,12 @@ export async function GET(request: Request) {
   }
 
   if (!speakableSet.has(text)) {
-    return Response.json({ error: "Unknown phrase" }, { status: 400 });
+    // A draft reading text plays its clip once a batch has made it, and is never voiced here.
+    const clip = draftReadingSet.has(text) && (await readCachedAudio(text));
+    if (clip) return audio(clip, "public, max-age=31536000, immutable");
+    return draftReadingSet.has(text)
+      ? Response.json({ error: "Audio not available" }, { status: 503 })
+      : Response.json({ error: "Unknown phrase" }, { status: 400 });
   }
   // A single word said one at a time, cut from a take of several.
   const word = exercise === null && WORD_CLIPS && singleWords.has(text);

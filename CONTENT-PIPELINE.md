@@ -337,10 +337,12 @@ question mustn't quote the text's Slovak.
 **Drafts.** A new reading lesson is written with `draft: true` (on the lesson)
 until the owner approves it. Only dev-mode accounts see it on the path and play it
 (it's optional for them, like a writing lesson); for everyone else it isn't there,
-its URL leads back to the path, and it counts towards no one's progress. It isn't
-voiced: `generate:audio` skips it and the TTS route refuses it, so the browser's
-voice reads it and nothing is paid for. Approving a text: remove `draft`. Audio
-waits until every text is written, then one stage 9 run makes all their clips.
+its URL leads back to the path, and it counts towards no one's progress. A plain
+`generate:audio` run skips it; reading texts are voiced in one batch instead,
+drafts included: `npm run generate:audio -- --readings` (and `--course a2`), which
+makes only the missing clips. The TTS route plays a draft's clips from the cache but
+never voices one live, so a sentence written or changed since the last batch reads
+in the browser's voice until the next. Approving a text: remove `draft`.
 
 **Checks** (`validate:course`): a reading lesson holds one `read` exercise and
 nothing else, and texts are in no other lesson (a reading lesson is exempt from
@@ -364,8 +366,7 @@ menu that read as one main course, and questions the lessons alone answered.
 (8 sentences, 6 questions, 31 words: 28 taught by unit 7, and väčšinou, budík and
 nezvonil from the book's lesson 7 glossary, glossed), between the writing lesson
 and the review. It has been open to every learner since 17 October 2026 (the
-owner's call), before stage 9: its sentences play in the browser's voice until
-their clips are made, except those the course already voices elsewhere. The other
+owner's call), and has had its clips since that day's reading batch. The other
 sixteen were written the same day as drafts, translated, and checked by the gate
 and a second reader:
 
@@ -414,8 +415,9 @@ fewest. A blind solver, given the texts and shuffled options without the key,
 answered all 120 as the key does; the questions it found disputable were fixed (a
 call that read as two calls, a text message not said to be sent, a win count that
 didn't rule out the other player, two times counted from different moments). The
-owner reads them in dev mode; approved texts lose `draft`. Their audio comes last, in one run for all of
-A1's and A2's.
+owner reads them in dev mode; approved texts lose `draft`. A1's and A2's reading
+texts were voiced in one `--readings` batch the same day (475 clips, about 18,000
+characters), drafts included.
 
 Open:
 - "Listen" on phones: a browser may refuse a clip started after the one before
@@ -667,7 +669,8 @@ Production never generates audio (`TTS_LIVE_GENERATION=false`), so a text withou
 a clip falls back to the browser's own voice. Run this after any change to Slovak
 text, including new spelling cards; it makes only what's missing, so new lessons
 get all their clips, word tiles and single words included. Keep a `--budget` on
-it (characters, all steps).
+it (characters, all steps). Draft reading texts aren't in it: `--readings` voices
+every reading text, drafts too, and nothing else (stage 2, "Drafts").
 
 ### Short words are never voiced on their own
 
