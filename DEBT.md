@@ -91,8 +91,9 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   voiced on their own"). The script checks each clip has a pause on both sides,
   length and loudness; a tester has heard a few exercises, nobody all of them.
   Two tiles ("Dám", "si" in u6-l7) still play the words' phrase clips. The old cut
-  clips (tiles/, and A to D in tile-styles/) are only for dev-mode comparison;
-  `--prune` deletes tiles/.
+  clips (tiles/, and A to D, E1 in tile-styles/) are no longer played anywhere (the
+  dev-mode comparison rows are gone) and can be deleted from Storage; `--prune`
+  deletes tiles/.
 - **No automated tests or CI.** Checks are `npm run validate:course`,
   `npm run i18n:sync -- --check`, `npx tsc --noEmit` and `npx eslint src`, all
   run by hand. Worth a small GitHub Actions workflow running those on push.
