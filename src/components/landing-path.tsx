@@ -12,6 +12,41 @@ const DONE = 4;
 const GAP = 48;
 
 /**
+ * How the path is seen. The plane: `tilt` (leaning back, deg), `turn` (in its own
+ * plane, deg), `twist` (sideways, deg), `size`; its foot `across` px from the page's
+ * centre and `height` % down the hero. The camera: `depth` (perspective, px) and where it
+ * looks from (`cameraX`, `cameraY`, %). And `opacity`.
+ */
+export type PathView = {
+  tilt: number;
+  turn: number;
+  twist: number;
+  size: number;
+  across: number;
+  height: number;
+  depth: number;
+  cameraX: number;
+  cameraY: number;
+  opacity: number;
+};
+
+// Its foot a third of the way down, placed by the page's centre column (at the window's
+// edge at 1440px, off it on narrower screens, so the title stays clear): tilted back,
+// turned to climb to the right.
+export const defaultView: PathView = {
+  tilt: 58,
+  turn: 54,
+  twist: 0,
+  size: 1.2,
+  across: -735,
+  height: 33,
+  depth: 1600,
+  cameraX: 30,
+  cameraY: 60,
+  opacity: 0.45,
+};
+
+/**
  * Behind the hero: the course path of /learn seen at an angle, its first lessons
  * climbing away from the window's left edge, over the title, towards the top right: done
  * ones green, then the current one, then locked ones, fading out. Unlike /learn, a
@@ -19,18 +54,22 @@ const GAP = 48;
  * stacked hero has no room above its title). Decorative: nothing in it can be tapped or
  * read aloud.
  */
-export function PathBackdrop({ lessons }: { lessons: PathLesson[] }) {
+export function PathBackdrop({ lessons, view = defaultView }: { lessons: PathLesson[]; view?: PathView }) {
   return (
     <div
       aria-hidden
-      className="pointer-events-none absolute inset-0 hidden overflow-hidden select-none [perspective:1600px] [perspective-origin:30%_60%] md:block"
+      className="pointer-events-none absolute inset-0 hidden overflow-hidden select-none md:block"
+      style={{ perspective: `${view.depth}px`, perspectiveOrigin: `${view.cameraX}% ${view.cameraY}%` }}
     >
       <ol
-        className="absolute top-[33%] left-[calc(50%-735px)] flex origin-bottom flex-col-reverse items-center opacity-45 [mask-image:linear-gradient(to_top,black_25%,transparent_95%)]"
-        // Its foot a third of the way down, placed by the page's centre column (at the
-        // window's edge at 1440px, off it on narrower screens, so the title stays clear):
-        // tilted back, turned to climb to the right.
-        style={{ gap: GAP, transform: "translateY(-100%) rotateX(58deg) rotateZ(54deg) scale(1.2)" }}
+        className="absolute flex origin-bottom flex-col-reverse items-center [mask-image:linear-gradient(to_top,black_25%,transparent_95%)]"
+        style={{
+          gap: GAP,
+          top: `${view.height}%`,
+          left: `calc(50% + ${view.across}px)`,
+          opacity: view.opacity,
+          transform: `translateY(-100%) rotateX(${view.tilt}deg) rotateY(${view.twist}deg) rotateZ(${view.turn}deg) scale(${view.size})`,
+        }}
       >
         {lessons.map((lesson, i) => {
           const state = i < DONE ? "done" : i === DONE ? "current" : "locked";

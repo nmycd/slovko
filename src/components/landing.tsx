@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
 import { MicIcon, RepeatIcon, SpeakerIcon } from "@/components/icons";
 import { TryIt, type Demo } from "@/components/landing-demo";
-import { PathBackdrop, type PathLesson } from "@/components/landing-path";
+import { defaultView, PathBackdrop, type PathLesson } from "@/components/landing-path";
+import { PathTuner } from "@/components/landing-path-tuner";
 import { SkillsBand, type GrammarSample, type ReadingSample, type ReviewSample } from "@/components/landing-skills";
 import { StoryStrip, type StoryFrame } from "@/components/landing-story";
 import { SignedInRedirect } from "@/components/signed-in-redirect";
@@ -43,12 +44,16 @@ export function Landing({
   // Fetched in the background from the start, in order and six at a time (a lesson takes
   // three: here everything is on screen at once), so a tap plays at once.
   useEffect(() => preloadLesson(audio, 6), [audio]);
+  // `?tune`: sliders for the backdrop path's angle (a temporary tool, see landing-path-tuner).
+  const tuning = useSyncExternalStore(noSubscription, () => /[?&]tune\b/.test(window.location.search), () => false);
+  const [view, setView] = useState(defaultView);
   return (
     <>
       <SignedInRedirect to="/learn" />
+      {tuning && <PathTuner view={view} onChange={setView} />}
       {/* The hero, over the path of /learn seen at an angle (from the window's left edge). */}
       <div className="relative overflow-hidden">
-        <PathBackdrop lessons={path} />
+        <PathBackdrop lessons={path} view={view} />
         <section className="relative mx-auto grid max-w-5xl items-center gap-10 px-4 py-14 md:grid-cols-2 md:py-20">
           <div>
             <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
@@ -85,3 +90,6 @@ export function Landing({
     </>
   );
 }
+
+/** For a value that never changes after the page loads (the address's `?tune`). */
+const noSubscription = () => () => {};
