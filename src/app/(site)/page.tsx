@@ -1,8 +1,21 @@
 import { Landing } from "@/components/landing";
+import type { GrammarSample, ReadingSample, ReviewSample } from "@/components/landing-skills";
 import type { StoryFrame } from "@/components/landing-story";
-import { allLessons, findLesson, lessonVariants, type Exercise } from "@/lib/course";
+import {
+  allLessons,
+  findLesson,
+  lessonVariants,
+  readAnswer,
+  readOptionCount,
+  reviewDeck,
+  type Exercise,
+  type GrammarExercise,
+  type ReadExercise,
+  type SpellExercise,
+} from "@/lib/course";
 import { lessonIllustrations } from "@/lib/course/illustrations";
 import { locales, type Locale, type MessageKey } from "@/lib/i18n";
+import { reviewItemId } from "@/lib/review/items";
 
 // The story strip: Emma and her friends from A1's first lesson to late A2, each frame a
 // lesson picture with that exercise's Slovak. The last one is shown half hidden.
@@ -33,6 +46,82 @@ function storyFrame({ key, caption }: { key: string; caption: MessageKey }): Sto
 const demoLesson = "a2-u9-l15";
 const demoId = "choice-vyzeras-krasne-mas";
 
+// The reading in the skills band: a dialogue from A2 (the friends stuck in their tent on
+// a rainy festival Sunday), shown checked with these questions missed (counting from 0),
+// so the sentences that answer them are marked.
+const readingLesson = "a2-u8-citanie-nedela-v-stane";
+const readingMissed = [0, 2];
+
+function readingSample(): ReadingSample {
+  const found = findLesson(readingLesson);
+  const variants = lessonVariants(readingLesson);
+  const exercises = Object.fromEntries(
+    locales.map((l) => [l, variants?.[l].exercises.find((x) => x.type === "read")]),
+  ) as Record<Locale, ReadExercise | undefined>;
+  const en = exercises.en;
+  if (!found || !en || Object.values(exercises).some((ex) => !ex)) throw new Error(`Landing: no reading in ${readingLesson}`);
+  // Right answers, but the next option along for the missed ones.
+  const picked = en.questions.map((q, k) =>
+    readingMissed.includes(k) ? (readAnswer(q) + 1) % readOptionCount(q) : readAnswer(q),
+  );
+  return {
+    exercises: exercises as Record<Locale, ReadExercise>,
+    picked,
+    level: found.course.level,
+    unit: found.unit.number,
+  };
+}
+
+// The grammar card in the skills band, with its picture: the sleeping lion.
+const grammarLesson = "a2-u9-l6";
+const grammarId = "grammar-active-participles";
+
+function grammarSample(): GrammarSample {
+  const found = findLesson(grammarLesson);
+  const variants = lessonVariants(grammarLesson);
+  const exercises = Object.fromEntries(
+    locales.map((l) => [l, variants?.[l].exercises.find((x) => x.id === grammarId)]),
+  ) as Record<Locale, Exercise | undefined>;
+  const picture = lessonIllustrations(grammarLesson)[grammarId];
+  if (!found || !picture || Object.values(exercises).some((ex) => ex?.type !== "grammar")) {
+    throw new Error(`Landing: no grammar card ${grammarLesson}#${grammarId}`);
+  }
+  return {
+    exercises: exercises as Record<Locale, GrammarExercise>,
+    picture,
+    level: found.course.level,
+    unit: found.unit.number,
+  };
+}
+
+// The word review card in the skills band: a word with its picture, asked from its
+// meaning, half typed with the hint on. The first word is in with one accent missing (its
+// outline turns yellow), the second just begun.
+const reviewWord = "vianočný stromček";
+
+function reviewSample(): ReviewSample {
+  const item = reviewDeck.find((i) => i.id === reviewItemId(reviewWord));
+  const found = item && findLesson(item.lessons[0]);
+  if (!item?.picture || !found) throw new Error(`Landing: no review word ${reviewWord}`);
+  const [first, second = ""] = item.sk.split(" ");
+  // Drop the first word's first accent: "vianočný" → "vianocný".
+  const nfd = first.normalize("NFD");
+  const accent = nfd.search(/\p{M}/u);
+  const off = (accent < 0 ? nfd : nfd.slice(0, accent) + nfd.slice(accent + 1)).normalize("NFC");
+  return {
+    exercises: Object.fromEntries(
+      locales.map((l) => [
+        l,
+        { id: "landing-review", type: "spell", sk: item.sk, en: item.meaning[l], fromMeaning: true },
+      ]),
+    ) as Record<Locale, SpellExercise>,
+    picture: item.picture,
+    typed: `${off} ${second.slice(0, 3)}`,
+    level: found.course.level,
+    unit: found.unit.number,
+  };
+}
+
 export default function LandingPage() {
   const found = findLesson(demoLesson);
   const variants = lessonVariants(demoLesson);
@@ -57,6 +146,9 @@ export default function LandingPage() {
         level: found.course.level,
         unit: found.unit.number,
       }}
+      reading={readingSample()}
+      grammar={grammarSample()}
+      review={reviewSample()}
       story={frames}
       moreLessons={more}
     />

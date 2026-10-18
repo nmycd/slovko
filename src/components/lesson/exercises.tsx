@@ -629,8 +629,17 @@ export function ListenView({ exercise, answer, setAnswer, locked }: Props<Listen
   );
 }
 
-/** One word to type from audio, with its meaning when the course teaches it. */
-export function SpellView({ exercise, answer, setAnswer, locked }: Props<SpellExercise>) {
+/**
+ * One word to type from audio, with its meaning when the course teaches it. `autoFocus`
+ * off: the box waits to be tapped (a card shown on a page, not played).
+ */
+export function SpellView({
+  exercise,
+  answer,
+  setAnswer,
+  locked,
+  autoFocus = true,
+}: Props<SpellExercise> & { autoFocus?: boolean }) {
   const { t } = useApp();
   return (
     <div className="space-y-4 sm:space-y-8">
@@ -651,6 +660,7 @@ export function SpellView({ exercise, answer, setAnswer, locked }: Props<SpellEx
         rows={1}
         placeholder={t("ex.spellPlaceholder")}
         target={exercise.sk}
+        autoFocus={autoFocus}
       />
     </div>
   );
@@ -667,7 +677,8 @@ function TypedAnswer({
   rows,
   placeholder,
   target,
-}: Omit<Props<unknown>, "exercise"> & { rows: number; placeholder: string; target: string }) {
+  autoFocus = true,
+}: Omit<Props<unknown>, "exercise"> & { rows: number; placeholder: string; target: string; autoFocus?: boolean }) {
   const { t } = useApp();
   // On or off as the learner last left it (on this device).
   const [hint, setHint] = useHint();
@@ -701,7 +712,7 @@ function TypedAnswer({
       {hint && <Ghost target={target} typed={text} className="inset-0 p-4 font-mono text-xl break-words whitespace-pre-wrap" />}
       <textarea
         ref={input}
-        autoFocus
+        autoFocus={autoFocus}
         value={text}
         // One line of Slovak, never more. This also drops the line break the Enter that
         // left the previous card types once this box takes the focus, and any in a paste.

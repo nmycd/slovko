@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, MicIcon, SpeakerIcon } from "@/components/icons";
 import { TryIt, type Demo } from "@/components/landing-demo";
+import { SkillsBand, type GrammarSample, type ReadingSample, type ReviewSample } from "@/components/landing-skills";
 import { CastRow, StoryStrip, type StoryFrame } from "@/components/landing-story";
 import { SignedInRedirect } from "@/components/signed-in-redirect";
 import { featuredEndorsement, type Endorsement } from "@/lib/endorsement";
@@ -16,7 +17,21 @@ const features: { icon: typeof SpeakerIcon; title: MessageKey; body: MessageKey 
   { icon: BoltIcon, title: "landing.f3.title", body: "landing.f3.body" },
 ];
 
-export function Landing({ demo, story, moreLessons }: { demo: Demo; story: StoryFrame[]; moreLessons: number }) {
+export function Landing({
+  demo,
+  reading,
+  grammar,
+  review,
+  story,
+  moreLessons,
+}: {
+  demo: Demo;
+  reading: ReadingSample;
+  grammar: GrammarSample;
+  review: ReviewSample;
+  story: StoryFrame[];
+  moreLessons: number;
+}) {
   const { t } = useApp();
   return (
     <>
@@ -41,6 +56,7 @@ export function Landing({ demo, story, moreLessons }: { demo: Demo; story: Story
         <TryIt demo={demo} />
       </section>
 
+      <SkillsBand reading={reading} grammar={grammar} review={review} />
       <StoryStrip frames={story} more={moreLessons} />
       <CastRow />
 
