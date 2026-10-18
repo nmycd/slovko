@@ -1,8 +1,10 @@
 import { Landing } from "@/components/landing";
+import type { PathLesson } from "@/components/landing-path";
 import type { GrammarSample, ReadingSample, ReviewSample } from "@/components/landing-skills";
 import type { StoryFrame } from "@/components/landing-story";
 import {
   allLessons,
+  courseLessons,
   findLesson,
   lessonVariants,
   readAnswer,
@@ -139,6 +141,12 @@ export default function LandingPage() {
   const lessons = allLessons.filter((l) => !l.draft).length;
   const more = Math.floor((lessons - frames.length) / 10) * 10;
 
+  // The path behind the hero: A1's first lessons, as /learn lists them.
+  const path: PathLesson[] = courseLessons("a1")
+    .filter((l) => !l.draft)
+    .slice(0, 12)
+    .map((l) => ({ title: l.title, kind: l.kind ?? "vocab" }));
+
   const reading = readingSample();
   const grammar = grammarSample();
   // Every clip the page can play, in the order a visitor reaches them, to fetch as soon as
@@ -157,6 +165,7 @@ export default function LandingPage() {
 
   return (
     <Landing
+      path={path}
       demo={{
         exercises: demo as Record<Locale, Exercise>,
         picture,

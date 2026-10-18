@@ -144,7 +144,9 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   made-up "Translate" card at the top is now a real exercise from A2 unit 9 (Marek
   opens the door to Veronika: "Vyzeráš krásne! Máš nové šaty?"), played with the
   lesson's own `Step`: not a lesson-1 hello, so the page doesn't promise an easy
-  game. Under it, a "What's inside" band shows three live lesson pages, scaled down
+  game. Behind the hero (two-column screens), the /learn path seen at an angle, its
+  first lessons climbing over the title, joined by dashed lines (`landing-path.tsx`).
+  Under it, a "What's inside" band shows three live lesson pages, scaled down
   and cut off: the A2 dialogue "Nedeľa v stane" (a **draft** reading, not yet
   approved) checked with two questions missed, the "-úci, -iaci" grammar card with
   its sleeping lion, and a word review card ("vianočný stromček") half typed with
@@ -155,7 +157,7 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   out under "…and N more lessons". A "Meet the cast" row (six portraits cropped from
   our pictures, in aa4a438) and the placeholder teacher quote were taken off again.
   The section lives in `src/components/landing-story.tsx`, `landing-skills.tsx`,
-  `landing-demo.tsx`, the landing page and the `landing.try/skills/story` messages.
+  `landing-demo.tsx`, `landing-path.tsx`, the landing page and the `landing.try/skills/story` messages.
   Its Uzbek and Georgian captions haven't been read by a native speaker. To undo it,
   revert its commits since the tag `pre-landing-story`, all titled "Landing page: …"
   (`git log --oneline --grep='^Landing page' pre-landing-story..`).

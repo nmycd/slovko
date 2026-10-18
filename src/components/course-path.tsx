@@ -30,8 +30,8 @@ import type { Locale, MessageKey, Translate } from "@/lib/i18n";
 // text readable).
 const unitColors = ["#3e5a3e", "#4b6858", "#5b6b33", "#3d5852", "#56693f"];
 
-// Horizontal offsets (px) for the zig-zag path.
-const zigzag = [0, 44, 66, 44, 0, -44, -66, -44];
+// Horizontal offsets (px) for the zig-zag path (the landing page's backdrop draws it too).
+export const zigzag = [0, 44, 66, 44, 0, -44, -66, -44];
 
 /**
  * "open": playable but not next in line (only with the unlock-all testing switch).
@@ -443,7 +443,7 @@ function UnitSection({
   );
 }
 
-const kindIcon = { vocab: StarIcon, grammar: BookIcon, review: RepeatIcon, writing: PencilIcon, reading: TextIcon };
+export const kindIcon = { vocab: StarIcon, grammar: BookIcon, review: RepeatIcon, writing: PencilIcon, reading: TextIcon };
 const kindLabel: Record<LessonKind, MessageKey | null> = {
   vocab: null,
   grammar: "path.kind.grammar",
