@@ -1866,6 +1866,72 @@
     "en": "Be careful with money.",
     "t": "Будьте осторожны с деньгами."
   },
+  "a2-u10-citanie-horoskop.titleEn": {
+    "en": "Next week's horoscope",
+    "t": "Гороскоп на следующую неделю"
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions": {
+    "en": [
+      "Tomáš is an Aries. Will he get some good news on Monday?",
+      "Emma is a Taurus. What should she be careful with next week?",
+      "Lucia is a Cancer. Does her horoscope tell her to work more?",
+      "Who will Leos meet on Saturday?",
+      "Will Scorpios manage their deadline?",
+      "What should Pisces do on Friday the thirteenth?"
+    ],
+    "t": [
+      "Томаш — Овен. В понедельник он получит хорошую новость?",
+      "Эмма — Телец. С чем ей нужно быть осторожной на следующей неделе?",
+      "Луция — Рак. Гороскоп советует ей больше работать?",
+      "С кем Львы встретятся в субботу?",
+      "Скорпионы уложатся в срок?",
+      "Что лучше сделать Рыбам в пятницу тринадцатого?"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.1.options": {
+    "en": [
+      "money",
+      "sweet talk",
+      "coffee"
+    ],
+    "t": [
+      "с деньгами",
+      "со сладкими речами",
+      "с кофе"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.3.options": {
+    "en": [
+      "an old friend",
+      "their family",
+      "a new friend"
+    ],
+    "t": [
+      "со старой подругой",
+      "с семьёй",
+      "с новой подругой"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.5.options": {
+    "en": [
+      "stay at home",
+      "go on a trip",
+      "call a friend"
+    ],
+    "t": [
+      "остаться дома",
+      "отправиться в поездку",
+      "позвонить другу"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.glosses": {
+    "en": [
+      "don't hesitate"
+    ],
+    "t": [
+      "не медлите, не сомневайтесь"
+    ]
+  },
   "a2-u10-l10.titleEn": {
     "en": "Review",
     "t": "Повторение"
@@ -2856,6 +2922,84 @@
   "a2-u10-pisanie.listen-emma-sa-rozhodla.en": {
     "en": "Emma has decided to stay in Slovakia.",
     "t": "Эмма решила остаться в Словакии."
+  },
+  "a2-u10-citanie-stare-fotky.titleEn": {
+    "en": "Old photos",
+    "t": "Старые фотографии"
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions": {
+    "en": [
+      "At first, did Emma understand Mr Kováč?",
+      "How long did Emma have her bruise?",
+      "At Christmas, did Lucia's dad eat three pieces of carp?",
+      "Where did Marek meet Veronika?",
+      "What did Sarah write to Emma yesterday?",
+      "When will Emma and Lucia sign the contract?"
+    ],
+    "t": [
+      "Сначала Эмма понимала пана Ковача?",
+      "Как долго у Эммы был синяк?",
+      "На Рождество папа Луции съел три куска карпа?",
+      "Где Марек познакомился с Вероникой?",
+      "Что Сара вчера написала Эмме?",
+      "Когда Эмма и Луция подпишут договор?"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.1.options": {
+    "en": [
+      "two weeks",
+      "two days",
+      "a month"
+    ],
+    "t": [
+      "две недели",
+      "два дня",
+      "месяц"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.3.options": {
+    "en": [
+      "in hospital",
+      "at the festival",
+      "at the zoo"
+    ],
+    "t": [
+      "в больнице",
+      "на фестивале",
+      "в зоопарке"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.4.options": {
+    "en": [
+      "that she still wants a dog",
+      "that she has got a dog now",
+      "that she doesn't want a dog any more"
+    ],
+    "t": [
+      "что она всё ещё хочет собаку",
+      "что у неё теперь есть собака",
+      "что она больше не хочет собаку"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.5.options": {
+    "en": [
+      "tomorrow at ten",
+      "today at ten",
+      "next Sunday"
+    ],
+    "t": [
+      "завтра в десять",
+      "сегодня в десять",
+      "в следующее воскресенье"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.glosses": {
+    "en": [
+      "not even"
+    ],
+    "t": [
+      "ни, даже не (ни слова)"
+    ]
   },
   "a2-u10-l14.titleEn": {
     "en": "The big review",

@@ -1219,6 +1219,90 @@
     "en": "I can't skate.",
     "t": "Я не вмію кататися на ковзанах."
   },
+  "a2-u2-citanie-na-stadione.titleEn": {
+    "en": "At the ice rink",
+    "t": "На ковзанці"
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions": {
+    "en": [
+      "When did Emma go to the ice rink?",
+      "Did Emma have her own skates?",
+      "What did Lucia do at the rink?",
+      "How many times did Emma fall?",
+      "Could Emma skate a little after an hour?",
+      "What did the three of them have in the café afterwards?"
+    ],
+    "t": [
+      "Коли Емма ходила на ковзанку?",
+      "В Емми були свої ковзани?",
+      "Що робила Луція на ковзанці?",
+      "Скільки разів Емма впала?",
+      "Через годину Емма вже трохи вміла кататися на ковзанах?",
+      "Що всі троє замовили потім у кав'ярні?"
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.0.options": {
+    "en": [
+      "on Thursday at six",
+      "on Saturday at four",
+      "on Sunday morning"
+    ],
+    "t": [
+      "у четвер о шостій",
+      "у суботу о четвертій",
+      "у неділю вранці"
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.2.options": {
+    "en": [
+      "She took photos.",
+      "She skated with Tomáš.",
+      "She fell twice."
+    ],
+    "t": [
+      "Фотографувала.",
+      "Каталася з Томашем.",
+      "Двічі впала."
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.3.options": {
+    "en": [
+      "twice",
+      "once",
+      "five times"
+    ],
+    "t": [
+      "двічі",
+      "один раз",
+      "п'ять разів"
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.5.options": {
+    "en": [
+      "hot tea",
+      "hot chocolate",
+      "cold beer"
+    ],
+    "t": [
+      "гарячий чай",
+      "гарячий шоколад",
+      "холодне пиво"
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.glosses": {
+    "en": [
+      "to borrow (with si; without it, to lend)",
+      "the ice (on the ice)",
+      "twice",
+      "slowly"
+    ],
+    "t": [
+      "узяти, позичити (з si; без si — дати комусь)",
+      "лід (на льоду)",
+      "двічі",
+      "повільно"
+    ]
+  },
   "a2-u2-l7.titleEn": {
     "en": "Swimming, drawing: nouns from verbs",
     "t": "Плавання, малювання: іменники від дієслів"
@@ -3439,6 +3523,84 @@
   "a2-u2-pisanie.listen-filip-ma-dlhe.en": {
     "en": "Filip has long brown hair.",
     "t": "У Філіпа довге каштанове волосся."
+  },
+  "a2-u2-citanie-prazdna-krabica.titleEn": {
+    "en": "The empty box",
+    "t": "Порожня коробка"
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions": {
+    "en": [
+      "What kind of cake did Marek leave at the porter's desk?",
+      "Did Mr Kováč have to go upstairs at six?",
+      "What was Lucia doing at six?",
+      "According to Mr Kováč, what was the brown thing on the dog's head?",
+      "Was Mr Kováč angry?",
+      "According to Mr Kováč, who will bake Lucia a new cake on Sunday?"
+    ],
+    "t": [
+      "Який торт Марек залишив на вахті?",
+      "Пан Ковач мусив піти нагору о шостій?",
+      "Що робила Луція о шостій?",
+      "Що, на думку пана Ковача, було коричневим на голові собаки?",
+      "Пан Ковач був сердитий?",
+      "Хто, за словами пана Ковача, спече Луції новий торт у неділю?"
+    ]
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.0.options": {
+    "en": [
+      "a big chocolate cake",
+      "a small fruit cake",
+      "a cheesecake"
+    ],
+    "t": [
+      "великий шоколадний торт",
+      "маленький фруктовий торт",
+      "чізкейк"
+    ]
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.2.options": {
+    "en": [
+      "singing in her room",
+      "skating",
+      "playing chess"
+    ],
+    "t": [
+      "співала у своїй кімнаті",
+      "каталася на ковзанах",
+      "грала в шахи"
+    ]
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.3.options": {
+    "en": [
+      "the cake",
+      "brown fur",
+      "the empty box"
+    ],
+    "t": [
+      "торт",
+      "коричнева шерсть",
+      "порожня коробка"
+    ]
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.5.options": {
+    "en": [
+      "Filip",
+      "Marek",
+      "Mr Kováč"
+    ],
+    "t": [
+      "Філіп",
+      "Марек",
+      "пан Ковач"
+    ]
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.glosses": {
+    "en": [
+      "chocolate (as in chocolate cake)"
+    ],
+    "t": [
+      "шоколадний (про торт)"
+    ]
   },
   "a2-u2-l15.titleEn": {
     "en": "Review",

@@ -1518,6 +1518,86 @@
     "en": "Tell him to call me.",
     "t": "უთხარით, რომ დამირეკოს."
   },
+  "a2-u6-citanie-prvy-den.titleEn": {
+    "en": "My first day",
+    "t": "ჩემი პირველი დღე"
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions": {
+    "en": [
+      "Was Emma a little nervous in the morning?",
+      "Who was the first call for?",
+      "When will Mrs Kollárová call again?",
+      "Did the next caller want to speak to Tomáš?",
+      "Where was Tomáš that day?",
+      "Where did Emma have lunch?"
+    ],
+    "t": [
+      "დილით ემა ცოტა ნერვიულობდა?",
+      "ვისთვის იყო პირველი ზარი?",
+      "როდის დარეკავს ისევ ქალბატონი კოლაროვა?",
+      "შემდეგ დამრეკს ტომაშთან ლაპარაკი უნდოდა?",
+      "სად იყო ტომაში იმ დღეს?",
+      "სად ისადილა ემამ?"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.1.options": {
+    "en": [
+      "Mr Hudák",
+      "Tomáš",
+      "Petra"
+    ],
+    "t": [
+      "ბატონი ჰუდაკისთვის",
+      "ტომაშისთვის",
+      "პეტრასთვის"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.2.options": {
+    "en": [
+      "at three",
+      "in ten minutes",
+      "tomorrow"
+    ],
+    "t": [
+      "სამ საათზე",
+      "ათ წუთში",
+      "ხვალ"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.4.options": {
+    "en": [
+      "at home",
+      "in the office",
+      "on a business trip"
+    ],
+    "t": [
+      "სახლში",
+      "ოფისში",
+      "მივლინებაში"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.5.options": {
+    "en": [
+      "in a café next to the company",
+      "in the company kitchen",
+      "at the dorm"
+    ],
+    "t": [
+      "ფირმის გვერდით, კაფეში",
+      "ფირმის სამზარეულოში",
+      "საერთო საცხოვრებელში"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.glosses": {
+    "en": [
+      "nervous, on edge (of a woman)",
+      "boss"
+    ],
+    "t": [
+      "ნერვიული, აღელვებული (ქალზე)",
+      "უფროსი"
+    ]
+  },
   "a2-u6-l8.titleEn": {
     "en": "An e-mail to friends",
     "t": "მეილი მეგობრებს"
@@ -3786,6 +3866,72 @@
   "a2-u6-pisanie.listen-poslem-ti-ho-zajtra.en": {
     "en": "I'll send it to you tomorrow.",
     "t": "ხვალ გამოგიგზავნი."
+  },
+  "a2-u6-citanie-stretneme-sa.titleEn": {
+    "en": "Shall we meet?",
+    "t": "შევხვდეთ?"
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions": {
+    "en": [
+      "Where does Lucia want to meet?",
+      "Can Tomáš come at six?",
+      "Does Marek have a check-up at the hospital on Thursday morning?",
+      "How late will Emma be?",
+      "Why is Emma late?",
+      "Is Marek already at the café?"
+    ],
+    "t": [
+      "სად უნდა ლუციას შეხვედრა?",
+      "ტომაშს ექვს საათზე მოსვლა შეუძლია?",
+      "ხუთშაბათს დილით მარეკს საავადმყოფოში საკონტროლო ვიზიტი აქვს?",
+      "რამდენით დააგვიანებს ემა?",
+      "რატომ აგვიანებს ემა?",
+      "მარეკი უკვე კაფეშია?"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.0.options": {
+    "en": [
+      "in a café near the university",
+      "at the dorm",
+      "at Tomáš's company"
+    ],
+    "t": [
+      "უნივერსიტეტთან ახლოს, კაფეში",
+      "საერთო საცხოვრებელში",
+      "ტომაშის ფირმაში"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.3.options": {
+    "en": [
+      "ten minutes",
+      "five minutes",
+      "an hour"
+    ],
+    "t": [
+      "ათი წუთით",
+      "ხუთი წუთით",
+      "ერთი საათით"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.4.options": {
+    "en": [
+      "Mr Hudák wanted one more e-mail from her",
+      "she missed the tram",
+      "she was at the doctor's"
+    ],
+    "t": [
+      "ბატონ ჰუდაკს მისგან კიდევ ერთი მეილი უნდოდა",
+      "ტრამვაიზე დააგვიანდა",
+      "ექიმთან იყო"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.glosses": {
+    "en": [
+      "we'll see each other (uvidíme sa: see you)"
+    ],
+    "t": [
+      "ერთმანეთს ვნახავთ (uvidíme sa: შევხვდებით)"
+    ]
   },
   "a2-u6-l17.titleEn": {
     "en": "Review",

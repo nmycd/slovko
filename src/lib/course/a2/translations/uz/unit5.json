@@ -1108,6 +1108,74 @@
       "koʻz"
     ]
   },
+  "a2-u5-citanie-caj-s-medom.titleEn": {
+    "en": "Tea with honey",
+    "t": "Asalli choy"
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions": {
+    "en": [
+      "When did Tomáš phone Emma?",
+      "Did Emma say yes to Tomáš's invitation?",
+      "How long did Emma wait in the waiting room?",
+      "Did Emma have tonsillitis?",
+      "Who paid for the vitamins?",
+      "Did Emma go to bed early that evening?"
+    ],
+    "t": [
+      "Tomash Emmaga qachon qoʻngʻiroq qildi?",
+      "Emma Tomashning taklifiga rozi boʻldimi?",
+      "Emma kutish xonasida qancha kutdi?",
+      "Emmada angina bormidi?",
+      "Vitaminlar uchun kim pul toʻladi?",
+      "Oʻsha kuni kechqurun Emma erta uxlagani yotdimi?"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.0.options": {
+    "en": [
+      "on Tuesday evening",
+      "on Wednesday morning",
+      "on Saturday"
+    ],
+    "t": [
+      "seshanba kuni kechqurun",
+      "chorshanba kuni ertalab",
+      "shanba kuni"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.2.options": {
+    "en": [
+      "twenty minutes",
+      "two hours",
+      "five minutes"
+    ],
+    "t": [
+      "yigirma daqiqa",
+      "ikki soat",
+      "besh daqiqa"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.4.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "Tomáš"
+    ],
+    "t": [
+      "Lusiya",
+      "Emma",
+      "Tomash"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.glosses": {
+    "en": [
+      "woke up (of a woman; zobudiť sa)",
+      "awful, dreadful"
+    ],
+    "t": [
+      "uygʻondi (ayol haqida; zobudiť sa)",
+      "juda yomon, dahshatli"
+    ]
+  },
   "a2-u5-l7.titleEn": {
     "en": "A skiing trip",
     "t": "Changʻi sayohati"
@@ -4978,6 +5046,84 @@
   "a2-u5-pisanie.listen-salku-caju-s.en": {
     "en": "A cup of tea with honey, please.",
     "t": "Bir piyola asalli choy, iltimos."
+  },
+  "a2-u5-citanie-navsteva.titleEn": {
+    "en": "A visit to Marek",
+    "t": "Marekni yoʻqlab"
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions": {
+    "en": [
+      "What did Emma and Lucia buy for Marek?",
+      "Does Marek's arm still hurt?",
+      "What does Marek do all day?",
+      "When is Marek's check-up at the hospital?",
+      "Who will Marek ask when he can cook again?",
+      "Is Emma afraid of the dentist?"
+    ],
+    "t": [
+      "Emma bilan Lusiya Marekka nima sotib olishdi?",
+      "Marekning qoʻli hali ham ogʻriyaptimi?",
+      "Marek kun boʻyi nima qiladi?",
+      "Marekning kasalxonadagi qayta koʻrigi qachon?",
+      "Marek qachon yana ovqat pishira olishini kimdan soʻraydi?",
+      "Emma tish shifokoridan qoʻrqadimi?"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.0.options": {
+    "en": [
+      "soup, apples and juice",
+      "a cake and flowers",
+      "medicine and vitamins"
+    ],
+    "t": [
+      "shoʻrva, olma va sharbat",
+      "tort va gullar",
+      "dori va vitaminlar"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.2.options": {
+    "en": [
+      "sits at home and watches TV",
+      "cooks at the restaurant",
+      "goes skiing"
+    ],
+    "t": [
+      "uyda oʻtirib, televizor koʻradi",
+      "restoranda ovqat pishiradi",
+      "changʻi uchadi"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.3.options": {
+    "en": [
+      "on Wednesday",
+      "on Saturday",
+      "in April"
+    ],
+    "t": [
+      "chorshanba kuni",
+      "shanba kuni",
+      "aprelda"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.4.options": {
+    "en": [
+      "Veronika",
+      "Lucia",
+      "Tomáš"
+    ],
+    "t": [
+      "Veronikadan",
+      "Lusiyadan",
+      "Tomashdan"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.glosses": {
+    "en": [
+      "I'm bored (nudiť sa)"
+    ],
+    "t": [
+      "zerikaman (nudiť sa)"
+    ]
   },
   "a2-u5-l19.titleEn": {
     "en": "Review",

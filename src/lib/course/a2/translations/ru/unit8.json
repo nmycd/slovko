@@ -1796,6 +1796,72 @@
     "en": "I'm cold. I'm freezing!",
     "t": "Мне холодно. Я замерзаю!"
   },
+  "a2-u8-citanie-piatok-a-sobota.titleEn": {
+    "en": "Friday and Saturday by the lake",
+    "t": "Пятница и суббота у озера"
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions": {
+    "en": [
+      "When did Tomáš arrive?",
+      "Did Emma help Tomáš put up the tent?",
+      "What was the weather like on Saturday morning?",
+      "Did Emma answer the reporter in English?",
+      "When did the storm come?",
+      "Had Tomáš been looking forward to that concert all week?"
+    ],
+    "t": [
+      "Когда приехал Томаш?",
+      "Эмма помогла Томашу поставить палатку?",
+      "Какая погода была в субботу утром?",
+      "Эмма ответила журналистке по-английски?",
+      "Когда началась гроза?",
+      "Томаш всю неделю с нетерпением ждал этого концерта?"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.0.options": {
+    "en": [
+      "at five in the afternoon",
+      "at ten in the evening",
+      "on Saturday morning"
+    ],
+    "t": [
+      "в пять часов дня",
+      "в десять вечера",
+      "в субботу утром"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.2.options": {
+    "en": [
+      "sunny and warm",
+      "rainy and cold"
+    ],
+    "t": [
+      "солнечная и тёплая",
+      "дождливая и холодная"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.4.options": {
+    "en": [
+      "in the morning",
+      "at four",
+      "at ten in the evening"
+    ],
+    "t": [
+      "утром",
+      "в четыре",
+      "в десять вечера"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.glosses": {
+    "en": [
+      "proud (of a woman)",
+      "dry"
+    ],
+    "t": [
+      "гордая (о женщине)",
+      "сухо"
+    ]
+  },
   "a2-u8-l8.titleEn": {
     "en": "What shall I wear?",
     "t": "Что мне надеть?"
@@ -3111,6 +3177,84 @@
   "a2-u8-pisanie.listen-keby-bolo-teplejsie.en": {
     "en": "If it were warmer, we'd sleep outside.",
     "t": "Если бы было теплее, мы бы спали на улице."
+  },
+  "a2-u8-citanie-nedela-v-stane.titleEn": {
+    "en": "Sunday in the tent",
+    "t": "Воскресенье в палатке"
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions": {
+    "en": [
+      "Is Lucia bored?",
+      "Where does Marek have the dice and counters?",
+      "What will Marek buy Emma if she wins?",
+      "How many times did Emma win?",
+      "What did Emma write to her mum?",
+      "Is Emma's phone still working at the end?"
+    ],
+    "t": [
+      "Луции скучно?",
+      "Где у Марека кубик и фишки?",
+      "Что Марек купит Эмме, если она выиграет?",
+      "Сколько раз выиграла Эмма?",
+      "Что Эмма написала маме?",
+      "В конце телефон Эммы ещё работает?"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.1.options": {
+    "en": [
+      "in the car",
+      "in his rucksack",
+      "in the main tent"
+    ],
+    "t": [
+      "в машине",
+      "в рюкзаке",
+      "в главном шатре"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.2.options": {
+    "en": [
+      "a coffee",
+      "a tea",
+      "a raincoat"
+    ],
+    "t": [
+      "кофе",
+      "чай",
+      "дождевик"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.3.options": {
+    "en": [
+      "once",
+      "twice",
+      "three times"
+    ],
+    "t": [
+      "один раз",
+      "два раза",
+      "три раза"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.4.options": {
+    "en": [
+      "that it was sunny by the lake",
+      "that it was raining but they were fine",
+      "that they were having a terrible time"
+    ],
+    "t": [
+      "что у озера солнечно",
+      "что идёт дождь, но у них всё хорошо",
+      "что у них всё ужасно"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.glosses": {
+    "en": [
+      "dead, out of battery (of a phone)"
+    ],
+    "t": [
+      "разряжен, сел (о телефоне)"
+    ]
   },
   "a2-u8-l14.titleEn": {
     "en": "Review",

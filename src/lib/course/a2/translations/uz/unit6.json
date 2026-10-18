@@ -1518,6 +1518,86 @@
     "en": "Tell him to call me.",
     "t": "Unga ayting, menga qoʻngʻiroq qilsin."
   },
+  "a2-u6-citanie-prvy-den.titleEn": {
+    "en": "My first day",
+    "t": "Mening birinchi kunim"
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions": {
+    "en": [
+      "Was Emma a little nervous in the morning?",
+      "Who was the first call for?",
+      "When will Mrs Kollárová call again?",
+      "Did the next caller want to speak to Tomáš?",
+      "Where was Tomáš that day?",
+      "Where did Emma have lunch?"
+    ],
+    "t": [
+      "Ertalab Emma biroz hayajonda edimi?",
+      "Birinchi qoʻngʻiroq kimga edi?",
+      "Kollarova xonim yana qachon qoʻngʻiroq qiladi?",
+      "Keyingi qoʻngʻiroq qilgan kishi Tomash bilan gaplashmoqchi edimi?",
+      "Oʻsha kuni Tomash qayerda edi?",
+      "Emma qayerda tushlik qildi?"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.1.options": {
+    "en": [
+      "Mr Hudák",
+      "Tomáš",
+      "Petra"
+    ],
+    "t": [
+      "janob Hudakka",
+      "Tomashga",
+      "Petraga"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.2.options": {
+    "en": [
+      "at three",
+      "in ten minutes",
+      "tomorrow"
+    ],
+    "t": [
+      "soat uchda",
+      "oʻn daqiqadan keyin",
+      "ertaga"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.4.options": {
+    "en": [
+      "at home",
+      "in the office",
+      "on a business trip"
+    ],
+    "t": [
+      "uyda",
+      "ofisda",
+      "xizmat safarida"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.5.options": {
+    "en": [
+      "in a café next to the company",
+      "in the company kitchen",
+      "at the dorm"
+    ],
+    "t": [
+      "firma yonidagi kafeda",
+      "firma oshxonasida",
+      "yotoqxonada"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.glosses": {
+    "en": [
+      "nervous, on edge (of a woman)",
+      "boss"
+    ],
+    "t": [
+      "hayajonda, asabiy (ayol haqida)",
+      "boshliq"
+    ]
+  },
   "a2-u6-l8.titleEn": {
     "en": "An e-mail to friends",
     "t": "Doʻstlarga elektron xat"
@@ -3788,6 +3868,72 @@
   "a2-u6-pisanie.listen-poslem-ti-ho-zajtra.en": {
     "en": "I'll send it to you tomorrow.",
     "t": "Uni senga ertaga yuboraman."
+  },
+  "a2-u6-citanie-stretneme-sa.titleEn": {
+    "en": "Shall we meet?",
+    "t": "Uchrashamizmi?"
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions": {
+    "en": [
+      "Where does Lucia want to meet?",
+      "Can Tomáš come at six?",
+      "Does Marek have a check-up at the hospital on Thursday morning?",
+      "How late will Emma be?",
+      "Why is Emma late?",
+      "Is Marek already at the café?"
+    ],
+    "t": [
+      "Lusiya qayerda uchrashmoqchi?",
+      "Tomash soat oltida kela oladimi?",
+      "Payshanba kuni ertalab Marekning kasalxonada qayta koʻrigi bormi?",
+      "Emma qancha kechikadi?",
+      "Emma nega kechikyapti?",
+      "Marek allaqachon kafedami?"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.0.options": {
+    "en": [
+      "in a café near the university",
+      "at the dorm",
+      "at Tomáš's company"
+    ],
+    "t": [
+      "universitet yonidagi kafeda",
+      "yotoqxonada",
+      "Tomashning firmasida"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.3.options": {
+    "en": [
+      "ten minutes",
+      "five minutes",
+      "an hour"
+    ],
+    "t": [
+      "oʻn daqiqa",
+      "besh daqiqa",
+      "bir soat"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.4.options": {
+    "en": [
+      "Mr Hudák wanted one more e-mail from her",
+      "she missed the tram",
+      "she was at the doctor's"
+    ],
+    "t": [
+      "janob Hudak undan yana bitta elektron xat soʻradi",
+      "tramvayga ulgurmadi",
+      "shifokorda edi"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.glosses": {
+    "en": [
+      "we'll see each other (uvidíme sa: see you)"
+    ],
+    "t": [
+      "koʻrishamiz (uvidíme sa: koʻrishguncha)"
+    ]
   },
   "a2-u6-l17.titleEn": {
     "en": "Review",

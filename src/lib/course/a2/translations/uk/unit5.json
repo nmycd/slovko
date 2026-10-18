@@ -1112,6 +1112,74 @@
       "очі"
     ]
   },
+  "a2-u5-citanie-caj-s-medom.titleEn": {
+    "en": "Tea with honey",
+    "t": "Чай з медом"
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions": {
+    "en": [
+      "When did Tomáš phone Emma?",
+      "Did Emma say yes to Tomáš's invitation?",
+      "How long did Emma wait in the waiting room?",
+      "Did Emma have tonsillitis?",
+      "Who paid for the vitamins?",
+      "Did Emma go to bed early that evening?"
+    ],
+    "t": [
+      "Коли Томаш подзвонив Еммі?",
+      "Емма погодилася на запрошення Томаша?",
+      "Скільки Емма чекала в почекальні?",
+      "В Емми була ангіна?",
+      "Хто заплатив за вітаміни?",
+      "Того вечора Емма рано лягла спати?"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.0.options": {
+    "en": [
+      "on Tuesday evening",
+      "on Wednesday morning",
+      "on Saturday"
+    ],
+    "t": [
+      "у вівторок увечері",
+      "у середу вранці",
+      "у суботу"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.2.options": {
+    "en": [
+      "twenty minutes",
+      "two hours",
+      "five minutes"
+    ],
+    "t": [
+      "двадцять хвилин",
+      "дві години",
+      "п'ять хвилин"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.4.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "Tomáš"
+    ],
+    "t": [
+      "Луція",
+      "Емма",
+      "Томаш"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.glosses": {
+    "en": [
+      "woke up (of a woman; zobudiť sa)",
+      "awful, dreadful"
+    ],
+    "t": [
+      "прокинулася (про жінку; zobudiť sa)",
+      "жахливо, дуже погано"
+    ]
+  },
   "a2-u5-l7.titleEn": {
     "en": "A skiing trip",
     "t": "Поїздка на лижі"
@@ -5003,6 +5071,84 @@
   "a2-u5-pisanie.listen-salku-caju-s.en": {
     "en": "A cup of tea with honey, please.",
     "t": "Чашку чаю з медом, будь ласка."
+  },
+  "a2-u5-citanie-navsteva.titleEn": {
+    "en": "A visit to Marek",
+    "t": "У гостях у Марека"
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions": {
+    "en": [
+      "What did Emma and Lucia buy for Marek?",
+      "Does Marek's arm still hurt?",
+      "What does Marek do all day?",
+      "When is Marek's check-up at the hospital?",
+      "Who will Marek ask when he can cook again?",
+      "Is Emma afraid of the dentist?"
+    ],
+    "t": [
+      "Що Емма й Луція купили Марекові?",
+      "У Марека ще болить рука?",
+      "Що Марек робить цілий день?",
+      "Коли в Марека огляд у лікарні?",
+      "Кого Марек запитає, коли йому знову можна буде готувати?",
+      "Емма боїться стоматолога?"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.0.options": {
+    "en": [
+      "soup, apples and juice",
+      "a cake and flowers",
+      "medicine and vitamins"
+    ],
+    "t": [
+      "суп, яблука й сік",
+      "торт і квіти",
+      "ліки й вітаміни"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.2.options": {
+    "en": [
+      "sits at home and watches TV",
+      "cooks at the restaurant",
+      "goes skiing"
+    ],
+    "t": [
+      "сидить удома й дивиться телевізор",
+      "готує в ресторані",
+      "катається на лижах"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.3.options": {
+    "en": [
+      "on Wednesday",
+      "on Saturday",
+      "in April"
+    ],
+    "t": [
+      "у середу",
+      "у суботу",
+      "у квітні"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.4.options": {
+    "en": [
+      "Veronika",
+      "Lucia",
+      "Tomáš"
+    ],
+    "t": [
+      "Вероніку",
+      "Луцію",
+      "Томаша"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.glosses": {
+    "en": [
+      "I'm bored (nudiť sa)"
+    ],
+    "t": [
+      "нуджуся, мені нудно (nudiť sa)"
+    ]
   },
   "a2-u5-l19.titleEn": {
     "en": "Review",

@@ -2302,6 +2302,86 @@
     "en": "I'll definitely be on time!",
     "t": "Albatta oʻz vaqtida kelaman!"
   },
+  "a2-u4-citanie-zajtra-letim.titleEn": {
+    "en": "Tomorrow I'm flying home",
+    "t": "Ertaga uyga uchaman"
+  },
+  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions": {
+    "en": [
+      "What colour is Emma's suitcase?",
+      "Where is Emma's plane ticket?",
+      "Who gave Emma honey and Christmas wafers for her mum?",
+      "Does Emma have to get up at four?",
+      "Is Emma going to the airport by bus?",
+      "When is Emma flying back?"
+    ],
+    "t": [
+      "Emmaning chamadoni qanday rangda?",
+      "Emmaning aviachiptasi qayerda?",
+      "Emmaga onasi uchun asal va Rojdestvo vaflilarini kim berdi?",
+      "Emma soat toʻrtda turishi kerakmi?",
+      "Emma aeroportga avtobusda boradimi?",
+      "Emma qachon qaytib uchadi?"
+    ]
+  },
+  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.0.options": {
+    "en": [
+      "red",
+      "blue",
+      "black"
+    ],
+    "t": [
+      "qizil",
+      "koʻk",
+      "qora"
+    ]
+  },
+  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.1.options": {
+    "en": [
+      "on her phone",
+      "in the suitcase",
+      "at the airport"
+    ],
+    "t": [
+      "telefonida",
+      "chamadonda",
+      "aeroportda"
+    ]
+  },
+  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.2.options": {
+    "en": [
+      "Grandma Helena",
+      "Lucia",
+      "Lucia's mum"
+    ],
+    "t": [
+      "Helena buvi",
+      "Lusiya",
+      "Lusiyaning onasi"
+    ]
+  },
+  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.5.options": {
+    "en": [
+      "on Monday",
+      "on Sunday",
+      "on Friday"
+    ],
+    "t": [
+      "dushanba kuni",
+      "yakshanba kuni",
+      "juma kuni"
+    ]
+  },
+  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.glosses": {
+    "en": [
+      "packed (a bag or a suitcase)",
+      "nervous (of a woman)"
+    ],
+    "t": [
+      "yigʻdi (sumka yoki chamadonni)",
+      "hayajonda (ayol haqida)"
+    ]
+  },
   "a2-u4-l11.titleEn": {
     "en": "Someone who travels",
     "t": "Sayohat qiladigan odam"
@@ -4026,6 +4106,72 @@
   "a2-u4-pisanie.listen-lietadlo-meskalo.en": {
     "en": "The plane was two hours late.",
     "t": "Samolyot ikki soat kechikdi."
+  },
+  "a2-u4-citanie-dlha-cesta.titleEn": {
+    "en": "A long way home",
+    "t": "Uyga uzoq yoʻl"
+  },
+  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions": {
+    "en": [
+      "Was Emma's flight cancelled?",
+      "Who were the presents in Emma's suitcase for?",
+      "How much did the taxi cost?",
+      "Did Emma understand the taxi driver?",
+      "Was Mr Kováč asleep when Emma got back?",
+      "What did Lucia make for Emma?"
+    ],
+    "t": [
+      "Emmaning reysi bekor qilindimi?",
+      "Emmaning chamadonidagi sovgʻalar kim uchun edi?",
+      "Taksi necha pul boʻldi?",
+      "Emma taksi haydovchisining gapini tushundimi?",
+      "Emma yetib kelganida janob Kovach uxlayotgan edimi?",
+      "Lusiya Emmaga nima tayyorlab berdi?"
+    ]
+  },
+  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.1.options": {
+    "en": [
+      "Lucia",
+      "Tomáš",
+      "Mr Kováč"
+    ],
+    "t": [
+      "Lusiya uchun",
+      "Tomash uchun",
+      "janob Kovach uchun"
+    ]
+  },
+  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.2.options": {
+    "en": [
+      "forty euros",
+      "twelve euros",
+      "twenty euros"
+    ],
+    "t": [
+      "qirq yevro",
+      "oʻn ikki yevro",
+      "yigirma yevro"
+    ]
+  },
+  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.5.options": {
+    "en": [
+      "tea",
+      "coffee",
+      "soup"
+    ],
+    "t": [
+      "choy",
+      "qahva",
+      "shoʻrva"
+    ]
+  },
+  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.glosses": {
+    "en": [
+      "waiting (čakacia hala = a waiting hall)"
+    ],
+    "t": [
+      "kutish (čakacia hala = kutish zali)"
+    ]
   },
   "a2-u4-l18.titleEn": {
     "en": "Review",

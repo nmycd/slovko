@@ -2111,6 +2111,74 @@
     "en": "Welcome to our home!",
     "t": "Uyimizga xush kelibsiz!"
   },
+  "a2-u3-citanie-prvy-vecer.titleEn": {
+    "en": "The first evening in Žilina",
+    "t": "Jilinadagi birinchi oqshom"
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions": {
+    "en": [
+      "Who slept on the train?",
+      "Did the train get to Žilina in the morning?",
+      "Was it Emma's first time in Žilina?",
+      "Is Lucia's house on a busy street?",
+      "What kind of cake did Grandma bake?",
+      "Where did Emma sleep?"
+    ],
+    "t": [
+      "Poyezdda kim uxladi?",
+      "Poyezd Jilinaga ertalab yetib keldimi?",
+      "Emma Jilinada birinchi marta boʻldimi?",
+      "Lusiyaning uyi serqatnov koʻchadami?",
+      "Buvi qanaqa pirog pishirdi?",
+      "Emma qayerda uxladi?"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.0.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "both of them"
+    ],
+    "t": [
+      "Lusiya",
+      "Emma",
+      "ikkalasi ham"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.4.options": {
+    "en": [
+      "an apple cake",
+      "a chocolate cake",
+      "a cheesecake"
+    ],
+    "t": [
+      "olmali pirog",
+      "shokoladli pirog",
+      "chizkeyk"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.5.options": {
+    "en": [
+      "in a small room upstairs",
+      "in a big room upstairs",
+      "in a small room downstairs"
+    ],
+    "t": [
+      "yuqoridagi kichkina xonada",
+      "yuqoridagi katta xonada",
+      "pastdagi kichkina xonada"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.glosses": {
+    "en": [
+      "for the first time",
+      "outside, out of doors"
+    ],
+    "t": [
+      "birinchi marta",
+      "tashqarida, koʻchada"
+    ]
+  },
   "a2-u3-mi-mne.titleEn": {
     "en": "Mi or mne? Pronouns",
     "t": "Mi yoki mne? Olmoshlar"
@@ -4186,6 +4254,72 @@
   "a2-u3-pisanie.listen-marek-je-o-devat.en": {
     "en": "Marek is nine years older.",
     "t": "Marek toʻqqiz yosh katta."
+  },
+  "a2-u3-citanie-email.titleEn": {
+    "en": "An e-mail to Tomáš",
+    "t": "Tomashga elektron xat"
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions": {
+    "en": [
+      "Where did they decorate the Christmas tree?",
+      "What did Emma get for Christmas?",
+      "Does Emma miss her family a little?",
+      "What did Samko drink on New Year's Eve?",
+      "Was Tomáš with them on New Year's Eve?"
+    ],
+    "t": [
+      "Ular Rojdestvo archasini qayerda bezashdi?",
+      "Emma Rojdestvoga qanday sovgʻa oldi?",
+      "Emma oilasini biroz sogʻinyaptimi?",
+      "Yangi yil kechasida Samko nima ichdi?",
+      "Yangi yil kechasida Tomash ular bilan birga boʻldimi?"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.0.options": {
+    "en": [
+      "in the living room",
+      "in the kitchen",
+      "in the garden"
+    ],
+    "t": [
+      "mehmonxonada",
+      "oshxonada",
+      "bogʻda"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.1.options": {
+    "en": [
+      "a green scarf",
+      "a red scarf",
+      "warm slippers"
+    ],
+    "t": [
+      "yashil sharf",
+      "qizil sharf",
+      "issiq shippak"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.3.options": {
+    "en": [
+      "juice",
+      "champagne",
+      "tea"
+    ],
+    "t": [
+      "sharbat",
+      "shampan",
+      "choy"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.glosses": {
+    "en": [
+      "sweets in shiny paper, hung on the Christmas tree",
+      "whole (celý deň = all day long)"
+    ],
+    "t": [
+      "yaltiroq qogʻozga oʻralgan konfetlar, archaga osiladi",
+      "butun (celý deň = kun boʻyi)"
+    ]
   },
   "a2-u3-opakovanie.titleEn": {
     "en": "Review",

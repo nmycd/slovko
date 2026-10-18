@@ -1103,6 +1103,74 @@
       "თვალის"
     ]
   },
+  "a2-u5-citanie-caj-s-medom.titleEn": {
+    "en": "Tea with honey",
+    "t": "ჩაი თაფლით"
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions": {
+    "en": [
+      "When did Tomáš phone Emma?",
+      "Did Emma say yes to Tomáš's invitation?",
+      "How long did Emma wait in the waiting room?",
+      "Did Emma have tonsillitis?",
+      "Who paid for the vitamins?",
+      "Did Emma go to bed early that evening?"
+    ],
+    "t": [
+      "როდის დაურეკა ტომაშმა ემას?",
+      "ემა ტომაშის მოწვევას დათანხმდა?",
+      "რამდენ ხანს ელოდა ემა მოსაცდელ ოთახში?",
+      "ემას ანგინა ჰქონდა?",
+      "ვიტამინების ფული ვინ გადაიხადა?",
+      "იმ საღამოს ემა ადრე დაწვა დასაძინებლად?"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.0.options": {
+    "en": [
+      "on Tuesday evening",
+      "on Wednesday morning",
+      "on Saturday"
+    ],
+    "t": [
+      "სამშაბათს საღამოს",
+      "ოთხშაბათს დილით",
+      "შაბათს"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.2.options": {
+    "en": [
+      "twenty minutes",
+      "two hours",
+      "five minutes"
+    ],
+    "t": [
+      "ოცი წუთი",
+      "ორი საათი",
+      "ხუთი წუთი"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.4.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "Tomáš"
+    ],
+    "t": [
+      "ლუციამ",
+      "ემამ",
+      "ტომაშმა"
+    ]
+  },
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.glosses": {
+    "en": [
+      "woke up (of a woman; zobudiť sa)",
+      "awful, dreadful"
+    ],
+    "t": [
+      "გაიღვიძა (ქალზე; zobudiť sa)",
+      "საშინლად, ძალიან ცუდად"
+    ]
+  },
   "a2-u5-l7.titleEn": {
     "en": "A skiing trip",
     "t": "სათხილამურო გასვლა"
@@ -4970,6 +5038,84 @@
   "a2-u5-pisanie.listen-salku-caju-s.en": {
     "en": "A cup of tea with honey, please.",
     "t": "ერთი ფინჯანი ჩაი თაფლით, თუ შეიძლება."
+  },
+  "a2-u5-citanie-navsteva.titleEn": {
+    "en": "A visit to Marek",
+    "t": "მარეკთან სტუმრად"
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions": {
+    "en": [
+      "What did Emma and Lucia buy for Marek?",
+      "Does Marek's arm still hurt?",
+      "What does Marek do all day?",
+      "When is Marek's check-up at the hospital?",
+      "Who will Marek ask when he can cook again?",
+      "Is Emma afraid of the dentist?"
+    ],
+    "t": [
+      "რა უყიდეს ემამ და ლუციამ მარეკს?",
+      "მარეკს ხელი ჯერ კიდევ სტკივა?",
+      "რას აკეთებს მარეკი მთელი დღე?",
+      "როდის აქვს მარეკს საკონტროლო ვიზიტი საავადმყოფოში?",
+      "ვის ჰკითხავს მარეკი, როდის შეეძლება ისევ საჭმლის მომზადება?",
+      "ემას კბილის ექიმის ეშინია?"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.0.options": {
+    "en": [
+      "soup, apples and juice",
+      "a cake and flowers",
+      "medicine and vitamins"
+    ],
+    "t": [
+      "წვნიანი, ვაშლი და წვენი",
+      "ტორტი და ყვავილები",
+      "წამლები და ვიტამინები"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.2.options": {
+    "en": [
+      "sits at home and watches TV",
+      "cooks at the restaurant",
+      "goes skiing"
+    ],
+    "t": [
+      "სახლში ზის და ტელევიზორს უყურებს",
+      "რესტორანში საჭმელს ამზადებს",
+      "თხილამურებით სრიალებს"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.3.options": {
+    "en": [
+      "on Wednesday",
+      "on Saturday",
+      "in April"
+    ],
+    "t": [
+      "ოთხშაბათს",
+      "შაბათს",
+      "აპრილში"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.4.options": {
+    "en": [
+      "Veronika",
+      "Lucia",
+      "Tomáš"
+    ],
+    "t": [
+      "ვერონიკას",
+      "ლუციას",
+      "ტომაშს"
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.glosses": {
+    "en": [
+      "I'm bored (nudiť sa)"
+    ],
+    "t": [
+      "მომწყინდა, მოწყენილი ვარ (nudiť sa)"
+    ]
   },
   "a2-u5-l19.titleEn": {
     "en": "Review",

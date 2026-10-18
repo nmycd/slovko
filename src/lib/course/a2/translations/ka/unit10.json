@@ -1869,6 +1869,72 @@
     "en": "Be careful with money.",
     "t": "ფულს გაუფრთხილდით."
   },
+  "a2-u10-citanie-horoskop.titleEn": {
+    "en": "Next week's horoscope",
+    "t": "მომავალი კვირის ჰოროსკოპი"
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions": {
+    "en": [
+      "Tomáš is an Aries. Will he get some good news on Monday?",
+      "Emma is a Taurus. What should she be careful with next week?",
+      "Lucia is a Cancer. Does her horoscope tell her to work more?",
+      "Who will Leos meet on Saturday?",
+      "Will Scorpios manage their deadline?",
+      "What should Pisces do on Friday the thirteenth?"
+    ],
+    "t": [
+      "ტომაში ვერძია. ორშაბათს კარგ ამბავს მიიღებს?",
+      "ემა კუროა. მომავალ კვირას რას უნდა გაუფრთხილდეს?",
+      "ლუცია კირჩხიბია. ჰოროსკოპი ურჩევს, რომ მეტი იმუშაოს?",
+      "ვის შეხვდებიან ლომები შაბათს?",
+      "მორიელები საქმეს ვადაში მოასწრებენ?",
+      "რა უნდა გააკეთონ თევზებმა პარასკევს, ცამეტ რიცხვში?"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.1.options": {
+    "en": [
+      "money",
+      "sweet talk",
+      "coffee"
+    ],
+    "t": [
+      "ფულს",
+      "ტკბილ სიტყვებს",
+      "ყავას"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.3.options": {
+    "en": [
+      "an old friend",
+      "their family",
+      "a new friend"
+    ],
+    "t": [
+      "ძველ მეგობარს",
+      "თავიანთ ოჯახს",
+      "ახალ მეგობარს"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.5.options": {
+    "en": [
+      "stay at home",
+      "go on a trip",
+      "call a friend"
+    ],
+    "t": [
+      "სახლში დარჩნენ",
+      "მოგზაურობაში წავიდნენ",
+      "მეგობარს დაურეკონ"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.glosses": {
+    "en": [
+      "don't hesitate"
+    ],
+    "t": [
+      "ნუ ყოყმანობთ"
+    ]
+  },
   "a2-u10-l10.titleEn": {
     "en": "Review",
     "t": "გამეორება"
@@ -2862,6 +2928,84 @@
   "a2-u10-pisanie.listen-emma-sa-rozhodla.en": {
     "en": "Emma has decided to stay in Slovakia.",
     "t": "ემამ სლოვაკეთში დარჩენა გადაწყვიტა."
+  },
+  "a2-u10-citanie-stare-fotky.titleEn": {
+    "en": "Old photos",
+    "t": "ძველი ფოტოები"
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions": {
+    "en": [
+      "At first, did Emma understand Mr Kováč?",
+      "How long did Emma have her bruise?",
+      "At Christmas, did Lucia's dad eat three pieces of carp?",
+      "Where did Marek meet Veronika?",
+      "What did Sarah write to Emma yesterday?",
+      "When will Emma and Lucia sign the contract?"
+    ],
+    "t": [
+      "თავიდან ემა ბატონ კოვაჩს უგებდა?",
+      "რამდენ ხანს ჰქონდა ემას სილურჯე?",
+      "შობაზე ლუციას მამამ კობრის სამი ნაჭერი შეჭამა?",
+      "სად გაიცნო მარეკმა ვერონიკა?",
+      "რა მისწერა სარამ ემას გუშინ?",
+      "როდის მოაწერენ ემა და ლუცია ხელს ხელშეკრულებას?"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.1.options": {
+    "en": [
+      "two weeks",
+      "two days",
+      "a month"
+    ],
+    "t": [
+      "ორი კვირა",
+      "ორი დღე",
+      "ერთი თვე"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.3.options": {
+    "en": [
+      "in hospital",
+      "at the festival",
+      "at the zoo"
+    ],
+    "t": [
+      "საავადმყოფოში",
+      "ფესტივალზე",
+      "ზოოპარკში"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.4.options": {
+    "en": [
+      "that she still wants a dog",
+      "that she has got a dog now",
+      "that she doesn't want a dog any more"
+    ],
+    "t": [
+      "რომ ისევ ძაღლი უნდა",
+      "რომ ახლა უკვე ძაღლი ჰყავს",
+      "რომ ძაღლი აღარ უნდა"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.5.options": {
+    "en": [
+      "tomorrow at ten",
+      "today at ten",
+      "next Sunday"
+    ],
+    "t": [
+      "ხვალ ათ საათზე",
+      "დღეს ათ საათზე",
+      "მომავალ კვირა დღეს"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.glosses": {
+    "en": [
+      "not even"
+    ],
+    "t": [
+      "არც კი (ani slovo = ერთი სიტყვაც კი)"
+    ]
   },
   "a2-u10-l14.titleEn": {
     "en": "The big review",

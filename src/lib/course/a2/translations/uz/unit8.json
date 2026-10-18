@@ -1794,6 +1794,72 @@
     "en": "I'm cold. I'm freezing!",
     "t": "Sovqotyapman. Muzlayapman!"
   },
+  "a2-u8-citanie-piatok-a-sobota.titleEn": {
+    "en": "Friday and Saturday by the lake",
+    "t": "Koʻl boʻyida juma va shanba"
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions": {
+    "en": [
+      "When did Tomáš arrive?",
+      "Did Emma help Tomáš put up the tent?",
+      "What was the weather like on Saturday morning?",
+      "Did Emma answer the reporter in English?",
+      "When did the storm come?",
+      "Had Tomáš been looking forward to that concert all week?"
+    ],
+    "t": [
+      "Tomash qachon yetib keldi?",
+      "Emma Tomashga chodir tikishga yordam berdimi?",
+      "Shanba kuni ertalab havo qanday edi?",
+      "Emma muxbirga inglizcha javob berdimi?",
+      "Boʻron qachon boshlandi?",
+      "Tomash butun hafta oʻsha konsertni intiqlik bilan kutganmidi?"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.0.options": {
+    "en": [
+      "at five in the afternoon",
+      "at ten in the evening",
+      "on Saturday morning"
+    ],
+    "t": [
+      "tushdan keyin soat beshda",
+      "kechqurun soat oʻnda",
+      "shanba kuni ertalab"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.2.options": {
+    "en": [
+      "sunny and warm",
+      "rainy and cold"
+    ],
+    "t": [
+      "quyoshli va iliq",
+      "yomgʻirli va sovuq"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.4.options": {
+    "en": [
+      "in the morning",
+      "at four",
+      "at ten in the evening"
+    ],
+    "t": [
+      "ertalab",
+      "soat toʻrtda",
+      "kechqurun soat oʻnda"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.glosses": {
+    "en": [
+      "proud (of a woman)",
+      "dry"
+    ],
+    "t": [
+      "faxrlangan (ayol haqida)",
+      "quruq"
+    ]
+  },
   "a2-u8-l8.titleEn": {
     "en": "What shall I wear?",
     "t": "Nima kiyaman?"
@@ -3108,6 +3174,84 @@
   "a2-u8-pisanie.listen-keby-bolo-teplejsie.en": {
     "en": "If it were warmer, we'd sleep outside.",
     "t": "Havo iliqroq boʻlganida, tashqarida uxlardik."
+  },
+  "a2-u8-citanie-nedela-v-stane.titleEn": {
+    "en": "Sunday in the tent",
+    "t": "Chodirda yakshanba"
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions": {
+    "en": [
+      "Is Lucia bored?",
+      "Where does Marek have the dice and counters?",
+      "What will Marek buy Emma if she wins?",
+      "How many times did Emma win?",
+      "What did Emma write to her mum?",
+      "Is Emma's phone still working at the end?"
+    ],
+    "t": [
+      "Lusiya zerikyaptimi?",
+      "Marekning zari va fishkalari qayerda?",
+      "Agar Emma yutsa, Marek unga nima olib beradi?",
+      "Emma necha marta yutdi?",
+      "Emma onasiga nimani yozdi?",
+      "Oxirida Emmaning telefoni hali ishlayaptimi?"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.1.options": {
+    "en": [
+      "in the car",
+      "in his rucksack",
+      "in the main tent"
+    ],
+    "t": [
+      "mashinada",
+      "ryukzakda",
+      "asosiy chodirda"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.2.options": {
+    "en": [
+      "a coffee",
+      "a tea",
+      "a raincoat"
+    ],
+    "t": [
+      "qahva",
+      "choy",
+      "yomgʻirpoʻsh"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.3.options": {
+    "en": [
+      "once",
+      "twice",
+      "three times"
+    ],
+    "t": [
+      "bir marta",
+      "ikki marta",
+      "uch marta"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.4.options": {
+    "en": [
+      "that it was sunny by the lake",
+      "that it was raining but they were fine",
+      "that they were having a terrible time"
+    ],
+    "t": [
+      "koʻl boʻyida havo quyoshli ekanini",
+      "yomgʻir yogʻayotganini, lekin ahvollari yaxshi ekanini",
+      "ular juda yomon vaqt oʻtkazayotganini"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.glosses": {
+    "en": [
+      "dead, out of battery (of a phone)"
+    ],
+    "t": [
+      "zaryadi tugagan (telefon haqida)"
+    ]
   },
   "a2-u8-l14.titleEn": {
     "en": "Review",

@@ -1939,6 +1939,72 @@
     "en": "The mountains are gorgeous!",
     "t": "Гори прекрасні!"
   },
+  "a2-u7-citanie-sobota-v-tatrach.titleEn": {
+    "en": "Saturday in the Tatras",
+    "t": "Субота в Татрах"
+  },
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions": {
+    "en": [
+      "Did they have to pay for the map?",
+      "Who was always last on the trail?",
+      "Did Lucia spend a long time taking photos of the waterfalls?",
+      "How many bowls of soup did Marek eat at the hut?",
+      "Where was Tomáš's phone all day?",
+      "Did they get back to the guesthouse in the morning?"
+    ],
+    "t": [
+      "Їм довелося платити за мапу?",
+      "Хто на стежці весь час був останнім?",
+      "Луція довго фотографувала водоспади?",
+      "Скільки тарілок супу з'їв Марек у притулку?",
+      "Де цілий день був телефон Томаша?",
+      "Вони повернулися до пансіону вранці?"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.1.options": {
+    "en": [
+      "Emma",
+      "Marek",
+      "Tomáš"
+    ],
+    "t": [
+      "Емма",
+      "Марек",
+      "Томаш"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.3.options": {
+    "en": [
+      "one",
+      "two",
+      "three"
+    ],
+    "t": [
+      "одну",
+      "дві",
+      "три"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.4.options": {
+    "en": [
+      "at the hut",
+      "in the forest",
+      "at the guesthouse"
+    ],
+    "t": [
+      "у притулку",
+      "у лісі",
+      "у пансіоні"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.glosses": {
+    "en": [
+      "(with) a camera"
+    ],
+    "t": [
+      "фотоапаратом"
+    ]
+  },
   "a2-u7-l10.titleEn": {
     "en": "Going once, or going regularly",
     "t": "Іти чи ходити"
@@ -3417,6 +3483,84 @@
   "a2-u7-pisanie.listen-vylet-bol-nezabudnutelny.en": {
     "en": "The trip was unforgettable!",
     "t": "Поїздка була незабутня!"
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.titleEn": {
+    "en": "How was the trip?",
+    "t": "Як минула поїздка?"
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions": {
+    "en": [
+      "Who was waiting for them in front of the castle after the tour?",
+      "What did Emma buy for Mr Kováč in Poland?",
+      "Does Mr Kováč already have that stamp?",
+      "Who found Emma when she got lost?",
+      "Did Mr Kováč once get lost there too?",
+      "Who is Veronika?"
+    ],
+    "t": [
+      "Хто чекав на них перед замком після екскурсії?",
+      "Що Емма купила панові Ковачу в Польщі?",
+      "У пана Ковача вже є ця марка?",
+      "Хто знайшов Емму, коли вона заблукала?",
+      "Пан Ковач теж колись там заблукав?",
+      "Хто така Вероніка?"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.0.options": {
+    "en": [
+      "Mrs Sokolová",
+      "Lucia's mum and dad",
+      "Veronika"
+    ],
+    "t": [
+      "пані Соколова",
+      "мама й тато Луції",
+      "Вероніка"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.1.options": {
+    "en": [
+      "a postcard",
+      "a map",
+      "a stamp"
+    ],
+    "t": [
+      "листівку",
+      "мапу",
+      "марку"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.3.options": {
+    "en": [
+      "Marek",
+      "Lucia",
+      "Tomáš"
+    ],
+    "t": [
+      "Марек",
+      "Луція",
+      "Томаш"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.5.options": {
+    "en": [
+      "a doctor from the hospital",
+      "Lucia's cousin",
+      "a guide at the castle"
+    ],
+    "t": [
+      "лікарка з лікарні",
+      "двоюрідна сестра Луції",
+      "гід у замку"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.glosses": {
+    "en": [
+      "wooden"
+    ],
+    "t": [
+      "дерев'яний"
+    ]
   },
   "a2-u7-l17.titleEn": {
     "en": "Review",

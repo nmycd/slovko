@@ -1253,6 +1253,70 @@
     "en": "Kristína is shy, but clever.",
     "t": "Кристина стеснительная, но умная."
   },
+  "a2-u1-citanie-na-prestavke.titleEn": {
+    "en": "In the break",
+    "t": "В перерыве"
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions": {
+    "en": [
+      "Where did Emma grow up?",
+      "Is Emma in her first year at university?",
+      "Where did Emma work last summer?",
+      "Who in the team knows when the Slovak Republic was founded?",
+      "Does Emma's team have ten points after the first round?"
+    ],
+    "t": [
+      "Где выросла Эмма?",
+      "Эмма учится на первом курсе?",
+      "Где Эмма работала прошлым летом?",
+      "Кто в команде знает, когда была образована Словацкая Республика?",
+      "После первого раунда у команды Эммы десять очков?"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.0.options": {
+    "en": [
+      "in Dublin",
+      "in Bratislava",
+      "in Munich"
+    ],
+    "t": [
+      "в Дублине",
+      "в Братиславе",
+      "в Мюнхене"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.2.options": {
+    "en": [
+      "in a café in Dublin",
+      "in a restaurant in Bratislava",
+      "at the university"
+    ],
+    "t": [
+      "в кафе в Дублине",
+      "в ресторане в Братиславе",
+      "в университете"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.3.options": {
+    "en": [
+      "only Kristína",
+      "only Daniel",
+      "Emma and Lucia"
+    ],
+    "t": [
+      "только Кристина",
+      "только Даниэль",
+      "Эмма и Луция"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.glosses": {
+    "en": [
+      "the student radio station"
+    ],
+    "t": [
+      "студенческое радио"
+    ]
+  },
   "a2-u1-l7.titleEn": {
     "en": "Voiced and voiceless",
     "t": "Звонкие и глухие"
@@ -3774,6 +3838,90 @@
   "a2-u1-pisanie.listen-gratulujem-vyhrali-ste.en": {
     "en": "Congratulations, you've won!",
     "t": "Поздравляю, вы выиграли!"
+  },
+  "a2-u1-citanie-kviz.titleEn": {
+    "en": "The quiz about Slovakia",
+    "t": "Викторина о Словакии"
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions": {
+    "en": [
+      "How many teams were there at the quiz?",
+      "Was the first round difficult?",
+      "Who knew the answer to the question about football?",
+      "What were the questions in the last round about?",
+      "Was the prize a book about Slovakia?",
+      "What did the four friends have in the café?"
+    ],
+    "t": [
+      "Сколько команд было на викторине?",
+      "Первый раунд был трудным?",
+      "Кто знал ответ на вопрос о футболе?",
+      "О чём были вопросы в последнем раунде?",
+      "Призом была книга о Словакии?",
+      "Что пили четверо друзей в кафе?"
+    ]
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.0.options": {
+    "en": [
+      "six",
+      "four",
+      "ten"
+    ],
+    "t": [
+      "шесть",
+      "четыре",
+      "десять"
+    ]
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.2.options": {
+    "en": [
+      "Daniel",
+      "Kristína",
+      "Emma"
+    ],
+    "t": [
+      "Даниэль",
+      "Кристина",
+      "Эмма"
+    ]
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.3.options": {
+    "en": [
+      "mountains, castles and borders",
+      "football and music",
+      "rivers and the sea"
+    ],
+    "t": [
+      "о горах, замках и границах",
+      "о футболе и музыке",
+      "о реках и море"
+    ]
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.5.options": {
+    "en": [
+      "hot chocolate",
+      "coffee with milk",
+      "tea with lemon"
+    ],
+    "t": [
+      "горячий шоколад",
+      "кофе с молоком",
+      "чай с лимоном"
+    ]
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.glosses": {
+    "en": [
+      "easy",
+      "hard, difficult",
+      "last",
+      "chocolate"
+    ],
+    "t": [
+      "лёгкий",
+      "трудный, сложный",
+      "последний",
+      "шоколад"
+    ]
   },
   "a2-u1-l15.titleEn": {
     "en": "Review",

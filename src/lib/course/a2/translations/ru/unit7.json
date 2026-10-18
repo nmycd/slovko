@@ -1944,6 +1944,72 @@
     "en": "The mountains are gorgeous!",
     "t": "Горы прекрасны!"
   },
+  "a2-u7-citanie-sobota-v-tatrach.titleEn": {
+    "en": "Saturday in the Tatras",
+    "t": "Суббота в Татрах"
+  },
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions": {
+    "en": [
+      "Did they have to pay for the map?",
+      "Who was always last on the trail?",
+      "Did Lucia spend a long time taking photos of the waterfalls?",
+      "How many bowls of soup did Marek eat at the hut?",
+      "Where was Tomáš's phone all day?",
+      "Did they get back to the guesthouse in the morning?"
+    ],
+    "t": [
+      "Им пришлось заплатить за карту?",
+      "Кто всё время шёл по тропе последним?",
+      "Луция долго фотографировала водопады?",
+      "Сколько тарелок супа Марек съел в хижине?",
+      "Где весь день был телефон Томаша?",
+      "Они вернулись в пансион утром?"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.1.options": {
+    "en": [
+      "Emma",
+      "Marek",
+      "Tomáš"
+    ],
+    "t": [
+      "Эмма",
+      "Марек",
+      "Томаш"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.3.options": {
+    "en": [
+      "one",
+      "two",
+      "three"
+    ],
+    "t": [
+      "одну",
+      "две",
+      "три"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.4.options": {
+    "en": [
+      "at the hut",
+      "in the forest",
+      "at the guesthouse"
+    ],
+    "t": [
+      "в хижине",
+      "в лесу",
+      "в пансионе"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.glosses": {
+    "en": [
+      "(with) a camera"
+    ],
+    "t": [
+      "фотоаппаратом"
+    ]
+  },
   "a2-u7-l10.titleEn": {
     "en": "Going once, or going regularly",
     "t": "Идти или ходить?"
@@ -3429,6 +3495,84 @@
   "a2-u7-pisanie.listen-vylet-bol-nezabudnutelny.en": {
     "en": "The trip was unforgettable!",
     "t": "Поездка была незабываемой!"
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.titleEn": {
+    "en": "How was the trip?",
+    "t": "Как прошла поездка?"
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions": {
+    "en": [
+      "Who was waiting for them in front of the castle after the tour?",
+      "What did Emma buy for Mr Kováč in Poland?",
+      "Does Mr Kováč already have that stamp?",
+      "Who found Emma when she got lost?",
+      "Did Mr Kováč once get lost there too?",
+      "Who is Veronika?"
+    ],
+    "t": [
+      "Кто ждал их перед замком после экскурсии?",
+      "Что Эмма купила пану Ковачу в Польше?",
+      "У пана Ковача уже есть эта марка?",
+      "Кто нашёл Эмму, когда она заблудилась?",
+      "Пан Ковач тоже когда-то там заблудился?",
+      "Кто такая Вероника?"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.0.options": {
+    "en": [
+      "Mrs Sokolová",
+      "Lucia's mum and dad",
+      "Veronika"
+    ],
+    "t": [
+      "госпожа Соколова",
+      "мама и папа Луции",
+      "Вероника"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.1.options": {
+    "en": [
+      "a postcard",
+      "a map",
+      "a stamp"
+    ],
+    "t": [
+      "открытку",
+      "карту",
+      "марку"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.3.options": {
+    "en": [
+      "Marek",
+      "Lucia",
+      "Tomáš"
+    ],
+    "t": [
+      "Марек",
+      "Луция",
+      "Томаш"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.5.options": {
+    "en": [
+      "a doctor from the hospital",
+      "Lucia's cousin",
+      "a guide at the castle"
+    ],
+    "t": [
+      "врач из больницы",
+      "двоюродная сестра Луции",
+      "экскурсовод в замке"
+    ]
+  },
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.glosses": {
+    "en": [
+      "wooden"
+    ],
+    "t": [
+      "деревянные"
+    ]
   },
   "a2-u7-l17.titleEn": {
     "en": "Review",

@@ -1791,6 +1791,72 @@
     "en": "I'm cold. I'm freezing!",
     "t": "მცივა. ვიყინები!"
   },
+  "a2-u8-citanie-piatok-a-sobota.titleEn": {
+    "en": "Friday and Saturday by the lake",
+    "t": "პარასკევი და შაბათი ტბასთან"
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions": {
+    "en": [
+      "When did Tomáš arrive?",
+      "Did Emma help Tomáš put up the tent?",
+      "What was the weather like on Saturday morning?",
+      "Did Emma answer the reporter in English?",
+      "When did the storm come?",
+      "Had Tomáš been looking forward to that concert all week?"
+    ],
+    "t": [
+      "როდის ჩამოვიდა ტომაში?",
+      "ემა ტომაშს კარვის გაშლაში დაეხმარა?",
+      "როგორი ამინდი იყო შაბათს დილით?",
+      "ემამ რეპორტიორს ინგლისურად უპასუხა?",
+      "როდის დაიწყო ჭექა-ქუხილი?",
+      "ტომაში ამ კონცერტს მთელი კვირა მოუთმენლად ელოდა?"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.0.options": {
+    "en": [
+      "at five in the afternoon",
+      "at ten in the evening",
+      "on Saturday morning"
+    ],
+    "t": [
+      "ნაშუადღევს ხუთ საათზე",
+      "საღამოს ათ საათზე",
+      "შაბათს დილით"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.2.options": {
+    "en": [
+      "sunny and warm",
+      "rainy and cold"
+    ],
+    "t": [
+      "მზიანი და თბილი",
+      "წვიმიანი და ცივი"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.4.options": {
+    "en": [
+      "in the morning",
+      "at four",
+      "at ten in the evening"
+    ],
+    "t": [
+      "დილით",
+      "ოთხ საათზე",
+      "საღამოს ათ საათზე"
+    ]
+  },
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.glosses": {
+    "en": [
+      "proud (of a woman)",
+      "dry"
+    ],
+    "t": [
+      "ამაყი (ქალზე)",
+      "მშრალი"
+    ]
+  },
   "a2-u8-l8.titleEn": {
     "en": "What shall I wear?",
     "t": "რა ჩავიცვა?"
@@ -3104,6 +3170,84 @@
   "a2-u8-pisanie.listen-keby-bolo-teplejsie.en": {
     "en": "If it were warmer, we'd sleep outside.",
     "t": "უფრო თბილა რომ იყოს, გარეთ დავიძინებდით."
+  },
+  "a2-u8-citanie-nedela-v-stane.titleEn": {
+    "en": "Sunday in the tent",
+    "t": "კვირა დღე კარავში"
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions": {
+    "en": [
+      "Is Lucia bored?",
+      "Where does Marek have the dice and counters?",
+      "What will Marek buy Emma if she wins?",
+      "How many times did Emma win?",
+      "What did Emma write to her mum?",
+      "Is Emma's phone still working at the end?"
+    ],
+    "t": [
+      "ლუციას მოსწყინდა?",
+      "სად აქვს მარეკს კამათელი და ფიგურები?",
+      "რას უყიდის მარეკი ემას, თუ ემა მოიგებს?",
+      "რამდენჯერ მოიგო ემამ?",
+      "რა მისწერა ემამ დედას?",
+      "ბოლოს ემას ტელეფონი ისევ მუშაობს?"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.1.options": {
+    "en": [
+      "in the car",
+      "in his rucksack",
+      "in the main tent"
+    ],
+    "t": [
+      "მანქანაში",
+      "თავის ზურგჩანთაში",
+      "მთავარ კარავში"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.2.options": {
+    "en": [
+      "a coffee",
+      "a tea",
+      "a raincoat"
+    ],
+    "t": [
+      "ყავას",
+      "ჩაის",
+      "საწვიმარს"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.3.options": {
+    "en": [
+      "once",
+      "twice",
+      "three times"
+    ],
+    "t": [
+      "ერთხელ",
+      "ორჯერ",
+      "სამჯერ"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.4.options": {
+    "en": [
+      "that it was sunny by the lake",
+      "that it was raining but they were fine",
+      "that they were having a terrible time"
+    ],
+    "t": [
+      "რომ ტბასთან მზიანი ამინდია",
+      "რომ წვიმს, მაგრამ კარგად არიან",
+      "რომ საშინლად ატარებენ დროს"
+    ]
+  },
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.glosses": {
+    "en": [
+      "dead, out of battery (of a phone)"
+    ],
+    "t": [
+      "დამჯდარი (ტელეფონზე)"
+    ]
   },
   "a2-u8-l14.titleEn": {
     "en": "Review",

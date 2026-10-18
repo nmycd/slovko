@@ -2105,6 +2105,74 @@
     "en": "Welcome to our home!",
     "t": "Ласкаво просимо до нас!"
   },
+  "a2-u3-citanie-prvy-vecer.titleEn": {
+    "en": "The first evening in Žilina",
+    "t": "Перший вечір у Жиліні"
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions": {
+    "en": [
+      "Who slept on the train?",
+      "Did the train get to Žilina in the morning?",
+      "Was it Emma's first time in Žilina?",
+      "Is Lucia's house on a busy street?",
+      "What kind of cake did Grandma bake?",
+      "Where did Emma sleep?"
+    ],
+    "t": [
+      "Хто спав у поїзді?",
+      "Поїзд приїхав до Жиліни вранці?",
+      "Емма була в Жиліні вперше?",
+      "Будинок Луції стоїть на жвавій вулиці?",
+      "Який пиріг спекла бабуся?",
+      "Де спала Емма?"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.0.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "both of them"
+    ],
+    "t": [
+      "Луція",
+      "Емма",
+      "обидві"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.4.options": {
+    "en": [
+      "an apple cake",
+      "a chocolate cake",
+      "a cheesecake"
+    ],
+    "t": [
+      "яблучний пиріг",
+      "шоколадний пиріг",
+      "чізкейк"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.5.options": {
+    "en": [
+      "in a small room upstairs",
+      "in a big room upstairs",
+      "in a small room downstairs"
+    ],
+    "t": [
+      "у маленькій кімнаті нагорі",
+      "у великій кімнаті нагорі",
+      "у маленькій кімнаті внизу"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.glosses": {
+    "en": [
+      "for the first time",
+      "outside, out of doors"
+    ],
+    "t": [
+      "уперше",
+      "надворі, на вулиці"
+    ]
+  },
   "a2-u3-mi-mne.titleEn": {
     "en": "Mi or mne? Pronouns",
     "t": "Mi чи mne? Займенники"
@@ -4175,6 +4243,72 @@
   "a2-u3-pisanie.listen-marek-je-o-devat.en": {
     "en": "Marek is nine years older.",
     "t": "Марек на дев'ять років старший."
+  },
+  "a2-u3-citanie-email.titleEn": {
+    "en": "An e-mail to Tomáš",
+    "t": "Лист Томашеві"
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions": {
+    "en": [
+      "Where did they decorate the Christmas tree?",
+      "What did Emma get for Christmas?",
+      "Does Emma miss her family a little?",
+      "What did Samko drink on New Year's Eve?",
+      "Was Tomáš with them on New Year's Eve?"
+    ],
+    "t": [
+      "Де вони прикрашали ялинку?",
+      "Що Емма отримала на Різдво?",
+      "Емма трохи сумує за родиною?",
+      "Що пив Самко в новорічну ніч?",
+      "Томаш був із ними в новорічну ніч?"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.0.options": {
+    "en": [
+      "in the living room",
+      "in the kitchen",
+      "in the garden"
+    ],
+    "t": [
+      "у вітальні",
+      "на кухні",
+      "у саду"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.1.options": {
+    "en": [
+      "a green scarf",
+      "a red scarf",
+      "warm slippers"
+    ],
+    "t": [
+      "зелений шарф",
+      "червоний шарф",
+      "теплі капці"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.3.options": {
+    "en": [
+      "juice",
+      "champagne",
+      "tea"
+    ],
+    "t": [
+      "сік",
+      "шампанське",
+      "чай"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.glosses": {
+    "en": [
+      "sweets in shiny paper, hung on the Christmas tree",
+      "whole (celý deň = all day long)"
+    ],
+    "t": [
+      "цукерки в блискучому папірці, які вішають на ялинку",
+      "цілий (celý deň = цілий день)"
+    ]
   },
   "a2-u3-opakovanie.titleEn": {
     "en": "Review",

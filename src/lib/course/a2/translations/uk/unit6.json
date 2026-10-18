@@ -1518,6 +1518,86 @@
     "en": "Tell him to call me.",
     "t": "Скажіть йому, щоб він мені подзвонив."
   },
+  "a2-u6-citanie-prvy-den.titleEn": {
+    "en": "My first day",
+    "t": "Мій перший день"
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions": {
+    "en": [
+      "Was Emma a little nervous in the morning?",
+      "Who was the first call for?",
+      "When will Mrs Kollárová call again?",
+      "Did the next caller want to speak to Tomáš?",
+      "Where was Tomáš that day?",
+      "Where did Emma have lunch?"
+    ],
+    "t": [
+      "Емма вранці трохи хвилювалася?",
+      "Для кого був перший дзвінок?",
+      "Коли пані Колларова подзвонить знову?",
+      "Той, хто подзвонив наступним, хотів поговорити з Томашем?",
+      "Де був Томаш того дня?",
+      "Де Емма обідала?"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.1.options": {
+    "en": [
+      "Mr Hudák",
+      "Tomáš",
+      "Petra"
+    ],
+    "t": [
+      "для пана Гудака",
+      "для Томаша",
+      "для Петри"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.2.options": {
+    "en": [
+      "at three",
+      "in ten minutes",
+      "tomorrow"
+    ],
+    "t": [
+      "о третій",
+      "за десять хвилин",
+      "завтра"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.4.options": {
+    "en": [
+      "at home",
+      "in the office",
+      "on a business trip"
+    ],
+    "t": [
+      "удома",
+      "в офісі",
+      "у відрядженні"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.5.options": {
+    "en": [
+      "in a café next to the company",
+      "in the company kitchen",
+      "at the dorm"
+    ],
+    "t": [
+      "у кав'ярні поруч із фірмою",
+      "на кухні у фірмі",
+      "у гуртожитку"
+    ]
+  },
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.glosses": {
+    "en": [
+      "nervous, on edge (of a woman)",
+      "boss"
+    ],
+    "t": [
+      "знервована, схвильована (про жінку)",
+      "шеф, начальник"
+    ]
+  },
   "a2-u6-l8.titleEn": {
     "en": "An e-mail to friends",
     "t": "Лист друзям"
@@ -3787,6 +3867,72 @@
   "a2-u6-pisanie.listen-poslem-ti-ho-zajtra.en": {
     "en": "I'll send it to you tomorrow.",
     "t": "Я надішлю тобі його завтра."
+  },
+  "a2-u6-citanie-stretneme-sa.titleEn": {
+    "en": "Shall we meet?",
+    "t": "Зустрінемося?"
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions": {
+    "en": [
+      "Where does Lucia want to meet?",
+      "Can Tomáš come at six?",
+      "Does Marek have a check-up at the hospital on Thursday morning?",
+      "How late will Emma be?",
+      "Why is Emma late?",
+      "Is Marek already at the café?"
+    ],
+    "t": [
+      "Де Луція хоче зустрітися?",
+      "Томаш може прийти о шостій?",
+      "У Марека в четвер уранці огляд у лікарні?",
+      "На скільки Емма запізниться?",
+      "Чому Емма запізнюється?",
+      "Марек уже в кав'ярні?"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.0.options": {
+    "en": [
+      "in a café near the university",
+      "at the dorm",
+      "at Tomáš's company"
+    ],
+    "t": [
+      "у кав'ярні біля університету",
+      "у гуртожитку",
+      "у фірмі Томаша"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.3.options": {
+    "en": [
+      "ten minutes",
+      "five minutes",
+      "an hour"
+    ],
+    "t": [
+      "на десять хвилин",
+      "на п'ять хвилин",
+      "на годину"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.4.options": {
+    "en": [
+      "Mr Hudák wanted one more e-mail from her",
+      "she missed the tram",
+      "she was at the doctor's"
+    ],
+    "t": [
+      "пан Гудак хотів, щоб вона надіслала ще один лист",
+      "вона спізнилася на трамвай",
+      "вона була в лікаря"
+    ]
+  },
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.glosses": {
+    "en": [
+      "we'll see each other (uvidíme sa: see you)"
+    ],
+    "t": [
+      "побачимося (uvidíme sa: до зустрічі)"
+    ]
   },
   "a2-u6-l17.titleEn": {
     "en": "Review",

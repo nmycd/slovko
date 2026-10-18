@@ -1483,6 +1483,72 @@
     "en": "There's a sleeping lion.",
     "t": "Вон спящий лев."
   },
+  "a2-u9-citanie-zoo-a-cirkus.titleEn": {
+    "en": "At the zoo and the circus",
+    "t": "В зоопарке и в цирке"
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions": {
+    "en": [
+      "What did Sarah do for a whole hour?",
+      "Was the lion asleep the whole time?",
+      "How long did Liam wait for the lion?",
+      "Where did they sit at the circus?",
+      "Did the clowns juggle with apples?",
+      "Does Sarah want to go home without a dog?"
+    ],
+    "t": [
+      "Что Сара делала целый час?",
+      "Лев всё время спал?",
+      "Сколько Лиам ждал льва?",
+      "Где они сидели в цирке?",
+      "Клоуны жонглировали яблоками?",
+      "Сара хочет уехать домой без собаки?"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.0.options": {
+    "en": [
+      "took photos of the monkeys",
+      "waited for the lion",
+      "watched the giraffes"
+    ],
+    "t": [
+      "фотографировала обезьян",
+      "ждала льва",
+      "смотрела на жирафов"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.2.options": {
+    "en": [
+      "half an hour",
+      "a whole hour",
+      "ten minutes"
+    ],
+    "t": [
+      "полчаса",
+      "целый час",
+      "десять минут"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.3.options": {
+    "en": [
+      "right at the front",
+      "right at the back",
+      "in the middle"
+    ],
+    "t": [
+      "совсем впереди",
+      "совсем сзади",
+      "посередине"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.glosses": {
+    "en": [
+      "were joking, telling jokes"
+    ],
+    "t": [
+      "шутили"
+    ]
+  },
   "a2-u9-l7.titleEn": {
     "en": "Grandma's recipe",
     "t": "Бабушкин рецепт"
@@ -4285,6 +4351,84 @@
   "a2-u9-pisanie.listen-marek-a-veronika.en": {
     "en": "Marek and Veronika are going out together.",
     "t": "Марек и Вероника встречаются."
+  },
+  "a2-u9-citanie-vecera.titleEn": {
+    "en": "Dinner at Marek's",
+    "t": "Ужин у Марека"
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions": {
+    "en": [
+      "When did Marek bake the cake?",
+      "Where did Lucia lay the table?",
+      "What time did Veronika arrive?",
+      "Did Lucia stay for dinner?",
+      "Did Veronika have two pieces of cake?",
+      "What did Marek tell his grandmother on Saturday?"
+    ],
+    "t": [
+      "Когда Марек испёк пирог?",
+      "Где Луция накрыла стол?",
+      "Во сколько пришла Вероника?",
+      "Луция осталась на ужин?",
+      "Вероника съела два куска пирога?",
+      "Что Марек сказал бабушке в субботу?"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.0.options": {
+    "en": [
+      "on Thursday evening",
+      "on Friday morning",
+      "on Saturday morning"
+    ],
+    "t": [
+      "в четверг вечером",
+      "в пятницу утром",
+      "в субботу утром"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.1.options": {
+    "en": [
+      "by the window in the living room",
+      "in the kitchen",
+      "in the bedroom"
+    ],
+    "t": [
+      "у окна в гостиной",
+      "на кухне",
+      "в спальне"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.2.options": {
+    "en": [
+      "at half past eight",
+      "at seven",
+      "at half past seven"
+    ],
+    "t": [
+      "в половине девятого",
+      "в семь",
+      "в половине восьмого"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.5.options": {
+    "en": [
+      "that the cake was excellent",
+      "that the cake didn't taste good",
+      "that he didn't bake the cake"
+    ],
+    "t": [
+      "что пирог был отличный",
+      "что пирог был невкусный",
+      "что он не пёк пирог"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.glosses": {
+    "en": [
+      "(into the) fridge"
+    ],
+    "t": [
+      "(в) холодильник"
+    ]
   },
   "a2-u9-l19.titleEn": {
     "en": "Review",

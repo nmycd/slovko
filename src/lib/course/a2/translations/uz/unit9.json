@@ -1484,6 +1484,72 @@
     "en": "There's a sleeping lion.",
     "t": "Ana, uxlayotgan sher."
   },
+  "a2-u9-citanie-zoo-a-cirkus.titleEn": {
+    "en": "At the zoo and the circus",
+    "t": "Hayvonot bogʻida va sirkda"
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions": {
+    "en": [
+      "What did Sarah do for a whole hour?",
+      "Was the lion asleep the whole time?",
+      "How long did Liam wait for the lion?",
+      "Where did they sit at the circus?",
+      "Did the clowns juggle with apples?",
+      "Does Sarah want to go home without a dog?"
+    ],
+    "t": [
+      "Sara butun bir soat davomida nima qildi?",
+      "Sher butun vaqt davomida uxladimi?",
+      "Liam sherni qancha kutdi?",
+      "Sirkda ular qayerda oʻtirishdi?",
+      "Klounlar olmalar bilan jonglyorlik qilishdimi?",
+      "Sara uyga itsiz ketmoqchimi?"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.0.options": {
+    "en": [
+      "took photos of the monkeys",
+      "waited for the lion",
+      "watched the giraffes"
+    ],
+    "t": [
+      "maymunlarni suratga oldi",
+      "sherni kutdi",
+      "jirafalarni tomosha qildi"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.2.options": {
+    "en": [
+      "half an hour",
+      "a whole hour",
+      "ten minutes"
+    ],
+    "t": [
+      "yarim soat",
+      "butun bir soat",
+      "oʻn daqiqa"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.3.options": {
+    "en": [
+      "right at the front",
+      "right at the back",
+      "in the middle"
+    ],
+    "t": [
+      "eng oldinda",
+      "eng orqada",
+      "oʻrtada"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.glosses": {
+    "en": [
+      "were joking, telling jokes"
+    ],
+    "t": [
+      "hazillashishdi, hazil qilishdi"
+    ]
+  },
   "a2-u9-l7.titleEn": {
     "en": "Grandma's recipe",
     "t": "Buvining retsepti"
@@ -4284,6 +4350,84 @@
   "a2-u9-pisanie.listen-marek-a-veronika.en": {
     "en": "Marek and Veronika are going out together.",
     "t": "Marek va Veronika uchrashib yurishyapti."
+  },
+  "a2-u9-citanie-vecera.titleEn": {
+    "en": "Dinner at Marek's",
+    "t": "Marekning uyida kechki ovqat"
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions": {
+    "en": [
+      "When did Marek bake the cake?",
+      "Where did Lucia lay the table?",
+      "What time did Veronika arrive?",
+      "Did Lucia stay for dinner?",
+      "Did Veronika have two pieces of cake?",
+      "What did Marek tell his grandmother on Saturday?"
+    ],
+    "t": [
+      "Marek pirogni qachon pishirdi?",
+      "Lusiya stolni qayerda tuzdi?",
+      "Veronika soat nechada keldi?",
+      "Lusiya kechki ovqatga qoldimi?",
+      "Veronika ikki boʻlak pirog yedimi?",
+      "Shanba kuni Marek buvisiga nimani aytdi?"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.0.options": {
+    "en": [
+      "on Thursday evening",
+      "on Friday morning",
+      "on Saturday morning"
+    ],
+    "t": [
+      "payshanba kuni kechqurun",
+      "juma kuni ertalab",
+      "shanba kuni ertalab"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.1.options": {
+    "en": [
+      "by the window in the living room",
+      "in the kitchen",
+      "in the bedroom"
+    ],
+    "t": [
+      "mehmonxonadagi deraza yonida",
+      "oshxonada",
+      "yotoq xonasida"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.2.options": {
+    "en": [
+      "at half past eight",
+      "at seven",
+      "at half past seven"
+    ],
+    "t": [
+      "sakkiz yarimda",
+      "soat yettida",
+      "yetti yarimda"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.5.options": {
+    "en": [
+      "that the cake was excellent",
+      "that the cake didn't taste good",
+      "that he didn't bake the cake"
+    ],
+    "t": [
+      "pirog juda mazali boʻlganini",
+      "pirog mazasiz boʻlganini",
+      "pirogni oʻzi pishirmaganini"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.glosses": {
+    "en": [
+      "(into the) fridge"
+    ],
+    "t": [
+      "muzlatgichga"
+    ]
   },
   "a2-u9-l19.titleEn": {
     "en": "Review",

@@ -182,8 +182,8 @@ and dictations only, and memorize rounds appear nowhere else.
 ### Graded reading (tentative)
 
 > **Tentative.** A design from October 2026. A1 unit 7's end text is open to every
-> learner; A1's other texts (units 2–10) are drafts waiting for the owner's
-> approval, and A2's are still to write. Expect the rules below to change.
+> learner; A1's other texts (units 2–10) and A2's twenty are drafts waiting for
+> the owner's approval. Expect the rules below to change.
 
 The textbook ends most lessons with a text to read and questions about it
 ("Čítajte a odpovedajte": A1 lesson 7 has a singer's day and ten yes/no items).
@@ -277,7 +277,8 @@ writer: the book's English glosses never go into the course, so each meaning is
 written afresh, and the text itself is ours, never the book's. Keep the new words
 few (a handful a text), so the text stays readable.
 
-Stage 3's coverage gate checks it: `npm run -s course:coverage -- u7`, part 5,
+Stage 3's coverage gate checks it: `npm run -s course:coverage -- u7` (A2's
+`-- a2 u7`: `-- a2-u7` alone checks A1), part 5,
 takes every word of each text and looks for it in the course's Slovak before the
 text (earlier lessons, the exercises before it in its lesson, earlier courses for
 A2). Another form of a taught word counts as taught: a shared stem of three
@@ -354,14 +355,35 @@ and a second reader:
 | 9 | Pozvánka: a conference invitation (after u9-l2) | Emma na konferencii: the conference, ill on day two |
 | 10 | Inzeráty: small ads (after u10-l2) | Cez víkend: Lucia in the paper, weekend plans |
 
-**Writing A2's** the same way: a writer briefed with each unit's lessons, its
-story events (`story.md`), the kind of text its book lesson reads and the glossary
-words it may use, who runs part 5 of the gate until it's clean. A second reader
-checks the Slovak, that each question has exactly one answer in the text, that
-the text tells nothing the course hasn't shown yet, and that no meaning echoes the
-book's gloss. Then translation (stage 5), all as
-drafts; the owner reads them in dev mode; approved texts lose `draft`. Their audio
-comes last, in one run for all of them.
+**A2's texts** were written on 17 October 2026 the same way, as drafts: writers
+briefed with each unit's lessons, its story events (`story.md`), the kind of text
+its book lesson reads and the glossary words it may use, each running part 5 of
+the gate until it was clean; then two second readers, then translation (stage 5).
+All but the horoscope tell the storyline's events (two of them as an e-mail and a
+group chat), and nine are dialogues:
+
+| Unit | Around the middle | At the end |
+| --- | --- | --- |
+| 1 | Na prestávke: Martina interviews Emma for the student radio (after a2-u1-l6) | Kvíz o Slovensku: the quiz evening |
+| 2 | Na zimnom štadióne: Emma's first skating (after a2-u2-l6) | Prázdna krabica: the cake thief found |
+| 3 | Prvý večer v Žiline: arriving at Lucia's family (after a2-u3-navsteva) | E-mail Tomášovi: Christmas and Silvester, by e-mail |
+| 4 | Zajtra letím domov: packing for Dublin (after a2-u4-l10) | Dlhá cesta domov: a late flight, a lost suitcase |
+| 5 | Čaj s medom: Emma's sore throat, the doctor, the pharmacy (after a2-u5-l6) | Návšteva u Mareka: Marek with his arm in plaster |
+| 6 | Môj prvý deň: Emma's first day at reception (after a2-u6-l7) | Stretneme sa?: a group chat arranging a meeting |
+| 7 | Sobota v Tatrách: the hike to the waterfalls (after a2-u7-l9) | Ako bolo na výlete?: Emma tells pán Kováč about the trip |
+| 8 | Piatok a sobota pri jazere: the festival's first days, the storm (after a2-u8-l7) | Nedeľa v stane: a board game in the rain |
+| 9 | V zoo a v cirkuse: Liam and Sarah's outings (after a2-u9-l6) | Večera u Mareka: the romantic dinner |
+| 10 | Horoskop na budúci týždeň: a magazine horoscope (after a2-u10-l9) | Staré fotky: the year in photos |
+
+Unit 5's first text sits about a third of the way in, after the last lesson of
+Emma's cold; the unit's second half is Marek's arm and the genitive, which the end
+text uses. The second readers found no wrong plot and no wrong answer, and caught
+two forms the course doesn't teach (na seba, nežite), wrong options the text didn't
+rule out (where Emma slept, who had looked forward to a concert), a present tense
+slipping into past stories, an unsigned e-mail whose questions named its writer,
+and a sentence that let another flight read as Emma's. The owner reads them in dev
+mode; approved texts lose `draft`. Their audio comes last, in one run for all of
+A1's and A2's.
 
 Open:
 - "Listen" on phones: a browser may refuse a clip started after the one before

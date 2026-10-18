@@ -1252,6 +1252,70 @@
     "en": "Kristína is shy, but clever.",
     "t": "Kristina uyatchan, lekin aqlli."
   },
+  "a2-u1-citanie-na-prestavke.titleEn": {
+    "en": "In the break",
+    "t": "Tanaffusda"
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions": {
+    "en": [
+      "Where did Emma grow up?",
+      "Is Emma in her first year at university?",
+      "Where did Emma work last summer?",
+      "Who in the team knows when the Slovak Republic was founded?",
+      "Does Emma's team have ten points after the first round?"
+    ],
+    "t": [
+      "Emma qayerda oʻsgan?",
+      "Emma universitetda birinchi kursda oʻqiydimi?",
+      "Oʻtgan yozda Emma qayerda ishladi?",
+      "Jamoada Slovakiya Respublikasi qachon tashkil topganini kim biladi?",
+      "Birinchi turdan keyin Emmaning jamoasida oʻn ball bormi?"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.0.options": {
+    "en": [
+      "in Dublin",
+      "in Bratislava",
+      "in Munich"
+    ],
+    "t": [
+      "Dublinda",
+      "Bratislavada",
+      "Myunxenda"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.2.options": {
+    "en": [
+      "in a café in Dublin",
+      "in a restaurant in Bratislava",
+      "at the university"
+    ],
+    "t": [
+      "Dublindagi kafeda",
+      "Bratislavadagi restoranda",
+      "universitetda"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.3.options": {
+    "en": [
+      "only Kristína",
+      "only Daniel",
+      "Emma and Lucia"
+    ],
+    "t": [
+      "faqat Kristina",
+      "faqat Daniel",
+      "Emma va Lusiya"
+    ]
+  },
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.glosses": {
+    "en": [
+      "the student radio station"
+    ],
+    "t": [
+      "talabalar radiosi"
+    ]
+  },
   "a2-u1-l7.titleEn": {
     "en": "Voiced and voiceless",
     "t": "Jarangli va jarangsiz"
@@ -3772,6 +3836,90 @@
   "a2-u1-pisanie.listen-gratulujem-vyhrali-ste.en": {
     "en": "Congratulations, you've won!",
     "t": "Tabriklayman, siz yutdingiz!"
+  },
+  "a2-u1-citanie-kviz.titleEn": {
+    "en": "The quiz about Slovakia",
+    "t": "Slovakiya haqida viktorina"
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions": {
+    "en": [
+      "How many teams were there at the quiz?",
+      "Was the first round difficult?",
+      "Who knew the answer to the question about football?",
+      "What were the questions in the last round about?",
+      "Was the prize a book about Slovakia?",
+      "What did the four friends have in the café?"
+    ],
+    "t": [
+      "Viktorinada nechta jamoa bor edi?",
+      "Birinchi tur qiyin boʻldimi?",
+      "Futbol haqidagi savolning javobini kim bilardi?",
+      "Oxirgi turdagi savollar nima haqida edi?",
+      "Sovrin Slovakiya haqidagi kitob boʻldimi?",
+      "Toʻrt doʻst kafeda nima ichishdi?"
+    ]
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.0.options": {
+    "en": [
+      "six",
+      "four",
+      "ten"
+    ],
+    "t": [
+      "oltita",
+      "toʻrtta",
+      "oʻnta"
+    ]
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.2.options": {
+    "en": [
+      "Daniel",
+      "Kristína",
+      "Emma"
+    ],
+    "t": [
+      "Daniel",
+      "Kristina",
+      "Emma"
+    ]
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.3.options": {
+    "en": [
+      "mountains, castles and borders",
+      "football and music",
+      "rivers and the sea"
+    ],
+    "t": [
+      "togʻlar, qalʼalar va chegaralar",
+      "futbol va musiqa",
+      "daryolar va dengiz"
+    ]
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.5.options": {
+    "en": [
+      "hot chocolate",
+      "coffee with milk",
+      "tea with lemon"
+    ],
+    "t": [
+      "issiq shokolad",
+      "sutli qahva",
+      "limonli choy"
+    ]
+  },
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.glosses": {
+    "en": [
+      "easy",
+      "hard, difficult",
+      "last",
+      "chocolate"
+    ],
+    "t": [
+      "oson",
+      "qiyin, mushkul",
+      "oxirgi",
+      "shokolad"
+    ]
   },
   "a2-u1-l15.titleEn": {
     "en": "Review",

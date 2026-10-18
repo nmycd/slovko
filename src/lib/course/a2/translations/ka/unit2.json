@@ -1215,6 +1215,90 @@
     "en": "I can't skate.",
     "t": "ციგურაობა არ ვიცი."
   },
+  "a2-u2-citanie-na-stadione.titleEn": {
+    "en": "At the ice rink",
+    "t": "საციგურაო მოედანზე"
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions": {
+    "en": [
+      "When did Emma go to the ice rink?",
+      "Did Emma have her own skates?",
+      "What did Lucia do at the rink?",
+      "How many times did Emma fall?",
+      "Could Emma skate a little after an hour?",
+      "What did the three of them have in the café afterwards?"
+    ],
+    "t": [
+      "როდის წავიდა ემა საციგურაო მოედანზე?",
+      "ემას საკუთარი ციგურები ჰქონდა?",
+      "რას აკეთებდა ლუცია საციგურაო მოედანზე?",
+      "რამდენჯერ დაეცა ემა?",
+      "ერთი საათის შემდეგ ემამ უკვე იცოდა ცოტა ციგურაობა?",
+      "მერე კაფეში რა დალიეს სამივემ?"
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.0.options": {
+    "en": [
+      "on Thursday at six",
+      "on Saturday at four",
+      "on Sunday morning"
+    ],
+    "t": [
+      "ხუთშაბათს ექვს საათზე",
+      "შაბათს ოთხ საათზე",
+      "კვირას დილით"
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.2.options": {
+    "en": [
+      "She took photos.",
+      "She skated with Tomáš.",
+      "She fell twice."
+    ],
+    "t": [
+      "ფოტოებს იღებდა.",
+      "ტომაშთან ერთად ციგურაობდა.",
+      "ორჯერ დაეცა."
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.3.options": {
+    "en": [
+      "twice",
+      "once",
+      "five times"
+    ],
+    "t": [
+      "ორჯერ",
+      "ერთხელ",
+      "ხუთჯერ"
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.5.options": {
+    "en": [
+      "hot tea",
+      "hot chocolate",
+      "cold beer"
+    ],
+    "t": [
+      "ცხელი ჩაი",
+      "ცხელი შოკოლადი",
+      "ცივი ლუდი"
+    ]
+  },
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.glosses": {
+    "en": [
+      "to borrow (with si; without it, to lend)",
+      "the ice (on the ice)",
+      "twice",
+      "slowly"
+    ],
+    "t": [
+      "სესხება (si-სთან ერთად; si-ს გარეშე — თხოვება)",
+      "ყინული (ყინულზე)",
+      "ორჯერ",
+      "ნელა"
+    ]
+  },
   "a2-u2-l7.titleEn": {
     "en": "Swimming, drawing: nouns from verbs",
     "t": "ცურვა, ხატვა: სახელები ზმნებისგან"
@@ -3422,6 +3506,84 @@
   "a2-u2-pisanie.listen-filip-ma-dlhe.en": {
     "en": "Filip has long brown hair.",
     "t": "ფილიპს გრძელი ყავისფერი თმა აქვს."
+  },
+  "a2-u2-citanie-prazdna-krabica.titleEn": {
+    "en": "The empty box",
+    "t": "ცარიელი ყუთი"
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions": {
+    "en": [
+      "What kind of cake did Marek leave at the porter's desk?",
+      "Did Mr Kováč have to go upstairs at six?",
+      "What was Lucia doing at six?",
+      "According to Mr Kováč, what was the brown thing on the dog's head?",
+      "Was Mr Kováč angry?",
+      "According to Mr Kováč, who will bake Lucia a new cake on Sunday?"
+    ],
+    "t": [
+      "როგორი ტორტი დატოვა მარეკმა რეცეფციაზე?",
+      "ექვს საათზე ბატონ კოვაჩს ზემოთ ასვლა მოუწია?",
+      "რას აკეთებდა ლუცია ექვს საათზე?",
+      "ბატონი კოვაჩის აზრით, რა იყო ძაღლის თავზე ყავისფერი?",
+      "ბატონი კოვაჩი გაბრაზებული იყო?",
+      "ბატონი კოვაჩის თქმით, კვირას ლუციას ახალ ტორტს ვინ გამოუცხობს?"
+    ]
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.0.options": {
+    "en": [
+      "a big chocolate cake",
+      "a small fruit cake",
+      "a cheesecake"
+    ],
+    "t": [
+      "დიდი შოკოლადის ტორტი",
+      "პატარა ხილის ტორტი",
+      "ჩიზქეიქი"
+    ]
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.2.options": {
+    "en": [
+      "singing in her room",
+      "skating",
+      "playing chess"
+    ],
+    "t": [
+      "თავის ოთახში მღეროდა",
+      "ციგურაობდა",
+      "ჭადრაკს თამაშობდა"
+    ]
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.3.options": {
+    "en": [
+      "the cake",
+      "brown fur",
+      "the empty box"
+    ],
+    "t": [
+      "ტორტი",
+      "ყავისფერი ბეწვი",
+      "ცარიელი ყუთი"
+    ]
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.5.options": {
+    "en": [
+      "Filip",
+      "Marek",
+      "Mr Kováč"
+    ],
+    "t": [
+      "ფილიპი",
+      "მარეკი",
+      "ბატონი კოვაჩი"
+    ]
+  },
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.glosses": {
+    "en": [
+      "chocolate (as in chocolate cake)"
+    ],
+    "t": [
+      "შოკოლადის (როგორც „შოკოლადის ტორტში“)"
+    ]
   },
   "a2-u2-l15.titleEn": {
     "en": "Review",

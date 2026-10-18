@@ -2116,6 +2116,74 @@
     "en": "Welcome to our home!",
     "t": "კეთილი იყოს თქვენი მობრძანება!"
   },
+  "a2-u3-citanie-prvy-vecer.titleEn": {
+    "en": "The first evening in Žilina",
+    "t": "პირველი საღამო ჟილინაში"
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions": {
+    "en": [
+      "Who slept on the train?",
+      "Did the train get to Žilina in the morning?",
+      "Was it Emma's first time in Žilina?",
+      "Is Lucia's house on a busy street?",
+      "What kind of cake did Grandma bake?",
+      "Where did Emma sleep?"
+    ],
+    "t": [
+      "მატარებელში ვის ეძინა?",
+      "მატარებელი ჟილინაში დილით ჩავიდა?",
+      "ემა ჟილინაში პირველად იყო?",
+      "ლუციას სახლი ხმაურიან ქუჩაზეა?",
+      "როგორი ნამცხვარი გამოაცხო ბებიამ?",
+      "სად ეძინა ემას?"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.0.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "both of them"
+    ],
+    "t": [
+      "ლუციას",
+      "ემას",
+      "ორივეს"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.4.options": {
+    "en": [
+      "an apple cake",
+      "a chocolate cake",
+      "a cheesecake"
+    ],
+    "t": [
+      "ვაშლის ნამცხვარი",
+      "შოკოლადის ნამცხვარი",
+      "ჩიზქეიქი"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.5.options": {
+    "en": [
+      "in a small room upstairs",
+      "in a big room upstairs",
+      "in a small room downstairs"
+    ],
+    "t": [
+      "ზემოთ, პატარა ოთახში",
+      "ზემოთ, დიდ ოთახში",
+      "ქვემოთ, პატარა ოთახში"
+    ]
+  },
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.glosses": {
+    "en": [
+      "for the first time",
+      "outside, out of doors"
+    ],
+    "t": [
+      "პირველად",
+      "გარეთ"
+    ]
+  },
   "a2-u3-mi-mne.titleEn": {
     "en": "Mi or mne? Pronouns",
     "t": "Mi თუ mne? ნაცვალსახელები"
@@ -4192,6 +4260,72 @@
   "a2-u3-pisanie.listen-marek-je-o-devat.en": {
     "en": "Marek is nine years older.",
     "t": "მარეკი ცხრა წლით უფროსია."
+  },
+  "a2-u3-citanie-email.titleEn": {
+    "en": "An e-mail to Tomáš",
+    "t": "მეილი ტომაშს"
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions": {
+    "en": [
+      "Where did they decorate the Christmas tree?",
+      "What did Emma get for Christmas?",
+      "Does Emma miss her family a little?",
+      "What did Samko drink on New Year's Eve?",
+      "Was Tomáš with them on New Year's Eve?"
+    ],
+    "t": [
+      "სად მორთეს ნაძვის ხე?",
+      "რა აჩუქეს ემას შობაზე?",
+      "ემას ოჯახი ცოტა ენატრება?",
+      "რა დალია სამკომ ახალი წლის ღამეს?",
+      "ახალი წლის ღამეს ტომაში მათთან ერთად იყო?"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.0.options": {
+    "en": [
+      "in the living room",
+      "in the kitchen",
+      "in the garden"
+    ],
+    "t": [
+      "მისაღებ ოთახში",
+      "სამზარეულოში",
+      "ბაღში"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.1.options": {
+    "en": [
+      "a green scarf",
+      "a red scarf",
+      "warm slippers"
+    ],
+    "t": [
+      "მწვანე შარფი",
+      "წითელი შარფი",
+      "თბილი ჩუსტები"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.questions.3.options": {
+    "en": [
+      "juice",
+      "champagne",
+      "tea"
+    ],
+    "t": [
+      "წვენი",
+      "შამპანური",
+      "ჩაი"
+    ]
+  },
+  "a2-u3-citanie-email.read-email-tomasovi.glosses": {
+    "en": [
+      "sweets in shiny paper, hung on the Christmas tree",
+      "whole (celý deň = all day long)"
+    ],
+    "t": [
+      "პრიალა ქაღალდში გახვეული კანფეტები, რომლებსაც ნაძვის ხეზე კიდებენ",
+      "მთელი (celý deň = მთელი დღე)"
+    ]
   },
   "a2-u3-opakovanie.titleEn": {
     "en": "Review",

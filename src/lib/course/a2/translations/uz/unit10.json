@@ -1867,6 +1867,72 @@
     "en": "Be careful with money.",
     "t": "Pulingizga ehtiyot boʻling."
   },
+  "a2-u10-citanie-horoskop.titleEn": {
+    "en": "Next week's horoscope",
+    "t": "Kelasi hafta uchun goroskop"
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions": {
+    "en": [
+      "Tomáš is an Aries. Will he get some good news on Monday?",
+      "Emma is a Taurus. What should she be careful with next week?",
+      "Lucia is a Cancer. Does her horoscope tell her to work more?",
+      "Who will Leos meet on Saturday?",
+      "Will Scorpios manage their deadline?",
+      "What should Pisces do on Friday the thirteenth?"
+    ],
+    "t": [
+      "Tomash — Hamal. Dushanba kuni u yaxshi xabar oladimi?",
+      "Emma — Savr. Kelasi hafta u nimaga ehtiyot boʻlishi kerak?",
+      "Lusiya — Saraton. Goroskop unga koʻproq ishlashni maslahat beryaptimi?",
+      "Asadlar shanba kuni kim bilan uchrashadi?",
+      "Aqrablar ishni muddatida tugatishga ulgurishadimi?",
+      "13-sana, juma kuni Hutlar nima qilishi kerak?"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.1.options": {
+    "en": [
+      "money",
+      "sweet talk",
+      "coffee"
+    ],
+    "t": [
+      "pulga",
+      "shirin soʻzlarga",
+      "qahvaga"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.3.options": {
+    "en": [
+      "an old friend",
+      "their family",
+      "a new friend"
+    ],
+    "t": [
+      "eski doʻst bilan",
+      "oilasi bilan",
+      "yangi doʻst bilan"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.5.options": {
+    "en": [
+      "stay at home",
+      "go on a trip",
+      "call a friend"
+    ],
+    "t": [
+      "uyda qolish",
+      "sayohatga chiqish",
+      "doʻstiga qoʻngʻiroq qilish"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.glosses": {
+    "en": [
+      "don't hesitate"
+    ],
+    "t": [
+      "ikkilanmang"
+    ]
+  },
   "a2-u10-l10.titleEn": {
     "en": "Review",
     "t": "Takrorlash"
@@ -2856,6 +2922,84 @@
   "a2-u10-pisanie.listen-emma-sa-rozhodla.en": {
     "en": "Emma has decided to stay in Slovakia.",
     "t": "Emma Slovakiyada qolishga qaror qildi."
+  },
+  "a2-u10-citanie-stare-fotky.titleEn": {
+    "en": "Old photos",
+    "t": "Eski suratlar"
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions": {
+    "en": [
+      "At first, did Emma understand Mr Kováč?",
+      "How long did Emma have her bruise?",
+      "At Christmas, did Lucia's dad eat three pieces of carp?",
+      "Where did Marek meet Veronika?",
+      "What did Sarah write to Emma yesterday?",
+      "When will Emma and Lucia sign the contract?"
+    ],
+    "t": [
+      "Boshida Emma janob Kovachni tushunardimi?",
+      "Emma qancha vaqt koʻkarish bilan yurdi?",
+      "Rojdestvoda Lusiyaning dadasi uch boʻlak karp yedimi?",
+      "Marek Veronika bilan qayerda tanishdi?",
+      "Kecha Sara Emmaga nimani yozdi?",
+      "Emma bilan Lusiya shartnomani qachon imzolashadi?"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.1.options": {
+    "en": [
+      "two weeks",
+      "two days",
+      "a month"
+    ],
+    "t": [
+      "ikki hafta",
+      "ikki kun",
+      "bir oy"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.3.options": {
+    "en": [
+      "in hospital",
+      "at the festival",
+      "at the zoo"
+    ],
+    "t": [
+      "kasalxonada",
+      "festivalda",
+      "hayvonot bogʻida"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.4.options": {
+    "en": [
+      "that she still wants a dog",
+      "that she has got a dog now",
+      "that she doesn't want a dog any more"
+    ],
+    "t": [
+      "hali ham it xohlashini",
+      "endi uning iti borligini",
+      "endi it xohlamasligini"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.5.options": {
+    "en": [
+      "tomorrow at ten",
+      "today at ten",
+      "next Sunday"
+    ],
+    "t": [
+      "ertaga soat oʻnda",
+      "bugun soat oʻnda",
+      "kelasi yakshanba"
+    ]
+  },
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.glosses": {
+    "en": [
+      "not even"
+    ],
+    "t": [
+      "hatto … ham"
+    ]
   },
   "a2-u10-l14.titleEn": {
     "en": "The big review",

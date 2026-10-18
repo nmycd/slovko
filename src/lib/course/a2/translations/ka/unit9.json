@@ -1484,6 +1484,72 @@
     "en": "There's a sleeping lion.",
     "t": "იქ მძინარე ლომია."
   },
+  "a2-u9-citanie-zoo-a-cirkus.titleEn": {
+    "en": "At the zoo and the circus",
+    "t": "ზოოპარკში და ცირკში"
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions": {
+    "en": [
+      "What did Sarah do for a whole hour?",
+      "Was the lion asleep the whole time?",
+      "How long did Liam wait for the lion?",
+      "Where did they sit at the circus?",
+      "Did the clowns juggle with apples?",
+      "Does Sarah want to go home without a dog?"
+    ],
+    "t": [
+      "რას აკეთებდა სარა მთელი საათი?",
+      "ლომს მთელი დრო ეძინა?",
+      "რამდენ ხანს ელოდა ლიამი ლომს?",
+      "ცირკში სად ისხდნენ?",
+      "კლოუნები ვაშლებით ჟონგლიორობდნენ?",
+      "სარას უნდა სახლში ძაღლის გარეშე წასვლა?"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.0.options": {
+    "en": [
+      "took photos of the monkeys",
+      "waited for the lion",
+      "watched the giraffes"
+    ],
+    "t": [
+      "მაიმუნების ფოტოებს იღებდა",
+      "ლომს ელოდა",
+      "ჟირაფებს უყურებდა"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.2.options": {
+    "en": [
+      "half an hour",
+      "a whole hour",
+      "ten minutes"
+    ],
+    "t": [
+      "ნახევარი საათი",
+      "მთელი საათი",
+      "ათი წუთი"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.3.options": {
+    "en": [
+      "right at the front",
+      "right at the back",
+      "in the middle"
+    ],
+    "t": [
+      "სულ წინ",
+      "სულ უკან",
+      "შუაში"
+    ]
+  },
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.glosses": {
+    "en": [
+      "were joking, telling jokes"
+    ],
+    "t": [
+      "ხუმრობდნენ"
+    ]
+  },
   "a2-u9-l7.titleEn": {
     "en": "Grandma's recipe",
     "t": "ბებიის რეცეპტი"
@@ -4280,6 +4346,84 @@
   "a2-u9-pisanie.listen-marek-a-veronika.en": {
     "en": "Marek and Veronika are going out together.",
     "t": "მარეკი და ვერონიკა ერთმანეთს ხვდებიან."
+  },
+  "a2-u9-citanie-vecera.titleEn": {
+    "en": "Dinner at Marek's",
+    "t": "ვახშამი მარეკთან"
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions": {
+    "en": [
+      "When did Marek bake the cake?",
+      "Where did Lucia lay the table?",
+      "What time did Veronika arrive?",
+      "Did Lucia stay for dinner?",
+      "Did Veronika have two pieces of cake?",
+      "What did Marek tell his grandmother on Saturday?"
+    ],
+    "t": [
+      "როდის გამოაცხო მარეკმა ნამცხვარი?",
+      "სად გაშალა ლუციამ სუფრა?",
+      "რომელ საათზე მოვიდა ვერონიკა?",
+      "ლუცია ვახშამზე დარჩა?",
+      "ვერონიკამ ორი ნაჭერი ნამცხვარი შეჭამა?",
+      "რა უთხრა მარეკმა ბებიას შაბათს?"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.0.options": {
+    "en": [
+      "on Thursday evening",
+      "on Friday morning",
+      "on Saturday morning"
+    ],
+    "t": [
+      "ხუთშაბათს საღამოს",
+      "პარასკევს დილით",
+      "შაბათს დილით"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.1.options": {
+    "en": [
+      "by the window in the living room",
+      "in the kitchen",
+      "in the bedroom"
+    ],
+    "t": [
+      "მისაღებ ოთახში, ფანჯარასთან",
+      "სამზარეულოში",
+      "საძინებელში"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.2.options": {
+    "en": [
+      "at half past eight",
+      "at seven",
+      "at half past seven"
+    ],
+    "t": [
+      "ცხრის ნახევარზე",
+      "შვიდ საათზე",
+      "რვის ნახევარზე"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.5.options": {
+    "en": [
+      "that the cake was excellent",
+      "that the cake didn't taste good",
+      "that he didn't bake the cake"
+    ],
+    "t": [
+      "რომ ნამცხვარი ძალიან გემრიელი იყო",
+      "რომ ნამცხვარი არ იყო გემრიელი",
+      "რომ ნამცხვარი თვითონ არ გამოუცხვია"
+    ]
+  },
+  "a2-u9-citanie-vecera.read-vecera-u-mareka.glosses": {
+    "en": [
+      "(into the) fridge"
+    ],
+    "t": [
+      "მაცივარი (მაცივარში)"
+    ]
   },
   "a2-u9-l19.titleEn": {
     "en": "Review",
