@@ -41,8 +41,8 @@ export const uz: Messages = {
   "landing.f1.body": "Har bir ibora ovozlashtirilgan, shuning uchun č, ľ va ô tovushlarini birinchi kundanoq eshitib oʻrganasiz.",
   "landing.f2.title": "Ovoz chiqarib gapiring",
   "landing.f2.body": "Iborani ayting va talaffuzingizga darhol baho oling.",
-  "landing.f3.title": "Kuniga besh daqiqa",
-  "landing.f3.body": "Qisqa darslar, ketma-ket kunlar va XP sizni har kuni qaytib kelishga undaydi. Kurs CEFR A1 darajasiga moslab tuzilgan.",
+  "landing.f3.title": "Kuniga 30 daqiqa",
+  "landing.f3.body": "Qisqa darslar va oʻtilgan materialni rejali takrorlash. Kurs CEFR A1 va A2 darajalarini qamrab oladi.",
 
   // Learning path
   "path.signup.title": "Slovak tilini bepul oʻrganishni boshlang",

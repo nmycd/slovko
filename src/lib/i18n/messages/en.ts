@@ -41,8 +41,8 @@ export const en = {
   "landing.f1.body": "Every phrase is voiced, so you learn the sounds of č, ľ and ô from day one.",
   "landing.f2.title": "Speak out loud",
   "landing.f2.body": "Say the phrase and get instant feedback on your pronunciation.",
-  "landing.f3.title": "Five minutes a day",
-  "landing.f3.body": "Short lessons, streaks and XP keep you coming back. Built around the CEFR A1 level.",
+  "landing.f3.title": "30 minutes a day",
+  "landing.f3.body": "Short lessons and a planned review of what you've covered. The course spans the CEFR A1 and A2 levels.",
 
   // Learning path
   "path.signup.title": "Start learning Slovak for free",
