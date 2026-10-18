@@ -21,7 +21,8 @@ export function LoginForm() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
-  const [message, setMessage] = useState<{ kind: "error" | "info"; text: string } | null>(
+  // "taken": a sign-up for an email that already has an account (offers to sign in instead).
+  const [message, setMessage] = useState<{ kind: "error" | "info" | "taken"; text: string } | null>(
     params.get("error") ? { kind: "error", text: t("login.linkError") } : null,
   );
 
@@ -66,6 +67,11 @@ export function LoginForm() {
     setBusy(false);
     if (error) {
       setMessage({ kind: "error", text: error.message });
+    } else if (mode === "signup" && data.user?.identities?.length === 0) {
+      // Supabase answers a sign-up for an email that already has an account with a stand-in
+      // user (no identities, no error, no email sent), so as not to reveal who's registered.
+      // A learning app gains more from saying so than it risks.
+      setMessage({ kind: "taken", text: t("login.emailTaken") });
     } else if (mode === "signup" && !data.session) {
       setMessage({ kind: "info", text: t("login.checkEmail") });
     } else {
@@ -114,8 +120,23 @@ export function LoginForm() {
           className="w-full rounded-xl border-[1.5px] border-border-strong bg-bg px-4 py-3 outline-none focus:border-accent"
         />
         {message && (
-          <p className={`text-sm font-bold ${message.kind === "error" ? "text-bad" : "text-ok-dark"}`}>
+          <p className={`text-sm font-bold ${message.kind === "info" ? "text-ok-dark" : "text-bad"}`}>
             {message.text}
+            {message.kind === "taken" && (
+              <>
+                {" "}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMode("signin");
+                    setMessage(null);
+                  }}
+                  className="font-semibold text-brand underline-offset-2 hover:underline"
+                >
+                  {t("login.toSignIn")}
+                </button>
+              </>
+            )}
           </p>
         )}
         <button type="submit" disabled={busy} className="btn w-full">

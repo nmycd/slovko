@@ -229,6 +229,7 @@ export const uz: Messages = {
   "login.continue": "Oʻrganishni davom ettirish",
   "login.linkError": "Bu kirish havolasi ishlamadi. Qayta urinib koʻring.",
   "login.checkEmail": "Hisobingizni tasdiqlash uchun elektron pochtangizni tekshiring.",
+  "login.emailTaken": "Bu elektron pochta bilan hisob allaqachon mavjud.",
   "login.title.fromLesson": "Oʻrganishni boshlash uchun tizimga kiring",
   "login.title.signIn": "Yana xush kelibsiz",
   "login.title.signUp": "Bepul hisob yarating",

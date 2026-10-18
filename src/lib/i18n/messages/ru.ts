@@ -220,6 +220,7 @@ export const ru: Messages = {
   "login.continue": "Продолжить обучение",
   "login.linkError": "Эта ссылка для входа не сработала. Попробуйте ещё раз.",
   "login.checkEmail": "Проверьте почту, чтобы подтвердить аккаунт.",
+  "login.emailTaken": "Аккаунт с этой почтой уже существует.",
   "login.title.fromLesson": "Войдите, чтобы начать обучение",
   "login.title.signIn": "С возвращением",
   "login.title.signUp": "Создайте бесплатный аккаунт",

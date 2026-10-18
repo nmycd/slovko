@@ -229,6 +229,7 @@ export const ka: Messages = {
   "login.continue": "სწავლის გაგრძელება",
   "login.linkError": "შესვლის ბმულმა არ იმუშავა. სცადეთ ხელახლა.",
   "login.checkEmail": "ანგარიშის დასადასტურებლად შეამოწმეთ ელფოსტა.",
+  "login.emailTaken": "ამ ელფოსტით ანგარიში უკვე არსებობს.",
   "login.title.fromLesson": "შედით, რომ სწავლა დაიწყოთ",
   "login.title.signIn": "კეთილი იყოს თქვენი დაბრუნება",
   "login.title.signUp": "შექმენით უფასო ანგარიში",

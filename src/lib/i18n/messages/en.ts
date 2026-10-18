@@ -229,6 +229,7 @@ export const en = {
   "login.continue": "Continue learning",
   "login.linkError": "That sign-in link didn't work. Try again.",
   "login.checkEmail": "Check your email to confirm your account.",
+  "login.emailTaken": "This email already has an account.",
   "login.title.fromLesson": "Sign in to start learning",
   "login.title.signIn": "Welcome back",
   "login.title.signUp": "Create your free account",

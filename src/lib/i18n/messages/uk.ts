@@ -220,6 +220,7 @@ export const uk: Messages = {
   "login.continue": "Продовжити навчання",
   "login.linkError": "Це посилання для входу не спрацювало. Спробуйте ще раз.",
   "login.checkEmail": "Перевірте пошту, щоб підтвердити акаунт.",
+  "login.emailTaken": "Акаунт із цією поштою вже існує.",
   "login.title.fromLesson": "Увійдіть, щоб почати навчання",
   "login.title.signIn": "З поверненням",
   "login.title.signUp": "Створіть безкоштовний акаунт",
