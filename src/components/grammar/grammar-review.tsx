@@ -7,6 +7,7 @@ import { useApp } from "@/components/app-provider";
 import { ChevronDownIcon, CloseIcon, LockIcon } from "@/components/icons";
 import { GrammarView } from "@/components/lesson/exercises";
 import { VolumeSlider } from "@/components/lesson/volume-slider";
+import { logGrammarOpened } from "@/lib/analytics";
 import { courseById, courseOpen, type CourseId } from "@/lib/course/courses";
 import type { GrammarExercise, LessonOutline } from "@/lib/course/types";
 import { unlockAllLessons } from "@/lib/env";
@@ -131,17 +132,27 @@ export function GrammarFrame({
  * text is what's being reviewed); a Premium unit's need Premium.
  */
 export function GrammarCards({
+  lessonId,
   level,
   premiumUnit,
   cards,
 }: {
+  lessonId: string;
   level: string;
   premiumUnit: boolean;
   /** The lesson's grammar cards in each native language. */
   cards: Record<Locale, GrammarExercise[]>;
 }) {
   const { isPremium, locale, t } = useApp();
-  if (premiumUnit && !isPremium && !unlockAllLessons) {
+  const locked = premiumUnit && !isPremium && !unlockAllLessons;
+  // Tester analytics: which grammar lessons are looked up again (once per visit).
+  const logged = useRef<string | null>(null);
+  useEffect(() => {
+    if (locked || logged.current === lessonId) return;
+    logged.current = lessonId;
+    logGrammarOpened(lessonId);
+  }, [locked, lessonId]);
+  if (locked) {
     return (
       <div>
         <h1 className="flex items-center gap-2 text-2xl">

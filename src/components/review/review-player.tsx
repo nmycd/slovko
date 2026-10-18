@@ -8,16 +8,25 @@ import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, CheckIcon, CloseIcon, RewindIcon } from "@/components/icons";
-import type { Resolution } from "@/components/lesson/exercises";
+import type { Answer, Resolution } from "@/components/lesson/exercises";
 import { Screen, Stat, Step } from "@/components/lesson/lesson-player";
 import { VolumeSlider } from "@/components/lesson/volume-slider";
 import { formatWhen } from "@/components/review/when";
+import { useRun, useShownClock } from "@/lib/analytics";
 import { playSlovak, preloadLesson } from "@/lib/audio";
 import { courseOf, courseOpen } from "@/lib/course/courses";
 import type { Exercise } from "@/lib/course/types";
 import type { Locale, Translate } from "@/lib/i18n";
 import type { ReviewItem } from "@/lib/review/items";
-import { buildSession, nextDue, ratingFor, withoutAudio, type Drill, type SessionCard } from "@/lib/review/session";
+import {
+  buildSession,
+  nextDue,
+  ratingFor,
+  reviewCounts,
+  withoutAudio,
+  type Drill,
+  type SessionCard,
+} from "@/lib/review/session";
 import { addRecallCards, getReviewCards, loadReviewDeck, recordAnswer, useReviewDeck } from "@/lib/review/store";
 
 /**
@@ -69,6 +78,19 @@ function Session({ deck }: { deck: ReviewItem[] }) {
   const [movedAny, setMovedAny] = useState(false);
   const [earned, setEarned] = useState(0);
 
+  // Tester analytics: the session (with the backlog it started from), and each answer.
+  const run = useRun(
+    () =>
+      cards.length
+        ? { kind: "review", total: cards.length, detail: reviewCounts(getReviewCards(), startedAt) }
+        : null,
+    () => {
+      const at = queue[pos];
+      return at ? { position: at.index + 1, exercise: shownExercise(at), retry: at.retry } : null;
+    },
+  );
+  const shownFor = useShownClock(`${queue[pos]?.key}-${audioOff}`);
+
   const pictures = useMemo(
     () => cards.flatMap((c) => items.get(c.itemId)!.picture ?? []),
     [cards, items],
@@ -85,6 +107,12 @@ function Session({ deck }: { deck: ReviewItem[] }) {
   // With pictures, the wider frame lessons with pictures use (see the lesson player).
   const frame = pictures.length ? "max-w-6xl px-4 lg:px-8" : "max-w-3xl px-4";
 
+  /** The exercise a queue item asks, in the learner's language. */
+  function shownExercise(at: Item): Exercise {
+    const c = cards[at.index];
+    return exerciseFor(c, audioOff ? (withoutAudio[c.drill] ?? c.drill) : c.drill, items, locale, t);
+  }
+
   if (!cards.length) return <NothingDue t={t} locale={locale} />;
   if (done) return <Done right={right} total={cards.length} xp={earned} saturated={!movedAny} t={t} />;
 
@@ -92,10 +120,26 @@ function Session({ deck }: { deck: ReviewItem[] }) {
   const card = cards[item.index];
   const word = items.get(card.itemId)!;
   const asked: Drill = audioOff ? (withoutAudio[card.drill] ?? card.drill) : card.drill;
+  const exercise = shownExercise(item);
+  const log = (result: Resolution | null, answer?: Answer, rating?: number) =>
+    run?.answer({
+      exercise,
+      result,
+      answer,
+      position: item.index + 1,
+      retry: item.retry,
+      ms: shownFor(),
+      lessonId: word.lessons[0],
+      drill: asked,
+      rating,
+    });
 
-  function onGraded(r: Resolution) {
-    if (!item.retry) {
-      if (recordAnswer(card.cardId, ratingFor(card.direction, card.drill, asked, r))) setMovedAny(true);
+  function onGraded(r: Resolution, answer: Answer) {
+    // Second tries are practice only: graded already, and not rated.
+    const rating = item.retry ? undefined : ratingFor(card.direction, card.drill, asked, r);
+    log(r, answer, rating);
+    if (rating !== undefined) {
+      if (recordAnswer(card.cardId, rating)) setMovedAny(true);
       if (r.correct) setRight((n) => n + 1);
       // A miss comes back once at the end, as in lessons (practice only: it's graded already).
       if (!r.correct) setQueue((q) => [...q, { index: item.index, key: `${item.key}r`, retry: true }]);
@@ -109,6 +153,7 @@ function Session({ deck }: { deck: ReviewItem[] }) {
     const xp = right / cards.length >= PASS && movedAny ? XP : 0;
     if (xp) earnXp(xp);
     setEarned(xp);
+    run?.finish(Math.round((right / cards.length) * 100));
     addRecallCards(); // words recognised in this session may be ready to recall
     setDone(true);
   }
@@ -136,16 +181,23 @@ function Session({ deck }: { deck: ReviewItem[] }) {
 
       <Step
         key={`${item.key}-${asked}-${locale}`}
-        exercise={exerciseFor(card, asked, items, locale, t)}
+        exercise={exercise}
         illustration={word.picture}
         // A picture of the word would give its meaning away: shown once that's answered.
         pictureAfterAnswer={card.direction === "recognize"}
         frame={frame}
         nav={null}
+        report={{ source: "review", lessonId: word.lessons[0] }}
         skip={
           asked !== card.drill || !withoutAudio[card.drill]
             ? undefined
-            : { label: t("review.cantListen"), onSkip: () => setAudioOff(true) }
+            : {
+                label: t("review.cantListen"),
+                onSkip: () => {
+                  log(null);
+                  setAudioOff(true);
+                },
+              }
         }
         onGraded={onGraded}
         onNext={next}

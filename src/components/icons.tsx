@@ -200,3 +200,13 @@ export function TextIcon(props: IconProps) {
     </svg>
   );
 }
+
+/** "Report a problem" on an exercise. */
+export function FlagIcon(props: IconProps) {
+  return (
+    <svg {...svg(props)} fill="none" stroke="currentColor" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round">
+      <path d="M5 21.5V3.5" />
+      <path d="M5 4h12.5l-3 4.75 3 4.75H5" />
+    </svg>
+  );
+}

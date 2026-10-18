@@ -8,8 +8,10 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { CheckIcon, CloseIcon, PencilIcon, MicIcon } from "@/components/icons";
+import type { Answer, Resolution } from "@/components/lesson/exercises";
 import { Screen, Stat, Step } from "@/components/lesson/lesson-player";
 import { VolumeSlider } from "@/components/lesson/volume-slider";
+import { useRun, useShownClock } from "@/lib/analytics";
 import { preloadLesson } from "@/lib/audio";
 import { courseOf, courseOpen } from "@/lib/course/courses";
 import type { Exercise } from "@/lib/course/types";
@@ -79,14 +81,26 @@ function Session({
 
   useEffect(() => preloadLesson(cards.map((c) => c.sk)), [cards]);
 
+  // Tester analytics: the session, and each answer.
+  const run = useRun(
+    () => (cards.length ? { kind, total: cards.length } : null),
+    () => (cards[pos] ? { position: pos + 1, exercise: practiceExercise(cards[pos]), retry: false } : null),
+  );
+  const shownFor = useShownClock(String(pos));
+
+  function practiceExercise(card: PracticeItem): Exercise {
+    return kind === "writing"
+      ? { id: card.id, type: "listen", sk: card.sk, en: card.en[locale] }
+      : { id: card.id, type: "speak", sk: card.sk, en: card.en[locale] };
+  }
+
   if (!cards.length) return <Nothing kind={kind} t={t} />;
   if (done) return <Done kind={kind} right={right} total={graded} onAgain={onAgain} t={t} />;
 
   const card = cards[pos];
-  const exercise: Exercise =
-    kind === "writing"
-      ? { id: card.id, type: "listen", sk: card.sk, en: card.en[locale] }
-      : { id: card.id, type: "speak", sk: card.sk, en: card.en[locale] };
+  const exercise = practiceExercise(card);
+  const log = (result: Resolution | null, answer?: Answer) =>
+    run?.answer({ exercise, result, answer, position: pos + 1, retry: false, ms: shownFor(), lessonId: card.lessonId });
 
   return (
     <div className="flex min-h-dvh flex-col">
@@ -116,18 +130,30 @@ function Session({
         lessonId={card.lessonId}
         frame={frame}
         nav={null}
+        report={{ source: "practice", lessonId: card.lessonId }}
         // Pronunciation practice is all speaking: not able to speak now ends it, back to the path.
         skip={
           kind === "pronunciation"
-            ? { label: t("practice.cantSpeak"), onSkip: () => router.push("/learn", { scroll: false }) }
+            ? {
+                label: t("practice.cantSpeak"),
+                onSkip: () => {
+                  log(null);
+                  router.push("/learn", { scroll: false });
+                },
+              }
             : undefined
         }
-        onGraded={(r) => {
+        onGraded={(r, answer) => {
+          log(r, answer);
           if (r.skipped) return;
           setGraded((n) => n + 1);
           if (r.correct) setRight((n) => n + 1);
         }}
-        onNext={() => (pos + 1 < cards.length ? setPos(pos + 1) : setDone(true))}
+        onNext={() => {
+          if (pos + 1 < cards.length) return setPos(pos + 1);
+          run?.finish(graded ? Math.round((right / graded) * 100) : 100);
+          setDone(true);
+        }}
       />
     </div>
   );

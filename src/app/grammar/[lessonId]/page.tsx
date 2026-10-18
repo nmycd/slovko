@@ -38,6 +38,6 @@ async function Grammar({ params }: { params: Promise<{ lessonId: string }> }) {
     ]),
   ) as Record<Locale, GrammarExercise[]>;
   return (
-    <GrammarCards level={found.course.level} premiumUnit={found.unit.premium} cards={cards} />
+    <GrammarCards lessonId={lessonId} level={found.course.level} premiumUnit={found.unit.premium} cards={cards} />
   );
 }

@@ -29,6 +29,7 @@ browser's speech synthesis and speaking exercises can be skipped.
 | `src/components/lesson/` | Lesson player and the exercise types: intro and grammar cards, choice, fill, build, listen, match, speak. |
 | `src/components/app-provider.tsx` | Auth session, XP, streak, completed lessons; syncs to Supabase when signed in. |
 | `src/app/api/tts` | Course audio, served from the Supabase Storage cache (`npm run generate:audio` fills it). Only course phrases are accepted. |
+| `src/lib/analytics.ts` | Tester analytics: answers, lesson starts, finishes and quits, and problem reports, batched to Supabase (`answer_events`, `lesson_events`, `problem_reports`). What's logged and the queries to read it: [ANALYTICS.md](ANALYTICS.md). |
 | `src/app/api/stt` | ElevenLabs speech-to-text (Scribe), biased towards the expected sentence's words. Requires sign-in, with hidden per-user and monthly caps (`src/lib/stt-quota.ts`). Each answer is logged (no audio) in `stt_attempts`. |
 | `src/app/api/stripe/*` | Checkout, customer portal, webhook. |
 | `supabase/migrations/` | Database schema with RLS. |

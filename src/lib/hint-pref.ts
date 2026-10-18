@@ -24,6 +24,9 @@ const hintStore = createStore<boolean>(
   },
 );
 
+/** Whether the hint is on now, outside React. */
+export const hintOn = (): boolean => hintStore.get();
+
 /** The hint's on/off state and its setter, remembered across exercises and visits. */
 export function useHint(): [boolean, (on: boolean) => void] {
   const on = useSyncExternalStore(hintStore.subscribe, hintStore.get, () => false);

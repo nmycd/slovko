@@ -24,8 +24,10 @@ import {
   type Answer,
   type Resolution,
 } from "@/components/lesson/exercises";
+import { ReportButton, ReportDialog } from "@/components/lesson/report-problem";
 import { RichText } from "@/components/lesson/rich-text";
 import { VolumeSlider } from "@/components/lesson/volume-slider";
+import { reportProblem, useRun, useShownClock, type ReportFrom } from "@/lib/analytics";
 import { checkBuiltAnswer, checkMemorized, checkSpelled, checkTyped, shuffle, toTiles } from "@/lib/answers";
 import { playSlovak, preloadLesson, stopSlovak, type Clip } from "@/lib/audio";
 import { courseById, courseOpen, type CourseId } from "@/lib/course/courses";
@@ -265,10 +267,30 @@ function Player({
   const item = queue[pos];
   const exercise = lesson.exercises[item.index];
 
+  // Tester analytics: the run through the lesson, and each answer with its time.
+  const run = useRun(
+    () =>
+      lookUp === null && phase === "playing"
+        ? {
+            kind: "lesson",
+            lessonKind: lesson.kind ?? "vocab",
+            course: courseId,
+            unit: place.unit,
+            lessonId,
+            total: lesson.exercises.length,
+          }
+        : null,
+    () => ({ position: item.index + 1, exercise, retry: item.retry }),
+  );
+  const shownFor = useShownClock(item.key);
+  const logAnswer = (result: Resolution | null, answer?: Answer, tiles?: string[]) =>
+    run?.answer({ exercise, result, answer, tiles, position: item.index + 1, retry: item.retry, ms: shownFor() });
+
   function onGraded(r: Resolution, answer: Answer, tiles: string[], order: number[]) {
     // Dev mode can answer an exercise again; only its first answer counts.
     const first = !history[item.key]?.result;
     setHistory((h) => ({ ...h, [item.key]: { answer, tiles, order, result: r } }));
+    if (first) logAnswer(r, answer, tiles);
     if (r.skipped) return;
     if (!item.retry && first) {
       stats.current.graded++;
@@ -295,6 +317,7 @@ function Player({
     const score = graded ? Math.round((right / graded) * 100) : 100;
     const xp = 10 + (score === 100 ? 5 : 0);
     completeLesson(lessonId, score, xp);
+    run?.finish(score);
     markSeen(lesson.exercises.flatMap(taughtItemIds)); // all of it, even cards skipped past
     setSummary({ xp, score, seconds: Math.round((Date.now() - startedAt) / 1000) });
     setPhase("done");
@@ -405,7 +428,19 @@ function Player({
           initial={history[shown.key]}
           review={reviewing}
           dev={dev}
+          report={{ source: "lesson", lessonId: lesson.id }}
           nextLabel={reviewing ? t("lesson.backTo", { n: item.index + 1 }) : undefined}
+          skip={
+            !reviewing && exercise.type === "speak"
+              ? {
+                  label: t("lesson.cantSpeak"),
+                  onSkip: () => {
+                    logAnswer(null);
+                    next();
+                  },
+                }
+              : undefined
+          }
           nav={
             <StepNav
               queue={queue}
@@ -443,6 +478,7 @@ export function Step({
   nextLabel,
   nav,
   skip,
+  report,
   onGraded,
   onNext,
 }: {
@@ -466,6 +502,8 @@ export function Step({
   nav: React.ReactNode;
   /** A way out of this exercise other than answering (default: "Can't speak now" on speaking). */
   skip?: { label: string; onSkip: () => void };
+  /** Where the exercise is from, for "Report a problem" (none: no report button). */
+  report?: ReportFrom;
   onGraded: (r: Resolution, answer: Answer, tiles: string[], order: number[]) => void;
   onNext: () => void;
 }) {
@@ -491,6 +529,8 @@ export function Step({
           ? ex.questions.flatMap((q) => (q.options ? shuffle(q.options.map((_, i) => i)) : [0, 1]))
           : [],
   );
+
+  const [reporting, setReporting] = useState(false);
 
   // Teaching cards have no answer: just Continue.
   // Leaving an exercise silences its audio (e.g. the answer read out after Check).
@@ -616,7 +656,14 @@ export function Step({
         onAnswerAgain={dev && !review ? answerAgain : undefined}
         onSkip={skip?.onSkip ?? (ex.type === "speak" && !review ? onNext : undefined)}
         skipLabel={skip?.label}
+        onReport={report && (() => setReporting(true))}
       />
+      {reporting && report && (
+        <ReportDialog
+          onSend={(reason, note) => reportProblem(report, { exercise: ex, reason, note, answer, tiles, result })}
+          onClose={() => setReporting(false)}
+        />
+      )}
     </>
   );
 }
@@ -634,6 +681,7 @@ function Footer({
   onAnswerAgain,
   onSkip,
   skipLabel,
+  onReport,
 }: {
   frame: string;
   result: Resolution | null;
@@ -649,6 +697,8 @@ function Footer({
   onAnswerAgain?: () => void;
   onSkip?: () => void;
   skipLabel?: string;
+  /** Opens "Report a problem". */
+  onReport?: () => void;
 }) {
   const { t } = useApp();
   const [word] = useState(() => praise[Math.floor(Math.random() * praise.length)]);
@@ -713,6 +763,7 @@ function Footer({
                 )}
                 {ruleOpen && result.rule && <RuleSheet rule={result.rule} onClose={() => setRuleOpen(false)} />}
               </div>
+              {onReport && <ReportButton onClick={onReport} className="-my-1 ml-auto self-start sm:ml-0" />}
             </div>
             {onAnswerAgain && (
               <button type="button" onClick={onAnswerAgain} className="btn btn-ghost w-full sm:ml-auto sm:w-auto">
@@ -737,6 +788,7 @@ function Footer({
     <>
       <footer className="border-t border-border">
         <div className={`mx-auto flex flex-wrap items-center gap-x-6 gap-y-3 py-3 sm:py-6 ${frame}`}>
+          {onReport && <ReportButton onClick={onReport} className="-mx-2" />}
           {onSkip && (
             <button type="button" onClick={onSkip} className="btn btn-ghost">
               {skipLabel ?? t("lesson.cantSpeak")}

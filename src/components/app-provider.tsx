@@ -2,6 +2,7 @@
 
 import type { SupabaseClient, User } from "@supabase/supabase-js";
 import { createContext, useContext, useEffect, useState, useSyncExternalStore } from "react";
+import { connectAnalytics, disconnectAnalytics, logBacklog } from "@/lib/analytics";
 import { defaultLocale, isLocale, translator, type Locale, type Translate } from "@/lib/i18n";
 import { localeStore, savedLocale } from "@/lib/i18n/locale-store";
 import {
@@ -89,16 +90,19 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         setProfile(null);
         progressStore.set(EMPTY_PROGRESS);
         disconnectReviewAccount();
+        disconnectAnalytics();
       }
       if (session?.user && (event === "INITIAL_SESSION" || event === "SIGNED_IN")) {
         const userId = session.user.id;
         // Deferred: Supabase calls inside this callback can deadlock the auth lock.
         setTimeout(async () => {
+          connectAnalytics(supabase, userId);
           const profile = await mergeAccountProgress(supabase, userId);
           // Fall back to a free profile so nothing waits forever if the row is missing.
           setProfile(profile ?? { is_premium: false, display_name: null });
           await syncLocale(supabase, userId, profile?.native_language);
           await connectReviewAccount(supabase, userId);
+          logBacklog();
         }, 0);
       }
     });

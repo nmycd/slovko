@@ -25,6 +25,14 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   on 2026-10-14. In Google AI Studio, delete the unused one (the free-tier key
   starting `AQ.`) and rotate the live one, then update `GEMINI_API_KEY` in
   `.env.local`. It's used only by the local illustration tools, never on Vercel.
+- [ ] **Tell testers what's recorded.** Since October 2026 the app logs every
+  answer, lesson start, finish and quit, and problem reports, for calibrating
+  the course (ANALYTICS.md). Send testers the paragraph in ANALYTICS.md,
+  *Consent*, with their invitation. Every signed-in account is logged, not
+  only testers: before anyone else signs up, the privacy policy has to cover it
+  (see *Legal pages*). Retention: 180 days, reports a year (a daily `pg_cron`
+  job); a tester who asks to be deleted is deleted with their account in
+  Supabase → Authentication.
 - [ ] **Contact form emails (Resend).** Messages are stored in Supabase
   (`contact_messages`); read them in the Supabase table editor. To also get
   each one by email: create a Resend API key, and on Vercel set
@@ -54,8 +62,9 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   payments.
 - [ ] **Stripe live mode:** live keys and prices, plus a live webhook endpoint
   and its secret, all set on the production host.
-- [ ] **Legal pages:** privacy policy (we store emails, progress and contact
-  messages; EU users), terms of service, and a refund and cancellation policy
+- [ ] **Legal pages:** privacy policy (we store emails, progress, contact
+  messages, spoken answers as text and tester analytics, see ANALYTICS.md; EU
+  users), terms of service, and a refund and cancellation policy
   (Stripe expects one). Link them in the footer. Decide on a cookie notice: the
   app only uses its own functional storage today.
 
@@ -87,9 +96,15 @@ push to `main`). After changing a Vercel environment variable, redeploy.
 - **No automated tests or CI.** Checks are `npm run validate:course`,
   `npm run i18n:sync -- --check`, `npx tsc --noEmit` and `npx eslint src`, all
   run by hand. Worth a small GitHub Actions workflow running those on push.
-- **No error tracking or analytics.** Production errors are only visible in
-  Vercel's logs. Consider Sentry (or Vercel's own tools) and privacy-friendly
-  analytics.
+- **No error tracking.** Production errors are only visible in Vercel's logs.
+  Consider Sentry (or Vercel's own tools). Usage analytics are the tester
+  tables (ANALYTICS.md), nothing on pages or traffic.
+- **Tester analytics are written straight from the browser.** Rows are checked
+  (insert only, own account, lengths and values), but nothing limits how many
+  an account sends; fine for testers, worth a rate limit or a server route if
+  sign-ups open. The device's outbox is shared by its tabs (the last to save
+  wins), so a tab closed while offline can lose a few events. There's no
+  self-service account deletion, so deleting a learner's data is by hand.
 - **Light only.** Dark mode was dropped in the Ivory & Sage redesign, because
   the illustrations blend into a light page. Supporting dark mode would need a
   design for the pictures (a paper card behind them, say). The previous design
