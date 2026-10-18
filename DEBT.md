@@ -140,6 +140,16 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   reached and never lock what follows, and unit completion, the course percentage
   and the word-review unlock leave them out. To undo it all, revert both commits, or
   check out the tag `pre-writing-practice`. Then rerun `npm run plan:spelling`.
+- **The landing page's story section is an experiment** (October 2026). The
+  made-up "Translate" card at the top is now lesson 1's real "Emma walks into a
+  bakery" exercise, played with the lesson's own `Step`. Below the hero sit a story
+  strip and a cast row. The strip shows eight lesson pictures from A1 unit 1 to A2
+  unit 10, each with its Slovak line and a caption; the last fades out under
+  "…and N more lessons". The cast row has six portraits cropped from our pictures
+  (`public/landing/`). The section lives in `src/components/landing-story.tsx`,
+  `landing-demo.tsx`, the landing page and the `landing.try/story/cast` messages.
+  Its Uzbek and Georgian captions haven't been read by a native speaker. To undo
+  it, revert its one commit (the one right after the tag `pre-landing-story`).
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by
   AI, plus editorial passes. As of October 2026: English read and fine,

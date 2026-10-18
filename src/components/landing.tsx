@@ -4,6 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, MicIcon, SpeakerIcon } from "@/components/icons";
+import { TryIt, type Demo } from "@/components/landing-demo";
+import { CastRow, StoryStrip, type StoryFrame } from "@/components/landing-story";
 import { SignedInRedirect } from "@/components/signed-in-redirect";
 import { featuredEndorsement, type Endorsement } from "@/lib/endorsement";
 import type { MessageKey } from "@/lib/i18n";
@@ -14,15 +16,13 @@ const features: { icon: typeof SpeakerIcon; title: MessageKey; body: MessageKey 
   { icon: BoltIcon, title: "landing.f3.title", body: "landing.f3.body" },
 ];
 
-export function Landing() {
+export function Landing({ demo, story, moreLessons }: { demo: Demo; story: StoryFrame[]; moreLessons: number }) {
   const { t } = useApp();
-  const tiles = t("landing.demo.tiles").split("|");
-  const selected = new Set(t("landing.demo.selected").split(",").map(Number));
   return (
-    <div className="mx-auto max-w-5xl px-4">
+    <>
       <SignedInRedirect to="/learn" />
-      <section className="grid items-center gap-10 py-14 md:grid-cols-2 md:py-24">
-        <div className="order-2 md:order-1">
+      <section className="mx-auto grid max-w-5xl items-center gap-10 px-4 py-14 md:grid-cols-2 md:py-20">
+        <div>
           <h1 className="text-4xl leading-tight tracking-tight sm:text-5xl">
             {t("landing.title")}
             <br />
@@ -38,40 +38,28 @@ export function Landing() {
             </Link>
           </div>
         </div>
-        <div className="order-1 md:order-2">
-          <div className="card mx-auto max-w-sm rotate-1 p-6 shadow-[0_12px_32px_rgba(31,30,27,0.07)]">
-            <p className="text-sm font-semibold text-muted">
-              {t("landing.demo.label")}
-            </p>
-            <p className="mt-3 font-serif text-2xl font-medium">Dobrý deň!</p>
-            <div className="mt-5 flex flex-wrap gap-2">
-              {tiles.map((w, i) => (
-                <span key={w} className="tile px-3 py-2" data-state={selected.has(i) ? "selected" : undefined}>
-                  {w}
-                </span>
-              ))}
-            </div>
-            <div className="mt-6 rounded-xl bg-ok-soft p-3 font-semibold text-ok-dark">
-              Výborne! {t("landing.demo.correct")}
-            </div>
-          </div>
-        </div>
+        <TryIt demo={demo} />
       </section>
 
-      <section className="grid gap-4 pb-20 sm:grid-cols-3">
-        {features.map(({ icon: Icon, title, body }) => (
-          <div key={title} className="card p-5">
-            <Icon size={28} className="text-brand" />
-            <h2 className="mt-3 text-lg">{t(title)}</h2>
-            <p className="mt-1 text-muted">{t(body)}</p>
-          </div>
-        ))}
-      </section>
+      <StoryStrip frames={story} more={moreLessons} />
+      <CastRow />
 
-      <section className="pb-20">
-        <TeacherQuote endorsement={featuredEndorsement} />
-      </section>
-    </div>
+      <div className="mx-auto max-w-5xl px-4">
+        <section className="grid gap-4 pb-20 sm:grid-cols-3">
+          {features.map(({ icon: Icon, title, body }) => (
+            <div key={title} className="card p-5">
+              <Icon size={28} className="text-brand" />
+              <h2 className="mt-3 text-lg">{t(title)}</h2>
+              <p className="mt-1 text-muted">{t(body)}</p>
+            </div>
+          ))}
+        </section>
+
+        <section className="pb-20">
+          <TeacherQuote endorsement={featuredEndorsement} />
+        </section>
+      </div>
+    </>
   );
 }
 
