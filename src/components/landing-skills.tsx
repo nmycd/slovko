@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useLayoutEffect, useRef, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { GrammarView, ReadView, SpellView, type Answer } from "@/components/lesson/exercises";
 import type { Illustration } from "@/lib/course/illustrations";
@@ -61,7 +61,8 @@ export function SkillsBand({
         <h2 className="mt-2 max-w-2xl text-3xl leading-tight sm:text-4xl">{t("landing.skills.title")}</h2>
         <p className="mt-3 max-w-2xl text-lg text-muted">{t("landing.skills.body")}</p>
       </div>
-      <div className="mx-auto mt-10 grid max-w-5xl gap-x-6 gap-y-10 px-4 lg:grid-cols-3">
+      {/* Wide screens: the three pages break out of the column to the window's width. */}
+      <div className="mx-auto mt-10 grid max-w-5xl gap-x-6 gap-y-10 px-4 lg:max-w-none lg:grid-cols-3 lg:px-8 xl:gap-x-8 xl:px-12">
         <Panel
           label="path.kind.reading"
           place={`${reading.level} · ${t("path.unit", { n: reading.unit })}`}
@@ -132,9 +133,14 @@ function ReviewCard({ review }: { review: ReviewSample }) {
   );
 }
 
+/** The width a lesson page is drawn at before it's scaled to its frame (rem). */
+const PAGE_REM = 34;
+
 /**
- * A lesson page in miniature: drawn at a phone's width, scaled down to the column (`--s`)
- * and cut off at the bottom. Still live: what can be hovered, tapped or played still can.
+ * A lesson page in miniature: drawn about a phone's width (`PAGE_REM`), scaled to its
+ * frame (`--s`; never past its own size, so a wide frame gets a wider page) and cut off at
+ * the bottom. The frame keeps its proportions, so it shows as much of the page at any
+ * width. Still live: what can be hovered, tapped or played still can.
  */
 function Panel({
   label,
@@ -148,23 +154,42 @@ function Panel({
   children: React.ReactNode;
 }) {
   const { t } = useApp();
+  const frame = useRef<HTMLDivElement>(null);
+  // The scale for the frame's width, kept as it resizes (the classes are the first guess).
+  useLayoutEffect(() => {
+    const el = frame.current;
+    if (!el) return;
+    const fit = () => {
+      const rem = parseFloat(getComputedStyle(document.documentElement).fontSize);
+      el.style.setProperty("--s", String(Math.min(1, el.clientWidth / (PAGE_REM * rem))));
+    };
+    fit();
+    const observer = new ResizeObserver(fit);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
   return (
     <figure className="mx-auto w-full max-w-md lg:max-w-none">
-      <div className="card relative h-[36rem] overflow-hidden shadow-[0_12px_32px_rgba(31,30,27,0.07)]">
-        <p className="relative z-10 flex justify-between gap-3 border-b border-border bg-bg px-4 py-3 text-sm font-semibold text-muted">
+      <div
+        ref={frame}
+        className="card flex aspect-[3/5] flex-col overflow-hidden shadow-[0_12px_32px_rgba(31,30,27,0.07)] [--s:0.7] lg:[--s:0.62]"
+      >
+        <p className="flex justify-between gap-3 border-b border-border bg-bg px-4 py-3 text-sm font-semibold text-muted">
           <span>{t(label)}</span>
           <span>{place}</span>
         </p>
-        {/* Scaling makes it a group of its own: the page colour goes inside it, for the
-            pictures to blend into (.illustration). A page shorter than the frame sits in
-            its middle, as a lesson centres a short exercise. */}
-        <div
-          className="flex origin-top-left flex-col justify-center bg-bg p-4 [--s:0.72] sm:[--s:0.8] lg:[--s:0.62]"
-          style={{ width: "calc(100% / var(--s))", minHeight: "calc(33rem / var(--s))", scale: "var(--s)" }}
-        >
-          {children}
+        <div className="relative min-h-0 flex-1">
+          {/* Scaling makes it a group of its own: the page colour goes inside it, for the
+              pictures to blend into (.illustration). A page shorter than the frame sits in
+              its middle, as a lesson centres a short exercise. */}
+          <div
+            className="absolute top-0 left-0 flex origin-top-left flex-col justify-center bg-bg p-4"
+            style={{ width: "calc(100% / var(--s))", minHeight: "calc(100% / var(--s))", scale: "var(--s)" }}
+          >
+            {children}
+          </div>
+          <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-bg to-transparent" />
         </div>
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-bg to-transparent" />
       </div>
       <figcaption className="mt-3 text-muted">{t(caption)}</figcaption>
     </figure>
