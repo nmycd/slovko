@@ -102,3 +102,8 @@ export function withCompletedLesson(
     },
   };
 }
+
+/** Dev tools: back to no progress on this device (the daily goal stays). */
+export function resetProgress() {
+  progressStore.set((p) => ({ ...EMPTY_PROGRESS, dailyGoal: p.dailyGoal }));
+}

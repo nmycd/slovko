@@ -6,10 +6,12 @@ import { useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, CheckIcon, CrownIcon, FlameIcon } from "@/components/icons";
 import { LanguageSelect } from "@/components/language-picker";
+import { resetProgress } from "@/lib/progress-store";
+import { resetReviewCards } from "@/lib/review/store";
 
 export function AccountPanel() {
   const router = useRouter();
-  const { ready, user, isPremium, premiumKnown, progress, streak, signOut, authEnabled, t } = useApp();
+  const { ready, user, isPremium, premiumKnown, progress, streak, signOut, authEnabled, dev, t } = useApp();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -80,6 +82,8 @@ export function AccountPanel() {
         {error && <p className="mt-3 text-sm font-bold text-bad">{error}</p>}
       </div>
 
+      {dev && <DevTools />}
+
       <div className="card p-5">
         <h2 className="text-lg">{t("account.help.title")}</h2>
         <p className="mt-1 text-muted">{t("account.help.body")}</p>
@@ -98,6 +102,58 @@ export function AccountPanel() {
       >
         {t("account.signOut")}
       </button>
+    </div>
+  );
+}
+
+/**
+ * Dev accounts only, and not translated (like the lesson's Dev badge): wipe this account's
+ * progress, or mark every lesson complete. No backups. The server does the account's rows
+ * (/api/dev/progress); this device's copy is reset too, then a reload syncs afresh.
+ */
+function DevTools() {
+  const [busy, setBusy] = useState<"wipe" | "complete" | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  async function run(action: "wipe" | "complete") {
+    if (action === "wipe" && !confirm("Wipe all progress on this account: lessons, review cards, XP and streak? There's no undo.")) {
+      return;
+    }
+    setBusy(action);
+    setError(null);
+    const res = await fetch("/api/dev/progress", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ action }),
+    });
+    const body = (await res.json().catch(() => ({}))) as { error?: string };
+    if (!res.ok) {
+      setBusy(null);
+      setError(body.error ?? `Failed (${res.status})`);
+      return;
+    }
+    // Wiped here too, or the next sync would send this device's progress back up.
+    if (action === "wipe") {
+      resetProgress();
+      resetReviewCards();
+    }
+    // A reload syncs the account afresh (finished lessons also add their review cards).
+    window.location.reload();
+  }
+
+  return (
+    <div className="card p-5">
+      <h2 className="text-lg">Dev tools</h2>
+      <p className="mt-1 text-sm text-muted">This account only. No backups.</p>
+      <div className="mt-4 grid gap-2 sm:grid-cols-2">
+        <button type="button" disabled={busy !== null} onClick={() => run("complete")} className="btn btn-ghost">
+          {busy === "complete" ? "…" : "Complete everything"}
+        </button>
+        <button type="button" disabled={busy !== null} onClick={() => run("wipe")} className="btn btn-ghost text-bad">
+          {busy === "wipe" ? "…" : "Wipe progress"}
+        </button>
+      </div>
+      {error && <p className="mt-3 text-sm font-bold text-bad">{error}</p>}
     </div>
   );
 }

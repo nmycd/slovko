@@ -40,6 +40,11 @@ const reviewStore = createStore<ReviewState>(
 /** The cards as they are now, outside React. */
 export const getReviewCards = (): ReviewCards => reviewStore.get().cards;
 
+/** Dev tools: no review cards on this device. */
+export function resetReviewCards() {
+  reviewStore.set(EMPTY);
+}
+
 export function useReviewCards(): ReviewCards {
   return useSyncExternalStore(
     reviewStore.subscribe,
