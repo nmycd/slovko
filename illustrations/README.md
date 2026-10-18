@@ -199,5 +199,5 @@ Lekcia 6 and 9 have no title page in the scan. The answer key starts at PDF 152.
   picture (October 2026). The key is `GEMINI_API_KEY` in `.env.local`.
 - Style: three pages of Beatrice Alemagna's *On a Magical Do-Nothing Day* in
   `style-refs/` (git-ignored, from the PDF in the project root), sent with every
-  prompt ([gemini.ts](tools/gemini.ts)). Replace them with our own style sheet
-  before commercial use.
+  prompt ([gemini.ts](tools/gemini.ts)). The renders blend them with the course's
+  own setting into a look of their own (the owner's judgement, October 2026).

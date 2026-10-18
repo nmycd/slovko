@@ -887,9 +887,8 @@ These follow from the content; there's nothing to run.
   and anything quoted from them: a reading text's glossed meanings are written
   afresh, never taken from the glossaries' English.
 - The style references (`illustrations/style-refs/`): pages from Beatrice
-  Alemagna's *On a Magical Do-Nothing Day*. Fine for finding a look; before
-  commercial use, replace them with a style sheet made from our own renders
-  (see [DEBT.md](DEBT.md)).
+  Alemagna's *On a Magical Do-Nothing Day*, kept local; the renders' look is
+  their own.
 - API keys (`.env.local` only).
 
 ## Not covered yet

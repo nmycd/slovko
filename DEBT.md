@@ -195,10 +195,6 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   - **The pricing page** says "the first 2 units are free", A1's count; A2's
     free unit 1 isn't mentioned.
 - **Illustrations:**
-  - **Style references** are pages from Beatrice Alemagna's *On a Magical
-    Do-Nothing Day*, a living illustrator. They're fine for exploring a look,
-    but before commercial use, build our own style sheet from our renders and
-    stop sending her pages (`illustrations/tools/gemini.ts`).
   - **Grammar lessons are mostly unillustrated:** only 6 of 75 grammar cards
     have a picture. One picture per grammar lesson would cost about $1.40, one
     per card about $3.25.
