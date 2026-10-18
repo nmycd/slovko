@@ -2,8 +2,10 @@ import type { SVGProps } from "react";
 
 type IconProps = SVGProps<SVGSVGElement> & { size?: number };
 
+// `size` is in px at the base font size; set in rem so icons scale with the interface.
 function svg({ size = 24, ...props }: IconProps) {
-  return { width: size, height: size, viewBox: "0 0 24 24", "aria-hidden": true, ...props };
+  const rem = `${size / 16}rem`;
+  return { width: rem, height: rem, viewBox: "0 0 24 24", "aria-hidden": true, ...props };
 }
 
 export function FlameIcon(props: IconProps) {

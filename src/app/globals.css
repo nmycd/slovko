@@ -68,10 +68,11 @@ body {
 }
 
 @layer base {
-  /* Scale the whole interface up on large screens: everything is sized in rem,
-     so 16px up to ~1440px wide grows to 20px at ~2560px (1x to 1.25x). */
+  /* The whole interface's size: everything is sized in rem (icons too), so this scales
+     it all. 90% of the browser's default (the owner prefers the app as at 90% zoom),
+     growing on large screens: 14.4px up to ~1440px wide, 18px at ~2560px. */
   html {
-    font-size: clamp(100%, 0.357vw + 10.86px, 125%);
+    font-size: clamp(90%, 0.3213vw + 9.774px, 112.5%);
   }
 
   h1,
