@@ -21,7 +21,8 @@ export type StoryFrame = {
 /**
  * Emma and her friends across the course, A1's first lesson to late A2. The last frame
  * is half hidden behind how many lessons are left. Phones and tablets swipe through one
- * strip, the next frame peeking in; wide screens show two rows of four, A1 above A2.
+ * strip, the next frame peeking in; wide screens show two rows of four, A1 above A2, out
+ * of the page column to the window's width (as the "What's inside" pages above).
  */
 export function StoryStrip({ frames, more }: { frames: StoryFrame[]; more: number }) {
   const { t } = useApp();
@@ -32,7 +33,7 @@ export function StoryStrip({ frames, more }: { frames: StoryFrame[]; more: numbe
         <h2 className="mt-2 max-w-2xl text-3xl leading-tight sm:text-4xl">{t("landing.story.title")}</h2>
         <p className="mt-3 max-w-2xl text-lg text-muted">{t("landing.story.body")}</p>
       </div>
-      <ol className="mt-8 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] lg:mx-auto lg:grid lg:max-w-5xl lg:grid-cols-4 lg:gap-x-6 lg:gap-y-12 lg:overflow-visible">
+      <ol className="mt-8 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto px-4 pb-2 [scrollbar-width:none] lg:grid lg:grid-cols-4 lg:gap-x-6 lg:gap-y-12 lg:overflow-visible lg:px-8 xl:gap-x-8 xl:px-12">
         {frames.map((frame, i) => (
           <li key={frame.key} className="w-[78%] shrink-0 snap-start sm:w-[42%] lg:w-auto">
             <Frame frame={frame} more={i === frames.length - 1 ? more : undefined} />
@@ -61,7 +62,7 @@ function Frame({ frame, more }: { frame: StoryFrame; more?: number }) {
           }`}
         />
         {last && (
-          <p className="absolute inset-y-0 right-0 flex w-3/5 items-center justify-center text-center font-serif text-xl leading-snug font-medium text-brand">
+          <p className="absolute inset-y-0 right-0 flex w-3/5 items-center justify-center text-center font-serif text-xl leading-snug font-medium text-brand xl:text-2xl">
             {t("landing.story.more", { n: more })}
           </p>
         )}
