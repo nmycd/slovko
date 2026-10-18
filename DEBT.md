@@ -141,15 +141,18 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   and the word-review unlock leave them out. To undo it all, revert both commits, or
   check out the tag `pre-writing-practice`. Then rerun `npm run plan:spelling`.
 - **The landing page's story section is an experiment** (October 2026). The
-  made-up "Translate" card at the top is now lesson 1's real "Emma walks into a
-  bakery" exercise, played with the lesson's own `Step`. Below the hero sit a story
-  strip and a cast row. The strip shows eight lesson pictures from A1 unit 1 to A2
-  unit 10, each with its Slovak line and a caption; the last fades out under
-  "…and N more lessons". The cast row has six portraits cropped from our pictures
-  (`public/landing/`). The section lives in `src/components/landing-story.tsx`,
-  `landing-demo.tsx`, the landing page and the `landing.try/story/cast` messages.
-  Its Uzbek and Georgian captions haven't been read by a native speaker. To undo
-  it, revert its one commit (the one right after the tag `pre-landing-story`).
+  made-up "Translate" card at the top is now a real exercise from A2 unit 9 (Marek
+  opens the door to Veronika: "Vyzeráš krásne! Máš nové šaty?"), played with the
+  lesson's own `Step`: not a lesson-1 hello, so the page doesn't promise an easy
+  game. Below the hero sit a story strip and a cast row. The strip shows eight
+  lesson pictures from A1 unit 1 to A2 unit 10, each with its Slovak line and a
+  caption; the last fades out under "…and N more lessons". The cast row has six
+  portraits cropped from our pictures (`public/landing/`). The section lives in
+  `src/components/landing-story.tsx`, `landing-demo.tsx`, the landing page and the
+  `landing.try/story/cast` messages. Its Uzbek and Georgian captions haven't been
+  read by a native speaker. To undo it, revert its commits since the tag
+  `pre-landing-story` (`git log pre-landing-story.. -- src/components/landing-demo.tsx`
+  lists them).
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by
   AI, plus editorial passes. As of October 2026: English read and fine,

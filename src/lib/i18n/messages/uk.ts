@@ -14,7 +14,7 @@ export const uk: Messages = {
     "Короткі уроки, що ведуть від «Ahoj!» до справжніх розмов, — з озвученням носієм мови та вправами на вимову.",
   "landing.getStarted": "Почати",
   "landing.haveAccount": "У мене вже є акаунт",
-  "landing.try.label": "Спробуйте: вправа з уроку 1",
+  "landing.try.label": "Спробуйте справжню вправу",
   "landing.try.again": "Ще раз",
   "landing.story.eyebrow": "Одна історія, два роки",
   "landing.story.title": "Вивчайте словацьку разом з Еммою",

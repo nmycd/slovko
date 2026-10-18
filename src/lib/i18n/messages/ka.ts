@@ -17,7 +17,7 @@ export const ka: Messages = {
     "მოკლე გაკვეთილები, რომლებიც „Ahoj!“-დან ნამდვილ საუბრებამდე მიგიყვანთ — ენის მატარებლების გახმოვანებითა და ლაპარაკის ვარჯიშით.",
   "landing.getStarted": "დაწყება",
   "landing.haveAccount": "უკვე მაქვს ანგარიში",
-  "landing.try.label": "სცადეთ: სავარჯიშო პირველი გაკვეთილიდან",
+  "landing.try.label": "სცადეთ ნამდვილი სავარჯიშო",
   "landing.try.again": "კიდევ სცადეთ",
   "landing.story.eyebrow": "ერთი ამბავი, ორი წელი",
   "landing.story.title": "ისწავლეთ სლოვაკური ემასთან ერთად",

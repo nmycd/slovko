@@ -14,7 +14,7 @@ export const ru: Messages = {
     "Короткие уроки, которые ведут от «Ahoj!» к настоящим разговорам, — с озвучкой носителем языка и упражнениями на произношение.",
   "landing.getStarted": "Начать",
   "landing.haveAccount": "У меня уже есть аккаунт",
-  "landing.try.label": "Попробуйте: упражнение из урока 1",
+  "landing.try.label": "Попробуйте настоящее упражнение",
   "landing.try.again": "Ещё раз",
   "landing.story.eyebrow": "Одна история, два года",
   "landing.story.title": "Учите словацкий вместе с Эммой",

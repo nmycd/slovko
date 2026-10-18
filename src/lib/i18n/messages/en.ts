@@ -17,7 +17,7 @@ export const en = {
     "Bite-sized lessons that take you from “Ahoj!” to real conversations, with native audio and speaking practice.",
   "landing.getStarted": "Get started",
   "landing.haveAccount": "I already have an account",
-  "landing.try.label": "Try it: an exercise from lesson 1",
+  "landing.try.label": "Try a real exercise",
   "landing.try.again": "Try again",
   "landing.story.eyebrow": "One story, two years",
   "landing.story.title": "Learn Slovak alongside Emma",

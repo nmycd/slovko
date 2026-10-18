@@ -11,8 +11,8 @@ import type { Illustration } from "@/lib/course/illustrations";
 import type { Exercise } from "@/lib/course/types";
 import type { Locale } from "@/lib/i18n";
 
-/** An exercise from a lesson in every native language, with its picture. */
-export type Demo = { exercises: Record<Locale, Exercise>; picture: Illustration };
+/** An exercise from a lesson in every native language, with its picture and its place in the course. */
+export type Demo = { exercises: Record<Locale, Exercise>; picture: Illustration; level: string; unit: number };
 
 /**
  * A real exercise to play on the landing page, as the lesson plays it: answer, Check,
@@ -27,7 +27,12 @@ export function TryIt({ demo }: { demo: Demo }) {
 
   return (
     <div className="card overflow-hidden shadow-[0_12px_32px_rgba(31,30,27,0.07)]">
-      <p className="px-4 pt-4 text-sm font-semibold text-muted">{t("landing.try.label")}</p>
+      <p className="flex justify-between gap-3 px-4 pt-4 text-sm font-semibold text-muted">
+        <span>{t("landing.try.label")}</span>
+        <span>
+          {demo.level} · {t("path.unit", { n: demo.unit })}
+        </span>
+      </p>
       <Image
         src={demo.picture.src}
         width={demo.picture.width}

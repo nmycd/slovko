@@ -27,17 +27,22 @@ function storyFrame({ key, caption }: { key: string; caption: MessageKey }): Sto
   return { key, level: found.course.level, unit: found.unit.number, sk: ex.sk, picture, caption };
 }
 
-// The playable exercise at the top: Emma's first "Dobrý deň", in every native language.
-const demoLesson = "u1-l1";
-const demoId = "choice-dobry-den";
+// The playable exercise at the top, in every native language: a real one from late A2
+// (Marek opens the door to Veronika), not a first-lesson hello, so the page doesn't
+// promise a walk in the park.
+const demoLesson = "a2-u9-l15";
+const demoId = "choice-vyzeras-krasne-mas";
 
 export default function LandingPage() {
+  const found = findLesson(demoLesson);
   const variants = lessonVariants(demoLesson);
   const demo = Object.fromEntries(
     locales.map((l) => [l, variants?.[l].exercises.find((x) => x.id === demoId)]),
   ) as Record<Locale, Exercise | undefined>;
   const picture = lessonIllustrations(demoLesson)[demoId];
-  if (!picture || Object.values(demo).some((ex) => !ex)) throw new Error(`Landing: no exercise ${demoLesson}#${demoId}`);
+  if (!found || !picture || Object.values(demo).some((ex) => !ex)) {
+    throw new Error(`Landing: no exercise ${demoLesson}#${demoId}`);
+  }
 
   const frames = story.map(storyFrame);
   // Round down to tens: "…and 260 more lessons" (and one plural form in every language).
@@ -46,7 +51,12 @@ export default function LandingPage() {
 
   return (
     <Landing
-      demo={{ exercises: demo as Record<Locale, Exercise>, picture }}
+      demo={{
+        exercises: demo as Record<Locale, Exercise>,
+        picture,
+        level: found.course.level,
+        unit: found.unit.number,
+      }}
       story={frames}
       moreLessons={more}
     />

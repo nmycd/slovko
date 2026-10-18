@@ -17,7 +17,7 @@ export const uz: Messages = {
     "Qisqa darslar sizni «Ahoj!» deyishdan haqiqiy suhbatlargacha olib boradi: asl talaffuzdagi audio va gapirish mashqlari bilan.",
   "landing.getStarted": "Boshlash",
   "landing.haveAccount": "Menda allaqachon hisob bor",
-  "landing.try.label": "Sinab koʻring: 1-darsdagi mashq",
+  "landing.try.label": "Haqiqiy mashqni sinab koʻring",
   "landing.try.again": "Yana urinib koʻring",
   "landing.story.eyebrow": "Bitta hikoya, ikki yil",
   "landing.story.title": "Slovak tilini Emma bilan birga oʻrganing",
