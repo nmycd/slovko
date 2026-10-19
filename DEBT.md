@@ -56,6 +56,10 @@ push to `main`). After changing a Vercel environment variable, redeploy.
 
 ### Before taking real money
 
+- [ ] **End the tester phase.** Every signed-in account gets dev mode and Premium in
+  the app (`everyoneTests` in `src/lib/env.ts`). Set it to `false` before launch, so
+  Premium again means a subscription and dev mode only the accounts flagged for it.
+
 - [ ] **Leave Vercel Hobby.** Its terms forbid commercial use, so Stripe stays
   in test mode there. Move to Vercel Pro (about $20 a month) or a small droplet
   (about $6 a month, `next start` behind Caddy) before switching on live

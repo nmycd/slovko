@@ -3,6 +3,7 @@
 import type { SupabaseClient, User } from "@supabase/supabase-js";
 import { createContext, useContext, useEffect, useState, useSyncExternalStore } from "react";
 import { connectAnalytics, disconnectAnalytics, logBacklog } from "@/lib/analytics";
+import { everyoneTests } from "@/lib/env";
 import { defaultLocale, isLocale, translator, type Locale, type Translate } from "@/lib/i18n";
 import { localeStore, savedLocale } from "@/lib/i18n/locale-store";
 import {
@@ -38,7 +39,8 @@ type AppState = {
   premiumKnown: boolean;
   /**
    * Dev mode for lessons: every exercise can be opened and answered again. Set per
-   * account as app_metadata.dev in Supabase (only the service role can write it).
+   * account as app_metadata.dev in Supabase (only the service role can write it), or for
+   * every signed-in account during the tester phase (`everyoneTests`).
    */
   dev: boolean;
   authEnabled: boolean;
@@ -113,7 +115,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     document.documentElement.lang = locale;
   }, [locale]);
 
-  const isPremium = profile?.is_premium ?? false;
+  // The tester phase gives every signed-in account Premium and dev mode (lib/env).
+  const tester = everyoneTests && user !== null;
+  const isPremium = tester || (profile?.is_premium ?? false);
 
   const value: AppState = {
     ready,
@@ -121,7 +125,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     profile,
     isPremium,
     premiumKnown: (!supabase || sessionChecked) && (!user || profile !== null),
-    dev: user?.app_metadata?.dev === true,
+    dev: tester || user?.app_metadata?.dev === true,
     authEnabled: Boolean(supabase),
     authKnown: !supabase || sessionChecked,
     progress,

@@ -11,6 +11,14 @@ export const isSupabaseConfigured = Boolean(supabaseUrl && supabasePublishableKe
 /** Testing switch: every lesson opens, ignoring lesson order and Premium. Never set it in production. */
 export const unlockAllLessons = process.env.NEXT_PUBLIC_UNLOCK_ALL_LESSONS === "true";
 
+/**
+ * The tester phase (from October 2026): every signed-in account gets dev mode and Premium
+ * in the app, without touching its record, so app_metadata.dev keeps marking the real
+ * developers (the analytics leave those out, ANALYTICS.md) and is_premium the paying
+ * learners. Set to false to end it (DEBT.md, "Before taking real money").
+ */
+export const everyoneTests = true;
+
 /** Absolute site URL for redirects (Stripe, auth emails). */
 export function siteUrl(request?: Request): string {
   const configured = process.env.NEXT_PUBLIC_SITE_URL;

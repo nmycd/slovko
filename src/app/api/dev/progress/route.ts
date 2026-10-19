@@ -1,16 +1,20 @@
 import { NextResponse } from "next/server";
 import { allLessons } from "@/lib/course";
+import { everyoneTests } from "@/lib/env";
 import { getCurrentUser, getSupabaseAdmin } from "@/lib/supabase/server";
 
 /**
- * Dev accounts only (`app_metadata.dev`, which only the service role can set): wipe the
+ * Dev accounts only (`app_metadata.dev`, which only the service role can set, or every
+ * signed-in account during the tester phase, `everyoneTests`): wipe the
  * account's progress (lessons, review cards, XP and streak), or mark every lesson of
  * every course complete. No backups: these are test accounts. Learners can't delete
  * their own rows (no delete policies), hence the admin client here.
  */
 export async function POST(request: Request) {
   const user = await getCurrentUser();
-  if (user?.app_metadata?.dev !== true) return NextResponse.json({ error: "Dev accounts only" }, { status: 403 });
+  if (!user || !(everyoneTests || user.app_metadata?.dev === true)) {
+    return NextResponse.json({ error: "Dev accounts only" }, { status: 403 });
+  }
   const admin = getSupabaseAdmin();
   if (!admin) return NextResponse.json({ error: "Supabase isn't configured" }, { status: 500 });
   const { action } = (await request.json().catch(() => ({}))) as { action?: string };
