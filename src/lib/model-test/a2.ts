@@ -473,6 +473,13 @@ export const a2Test: ModelTest = {
     všetci: "a2-u5-l17#grammar-bez-okrem-namiesto",
     otcom: "u4-rodina#mama-a-otec",
     jesť: "u6-l6#grammar-jest-stat-sa",
+    // Another word or sense than the letters find: skates (not skating), a house (not
+    // home), paying (not "Platí!", agreed), have (not "Mám sa dobre"), an hour (not a quarter).
+    korčúľ: "a2-u2-l6#poziciias-mi-korcule",
+    domom: "a2-u3-navsteva#mate-krasny-dom",
+    platíte: "u5-obchod#platim-kartou",
+    nemám: "u8-l4#grammar-double-negation",
+    štvrtej: "u7-l2#grammar-telling-time",
     radšej: "a2-u2-l4#grammar-most-all-najradsej",
     radí: null,
     nepôjdu: null,

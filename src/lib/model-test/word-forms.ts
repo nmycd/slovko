@@ -126,12 +126,30 @@ function presentStems(w: string): string[] {
 }
 
 /**
+ * A verb's passive participle, the adjective made from it, without its ending: pokaziť →
+ * pokazen- (pokazený), písať → písan- (písaný), vidieť → viden- (videný). The gate counts
+ * it a new word; here it points at its verb.
+ */
+function participleStems(w: string): string[] {
+  if (/ieť$/.test(w) && w.length >= 6) return [w.slice(0, -3) + "en"];
+  if (/iť$/.test(w) && w.length >= 5) return [w.slice(0, -2) + "en"];
+  if (/[aá]ť$/.test(w) && w.length >= 5) return [w.slice(0, -1) + "n"];
+  return [];
+}
+
+/**
  * Whether `form` is a form of the taught word `taught` (both lowercase), and how sure:
- * the length of the start they share, 0 when they aren't. Forms of a verb's present
- * (cestuje, of cestovať) count too.
+ * the length of the start they share, 0 when they aren't. Also counted: forms of a verb's
+ * present (cestuje, of cestovať), its participle (pokazený, of pokaziť), and a noun in
+ * -um, which drops it before an ending (múzea, of múzeum).
  */
 export function formOf(form: string, taught: string): number {
   if (sameWord(form, taught)) return prefixLength(form, taught) || 1;
   for (const stem of presentStems(taught)) if (form.startsWith(stem) && ENDINGS.has(form.slice(stem.length))) return stem.length;
+  for (const stem of participleStems(taught)) if (form.startsWith(stem) && ADJ_HARD.includes(form.slice(stem.length))) return stem.length;
+  if (/um$/.test(taught) && taught.length >= 5) {
+    const stem = taught.slice(0, -2);
+    if (form.startsWith(stem) && ENDINGS.has(form.slice(stem.length))) return stem.length;
+  }
   return 0;
 }
