@@ -5,7 +5,7 @@ import type { Exercise, Lesson, MemoWord } from "@/lib/course/types";
 
 /** Memorize rounds: about this many letters to type a round (by course), in 2 to 5 words. */
 const ROUND = { letters: 36, minWords: 2, maxWords: 5 };
-const ROUND_LETTERS: Partial<Record<CourseId, number>> = { a1: 24, a2: 28 };
+const ROUND_LETTERS: Partial<Record<CourseId, number>> = { a1: 16, a2: 22 };
 export const roundLetters = (course: CourseId) => ROUND_LETTERS[course] ?? ROUND.letters;
 
 /** About this share of a writing lesson's dealt words come from before the previous writing lesson. */
