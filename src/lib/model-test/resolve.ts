@@ -1,12 +1,14 @@
 // What a model test's page needs from the course, worked out on the server: the cards its
 // items and words point at, in every native language. Server only (it reads the whole course).
 import { courseOf, dictionary, localizedCourses } from "@/lib/course";
+import { lessonIllustrations } from "@/lib/course/illustrations";
 import { properNames } from "@/lib/course/names";
 import { littleWords } from "@/lib/course/little-words";
 import { stripDiacritics } from "@/lib/answers";
 import { locales, type Locale } from "@/lib/i18n/locales";
 import type { ModelTest, Ref, TestCard, TestCourseData } from "./types";
 import { sectionRules } from "./grade";
+import { littleWordCards } from "./little-word-cards";
 import { formOf } from "./word-forms";
 
 /**
@@ -72,19 +74,23 @@ function lookUp(ref: Ref, locale: Locale) {
     const at = unit.lessons.findIndex((l) => l.id === lessonId);
     if (at < 0) continue;
     const lesson = unit.lessons[at];
-    const card = lesson.exercises.find((x) => x.id === id);
+    const index = lesson.exercises.findIndex((x) => x.id === id);
+    const card = lesson.exercises[index];
     if (card?.type !== "intro" && card?.type !== "grammar") return null;
-    return { card, place: { level: course.level, unit: unit.number, lesson: at + 1, title: lesson.title } };
+    const place = { level: course.level, unit: unit.number, lesson: at + 1, title: lesson.title };
+    return { card, place: { ...place, index, count: lesson.exercises.length } };
   }
   return null;
 }
 
-/** A card in every native language, or null when `ref` isn't a teaching card. */
+/** A card in every native language, with its picture, or null when `ref` isn't a teaching card. */
 function card(ref: Ref): TestCard | null {
   const en = lookUp(ref, "en");
   if (!en) return null;
   const card = Object.fromEntries(locales.map((l) => [l, (lookUp(ref, l) ?? en).card])) as TestCard["card"];
-  return { place: en.place, card };
+  const [lessonId, id] = ref.split("#");
+  const picture = lessonIllustrations(lessonId)[id];
+  return { place: en.place, card, ...(picture && { picture }) };
 }
 
 /**
@@ -132,11 +138,20 @@ export function testCourseData(test: ModelTest): TestCourseData {
   const words: Record<string, Ref> = {};
   for (const text of slovakTexts(test)) {
     for (const { word, start, capital } of wordsOf(text)) {
-      if (word in words || littleWords.has(stripDiacritics(word))) continue;
+      if (word in words) continue;
       // Names (capitalised past a sentence's start) point nowhere.
       if ((capital && !start) || properNames.has(word) || test.names?.includes(word)) continue;
-      const override = test.pointers?.[word];
-      const ref = override === undefined ? teachingCard(word) : override;
+      // The test's own choice, else a little word's card (chosen by hand: letters would
+      // guess them wrong, so a little word without one points nowhere), else the card
+      // the letters find.
+      const ref =
+        test.pointers?.[word] !== undefined
+          ? test.pointers[word]
+          : word in littleWordCards
+            ? littleWordCards[word]
+            : littleWords.has(stripDiacritics(word))
+              ? null
+              : teachingCard(word);
       if (ref) {
         words[word] = ref;
         refs.add(ref);

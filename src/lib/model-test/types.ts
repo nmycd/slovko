@@ -1,3 +1,4 @@
+import type { Illustration } from "@/lib/course/illustrations";
 import type { GrammarExercise, IntroExercise } from "@/lib/course/types";
 import type { Locale } from "@/lib/i18n/locales";
 
@@ -108,9 +109,11 @@ export type ModelTest = {
 
 /** A card a test points at: where the course teaches it, and the card in each native language. */
 export type TestCard = {
-  /** The course's level, the unit and lesson numbers, and the lesson's title. */
-  place: { level: string; unit: number; lesson: number; title: string };
+  /** The course's level, the unit and lesson numbers, the lesson's title, and the card's place in the lesson. */
+  place: { level: string; unit: number; lesson: number; title: string; index: number; count: number };
   card: Record<Locale, IntroExercise | GrammarExercise>;
+  /** The card's picture in its lesson, if it has one: shown as the lesson shows it. */
+  picture?: Illustration;
 };
 
 /** What a test's page shows from the course (worked out on the server, ./resolve). */

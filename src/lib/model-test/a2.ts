@@ -472,9 +472,9 @@ export const a2Test: ModelTest = {
     lekárni: "a2-u5-l17#grammar-genitive-place",
     všetci: "a2-u5-l17#grammar-bez-okrem-namiesto",
     otcom: "u4-rodina#mama-a-otec",
+    jesť: "u6-l6#grammar-jest-stat-sa",
     radšej: "a2-u2-l4#grammar-most-all-najradsej",
     radí: null,
-    ňu: null,
     nepôjdu: null,
     hneď: null,
     linka: null,
@@ -482,5 +482,5 @@ export const a2Test: ModelTest = {
     mieste: null,
     miesto: null,
   },
-  names: ["žilina", "nitra", "zuzana", "petra", "zuzku", "trnava", "trnave", "lipová", "lipovej", "sarah", "liam", "samko", "luciin", "cm", "kg", "max", "m", "túto"],
+  names: ["žilina", "nitra", "zuzana", "petra", "zuzku", "trnava", "trnave", "lipová", "lipovej", "sarah", "liam", "samko", "luciin", "cm", "kg", "max", "m", "túto", "á", "é"],
 };

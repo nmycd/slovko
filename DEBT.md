@@ -181,14 +181,15 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   points, every text and item our own (Slovko's people, A2 grammar). Each task is
   checked on its own, or the whole test at the end; answers stay on the device. Hints:
   the writing exercises' word blocks (`Ghost`) for typed gaps, an option ruled out,
-  the sentence that answers, a nudge. Rules open grammar cards over the page; every
-  word the course teaches opens its card, found automatically
-  (`src/lib/model-test/resolve.ts`, with a copy of the coverage gate's word matcher in
-  `word-forms.ts`, and `pointers` overrides in the test); words it doesn't teach are
-  glossed as in graded reading. Open: the page and the glosses are English only; the
-  exam's listening and speaking parts aren't here; nothing is voiced; the page carries
-  every card it points at in all five languages (about 800 KB of HTML, 140–190 KB
-  compressed), which should load on demand if the test stays. Files:
+  the sentence that answers, a nudge. Rules open grammar cards over the page, drawn as
+  the lesson draws a looked-up card (its picture too); every word the course teaches
+  opens its card, found automatically (`src/lib/model-test/resolve.ts`, with a copy of
+  the coverage gate's word matcher in `word-forms.ts`, and `pointers` overrides in the
+  test), little words (prepositions, pronouns, byť, question words) by hand
+  (`little-word-cards.ts`); words it doesn't teach are glossed as in graded reading.
+  Open: the page and the glosses are English only; the exam's listening and speaking
+  parts aren't here; nothing is voiced; the page carries every card it points at in all
+  five languages (about 980 KB of HTML), which should load on demand if the test stays. Files:
   `src/app/test/a2`, `src/components/model-test`, `src/lib/model-test`, the practice
   card's row in `learn-frame.tsx`, and three exports in `exercises.tsx`. To undo it,
   revert its commits, all titled "Model test: …" (`git log --oneline --grep='^Model test'`).

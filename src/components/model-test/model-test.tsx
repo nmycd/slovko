@@ -5,7 +5,8 @@ import { createContext, Fragment, useContext, useEffect, useMemo, useRef, useSta
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
 import { BookIcon, CheckIcon, CloseIcon, EyeIcon, EyeOffIcon } from "@/components/icons";
-import { Ghost, GlossWord, GrammarView, IntroView, glossRuns } from "@/components/lesson/exercises";
+import { Ghost, GlossWord, glossRuns } from "@/components/lesson/exercises";
+import { Step } from "@/components/lesson/lesson-player";
 import { stripMarkup } from "@/lib/course/helpers";
 import { gradeGap, sectionRules, sectionScore, sectionUnits, type Answers, type Verdict } from "@/lib/model-test/grade";
 import type {
@@ -1417,15 +1418,17 @@ function RuleLink({ cardRef, strong }: { cardRef: Ref; strong: boolean }) {
 
 /**
  * A card opened from the test (a rule, or a word's intro card), over the page: the
- * lesson's look-up view (where it's taught, the card, Return), so the test keeps its
- * place underneath.
+ * lesson's look-up view (where it's taught, the card with its picture, Return), drawn
+ * by the lesson's own Step, so the test keeps its place underneath.
  */
 function CardSheet({ cardRef, onClose }: { cardRef: Ref; onClose: () => void }) {
   const { course } = useTest();
   const { locale, t } = useApp();
   const place = usePlace(cardRef);
-  const { card: cards, place: where } = course.cards[cardRef];
+  const { card: cards, place: where, picture } = course.cards[cardRef];
   const card = cards[locale];
+  // As the lesson's own look-up: a card with a picture gets the wide frame, the picture beside it.
+  const frame = picture ? "max-w-6xl px-4 lg:px-8" : "max-w-3xl px-4";
 
   // Enter and Escape close it, as they close a lesson's rule sheet.
   useEffect(() => {
@@ -1446,7 +1449,7 @@ function CardSheet({ cardRef, onClose }: { cardRef: Ref; onClose: () => void }) 
       className="fixed inset-0 z-50 overflow-y-auto bg-bg"
     >
       <div className="flex min-h-dvh flex-col">
-        <header className="mx-auto w-full max-w-3xl px-4 pt-3 sm:pt-5">
+        <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>
           <div className="flex items-center gap-3">
             <button type="button" onClick={onClose} aria-label={t("lesson.closeRule")} className="shrink-0 text-muted hover:text-text">
               <CloseIcon size={28} />
@@ -1456,20 +1459,24 @@ function CardSheet({ cardRef, onClose }: { cardRef: Ref; onClose: () => void }) 
               <p className="truncate font-serif text-lg leading-tight">{where.title}</p>
             </div>
           </div>
+          {/* Grey, as in a look-up: where the card sits in its lesson, not a run through it. */}
           <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-locked sm:mt-3">
-            <div className="h-full w-full rounded-full bg-border-strong" />
+            <div
+              className="h-full rounded-full bg-border-strong"
+              style={{ width: `${((where.index + 1) / where.count) * 100}%` }}
+            />
           </div>
         </header>
-        <main className="mx-auto w-full max-w-3xl flex-1 px-4 py-6 sm:py-10">
-          {card.type === "grammar" ? <GrammarView exercise={card} /> : <IntroView exercise={card} />}
-        </main>
-        <footer className="border-t border-border">
-          <div className="mx-auto flex max-w-3xl px-4 py-3 sm:py-6">
-            <button type="button" onClick={onClose} className="btn btn-ok ml-auto w-full sm:w-auto sm:min-w-40">
-              {t("lesson.return")}
-            </button>
-          </div>
-        </footer>
+        {/* The lesson's own step: the card, its picture, and Return. */}
+        <Step
+          exercise={card}
+          illustration={picture}
+          frame={frame}
+          nextLabel={t("lesson.return")}
+          nav={null}
+          onGraded={() => {}}
+          onNext={onClose}
+        />
       </div>
     </div>,
     document.body,
