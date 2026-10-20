@@ -15,4 +15,7 @@ giulia       ulica
 nemecko      mesto        ·          ·          place
 nitra        žena         ·          ·          place
 maďarsko     mesto        ·          ·          place
+peter        chlap        petra
+petra        žena
+rakúsko      mesto        ·          ·          place
 `;

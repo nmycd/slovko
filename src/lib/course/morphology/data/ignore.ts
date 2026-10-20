@@ -12,4 +12,8 @@ fšetko ftip fudbal gďe hrat klup francúski
 following for hard he heavy imperfective in knocking late law
 ie iu ka ke
 lli loch long meetings million next nominative mudr muš ne ny naj meskí náž
+object of one optimistic optimistically or perfective phone pleasure plural practical practically
+obras otáska potpis prectaviť
+questions rhythmic ringing safe safely sagittarius scorpio sh she ship since
+pret prí
 `;

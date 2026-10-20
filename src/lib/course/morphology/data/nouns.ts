@@ -367,4 +367,284 @@ nástupište   srdce
 návrh        dub          návrhu
 návšteva     žena
 názor        dub          názoru
+# o–pre
+obchod       dub          obchodu
+obed         dub          obeda
+oblek        dub          obleku
+oblečenie    vysvedčenie
+obraz        dub          obrazu
+obálka       žena
+obývačka     žena
+ochota       žena
+ocko         chlap        ocka       ockovia
+odchod       dub          odchodu
+oddelenie    vysvedčenie
+odkaz        dub          odkazu
+odlet        dub          odletu
+odosielateľ  chlap
+odpoveď      dlaň
+odvoz        dub          odvozu
+ohňostroj    stroj        ohňostroja
+okuliare     stroj        ·          ·          pl
+olej         stroj        oleja
+omyl         dub          omylu
+omša         ulica
+opica        ulica
+oplátka      žena
+optimista    hrdina
+ordinácia    ulica
+oslava       žena
+ostrov       dub          ostrova
+otázka       žena
+ovocie       vysvedčenie
+ozdoba       žena
+pacient      chlap
+palec        stroj        palca
+pamiatka     žena         ·          ·          Gpl=pamiatok
+panna        žena
+papagáj      chlap        papagája   ·          pl=stroj
+papier       stroj        papiera
+paprika      žena
+papuča       ulica
+paradajka    žena
+park         dub          parku
+pas          dub          pasu
+pavúk        chlap        ·          ·          pl=dub
+pekáreň      dlaň         pekárne
+penzión      dub          penziónu
+percento     mesto        ·          ·          Gpl=percent
+pero         mesto
+pera         žena
+pečivo       mesto
+piatok       dub          piatku
+piknik       dub          pikniku
+pilot        chlap
+pivo         mesto
+pizzeria     ulica
+plagát       dub          plagátu
+plavec       chlap        plavca
+plavky       žena         ·          ·          pl Gpl=plaviek
+plavkyňa     ulica        ·          ·          p
+plaváreň     dlaň         plavárne
+plece        srdce
+plech        dub          plechu
+ples         dub          plesu
+pleso        mesto
+pobyt        dub          pobytu
+podmienka    žena
+podnájom     dub          podnájmu
+podpis       dub          podpisu
+pohotovosť   kosť
+pohovor      dub          pohovoru
+pohár        dub          pohára
+pohľad       dub          pohľadu
+pohľadnica   ulica
+poistenec    chlap        poistenca
+poistenie    vysvedčenie
+poisťovňa    ulica
+poklad       dub          pokladu
+pokladňa     ulica
+pokuta       žena
+polievka     žena
+polnoc       kosť
+políčko      mesto
+pomaranč     stroj        pomaranča
+ponožka      žena
+ponuka       žena
+pop          dub          popu
+poplatok     dub          poplatku
+porada       žena
+poriadok     dub          poriadku
+poschodie    vysvedčenie
+posteľ       dlaň
+postava      žena
+potraviny    žena         ·          ·          pl
+potvrdenka   žena
+povolanie    vysvedčenie
+pozdrav      dub          pozdravu
+pozvánka     žena
+počasie      vysvedčenie
+počet        dub          počtu
+požičovňa    ulica
+pošta        žena
+pravda       žena
+pravidlo     mesto
+prechádzka   žena
+predaj       stroj        predaja
+predavač     chlap
+predavačka   žena         ·          ·          p
+predmet      dub          predmetu
+prednáška    žena         ·          ·          Gpl=prednášok
+predpoveď    dlaň
+predstavenie vysvedčenie
+prehliadka   žena
+prehánka     žena
+prekvapenie  vysvedčenie
+prenájom     dub          prenájmu
+prestup      dub          prestupu
+prestávka    žena
+# pre–te
+preukaz      dub          preukazu
+prezentácia  ulica
+priateľ      chlap        ·          priatelia
+priateľka    žena         ·          ·          p
+priehrada    žena
+priezvisko   mesto
+prihláška    žena
+problém      dub          problému
+program      dub          programu
+programátor  chlap
+programátorka žena        ·          ·          p
+prosba       žena
+prst         dub          prsta
+prváčka      žena         ·          ·          p
+práca        ulica
+právo        mesto
+prášok       dub          prášku
+príchod      dub          príchodu
+prílet       dub          príletu
+príloha      žena
+príplatok    dub          príplatku
+príroda      žena
+príslušnosť  kosť
+príspevok    dub          príspevku
+pršiplášť    stroj        pršiplášťa
+psík         chlap        psíka      ·          pl=dub
+pulóver      dub          pulóvra
+punk         dub          punku
+pád          dub          pádu
+pán          chlap
+pás          dub          pása
+päta         žena
+pódium       múzeum
+pľúca        mesto        ·          ·          pl Gpl=pľúc
+raj          stroj        raja
+rak          chlap
+rameno       mesto
+raňajky      žena         ·          ·          pl Gpl=raňajok
+recepcia     ulica
+recept       dub          receptu
+redakcia     ulica
+redaktor     chlap
+redaktorka   žena         ·          ·          p
+referát      dub          referátu
+registrácia  ulica
+región       dub          regiónu
+relácia      ulica
+reportérka   žena         ·          ·          p
+republika    žena
+rezervácia   ulica
+reč          kosť
+reštaurácia  ulica
+riad         dub          riadu
+riaditeľ     chlap        ·          riaditelia
+rieka        žena
+rock         dub          rocku
+rodina       žena
+rodič        chlap        ·          rodičia
+rok          dub          roka
+rolák        dub          roláka
+román        dub          románu
+rozhovor     dub          rozhovoru
+rozlúčka     žena
+rozvrh       dub          rozvrhu
+ročník       dub          ročníka
+rožok        dub          rožka
+rukavica     ulica
+ruksak       dub          ruksaku
+ryba         žena
+ryža         ulica
+rádio        mesto        ·          ·          Lsg=rádiu
+ráno         mesto
+rúra         žena
+rýchlik      dub          rýchlika
+sadra        žena
+sako         mesto
+salónka      žena
+sandál       stroj        sandála
+sanitka      žena
+sauna        žena
+schránka     žena
+sekunda      žena
+semester     stroj        semestra
+seminár      stroj        seminára
+sesternica   ulica        ·          ·          p
+sestrička    žena         ·          ·          p
+sever        dub          severu
+sieť         dlaň
+signál       dub          signálu
+sirup        dub          sirupu
+situácia     ulica
+skanzen      dub          skanzenu
+skriňa       ulica
+skupina      žena
+skúška       žena
+slnko        mesto
+slon         chlap        ·          ·          pl=dub
+slovenčina   žena
+slovo        mesto
+sloboda      žena
+smer         dub          smeru
+smiech       dub          smiechu
+smola        žena
+sneh         dub          snehu
+snímka       žena
+sobota       žena
+soľ          kosť
+spacák       dub          spacáka
+speváčka     žena         ·          ·          p
+spoločnosť   kosť
+spolužiak    chlap
+spolužiačka  žena         ·          ·          p
+sprievodca   hrdina
+sprievodkyňa ulica        ·          ·          p
+správa       žena
+spálňa       ulica
+stan         dub          stanu
+stanica      ulica
+starosť      kosť
+stav         dub          stavu
+steward      chlap
+stred        dub          stredu
+stredisko    mesto
+strelec      chlap        strelca
+stromček     dub          stromčeka
+stránka      žena
+strýko       chlap        strýka     strýkovia
+stupeň       stroj        stupňa
+stáž         dlaň
+stážistka    žena         ·          ·          p
+sukňa        ulica
+svadba       žena
+svedok       chlap        svedka
+sveter       stroj        svetra
+sviatok      dub          sviatku
+sviečka      žena
+syn          chlap        ·          synovia
+synovec      chlap        synovca
+synček       chlap        synčeka
+syr          dub          syra
+súbor        dub          súboru
+súrodenec    chlap        súrodenca
+súťaž        dlaň
+tabletka     žena         ·          ·          Gpl=tabletiek
+tajomstvo    mesto
+talian       chlap
+talizman     dub          talizmanu
+taxikár      chlap
+taxík        dub          taxíka
+taška        žena
+tekutina     žena
+telefonát    dub          telefonátu
+telefón      dub          telefónu
+televízia    ulica
+tenis        dub          tenisu
+teniska      žena
+tenista      hrdina
+tenistka     žena         ·          ·          p
+teplomer     dub          teplomera
+teplota      žena
+terasa       žena
+termín       dub          termínu
+teta         žena         ·          ·          p
 `;

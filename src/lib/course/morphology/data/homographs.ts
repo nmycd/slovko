@@ -19,4 +19,10 @@ domov  domov dom
 *      leto let
 *      nemecko nemecký
 *      nos nosiť
+*      peter petra
+*      pozdrav pozdraviť
+*      ples pleso
+*      stan stať
+*      súťaž súťažiť
+*      práve právo
 `;

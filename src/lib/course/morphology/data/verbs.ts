@@ -148,4 +148,121 @@ umyť         umyjem       umyjú        sa
 oholiť       oholím       oholia       sa
 večerať      večeriam     večerajú
 navečerať    <večerať
+# o–pre
+objednať     objednám     objednajú
+obliecť      oblečiem     oblečú       past=obliekol
+obliekať     obliekam     obliekajú
+obuť         obujem       obujú
+ochutnať     ochutnám     ochutnajú
+odbočiť      odbočím      odbočia
+odcestovať   <cestovať
+odchádzať    odchádzam    odchádzajú
+oddychovať   oddychujem   oddychujú
+oddýchnuť    oddýchnem    oddýchnu     sa
+odfotografovať <fotografovať
+odísť        odídem       odídu        imp=odíď past=odišiel
+odporučiť    odporučím    odporučia
+odporúčať    odporúčam    odporúčajú
+odpovedať    odpovedám    odpovedajú
+opekať       opekám       opekajú
+opraviť      opravím      opravia
+opýtať       opýtam       opýtajú      sa
+oslavovať    oslavujem    oslavujú
+otvoriť      otvorím      otvoria
+otvárať      otváram      otvárajú
+overiť       overím       overia
+ovládať      ovládam      ovládajú
+ozdobiť      ozdobím      ozdobia
+oženiť       ožením       oženia       sa
+pamätať      pamätám      pamätajú     sa
+parkovať     parkujem     parkujú
+patriť       patrím       patria
+piecť        pečiem       pečú         past=piekol imp=peč
+platiť       platím       platia
+plniť        plním        plnia
+plynúť       plyniem      plynú
+plávať       plávam       plávajú
+podariť      podarím      podaria      sa
+podpísať     <písať
+podávať      podávam      podávajú
+pokrájať     <krájať
+pomáhať      pomáham      pomáhajú
+pomôcť       pomôžem      pomôžu       past=pomohol imp=pomôž
+pomýliť      pomýlim      pomýlia      sa
+ponúkať      ponúkam      ponúkajú
+prosiť       prosím       prosia
+poprosiť     <prosiť
+poslať       pošlem       pošlú
+postaviť     postavím     postavia
+potrebovať   potrebujem   potrebujú
+poukladať    poukladám    poukladajú
+povedať      poviem       povedia      imp=povedz
+pozdravovať  pozdravujem  pozdravujú
+pozdraviť    pozdravím    pozdravia
+pozerať      pozerám      pozerajú     sa
+pozrieť      pozriem      pozrú
+pozvať       pozvem       pozvú
+pozývať      pozývam      pozývajú
+počkať       počkám       počkajú
+požičať      požičiam     požičajú
+počítať      počítam      počítajú
+prať         periem       perú
+prechladnúť  prechladnem  prechladnú
+predstaviť   predstavím   predstavia   sa
+predĺžiť     predĺžim     predĺžia
+preferovať   preferujem   preferujú
+premyslieť   premyslím    premyslia
+prenajať     prenajmem    prenajmú     past=prenajal imp=prenajmi
+prepojiť     prepojím     prepoja
+prepáčiť     prepáčim     prepáčia
+prerušiť     preruším     prerušia     sa
+prestrieť    prestriem    prestrú      pp=prestretý
+prestupovať  prestupujem  prestupujú
+priať        prajem       prajú
+# pre–te
+presťahovať  presťahujem  presťahujú   sa
+prečítať     <čítať
+pricestovať  <cestovať
+prichádzať   prichádzam   prichádzajú
+pridať       pridám       pridajú
+prihlásiť    prihlásim    prihlásia    sa
+prijať       prijmem      prijmú       past=prijal imp=prijmi
+priniesť     <niesť
+pripraviť    pripravím    pripravia
+pýtať        pýtam        pýtajú       sa
+radiť        radím        radia
+relaxovať    relaxujem    relaxujú
+rezervovať   rezervujem   rezervujú
+rozhodnúť    rozhodnem    rozhodnú     sa
+rozísť       rozídem      rozídu       imp=rozíď past=rozišiel
+rozlúčiť     rozlúčim     rozlúčia     sa
+rozprávať    rozprávam    rozprávajú
+sadnúť       sadnem       sadnú        sa
+sedieť       sedím        sedia
+skúsiť       skúsim       skúsia
+smiať        smejem       smejú        sa
+smieť        smiem        smú          imp=-
+snažiť       snažím       snažia       sa
+snežiť       snežím       snežia
+snowboardovať snowboardujem snowboardujú
+spadnúť      spadnem      spadnú
+spievať      spievam      spievajú
+sprchovať    sprchujem    sprchujú     sa
+osprchovať   <sprchovať
+spýtať       spýtam       spýtajú      sa
+stratiť      stratím      stratia
+stretávať    stretávam    stretávajú   sa
+stráviť      strávim      strávia
+strúhať      strúham      strúhajú
+stáť         stojím       stoja
+stávať       stávam       stávajú      sa
+surfovať     surfujem     surfujú
+susediť      susedím      susedia
+svietiť      svietim      svietia
+sľúbiť       sľúbim       sľúbia
+súťažiť      súťažím      súťažia
+tancovať     tancujem     tancujú
+telefonovať  telefonujem  telefonujú
+tešiť        teším        tešia        sa
+tiecť        tečiem       tečú         past=tiekol
 `;
