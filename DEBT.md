@@ -195,6 +195,7 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   `src/app/test/a2`, `src/components/model-test`, `src/lib/model-test`, the practice
   card's row in `learn-frame.tsx`, and three exports in `exercises.tsx`. To undo it,
   revert its commits, all titled "Model test: …" (`git log --oneline --grep='^Model test'`).
+  Making another test: CONTENT-PIPELINE.md, "Model tests".
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by
   AI, plus editorial passes. As of October 2026: English read and fine,

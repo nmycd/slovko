@@ -13,7 +13,8 @@
     "i18n:sync": "tsx scripts/sync-translations.ts",
     "plan:spelling": "tsx scripts/plan-spelling.ts",
     "course:coverage": "tsx scripts/course-coverage.ts",
-    "morph:check": "tsx scripts/morph-check.ts"
+    "morph:check": "tsx scripts/morph-check.ts",
+    "model-test:check": "tsx scripts/model-test-check.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

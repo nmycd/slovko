@@ -25,6 +25,8 @@ Everything here runs from the repo root. Paid steps are marked **$**.
 | 10 | [Final checks and ship](#10-final-checks-and-ship) | checks, then push to `main` | the live site | |
 
 The dictionary on /learn needs no step: it's [built from the content](#automatic).
+A level's model test, once its units exist, has a procedure of its own:
+[Model tests](#model-tests-experiment).
 
 ### More than one course
 
@@ -835,6 +837,72 @@ For A2, the first two with `--course a2` as well.
 Then commit and push to `main`: Vercel deploys it. Commits are authored as
 `nmycd` (see the repo history).
 
+## Model tests (experiment)
+
+> **Experiment.** One test so far, `/test/a2` (October 2026), for dev-mode accounts
+> only; DEBT.md says how to undo it. If the owner keeps it, this becomes a stage
+> after a level's units. Expect the steps to change.
+
+A long practice test at the end of a level, shaped like the written part of a real
+exam: the exam's tasks in its order, with the course's hints, every rule one click
+away, and every word either opening the card that teaches it or glossed. The code
+is in `src/lib/model-test/` (data and lookups) and `src/components/model-test/`
+(the page); the steps for the next one:
+
+1. **A real exam as the sample, kept local.** For A2, Comenius University's model
+   test with its key (`Modelovy_test_A2_kluc.pdf` in the repo root, out of git like
+   every PDF). Read it for its tasks: what each asks, their order and numbering,
+   their points, the time, how an item and its example look. Like the textbook,
+   it's never copied: not its texts, items, names or answers (see "Never in git").
+2. **A section per task** ([types.ts](src/lib/model-test/types.ts)): the exam's
+   number (I … XII.B) and points, the task in Slovak as an exam words it plus the
+   English (`task`, `taskEn`), and a short English `name` for the list of tasks
+   beside the page. Its `kind` is one of ten (notices, questions, form, story,
+   gaps, odd, compare, pick, truth, choice); a task of a new kind needs its view
+   in `model-test.tsx` and its scoring in `grade.ts`.
+3. **The items, our own**, in the test's file (A2:
+   [a2.ts](src/lib/model-test/a2.ts)). Slovko's cast and storyline (A2:
+   `research/a2-plan/story.md`), and only the level's grammar and words, in the
+   course's own phrasing. Each item names the grammar card it tests (`rule`):
+   its hints and "See the rule" open that card. The exam's solved example is
+   `example: true`. A typed gap lists every form it accepts (`answers`; `anyOrder`
+   for a list in any order, `loose` where spaces don't count); a choice may carry
+   an English `nudge`, else its hint rules out a wrong option.
+4. **Every word taught or glossed.** Links are automatic: a word opens the first
+   card that teaches it, in that form or another (the word table,
+   [WORD-FORMS.md](src/lib/course/WORD-FORMS.md)), and a phrase taught on an intro
+   card ("Ako sa voláš?") is one link. Little words go by a hand-made map
+   (`little-word-cards.ts`). In the test's file: `glosses` for words no card
+   teaches, per section, the meaning in our own words; `pointers` where the card
+   found is the wrong sense or a grammar card is wanted (null for none); `names`
+   for names at a sentence's start and abbreviations. Answer options show no
+   links or glosses, so keep their words taught.
+
+   ```bash
+   npm run -s morph:check                     # every word of the test in the word table
+   npm run -s model-test:check                # every word the page shows linked or glossed
+   npm run -s model-test:check -- --links     # every link, to read through by hand
+   ```
+
+   Read the list of links: a word on a card for another sense (platíte on
+   "Platí!", agreed) is a `pointers` entry.
+5. **The page**: a route per test (A2:
+   [src/app/test/a2/page.tsx](src/app/test/a2/page.tsx)), linked from the
+   practice card's dev-only row in `learn-frame.tsx`; add the test to
+   `scripts/model-test-check.ts`. Note it in DEBT.md beside the A2 test.
+6. **Check it on a production build.** Lessons and the test need an account where
+   Supabase is set up, so build a copy of the repo with an empty
+   `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (guest mode) and, in that copy only,
+   `dev: true` in `app-provider.tsx`; never build in the dev server's `.next`. Do
+   every task and check it, a hint of each kind, a few links, glosses and
+   phrases, the result, and a phone's width.
+7. **Ship**: stage 10's checks, a full-size screenshot to the owner before the
+   first push, and commits titled "Model test: …", so the experiment reverts with
+   them.
+
+A change to the course can take a test's word off its card (an intro card removed
+or moved) or give it one: `npm run -s model-test:check` after it.
+
 ## Automatic
 
 These follow from the content; there's nothing to run.
@@ -889,6 +957,7 @@ These follow from the content; there's nothing to run.
 | A lesson's pictures | Edit `map-uN.json`, `build-plan.ts`, then `render-plan.ts` |
 | Words a reading text uses (an intro card removed or moved after it, or a new one before it) | `npm run -s course:coverage`, part 5: rephrase the text, gloss the word, or drop a gloss for a word now taught |
 | Slovak words new to the course | `npm run -s morph:check`: add each new word to the word table (AUTHORING.md, "Word forms") |
+| Intro cards a model test's words point at | `npm run -s model-test:check`: gloss a word that lost its card, or point it at another ([Model tests](#model-tests-experiment)) |
 | Lessons named in a level's checklist (renamed, moved, rewritten) | `npm run -s course:coverage`: it names each item whose lessons or probe no longer hold; update `in` in `levels/<level>.ts` |
 
 ## Never in git, never to the model

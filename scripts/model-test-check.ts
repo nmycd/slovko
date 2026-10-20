@@ -1,0 +1,106 @@
+// A model test's words (DEBT.md, "Model test"; CONTENT-PIPELINE.md, "Model tests"): every
+// word the page shows is linked to the card that teaches it, inside a linked phrase, or
+// glossed. Names and little words without a card are left as they are.
+//
+//   npm run -s model-test:check             # the A2 test
+//   npm run -s model-test:check -- --links  # also every link: phrase or word → card
+//
+// Answer options aren't checked: the page links and glosses nothing in them. Whether every
+// word is in the word table is morph:check's job (it reads the test too). Exits with code 1
+// when a shown word is neither linked nor glossed.
+import { stripDiacritics } from "../src/lib/answers";
+import { stripMarkup } from "../src/lib/course/helpers";
+import { littleWords } from "../src/lib/course/little-words";
+import { properNames } from "../src/lib/course/names";
+import { a2Test } from "../src/lib/model-test/a2";
+import { testCourseData, wordsOf } from "../src/lib/model-test/resolve";
+import type { ModelTest, Ref } from "../src/lib/model-test/types";
+
+const tests: Record<string, ModelTest> = { a2: a2Test };
+const args = process.argv.slice(2);
+const test = tests[args.find((a) => a in tests) ?? "a2"];
+const data = testCourseData(test);
+
+/** The Slovak the page shows with links and glosses (SlovakText): not options, base words or values. */
+function shownTexts(t: ModelTest): { section: string; text: string }[] {
+  const out: { section: string; text: string }[] = [];
+  for (const s of t.sections) {
+    const add = (...texts: (string | undefined)[]) => {
+      for (const text of texts) if (text) out.push({ section: s.id, text: text.replace(/__/g, "") });
+    };
+    switch (s.kind) {
+      case "notices":
+        for (const n of s.notices) add(n.title, ...(n.lines ?? []), ...(n.table ? [...n.table.head, ...n.table.rows.flat()] : []));
+        for (const i of s.items) add(i.sk);
+        break;
+      case "questions":
+      case "story":
+      case "gaps":
+        for (const i of s.items) add(i.sentence, i.before, i.after);
+        break;
+      case "form":
+        add(...s.text, ...s.fields.map((f) => f.label));
+        break;
+      case "odd":
+        for (const i of s.items) add(i.group);
+        break;
+      case "compare":
+        for (const i of s.items) add(i.adjective, ...i.things.map((x) => x.label));
+        break;
+      case "pick":
+        for (const i of s.items) add(i.before, i.after);
+        break;
+      case "truth":
+        add(...s.text, ...s.items.map((i) => i.sk));
+        break;
+      case "choice":
+        for (const i of s.items) add(i.stem, ...(i.sign ?? []));
+        break;
+    }
+  }
+  return out;
+}
+
+const glosses = test.sections.flatMap((s) => s.glosses ?? []);
+const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/** Character ranges of a text that a gloss or a linked phrase covers. */
+function covered(text: string): [number, number][] {
+  const ranges: [number, number][] = [];
+  for (const g of glosses)
+    for (const m of text.matchAll(new RegExp(`(?<!\\p{L})${escape(g.sk)}(?!\\p{L})`, "giu"))) ranges.push([m.index, m.index + m[0].length]);
+  for (const p of data.phrases)
+    for (const m of text.matchAll(new RegExp(`(?<!\\p{L})${p.words.map(escape).join(" +")}(?!\\p{L})`, "giu")))
+      ranges.push([m.index, m.index + m[0].length]);
+  return ranges;
+}
+
+const bare = new Map<string, string>();
+for (const { section, text } of shownTexts(test)) {
+  const ranges = covered(text);
+  const starts = [...text.matchAll(/\p{L}+/gu)].map((m) => m.index);
+  wordsOf(text).forEach(({ word, start, capital }, i) => {
+    if (data.words[word] || ranges.some(([a, b]) => starts[i] >= a && starts[i] < b)) return;
+    if ((capital && !start) || properNames.has(word) || test.names?.includes(word) || littleWords.has(stripDiacritics(word))) return;
+    if (!bare.has(word)) bare.set(word, section);
+  });
+}
+
+const label = (ref: Ref) => {
+  const c = data.cards[ref];
+  const card = c.card.en;
+  return `${card.type === "grammar" ? `[G] ${card.title}` : stripMarkup(card.sk)}  (${c.place.level} u${c.place.unit} l${c.place.lesson})`;
+};
+if (args.includes("--links")) {
+  console.log(`Phrases (${data.phrases.length}):`);
+  for (const p of data.phrases) console.log(`  ${p.words.join(" ").padEnd(30)} → ${label(p.ref)}`);
+  console.log(`\nWords (${Object.keys(data.words).length}):`);
+  for (const [w, ref] of Object.entries(data.words).sort(([a], [b]) => a.localeCompare(b, "sk")))
+    console.log(`  ${w.padEnd(18)} → ${label(ref)}`);
+  console.log();
+}
+console.log(
+  `${test.title}: ${data.phrases.length} phrases and ${Object.keys(data.words).length} words linked, ${glosses.length} glossed; ` +
+    `${bare.size} shown words neither linked nor glossed`,
+);
+for (const [word, section] of bare) console.log(`  ${word.padEnd(18)} (task ${section}): gloss it, or point it at a card (pointers)`);
+process.exit(bare.size ? 1 : 0);
