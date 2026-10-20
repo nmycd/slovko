@@ -70,6 +70,8 @@ type SectionBase = {
   /** The task in Slovak, as the exam puts it, and in English. */
   task: string;
   taskEn: string;
+  /** A name for the list of tasks beside the page, in English: "Past tense". */
+  name: string;
   /** Words in this section the course doesn't teach. */
   glosses?: Gloss[];
 };

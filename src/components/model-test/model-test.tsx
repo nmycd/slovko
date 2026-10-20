@@ -57,6 +57,17 @@ function useTest(): Ctx {
 
 const storageKey = (id: string) => `slovko:test:${id}`;
 
+/** The header and the page under it: one column, and on wide screens the list of tasks beside it. */
+const FRAME = "mx-auto max-w-3xl px-4 lg:max-w-[64rem]";
+
+/** How many of a section's items have an answer (a set of three, its first). */
+function answeredCount(section: Section, answers: Answers): number {
+  return sectionUnits(section).filter((u) => {
+    const a = answers[u.key] ?? answers[`${u.key}:0`];
+    return a !== undefined && a !== "";
+  }).length;
+}
+
 /** The test page: only dev-mode accounts (every tester during the tester phase) see it. */
 export function ModelTestPage({ test, course }: { test: ModelTest; course: TestCourseData }) {
   const { ready, authKnown, dev } = useApp();
@@ -123,7 +134,7 @@ function TestBody({ test, course }: { test: ModelTest; course: TestCourseData })
     <TestContext.Provider value={ctx}>
       <div className="min-h-dvh pb-28">
         <header className="sticky top-0 z-30 border-b border-border bg-bg">
-          <div className="mx-auto flex max-w-3xl items-center gap-3 px-4 pt-3 pb-2">
+          <div className={`flex items-center gap-3 pt-3 pb-2 ${FRAME}`}>
             <Link href="/learn/a2" aria-label="Close" className="shrink-0 text-muted hover:text-text">
               <CloseIcon size={28} />
             </Link>
@@ -136,71 +147,170 @@ function TestBody({ test, course }: { test: ModelTest; course: TestCourseData })
               </p>
               <p className="truncate font-serif text-lg leading-tight">{test.title}</p>
             </div>
-            <div className="shrink-0 text-right">
-              <p className="text-xs font-semibold text-muted">Score</p>
-              <p className="text-lg leading-tight font-semibold text-brand">
-                {right} <span className="text-sm text-muted">/ {total}</span>
-              </p>
-            </div>
           </div>
-          <div className="mx-auto max-w-3xl px-4 pb-2">
-            {/* A slice per task, in order and as wide as its points: once checked, the
-                points right in green and the rest in red, wherever the task is. */}
-            <div className="flex h-2.5 gap-0.5 overflow-hidden rounded-full">
-              {scores.map(({ section, checked, right, total }) => (
-                <div key={section.id} className="flex h-full basis-0 bg-locked" style={{ flexGrow: total }}>
-                  {checked && (
-                    <>
-                      <div className="h-full bg-lichen" style={{ width: `${(right / total) * 100}%` }} />
-                      <div className="h-full flex-1 bg-bad/40" />
-                    </>
-                  )}
-                </div>
-              ))}
+          {/* Full, as at the end of a lesson: the test's own progress is in the list of tasks. */}
+          <div className={`pb-3 ${FRAME}`}>
+            <div className="h-2.5 overflow-hidden rounded-full bg-locked">
+              <div className="h-full w-full rounded-full bg-lichen" />
             </div>
-            <nav className="mt-2 flex gap-1 overflow-x-auto pb-1 text-xs font-semibold [scrollbar-width:none]">
-              {scores.map(({ section, checked, right, total }) => (
-                <a
-                  key={section.id}
-                  href={`#task-${section.id}`}
-                  className={`shrink-0 rounded-md px-2 py-1 ${
-                    checked ? (right === total ? "bg-ok-soft text-ok-dark" : "bg-surface text-text") : "text-muted hover:bg-surface"
-                  }`}
-                >
-                  {section.id}
-                  {checked && <span className="ml-1 font-normal">{right}/{total}</span>}
-                </a>
-              ))}
-            </nav>
           </div>
         </header>
 
-        <main className="mx-auto max-w-3xl px-4">
-          <Intro test={test} hintsUsed={hintsUsed} />
-          {test.sections.map((section) => (
-            <SectionCard
-              key={section.id}
-              section={section}
-              checked={!!state.checked[section.id]}
-              onCheck={() => check([section.id])}
-              onRetry={() => retry(section)}
+        <div className={`flex gap-3 lg:gap-10 ${FRAME}`}>
+          <aside className="w-11 shrink-0 lg:w-52">
+            <TaskRail scores={scores} answers={state.answers} right={right} total={total} />
+          </aside>
+          <main className="min-w-0 flex-1">
+            <Intro test={test} hintsUsed={hintsUsed} />
+            {test.sections.map((section) => (
+              <SectionCard
+                key={section.id}
+                section={section}
+                checked={!!state.checked[section.id]}
+                onCheck={() => check([section.id])}
+                onRetry={() => retry(section)}
+              />
+            ))}
+            <Summary
+              scores={scores}
+              right={right}
+              total={total}
+              hintsUsed={hintsUsed}
+              onCheckAll={() => check(test.sections.map((s) => s.id))}
+              onReset={() => {
+                if (window.confirm("Clear every answer and start again?")) setState(EMPTY);
+              }}
             />
-          ))}
-          <Summary
-            scores={scores}
-            right={right}
-            total={total}
-            hintsUsed={hintsUsed}
-            onCheckAll={() => check(test.sections.map((s) => s.id))}
-            onReset={() => {
-              if (window.confirm("Clear every answer and start again?")) setState(EMPTY);
-            }}
-          />
-        </main>
+          </main>
+        </div>
       </div>
       {gap && <AccentKeys gap={gap} />}
       {card && <CardSheet cardRef={card} onClose={() => setCard(null)} />}
     </TestContext.Provider>
+  );
+}
+
+type Score = { section: Section; right: number; total: number; checked: boolean };
+
+/**
+ * Where the reader is: the task under a line a third of the way down the screen (-1
+ * above the first; the result after the last), and how far through it, 0 to 1. At the
+ * bottom of the page, the end of the last.
+ */
+function useReading(ids: string[]): { index: number; fraction: number } {
+  const [at, setAt] = useState({ index: -1, fraction: 0 });
+  useEffect(() => {
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      const line = window.innerHeight / 3;
+      let index = -1;
+      let fraction = 0;
+      ids.forEach((id, i) => {
+        const box = document.getElementById(`task-${id}`)?.getBoundingClientRect();
+        if (!box || box.top > line) return;
+        index = i;
+        fraction = Math.min(1, (line - box.top) / box.height);
+      });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        index = ids.length - 1;
+        fraction = 1;
+      }
+      setAt((was) => (was.index === index && Math.abs(was.fraction - fraction) < 0.002 ? was : { index, fraction }));
+    };
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(measure);
+    };
+    measure();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [ids]);
+  return at;
+}
+
+/**
+ * The test's progress and its tasks, beside the page: the score, then each task top to
+ * bottom and the result. A task shows its score once checked (else how many items have
+ * an answer) and has a slice of the track on the left, filled green for the points right
+ * and red for the rest once checked. A dot on the track follows the scroll, through the
+ * task being read. Phones get a slim one: the track and the task numbers.
+ */
+function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers: Answers; right: number; total: number }) {
+  const ids = useMemo(() => [...scores.map((s) => s.section.id), "result"], [scores]);
+  const { index, fraction } = useReading(ids);
+  const row = (i: number, track: React.ReactNode, label: React.ReactNode, name: string, status: React.ReactNode) => (
+    <li key={ids[i]}>
+      <a
+        href={`#task-${ids[i]}`}
+        aria-current={i === index ? "location" : undefined}
+        title={name}
+        className={`relative flex items-baseline gap-2 rounded-r-lg py-2 pr-1 pl-4 transition-colors lg:py-1.5 lg:pr-2 lg:pl-6 ${
+          i === index ? "bg-surface" : "hover:bg-surface/60"
+        }`}
+      >
+        <span className="absolute inset-y-px left-1 flex w-1.5 flex-col overflow-hidden rounded-[1px] bg-locked lg:left-2">
+          {track}
+        </span>
+        {i === index && (
+          <span
+            aria-hidden
+            className="absolute left-[1px] size-3 -translate-y-1/2 rounded-full border-2 border-bg bg-brand transition-[top] duration-75 lg:left-[5px]"
+            style={{ top: `${fraction * 100}%` }}
+          />
+        )}
+        <span className="shrink-0 font-serif text-[0.7rem] font-semibold lg:w-10 lg:text-base">{label}</span>
+        <span className="hidden min-w-0 flex-1 truncate text-sm lg:inline">{name}</span>
+        <span className="hidden shrink-0 text-xs lg:inline">{status}</span>
+      </a>
+    </li>
+  );
+  return (
+    <nav aria-label="Tasks" className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto py-4 [scrollbar-width:none] lg:py-6">
+      <div className="mb-3 pl-4 lg:pl-6">
+        <p className="hidden text-xs font-semibold tracking-wide text-muted uppercase lg:block">Skóre · Score</p>
+        <p className="leading-tight font-semibold text-brand lg:text-2xl">
+          {right}
+          <span className="block text-[0.65rem] font-normal text-muted lg:inline lg:text-base"> / {total}</span>
+        </p>
+      </div>
+      <ol>
+        {scores.map(({ section, checked, right, total }, i) => {
+          const answered = answeredCount(section, answers);
+          return row(
+            i,
+            checked && (
+              <>
+                <span className="bg-lichen" style={{ flexGrow: right }} />
+                <span className="bg-bad/40" style={{ flexGrow: total - right }} />
+              </>
+            ),
+            section.id,
+            section.name,
+            checked ? (
+              <span className={`font-semibold ${right === total ? "text-ok-dark" : ""}`}>
+                {right}/{total}
+              </span>
+            ) : (
+              <span className="text-muted">{answered ? `${answered} of ${total}` : `${total} pts`}</span>
+            ),
+          );
+        })}
+        {row(
+          scores.length,
+          null,
+          <span className="text-muted">=</span>,
+          "Výsledok",
+          <span className="font-semibold text-brand">
+            {right}/{total}
+          </span>,
+        )}
+      </ol>
+    </nav>
   );
 }
 
@@ -261,10 +371,7 @@ function SectionCard({
 }) {
   const { state, course } = useTest();
   const { right, total } = sectionScore(section, state.answers);
-  const answered = sectionUnits(section).filter((u) => {
-    const a = state.answers[u.key] ?? state.answers[`${u.key}:0`];
-    return a !== undefined && a !== "";
-  }).length;
+  const answered = answeredCount(section, state.answers);
   const rules = sectionRules(section).filter((r) => course.cards[r]);
   return (
     <section id={`task-${section.id}`} className="mt-12 scroll-mt-32">
@@ -371,7 +478,7 @@ function Item({
   const example = n === null;
   return (
     <li className={`flex gap-3 border-t border-border py-4 first:border-t-0 ${example ? "opacity-70" : ""}`}>
-      <span className="w-8 shrink-0 pt-1 text-right text-sm font-semibold text-muted">{example ? "" : `${n}.`}</span>
+      <span className="w-6 shrink-0 pt-1 text-right text-sm font-semibold text-muted sm:w-8">{example ? "" : `${n}.`}</span>
       <div className="min-w-0 flex-1">
         {example && (
           <p className="mb-1 text-xs font-semibold tracking-wide text-muted uppercase">Príklad · Example</p>
@@ -387,7 +494,7 @@ function Item({
         )}
         {checked && !example && rule && <RuleLink cardRef={rule} strong={verdict === "wrong"} />}
       </div>
-      <div className="w-16 shrink-0 pt-0.5 text-right sm:w-20">
+      <div className="w-8 shrink-0 pt-0.5 text-right sm:w-20">
         {checked && !example && verdict ? (
           <span
             className={`inline-grid size-8 place-items-center rounded-full ${
@@ -413,10 +520,12 @@ function HintButton({ on, onToggle }: { on: boolean; onToggle: () => void }) {
       aria-pressed={on}
       onMouseDown={(e) => e.preventDefault()}
       onClick={onToggle}
-      className="inline-flex flex-col items-center gap-0.5 rounded-lg px-1.5 py-1 text-[0.7rem] leading-tight font-bold text-accent hover:bg-surface-2"
+      aria-label={t(on ? "ex.hintHide" : "ex.hint")}
+      className="inline-flex flex-col items-center gap-0.5 rounded-lg px-1 py-1 text-[0.7rem] leading-tight font-bold text-accent hover:bg-surface-2 sm:px-1.5"
     >
       <Icon size={18} />
-      {t(on ? "ex.hintHide" : "ex.hint")}
+      {/* Phones show the eye alone: the page's key says what it is. */}
+      <span className="hidden sm:inline">{t(on ? "ex.hintHide" : "ex.hint")}</span>
     </button>
   );
 }
@@ -1070,7 +1179,7 @@ function Summary({
   onCheckAll,
   onReset,
 }: {
-  scores: { section: Section; right: number; total: number; checked: boolean }[];
+  scores: Score[];
   right: number;
   total: number;
   hintsUsed: number;
@@ -1079,7 +1188,7 @@ function Summary({
 }) {
   const all = scores.every((s) => s.checked);
   return (
-    <section className="card mt-14 p-5 sm:p-6">
+    <section id="task-result" className="card mt-14 scroll-mt-32 p-5 sm:p-6">
       <h2 className="text-2xl">Výsledok</h2>
       <p className="mt-1 text-muted">
         {all

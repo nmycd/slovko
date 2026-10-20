@@ -22,6 +22,7 @@ export const a2Test: ModelTest = {
   sections: [
     {
       id: "I",
+      name: "Notices",
       kind: "notices",
       task: "Prečítajte si oznamy A – H a vety 1 – 8. Ku každej vete vyberte oznam, ku ktorému patrí. Oznam A a veta 8 sú príklad.",
       taskEn: "Read notices A–H and sentences 1–8. For each sentence, pick the notice it belongs to. Notice A and sentence 8 are the example.",
@@ -81,6 +82,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "II",
+      name: "Questions",
       kind: "questions",
       task: "Opýtajte sa na podčiarknuté slová.",
       taskEn: "Ask about the underlined words.",
@@ -125,6 +127,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "III",
+      name: "A form",
       kind: "form",
       task: "Prečítajte si text o Petre Bartošovej a vyplňte za ňu dotazník.",
       taskEn: "Read the text about Petra Bartošová and fill in the form for her.",
@@ -179,6 +182,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "IV",
+      name: "Past tense",
       kind: "story",
       task: "Doplňte slovesá v minulom čase.",
       taskEn: "Put the verbs into the past tense.",
@@ -205,6 +209,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "V",
+      name: "Odd one out",
       kind: "odd",
       task: "Ktoré slovo nepatrí do skupiny?",
       taskEn: "Which word doesn't belong in the group?",
@@ -220,6 +225,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "VI",
+      name: "Comparing",
       kind: "compare",
       task: "Doplňte prídavné meno v správnom tvare. Pozor na rod!",
       taskEn: "Fill in the adjective in the right form, minding the gender.",
@@ -284,6 +290,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "VII",
+      name: "Modal verbs",
       kind: "pick",
       task: "Vyberte správne modálne sloveso.",
       taskEn: "Choose the right modal verb.",
@@ -304,6 +311,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "VIII",
+      name: "An e-mail",
       kind: "truth",
       task: "Prečítajte si e-mail, ktorý Lucia napísala Emme. Sú vety správne (A), nesprávne (B), alebo to v texte nie je (C)?",
       taskEn: "Read the e-mail Lucia wrote to Emma. Is each sentence right (A), wrong (B), or not in the text (C)?",
@@ -342,6 +350,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "IX",
+      name: "Negatives",
       kind: "gaps",
       task: "Doplňte zápor.",
       taskEn: "Fill in the negative.",
@@ -356,6 +365,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "X",
+      name: "Replies",
       kind: "choice",
       task: "Vyberte správnu odpoveď.",
       taskEn: "Choose the right reply.",
@@ -376,6 +386,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "XI",
+      name: "Word forms",
       kind: "gaps",
       task: "Dajte slová v zátvorkách do správneho tvaru.",
       taskEn: "Put the words in brackets into the right form.",
@@ -400,6 +411,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "XII.A",
+      name: "Signs",
       kind: "choice",
       task: "Kde nájdete tieto nápisy?",
       taskEn: "Where would you see these signs?",
@@ -417,6 +429,7 @@ export const a2Test: ModelTest = {
     },
     {
       id: "XII.B",
+      name: "Symbols",
       kind: "choice",
       task: "Čo znamenajú tieto značky?",
       taskEn: "What do these signs mean?",
