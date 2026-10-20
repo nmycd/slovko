@@ -158,6 +158,23 @@ function entryUsed(index: Map<string, Row>, entry: string) {
 }
 
 const vocabIndex = tokenIndex(vocabRows);
+
+// The same, by lemma (the word table, src/lib/course/morphology), printed beside the
+// legacy counts in parts 1 and 2 ("· lemma 12/15") until it replaces them; the legacy
+// matcher still decides their flags. A form adds its usual reading (je: byť), and an
+// adverb its adjective (pomaly: pomalý).
+const usualLemmas = (form: string) => {
+  const usual = lemmasOf(form)[0];
+  if (!usual) return [];
+  const adverb = analyze(form).find((r) => r.lemma === usual && r.via === "adv");
+  return adverb?.base ? [usual, adverb.base] : [usual];
+};
+const vocabLemmas = new Set(vocabRows.flatMap((r) => tokens(r.text).flatMap(usualLemmas)));
+/** A book or field word the course teaches in some form: any of its readings (it comes without context). */
+const lemmaUsed = (word: string) =>
+  analyze(word).some((r) => vocabLemmas.has(r.lemma) || (r.via === "adv" && !!r.base && vocabLemmas.has(r.base)));
+const entryUsedByLemma = (entry: string) => tokens(entry).filter((w) => !LITTLE.has(w) && w.length >= 2).every(lemmaUsed);
+
 /** Also intro notes and grammar-card text: a word found only here is mentioned, not taught. */
 const mentionIndex = tokenIndex(markRows);
 const mentioned = (word: string) => {
@@ -209,7 +226,8 @@ if (haveInventory) {
   heading(`1. Textbook glossary, by lesson (fields under ${FIELD_MIN * 100}% with ${FIELD_MIN_ENTRIES}+ entries are flagged)`);
   console.log("A word counts as taught when the course uses it anywhere. \"!\" = flagged.");
   let all = 0,
-    allUsed = 0;
+    allUsed = 0,
+    allByLemma = 0;
   for (const { lesson, unit } of level.textbook!.lessons) {
     const file = join(inventory!, `glossary-L${lesson}.tsv`);
     if (!existsSync(file)) {
@@ -219,13 +237,15 @@ if (haveInventory) {
     const entries = readTsv(file)
       .map(([sk, , , section = "word", field]) => ({ sk: sk?.trim() ?? "", section: section.trim() || "word", field: field?.trim() }))
       .filter((g) => g.sk && !/ = /.test(g.sk));
-    const results = entries.map((g) => ({ ...g, ...entryUsed(vocabIndex, g.sk) }));
+    const results = entries.map((g) => ({ ...g, ...entryUsed(vocabIndex, g.sk), byLemma: entryUsedByLemma(g.sk) }));
     const used = results.filter((r) => r.used).length;
+    const usedByLemma = results.filter((r) => r.byLemma).length;
     all += results.length;
     allUsed += used;
+    allByLemma += usedByLemma;
     if (!shown(unit)) continue;
     const phrases = results.filter((r) => r.section === "phrase");
-    const byField = new Map<string, { n: number; k: number; missing: string[] }>();
+    const byField = new Map<string, { n: number; k: number; kl: number; missing: string[] }>();
     for (const r of results) {
       if (r.section === "phrase") continue;
       // A field's core words only: "mäso" is food, "bravčové mäso" isn't counted.
@@ -237,16 +257,18 @@ if (haveInventory) {
               .filter((name) => r.words.every((w) => fieldOf.get(w)?.some((f) => f.name === name)))
           : [];
       for (const name of names) {
-        const b = byField.get(name) ?? { n: 0, k: 0, missing: [] };
+        const b = byField.get(name) ?? { n: 0, k: 0, kl: 0, missing: [] };
         b.n++;
         if (r.used) b.k++;
+        if (r.byLemma) b.kl++;
         else b.missing.push(r.sk);
         byField.set(name, b);
       }
     }
     console.log(
       `\n${prefix}u${unit} ← L${lesson}: ${results.length} entries, ${used} taught (${pct(used, results.length)}); ` +
-        `phrases ${phrases.filter((r) => r.used).length}/${phrases.length}`,
+        `phrases ${phrases.filter((r) => r.used).length}/${phrases.length}` +
+        ` · lemma ${usedByLemma} (${pct(usedByLemma, results.length)}); ${phrases.filter((r) => r.byLemma).length}/${phrases.length}`,
     );
     const cells: string[] = [];
     for (const f of level.fields) {
@@ -256,13 +278,24 @@ if (haveInventory) {
       const decided = decisions.get(`L${lesson}:${f.name}`);
       if (low && !(decided && decided.verdict !== "open" && decided.verdict !== "missing"))
         flags.push(`glossary L${lesson} ${f.name}: ${b.k}/${b.n}`);
-      cells.push(`${low ? "!" : " "}${f.name} ${b.k}/${b.n}${low ? ` (missing ${b.missing.map(mentioned).join(", ")})` : ""}`);
+      cells.push(
+        `${low ? "!" : " "}${f.name} ${b.k}/${b.n} · lemma ${b.kl}/${b.n}${low ? ` (missing ${b.missing.map(mentioned).join(", ")})` : ""}`,
+      );
     }
     for (const c of cells) console.log(`   ${c}`);
-    if (detail)
+    if (detail) {
       console.log(`   not taught: ${results.filter((r) => !r.used).map((r) => (r.section === "phrase" ? `[${r.sk}]` : r.sk)).join(", ")}`);
+      const onlyLemma = results.filter((r) => r.byLemma && !r.used).map((r) => r.sk);
+      const onlyLegacy = results.filter((r) => r.used && !r.byLemma).map((r) => r.sk);
+      if (onlyLemma.length) console.log(`   · taught by lemma only: ${onlyLemma.join(", ")}`);
+      if (onlyLegacy.length) console.log(`   · taught by letters only: ${onlyLegacy.join(", ")}`);
+    }
   }
-  if (!onlyUnits.length) console.log(`\nAll lessons: ${all} entries, ${allUsed} taught (${pct(allUsed, all)}). Not gated: see stage 3.`);
+  if (!onlyUnits.length)
+    console.log(
+      `\nAll lessons: ${all} entries, ${allUsed} taught (${pct(allUsed, all)}). Not gated: see stage 3.` +
+        ` · lemma ${allByLemma} (${pct(allByLemma, all)})`,
+    );
 }
 
 // ------------------------------------------------------- 2. core words
@@ -275,14 +308,23 @@ if (!level.fields.length) {
 for (const f of level.fields) {
   const missing = f.words.filter((w) => !findWord(vocabIndex, w));
   const k = f.words.length - missing.length;
+  const missingByLemma = f.words.filter((w) => !entryUsedByLemma(w));
+  const kl = f.words.length - missingByLemma.length;
   const low = k / f.words.length < FIELD_MIN;
   const decided = decisions.get(`field:${f.name}`);
   const excused = decided && (decided.verdict === "skip" || decided.verdict === "taught");
   if (low && !excused) flags.push(`core words ${f.name}: ${k}/${f.words.length}`);
   console.log(
     `${low ? (excused ? "~" : "!") : " "} ${f.name.padEnd(30)} ${String(k).padStart(2)}/${String(f.words.length).padEnd(2)} ${pct(k, f.words.length).padStart(4)}` +
+      ` · lemma ${String(kl).padStart(2)} ${pct(kl, f.words.length).padStart(4)}` +
       `${f.control ? "  (control)" : ""}${missing.length ? `  missing: ${missing.map(mentioned).join(", ")}` : ""}`,
   );
+  if (detail) {
+    const onlyLemma = missing.filter((w) => !missingByLemma.includes(w));
+    const onlyLegacy = missingByLemma.filter((w) => !missing.includes(w));
+    if (onlyLemma.length) console.log(`    · taught by lemma only: ${onlyLemma.join(", ")}`);
+    if (onlyLegacy.length) console.log(`    · taught by letters only: ${onlyLegacy.join(", ")}`);
+  }
 }
 
 // ------------------------------------------------------- 3. points
@@ -536,11 +578,7 @@ heading("5. Reading texts: each word taught before the text, or from the book's 
   const learn = (into: Met, words: string[]) => {
     for (const w of words) {
       into.forms.add(w);
-      const lemma = lemmasOf(w)[0];
-      if (!lemma) continue;
-      into.lemmas.add(lemma);
-      const adverb = analyze(w).find((r) => r.lemma === lemma && r.via === "adv");
-      if (adverb?.base) into.lemmas.add(adverb.base);
+      for (const lemma of usualLemmas(w)) into.lemmas.add(lemma);
     }
     return into;
   };

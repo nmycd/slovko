@@ -463,6 +463,13 @@ and a fifth checks the unit's reading texts:
    is *mentioned*, not taught, and the output says where.
 2. **Core words.** The level's fields (in `levels/<level>.ts`) against the
    whole course, with its four topic fields as controls.
+
+   Parts 1 and 2 also print each count by lemma, from the word table
+   ("· lemma 12/15"; `--detail` lists the words the two disagree on), while the
+   two are compared; the stem match still decides their flags. The stem match
+   errs both ways: noha counts through nohavice, internet through internát,
+   lekár through lekárka; leto isn't found in "v lete". Once the lemma count
+   replaces it, the A1 numbers below are measured again.
 3. **Points.** Each grammar point, situation and function of the lesson
    (`points-LN.tsv`), found when all its markers match. Every miss must be
    decided in stage 4.
