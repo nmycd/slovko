@@ -188,9 +188,8 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   test where a sense or a grammar card is wanted instead (platíte, viem); a phrase the
   course teaches on a card of its own is one link to it ("Ako sa voláš?"); little words
   (prepositions, pronouns, byť, question words) by hand (`little-word-cards.ts`); words
-  it doesn't teach are glossed as in graded reading. Open: about 25 words no card
-  teaches are neither linked nor glossed yet (voda, naučiť, zadarmo, priezvisko);
-  the page and the glosses are English only; the exam's listening and speaking
+  it doesn't teach are glossed as in graded reading. Open: answer options (buttons)
+  link and gloss nothing (voda, paradajka); the page and the glosses are English only; the exam's listening and speaking
   parts aren't here; nothing is voiced; the page carries every card it points at in all
   five languages (about 980 KB of HTML), which should load on demand if the test stays. Files:
   `src/app/test/a2`, `src/components/model-test`, `src/lib/model-test`, the practice
