@@ -133,7 +133,7 @@ function TestBody({ test, course }: { test: ModelTest; course: TestCourseData })
   return (
     <TestContext.Provider value={ctx}>
       <div className="min-h-dvh pb-28">
-        <header className="sticky top-0 z-30 border-b border-border bg-bg">
+        <header data-test-header className="sticky top-0 z-30 border-b border-border bg-bg">
           <div className={`flex items-center gap-3 pt-3 pb-2 ${FRAME}`}>
             <Link href="/learn/a2" aria-label="Close" className="shrink-0 text-muted hover:text-text">
               <CloseIcon size={28} />
@@ -192,57 +192,110 @@ function TestBody({ test, course }: { test: ModelTest; course: TestCourseData })
 
 type Score = { section: Section; right: number; total: number; checked: boolean };
 
+/** How quickly the rail's dot catches up with the reading position, in ms (an exponential ease). */
+const DOT_EASE_MS = 60;
+
 /**
- * Where the reader is: the task under a line a third of the way down the screen (-1
- * above the first; the result after the last), and how far through it, 0 to 1. At the
- * bottom of the page, the end of the last.
+ * Moves the rail's dot (`dot`, inside the list `list`) with the scroll, and returns the
+ * task being read (-1 above the first; the result after the last).
+ *
+ * The reading position is a line a third of the way down the page under the header,
+ * which in the last screenful of scrolling runs on to the bottom, so the last tasks are
+ * reached too and the page's end is the track's end. A task runs from its top to the
+ * next one's (the gap between them is the first's), so the dot never waits in a gap, and
+ * meets the next row just as the next task starts. The dot follows with a short ease:
+ * tasks differ in length but their rows don't, so its speed changes where a task ends,
+ * and the ease turns that step into a curve.
+ *
+ * Where the tasks and the rows are is measured once, and again when the page or the list
+ * changes size; a scroll reads only scrollY. The dot moves by its transform, without a
+ * render; the list renders only when the task being read changes.
  */
-function useReading(ids: string[]): { index: number; fraction: number } {
-  const [at, setAt] = useState({ index: -1, fraction: 0 });
+function useRailDot(
+  ids: string[],
+  list: React.RefObject<HTMLOListElement | null>,
+  dot: React.RefObject<HTMLSpanElement | null>,
+): number {
+  const [index, setIndex] = useState(-1);
   useEffect(() => {
+    const ol = list.current;
+    const marker = dot.current;
+    if (!ol || !marker) return;
+    let starts: number[] = [];
+    let end = 0;
+    let head = 0;
+    let rows: { top: number; height: number }[] = [];
+    let y = Number.NaN;
+    let shown = -1;
+    let last = 0;
     let frame = 0;
-    const measure = () => {
+
+    const reading = () => {
+      const view = window.innerHeight - head;
+      const max = Math.max(1, end - window.innerHeight);
+      const third = head + view / 3;
+      const runOn = Math.min(1, Math.max(0, (window.scrollY - (max - view)) / view));
+      const line = window.scrollY + third + (window.innerHeight - third) * runOn;
+      let i = -1;
+      while (i + 1 < starts.length && starts[i + 1] <= line) i++;
+      if (i < 0 || !rows[i]) return { i, y: rows[0]?.top ?? 0 };
+      const to = starts[i + 1] ?? end;
+      const fraction = Math.min(1, Math.max(0, (line - starts[i]) / Math.max(1, to - starts[i])));
+      return { i, y: rows[i].top + fraction * rows[i].height };
+    };
+    const tick = (now: number) => {
       frame = 0;
-      const line = window.innerHeight / 3;
-      let index = -1;
-      let fraction = 0;
-      ids.forEach((id, i) => {
-        const box = document.getElementById(`task-${id}`)?.getBoundingClientRect();
-        if (!box || box.top > line) return;
-        index = i;
-        fraction = Math.min(1, (line - box.top) / box.height);
-      });
-      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
-        index = ids.length - 1;
-        fraction = 1;
-      }
-      setAt((was) => (was.index === index && Math.abs(was.fraction - fraction) < 0.002 ? was : { index, fraction }));
+      const goal = reading();
+      if (goal.i !== shown) setIndex((shown = goal.i));
+      const dt = last ? now - last : 16;
+      last = now;
+      y = Number.isNaN(y) ? goal.y : y + (goal.y - y) * (1 - Math.exp(-dt / DOT_EASE_MS));
+      if (Math.abs(goal.y - y) < 0.25) y = goal.y;
+      marker.style.transform = `translateY(${y}px)`;
+      if (y !== goal.y) frame = requestAnimationFrame(tick);
+      else last = 0;
     };
-    const onScroll = () => {
-      if (!frame) frame = requestAnimationFrame(measure);
+    const schedule = () => {
+      if (!frame) frame = requestAnimationFrame(tick);
     };
+    const measure = () => {
+      starts = ids.map((id) => (document.getElementById(`task-${id}`)?.getBoundingClientRect().top ?? 0) + window.scrollY);
+      end = document.documentElement.scrollHeight;
+      head = document.querySelector<HTMLElement>("[data-test-header]")?.offsetHeight ?? 0;
+      // Each row's place in the list's box (the dot's too: both are in the same positioned box).
+      rows = [...ol.children].map((li) => ({ top: (li as HTMLElement).offsetTop, height: (li as HTMLElement).offsetHeight }));
+      schedule();
+    };
+
     measure();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll);
+    const sizes = new ResizeObserver(measure);
+    sizes.observe(document.body);
+    sizes.observe(ol);
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", measure);
     return () => {
       cancelAnimationFrame(frame);
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
+      sizes.disconnect();
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", measure);
     };
-  }, [ids]);
-  return at;
+  }, [ids, list, dot]);
+  return index;
 }
 
 /**
  * The test's progress and its tasks, beside the page: the score, then each task top to
  * bottom and the result. A task shows its score once checked (else how many items have
  * an answer) and has a slice of the track on the left, filled green for the points right
- * and red for the rest once checked. A dot on the track follows the scroll, through the
- * task being read. Phones get a slim one: the track and the task numbers.
+ * and red for the rest once checked. A dot on the track follows the scroll through the
+ * tasks (useRailDot). Phones get a slim one: the track and the task numbers.
  */
 function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers: Answers; right: number; total: number }) {
-  const ids = useMemo(() => [...scores.map((s) => s.section.id), "result"], [scores]);
-  const { index, fraction } = useReading(ids);
+  const sectionIds = scores.map((s) => s.section.id).join(" ");
+  const ids = useMemo(() => [...sectionIds.split(" "), "result"], [sectionIds]);
+  const list = useRef<HTMLOListElement>(null);
+  const dot = useRef<HTMLSpanElement>(null);
+  const index = useRailDot(ids, list, dot);
   const row = (i: number, track: React.ReactNode, label: React.ReactNode, name: string, status: React.ReactNode) => (
     <li key={ids[i]}>
       <a
@@ -256,13 +309,6 @@ function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers:
         <span className="absolute inset-y-px left-1 flex w-1.5 flex-col overflow-hidden rounded-[1px] bg-locked lg:left-2">
           {track}
         </span>
-        {i === index && (
-          <span
-            aria-hidden
-            className="absolute left-[1px] size-3 -translate-y-1/2 rounded-full border-2 border-bg bg-brand transition-[top] duration-75 lg:left-[5px]"
-            style={{ top: `${fraction * 100}%` }}
-          />
-        )}
         <span className="shrink-0 font-serif text-[0.7rem] font-semibold lg:w-10 lg:text-base">{label}</span>
         <span className="hidden min-w-0 flex-1 truncate text-sm lg:inline">{name}</span>
         <span className="hidden shrink-0 text-xs lg:inline">{status}</span>
@@ -278,38 +324,47 @@ function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers:
           <span className="block text-[0.65rem] font-normal text-muted lg:inline lg:text-base"> / {total}</span>
         </p>
       </div>
-      <ol>
-        {scores.map(({ section, checked, right, total }, i) => {
-          const answered = answeredCount(section, answers);
-          return row(
-            i,
-            checked && (
-              <>
-                <span className="bg-lichen" style={{ flexGrow: right }} />
-                <span className="bg-bad/40" style={{ flexGrow: total - right }} />
-              </>
-            ),
-            section.id,
-            section.name,
-            checked ? (
-              <span className={`font-semibold ${right === total ? "text-ok-dark" : ""}`}>
-                {right}/{total}
-              </span>
-            ) : (
-              <span className="text-muted">{answered ? `${answered} of ${total}` : `${total} pts`}</span>
-            ),
-          );
-        })}
-        {row(
-          scores.length,
-          null,
-          <span className="text-muted">=</span>,
-          "Výsledok",
-          <span className="font-semibold text-brand">
-            {right}/{total}
-          </span>,
-        )}
-      </ol>
+      <div className="relative">
+        {/* The reading position: one dot for the whole track, moved by useRailDot. */}
+        <span
+          ref={dot}
+          data-reading-dot
+          aria-hidden
+          className="pointer-events-none absolute top-0 left-[1px] z-10 -mt-1.5 size-3 rounded-full border-2 border-bg bg-brand will-change-transform lg:left-[5px]"
+        />
+        <ol ref={list}>
+          {scores.map(({ section, checked, right, total }, i) => {
+            const answered = answeredCount(section, answers);
+            return row(
+              i,
+              checked && (
+                <>
+                  <span className="bg-lichen" style={{ flexGrow: right }} />
+                  <span className="bg-bad/40" style={{ flexGrow: total - right }} />
+                </>
+              ),
+              section.id,
+              section.name,
+              checked ? (
+                <span className={`font-semibold ${right === total ? "text-ok-dark" : ""}`}>
+                  {right}/{total}
+                </span>
+              ) : (
+                <span className="text-muted">{answered ? `${answered} of ${total}` : `${total} pts`}</span>
+              ),
+            );
+          })}
+          {row(
+            scores.length,
+            null,
+            <span className="text-muted">=</span>,
+            "Výsledok",
+            <span className="font-semibold text-brand">
+              {right}/{total}
+            </span>,
+          )}
+        </ol>
+      </div>
     </nav>
   );
 }
