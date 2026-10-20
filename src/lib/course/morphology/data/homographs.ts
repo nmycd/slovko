@@ -25,4 +25,16 @@ domov  domov dom
 *      stan stať
 *      súťaž súťažiť
 *      práve právo
+*      zdravie zdraviť
+*      večera večer
+*      čo čí
+*      voľný voľno
+*      vrátnica vrátnik
+*      predaj predať
+*      daniel daniela
+*      martin martina
+*      váha váh
+*      streda stred
+večeriam  večerať večera
+kúp       kúpiť kúpať
 `;

@@ -61,6 +61,7 @@ export function parseNouns(text: string, file: string, names = false): NounLine[
       nomPl: given(1),
       overrides,
       pluralOnly: flags.has("pl"),
+      singularOnly: names && flags.has("place") && !flags.has("pl"),
       pluralPattern,
       // Names of people get a possessive, places don't; other nouns when they're people.
       person: names ? !flags.has("place") : animate || flags.has("p"),

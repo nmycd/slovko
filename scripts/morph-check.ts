@@ -102,8 +102,8 @@ function moreTexts(e: Exercise): string[] {
   }
 }
 
-/** A grammar table's cells without their English: "brat (brother)" → "brat". */
-const withoutBrackets = (text: string) => text.replace(/\([^)]*\)/g, " ");
+/** Text without what's in brackets: English ("brat (brother)") and pronunciation ("[uš teras]"). */
+const withoutBrackets = (text: string) => text.replace(/\([^)]*\)|\[[^\]]*\]/g, " ");
 
 /**
  * The course's English words, from fields that hold only English (meanings, translations,

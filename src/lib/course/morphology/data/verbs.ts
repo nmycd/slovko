@@ -99,7 +99,7 @@ myslieť      myslím       myslia
 nachádzať    nachádzam    nachádzajú   sa
 nahnevať     nahnevám     nahnevajú    sa
 najesť       <jesť
-naliať       nalejem      nalejú
+naliať       nalejem      nalejú       pp=naliaty
 obedovať     obedujem     obedujú
 naobedovať   <obedovať
 napísať      <písať
@@ -177,9 +177,9 @@ oženiť       ožením       oženia       sa
 pamätať      pamätám      pamätajú     sa
 parkovať     parkujem     parkujú
 patriť       patrím       patria
-piecť        pečiem       pečú         past=piekol imp=peč
+piecť        pečiem       pečú         past=piekol imp=peč pp=pečený
 platiť       platím       platia
-plniť        plním        plnia
+plniť        plním        plnia        imp=plň
 plynúť       plyniem      plynú
 plávať       plávam       plávajú
 podariť      podarím      podaria      sa
@@ -265,4 +265,111 @@ tancovať     tancujem     tancujú
 telefonovať  telefonujem  telefonujú
 tešiť        teším        tešia        sa
 tiecť        tečiem       tečú         past=tiekol
+# te–ž
+biť          bijem        bijú
+vybiť        <biť
+tráviť       trávim       trávia
+trvať        trvám        trvajú
+týrať        týram        týrajú
+ubytovať     ubytujem     ubytujú
+ukladať      ukladám      ukladajú
+ukázať       ukážem       ukážu
+uložiť       uložím       uložia
+umývať       umývam       umývajú
+upiecť       <piecť
+upratať      upracem      upracú
+uvariť       <variť
+uvidieť      <vidieť
+unaviť       unavím       unavia
+uzdraviť     uzdravím     uzdravia     sa
+uznávať      uznávam      uznávajú
+učesať       učešem       učešú        sa
+učiť         učím         učia         sa
+užiť         užijem       užijú        sa
+užívať       užívam       užívajú
+vitať        vitám        vitajú
+vrátiť       vrátim       vrátia       sa
+vstať        vstanem      vstanú
+vstávať      vstávam      vstávajú
+vybrať       <brať
+vychladnúť   vychladnem   vychladnú
+vychádzať    vychádzam    vychádzajú
+vydať        vydám        vydajú       sa
+vydávať      vydávam      vydávajú     sa
+vyhovovať    vyhovujem    vyhovujú
+vyhrať       vyhrám       vyhrajú
+vymeniť      <meniť
+vymiešať     <miešať
+vypiť        <piť
+vyplniť      <plniť
+vypnúť       vypnem       vypnú
+vypísať      <písať
+predať       predám       predajú
+vypredať     <predať
+vyrastať     vyrastám     vyrastajú
+vyskúšať     vyskúšam     vyskúšajú
+vystupovať   vystupujem   vystupujú
+vystúpiť     vystúpim     vystúpia
+vysvetliť    vysvetlím    vysvetlia
+vytlačiť     vytlačím     vytlačia
+vyvrtnúť     vyvrtnem     vyvrtnú
+vyzerať      vyzerám      vyzerajú
+vyzliecť     vyzlečiem    vyzlečú      past=vyzliekol
+vyštudovať   <študovať
+šľahať       šľahám       šľahajú
+vyšľahať     <šľahať
+vložiť       vložím       vložia
+vážiť        vážim        vážia
+zabaliť      <baliť
+zablúdiť     <blúdiť
+zaplatiť     <platiť
+zapnúť       zapnem       zapnú
+zapáliť      zapálim      zapália
+zaregistrovať zaregistrujem zaregistrujú
+zarezervovať <rezervovať
+zariadiť     zariadim     zariadia
+zastaviť     zastavím     zastavia     sa
+zatelefonovať <telefonovať
+zatvoriť     zatvorím     zatvoria
+začať        začnem       začnú
+začínať      začínam      začínajú
+zaľúbiť      zaľúbim      zaľúbia      sa
+zamračiť     zamračím     zamračia     sa
+zbaliť       <baliť
+zbierať      zbieram      zbierajú
+zdobiť       zdobím       zdobia
+zdraviť      zdravím      zdravia
+zistiť       zistím       zistia
+zjesť        <jesť
+zlepšiť      zlepším      zlepšia
+zlomiť       zlomím       zlomia
+zmeniť       <meniť
+zmeškať      <meškať
+zmiznúť      zmiznem      zmiznú
+znamenať     znamenám     znamenajú
+znieť        zniem        znejú
+zobrať       <brať
+zobudiť      zobudím      zobudia      sa
+zohriať      zohrejem     zohrejú      pp=zohriaty
+zostať       zostanem     zostanú
+zoznámiť     zoznámim     zoznámia     sa
+zrušiť       zruším       zrušia
+zvládnuť     zvládnem     zvládnu
+záležať      záležím      záležia
+ďakovať      ďakujem      ďakujú
+žartovať     žartujem     žartujú
+želať        želám        želajú
+ženiť        žením        ženia        sa
+žiť          žijem        žijú
+žonglovať    žonglujem    žonglujú
+šoférovať    šoférujem    šoférujú
+športovať    športujem    športujú
+ľúbiť        ľúbim        ľúbia
+ľutovať      ľutujem      ľutujú
+# Stragglers.
+prekvapiť    prekvapím    prekvapia
+vzniknúť     vzniknem     vzniknú
+nudiť        nudím        nudia        sa
+všimnúť      všimnem      všimnú       sa
+kúpať        kúpem        kúpu         sa
 `;

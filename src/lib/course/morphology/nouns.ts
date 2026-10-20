@@ -130,6 +130,8 @@ export type NounSpec = {
   overrides?: Record<string, string[]>;
   /** Plural only (noviny, peniaze): the citation form is the nominative plural. */
   pluralOnly?: boolean;
+  /** Singular only (a place: Slovensko, Viedeň). */
+  singularOnly?: boolean;
   /** The plural follows another pattern (pes: animate in the singular, psy like dub). */
   pluralPattern?: NounPattern;
 };
@@ -188,7 +190,7 @@ export function nounForms(spec: NounSpec): Map<string, string[]> {
   }
 
   const pl = spec.pluralPattern ? PARADIGMS[spec.pluralPattern] : paradigm;
-  for (const c of CASES) {
+  for (const c of spec.singularOnly ? [] : CASES) {
     const raw = pl.pl[c];
     if (raw === "=G") continue;
     let form = ending(stem, raw, spec.lemma);

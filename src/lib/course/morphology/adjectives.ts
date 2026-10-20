@@ -51,7 +51,9 @@ export function adjectiveForms(
     for (const [slot, e] of Object.entries(POSSESSIVE)) slots.set(slot, [lemma + e]);
     return slots;
   }
-  const stem = lemma.slice(0, -1);
+  // A soft adjective's stem keeps its soft consonant, spelled plain before í: tretí → treť-
+  // (treťom, tretia).
+  const stem = type === "soft" ? lemma.slice(0, -1).replace(/[dtnl]$/, (c) => ({ d: "ď", t: "ť", n: "ň", l: "ľ" })[c]!) : lemma.slice(0, -1);
   const table = type === "soft" ? SOFT : HARD;
   for (const [slot, e] of Object.entries(table)) slots.set(slot, [join(stem, short ? shorten(e) : rhythmic(stem, e))]);
   return slots;

@@ -22,6 +22,7 @@ export function imperativeOf(pl3: string): string {
   if (pl3.endsWith("ujú")) return pl3.slice(0, -3) + "uj";
   if (pl3.endsWith("ejú")) return pl3.slice(0, -3) + "ej";
   if (pl3.endsWith("ijú")) return pl3.slice(0, -3) + "i";
+  if (pl3.endsWith("yjú")) return pl3.slice(0, -3) + "y"; // umyjú → umy
   const stem = pl3.replace(/(?:ia|a|ú|u)$/, "");
   return endsInCluster(stem) ? stem + "i" : soften(stem);
 }
@@ -89,8 +90,8 @@ export function passiveParticiple(infinitive: string): string | null {
   if (/[aá]ť$/.test(infinitive)) return infinitive.slice(0, -2) + "aný";
   if (infinitive.endsWith("iť")) {
     const stem = infinitive.slice(0, -2);
-    // One syllable (piť, biť, šiť, žiť): -itý; otherwise -ený (robiť → robený).
-    return [...stem].some(isVowel) ? stem + "ený" : stem + "itý";
+    // A one-consonant stem (piť, biť, šiť, žiť): -itý; otherwise -ený (robiť → robený, plniť → plnený).
+    return stem.length > 1 ? stem + "ený" : stem + "itý";
   }
   if (/[yu]ť$/.test(infinitive)) return infinitive.slice(0, -1) + "tý";
   return null;

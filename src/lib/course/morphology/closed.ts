@@ -57,4 +57,6 @@ ucho noun: ucho ucha uchu uchom uši uší ušiam ušiach ušami
 pani noun: pani panie paní paniam paniach paniami
 deň noun: deň dňa dňu dni dňom dní dňoch dňami
 peniaze noun: peniaze peňazí peniazom peniazoch peniazmi
+čí pronoun: čí čia čie čieho čiemu čom čím čej čiu čou čích čími
+poď verb: poď poďme poďte
 `;

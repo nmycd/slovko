@@ -59,7 +59,7 @@ antibiotikum múzeum
 aplikácia    ulica
 artistka     žena         ·          ·          p
 atrakcia     ulica
-auto         mesto
+auto         mesto        ·          ·          Gpl=áut
 autobus      dub          autobusu
 automat      dub          automatu
 autor        chlap
@@ -647,4 +647,169 @@ teplota      žena
 terasa       žena
 termín       dub          termínu
 teta         žena         ·          ·          p
+# te–ž
+tiger        chlap        tigra      ·          pl=stroj
+titulok      dub          titulku
+tlak         dub          tlaku
+tlačiareň    dlaň         tlačiarne
+topánka      žena
+torta        žena
+trasa        žena
+tridsiatka   žena
+tričko       mesto
+turista      hrdina       ·          turisti
+turistika    žena
+turizmus     dub          turizmu
+tvár         dlaň
+typ          dub          typu
+tím          dub          tímu
+tínedžer     chlap
+túra         žena
+týždenník    dub          týždenníka
+týždeň       stroj        týždňa
+ujo          chlap        uja        ujovia
+univerzita   žena
+utorok       dub          utorka
+vajce        srdce        ·          ·          Gpl=vajec
+vak          dub          vaku
+vec          kosť
+večera       ulica
+večer        dub          večera
+vietor       dub          vetra
+vitamín      dub          vitamínu
+vlas         dub          vlasu
+vnuk         chlap
+vnučka       žena         ·          ·          p
+vnúča        dievča
+voda         žena
+vodnár       chlap
+vodopád      dub          vodopádu
+volejbal     dub          volejbalu
+vozeň        stroj        vozňa
+voľno        mesto
+vrecko       mesto
+vrátnica     ulica
+vrátnik      chlap
+vstupenka    žena
+vtip         dub          vtipu
+vzdelanie    vysvedčenie
+vzduch       dub          vzduchu
+väčšina      žena
+víkend       dub          víkendu
+víno         mesto
+víťaz        chlap
+výlet        dub          výletu
+východ       dub          východu
+výstava      žena
+výťah        dub          výťahu
+výška        žena
+zahraničie   vysvedčenie
+zamestnanec  chlap        zamestnanca
+zamestnanie  vysvedčenie
+zamestnankyňa ulica       ·          ·          p
+zamestnávateľ chlap
+zastávka     žena
+zavináč      stroj        zavináča
+začiatok     dub          začiatku
+začiatočník  chlap
+zbierka      žena
+zdravie      vysvedčenie
+zdravotník   chlap
+zdravotníčka žena         ·          ·          p
+zelenina     žena
+zemiak       dub          zemiaka
+zima         žena
+zlodej       chlap
+zlomenina    žena
+zmena        žena
+zmenáreň     dlaň         zmenárne
+zmluva       žena
+znamenie     vysvedčenie
+známka       žena
+zoznam       dub          zoznamu
+zub          dub          zuba
+zubár        chlap
+zviera       dievča
+zábava       žena
+záhrada      žena
+zákaz        dub          zákazu
+zákusok      dub          zákusku
+zámok        dub          zámku
+západ        dub          západu
+zápal        dub          zápalu
+zápcha       žena
+zápästie     vysvedčenie
+zľava        žena
+údaj         stroj        údaju
+úloha        žena
+úspech       dub          úspechu
+ústa         mesto        ·          ·          pl Gpl=úst
+účet         dub          účtu
+ír           chlap
+šach         dub          šachu
+ľad          dub          ľadu
+čaj          stroj        čaju
+čakáreň      dlaň         čakárne
+šalát        dub          šalátu
+žalúdok      dub          žalúdka
+žart         dub          žartu
+čas          dub          času
+časopis      dub          časopisu
+čašník       chlap
+čašníčka     žena         ·          ·          p
+šašo         chlap        šaša       šašovia
+šaty         dub          ·          ·          pl Gpl=šiat
+šestka       žena
+čiapka       žena
+šiltovka     žena
+žirafa       žena
+čitateľ      chlap        ·          čitatelia
+čitateľka    žena         ·          ·          p
+životopis    dub          životopisu
+čižma        žena
+škoda        žena
+škorpión     chlap
+členok       dub          členka
+článok       dub          článku
+šofér        chlap
+šortky       žena         ·          ·          pl Gpl=šortiek
+šport        dub          športu
+športovec    chlap        športovca
+športovkyňa  ulica        ·          ·          p
+štipendium   múzeum
+štipka       žena
+študentka    žena         ·          ·          p
+štvrtok      dub          štvrtka
+štvrť        dlaň
+štát         dub          štátu
+štít         dub          štítu
+štúdium      múzeum
+štýl         dub          štýlu
+šunka        žena
+šál          dub          šálu
+šálka        žena
+šéf          chlap
+číslo        mesto
+šľahačka     žena
+šťastie      vysvedčenie
+čokoláda     žena
+# Stragglers.
+mlieko       mesto
+narodeniny   žena         ·          ·          pl
+učiteľka     žena         ·          ·          p
+plán         dub          plánu
+štadión      dub          štadióna
+krabica      ulica
+váha         žena
+streda       žena
+internet     dub          internetu
+kúpanie      vysvedčenie
+# Nationalities (capitalised in Slovak).
+nemec        chlap        nemca
+nemka        žena         ·          ·          p
+slovenka     žena         ·          ·          p
+talianka     žena         ·          ·          p
+írka         žena         ·          ·          p
+vianoce      ulica        ·          ·          pl Gpl=vianoc Dpl=vianociam Lpl=vianociach
+silvester    dub          silvestra
 `;

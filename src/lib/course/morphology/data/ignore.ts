@@ -16,4 +16,8 @@ object of one optimistic optimistically or perfective phone pleasure plural prac
 obras otáska potpis prectaviť
 questions rhythmic ringing safe safely sagittarius scorpio sh she ship since
 pret prí
+the tourism virgo with yes
+zme zup uš vlag ňigdi čko čkom
+á ä é í ó ô ú ý
+polo ic january pn psč unesco
 `;
