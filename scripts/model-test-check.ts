@@ -6,13 +6,15 @@
 //   npm run -s model-test:check -- --links  # also every link: phrase or word → card
 //
 // Answer options aren't checked: the page links and glosses nothing in them. Whether every
-// word is in the word table is morph:check's job (it reads the test too). Exits with code 1
-// when a shown word is neither linked nor glossed.
+// word is in the word table is morph:check's job (it reads the test too). Also: every task's
+// instructions translated (src/lib/model-test/instructions.ts). Exits with code 1 when a
+// shown word is neither linked nor glossed, or an instruction isn't translated.
 import { stripDiacritics } from "../src/lib/answers";
 import { stripMarkup } from "../src/lib/course/helpers";
 import { littleWords } from "../src/lib/course/little-words";
 import { properNames } from "../src/lib/course/names";
 import { a2Test } from "../src/lib/model-test/a2";
+import { untranslated } from "../src/lib/model-test/instructions";
 import { testCourseData, wordsOf } from "../src/lib/model-test/resolve";
 import type { ModelTest, Ref } from "../src/lib/model-test/types";
 
@@ -103,4 +105,8 @@ console.log(
     `${bare.size} shown words neither linked nor glossed`,
 );
 for (const [word, section] of bare) console.log(`  ${word.padEnd(18)} (task ${section}): gloss it, or point it at a card (pointers)`);
-process.exit(bare.size ? 1 : 0);
+
+const missing = untranslated(test.sections.flatMap((s) => [s.taskEn, ...(s.kind === "compare" ? [s.note] : [])]));
+if (missing.length) console.log(`\nInstructions not translated into every language (instructions.ts):`);
+for (const en of missing) console.log(`  ${en}`);
+process.exit(bare.size || missing.length ? 1 : 0);

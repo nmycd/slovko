@@ -189,8 +189,9 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   course teaches on a card of its own is one link to it ("Ako sa voláš?"); little words
   (prepositions, pronouns, byť, question words) by hand (`little-word-cards.ts`); words
   it doesn't teach are glossed as in graded reading. Open: answer options (buttons)
-  link and gloss nothing (voda, paradajka); the page and the glosses are English only; the exam's listening and speaking
-  parts aren't here; nothing is voiced; the page carries every card it points at in all
+  link and gloss nothing (voda, paradajka); the tasks' instructions are in every
+  language (`instructions.ts`), the rest of the page and the glosses English only;
+  the exam's listening and speaking parts aren't here; nothing is voiced; the page carries every card it points at in all
   five languages (about 980 KB of HTML), which should load on demand if the test stays. Files:
   `src/app/test/a2`, `src/components/model-test`, `src/lib/model-test`, the practice
   card's row in `learn-frame.tsx`, and three exports in `exercises.tsx`. To undo it,

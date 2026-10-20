@@ -9,6 +9,7 @@ import { Ghost, GlossWord, glossRuns } from "@/components/lesson/exercises";
 import { Step } from "@/components/lesson/lesson-player";
 import { stripMarkup } from "@/lib/course/helpers";
 import { gradeGap, sectionRules, sectionScore, sectionUnits, type Answers, type Verdict } from "@/lib/model-test/grade";
+import { instruction } from "@/lib/model-test/instructions";
 import type {
   ChoiceItem,
   Gap,
@@ -436,6 +437,7 @@ function SectionCard({
   onRetry: () => void;
 }) {
   const { state, course } = useTest();
+  const { locale } = useApp();
   const { right, total } = sectionScore(section, state.answers);
   const answered = answeredCount(section, state.answers);
   const rules = sectionRules(section).filter((r) => course.cards[r]);
@@ -448,8 +450,8 @@ function SectionCard({
         </span>
       </div>
       <p className="mt-3 font-serif text-lg leading-snug">{section.task}</p>
-      <p className="mt-1 text-muted">{section.taskEn}</p>
-      {section.kind === "compare" && <p className="mt-1 text-sm text-muted">{section.note}</p>}
+      <p className="mt-1 text-muted">{instruction(section.taskEn, locale)}</p>
+      {section.kind === "compare" && <p className="mt-1 text-sm text-muted">{instruction(section.note, locale)}</p>}
       {rules.length > 0 && (
         <div className="mt-3 flex flex-wrap items-center gap-2">
           {rules.map((r) => (
@@ -1252,6 +1254,7 @@ function Summary({
   onCheckAll: () => void;
   onReset: () => void;
 }) {
+  const { locale } = useApp();
   const all = scores.every((s) => s.checked);
   return (
     <section id="task-result" className="card mt-14 scroll-mt-32 p-5 sm:p-6">
@@ -1270,7 +1273,7 @@ function Summary({
                   {section.id}
                 </a>
               </td>
-              <td className="py-1.5 pr-3 text-muted">{section.taskEn}</td>
+              <td className="py-1.5 pr-3 text-muted">{instruction(section.taskEn, locale)}</td>
               <td className="py-1.5 text-right whitespace-nowrap">{checked ? `${right} / ${total}` : `– / ${total}`}</td>
             </tr>
           ))}
