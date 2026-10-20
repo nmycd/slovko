@@ -3,6 +3,8 @@
 // also how a generator mistake shows (a form made for one word that is another's).
 
 export const HOMOGRAPHS = String.raw`
-je   byť jesť
-si   byť sa
+je     byť jesť
+si     byť sa
+mám    mať mama
+miest  miesto mesto
 `;
