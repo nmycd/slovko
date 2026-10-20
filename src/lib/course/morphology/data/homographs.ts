@@ -1,0 +1,8 @@
+// Forms that belong to more than one word, accepted as such: the form, then its lemmas,
+// the usual reading first. The checker flags any other form with two lemmas, since that is
+// also how a generator mistake shows (a form made for one word that is another's).
+
+export const HOMOGRAPHS = String.raw`
+je   byť jesť
+si   byť sa
+`;

@@ -1,0 +1,11 @@
+// Names of people and places, as nouns (./nouns.ts has the format), lowercase. People get
+// a possessive (Marekov, Luciin); a place is flagged "place" and gets none.
+
+export const NAMES = String.raw`
+emma         žena
+lucia        ulica
+marek        chlap        mareka
+tomáš        chlap        tomáša
+bratislava   žena         ·          ·          place
+žilina       žena         ·          ·          place
+`;

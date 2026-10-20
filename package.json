@@ -12,7 +12,8 @@
     "generate:audio": "tsx scripts/generate-audio.ts",
     "i18n:sync": "tsx scripts/sync-translations.ts",
     "plan:spelling": "tsx scripts/plan-spelling.ts",
-    "course:coverage": "tsx scripts/course-coverage.ts"
+    "course:coverage": "tsx scripts/course-coverage.ts",
+    "morph:check": "tsx scripts/morph-check.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

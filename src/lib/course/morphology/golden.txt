@@ -1,0 +1,100 @@
+# Hand-checked forms the generators must give (npm run morph:check -- --golden).
+#   lemma  slot=form …     the lemma's form in each slot listed ("/" between two forms)
+#   ? form lemma           the form is read as the lemma
+#   ! form lemma           the form is not read as the lemma
+
+# Nouns, one per pattern.
+chlap        N.sg=chlap G.sg=chlapa D.sg=chlapovi A.sg=chlapa L.sg=chlapovi I.sg=chlapom N.pl=chlapi G.pl=chlapov D.pl=chlapom A.pl=chlapov L.pl=chlapoch I.pl=chlapmi
+študent      N.pl=študenti I.pl=študentmi
+slovák       N.pl=slováci G.pl=slovákov
+otec         G.sg=otca D.sg=otcovi N.pl=otcovia G.pl=otcov I.pl=otcami
+učiteľ       G.sg=učiteľa N.pl=učitelia G.pl=učiteľov I.pl=učiteľmi
+kolega       G.sg=kolegu D.sg=kolegovi A.sg=kolegu I.sg=kolegom N.pl=kolegovia G.pl=kolegov A.pl=kolegov I.pl=kolegami
+pes          G.sg=psa D.sg=psovi A.sg=psa N.pl=psy G.pl=psov A.pl=psy L.pl=psoch I.pl=psami
+dub          N.sg=dub G.sg=duba D.sg=dubu A.sg=dub L.sg=dube I.sg=dubom N.pl=duby G.pl=dubov D.pl=dubom A.pl=duby L.pl=duboch I.pl=dubmi
+stôl         G.sg=stola L.sg=stole N.pl=stoly I.pl=stolmi
+vlak         G.sg=vlaku L.sg=vlaku N.pl=vlaky I.pl=vlakmi
+pondelok     G.sg=pondelka L.sg=pondelku N.pl=pondelky
+byt          G.sg=bytu L.sg=byte N.pl=byty
+stroj        G.sg=stroja D.sg=stroju L.sg=stroji I.sg=strojom N.pl=stroje G.pl=strojov I.pl=strojmi
+počítač      L.sg=počítači N.pl=počítače
+žena         N.sg=žena G.sg=ženy D.sg=žene A.sg=ženu L.sg=žene I.sg=ženou N.pl=ženy G.pl=žien D.pl=ženám A.pl=ženy L.pl=ženách I.pl=ženami
+ruka         L.sg=ruke G.pl=rúk
+izba         G.pl=izieb
+škola        G.pl=škôl
+minúta       G.pl=minút D.pl=minútam L.pl=minútach
+sestra       G.pl=sestier
+ulica        N.sg=ulica G.sg=ulice D.sg=ulici A.sg=ulicu L.sg=ulici I.sg=ulicou N.pl=ulice G.pl=ulíc D.pl=uliciam A.pl=ulice L.pl=uliciach I.pl=ulicami
+kuchyňa      G.sg=kuchyne D.sg=kuchyni I.sg=kuchyňou D.pl=kuchyniam
+kancelária   G.sg=kancelárie D.sg=kancelárii A.sg=kanceláriu L.sg=kancelárii I.sg=kanceláriou N.pl=kancelárie G.pl=kancelárií D.pl=kanceláriám L.pl=kanceláriách I.pl=kanceláriami
+dlaň         G.sg=dlane D.sg=dlani A.sg=dlaň L.sg=dlani I.sg=dlaňou N.pl=dlane G.pl=dlaní D.pl=dlaniam L.pl=dlaniach I.pl=dlaňami
+kaviareň     G.sg=kaviarne L.sg=kaviarni I.sg=kaviarňou N.pl=kaviarne G.pl=kaviarní
+kosť         G.sg=kosti I.sg=kosťou N.pl=kosti G.pl=kostí D.pl=kostiam L.pl=kostiach I.pl=kosťami
+mesto        N.sg=mesto G.sg=mesta D.sg=mestu A.sg=mesto L.sg=meste I.sg=mestom N.pl=mestá G.pl=miest D.pl=mestám A.pl=mestá L.pl=mestách I.pl=mestami
+miesto       N.pl=miesta G.pl=miest D.pl=miestam L.pl=miestach
+jablko       L.sg=jablku N.pl=jablká G.pl=jabĺk
+okno         L.sg=okne G.pl=okien
+srdce        G.sg=srdca D.sg=srdcu L.sg=srdci I.sg=srdcom N.pl=srdcia G.pl=sŕdc D.pl=srdciam L.pl=srdciach I.pl=srdcami
+vysvedčenie  G.sg=vysvedčenia D.sg=vysvedčeniu L.sg=vysvedčení I.sg=vysvedčením N.pl=vysvedčenia G.pl=vysvedčení D.pl=vysvedčeniam L.pl=vysvedčeniach I.pl=vysvedčeniami
+dievča       G.sg=dievčaťa D.sg=dievčaťu A.sg=dievča L.sg=dievčati I.sg=dievčaťom N.pl=dievčatá G.pl=dievčat D.pl=dievčatám L.pl=dievčatách I.pl=dievčatami
+múzeum       G.sg=múzea D.sg=múzeu A.sg=múzeum L.sg=múzeu I.sg=múzeom N.pl=múzeá G.pl=múzeí D.pl=múzeám L.pl=múzeách I.pl=múzeami
+noviny       N.pl=noviny G.pl=novín D.pl=novinám L.pl=novinách I.pl=novinami
+lucia        G.sg=lucie D.sg=lucii A.sg=luciu I.sg=luciou
+
+# Adjectives.
+pekný        m.N.sg=pekný m.G.sg=pekného m.D.sg=peknému ma.A.sg=pekného m.L.sg=peknom m.I.sg=pekným f.N.sg=pekná f.G.sg=peknej f.A.sg=peknú f.I.sg=peknou n.N.sg=pekné ma.N.pl=pekní N.pl=pekné G.pl=pekných D.pl=pekným I.pl=peknými cmp.m.N.sg=krajší cmp.f.N.sg=krajšia cmp.n.N.sg=krajšie
+krásny       m.N.sg=krásny m.G.sg=krásneho m.D.sg=krásnemu m.I.sg=krásnym f.N.sg=krásna f.A.sg=krásnu n.N.sg=krásne ma.N.pl=krásni G.pl=krásnych I.pl=krásnymi
+cudzí        m.N.sg=cudzí m.G.sg=cudzieho m.D.sg=cudziemu m.I.sg=cudzím f.N.sg=cudzia f.A.sg=cudziu f.I.sg=cudzou n.N.sg=cudzie G.pl=cudzích I.pl=cudzími
+dobrý        cmp.m.N.sg=lepší cmp.f.N.sg=lepšia cmp.m.G.sg=lepšieho
+otcov        m.N.sg=otcov m.G.sg=otcovho m.D.sg=otcovmu f.N.sg=otcova f.A.sg=otcovu n.N.sg=otcovo ma.N.pl=otcovi N.pl=otcove G.pl=otcových
+mamin        m.N.sg=mamin m.G.sg=maminho f.N.sg=mamina f.A.sg=maminu N.pl=mamine G.pl=maminých
+
+# Verbs.
+volať        inf=volať pres.1sg=volám pres.2sg=voláš pres.3sg=volá pres.1pl=voláme pres.2pl=voláte pres.3pl=volajú past.m=volal past.f=volala past.n=volalo past.pl=volali imp.2sg=volaj imp.1pl=volajme imp.2pl=volajte
+zavolať      pres.1sg=zavolám past.m=zavolal imp.2sg=zavolaj
+robiť        pres.1sg=robím pres.2sg=robíš pres.3sg=robí pres.3pl=robia past.m=robil imp.2sg=rob imp.2pl=robte
+vidieť       pres.3sg=vidí past.m=videl past.f=videla imp.2sg=viď
+písať        pres.1sg=píšem pres.2sg=píšeš pres.3sg=píše pres.3pl=píšu past.m=písal imp.2sg=píš imp.1pl=píšme
+pracovať     pres.1sg=pracujem pres.3pl=pracujú past.m=pracoval imp.2sg=pracuj
+niesť        pres.1sg=nesiem past.m=niesol past.f=niesla past.pl=niesli imp.2sg=nes
+stretnúť     pres.1sg=stretnem past.m=stretol past.f=stretla imp.2sg=stretni
+minúť        pres.1sg=miniem past.m=minul past.f=minula imp.2sg=miň
+piť          pres.1sg=pijem pres.3sg=pije past.m=pil imp.2sg=pi imp.2pl=pite
+spať         pres.1sg=spím pres.3pl=spia past.m=spal imp.2sg=spi
+vziať        pres.1sg=vezmem pres.3pl=vezmú past.m=vzal past.f=vzala imp.2sg=vezmi
+rozumieť     pres.1sg=rozumiem pres.3pl=rozumejú past.m=rozumel imp.2sg=rozumej
+mať          pres.1sg=mám pres.3sg=má pres.3pl=majú past.m=mal past.f=mala imp.2sg=maj
+môcť         pres.1sg=môžem pres.3sg=môže past.m=mohol past.f=mohla
+vedieť       pres.1sg=viem pres.3sg=vie pres.3pl=vedia past.m=vedel imp.2sg=vedz
+jesť         pres.1sg=jem pres.3sg=je pres.3pl=jedia past.m=jedol past.f=jedla imp.2sg=jedz
+prísť        pres.1sg=prídem pres.3pl=prídu past.m=prišiel past.f=prišla imp.2sg=príď
+
+# Derived words.
+písaný       m.N.sg=písaný f.N.sg=písaná
+písanie      N.sg=písanie G.sg=písania
+cestovanie   N.sg=cestovanie L.sg=cestovaní
+pokazený     m.N.sg=pokazený f.A.sg=pokazenú
+volajúci     m.N.sg=volajúci f.N.sg=volajúca
+píšuci       m.N.sg=píšuci
+robiaci      m.N.sg=robiaci
+pitý         m.N.sg=pitý
+slovensky    adv=slovensky
+luciin       m.N.sg=luciin f.N.sg=luciina
+marekov      m.N.sg=marekov m.G.sg=marekovho
+
+# Lookups, and what letters used to get wrong.
+? múzea múzeum
+? pokazený pokaziť
+? nemám mať
+? nejdem ísť
+? nešiel ísť
+? najlepší dobrý
+? išla ísť
+? ženu žena
+? slovensky slovenský
+? je byť
+? je jesť
+! cestuje cesto
+! smie smiať
+! štvrtej štvrť
+! byt byť
