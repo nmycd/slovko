@@ -57,8 +57,18 @@ function useTest(): Ctx {
 
 const storageKey = (id: string) => `slovko:test:${id}`;
 
-/** The header and the page under it: one column, and on wide screens the list of tasks beside it. */
-const FRAME = "mx-auto max-w-3xl px-4 lg:max-w-[64rem]";
+/** The header and the test under it: one column, centred on the screen. */
+const FRAME = "mx-auto max-w-3xl px-4";
+
+/**
+ * The test and the list of tasks. Narrow screens: the list beside the test, in the
+ * column. From 52rem, where the space beside the column fits the slim list: three
+ * columns, the test in the middle one (under the header) and the list centred in the
+ * space on its left; the full list (names and scores) from xl, where that space is wide
+ * enough for it.
+ */
+const BODY =
+  "mx-auto flex max-w-3xl gap-3 px-4 min-[52rem]:grid min-[52rem]:max-w-none min-[52rem]:grid-cols-[1fr_minmax(0,48rem)_1fr] min-[52rem]:gap-0 min-[52rem]:px-0";
 
 /** How many of a section's items have an answer (a set of three, its first). */
 function answeredCount(section: Section, answers: Answers): number {
@@ -156,11 +166,11 @@ function TestBody({ test, course }: { test: ModelTest; course: TestCourseData })
           </div>
         </header>
 
-        <div className={`flex gap-3 lg:gap-10 ${FRAME}`}>
-          <aside className="w-11 shrink-0 lg:w-52">
+        <div className={BODY}>
+          <aside className="w-11 shrink-0 min-[52rem]:col-start-1 min-[52rem]:row-start-1 min-[52rem]:justify-self-center xl:w-52">
             <TaskRail scores={scores} answers={state.answers} right={right} total={total} />
           </aside>
-          <main className="min-w-0 flex-1">
+          <main className="min-w-0 flex-1 min-[52rem]:col-start-2 min-[52rem]:row-start-1 min-[52rem]:px-4">
             <Intro test={test} hintsUsed={hintsUsed} />
             {test.sections.map((section) => (
               <SectionCard
@@ -288,7 +298,7 @@ function useRailDot(
  * bottom and the result. A task shows its score once checked (else how many items have
  * an answer) and has a slice of the track on the left, filled green for the points right
  * and red for the rest once checked. A dot on the track follows the scroll through the
- * tasks (useRailDot). Phones get a slim one: the track and the task numbers.
+ * tasks (useRailDot). Below xl it's slim: the score, the track and the task numbers.
  */
 function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers: Answers; right: number; total: number }) {
   const sectionIds = scores.map((s) => s.section.id).join(" ");
@@ -302,26 +312,26 @@ function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers:
         href={`#task-${ids[i]}`}
         aria-current={i === index ? "location" : undefined}
         title={name}
-        className={`relative flex items-baseline gap-2 rounded-r-lg py-2 pr-1 pl-4 transition-colors lg:py-1.5 lg:pr-2 lg:pl-6 ${
+        className={`relative flex items-baseline gap-2 rounded-r-lg py-2 pr-1 pl-4 transition-colors xl:py-1.5 xl:pr-2 xl:pl-6 ${
           i === index ? "bg-surface" : "hover:bg-surface/60"
         }`}
       >
-        <span className="absolute inset-y-px left-1 flex w-1.5 flex-col overflow-hidden rounded-[1px] bg-locked lg:left-2">
+        <span className="absolute inset-y-px left-1 flex w-1.5 flex-col overflow-hidden rounded-[1px] bg-locked xl:left-2">
           {track}
         </span>
-        <span className="shrink-0 font-serif text-[0.7rem] font-semibold lg:w-10 lg:text-base">{label}</span>
-        <span className="hidden min-w-0 flex-1 truncate text-sm lg:inline">{name}</span>
-        <span className="hidden shrink-0 text-xs lg:inline">{status}</span>
+        <span className="shrink-0 font-serif text-[0.7rem] font-semibold xl:w-10 xl:text-base">{label}</span>
+        <span className="hidden min-w-0 flex-1 truncate text-sm xl:inline">{name}</span>
+        <span className="hidden shrink-0 text-xs xl:inline">{status}</span>
       </a>
     </li>
   );
   return (
-    <nav aria-label="Tasks" className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto py-4 [scrollbar-width:none] lg:py-6">
-      <div className="mb-3 pl-4 lg:pl-6">
-        <p className="hidden text-xs font-semibold tracking-wide text-muted uppercase lg:block">Skóre · Score</p>
-        <p className="leading-tight font-semibold text-brand lg:text-2xl">
+    <nav aria-label="Tasks" className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto py-4 [scrollbar-width:none] xl:py-6">
+      <div className="mb-3 pl-4 xl:pl-6">
+        <p className="hidden text-xs font-semibold tracking-wide text-muted uppercase xl:block">Skóre · Score</p>
+        <p className="leading-tight font-semibold text-brand xl:text-2xl">
           {right}
-          <span className="block text-[0.65rem] font-normal text-muted lg:inline lg:text-base"> / {total}</span>
+          <span className="block text-[0.65rem] font-normal text-muted xl:inline xl:text-base"> / {total}</span>
         </p>
       </div>
       <div className="relative">
@@ -330,7 +340,7 @@ function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers:
           ref={dot}
           data-reading-dot
           aria-hidden
-          className="pointer-events-none absolute top-0 left-[1px] z-10 -mt-1.5 size-3 rounded-full border-2 border-bg bg-brand will-change-transform lg:left-[5px]"
+          className="pointer-events-none absolute top-0 left-[1px] z-10 -mt-1.5 size-3 rounded-full border-2 border-bg bg-brand will-change-transform xl:left-[5px]"
         />
         <ol ref={list}>
           {scores.map(({ section, checked, right, total }, i) => {
