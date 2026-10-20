@@ -62,6 +62,21 @@ export function LearnFrame({
             </Link>
           </li>
         ))}
+        {/* An experiment for testers (DEBT.md, "Model test"). */}
+        {dev && (
+          <li>
+            <Link
+              href="/test/a2"
+              className="flex items-center gap-3 px-5 py-1.5 font-semibold text-text transition-colors hover:bg-surface"
+            >
+              <span className="size-1.5 shrink-0 rounded-full bg-current" />
+              A2 model test
+              <span className="rounded-full bg-gold/25 px-2 py-0.5 text-[0.65rem] tracking-wide text-[var(--gold-dark)] uppercase">
+                Experiment
+              </span>
+            </Link>
+          </li>
+        )}
       </ul>
     </div>
   );

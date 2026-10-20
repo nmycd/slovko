@@ -267,7 +267,7 @@ export function readOrders(questions: ReadQuestion[], order: number[]): number[]
 type Run = { text: string; meaning?: string };
 
 /** A text cut where its glossed words are: each one where it stands as a whole word, in any case. */
-function glossRuns(text: string, glosses: ReadGloss[]): Run[] {
+export function glossRuns(text: string, glosses: ReadGloss[]): Run[] {
   const found = glosses
     .flatMap((g) => {
       const word = g.sk.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -296,7 +296,7 @@ function glossRuns(text: string, glosses: ReadGloss[]): Run[] {
  * the focus, a tap elsewhere takes it away. A tap shows the meaning instead of playing the
  * sentence. The bubble opens to the left when there's no room on the right.
  */
-function GlossWord({ text, meaning }: { text: string; meaning: string }) {
+export function GlossWord({ text, meaning }: { text: string; meaning: string }) {
   const id = useId();
   const word = useRef<HTMLSpanElement>(null);
   const [hover, setHover] = useState(false);
@@ -786,7 +786,7 @@ function Shape({ word, tone = null, className = "" }: { word: string; tone?: Ton
  * A typed word with the right number of letters shades its block: green when right,
  * yellow when one letter is off (in a longer word), red otherwise.
  */
-function Ghost({ target, typed, className }: { target: string; typed: string; className: string }) {
+export function Ghost({ target, typed, className }: { target: string; typed: string; className: string }) {
   const words = target.split(/\s+/).filter(Boolean);
   // Typed words and the spaces between them, as typed.
   const parts = typed.split(/(\s+)/).filter(Boolean);

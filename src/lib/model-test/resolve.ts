@@ -1,0 +1,154 @@
+// What a model test's page needs from the course, worked out on the server: the cards its
+// items and words point at, in every native language. Server only (it reads the whole course).
+import { courseOf, dictionary, localizedCourses } from "@/lib/course";
+import { properNames } from "@/lib/course/names";
+import { littleWords } from "@/lib/course/little-words";
+import { stripDiacritics } from "@/lib/answers";
+import { locales, type Locale } from "@/lib/i18n/locales";
+import type { ModelTest, Ref, TestCard, TestCourseData } from "./types";
+import { sectionRules } from "./grade";
+import { formOf } from "./word-forms";
+
+/**
+ * Every piece of Slovak a test gives to read (not its tasks, which come with English, nor
+ * its answers, which the learner writes): each word of these is taught or glossed.
+ */
+export function slovakTexts(test: ModelTest): string[] {
+  const out: string[] = [];
+  for (const s of test.sections) {
+    switch (s.kind) {
+      case "notices":
+        for (const n of s.notices) out.push(n.title, ...(n.lines ?? []), ...(n.table ? [...n.table.head, ...n.table.rows.flat()] : []));
+        for (const i of s.items) out.push(i.sk);
+        break;
+      case "questions":
+      case "story":
+      case "gaps":
+        for (const i of s.items) out.push(i.sentence ?? "", i.before, i.after, i.base ?? "");
+        break;
+      case "form":
+        out.push(...s.text, ...s.fields.map((f) => f.label));
+        break;
+      case "odd":
+        for (const i of s.items) out.push(i.group, ...i.options);
+        break;
+      case "compare":
+        for (const i of s.items) for (const t of i.things) out.push(i.adjective, t.label, t.value);
+        break;
+      case "pick":
+        for (const i of s.items) out.push(i.before, ...i.options, i.after);
+        break;
+      case "truth":
+        out.push(...s.header.map(([, v]) => v), ...s.text, ...s.items.map((i) => i.sk));
+        break;
+      case "choice":
+        for (const i of s.items) out.push(i.stem ?? "", ...(i.sign ?? []), ...i.options);
+        break;
+    }
+  }
+  return out.map((t) => t.replace(/__/g, "")).filter(Boolean);
+}
+
+/** The words of a text, lowercase, with the sentence position each starts at (to tell names). */
+export function wordsOf(text: string): { word: string; start: boolean; capital: boolean }[] {
+  const out: { word: string; start: boolean; capital: boolean }[] = [];
+  const re = /\p{L}+/gu;
+  for (const m of text.matchAll(re)) {
+    const before = text.slice(0, m.index).trimEnd();
+    out.push({
+      word: m[0].toLocaleLowerCase("sk"),
+      start: before === "" || /[.!?:–]$/.test(before),
+      capital: /^\p{Lu}/u.test(m[0]),
+    });
+  }
+  return out;
+}
+
+/** The lesson and its place for "lessonId#exerciseId", in one native language. */
+function lookUp(ref: Ref, locale: Locale) {
+  const [lessonId, id] = ref.split("#");
+  const course = courseOf(lessonId);
+  for (const unit of localizedCourses[course.id][locale]) {
+    const at = unit.lessons.findIndex((l) => l.id === lessonId);
+    if (at < 0) continue;
+    const lesson = unit.lessons[at];
+    const card = lesson.exercises.find((x) => x.id === id);
+    if (card?.type !== "intro" && card?.type !== "grammar") return null;
+    return { card, place: { level: course.level, unit: unit.number, lesson: at + 1, title: lesson.title } };
+  }
+  return null;
+}
+
+/** A card in every native language, or null when `ref` isn't a teaching card. */
+function card(ref: Ref): TestCard | null {
+  const en = lookUp(ref, "en");
+  if (!en) return null;
+  const card = Object.fromEntries(locales.map((l) => [l, (lookUp(ref, l) ?? en).card])) as TestCard["card"];
+  return { place: en.place, card };
+}
+
+/**
+ * The words the course teaches, lowercase, with the card that teaches each (the first, in
+ * course order), in three tiers: words taught on a card of their own, words of a phrase
+ * taught on an intro card ("chlieb a maslo"), and words of a grammar card's example. Not
+ * a matching pair's: the dictionary opens the intro card before it, which teaches
+ * something else.
+ */
+const taughtWords = (() => {
+  const tiers = [new Map<string, Ref>(), new Map<string, Ref>(), new Map<string, Ref>()];
+  for (const entry of dictionary) {
+    const ref = `${entry.lessonId}#${entry.card}`;
+    if (entry.kind === "grammar" || (entry.kind === "phrase" && lookUp(ref, "en")?.card.type !== "grammar")) continue;
+    const words = entry.sk.toLocaleLowerCase("sk").match(/\p{L}+/gu) ?? [];
+    const tier = tiers[entry.kind === "phrase" ? 2 : words.length === 1 ? 0 : 1];
+    for (const w of words) if (!tier.has(w)) tier.set(w, ref);
+  }
+  return tiers;
+})();
+
+/**
+ * The card that teaches a word, as near as letters tell: an intro card with the word as
+ * written, else one with another form of it (./word-forms; the closest, then the first),
+ * and only then a grammar card's example. A negated verb is also looked up without its ne-.
+ */
+export function teachingCard(word: string): Ref | null {
+  const forms = word.startsWith("ne") && word.length > 4 ? [word, word.slice(2)] : [word];
+  const exact = (tier: Map<string, Ref>) => forms.map((f) => tier.get(f)).find(Boolean);
+  const nearest = (tier: Map<string, Ref>) => {
+    let best: { ref: Ref; score: number } | null = null;
+    for (const [taught, ref] of tier) {
+      const score = Math.max(...forms.map((f) => formOf(f, taught)));
+      if (score > (best?.score ?? 0)) best = { ref, score };
+    }
+    return best?.ref;
+  };
+  const [own, phrases, examples] = taughtWords;
+  return exact(own) ?? exact(phrases) ?? nearest(own) ?? nearest(phrases) ?? exact(examples) ?? nearest(examples) ?? null;
+}
+
+/** The cards a test points at (its items' rules and its words'), and which word points where. */
+export function testCourseData(test: ModelTest): TestCourseData {
+  const refs = new Set<Ref>(test.sections.flatMap(sectionRules));
+  const words: Record<string, Ref> = {};
+  for (const text of slovakTexts(test)) {
+    for (const { word, start, capital } of wordsOf(text)) {
+      if (word in words || littleWords.has(stripDiacritics(word))) continue;
+      // Names (capitalised past a sentence's start) point nowhere.
+      if ((capital && !start) || properNames.has(word) || test.names?.includes(word)) continue;
+      const override = test.pointers?.[word];
+      const ref = override === undefined ? teachingCard(word) : override;
+      if (ref) {
+        words[word] = ref;
+        refs.add(ref);
+      }
+    }
+  }
+  const cards: Record<Ref, TestCard> = {};
+  for (const ref of refs) {
+    const found = card(ref);
+    if (found) cards[ref] = found;
+  }
+  // A word whose card didn't resolve points nowhere.
+  for (const [word, ref] of Object.entries(words)) if (!cards[ref]) delete words[word];
+  return { cards, words };
+}
