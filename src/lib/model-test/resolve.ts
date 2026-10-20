@@ -4,12 +4,12 @@ import { courseOf, dictionary, localizedCourses } from "@/lib/course";
 import { lessonIllustrations } from "@/lib/course/illustrations";
 import { properNames } from "@/lib/course/names";
 import { littleWords } from "@/lib/course/little-words";
+import { analyze, lemmasOf, type Analysis } from "@/lib/course/morphology";
 import { stripDiacritics } from "@/lib/answers";
 import { locales, type Locale } from "@/lib/i18n/locales";
 import type { ModelTest, Ref, TestCard, TestCourseData } from "./types";
 import { sectionRules } from "./grade";
 import { littleWordCards } from "./little-word-cards";
-import { formOf } from "./word-forms";
 
 /**
  * Every piece of Slovak a test gives to read (not its tasks, which come with English, nor
@@ -93,44 +93,78 @@ function card(ref: Ref): TestCard | null {
   return { place: en.place, card, ...(picture && { picture }) };
 }
 
+/** An adverb's adjective (pomaly: pomalý), which counts as the same word. */
+const adjectiveOf = (readings: Analysis[]) => readings.flatMap((r) => (r.via === "adv" && r.base ? [r.base] : []));
+
+/** A tier's words: form → card, and lemma → its forms with their cards, in course order. */
+type Tier = { forms: Map<string, Ref>; lemmas: Map<string, { form: string; ref: Ref }[]> };
+
 /**
  * The words the course teaches, lowercase, with the card that teaches each (the first, in
- * course order), in three tiers: words taught on a card of their own, words of a phrase
- * taught on an intro card ("chlieb a maslo"), and words of a grammar card's example. Not
- * a matching pair's: the dictionary opens the intro card before it, which teaches
- * something else.
+ * course order), by form and by lemma (the form's usual reading, from the word table), in
+ * three tiers: words taught on a card of their own, words of a phrase taught on an intro
+ * card ("chlieb a maslo"), and words of a grammar card's example. Not a matching pair's:
+ * the dictionary opens the intro card before it, which teaches something else.
  */
 const taughtWords = (() => {
-  const tiers = [new Map<string, Ref>(), new Map<string, Ref>(), new Map<string, Ref>()];
+  const tiers: Tier[] = [0, 1, 2].map(() => ({ forms: new Map(), lemmas: new Map() }));
   for (const entry of dictionary) {
     const ref = `${entry.lessonId}#${entry.card}`;
     if (entry.kind === "grammar" || (entry.kind === "phrase" && lookUp(ref, "en")?.card.type !== "grammar")) continue;
     const words = entry.sk.toLocaleLowerCase("sk").match(/\p{L}+/gu) ?? [];
     const tier = tiers[entry.kind === "phrase" ? 2 : words.length === 1 ? 0 : 1];
-    for (const w of words) if (!tier.has(w)) tier.set(w, ref);
+    for (const w of words) {
+      if (!tier.forms.has(w)) tier.forms.set(w, ref);
+      const usual = lemmasOf(w)[0];
+      const readings = analyze(w).filter((r) => r.lemma === usual);
+      for (const lemma of usual ? [usual, ...adjectiveOf(readings)] : []) {
+        const taught = tier.lemmas.get(lemma) ?? [];
+        if (!taught.some((t) => t.form === w)) tier.lemmas.set(lemma, [...taught, { form: w, ref }]);
+      }
+    }
   }
   return tiers;
 })();
 
+const sharedStart = (a: string, b: string) => {
+  let k = 0;
+  while (k < a.length && a[k] === b[k]) k++;
+  return k;
+};
+
 /**
- * The card that teaches a word, as near as letters tell: an intro card with the word as
- * written, else one with another form of it (./word-forms; the closest, then the first),
- * and only then a grammar card's example. A negated verb is also looked up without its ne-.
+ * The card that teaches a word: an intro card with the word as written, else one with
+ * another form of it (any of its readings, the usual first; an adverb's adjective counts;
+ * of a lemma's cards the one whose form starts most like the word, ideš for ide, then the
+ * first), and only then a grammar card's example; last, the card of the word it's made
+ * from (a participle's verb). A negated form is also looked up without its ne-.
  */
 export function teachingCard(word: string): Ref | null {
-  const forms = word.startsWith("ne") && word.length > 4 ? [word, word.slice(2)] : [word];
-  const exact = (tier: Map<string, Ref>) => forms.map((f) => tier.get(f)).find(Boolean);
-  const nearest = (tier: Map<string, Ref>) => {
-    let best: { ref: Ref; score: number } | null = null;
-    for (const [taught, ref] of tier) {
-      const score = Math.max(...forms.map((f) => formOf(f, taught)));
-      if (score > (best?.score ?? 0)) best = { ref, score };
-    }
-    return best?.ref;
+  const readings = analyze(word);
+  const forms = readings.some((r) => r.via === "neg") ? [word, word.slice(2)] : [word];
+  const lemmas = [...lemmasOf(word), ...adjectiveOf(readings)];
+  const bases = readings.flatMap((r) => (r.base && r.via !== "neg" && r.via !== "naj" ? [r.base] : []));
+  const exact = (tier: Tier) => forms.map((f) => tier.forms.get(f)).find(Boolean);
+  const closest = (taught: { form: string; ref: Ref }[] | undefined) => {
+    const score = (form: string) => Math.max(...forms.map((f) => sharedStart(f, form)));
+    return taught?.reduce((best, t) => (score(t.form) > score(best.form) ? t : best)).ref;
   };
+  const lemma = (tier: Tier) => lemmas.map((l) => closest(tier.lemmas.get(l))).find(Boolean);
+  const base = (tier: Tier) => bases.map((b) => closest(tier.lemmas.get(b))).find(Boolean);
   const [own, phrases, examples] = taughtWords;
-  return exact(own) ?? exact(phrases) ?? nearest(own) ?? nearest(phrases) ?? exact(examples) ?? nearest(examples) ?? null;
+  return (
+    exact(own) ?? exact(phrases) ?? lemma(own) ?? lemma(phrases) ?? exact(examples) ?? lemma(examples) ??
+    base(own) ?? base(phrases) ?? base(examples) ?? null
+  );
 }
+
+/** Nouns, verbs and names aren't little words, though the course's accent-free list takes some for one (byt for byť, má for ma). */
+const OPEN = new Set(["noun", "name", "verb"]);
+const isLittle = (word: string) => {
+  if (!littleWords.has(stripDiacritics(word))) return false;
+  const usual = analyze(word).find((r) => r.lemma === lemmasOf(word)[0]);
+  return !usual || !OPEN.has(usual.pos) || usual.lemma === "byť";
+};
 
 /** The cards a test points at (its items' rules and its words'), and which word points where. */
 export function testCourseData(test: ModelTest): TestCourseData {
@@ -141,15 +175,15 @@ export function testCourseData(test: ModelTest): TestCourseData {
       if (word in words) continue;
       // Names (capitalised past a sentence's start) point nowhere.
       if ((capital && !start) || properNames.has(word) || test.names?.includes(word)) continue;
-      // The test's own choice, else a little word's card (chosen by hand: letters would
-      // guess them wrong, so a little word without one points nowhere), else the card
-      // the letters find.
+      // The test's own choice, else a little word's card (chosen by hand: the card that
+      // teaches its job, so a little word without one points nowhere), else the card that
+      // teaches the word.
       const ref =
         test.pointers?.[word] !== undefined
           ? test.pointers[word]
           : word in littleWordCards
             ? littleWordCards[word]
-            : littleWords.has(stripDiacritics(word))
+            : isLittle(word)
               ? null
               : teachingCard(word);
       if (ref) {

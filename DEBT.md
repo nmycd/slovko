@@ -183,11 +183,13 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   the writing exercises' word blocks (`Ghost`) for typed gaps, an option ruled out,
   the sentence that answers, a nudge. Rules open grammar cards over the page, drawn as
   the lesson draws a looked-up card (its picture too); every word the course teaches
-  opens its card, found automatically (`src/lib/model-test/resolve.ts`, with a copy of
-  the coverage gate's word matcher in `word-forms.ts`, and `pointers` overrides in the
-  test), little words (prepositions, pronouns, byť, question words) by hand
-  (`little-word-cards.ts`); words it doesn't teach are glossed as in graded reading.
-  Open: the page and the glosses are English only; the exam's listening and speaking
+  opens its card, found in the course's word table (`src/lib/model-test/resolve.ts`
+  and `src/lib/course/morphology`: múzea opens múzeum's card), with `pointers` in the
+  test where a sense or a grammar card is wanted instead (platíte, viem); little words
+  (prepositions, pronouns, byť, question words) by hand (`little-word-cards.ts`); words
+  it doesn't teach are glossed as in graded reading. Open: about 25 words no card
+  teaches are neither linked nor glossed yet (voda, naučiť, zadarmo, priezvisko);
+  the page and the glosses are English only; the exam's listening and speaking
   parts aren't here; nothing is voiced; the page carries every card it points at in all
   five languages (about 980 KB of HTML), which should load on demand if the test stays. Files:
   `src/app/test/a2`, `src/components/model-test`, `src/lib/model-test`, the practice

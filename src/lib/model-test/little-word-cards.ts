@@ -1,12 +1,11 @@
 import type { Ref } from "./types";
 
 // The card a little word points at (prepositions, pronouns, forms of byť, joining and
-// question words), chosen by hand: letters can't find these (do isn't a form of dom),
-// and an intro card that merely contains one teaches something else. Mostly the grammar
-// card that teaches the word's job, else the intro card that teaches the word; null for
-// none (a word with no card of its own, or one whose uses no single card covers). Keyed by
-// the word as written, accents included: the course's list of little words has none, so
-// byt (a flat), bolí (hurts) and má (has) look like byť, boli and ma there.
+// question words), chosen by hand: an intro card that merely contains one teaches
+// something else. Mostly the grammar card that teaches the word's job, else the intro
+// card that teaches the word; null for none (a word with no card of its own, or one whose
+// uses no single card covers). Keyed by the form, not the lemma: ma and mi, je and bol
+// go to different cards.
 
 const LOCATIVE = "u8-l5#grammar-where-locative-case";
 const GENITIVE = "a2-u5-l12#grammar-genitive-koho-coho";
@@ -87,8 +86,4 @@ export const littleWordCards: Record<string, Ref | null> = {
   aj: null,
   tak: null,
   tam: null,
-  // Not little words, though the course's list (without accents) takes them for some.
-  byt: "u3-l5#byt",
-  bolí: "a2-u5-l9#grammar-boli-or-bolia",
-  má: "u5-l6#lucia-ma-dnes",
 };
