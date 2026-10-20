@@ -166,11 +166,68 @@ const isLittle = (word: string) => {
   return !usual || !OPEN.has(usual.pos) || usual.lemma === "byť";
 };
 
-/** The cards a test points at (its items' rules and its words'), and which word points where. */
+/**
+ * The phrases the course teaches on an intro card of their own, clause by clause ("Ako sa
+ * voláš?"; "Mám sa dobre" from "Mám sa dobre, a ty?"): two words or more, one of them not
+ * a little word, in course order.
+ */
+const taughtPhrases = (() => {
+  const out: { words: string[]; ref: Ref }[] = [];
+  for (const entry of dictionary) {
+    if (entry.kind !== "word") continue;
+    for (const clause of entry.sk.toLocaleLowerCase("sk").split(/[,;:.!?…–]+/)) {
+      const words = clause.match(/\p{L}+/gu) ?? [];
+      if (words.length > 1 && words.some((w) => !isLittle(w))) out.push({ words, ref: `${entry.lessonId}#${entry.card}` });
+    }
+  }
+  return out;
+})();
+
+const imperative = (word: string) => analyze(word).some((r) => r.slot.includes("imp."));
+
+/**
+ * A word of a text standing for a phrase's word: the same, or, past the little words, a
+ * form of the same word in the same mood (volá for voláš; mám isn't maj).
+ */
+const alike = (word: string, taught: string) =>
+  word === taught ||
+  (!isLittle(word) &&
+    !isLittle(taught) &&
+    !!lemmasOf(word)[0] &&
+    lemmasOf(word)[0] === lemmasOf(taught)[0] &&
+    imperative(word) === imperative(taught));
+
+/**
+ * The course's phrases a text says, as the text has them: its words in a row, only
+ * spaces between (no comma, no sentence's end), each alike the phrase's. The longest
+ * phrase at a place wins, then the one with more words the same, then the first taught.
+ */
+function phrasesIn(text: string): { words: string[]; ref: Ref }[] {
+  const parts = text.split(/(\p{L}+)/u); // separators at even places, words at odd ones
+  const found: { words: string[]; ref: Ref }[] = [];
+  for (let i = 1; i < parts.length; i += 2) {
+    const at = (k: number) => parts[i + 2 * k]?.toLocaleLowerCase("sk");
+    const fits = ({ words }: { words: string[] }) =>
+      words.every((w, k) => at(k) !== undefined && alike(at(k)!, w) && (k === 0 || /^ +$/.test(parts[i + 2 * k - 1])));
+    const same = ({ words }: { words: string[] }) => words.filter((w, k) => at(k) === w).length;
+    const best = taughtPhrases.filter(fits).sort((a, b) => b.words.length - a.words.length || same(b) - same(a))[0];
+    if (!best) continue;
+    found.push({ words: best.words.map((_, k) => at(k)!), ref: best.ref });
+    i += 2 * (best.words.length - 1);
+  }
+  return found;
+}
+
+/** The cards a test points at (its items' rules, its phrases' and words'), and which phrase or word points where. */
 export function testCourseData(test: ModelTest): TestCourseData {
   const refs = new Set<Ref>(test.sections.flatMap(sectionRules));
   const words: Record<string, Ref> = {};
+  const phrases = new Map<string, { words: string[]; ref: Ref }>();
   for (const text of slovakTexts(test)) {
+    for (const phrase of phrasesIn(text)) {
+      phrases.set(phrase.words.join(" "), phrase);
+      refs.add(phrase.ref);
+    }
     for (const { word, start, capital } of wordsOf(text)) {
       if (word in words) continue;
       // Names (capitalised past a sentence's start) point nowhere.
@@ -197,7 +254,12 @@ export function testCourseData(test: ModelTest): TestCourseData {
     const found = card(ref);
     if (found) cards[ref] = found;
   }
-  // A word whose card didn't resolve points nowhere.
+  // A word or phrase whose card didn't resolve points nowhere.
   for (const [word, ref] of Object.entries(words)) if (!cards[ref]) delete words[word];
-  return { cards, words };
+  return {
+    cards,
+    words,
+    // Longest first: the page takes the first that fits.
+    phrases: [...phrases.values()].filter((p) => cards[p.ref]).sort((a, b) => b.words.length - a.words.length),
+  };
 }

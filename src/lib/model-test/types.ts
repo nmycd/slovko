@@ -122,4 +122,6 @@ export type TestCourseData = {
   cards: Record<Ref, TestCard>;
   /** A word as written (lowercase) → the card that teaches it. */
   words: Record<string, Ref>;
+  /** Phrases the course teaches, as the test writes them (lowercase words, longest first): one link each. */
+  phrases: { words: string[]; ref: Ref }[];
 };

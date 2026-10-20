@@ -1313,12 +1313,25 @@ function SlovakText({ text }: { text: string }) {
   });
 }
 
+/** Text with each phrase the course teaches as one link ("Ako sa voláš?"), and each word it teaches as its own. */
 function Pointed({ text }: { text: string }) {
   const { course } = useTest();
-  return text.split(/(\p{L}+)/u).map((part, i) => {
-    const ref = i % 2 ? course.words[part.toLocaleLowerCase("sk")] : undefined;
-    return ref ? <PointerWord key={i} text={part} cardRef={ref} /> : <Fragment key={i}>{part}</Fragment>;
-  });
+  const parts = text.split(/(\p{L}+)/u); // separators at even places, words at odd ones
+  const out: React.ReactNode[] = [];
+  for (let i = 0; i < parts.length; i++) {
+    const at = (k: number) => parts[i + 2 * k]?.toLocaleLowerCase("sk");
+    const phrase =
+      i % 2 ? course.phrases.find((p) => p.words.every((w, k) => at(k) === w && (k === 0 || /^ +$/.test(parts[i + 2 * k - 1])))) : undefined;
+    if (phrase) {
+      const end = i + 2 * (phrase.words.length - 1);
+      out.push(<PointerWord key={i} text={parts.slice(i, end + 1).join("")} cardRef={phrase.ref} />);
+      i = end;
+      continue;
+    }
+    const ref = i % 2 ? course.words[parts[i].toLocaleLowerCase("sk")] : undefined;
+    out.push(ref ? <PointerWord key={i} text={parts[i]} cardRef={ref} /> : <Fragment key={i}>{parts[i]}</Fragment>);
+  }
+  return out;
 }
 
 /** Where a card is taught: "A1 · Unit 5 · Lesson 9". */

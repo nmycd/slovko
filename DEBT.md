@@ -185,7 +185,8 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   the lesson draws a looked-up card (its picture too); every word the course teaches
   opens its card, found in the course's word table (`src/lib/model-test/resolve.ts`
   and `src/lib/course/morphology`: múzea opens múzeum's card), with `pointers` in the
-  test where a sense or a grammar card is wanted instead (platíte, viem); little words
+  test where a sense or a grammar card is wanted instead (platíte, viem); a phrase the
+  course teaches on a card of its own is one link to it ("Ako sa voláš?"); little words
   (prepositions, pronouns, byť, question words) by hand (`little-word-cards.ts`); words
   it doesn't teach are glossed as in graded reading. Open: about 25 words no card
   teaches are neither linked nor glossed yet (voda, naučiť, zadarmo, priezvisko);
