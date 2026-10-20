@@ -1,6 +1,7 @@
 // The word-form index: every form of every word in ./data, generated on first use, so
 // "is X a form of Y?" is a lookup. analyze() gives every reading of a form (empty when the
 // table doesn't know it); ne- and naj- are found by rule (nemám = mať, najlepší = dobrý).
+// The design, its decisions and what to do when it's wrong: ../WORD-FORMS.md.
 import { adjectiveForms, adjectiveType, comparativeForms } from "./adjectives";
 import { CLOSED } from "./closed";
 import { ADJECTIVES } from "./data/adjectives";

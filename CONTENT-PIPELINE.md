@@ -309,7 +309,8 @@ takes every word of each text and looks for it in the course's Slovak before the
 text (earlier lessons, the exercises before it in its lesson, earlier courses for
 A2). Another form of a taught word counts as taught, looked up in the course's word
 table (`src/lib/course/morphology/`: every form of every word the course uses, made
-from a few principal parts): múzea is múzeum, bolela is bolieť, nemám is mať,
+from a few principal parts; the design is in
+[WORD-FORMS.md](src/lib/course/WORD-FORMS.md)): múzea is múzeum, bolela is bolieť, nemám is mať,
 najlepší is dobrý, and an adverb is its adjective (pomaly, pomalý). Letters alone
 don't count, so these are new words: one made from another (študentka, študentskú;
 a participle, a verbal noun, a possessive, shown "from X"), an unrelated one (veľký,
@@ -887,6 +888,7 @@ These follow from the content; there's nothing to run.
 | An exercise's lesson (moving it) | Its pointers change lesson (`u1-l1#…` → `u1-l2#…`): update `ref`s and picture entries as `validate:course` says, and move its translation entries before `npm run i18n:sync` |
 | A lesson's pictures | Edit `map-uN.json`, `build-plan.ts`, then `render-plan.ts` |
 | Words a reading text uses (an intro card removed or moved after it, or a new one before it) | `npm run -s course:coverage`, part 5: rephrase the text, gloss the word, or drop a gloss for a word now taught |
+| Slovak words new to the course | `npm run -s morph:check`: add each new word to the word table (AUTHORING.md, "Word forms") |
 | Lessons named in a level's checklist (renamed, moved, rewritten) | `npm run -s course:coverage`: it names each item whose lessons or probe no longer hold; update `in` in `levels/<level>.ts` |
 
 ## Never in git, never to the model

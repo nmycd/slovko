@@ -269,8 +269,9 @@ A new name in a `listen` sentence goes in `names.ts`.
 
 The coverage gate (its reading-text part) and the A2 model test look words up in
 the course's word table, [`morphology/`](morphology/): every form of every word
-the course uses, made from a few principal parts. A new word needs one line there,
-in the file for its kind (`data/nouns.ts`, `verbs.ts`, `adjectives.ts`, `other.ts`,
+the course uses, made from a few principal parts (the design and what to do when
+it's wrong: [WORD-FORMS.md](WORD-FORMS.md)). A new word needs one line there, in
+the file for its kind (`data/nouns.ts`, `verbs.ts`, `adjectives.ts`, `other.ts`,
 `names.ts`; each file's header says what a line holds):
 
 ```
