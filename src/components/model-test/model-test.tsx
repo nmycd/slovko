@@ -116,7 +116,6 @@ function TestBody({ test, course }: { test: ModelTest; course: TestCourseData })
 
   const scores = test.sections.map((s) => ({ section: s, ...sectionScore(s, state.answers), checked: !!state.checked[s.id] }));
   const right = scores.filter((s) => s.checked).reduce((n, s) => n + s.right, 0);
-  const checkedPoints = scores.filter((s) => s.checked).reduce((n, s) => n + s.total, 0);
   const total = scores.reduce((n, s) => n + s.total, 0);
   const hintsUsed = Object.keys(state.hints).length;
 
@@ -145,10 +144,19 @@ function TestBody({ test, course }: { test: ModelTest; course: TestCourseData })
             </div>
           </div>
           <div className="mx-auto max-w-3xl px-4 pb-2">
-            {/* Points checked so far, of all; the right ones in green. */}
-            <div className="flex h-2.5 overflow-hidden rounded-full bg-locked">
-              <div className="h-full bg-lichen" style={{ width: `${(right / total) * 100}%` }} />
-              <div className="h-full bg-bad/40" style={{ width: `${((checkedPoints - right) / total) * 100}%` }} />
+            {/* A slice per task, in order and as wide as its points: once checked, the
+                points right in green and the rest in red, wherever the task is. */}
+            <div className="flex h-2.5 gap-0.5 overflow-hidden rounded-full">
+              {scores.map(({ section, checked, right, total }) => (
+                <div key={section.id} className="flex h-full basis-0 bg-locked" style={{ flexGrow: total }}>
+                  {checked && (
+                    <>
+                      <div className="h-full bg-lichen" style={{ width: `${(right / total) * 100}%` }} />
+                      <div className="h-full flex-1 bg-bad/40" />
+                    </>
+                  )}
+                </div>
+              ))}
             </div>
             <nav className="mt-2 flex gap-1 overflow-x-auto pb-1 text-xs font-semibold [scrollbar-width:none]">
               {scores.map(({ section, checked, right, total }) => (
