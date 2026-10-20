@@ -282,4 +282,5 @@ horváthový
 sokolový
 šimkový
 kráľový
+suchý
 `;

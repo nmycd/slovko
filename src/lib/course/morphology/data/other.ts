@@ -43,16 +43,16 @@ asi particle
 až particle
 by particle
 bezo preposition
-blízko adverb
+blízko adverb <blízky
 bližšie adverb <blízky
 bohužiaľ particle
-bezpečne adverb
-chladne adverb
-chladno adverb
-denne adverb
-dlho adverb
+bezpečne adverb <bezpečný
+chladne adverb <chladný
+chladno adverb <chladný
+denne adverb <denný
+dlho adverb <dlhý
 dnes adverb
-dobre adverb
+dobre adverb <dobrý
 dokedy adverb
 dole adverb
 doma adverb
@@ -60,7 +60,7 @@ domov adverb
 doobeda adverb
 dosť adverb
 doľava adverb
-draho adverb
+draho adverb <drahý
 dávno adverb
 dvakrát adverb
 ahoj interjection
@@ -88,7 +88,7 @@ kupé noun
 hneď adverb
 hore adverb
 horúco adverb
-hrozne adverb
+hrozne adverb <hrozný
 iba particle
 kam adverb
 kde adverb
@@ -98,7 +98,7 @@ kedysi adverb
 keď conjunction
 koľko adverb
 kvôli preposition
-lacno adverb
+lacno adverb <lacný
 lebo conjunction
 haló interjection
 ha interjection
@@ -153,14 +153,14 @@ okrem preposition
 opäť adverb
 oproti preposition
 osobitne adverb
-pekne adverb
+pekne adverb <pekný
 pešo adverb
 podľa preposition
-pohodlne adverb
-pokojne adverb
+pohodlne adverb <pohodlný
+pokojne adverb <pokojný
 pol numeral
 polooblačno adverb
-pomaly adverb
+pomaly adverb <pomalý
 poobede adverb
 potom adverb
 pozajtra adverb
@@ -186,26 +186,26 @@ radšej adverb
 rande noun
 rovno adverb
 ráno adverb
-rýchlo adverb
+rýchlo adverb <rýchly
 samozrejme particle
 sem adverb
 skoro adverb
 skôr adverb
-slnečno adverb
+slnečno adverb <slnečný
 spolu adverb
 späť adverb
 stále adverb
-sucho adverb
+sucho adverb <suchý
 super interjection
 síce particle
 tak adverb
 tam adverb
 teraz adverb
-teplo adverb
+teplo adverb <teplý
 sto numeral
 # te–ž
 tiež particle
-ticho adverb
+ticho adverb <tichý
 tisíc numeral
 tisícdeväťstodeväťdesiatšesť numeral
 toľko adverb
@@ -234,7 +234,7 @@ vpredu adverb
 vraj particle
 vzadu adverb
 väčšinou adverb <väčšina
-výborne adverb
+výborne adverb <výborný
 vďaka preposition
 vľavo adverb
 vždy adverb
@@ -243,17 +243,17 @@ zadarmo adverb
 zajtra adverb
 zatiaľ adverb
 zhlboka adverb
-zle adverb
+zle adverb <zlý
 znova adverb
 zopár numeral
 zvyčajne adverb
 úplne adverb
-ťažko adverb
+ťažko adverb <ťažký
 škaredo adverb
-často adverb
+často adverb <častý
 častejšie adverb <častý
 ďalej adverb
-ďaleko adverb
+ďaleko adverb <ďaleký
 šesťdesiat numeral
 štrnásť numeral
 štyridsať numeral

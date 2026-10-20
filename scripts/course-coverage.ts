@@ -28,6 +28,7 @@ import { join, resolve } from "node:path";
 import { courseById, isCourseId } from "../src/lib/course/courses";
 import { levels } from "../src/lib/course/levels";
 import type { ChecklistItem, WordField } from "../src/lib/course/levels/types";
+import { analyze, lemmasOf, type Analysis } from "../src/lib/course/morphology";
 import { courseArg } from "./course-files";
 import { levelRows, markerTexts, norm, strip, tokens, vocabTexts, type Row } from "./course-text";
 
@@ -423,11 +424,17 @@ if (Object.keys(level.sources).length)
   console.log(`\nSources: ${Object.entries(level.sources).map(([k, v]) => `${k} = ${v}`).join("; ")}`);
 
 // ------------------------------------------------------- 5. reading texts
-// A text's word is taught when the course used it before, in that form or another form
-// of the same word. A shared start isn't enough for that: veľmi isn't veľký, študentskú
-// isn't študentka. So a form is a stem of at least three letters plus an ending from the
-// list below (case, number, gender, person, tense, comparison), and a word made from
-// another (a -ka feminine, an adjective from a noun, a verbal noun) is a new word.
+// A text's word is taught when the course used it before, in that form or as another form
+// of the same word, looked up in the word table (src/lib/course/morphology: múzea is
+// múzeum, nemám is mať; cestuje isn't cesto). An adverb and its adjective count as one
+// word (pomaly, pomalý). Another word made from a taught one (a participle, a verbal noun,
+// a possessive) is a new word: it needs a gloss, shown "from X".
+//
+// A word the table doesn't know falls back to the letter matcher below, marked
+// "unverified" (add it to the table: AUTHORING.md). A shared start isn't enough for that
+// matcher: veľmi isn't veľký, študentskú isn't študentka. So a form is a stem of at least
+// three letters plus an ending from the list below (case, number, gender, person, tense,
+// comparison), and a word made from another is a new word.
 
 const cross = (heads: string[], tails: string[]) => heads.flatMap((h) => tails.map((t) => h + t));
 /** Hard adjectives' endings, and the same shortened after a long syllable (piaty, piateho). */
@@ -522,21 +529,52 @@ function sameWord(a: string, b: string) {
 heading("5. Reading texts: each word taught before the text, or from the book's glossary and glossed");
 {
   // Words the learner has met so far, in course order: taught (vocabulary), and also
-  // only mentioned (in a note or a grammar card's text).
-  const taught = new Set(vocabRows.filter((r) => r.prior).flatMap((r) => tokens(r.text)));
-  const met = new Set(markRows.filter((r) => r.prior).flatMap((r) => tokens(r.text)));
-  // A negated verb (nebola, nezvonil) is also looked up without its ne-.
-  const forms = (w: string) => (w.startsWith("ne") && w.length > 4 ? [w, w.slice(2)] : [w]);
-  /** The word it was met as before: itself (or a form of the same irregular word), another form of it, or none. */
-  const metAs = (words: Set<string>, w: string) => {
-    const before = [...words];
-    for (const f of forms(w)) if (words.has(f) || before.some((t) => irregular(t, f))) return { form: f };
-    for (const f of forms(w)) {
-      const stem = before.find((t) => sameWord(t, f));
-      if (stem) return { stem };
+  // only mentioned (in a note or a grammar card's text); as forms and as lemmas. A form
+  // with two readings adds only its usual one (je: byť, not jesť); an adverb adds its
+  // adjective too (teplo: teplý).
+  type Met = { forms: Set<string>; lemmas: Set<string> };
+  const learn = (into: Met, words: string[]) => {
+    for (const w of words) {
+      into.forms.add(w);
+      const lemma = lemmasOf(w)[0];
+      if (!lemma) continue;
+      into.lemmas.add(lemma);
+      const adverb = analyze(w).find((r) => r.lemma === lemma && r.via === "adv");
+      if (adverb?.base) into.lemmas.add(adverb.base);
     }
-    return undefined;
+    return into;
   };
+  const taught = learn({ forms: new Set(), lemmas: new Set() }, vocabRows.filter((r) => r.prior).flatMap((r) => tokens(r.text)));
+  const met = learn({ forms: new Set(), lemmas: new Set() }, markRows.filter((r) => r.prior).flatMap((r) => tokens(r.text)));
+  // A negated form (nebola, nezvonil) is also looked up without its ne-.
+  const forms = (w: string, readings: Analysis[]) =>
+    readings.some((r) => r.via === "neg") || (!readings.length && w.startsWith("ne") && w.length > 4) ? [w, w.slice(2)] : [w];
+  type Before = { form: string } | { lemma: string } | { from: string } | { stem: string };
+  /**
+   * How a text's word was met before: in this form, as another form of its lemma (any of
+   * its readings), as the word it's made from (it's still new), or, when the table doesn't
+   * know it, by letters (unverified). Undefined: not met.
+   */
+  const metAs = ({ forms: words, lemmas }: Met, w: string): Before | undefined => {
+    const readings = analyze(w);
+    for (const f of forms(w, readings)) if (words.has(f)) return { form: f };
+    if (!readings.length) {
+      const before = [...words];
+      for (const f of forms(w, readings)) if (before.some((t) => irregular(t, f))) return { form: f };
+      for (const f of forms(w, readings)) {
+        const stem = before.find((t) => sameWord(t, f));
+        if (stem) return { stem };
+      }
+      return undefined;
+    }
+    const lemma =
+      readings.find((r) => lemmas.has(r.lemma))?.lemma ??
+      readings.find((r) => r.via === "adv" && lemmas.has(r.base!))?.base;
+    if (lemma) return { lemma };
+    const from = readings.find((r) => r.base && lemmas.has(r.base))?.base;
+    return from ? { from } : undefined;
+  };
+  const isTaught = (b: Before | undefined) => !!b && !("from" in b);
 
   // The book's glossaries are a text's extended vocabulary: words from its unit's book
   // lesson and earlier ones (an earlier level's all count), shown glossed. Only their
@@ -558,13 +596,26 @@ heading("5. Reading texts: each word taught before the text, or from the book's 
     }
     return glossaryFor.get(unit)!;
   };
+  // The glossary's words and their lemmas (every reading: the book gives no context).
+  const glossaryLemmasFor = new Map<number, Set<string>>();
+  const glossaryLemmas = (unit: number) => {
+    if (!glossaryLemmasFor.has(unit))
+      glossaryLemmasFor.set(unit, new Set(glossary(unit).flatMap((g) => [g, ...analyze(g).map((r) => r.lemma)])));
+    return glossaryLemmasFor.get(unit)!;
+  };
   // Looser than "taught": a word made from a glossary word (plávanie from plávať) may be glossed too.
-  const inGlossary = (unit: number, w: string) =>
-    forms(w).some((f) =>
+  const inGlossary = (unit: number, w: string) => {
+    const readings = analyze(w);
+    if (readings.length) {
+      const words = glossaryLemmas(unit);
+      return words.has(w) || readings.some((r) => words.has(r.lemma) || (!!r.base && words.has(r.base)));
+    }
+    return forms(w, readings).some((f) =>
       glossary(unit).some(
         (g) => findWord(new Map([[f, undefined as unknown as Row]]), g) !== undefined || f === g || sharesStart(f, g) || irregular(f, g),
       ),
     );
+  };
   if (!haveInventory)
     console.log("No textbook inventory: glossed words aren't checked against the book's glossary.");
 
@@ -581,19 +632,34 @@ heading("5. Reading texts: each word taught before the text, or from the book's 
           const glossed = new Set((e.glosses ?? []).flatMap((g) => tokens(g.sk)));
           const problems: string[] = [];
           const shownGlossed: string[] = [];
+          // Words with two readings that count as taught by the less usual one (--detail).
+          const readAs: string[] = [];
           for (const w of words) {
-            // A word taught in another form may still be glossed: letters can't be sure it's
-            // the same word (bolela and bolí), so the writer decides.
+            // A word taught in another form may still be glossed (bolela, after bolí): the
+            // writer decides whether the learner will know it.
             const before = metAs(taught, w);
-            if (before?.form && glossed.has(w)) problems.push(`${w} is glossed but taught before`);
-            else if (!before && !glossed.has(w))
+            const from = before && "from" in before ? ` (made from ${before.from})` : "";
+            const usual = lemmasOf(w)[0];
+            if (before && "lemma" in before && usual && before.lemma !== usual && analyze(w).some((r) => r.lemma === before.lemma))
+              readAs.push(`${w}: ${before.lemma}, not ${usual}`);
+            if (before && "form" in before && glossed.has(w)) problems.push(`${w} is glossed but taught before`);
+            else if (!isTaught(before) && !glossed.has(w))
               problems.push(
-                `${w} isn't taught before it${metAs(met, w) ? " (only in a note)" : ""}: ` +
+                `${w} isn't taught before it${from}${isTaught(metAs(met, w)) ? " (only in a note)" : ""}: ` +
                   (!haveInventory || inGlossary(u.number, w) ? "gloss it" : "not in the book's glossary either"),
               );
             else if (glossed.has(w) && haveInventory && !inGlossary(u.number, w))
               problems.push(`${w} is glossed, but not in the book's glossary up to this unit`);
-            else if (glossed.has(w)) shownGlossed.push(before?.stem ? `${w} (${before.stem} taught before)` : w);
+            else if (glossed.has(w))
+              shownGlossed.push(
+                !before || "form" in before
+                  ? w
+                  : "lemma" in before
+                    ? `${w} (${before.lemma} taught before)`
+                    : "from" in before
+                      ? `${w} (from ${before.from})`
+                      : `${w} (${before.stem} taught before, unverified)`,
+              );
           }
           for (const p of problems) flags.push(`reading ${where}: ${p}`);
           if (shown(u.number)) {
@@ -603,10 +669,11 @@ heading("5. Reading texts: each word taught before the text, or from the book's 
                 (shownGlossed.length ? `, glossed: ${shownGlossed.join(", ")}` : ""),
             );
             for (const p of problems) console.log(`    ${p}`);
+            if (detail && readAs.length) console.log(`    read as: ${readAs.join("; ")}`);
           }
         }
-        for (const t of tokens(strip(vocabTexts(e).join(" ")))) taught.add(t);
-        for (const t of tokens(strip(markerTexts(e).join(" ")))) met.add(t);
+        learn(taught, tokens(strip(vocabTexts(e).join(" "))));
+        learn(met, tokens(strip(markerTexts(e).join(" "))));
       }
   if (!texts) console.log("No reading texts yet.");
 }

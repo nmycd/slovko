@@ -307,19 +307,21 @@ Stage 3's coverage gate checks it: `npm run -s course:coverage -- u7` (A2's
 `-- a2 u7`: `-- a2-u7` alone checks A1), part 5,
 takes every word of each text and looks for it in the course's Slovak before the
 text (earlier lessons, the exercises before it in its lesson, earlier courses for
-A2). Another form of a taught word counts as taught: a shared stem of three
-letters or more, then a Slovak ending on each (vstáva and vstávam, prednáške and
-prednášky, Emmou and Emma, Marekov and Marek), with the usual changes (pondelok,
-pondelka; učiteľ, učitelia; hodina, hodín) and a negated verb without its ne-. A
-shared start alone isn't enough, so these are new words: one made from another
-(študentka, študentskú; vrátnica, vrátnik), an unrelated one (veľký, veľmi;
-chodba, chorá), the past of an -ieť verb (bolí, bolela), and anything starting with
-a preposition or another word without endings (pred, predám; spolu,
-spolubývajúca). It flags a word that isn't taught and isn't glossed (one only
-mentioned in a note, like obedujem in u7-l3, counts as not taught), a glossed word
-the course taught in that very form (it isn't new), and a glossed word in no
-glossary up to the unit (where a word made from a glossary word counts). Letters
-can't always tell, so a word taught only in another form may be glossed: the gate
+A2). Another form of a taught word counts as taught, looked up in the course's word
+table (`src/lib/course/morphology/`: every form of every word the course uses, made
+from a few principal parts): múzea is múzeum, bolela is bolieť, nemám is mať,
+najlepší is dobrý, and an adverb is its adjective (pomaly, pomalý). Letters alone
+don't count, so these are new words: one made from another (študentka, študentskú;
+a participle, a verbal noun, a possessive, shown "from X"), an unrelated one (veľký,
+veľmi; cesto, cestuje). A form with two readings (je: byť or jesť) is taught when
+either was; a taught form adds only its usual reading (`morphology/data/homographs.ts`;
+`--detail` says when a text needed the other). A word the table doesn't know falls
+back to the old letter matcher, marked "unverified": add it to the table (`npm run -s
+morph:check -- --unknown` lists them). It flags a word that isn't taught and isn't
+glossed (one only mentioned in a note, like obedujem in u7-l3, counts as not taught),
+a glossed word the course taught in that very form (it isn't new), and a glossed word
+in no glossary up to the unit (where a word made from a glossary word counts:
+plávanie, plávať). A word taught only in another form may still be glossed: the gate
 lists it as "glossed: X (Y taught before)", and the writer decides. Fix a flag by
 rephrasing, glossing, or teaching the word first. Without the local inventory it still checks taught and glossed,
 and says it skipped the glossary. The gate can't see grammar: use only forms the
