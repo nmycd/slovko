@@ -47,7 +47,7 @@ múzeum       múzeum
 noviny       žena         ·          ·          Gpl=novín pl
 # a–e
 adresa       žena
-adresár      dub          adresára   ·          Lsg=adresári
+adresár      stroj        adresára
 adresát      chlap
 advent       dub          adventu
 akcia        ulica
@@ -236,7 +236,7 @@ kilo         mesto        ·          ·          Gpl=kíl
 kilometer    stroj        kilometra
 kino         mesto
 klaun        chlap
-klavír       dub          klavíra    ·          Lsg=klavíri
+klavír       stroj        klavíra
 klub         dub          klubu
 kniha        žena
 knižnica     ulica
@@ -271,7 +271,7 @@ krokodíl     chlap        ·          ·          pl=dub
 kráľ         chlap
 kuchár       chlap
 kuchárka     žena         ·          ·          p
-kufor        dub          kufra
+kufor        stroj        kufra
 kultúra      žena
 kurz         dub          kurzu
 kvapka       žena
@@ -363,7 +363,7 @@ nálada       žena
 námestie     vysvedčenie
 nápad        dub          nápadu
 národnosť    kosť
-nástupište   srdce
+nástupište   srdce        nástupišťa
 návrh        dub          návrhu
 návšteva     žena
 názor        dub          názoru
@@ -381,7 +381,7 @@ odchod       dub          odchodu
 oddelenie    vysvedčenie
 odkaz        dub          odkazu
 odlet        dub          odletu
-odosielateľ  chlap
+odosielateľ  chlap        ·          odosielatelia
 odpoveď      dlaň
 odvoz        dub          odvozu
 ohňostroj    stroj        ohňostroja
@@ -436,7 +436,7 @@ podnájom     dub          podnájmu
 podpis       dub          podpisu
 pohotovosť   kosť
 pohovor      dub          pohovoru
-pohár        dub          pohára
+pohár        stroj        pohára
 pohľad       dub          pohľadu
 pohľadnica   ulica
 poistenec    chlap        poistenca
@@ -510,7 +510,7 @@ príslušnosť  kosť
 príspevok    dub          príspevku
 pršiplášť    stroj        pršiplášťa
 psík         chlap        psíka      ·          pl=dub
-pulóver      dub          pulóvra
+pulóver      stroj        pulóvra
 punk         dub          punku
 pád          dub          pádu
 pán          chlap
@@ -707,7 +707,7 @@ zahraničie   vysvedčenie
 zamestnanec  chlap        zamestnanca
 zamestnanie  vysvedčenie
 zamestnankyňa ulica       ·          ·          p
-zamestnávateľ chlap
+zamestnávateľ chlap       ·          zamestnávatelia
 zastávka     žena
 zavináč      stroj        zavináča
 začiatok     dub          začiatku
@@ -733,7 +733,7 @@ zviera       dievča
 zábava       žena
 záhrada      žena
 zákaz        dub          zákazu
-zákusok      dub          zákusku
+zákusok      dub          zákuska
 zámok        dub          zámku
 západ        dub          západu
 zápal        dub          zápalu
@@ -788,7 +788,7 @@ zľava        žena
 šunka        žena
 šál          dub          šálu
 šálka        žena
-šéf          chlap
+šéf          chlap        ·          šéfovia
 číslo        mesto
 šľahačka     žena
 šťastie      vysvedčenie

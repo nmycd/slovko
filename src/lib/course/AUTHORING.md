@@ -265,6 +265,28 @@ it after adding or changing lessons; `npm run validate:course` (whole course)
 fails until you do. New spelling words need audio: `npm run generate:audio`.
 A new name in a `listen` sentence goes in `names.ts`.
 
+## Word forms
+
+The coverage gate (its reading-text part) and the A2 model test look words up in
+the course's word table, [`morphology/`](morphology/): every form of every word
+the course uses, made from a few principal parts. A new word needs one line there,
+in the file for its kind (`data/nouns.ts`, `verbs.ts`, `adjectives.ts`, `other.ts`,
+`names.ts`; each file's header says what a line holds):
+
+```
+kufor        stroj        kufra          a noun: its pattern, genitive singular
+zvládnuť     zvládnem     zvládnu        a verb: first person singular, third plural
+zavolať      <volať                      a prefixed verb borrows its base's forms
+pomaly adverb <pomalý                    an adverb names its adjective
+```
+
+`npm run -s morph:check -- u3` fails on a form the table doesn't know, and on a form
+two words share unless `data/homographs.ts` lists it (je: byť or jesť, the usual
+reading first). `-- --lemma kufor` prints a word's forms to check by eye. When a
+rule gets a word wrong, give the form outright (`imp=`, `past=`, `Gpl=`) instead
+of adding a rule, and add a line to `golden.txt`. Locally, `-- --glossary`
+compares our principal parts with the textbook's.
+
 ## Checking your work
 
 ```bash
@@ -272,6 +294,7 @@ npm run -s course:ids                # names new exercises
 npm run -s validate:course -- u3     # must print "✓ no errors"; fix warnings where sensible
 npx tsc --noEmit 2>&1 | grep unit3   # must print nothing
 npm run -s course:coverage -- u3     # what the unit still leaves out (CONTENT-PIPELINE.md, stage 3)
+npm run -s morph:check -- u3         # every word in the word table ("Word forms" above)
 ```
 
 For an A2 unit, name the course: `npm run -s course:ids -- --course a2`,

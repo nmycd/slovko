@@ -27,9 +27,12 @@ export function imperativeOf(pl3: string): string {
   return endsInCluster(stem) ? stem + "i" : soften(stem);
 }
 
-/** The masculine past from the infinitive: volať → volal, vidieť → videl, stretnúť → stretol, minúť → minul. */
+/**
+ * The masculine past from the infinitive: volať → volal, vidieť → videl, stretnúť →
+ * stretol, minúť → minul; -nuť after a long syllable too (zvládnuť → zvládol).
+ */
 export function pastOf(infinitive: string): string | null {
-  if (infinitive.endsWith("núť")) {
+  if (/n[uú]ť$/.test(infinitive)) {
     const stem = infinitive.slice(0, -3);
     return isVowel(stem.at(-1) ?? "") ? stem + "nul" : stem + "ol";
   }

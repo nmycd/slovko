@@ -7,13 +7,15 @@
 //   npm run -s morph:check -- --form ženu     a form's readings
 //   npm run -s morph:check -- --lemma žena    a lemma's forms, slot by slot
 //   npm run -s morph:check -- --golden        the hand-checked forms in golden.txt
+//   npm run -s morph:check -- --glossary      our principal parts against the textbook glossaries' (local only)
 //
 // The text is what the coverage gate reads (scripts/course-text.ts: sentences, cards,
 // tiles, pairs, grammar tables without their English), plus reading texts, the bold
 // Slovak of notes and grammar cards, and the A2 model test. Exits with code 1 on a golden
-// failure or an attested form with two lemmas not listed in data/homographs.ts.
+// failure, a form the table doesn't know, or an attested form with two lemmas not listed
+// in data/homographs.ts.
 
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { levels } from "../src/lib/course/levels";
 import type { Level } from "../src/lib/course/levels/types";
@@ -243,6 +245,8 @@ function coverage() {
     for (const [form, s] of list) console.log(`  ${form.padEnd(18)} ${ownLemmas(form).join(" | ")}   (${s.where})`);
   }
   for (const [form] of unlisted) failures.push(`${form}: ${ownLemmas(form).join(" | ")} (add to homographs.ts, or fix the data)`);
+  for (const [form, s] of [...unknown, ...unknownNames])
+    failures.push(`${form}: not in the table (${s.where}; add its word to data/, AUTHORING.md "Word forms")`);
 }
 
 // ------------------------------------------------------------- lookups
@@ -264,9 +268,70 @@ function showLemma(lemma: string) {
   }
 }
 
+// ------------------------------------------------------------- glossary (local only)
+
+/**
+ * Our principal parts against the textbook glossaries' (git-ignored research/, so local
+ * only): a noun's genitive singular and nominative plural, a verb's present, imperative
+ * and past. Prints where they disagree and writes nothing: nothing from the books goes
+ * into the data.
+ */
+function glossary() {
+  const files = Object.values(levels)
+    .flatMap((l) => (l.textbook ? l.textbook.lessons.map((x) => join(l.textbook!.inventory, `glossary-L${x.lesson}.tsv`)) : []))
+    .filter((f) => existsSync(f));
+  if (!files.length) return console.log("No textbook glossary here (research/ is local only).");
+  const NOUN = /^\((?:Mo|Mn|Mž|F|N)\),\s*(.+)$/;
+  const VERB = /^\(V(?:imp|p)\b[^)]*\),\s*(.+)$/;
+  // A part without its notes: "-y (hovor.)", "darí sa (mi)", "pustite sa".
+  const plain = (part: string) =>
+    part.replace(/\([^)]*\)?/g, "").trim().replace(/ s[ai]$/, "").toLocaleLowerCase("sk");
+  /**
+   * The book's part (or one of "a/b", "a; b") agrees: an ending ("-u", "a") with our forms
+   * in its slot, a whole form with any of our forms (impersonal verbs give prší, pršalo; a
+   * part may be missing, so the past comes third). A part we can't read agrees.
+   */
+  const agrees = (slot: Set<string> | undefined, all: Set<string>, book: string) =>
+    book.split(/[/;]/).some((b) => {
+      const part = plain(b);
+      if (!/^-?\p{L}+$/u.test(part) || part === "ø") return true;
+      const ending = part.startsWith("-") || part.length <= 2;
+      return ending ? [...(slot ?? all)].some((f) => f.endsWith(part.replace(/^-/, ""))) : all.has(part);
+    });
+  const seen = new Set<string>();
+  const out: string[] = [];
+  let nouns = 0;
+  let verbs = 0;
+  for (const file of files) {
+    for (const line of readFileSync(file, "utf8").split("\n").slice(1)) {
+      const [sk = "", info = ""] = line.split("\t");
+      const lemma = plain(sk).toLocaleLowerCase("sk");
+      if (!/^\p{L}+$/u.test(lemma) || seen.has(lemma)) continue;
+      const noun = NOUN.exec(info.trim());
+      const verb = VERB.exec(info.trim());
+      const pos = noun ? ["noun", "name"] : verb ? ["verb"] : null;
+      if (!pos || !lexemesOf(lemma).some((l) => pos.includes(l.pos))) continue;
+      seen.add(lemma);
+      const slots = bySlot(lemma);
+      const all = new Set([...slots.values()].flatMap((forms) => [...forms]));
+      const parts = (noun ?? verb)![1].split(/,\s*/);
+      const checks = noun ? ["G.sg", "N.pl"] : ["pres.1sg", "pres.3pl", "imp.2sg", "past.m"];
+      if (noun) nouns++;
+      else verbs++;
+      for (const [i, slot] of checks.entries()) {
+        if (parts[i] && !agrees(slots.get(slot), all, parts[i]))
+          out.push(`  ${lemma.padEnd(16)} ${slot.padEnd(9)} ours ${[...(slots.get(slot) ?? ["none"])].join("/").padEnd(16)} book ${plain(parts[i])}`);
+      }
+    }
+  }
+  console.log(`Textbook glossaries: ${nouns} nouns and ${verbs} verbs of ours checked, ${out.length} parts disagree.`);
+  for (const line of out) console.log(line);
+}
+
 // ------------------------------------------------------------- run
 
 if (flag("--golden")) golden();
+else if (flag("--glossary")) glossary();
 else if (value("--form")) showForm(value("--form")!);
 else if (value("--lemma")) showLemma(value("--lemma")!);
 else coverage();
