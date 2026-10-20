@@ -34,7 +34,7 @@ type Table = {
   byLemma: Map<string, Lexeme[]>;
   /** Form → readings: own forms first, derived after. */
   index: Map<string, Analysis[]>;
-  homographs: Map<string, string[]>;
+  homographs: { forms: Map<string, string[]>; pairs: string[][] };
   ignore: Set<string>;
 };
 
@@ -107,7 +107,10 @@ function build(): Table {
   const specs = new Map<string, Spec>();
   for (const line of parseVerbs(VERBS, "data/verbs.ts")) lexemes.push(...verbLexemes(line, specs));
   for (const line of parseOther(OTHER, "data/other.ts")) {
-    lexemes.push({ lemma: line.word, pos: line.pos, slots: new Map([[line.pos, [line.word]]]), source: line.source });
+    // An adverb made from an adjective (správne, bližšie) reads as derived from it: the
+    // adjective's neuter is often spelled the same.
+    const derived = line.base ? { via: "adv" as const, base: line.base } : {};
+    lexemes.push({ lemma: line.word, pos: line.pos, slots: new Map([[line.pos, [line.word]]]), source: line.source, ...derived });
   }
 
   // Forms are lowercase (names too); slot maps become form → slots.
@@ -173,10 +176,21 @@ export function analyze(form: string): Analysis[] {
   return readings;
 }
 
+/**
+ * The order data/homographs.ts gives a form's lemmas (the usual first), or null when it
+ * doesn't accept them as homographs.
+ */
+export function homographOrder(form: string, lemmas: string[]): string[] | null {
+  const { forms, pairs } = get().homographs;
+  const listed = forms.get(lower(form));
+  if (listed) return listed;
+  return pairs.find((pair) => lemmas.every((l) => pair.includes(l))) ?? null;
+}
+
 /** The lemmas a form may belong to, the usual first: own readings, a listed homograph's order, then derived. */
 export function lemmasOf(form: string): string[] {
   const readings = analyze(form);
-  const order = get().homographs.get(lower(form)) ?? [];
+  const order = homographOrder(form, [...new Set(readings.map((r) => r.lemma))]) ?? [];
   const lemmas = [...new Set(readings.map((r) => r.lemma))];
   return lemmas.sort((a, b) => {
     const ia = order.indexOf(a);
@@ -196,8 +210,6 @@ export const lexemesOf = (lemma: string): Lexeme[] => get().byLemma.get(lower(le
 /** Every lexeme, own and derived. */
 export const allLexemes = (): Lexeme[] => get().lexemes;
 
-/** Forms accepted as belonging to more than one lemma (data/homographs.ts). */
-export const homographs = (): ReadonlyMap<string, string[]> => get().homographs;
 
 /** Tokens that aren't words to look up (abbreviations, units). */
 export const ignored = (token: string): boolean => get().ignore.has(lower(token));

@@ -107,13 +107,15 @@ export function parseAdjectives(text: string, file: string): AdjectiveLine[] {
 
 const POS = new Set<Pos>(["adverb", "preposition", "conjunction", "particle", "interjection", "pronoun", "numeral", "verb", "adjective", "noun"]);
 
-export type WordLine = { word: string; pos: Pos; source: string };
+/** An uninflected word; an adverb may name the adjective it's made from ("správne adverb <správny"). */
+export type WordLine = { word: string; pos: Pos; base?: string; source: string };
 
 export function parseOther(text: string, file: string): WordLine[] {
   return lines(text, file).map((line) => {
-    const [word, pos] = line.tokens;
+    const [word, pos, base] = line.tokens;
     if (!POS.has(pos as Pos)) fail(line, `unknown part of speech "${pos}"`);
-    return { word, pos: pos as Pos, source: line.source };
+    if (base !== undefined && !base.startsWith("<")) fail(line, `expected "<base" after the part of speech`);
+    return { word, pos: pos as Pos, base: base?.slice(1), source: line.source };
   });
 }
 
@@ -129,9 +131,19 @@ export function parseClosed(text: string, file: string): ClosedLine[] {
   });
 }
 
-/** Homographs: "form lemma lemma …", the usual reading first. */
-export function parseHomographs(text: string, file: string): Map<string, string[]> {
-  return new Map(lines(text, file).map((line) => [line.tokens[0], line.tokens.slice(1)]));
+/**
+ * Homographs: "form lemma lemma …" for one form, "* lemma lemma …" for every form the
+ * lemmas share (cesta and cesto: cestu, ceste); the usual reading first.
+ */
+export function parseHomographs(text: string, file: string): { forms: Map<string, string[]>; pairs: string[][] } {
+  const forms = new Map<string, string[]>();
+  const pairs: string[][] = [];
+  for (const line of lines(text, file)) {
+    if (line.tokens.length < 3) fail(line, "needs a form (or *) and two lemmas");
+    if (line.tokens[0] === "*") pairs.push(line.tokens.slice(1));
+    else forms.set(line.tokens[0], line.tokens.slice(1));
+  }
+  return { forms, pairs };
 }
 
 /** A plain word list (ignore.ts). */

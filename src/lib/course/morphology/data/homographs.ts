@@ -7,4 +7,16 @@ je     byť jesť
 si     byť sa
 mám    mať mama
 miest  miesto mesto
+domov  domov dom
+*      cesta cesto
+*      dať dáma
+*      ísť chodiť
+*      chutiť chuť
+*      hore hora
+*      hrať hra
+*      kašľať kašeľ
+*      hovor hovoriť
+*      leto let
+*      nemecko nemecký
+*      nos nosiť
 `;

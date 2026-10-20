@@ -32,9 +32,9 @@ export function verbDerivatives(infinitive: string, pl3: string, source: string,
   return out;
 }
 
-/** The adverb of an adjective in -ský/-cký: slovenský → slovensky (po slovensky). */
+/** The adverb of an adjective in -ský/-cký: slovenský → slovensky, francúzsky → francúzsky (po francúzsky). */
 export function adverbOf(adjective: string, source: string): Draft | null {
-  if (!/[sc]ký$/.test(adjective)) return null;
+  if (!/[sc]k[ýy]$/.test(adjective)) return null;
   const adverb = adjective.slice(0, -1) + "y";
   return draft(adverb, "adverb", new Map([["adv", [adverb]]]), "adv", adjective, source);
 }

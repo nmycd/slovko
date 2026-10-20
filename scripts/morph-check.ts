@@ -18,7 +18,7 @@ import { join } from "node:path";
 import { levels } from "../src/lib/course/levels";
 import type { Level } from "../src/lib/course/levels/types";
 import type { Exercise } from "../src/lib/course/types";
-import { analyze, homographs, ignored, lexemesOf } from "../src/lib/course/morphology";
+import { analyze, homographOrder, ignored, lexemesOf } from "../src/lib/course/morphology";
 import { a2Test } from "../src/lib/model-test/a2";
 import { slovakTexts } from "../src/lib/model-test/resolve";
 import { properNames } from "../src/lib/course/names";
@@ -88,12 +88,13 @@ type Seen = { count: number; where: string; unit: number; level: string };
 
 /** Slovak a learner reads beyond the gate's rows: reading texts, bold Slovak in notes and grammar text. */
 function moreTexts(e: Exercise): string[] {
-  const bold = (s?: string) => [...(s ?? "").matchAll(/\*\*([^*]+)\*\*/g)].map((m) => m[1]);
+  // Whole bold words only: a bold ending inside a word (telefonuj**eš**) isn't one.
+  const bold = (s?: string) => [...(s ?? "").matchAll(/(?<!\p{L})\*\*([^*]+)\*\*(?!\p{L})/gu)].map((m) => m[1]);
   switch (e.type) {
     case "read":
       return [e.title ?? "", ...e.text, ...(e.glosses ?? []).map((g) => g.sk)];
     case "intro":
-      return bold(e.note);
+      return bold(e.note).filter((b) => !b.startsWith("-"));
     case "grammar":
       return [...e.body.flatMap(bold), ...(e.table?.head ?? []).flatMap(bold)];
     default:
@@ -103,6 +104,43 @@ function moreTexts(e: Exercise): string[] {
 
 /** A grammar table's cells without their English: "brat (brother)" → "brat". */
 const withoutBrackets = (text: string) => text.replace(/\([^)]*\)/g, " ");
+
+/**
+ * The course's English words, from fields that hold only English (meanings, translations,
+ * English titles and options, reading questions): a grammar table's cell made only of
+ * these, with no Slovak letter, is a translation column ("about", "a cup of tea").
+ */
+const english = (() => {
+  const words = new Set<string>();
+  const add = (s?: string) => {
+    for (const w of (s ?? "").toLowerCase().match(/[a-z']+/g) ?? []) words.add(w);
+  };
+  for (const level of [levels.a1, levels.a2]) {
+    for (const u of level.units) {
+      add(u.titleEn);
+      for (const l of u.lessons) {
+        add(l.titleEn);
+        for (const e of l.exercises) {
+          if ("en" in e && typeof e.en === "string") add(e.en);
+          if (e.type === "build" && e.promptLang === "en") add(e.prompt);
+          if (e.type === "choice" && e.optionsLang === "en") e.options.forEach(add);
+          if (e.type === "choice") add(e.question);
+          if (e.type === "match") e.pairs.forEach((p) => add(p.en));
+          if (e.type === "grammar") e.examples?.forEach((x) => add(x.en));
+          if (e.type === "read") e.questions.forEach((q) => add(q.question));
+        }
+      }
+    }
+  }
+  return words;
+})();
+
+const SLOVAK_LETTER = /[áäčďéíĺľňóôŕšťúýž]/i;
+
+/** A grammar cell to leave out: a translation (all English words), or an ending on its own ("-ami"). */
+const notSlovak = (cell: string) =>
+  /^\s*-/.test(cell) ||
+  (!SLOVAK_LETTER.test(cell) && (cell.toLowerCase().match(/[a-z']+/g) ?? []).every((w) => english.has(w)));
 
 /** Words capitalised past a sentence's start: names, most likely (lowercase). */
 const nameLike = new Set<string>();
@@ -128,7 +166,10 @@ function courseWords(level: Level, unit?: number): Map<string, Seen> {
     if (unit !== undefined && u.number !== unit) continue;
     for (const l of u.lessons) {
       for (const e of l.exercises) {
-        for (const text of [...vocabTexts(e), ...moreTexts(e)]) add(text, `${l.id}#${e.id}`, u.number);
+        const texts = [...vocabTexts(e), ...moreTexts(e)];
+        for (const text of e.type === "grammar" ? texts.filter((t) => !notSlovak(strip(t))) : texts) {
+          add(text, `${l.id}#${e.id}`, u.number);
+        }
       }
     }
   }
@@ -154,6 +195,7 @@ function coverage() {
   }
   if (!levelArg && unit === undefined) {
     for (const text of slovakTexts(a2Test)) {
+      noteNames(text);
       for (const token of tokens(text)) if (!all.has(token)) all.set(token, { count: 1, where: "test/a2", unit: 0, level: "test" });
     }
   }
@@ -164,7 +206,7 @@ function coverage() {
   const unknown = missing.filter(([form]) => !isName(form));
   const unknownNames = missing.filter(([form]) => isName(form));
   const ambiguous = [...all].filter(([form]) => ownLemmas(form).length > 1);
-  const unlisted = ambiguous.filter(([form]) => !homographs().has(form));
+  const unlisted = ambiguous.filter(([form]) => !homographOrder(form, ownLemmas(form)));
 
   const forms = [...all.keys()].filter((f) => !skip(f));
   const uses = [...all].filter(([f]) => !skip(f)).reduce((n, [, s]) => n + s.count, 0);

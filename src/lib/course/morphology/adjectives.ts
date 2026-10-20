@@ -28,10 +28,10 @@ const POSSESSIVE: Record<string, string> = {
   "ma.N.pl": "i", "N.pl": "e", "G.pl": "ých", "D.pl": "ým", "ma.A.pl": "ých", "A.pl": "e", "L.pl": "ých", "I.pl": "ými",
 };
 
-/** The type a citation form shows: -ý/-y hard, -í soft, -ov/-in possessive. */
+/** The type a citation form shows: -ý/-y hard, -í/-i soft (budúci, after a long syllable), -ov/-in possessive. */
 export function adjectiveType(lemma: string): AdjectiveType | null {
   if (/[ýy]$/.test(lemma)) return "hard";
-  if (lemma.endsWith("í")) return "soft";
+  if (/[íi]$/.test(lemma)) return "soft";
   if (lemma.endsWith("ov")) return "ov";
   if (lemma.endsWith("in")) return "in";
   return null;

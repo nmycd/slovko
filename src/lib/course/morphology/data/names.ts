@@ -8,4 +8,11 @@ marek        chlap        mareka
 tomáš        chlap        tomáša
 bratislava   žena         ·          ·          place
 žilina       žena         ·          ·          place
+dublin       dub          dublinu    ·          place
+filip        chlap        filipa
+ivan         chlap        ivana
+giulia       ulica
+nemecko      mesto        ·          ·          place
+nitra        žena         ·          ·          place
+maďarsko     mesto        ·          ·          place
 `;

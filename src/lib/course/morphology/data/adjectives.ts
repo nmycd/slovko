@@ -9,4 +9,126 @@ dobrý        cmp=lepší
 veľký        cmp=väčší
 starý        cmp=starší
 slovenský
+# a–e
+aký
+alergický
+autobusový
+banský
+bezpečný
+bezplatný
+biely
+bledý
+bojnický
+botanický
+budúci
+celý
+cestovný
+chladný
+chorý
+detský
+divadelný
+dlhý         cmp=dlhší
+domáci
+dospelý
+drahý        cmp=drahší
+drevený
+druhý
+dvojizbový
+dvojjazyčný
+dvojposteľový
+džezový
+ekonomický
+európsky
+dnešný
+dôležitý
+anglický
+desiaty
+deviaty
+dvadsiaty
+dvanásty
+deväťdesiaty
+denný
+# f–l
+festivalový
+filozofický
+francúzsky
+futbalový
+gumený
+hanblivý
+hladný
+hlavný
+hlučný
+hlúpy
+hnedý
+horský
+horúci
+hotový
+hrdý
+hrozný
+hrubý
+hudobný
+informačný
+iný
+istý
+jahodový
+jasný
+javorový
+jednoduchý
+jednoposteľový
+jednosmerný
+jedálny
+každý
+kolieskový
+krátky       cmp=kratší
+kultúrny
+kurací
+kučeravý
+kvízový
+kožný
+ktorý
+lacný
+koľký
+zlý          cmp=horší
+kypriaci
+# l–n
+lenivý
+letecký
+letný
+liptovský
+lyžiarsky
+malý         cmp=menší
+manželský
+materský
+mestský
+milý
+minulý
+mladý        cmp=mladší
+modrý
+možný
+mäkký
+múdry
+najedený
+nasledujúci
+dostupný
+príjemný
+nervózny
+šťastný
+neuveriteľný
+nezabudnuteľný
+nízky        cmp=nižší
+nočný
+nový         cmp=novší
+nudný
+národný
+nákupný
+mailový
+správny
+pohodlný
+pomalý       cmp=pomalší
+rýchly
+ťažký        cmp=ťažší
+blízky       cmp=bližší
+vysoký       cmp=vyšší
+nájomný
+nemecký
 `;
