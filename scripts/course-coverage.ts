@@ -28,8 +28,8 @@ import { join, resolve } from "node:path";
 import { courseById, isCourseId } from "../src/lib/course/courses";
 import { levels } from "../src/lib/course/levels";
 import type { ChecklistItem, WordField } from "../src/lib/course/levels/types";
-import type { Exercise, Unit } from "../src/lib/course/types";
 import { courseArg } from "./course-files";
+import { levelRows, markerTexts, norm, strip, tokens, vocabTexts, type Row } from "./course-text";
 
 /** A field or a lesson's points below this share is flagged (justified in CONTENT-PIPELINE.md, stage 3). */
 const FIELD_MIN = 0.7;
@@ -62,66 +62,12 @@ if (!level) {
 }
 
 // ---------------------------------------------------------------- course text
-
-/** A piece of Slovak the learner sees, with where it is. */
-type Row = { where: string; unit: number; type: string; text: string; prior: boolean };
-
-const strip = (s: string) => s.replace(/\*\*/g, "").normalize("NFC");
-
-/**
- * The words a learner meets, as the A1 comparison counted them (research/comparison,
- * tools/vocab.js): Slovak sentences, cards, tiles and pairs, not notes or English.
- */
-function vocabTexts(e: Exercise): string[] {
-  switch (e.type) {
-    case "intro":
-      return [e.sk];
-    case "grammar":
-      return [...(e.table?.rows.flat() ?? []), ...(e.examples ?? []).map((x) => x.sk)];
-    case "choice":
-      return [e.sk ?? "", ...(e.optionsLang === "sk" ? [e.options[e.answer]] : [])];
-    case "build":
-      return e.promptLang === "sk" ? [e.prompt] : e.answers;
-    case "fill":
-      return [`${e.before} ${e.options[e.answer]} ${e.after}`];
-    case "match":
-      return e.pairs.map((p) => p.sk);
-    case "memorize":
-      return [];
-    case "read":
-      // A reading text teaches nothing new: section 5 checks it uses only what came before.
-      return [];
-    default:
-      return [e.sk];
-  }
-}
-
-/** Everything a marker may find: the words above plus intro notes and grammar cards' titles and text (and lesson titles). */
-function markerTexts(e: Exercise): string[] {
-  if (e.type === "intro") return [e.sk, e.note ?? ""];
-  if (e.type === "grammar") return [e.title, ...e.body, ...vocabTexts(e)];
-  return vocabTexts(e);
-}
-
-function rows(units: Unit[], prior: boolean, pick: (e: Exercise) => string[], tag = "", titles = false) {
-  const out: Row[] = [];
-  for (const u of units)
-    for (const l of u.lessons) {
-      if (titles) out.push({ where: `${tag}${l.id}`, unit: u.number, type: "title", text: strip(`${l.title} ‖ ${l.titleEn}`), prior });
-      for (const e of l.exercises) {
-        const text = strip(pick(e).join(" ‖ "));
-        if (text.trim()) out.push({ where: `${tag}${l.id}`, unit: u.number, type: e.type, text, prior });
-      }
-    }
-  return out;
-}
+// Rows and tokens come from scripts/course-text.ts, shared with other checks.
 
 const priorLevels = level.knows ?? [];
-const priorRows = (pick: (e: Exercise) => string[], titles = false) =>
-  priorLevels.flatMap((p) => rows(p.units, true, pick, `${p.name}:`, titles));
-const vocabRows = [...priorRows(vocabTexts), ...rows(level.units, false, vocabTexts)];
+const vocabRows = levelRows(level, vocabTexts);
 /** Markers and probes also see lesson titles: "Abeceda a výslovnosť" teaches the alphabet. */
-const markRows = [...priorRows(markerTexts, true), ...rows(level.units, false, markerTexts, "", true)];
+const markRows = levelRows(level, markerTexts, true);
 
 // --------------------------------------------------------------- regexes
 
@@ -144,9 +90,6 @@ if (findPattern !== undefined) {
 // The comparison's stem matcher (research/comparison/tools/vocab.js), so the
 // numbers are comparable: a word counts as used when a token starts with its
 // first n − 2 letters (at least 4), plus verb stems and a few irregular forms.
-
-const norm = (s: string) => s.normalize("NFC").toLowerCase();
-const tokens = (s: string) => norm(s).replace(/\*\*/g, "").match(/\p{L}+/gu) ?? [];
 
 /** Token → the first place it occurs, in course order. */
 function tokenIndex(from: Row[]) {
