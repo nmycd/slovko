@@ -65,8 +65,8 @@ review, extra practice and grammar review:
   phase (`everyoneTests` in `src/lib/env.ts`) that's every signed-in account.
   Everyone else sees its tab say "coming soon".
 - `earlyAccess: "staff"`: the real developers only (`app_metadata.dev`, which
-  only the service role can set), never testers. Everyone else has no tab for
-  it at all; its URL shows the "coming soon" page. **B1 is kept to staff.**
+  only the service role can set), never testers. Everyone else, testers
+  included, sees its tab say "coming soon". **B1 is kept to staff.**
   Letting testers in before launch is one line: `earlyAccess: "dev"` on B1's
   entry.
 

@@ -213,8 +213,8 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   neighbouring countries). The owner should first confirm or reject the 49
   skips the review proposed, in `research/comparison/kk1/decisions.tsv` (local).
 - **B1** has its slot (October 2026) but no units yet, and is kept to staff
-  (`earlyAccess: "staff"` in `src/lib/course/courses.ts`): testers don't see its
-  tab. **The driving-exam course** is a "coming soon" page.
+  (`earlyAccess: "staff"` in `src/lib/course/courses.ts`): testers see its tab
+  say "coming soon", as before, and can't open it. **The driving-exam course** is a "coming soon" page.
 - **A2 launched as-is (October 2026).** Ten units, 181 lessons, written and
   reviewed by AI through the one-pass pipeline (CONTENT-PIPELINE.md): coverage
   gate and review per unit, an editorial pass, and per-language terms and

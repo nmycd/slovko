@@ -35,7 +35,8 @@ export type Course = {
    *   (`everyoneTests`, lib/env) are every signed-in tester. Everyone else sees its
    *   tab say "coming soon".
    * - "staff": the real developers only (`app_metadata.dev`), not testers. Everyone
-   *   else has no tab for it at all, nor its words in the dictionary, review or practice.
+   *   else sees its tab say "coming soon", and none of its words in the dictionary,
+   *   review or practice.
    * Letting testers in before launch is one line: `earlyAccess: "dev"`.
    */
   earlyAccess?: "dev" | "staff";
@@ -98,12 +99,4 @@ export type Viewer = {
  */
 export function courseOpen(course: Course, viewer: Viewer): boolean {
   return course.launched || (course.earlyAccess === "staff" ? viewer.staff : viewer.dev);
-}
-
-/**
- * Whether a viewer has a tab for a course: an open course, or one that says "coming
- * soon"; a course kept to staff has none for anyone else.
- */
-export function courseListed(course: Course, viewer: Viewer): boolean {
-  return course.earlyAccess !== "staff" || courseOpen(course, viewer);
 }
