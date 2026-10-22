@@ -17,6 +17,8 @@ the brief their descriptions were written to: [HISTORY.md](HISTORY.md).
   page numbers would clash). Every tool takes `--course a2` for it; its pictures
   map is `src/lib/course/a2/illustrations.json`, and an A2 entry may reuse an A1
   picture. Renders and web pictures share their folders, named by the ids.
+  B1's are the same with `b1` (`plan/b1/`, `--course b1`); a B1 entry may reuse
+  an A1 or A2 picture.
 
 ## Rules
 

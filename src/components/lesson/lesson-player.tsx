@@ -147,7 +147,7 @@ export function LessonPlayer(props: PlayerProps) {
   const lessonId = props.lessons.en.id;
   const router = useRouter();
   const search = useSearchParams();
-  const { ready, authEnabled, authKnown, user, profile, dev } = useApp();
+  const { ready, authEnabled, authKnown, user, profile, dev, staff } = useApp();
   const signedOut = authEnabled && authKnown && !user;
 
   // The proxy already redirects signed-out visitors; this covers client-side navigation.
@@ -168,9 +168,9 @@ export function LessonPlayer(props: PlayerProps) {
   // mount) and for the profile, which decides whether premium units are open.
   const profileLoading = user !== null && profile === null;
   if (!ready || !authKnown || signedOut || profileLoading || hidden) return <div className="min-h-dvh" />;
-  // A course not launched yet is for dev mode only (see `Course.launched`).
+  // A course not launched yet is for its early access only (see `Course.earlyAccess`).
   const course = courseById(props.course);
-  if (!courseOpen(course, dev)) {
+  if (!courseOpen(course, { dev, staff })) {
     return (
       <div className="min-h-dvh px-4 py-16">
         {course.soon && <CourseComingSoon title={course.soon.title} body={course.soon.body} />}

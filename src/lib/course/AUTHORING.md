@@ -7,16 +7,17 @@ each lesson. **The lessons themselves are original.**
 
 Each unit lives in `src/lib/course/units/unitN.ts` and exports `unitN: Unit`.
 Types are in `types.ts`; read them first. The A2 course follows *Krížom-krážom
-Slovenčina A2* the same way, in its own folder: see "More than one course".
+Slovenčina A2* the same way, in its own folder, and the B1 course *Krížom-krážom
+Slovenčina B1* in another: see "More than one course".
 
 ## More than one course
 
-The courses are listed in `courses.ts`, in order: A1, then A2. Each unit and
+The courses are listed in `courses.ts`, in order: A1, A2, then B1. Each unit and
 lesson id says its course, so ids are unique across courses: learners' progress,
 translations, pictures, spelling cards and audio are all keyed by them. A1's ids
-never change.
+never change. B1 works exactly like A2, with `b1` for `a2`:
 
-| | A1 | A2 |
+| | A1 | A2 (B1: `b1` for `a2`) |
 | --- | --- | --- |
 | Unit file | `units/unitN.ts`, exports `unitN` | `a2/units/unitN.ts`, exports `unitN` too; add it to `a2/index.ts` with its four catalogs |
 | Unit id and number | `u3`, `number: 3` | `a2-u3`, `number: 3` (units 1–10 within A2) |
@@ -33,21 +34,29 @@ never change.
   "A1 · Unit 3 · Lesson 2". "Introduce before you test" counts A1's words as
   taught. A spelling card isn't needed for a word A1 had the learner spell, and
   may show an A1 intro card's meaning.
-- **Shared by both courses:** word tags (`lexicon.ts`: one entry per word,
+- **B1 comes after both.** A B1 explanation may `ref` an A1 or A2 grammar card
+  ("See the rule" says "A2 · Unit 4 · Lesson 3"), and A1's and A2's words count
+  as taught.
+- **Shared by every course:** word tags (`lexicon.ts`: one entry per word,
   wherever it's taught; tag A2's new review words there), names (`names.ts`),
   little words, and word review: one deck, so a word taught in A1 and again in A2
   is one card. Picture and audio files share their folders, named by the ids.
 - **Each course's own:** its writing lessons' word pools (A2's memorize rounds
   deal A2's words only), its path at `/learn/a2`, and the course percentage in the
   lesson header.
-- **Scripts take `--course a2`** and work on A1 without it: `validate:course`,
-  `i18n:sync`, `plan:spelling`, `course:ids`, `course:coverage` (or `-- a2`),
-  `generate:audio`, and the illustration tools. One unit: `npm run -s
-  validate:course -- --course a2 a2-u3`.
-- **A2 is hidden until launch.** Its tab says "coming soon" and its lessons don't
-  open, except for dev-mode accounts (`app_metadata.dev`), who see the path and
-  play it like any course (units 2–10 still need Premium). Launching is one line: `launched: true` on A2's entry in
-  `courses.ts` (the pricing page then lists "The whole A2 course").
+- **Scripts take `--course a2` or `--course b1`** and work on A1 without it:
+  `validate:course`, `i18n:sync`, `plan:spelling`, `course:ids`,
+  `course:coverage` (or `-- a2`, `-- b1`), `generate:audio`, and the illustration
+  tools; `morph:check` takes `a2` or `b1` for one level. One unit: `npm run -s
+  validate:course -- --course b1 b1-u3`.
+- **A course is hidden until launch.** Before it, only its `earlyAccess` (in
+  `courses.ts`) sees its path and plays it like any course (units after the free
+  ones still need Premium): `"dev"`, the default, is dev-mode accounts (every
+  signed-in tester during the tester phase), and everyone else's tab says
+  "coming soon"; `"staff"` is the real developers only (`app_metadata.dev`), and
+  everyone else has no tab for it. **B1 is kept to staff**; letting testers in is
+  one line, `earlyAccess: "dev"` on B1's entry. Launching is one line too:
+  `launched: true` (the pricing page then lists "The whole B1 course").
 
 ## Using the textbook (and what not to copy)
 

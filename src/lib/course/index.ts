@@ -6,6 +6,7 @@ import type { DictionaryEntry } from "../dictionary";
 import { isReviewable, reviewItemId, type ReviewItem } from "../review/items";
 import { locales, type Locale } from "../i18n/locales";
 import * as a2 from "./a2";
+import * as b1 from "./b1";
 import { courseOf, courses, type Course, type CourseId } from "./courses";
 import { isBareWord, speakableTexts, stripMarkup, tileWords } from "./helpers";
 import { lessonIllustrations } from "./illustrations";
@@ -85,8 +86,8 @@ const a1: Content = {
   },
 };
 
-// A2 lives in ./a2 (see AUTHORING.md, "More than one course").
-const content: Record<CourseId, Content> = { a1, a2 };
+// A2 lives in ./a2, B1 in ./b1 (see AUTHORING.md, "More than one course").
+const content: Record<CourseId, Content> = { a1, a2, b1 };
 
 /** A value for each course. */
 function byCourse<T>(make: (id: CourseId) => T): Record<CourseId, T> {

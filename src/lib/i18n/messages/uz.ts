@@ -105,7 +105,7 @@ export const uz: Messages = {
     "A1 darajasidan keyingi qadam: uzunroq suhbatlar, oʻtgan va kelasi zamonni chuqurroq oʻrganish, Slovakiyadagi kundalik hayot haqida koʻproq. Kurs hozir tayyorlanmoqda.",
   "courses.b1.title": "B1: Oʻrta daraja",
   "courses.b1.body":
-    "Slovak tilida mustaqil muloqot: fikr bildirish, reja tuzish, ish va oʻqish haqida gapirish. A2 darajasidan keyin rejalashtirilgan.",
+    "Slovak tilida mustaqil muloqot: fikr bildirish, reja tuzish, ish va oʻqish haqida gapirish. Kurs hozir tayyorlanmoqda.",
   "courses.driving.title": "Haydovchilik imtihoni uchun slovak tili",
   "courses.driving.body":
     "Yoʻl belgilari, yoʻl harakatiga oid soʻzlar va nazariy imtihon savollarining ifodalanishi: Slovakiyada haydovchilik imtihonini topshirish uchun. Rejalashtirilgan.",

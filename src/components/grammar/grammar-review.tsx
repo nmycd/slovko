@@ -44,7 +44,7 @@ export function GrammarFrame({
 }) {
   const router = useRouter();
   const lessonId = useSelectedLayoutSegment();
-  const { ready, authEnabled, authKnown, user, profile, progress, dev, locale, t } = useApp();
+  const { ready, authEnabled, authKnown, user, profile, progress, dev, staff, locale, t } = useApp();
   const signedOut = authEnabled && authKnown && !user;
   // Folds the learner changed here; the rest follow the defaults below. Not kept: a
   // fresh visit starts from the defaults again.
@@ -58,7 +58,7 @@ export function GrammarFrame({
   const profileLoading = user !== null && profile === null;
   if (!ready || !authKnown || signedOut || profileLoading) return <div className="min-h-dvh" />;
 
-  const shown = courses[locale].filter((c) => courseOpen(courseById(c.id), dev));
+  const shown = courses[locale].filter((c) => courseOpen(courseById(c.id), { dev, staff }));
   const at = shown.flatMap((c) => c.units.flatMap((u) => u.lessons.map((l) => ({ course: c, unit: u, lesson: l }))));
   const here = at.find((x) => x.lesson.id === lessonId);
   if (!here) return children;

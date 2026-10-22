@@ -39,13 +39,13 @@ const PASS = 0.5;
 
 export function ReviewPlayer() {
   const router = useRouter();
-  const { ready, authEnabled, authKnown, user, dev } = useApp();
+  const { ready, authEnabled, authKnown, user, dev, staff } = useApp();
   const all = useReviewDeck();
   // The deck is every course's; a session draws on the courses the learner can see (its
   // wrong options too).
   const deck = useMemo(
-    () => all?.filter((item) => item.lessons.some((id) => courseOpen(courseOf(id), dev))) ?? null,
-    [all, dev],
+    () => all?.filter((item) => item.lessons.some((id) => courseOpen(courseOf(id), { dev, staff }))) ?? null,
+    [all, dev, staff],
   );
   const signedOut = authEnabled && authKnown && !user;
 

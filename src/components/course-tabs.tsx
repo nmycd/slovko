@@ -4,16 +4,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { useApp } from "@/components/app-provider";
-import { courses } from "@/lib/course/courses";
+import { courseListed, courses } from "@/lib/course/courses";
 import type { MessageKey } from "@/lib/i18n";
 
 /** `level`: a CEFR code shown before the label (the label is then its standard name). */
 type Tab = { href: string; label: MessageKey; level?: string; soon?: boolean };
 
-const tabs: Tab[] = [
-  // The courses (./courses): "soon" until launched, though dev mode already plays them.
-  ...courses.map((c) => ({ href: c.path, level: c.level, label: `courses.${c.id}` as const, soon: !c.launched })),
-  { href: "/learn/b1", level: "B1", label: "courses.b1", soon: true },
+const others: Tab[] = [
   { href: "/learn/driving", label: "courses.driving", soon: true },
   { href: "/learn/resources", label: "courses.resources" },
 ];
@@ -21,8 +18,16 @@ const tabs: Tab[] = [
 /** Course switcher at the top of /learn. Scrolls sideways on narrow screens. */
 export function CourseTabs() {
   const pathname = usePathname();
-  const { t } = useApp();
+  const { dev, staff, t } = useApp();
   const list = useRef<HTMLUListElement>(null);
+  const tabs: Tab[] = [
+    // The courses (lib/course/courses): "soon" until launched, though early access already
+    // plays them; a course kept to staff has no tab for anyone else (`Course.earlyAccess`).
+    ...courses
+      .filter((c) => courseListed(c, { dev, staff }))
+      .map((c) => ({ href: c.path, level: c.level, label: `courses.${c.id}` as const, soon: !c.launched })),
+    ...others,
+  ];
 
   // On a phone the current tab can sit past the right edge: bring it into view.
   useEffect(() => {

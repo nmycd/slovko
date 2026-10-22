@@ -1,7 +1,9 @@
 // Where each course's files are, for the scripts. Every course script takes
-// `--course a2` (or `--course=a2`) and works on A1 without it.
+// `--course a2` or `--course b1` (or `--course=b1`) and works on A1 without it. The
+// courses are those in src/lib/course/courses.ts; a later course's files are in a
+// folder named by its id:
 //
-//                  A1                          A2
+//                  A1                          A2 (B1: b1 for a2)
 //   units          src/lib/course/units/       src/lib/course/a2/units/
 //   translations   src/lib/course/translations src/lib/course/a2/translations
 //   spelling plan  src/lib/course/spelling.json      src/lib/course/a2/spelling.json
@@ -21,7 +23,7 @@ const ROOT = join(__dirname, "..");
 
 export type CourseFiles = {
   course: Course;
-  /** The course's content folder: src/lib/course, or src/lib/course/a2. */
+  /** The course's content folder: src/lib/course, or src/lib/course/a2 (b1). */
   dir: string;
   units: string;
   translations: string;
@@ -31,7 +33,7 @@ export type CourseFiles = {
   plan: string;
   /** The textbook crops' folder (git-ignored). */
   bookRefs: string;
-  /** A unit's id: "u3", "a2-u3". */
+  /** A unit's id: "u3", "a2-u3", "b1-u3". */
   unitId: (n: number) => string;
   /** A unit's file. */
   unitFile: (n: number) => string;
@@ -74,12 +76,12 @@ export function courseArg(argv = process.argv.slice(2)): { files: CourseFiles; r
   return { files: courseFiles(id), rest };
 }
 
-/** The courses before this one, in order (A1 comes before all of A2). */
+/** The courses before this one, in order (A1 comes before all of A2, both before B1). */
 export function earlierCourses(id: CourseId): Course[] {
   return courses.slice(0, courses.findIndex((c) => c.id === id));
 }
 
-/** A unit's number from "u3" or, in its course, "a2-u3"; NaN if it's neither. */
+/** A unit's number from "u3" or, in its course, "a2-u3" ("b1-u3"); NaN if it's neither. */
 export function unitNumber(files: CourseFiles, name: string): number {
   const match = new RegExp(`^(?:${files.course.prefix})?u(\\d+)$`, "i").exec(name);
   return match ? Number(match[1]) : NaN;

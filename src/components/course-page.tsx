@@ -9,11 +9,11 @@ import type { Locale } from "@/lib/i18n";
 
 /**
  * A course tab after A1: its learning path, or while the course isn't launched, its
- * "coming soon" page, which only dev-mode accounts see past (see `Course.launched`).
+ * "coming soon" page, which only its early access sees past (see `Course.earlyAccess`).
  */
 export function CoursePage({ course, outlines }: { course: CourseId; outlines: Record<Locale, UnitOutline[]> }) {
-  const { dev } = useApp();
+  const { dev, staff } = useApp();
   const info = courseById(course);
-  if (courseOpen(info, dev)) return <CoursePath course={course} outlines={outlines} />;
+  if (courseOpen(info, { dev, staff })) return <CoursePath course={course} outlines={outlines} />;
   return info.soon ? <CourseComingSoon title={info.soon.title} body={info.soon.body} /> : null;
 }

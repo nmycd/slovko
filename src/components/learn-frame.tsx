@@ -25,11 +25,11 @@ export function LearnFrame({
   children: React.ReactNode;
 }) {
   const pathname = usePathname();
-  const { ready, progress, isPremium, premiumKnown, dev, t } = useApp();
+  const { ready, progress, isPremium, premiumKnown, dev, staff, t } = useApp();
   if (pathname === "/learn/resources") return children;
 
   // A course's path, as this viewer sees it (not a course's "coming soon" page).
-  const course = courses.find((c) => c.path === pathname && courseOpen(c, dev));
+  const course = courses.find((c) => c.path === pathname && courseOpen(c, { dev, staff }));
   // They read the device's storage (review cards, the search text), so they wait for the app.
   // The review page is the card at length, so it goes without the card.
   const reviewCard = ready && pathname !== "/learn/review" && <ReviewCard opensAfter={reviewOpensAfter} />;
@@ -37,8 +37,10 @@ export function LearnFrame({
   // Every way back to /learn from a practice page (close, finish, back) navigates with
   // `scroll: false`, as the lesson player's exits do, so the path reopens where the
   // learner left it (useKeptScroll in course-path) instead of at the top.
-  // Grammar review opens at the course's latest finished grammar lesson (on another tab, A1's).
-  const grammar = grammarLessons[(course ?? courses[0]).id];
+  // Grammar review opens at the course's latest finished grammar lesson (on another tab, or
+  // a course with none yet, A1's).
+  const own = course ? grammarLessons[course.id] : [];
+  const grammar = own.length ? own : grammarLessons[courses[0].id];
   const grammarAt = grammar.findLast((id) => progress.completed[id]) ?? grammar[0];
   const practiceCard = ready && (
     <div className="card overflow-hidden p-5">

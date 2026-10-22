@@ -30,33 +30,48 @@ A level's model test, once its units exist, has a procedure of its own:
 
 ### More than one course
 
-A1 is live; A2 is being written beside it. Every stage runs the same way for A2,
-with `--course a2` on each script (A1 without it) and A2's own files:
+A1 and A2 are live; B1 has its slot, with no units yet. Every stage runs the same
+way for a later course, with `--course a2` or `--course b1` on each script (A1
+without it) and the course's own files:
 
-| | A1 | A2 |
-| --- | --- | --- |
-| Units (stage 2) | `src/lib/course/units/unitN.ts` | `src/lib/course/a2/units/unitN.ts`, listed in `a2/index.ts` |
-| Ids | `u3`, `u3-l1`, `u3-rodina` | `a2-u3`, `a2-u3-l1`, `a2-u3-vianoce` |
-| Checks (3) | `validate:course -- u3`, `course:coverage -- u3` | `validate:course -- --course a2 a2-u3`, `course:coverage -- a2 a2-u3` |
-| Translations (5) | `translations/<locale>/unitN.json` | `a2/translations/<locale>/unitN.json` |
-| Spelling cards (6) | `spelling.json` | `a2/spelling.json` |
-| Picture plan (7) | `illustrations/plan/`, crops in `illustrations/book-refs/` | `illustrations/plan/a2/`, crops in `illustrations/book-refs/a2/` |
-| Pictures (8) | `illustrations.json` | `a2/illustrations.json` |
-| Premium | units 1–2 free | unit 1 free |
+| | A1 | A2 | B1 |
+| --- | --- | --- | --- |
+| Units (stage 2) | `src/lib/course/units/unitN.ts` | `src/lib/course/a2/units/unitN.ts`, listed in `a2/index.ts` | `src/lib/course/b1/units/unitN.ts`, listed in `b1/index.ts` |
+| Ids | `u3`, `u3-l1`, `u3-rodina` | `a2-u3`, `a2-u3-l1`, `a2-u3-vianoce` | `b1-u3`, `b1-u3-l1`, `b1-u3-pisanie` |
+| Checks (3) | `validate:course -- u3`, `course:coverage -- u3` | `validate:course -- --course a2 a2-u3`, `course:coverage -- a2 a2-u3` | `validate:course -- --course b1 b1-u3`, `course:coverage -- b1 b1-u3` |
+| Translations (5) | `translations/<locale>/unitN.json` | `a2/translations/<locale>/unitN.json` | `b1/translations/<locale>/unitN.json` |
+| Spelling cards (6) | `spelling.json` | `a2/spelling.json` | `b1/spelling.json` |
+| Picture plan (7) | `illustrations/plan/`, crops in `illustrations/book-refs/` | `illustrations/plan/a2/`, crops in `illustrations/book-refs/a2/` | `illustrations/plan/b1/`, crops in `illustrations/book-refs/b1/` |
+| Pictures (8) | `illustrations.json` | `a2/illustrations.json` | `b1/illustrations.json` |
+| Checklist (1) | `levels/a1.ts` | `levels/a2.ts` | `levels/b1.ts` (`knows: [a1, a2]`) |
+| Premium | units 1–2 free | unit 1 free | unit 1 free |
 
 Ids are unique across courses, so progress, translations, pictures, spelling
 cards and audio clips are keyed by them, and picture and audio files share one
-folder or cache. A1 comes before all of A2: an A2 explanation may `ref` an A1
-grammar card, and A1's words count as taught. Word review is one deck for both
-courses; word tags (`lexicon.ts`) and names (`names.ts`) are shared too. A
-writing lesson's word pool is its own course's. The details for writers:
-[AUTHORING.md](src/lib/course/AUTHORING.md), "More than one course".
+folder or cache. Each course comes after all of the ones before it: an A2
+explanation may `ref` an A1 grammar card and a B1 one an A1 or A2 card, and
+the earlier courses' words count as taught. Word review is one deck for every
+course; word tags (`lexicon.ts`) and names (`names.ts`) are shared too. A
+writing lesson's word pool runs on one timeline through the courses. The
+details for writers: [AUTHORING.md](src/lib/course/AUTHORING.md), "More than
+one course".
 
-**A course is hidden until it's launched.** Its tab says "coming soon" and its
-lessons don't open, except for dev-mode accounts (`app_metadata.dev`), who see
-its path and play it. The switch is one line: `launched: true` on the course's
-entry in [courses.ts](src/lib/course/courses.ts). The pricing page then lists it
-among Premium's perks.
+**A course is hidden until it's launched.** Before launch, only its early access
+(`earlyAccess` on the course's entry in [courses.ts](src/lib/course/courses.ts))
+sees its path, plays its lessons and finds its words in the dictionary, word
+review, extra practice and grammar review:
+
+- `earlyAccess: "dev"` (the default): dev-mode accounts. During the tester
+  phase (`everyoneTests` in `src/lib/env.ts`) that's every signed-in account.
+  Everyone else sees its tab say "coming soon".
+- `earlyAccess: "staff"`: the real developers only (`app_metadata.dev`, which
+  only the service role can set), never testers. Everyone else has no tab for
+  it at all; its URL shows the "coming soon" page. **B1 is kept to staff.**
+  Letting testers in before launch is one line: `earlyAccess: "dev"` on B1's
+  entry.
+
+Launching is one line: `launched: true` on the course's entry. The pricing page
+then lists it among Premium's perks.
 
 ## 1. Inventory the textbook
 

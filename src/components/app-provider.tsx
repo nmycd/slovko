@@ -43,6 +43,11 @@ type AppState = {
    * every signed-in account during the tester phase (`everyoneTests`).
    */
   dev: boolean;
+  /**
+   * A real developer's account (app_metadata.dev), never a tester's: for what's kept from
+   * testers too, such as a course before launch with `earlyAccess: "staff"` (lib/course/courses).
+   */
+  staff: boolean;
   authEnabled: boolean;
   /** True once we know whether someone is signed in (always true without auth). */
   authKnown: boolean;
@@ -117,6 +122,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   // The tester phase gives every signed-in account Premium and dev mode (lib/env).
   const tester = everyoneTests && user !== null;
+  const staff = user?.app_metadata?.dev === true;
   const isPremium = tester || (profile?.is_premium ?? false);
 
   const value: AppState = {
@@ -125,7 +131,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     profile,
     isPremium,
     premiumKnown: (!supabase || sessionChecked) && (!user || profile !== null),
-    dev: tester || user?.app_metadata?.dev === true,
+    dev: tester || staff,
+    staff,
     authEnabled: Boolean(supabase),
     authKnown: !supabase || sessionChecked,
     progress,

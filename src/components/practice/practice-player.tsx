@@ -64,11 +64,11 @@ function Session({
   onAgain: () => void;
 }) {
   const router = useRouter();
-  const { progress, dev, locale, t } = useApp();
-  // The courses this learner can see (a course not launched yet is for dev mode only).
+  const { progress, dev, staff, locale, t } = useApp();
+  // The courses this learner can see (a course not launched yet is for its early access only).
   const [cards] = useState(() =>
     pickPractice(
-      items.filter((item) => courseOpen(courseOf(item.lessonId), dev)),
+      items.filter((item) => courseOpen(courseOf(item.lessonId), { dev, staff })),
       order,
       progress.completed,
     ),

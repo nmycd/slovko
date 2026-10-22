@@ -3,7 +3,7 @@
 // course always gets the same plan.
 //
 //   npm run plan:spelling
-//   npm run plan:spelling -- --course a2   # A2's, into src/lib/course/a2/spelling.json
+//   npm run plan:spelling -- --course a2   # A2's, into src/lib/course/a2/spelling.json (B1's: --course b1)
 //
 // A later course plans only its own cards: a word an earlier course had spelled needs
 // none, and a card may show the meaning of an earlier course's intro card (A1 comes
@@ -176,4 +176,4 @@ const gaps = stats.gaps.sort((a, b) => a - b);
 console.log(`${stats.cards} spelling cards in ${plan.size} lessons → ${relative(process.cwd(), file)}`);
 console.log(`  ${stats.shown} after the word first appears, ${stats.neverShown} for words never shown before their sentence`);
 console.log(`  ${stats.glossed} show a meaning from an intro card`);
-console.log(`  cards between a card and its sentence: min ${gaps[0]}, median ${gaps[gaps.length >> 1]}, max ${gaps.at(-1)}`);
+if (gaps.length) console.log(`  cards between a card and its sentence: min ${gaps[0]}, median ${gaps[gaps.length >> 1]}, max ${gaps.at(-1)}`);

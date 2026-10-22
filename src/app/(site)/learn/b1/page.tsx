@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { CourseComingSoon } from "@/components/course-coming-soon";
+import { CoursePage } from "@/components/course-page";
+import { courseOutlines } from "@/lib/course";
 
 export const metadata: Metadata = { title: "B1" };
 
 export default function B1Page() {
-  return <CourseComingSoon title="courses.b1.title" body="courses.b1.body" />;
+  return <CoursePage course="b1" outlines={courseOutlines.b1} />;
 }

@@ -1,7 +1,7 @@
 // The word-form table's checks (src/lib/course/morphology), against the course's own text:
 //
-//   npm run -s morph:check                    coverage of A1 and A2, unknown forms, ambiguities
-//   npm run -s morph:check -- a2 u5           one level, or one unit of it
+//   npm run -s morph:check                    coverage of every level, unknown forms, ambiguities
+//   npm run -s morph:check -- a2 u5           one level (a1, a2, b1), or one unit of it
 //   npm run -s morph:check -- --unknown       every form the table doesn't know, most used first
 //   npm run -s morph:check -- --ambiguous     every attested form with two lemmas
 //   npm run -s morph:check -- --form ženu     a form's readings
@@ -117,7 +117,7 @@ const english = (() => {
   const add = (s?: string) => {
     for (const w of (s ?? "").toLowerCase().match(/[a-z']+/g) ?? []) words.add(w);
   };
-  for (const level of [levels.a1, levels.a2]) {
+  for (const level of Object.values(levels)) {
     for (const u of level.units) {
       add(u.titleEn);
       for (const l of u.lessons) {
@@ -182,10 +182,15 @@ function courseWords(level: Level, unit?: number): Map<string, Seen> {
 const ownLemmas = (form: string) => [...new Set(analyze(form).filter((a) => !a.via).map((a) => a.lemma))];
 
 function coverage() {
-  const levelArg = args.find((a) => /^a[12]$/i.test(a))?.toLowerCase();
-  const unitArg = args.find((a) => /^(?:a\d-)?u\d+$/.test(a));
+  const levelArg = args.find((a) => /^[abc][12]$/i.test(a))?.toLowerCase();
+  if (levelArg && !levels[levelArg]) {
+    console.error(`No level "${levelArg}". Levels: ${Object.keys(levels).join(", ")}.`);
+    process.exit(2);
+  }
+  const unitArg = args.find((a) => /^(?:[abc]\d-)?u\d+$/.test(a));
   const unit = unitArg ? Number(unitArg.replace(/^.*u/, "")) : undefined;
-  const chosen = levelArg ? [levels[levelArg]] : [levels.a1, levels.a2];
+  // Every level that has units (one not written yet, like B1 at first, has no text).
+  const chosen = levelArg ? [levels[levelArg]] : Object.values(levels).filter((l) => l.units.length > 0);
 
   const all = new Map<string, Seen>();
   for (const level of chosen) {

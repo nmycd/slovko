@@ -105,7 +105,7 @@ export const en = {
     "The next step after A1: longer conversations, the past and future in more depth, and more of everyday life in Slovakia. It's in the works.",
   "courses.b1.title": "B1: Intermediate",
   "courses.b1.body":
-    "Using Slovak on your own: giving opinions, making plans, and talking about work and study. Planned after A2.",
+    "Using Slovak on your own: giving opinions, making plans, and talking about work and study. It's in the works.",
   "courses.driving.title": "Slovak for the driving exam",
   "courses.driving.body":
     "Road signs, traffic vocabulary and the wording of theory test questions, for passing the driving exam in Slovakia. Planned.",
