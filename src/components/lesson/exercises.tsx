@@ -6,7 +6,8 @@ import { useApp } from "@/components/app-provider";
 import { AudioButton } from "@/components/lesson/audio-button";
 import { RichText } from "@/components/lesson/rich-text";
 import { checkMemorized, checkSpoken, shuffle, type CheckResult, type MarkedWord } from "@/lib/answers";
-import { useHint } from "@/lib/hint-pref";
+import { useHint, useReadingHint } from "@/lib/hint-pref";
+import { PointedText, useWordPointers } from "@/components/lesson/word-pointers";
 import { playSlovak, playTile, stopSlovak, useSlovakPlaying } from "@/lib/audio";
 import { LESSON_TILE_STYLE, readAnswer, readOptionCount, stripMarkup } from "@/lib/course/helpers";
 import { properNames } from "@/lib/course/names";
@@ -366,12 +367,17 @@ export function GlossWord({ text, meaning }: { text: string; meaning: string }) 
  * sentence in turn, marking the one being read. `answer` holds each question's chosen
  * option (yes 0, no 1; -1 while unanswered). Once checked, the sentence that answers a
  * missed question is marked with the question's number. Words not taught yet are
- * highlighted, with their meaning on hover or tap (`GlossWord`). A dialogue (`speakers`)
- * starts a paragraph at each change of speaker, with the speaker's name before it.
+ * highlighted, with their meaning on hover or tap (`GlossWord`). Where the page gives the
+ * words' cards (`useWordPointers`), a hint (its own remembered setting) also makes every
+ * taught word point at its card, as in the model test. A dialogue (`speakers`) starts a
+ * paragraph at each change of speaker, with the speaker's name before it.
  */
 export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<ReadExercise> & Shuffled) {
   const { t } = useApp();
   const { title, text, questions, glosses = [], speakers } = exercise;
+  const pointers = useWordPointers();
+  const [wordHint, setWordHint] = useReadingHint();
+  const pointing = pointers !== null && wordHint;
   // Runs of sentences by one speaker (null: the narrator), each a paragraph.
   const turns: { speaker: string | null; sentences: number[] }[] = [];
   text.forEach((_, i) => {
@@ -382,7 +388,13 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
   });
   const glossed = (text: string) =>
     glossRuns(text, glosses).map((run, i) =>
-      run.meaning ? <GlossWord key={i} text={run.text} meaning={run.meaning} /> : <Fragment key={i}>{run.text}</Fragment>,
+      run.meaning ? (
+        <GlossWord key={i} text={run.text} meaning={run.meaning} />
+      ) : pointing ? (
+        <PointedText key={i} text={run.text} />
+      ) : (
+        <Fragment key={i}>{run.text}</Fragment>
+      ),
     );
   const picked = Array.isArray(answer) ? (answer as number[]) : questions.map(() => -1);
   const orders = readOrders(questions, order);
@@ -470,6 +482,11 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
               {line(0, title, glossed(title))}
             </h2>
           )}
+          {pointers && (
+            <div className="ml-auto">
+              <HintButton on={wordHint} onToggle={() => setWordHint(!wordHint)} />
+            </div>
+          )}
         </div>
         <div lang="sk" className="space-y-2 font-serif text-xl leading-relaxed sm:text-2xl sm:leading-relaxed">
           {turns.map((turn) => (
@@ -510,6 +527,7 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
         <p className="font-sans text-sm text-muted">
           {t("ex.read.tap")}
           {glosses.length > 0 && ` ${t("ex.read.newWords")}`}
+          {pointing && ` ${t("ex.read.pointers")}`}
         </p>
       </article>
       <ol className="space-y-5">

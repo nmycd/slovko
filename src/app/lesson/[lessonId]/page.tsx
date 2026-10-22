@@ -11,6 +11,7 @@ import {
   nextLessonId,
 } from "@/lib/course";
 import { lessonIllustrations } from "@/lib/course/illustrations";
+import { textPointers } from "@/lib/model-test/resolve";
 
 // Every course's lessons, those of a course not launched yet too: the player keeps
 // those to dev-mode accounts.
@@ -43,6 +44,13 @@ async function Lesson({ params }: { params: Promise<{ lessonId: string }> }) {
   const found = findLesson(lessonId);
   const variants = lessonVariants(lessonId);
   if (!found || !variants) notFound();
+  // A reading lesson's words and the cards they point at, for its hint (the text is the same in every language).
+  const reads = found.lesson.exercises.flatMap((ex) => (ex.type === "read" ? [ex] : []));
+  const pointers = reads.length
+    ? textPointers(reads.flatMap((r) => [r.title ?? "", ...r.text]).filter(Boolean), {
+        names: reads.flatMap((r) => (r.speakers ?? []).flatMap((n) => (n ? [n.toLocaleLowerCase("sk")] : []))),
+      })
+    : undefined;
   // Only this lesson is sent to the browser, in each native language.
   return (
     <LessonPlayer
@@ -57,6 +65,7 @@ async function Lesson({ params }: { params: Promise<{ lessonId: string }> }) {
       }}
       // The course's progress leaves out the optional writing lessons (and drafts).
       courseLessonIds={courseLessons(found.course.id).filter(isRequiredLesson).map((l) => l.id)}
+      pointers={pointers}
     />
   );
 }

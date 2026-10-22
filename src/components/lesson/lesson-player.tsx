@@ -31,7 +31,9 @@ import { reportProblem, useRun, useShownClock, type ReportFrom } from "@/lib/ana
 import { checkBuiltAnswer, checkMemorized, checkSpelled, checkTyped, shuffle, toTiles } from "@/lib/answers";
 import { playSlovak, preloadLesson, stopSlovak, type Clip } from "@/lib/audio";
 import { courseById, courseOpen, type CourseId } from "@/lib/course/courses";
-import { fillSentence, LESSON_TILE_STYLE, readAnswer, speakableTexts, tileWords } from "@/lib/course/helpers";
+import { fillSentence, LESSON_TILE_STYLE, readAnswer, speakableTexts, stripMarkup, tileWords } from "@/lib/course/helpers";
+import { usePlace, WordPointersContext } from "@/components/lesson/word-pointers";
+import type { Ref, TestCourseData } from "@/lib/model-test/types";
 import type { Illustration } from "@/lib/course/illustrations";
 import { properNames } from "@/lib/course/names";
 import type { Exercise, ExerciseId, Lesson, RuleCard } from "@/lib/course/types";
@@ -138,6 +140,8 @@ type PlayerProps = {
   place: { unit: number; lesson: number };
   /** Every lesson in the course, for the course progress in the header. */
   courseLessonIds: string[];
+  /** A reading lesson's words and the cards they point at (the reading hint), if any. */
+  pointers?: TestCourseData;
 };
 
 /** An exercise already played: what was answered, so it can be shown again (`order`: its options as shown). */
@@ -216,9 +220,13 @@ function Player({
   pictures,
   place,
   courseLessonIds,
+  pointers,
   card,
   step,
 }: PlayerProps & { card: string | null; step: string | null }) {
+  // A card a reading text's word points at, open over the lesson.
+  const [openCard, setOpenCard] = useState<Ref | null>(null);
+  const wordPointers = useMemo(() => (pointers ? { data: pointers, openCard: setOpenCard } : null), [pointers]);
   const router = useRouter();
   const { isPremium, dev, completeLesson, t, locale, progress } = useApp();
   const course = courseById(courseId);
@@ -357,6 +365,7 @@ function Player({
   const shown = reviewing ? queue[viewing] : item;
 
   return (
+    <WordPointersContext.Provider value={wordPointers}>
     <div className="flex min-h-dvh flex-col">
       <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>
         <div className="flex items-center gap-3">
@@ -462,7 +471,69 @@ function Player({
           onNext={reviewing ? () => setViewing(null) : next}
         />
       )}
+      {openCard && pointers && <PointedCardSheet data={pointers} cardRef={openCard} onClose={() => setOpenCard(null)} />}
     </div>
+    </WordPointersContext.Provider>
+  );
+}
+
+/**
+ * A card a reading text's word points at, over the lesson: as a look-up shows it (where
+ * it's taught, the card with its picture, Return), so the text keeps its place underneath.
+ */
+function PointedCardSheet({ data, cardRef, onClose }: { data: TestCourseData; cardRef: Ref; onClose: () => void }) {
+  const { locale, t } = useApp();
+  const place = usePlace(data, cardRef);
+  const { card: cards, place: where, picture } = data.cards[cardRef];
+  const card = cards[locale];
+  const frame = picture ? "max-w-6xl px-4 lg:px-8" : "max-w-3xl px-4";
+
+  // Enter and Escape close it, not the lesson behind (where Enter continues).
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape" && e.key !== "Enter") return;
+      e.stopImmediatePropagation();
+      onClose();
+    };
+    window.addEventListener("keydown", onKey, { capture: true });
+    return () => window.removeEventListener("keydown", onKey, { capture: true });
+  }, [onClose]);
+
+  return createPortal(
+    <div
+      role="dialog"
+      aria-modal="true"
+      aria-label={card.type === "grammar" ? card.title : stripMarkup(card.sk)}
+      className="fixed inset-0 z-50 overflow-y-auto bg-bg"
+    >
+      <div className="flex min-h-dvh flex-col">
+        <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>
+          <div className="flex items-center gap-3">
+            <button type="button" onClick={onClose} aria-label={t("lesson.closeRule")} className="shrink-0 text-muted hover:text-text">
+              <CloseIcon size={28} />
+            </button>
+            <div className="min-w-0 flex-1">
+              <p className="text-xs font-semibold text-muted">{place}</p>
+              <p className="truncate font-serif text-lg leading-tight">{where.title}</p>
+            </div>
+          </div>
+          {/* Grey, as in a look-up: where the card sits in its lesson, not a run through it. */}
+          <div className="mt-2 h-2.5 overflow-hidden rounded-full bg-locked sm:mt-3">
+            <div className="h-full rounded-full bg-border-strong" style={{ width: `${((where.index + 1) / where.count) * 100}%` }} />
+          </div>
+        </header>
+        <Step
+          exercise={card}
+          illustration={picture}
+          frame={frame}
+          nextLabel={t("lesson.return")}
+          nav={null}
+          onGraded={() => {}}
+          onNext={onClose}
+        />
+      </div>
+    </div>,
+    document.body,
   );
 }
 

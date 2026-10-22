@@ -218,12 +218,20 @@ function phrasesIn(text: string): { words: string[]; ref: Ref }[] {
   return found;
 }
 
-/** The cards a test points at (its items' rules, its phrases' and words'), and which phrase or word points where. */
-export function testCourseData(test: ModelTest): TestCourseData {
-  const refs = new Set<Ref>(test.sections.flatMap(sectionRules));
+/**
+ * The cards some Slovak texts point at, and which phrase or word points where: a phrase
+ * the course teaches as one link, each word to the card that teaches it. Names point
+ * nowhere, nor do little words without a card of their own. `pointers` overrides a
+ * word's card (null: none); `refs` are cards to include besides (a test's rules).
+ */
+export function textPointers(
+  texts: string[],
+  { names = [], pointers = {}, refs: extra = [] }: { names?: string[]; pointers?: Record<string, Ref | null>; refs?: Ref[] } = {},
+): TestCourseData {
+  const refs = new Set<Ref>(extra);
   const words: Record<string, Ref> = {};
   const phrases = new Map<string, { words: string[]; ref: Ref }>();
-  for (const text of slovakTexts(test)) {
+  for (const text of texts) {
     for (const phrase of phrasesIn(text)) {
       phrases.set(phrase.words.join(" "), phrase);
       refs.add(phrase.ref);
@@ -231,13 +239,13 @@ export function testCourseData(test: ModelTest): TestCourseData {
     for (const { word, start, capital } of wordsOf(text)) {
       if (word in words) continue;
       // Names (capitalised past a sentence's start) point nowhere.
-      if ((capital && !start) || properNames.has(word) || test.names?.includes(word)) continue;
+      if ((capital && !start) || properNames.has(word) || names.includes(word)) continue;
       // The test's own choice, else a little word's card (chosen by hand: the card that
       // teaches its job, so a little word without one points nowhere), else the card that
       // teaches the word.
       const ref =
-        test.pointers?.[word] !== undefined
-          ? test.pointers[word]
+        pointers[word] !== undefined
+          ? pointers[word]
           : word in littleWordCards
             ? littleWordCards[word]
             : isLittle(word)
@@ -262,4 +270,13 @@ export function testCourseData(test: ModelTest): TestCourseData {
     // Longest first: the page takes the first that fits.
     phrases: [...phrases.values()].filter((p) => cards[p.ref]).sort((a, b) => b.words.length - a.words.length),
   };
+}
+
+/** The cards a test points at (its items' rules, its phrases' and words'), and which phrase or word points where. */
+export function testCourseData(test: ModelTest): TestCourseData {
+  return textPointers(slovakTexts(test), {
+    names: test.names,
+    pointers: test.pointers,
+    refs: test.sections.flatMap(sectionRules),
+  });
 }

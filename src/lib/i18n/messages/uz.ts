@@ -206,6 +206,7 @@ export const uz: Messages = {
   "ex.read.title": "Oʻqing va javob bering",
   "ex.read.tap": "Gapni eshitish uchun ustiga bosing.",
   "ex.read.newWords": "Ajratilgan soʻzlar yangi: maʼnosini koʻrish uchun soʻz ustiga kursorni olib boring yoki bosing.",
+  "ex.read.pointers": "Ishora yoqilgan: maʼnosini koʻrish uchun soʻz ustiga olib boring yoki uni oʻrgatgan kartani ochish uchun bosing.",
   "ex.read.listen": "Tinglash",
   "ex.read.stop": "Toʻxtatish",
   "ex.read.yes": "Ha",
