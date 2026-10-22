@@ -36,5 +36,30 @@ domov  domov dom
 *      váha váh
 *      streda stred
 večeriam  večerať večera
-kúp       kúpiť kúpať
+kúp       kúpiť kúpať kúpa
+slovenskom  slovenský slovensko
+maďarskom   maďarsko maďarský
+*      írsko írsky
+*      správa správať
+stará       starý starať
+veď         veď viesť
+vezme       vziať viezť
+rady        rád rad
+deje        diať dej
+politika    politika politik
+premiéra    premiéra premiér
+premiér     premiér premiéra
+*      byť budiť
+*      jedlo jesť
+*      sused susediť
+*      kúpa kúpať
+*      zlatý zlato
+*      chlieb chleb
+*      bar bara
+*      päť piaty
+*      šesť šiesty
+*      sedem siedmy
+*      osem ôsmy
+*      deväť deviaty
+*      desať desiaty
 `;

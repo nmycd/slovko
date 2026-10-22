@@ -40,6 +40,50 @@ dievča       G.sg=dievčaťa D.sg=dievčaťu A.sg=dievča L.sg=dievčati I.sg=d
 múzeum       G.sg=múzea D.sg=múzeu A.sg=múzeum L.sg=múzeu I.sg=múzeom N.pl=múzeá G.pl=múzeí D.pl=múzeám L.pl=múzeách I.pl=múzeami
 noviny       N.pl=noviny G.pl=novín D.pl=novinám L.pl=novinách I.pl=novinami
 lucia        G.sg=lucie D.sg=lucii A.sg=luciu I.sg=luciou
+# B1 nouns and names whose forms the data gives outright.
+kôň          L.sg=koni/koňovi N.pl=kone G.pl=koní A.pl=kone I.pl=koňmi
+hosť         N.pl=hostia G.pl=hostí A.pl=hostí I.pl=hosťami
+čas          G.pl=časov/čias
+pľúca        N.pl=pľúca D.pl=pľúcam L.pl=pľúcach I.pl=pľúcami
+ústa         G.pl=úst D.pl=ústam L.pl=ústach
+šaty         G.pl=šiat D.pl=šatám L.pl=šatách I.pl=šatami
+rádio        L.sg=rádiu G.pl=rádií
+číslo        G.pl=čísel
+banka        G.pl=bánk
+pošta        G.pl=pôšt
+formulár     L.sg=formulári N.pl=formuláre
+svedok       G.sg=svedka N.pl=svedkovia
+optimista    N.pl=optimisti
+jedlo        L.sg=jedle N.pl=jedlá G.pl=jedál
+pole         G.sg=poľa L.sg=poli N.pl=polia G.pl=polí I.pl=poľami
+cirkev       G.sg=cirkvi I.sg=cirkvou D.pl=cirkvám L.pl=cirkvách
+obec         G.sg=obce L.sg=obci I.sg=obcou G.pl=obcí
+financie     N.pl=financie G.pl=financií D.pl=financiám L.pl=financiách I.pl=financiami
+kúpele       G.pl=kúpeľov L.pl=kúpeľoch
+kráľovná     G.sg=kráľovnej A.sg=kráľovnú I.sg=kráľovnou N.pl=kráľovné G.pl=kráľovien
+ovca         G.sg=ovce G.pl=oviec
+mzda         G.pl=miezd
+tma          G.pl=tiem
+voľby        N.pl=voľby G.pl=volieb L.pl=voľbách
+sklo         G.pl=skiel
+dvanástka    G.pl=dvanástok
+huslistka    G.pl=huslistiek
+plnka        G.pl=plniek
+dilema       G.pl=dilem
+sídlisko     G.pl=sídlisk
+výhoda       G.pl=výhod
+záruka       G.pl=záruk
+palác        L.sg=paláci N.pl=paláce
+amfiteáter   G.sg=amfiteátra L.sg=amfiteátri N.pl=amfiteátre
+huslista     N.pl=huslisti G.pl=huslistov
+psychológ    N.pl=psychológovia
+newgrange    G.sg=newgrange L.sg=newgrange
+verdi        G.sg=verdiho D.sg=verdimu I.sg=verdim
+rasťo        G.sg=rasťa D.sg=rasťovi N.pl=rasťovia
+šimkovci     N.pl=šimkovci G.pl=šimkovcov L.pl=šimkovcoch I.pl=šimkovcami
+? štefánikovej štefánik
+? karlova karol
+? bariným bara
 
 # Adjectives.
 pekný        m.N.sg=pekný m.G.sg=pekného m.D.sg=peknému ma.A.sg=pekného m.L.sg=peknom m.I.sg=pekným f.N.sg=pekná f.G.sg=peknej f.A.sg=peknú f.I.sg=peknou n.N.sg=pekné ma.N.pl=pekní N.pl=pekné G.pl=pekných D.pl=pekným I.pl=peknými cmp.m.N.sg=krajší cmp.f.N.sg=krajšia cmp.n.N.sg=krajšie
@@ -48,6 +92,8 @@ cudzí        m.N.sg=cudzí m.G.sg=cudzieho m.D.sg=cudziemu m.I.sg=cudzím f.N.s
 dobrý        cmp.m.N.sg=lepší cmp.f.N.sg=lepšia cmp.m.G.sg=lepšieho
 otcov        m.N.sg=otcov m.G.sg=otcovho m.D.sg=otcovmu f.N.sg=otcova f.A.sg=otcovu n.N.sg=otcovo ma.N.pl=otcovi N.pl=otcove G.pl=otcových
 mamin        m.N.sg=mamin m.G.sg=maminho f.N.sg=mamina f.A.sg=maminu N.pl=mamine G.pl=maminých
+bohatý       cmp.m.N.sg=bohatší cmp.f.N.sg=bohatšia
+vriaci       m.G.sg=vriaceho f.N.sg=vriaca f.G.sg=vriacej
 
 # Verbs.
 volať        inf=volať pres.1sg=volám pres.2sg=voláš pres.3sg=volá pres.1pl=voláme pres.2pl=voláte pres.3pl=volajú past.m=volal past.f=volala past.n=volalo past.pl=volali imp.2sg=volaj imp.1pl=volajme imp.2pl=volajte
@@ -68,6 +114,45 @@ môcť         pres.1sg=môžem pres.3sg=môže past.m=mohol past.f=mohla
 vedieť       pres.1sg=viem pres.3sg=vie pres.3pl=vedia past.m=vedel imp.2sg=vedz
 jesť         pres.1sg=jem pres.3sg=je pres.3pl=jedia past.m=jedol past.f=jedla imp.2sg=jedz
 prísť        pres.1sg=prídem pres.3pl=prídu past.m=prišiel past.f=prišla imp.2sg=príď
+# B1 verbs whose forms the data gives outright.
+viesť        pres.1sg=vediem pres.3sg=vedie pres.3pl=vedú past.m=viedol past.f=viedla imp.2sg=veď
+viezť        pres.1sg=veziem pres.3pl=vezú past.m=viezol past.f=viezla imp.2sg=vez
+klásť        pres.3sg=kladie pres.3pl=kladú past.m=kládol past.f=kládla imp.2sg=klaď
+prejsť       pres.1sg=prejdem pres.3pl=prejdú past.m=prešiel past.f=prešla imp.2sg=prejdi
+vyjsť        pres.3pl=vyjdú past.m=vyšiel past.f=vyšla imp.2sg=vyjdi
+vojsť        past.m=vošiel past.f=vošla imp.2sg=vojdi
+dôjsť        pres.3pl=dôjdu past.m=došiel imp.2sg=dôjdi
+obísť        past.m=obišiel past.pl=obišli imp.2sg=obíď
+zísť         past.m=zišiel past.pl=zišli imp.2sg=zíď
+zájsť        past.m=zašiel imp.2sg=zájdi
+predísť      past.m=predišiel imp.2sg=predíď
+zahrnúť      pres.1sg=zahrniem past.m=zahrnul past.f=zahrnula imp.2sg=zahrň
+zhrnúť       past.m=zhrnul imp.2sg=zhrň
+potvrdiť     imp.2sg=potvrď imp.2pl=potvrďte
+tvrdiť       imp.2sg=tvrď
+odpustiť     imp.2sg=odpusť
+ospravedlniť imp.2sg=ospravedlň imp.2pl=ospravedlňte
+držať        imp.2sg=drž
+dodržať      imp.2sg=dodrž past.m=dodržal
+mlčať        imp.2sg=mlč
+šiť          imp.2sg=šij
+ušiť         imp.2sg=ušij past.f=ušila
+zomrieť      pres.3pl=zomrú past.m=zomrel past.f=zomrela
+? nesenie niesť
+? jedenie jesť
+? začatie začať
+? nájdený nájsť
+? oblečený obliecť
+? využitie využiť
+? uvedených uviesť
+? upchatý upchať
+? utretý utrieť
+? poliaty poliať
+? vyliaty vyliať
+? zaujatý zaujať
+? kladený klásť
+! dej diať
+! zomrený zomrieť
 
 # Derived words.
 písaný       m.N.sg=písaný f.N.sg=písaná
@@ -108,6 +193,10 @@ marekov      m.N.sg=marekov m.G.sg=marekovho
 ? zvládol zvládnuť
 ? oddýchla oddýchnuť
 ? kufre kufor
+? najobľúbenejší obľúbený
+? najnavštevovanejším navštevovaný
+? netrpezlivý trpezlivý
+? fyzicky fyzický
 ? pohári pohár
 ? šéfovia šéf
 ? zamestnávatelia zamestnávateľ

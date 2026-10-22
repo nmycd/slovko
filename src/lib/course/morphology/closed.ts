@@ -9,7 +9,7 @@ byť verb: byť som si je sme ste sú bol bola bolo boli budem budeš bude budem
 # Personal and reflexive pronouns.
 ja pronoun: ja ma mňa mi mne mnou
 ty pronoun: ty ťa teba ti tebe tebou
-on pronoun: on ho jeho neho mu jemu nemu ňom ním ňho
+on pronoun: on ho jeho neho mu jemu nemu ňom ním ňho naň naňho poň poňho oň oňho zaň zaňho preň preňho cezeň
 ona pronoun: ona jej nej ju ňu ňou
 ono pronoun: ono
 my pronoun: my nás nám nami
@@ -33,14 +33,20 @@ niekto pronoun: niekto niekoho niekomu niekom niekým
 nikto pronoun: nikto nikoho nikomu nikom nikým
 niečo pronoun: niečo niečoho niečomu niečom niečím
 nič pronoun: nič ničoho ničomu ničom ničím
+ktokoľvek pronoun: ktokoľvek kohokoľvek komukoľvek komkoľvek kýmkoľvek
+čokoľvek pronoun: čokoľvek čohokoľvek čomukoľvek čomkoľvek čímkoľvek
+hocikto pronoun: hocikto hocikoho hocikomu hocikom hocikým
+hocičo pronoun: hocičo hocičoho hocičomu hocičom hocičím
+akýkoľvek pronoun: akýkoľvek akákoľvek akékoľvek akéhokoľvek akémukoľvek akomkoľvek akýmkoľvek akejkoľvek akúkoľvek akoukoľvek akíkoľvek akýchkoľvek akýmikoľvek
+ktorýkoľvek pronoun: ktorýkoľvek ktorákoľvek ktorékoľvek ktoréhokoľvek ktorémukoľvek ktoromkoľvek ktorýmkoľvek ktorejkoľvek ktorúkoľvek ktoroukoľvek ktoríkoľvek ktorýchkoľvek ktorýmikoľvek
 všetok pronoun: všetok všetka všetko všetci všetky všetkého všetkému všetkom všetkým všetkej všetku všetkou všetkých všetkými
 sám pronoun: sám sama samo sami samy samého samému samom samým samej samú samou samých samými
 rád adjective: rád rada rado radi rady
 
 # Numerals (the ordinals are adjectives, in the data).
 jeden numeral: jeden jedného jednému jednom jedným jedna jednej jednu jednou jedno jedni jedny jedných jednými
-dva numeral: dva dve dvaja dvoch dvom dvoma
-tri numeral: tri traja troch trom troma
+dva numeral: dva dve dvaja dvoch dvom dvoma dvomi
+tri numeral: tri traja troch trom troma tromi
 štyri numeral: štyri štyria štyroch štyrom štyrmi
 päť numeral: päť piati piatich piatim piatimi
 šesť numeral: šesť šiesti šiestich šiestim šiestimi
@@ -55,7 +61,7 @@ dieťa noun: dieťa dieťaťa dieťaťu dieťati dieťaťom deti detí deťom de
 oko noun: oko oka oku okom oči očí očiam očiach očami
 ucho noun: ucho ucha uchu uchom uši uší ušiam ušiach ušami
 pani noun: pani panie paní paniam paniach paniami
-deň noun: deň dňa dňu dni dňom dní dňoch dňami
+deň noun: deň dňa dňu dni dňom dní dňoch dňami dne
 peniaze noun: peniaze peňazí peniazom peniazoch peniazmi
 čí pronoun: čí čia čie čieho čiemu čom čím čej čiu čou čích čími
 poď verb: poď poďme poďte

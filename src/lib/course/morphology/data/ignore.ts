@@ -20,4 +20,11 @@ the tourism virgo with yes
 zme zup uš vlag ňigdi čko čkom
 á ä é í ó ô ú ý
 polo ic january pn psč unesco
+bc doc ing mgr phd prof eú pin snp ufo
+atď cca dkg napr stor tzv
+ob né ské ske
+achieve ahead all alter amount apply assess banking café composes create dances dative days directs down dye
+employ employed enrol fetch films genitive get habit her here improve inclusive instrumental leave locative me
+out parcel piano plays prevent process rate reach really redo sings skip smash solo sorts time truly two
+unified unpack various violin window write
 `;

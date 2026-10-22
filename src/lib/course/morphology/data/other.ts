@@ -81,6 +81,17 @@ dvetisíc numeral
 ešte particle
 dvetisícsedem numeral
 dvetisícdvadsaťšesť numeral
+aspoň particle
+avšak conjunction
+bielo adverb <biely
+bravo interjection
+celkom adverb
+cezo preposition
+cirka adverb
+dokopy adverb
+dolu adverb
+externe adverb <externý
+deka noun
 # f–l
 fitnes noun
 hobby noun
@@ -104,6 +115,19 @@ haló interjection
 ha interjection
 klop interjection
 jedenásť numeral
+hoci conjunction
+hocikde adverb
+hocikedy adverb
+inak adverb
+inokedy adverb
+kadiaľ adverb
+kamkoľvek adverb
+karaoke noun
+kdekoľvek adverb
+kedykoľvek adverb
+keďže conjunction
+konečne adverb
+finále noun
 # l–n
 len particle
 málo adverb
@@ -143,6 +167,25 @@ nikdy adverb
 no particle
 správne adverb <správny
 mami interjection
+mimo preposition
+mlada adverb <mladý
+modro adverb <modrý
+načierno adverb
+nado preposition
+naďalej adverb
+najmä particle
+najskôr adverb
+naľavo adverb
+naopak adverb
+naplno adverb
+naposledy adverb
+napravo adverb
+napríklad particle
+naslepo adverb
+navzájom adverb
+naživo adverb
+nielen conjunction
+mínus noun
 # o–pre
 obyčajne adverb
 oblačno adverb
@@ -169,6 +212,22 @@ predtým adverb
 prekrásne adverb
 pozor interjection
 personálne adverb <personálny
+odkedy adverb
+odvtedy adverb
+omnoho adverb
+online adverb
+osemsto numeral
+oveľa adverb
+podo preposition
+podobne adverb <podobný
+podozrivo adverb <podozrivý
+pokiaľ conjunction
+pozdĺž preposition
+pravidelne adverb <pravidelný
+predo preposition
+predsa particle
+presne adverb
+plus noun
 # pre–te
 preto adverb
 pretože conjunction
@@ -203,6 +262,19 @@ tam adverb
 teraz adverb
 teplo adverb <teplý
 sto numeral
+približne adverb
+prostredníctvom preposition
+rovnako adverb <rovnaký
+sedemsto numeral
+skvele adverb
+spod preposition
+spomedzi preposition
+spoza preposition
+spred preposition
+srdečne adverb <srdečný
+sviatočne adverb <sviatočný
+takmer adverb
+takže conjunction
 # te–ž
 tiež particle
 ticho adverb <tichý
@@ -263,4 +335,24 @@ zlatko interjection
 žiaľ particle
 ľúto adverb
 sarah noun
+čoskoro adverb
+ľahko adverb <ľahký
+šesťsto numeral
+štyristotisíc numeral
+totiž particle
+treba adverb
+tridsaťdva numeral
+včas adverb
+veď particle
+vlastne adverb
+vnútri adverb
+voči preposition
+vopred adverb
+vôbec particle
+vrátane preposition
+všade adverb
+však conjunction
+wellness noun
+zase adverb
+zeleno adverb <zelený
 `;
