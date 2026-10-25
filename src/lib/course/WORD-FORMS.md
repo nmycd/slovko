@@ -126,10 +126,12 @@ lost their plural).
   `--detail` lists where they differ). When the owner is satisfied, the lemma
   count replaces it, the legacy matcher goes, and the A1 baseline in
   [CONTENT-PIPELINE.md](../../../CONTENT-PIPELINE.md) is measured again.
-- **The model test** ([`src/lib/model-test/resolve.ts`](../model-test/resolve.ts)):
-  a word opens the first card that teaches it as written, else one that teaches
-  another form of its lemma (of those, the form that starts most like it: ide finds
-  "Ako ideš domov?"), then a grammar card's example, then its base's card. A
+- **The model test and the reading hint** ([`src/lib/model-test/resolve.ts`](../model-test/resolve.ts),
+  `textPointers`): a word opens the first card that teaches it as written, else one
+  that teaches another form of its lemma (of those, the form that starts most like
+  it: ide finds "Ako ideš domov?"), then a grammar card's example, then a card whose
+  note or explanation has it in bold (ochutnala: "Si hladná?", whose tip says Chceš
+  **ochutnať** koláč?), then its base's card. A
   phrase the course teaches on an intro card ("Ako sa voláš?") is one link: little
   words the same, the others any form of the same word in the same mood ("Ako sa
   volá" fits, "Maj sa dobre!" doesn't fit "Mám sa dobre"). Little words go by a

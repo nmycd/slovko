@@ -16,6 +16,7 @@ const BYT = "u2-l2#grammar-byt-be";
 const PAST_BYT = "u7-l5#grammar-irregular-past-forms";
 const WHICH = "u3-l6#grammar-ktory-which-one";
 const ESTE_UZ = "u7-l6#grammar-este-uz";
+const NI_WORDS = "u8-l4#grammar-double-negation";
 
 export const littleWordCards: Record<string, Ref | null> = {
   // Prepositions: the case each takes.
@@ -65,6 +66,12 @@ export const littleWordCards: Record<string, Ref | null> = {
   bola: PAST_BYT,
   boli: PAST_BYT,
   nie: "u2-l5#grammar-not-byt-nie",
+  // Ni- words: the card that teaches them with the negative verb (nič has its own).
+  nikto: NI_WORDS,
+  nikoho: NI_WORDS,
+  nikomu: NI_WORDS,
+  nikde: NI_WORDS,
+  nikam: NI_WORDS,
   // Joining words, question words and the like.
   keď: "a2-u7-l16#grammar-ked-kym-aspect",
   lebo: "a2-u4-l13#grammar-lebo-preto",

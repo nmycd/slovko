@@ -1,6 +1,7 @@
 // What a model test's page needs from the course, worked out on the server: the cards its
 // items and words point at, in every native language. Server only (it reads the whole course).
 import { courseOf, dictionary, localizedCourses } from "@/lib/course";
+import { courses } from "@/lib/course/courses";
 import { lessonIllustrations } from "@/lib/course/illustrations";
 import { properNames } from "@/lib/course/names";
 import { littleWords } from "@/lib/course/little-words";
@@ -99,30 +100,46 @@ const adjectiveOf = (readings: Analysis[]) => readings.flatMap((r) => (r.via ===
 /** A tier's words: form → card, and lemma → its forms with their cards, in course order. */
 type Tier = { forms: Map<string, Ref>; lemmas: Map<string, { form: string; ref: Ref }[]> };
 
+/** Adds a word to a tier, by form and by its usual lemma, unless an earlier card has it there. */
+function teach(tier: Tier, w: string, ref: Ref) {
+  if (!tier.forms.has(w)) tier.forms.set(w, ref);
+  const usual = lemmasOf(w)[0];
+  const readings = analyze(w).filter((r) => r.lemma === usual);
+  for (const lemma of usual ? [usual, ...adjectiveOf(readings)] : []) {
+    const taught = tier.lemmas.get(lemma) ?? [];
+    if (!taught.some((t) => t.form === w)) tier.lemmas.set(lemma, [...taught, { form: w, ref }]);
+  }
+}
+
 /**
  * The words the course teaches, lowercase, with the card that teaches each (the first, in
  * course order), by form and by lemma (the form's usual reading, from the word table), in
- * three tiers: words taught on a card of their own, words of a phrase taught on an intro
- * card ("chlieb a maslo"), and words of a grammar card's example. Not a matching pair's:
- * the dictionary opens the intro card before it, which teaches something else.
+ * four tiers: words taught on a card of their own, words of a phrase taught on an intro
+ * card ("chlieb a maslo"), words of a grammar card's example, and words in bold in a
+ * card's note or explanation (ochutnať, in "Si hladná?"'s note: Chceš **ochutnať**
+ * koláč?). Not a matching pair's: the dictionary opens the intro card before it, which
+ * teaches something else.
  */
 const taughtWords = (() => {
-  const tiers: Tier[] = [0, 1, 2].map(() => ({ forms: new Map(), lemmas: new Map() }));
+  const tiers: Tier[] = [0, 1, 2, 3].map(() => ({ forms: new Map(), lemmas: new Map() }));
   for (const entry of dictionary) {
     const ref = `${entry.lessonId}#${entry.card}`;
     if (entry.kind === "grammar" || (entry.kind === "phrase" && lookUp(ref, "en")?.card.type !== "grammar")) continue;
     const words = entry.sk.toLocaleLowerCase("sk").match(/\p{L}+/gu) ?? [];
     const tier = tiers[entry.kind === "phrase" ? 2 : words.length === 1 ? 0 : 1];
-    for (const w of words) {
-      if (!tier.forms.has(w)) tier.forms.set(w, ref);
-      const usual = lemmasOf(w)[0];
-      const readings = analyze(w).filter((r) => r.lemma === usual);
-      for (const lemma of usual ? [usual, ...adjectiveOf(readings)] : []) {
-        const taught = tier.lemmas.get(lemma) ?? [];
-        if (!taught.some((t) => t.form === w)) tier.lemmas.set(lemma, [...taught, { form: w, ref }]);
-      }
-    }
+    for (const w of words) teach(tier, w, ref);
   }
+  // Bold Slovak in an intro card's note or a grammar card's explanation: only words the
+  // word table knows (not endings like **-ov**).
+  for (const course of courses)
+    for (const unit of localizedCourses[course.id].en)
+      for (const lesson of unit.lessons)
+        for (const ex of lesson.exercises) {
+          const text = ex.type === "intro" ? (ex.note ?? "") : ex.type === "grammar" ? ex.body.join(" ") : "";
+          for (const [, bold] of text.matchAll(/\*\*([^*]+)\*\*/g))
+            for (const w of bold.toLocaleLowerCase("sk").match(/\p{L}+/gu) ?? [])
+              if (analyze(w).length) teach(tiers[3], w, `${lesson.id}#${ex.id}`);
+        }
   return tiers;
 })();
 
@@ -136,8 +153,9 @@ const sharedStart = (a: string, b: string) => {
  * The card that teaches a word: an intro card with the word as written, else one with
  * another form of it (any of its readings, the usual first; an adverb's adjective counts;
  * of a lemma's cards the one whose form starts most like the word, ideš for ide, then the
- * first), and only then a grammar card's example; last, the card of the word it's made
- * from (a participle's verb). A negated form is also looked up without its ne-.
+ * first), and only then a grammar card's example, then a card whose note has it in bold;
+ * last, the card of the word it's made from (a participle's verb). A negated form is also
+ * looked up without its ne-.
  */
 export function teachingCard(word: string): Ref | null {
   const readings = analyze(word);
@@ -151,10 +169,10 @@ export function teachingCard(word: string): Ref | null {
   };
   const lemma = (tier: Tier) => lemmas.map((l) => closest(tier.lemmas.get(l))).find(Boolean);
   const base = (tier: Tier) => bases.map((b) => closest(tier.lemmas.get(b))).find(Boolean);
-  const [own, phrases, examples] = taughtWords;
+  const [own, phrases, examples, notes] = taughtWords;
   return (
     exact(own) ?? exact(phrases) ?? lemma(own) ?? lemma(phrases) ?? exact(examples) ?? lemma(examples) ??
-    base(own) ?? base(phrases) ?? base(examples) ?? null
+    exact(notes) ?? lemma(notes) ?? base(own) ?? base(phrases) ?? base(examples) ?? base(notes) ?? null
   );
 }
 
