@@ -739,8 +739,12 @@ Production never generates audio (`TTS_LIVE_GENERATION=false`), so a text withou
 a clip falls back to the browser's own voice. Run this after any change to Slovak
 text, including new spelling cards; it makes only what's missing, so new lessons
 get all their clips, word tiles and single words included. Keep a `--budget` on
-it (characters, all steps). Draft reading texts aren't in it: `--readings` voices
-every reading text, drafts too, and nothing else (stage 2, "Drafts").
+it (characters, all steps): the missing phrases go first, in course order, so the
+earliest units come out whole, and tiles and single words wait until every phrase
+is in. Draft reading texts aren't in it: `--readings` voices every reading text,
+drafts too, and nothing else (stage 2, "Drafts"). ElevenLabs bills credits, not
+characters: B1's first 114,000 characters cost the owner about 45,000 credits
+(2026-10-27), so ask for the balance instead of reading it as characters.
 
 ### Short words are never voiced on their own
 
@@ -772,6 +776,8 @@ every style compared below.
   in a new take among long words (said, not kept) and replaces its clip if the new
   one passes the checks; then bump `WORD_CLIPS_VERSION`;
 - a tile that ran into its neighbour: run with `--revoice` (a new take, paid);
+- a tile that failed as "too long" (`--revoice` doesn't retry those): delete its take
+  in `takes/` and run `--tiles-only --only <exercise> --seed 5` (a fresh take);
 - a tile that passed the checks but sounds wrong: delete its clip in
   `tile-styles/e2/` and its take in `takes/` (paths from `tileCachePath` and
   `takeCachePath` in [tts-cache.ts](src/lib/tts-cache.ts)), run with

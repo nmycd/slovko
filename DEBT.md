@@ -235,8 +235,9 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   its tab say "coming soon" and can't open it. What's open:
   - **The 20 reading texts are drafts,** two a unit, waiting for the owner's
     approval.
-  - **No pictures or audio yet.** Both are paid stages and wait for the owner's
-    yes on a cost estimate.
+  - **Pictures and audio are made** (2026-10-27): 340 new pictures (about $17.46)
+    and every phrase, word tile, single word and reading text voiced (about
+    193,000 characters). Nobody has listened through the new tiles yet.
   - **Questions for the owner** in `research/b1-plan/owner-questions.md`
     (local): Emma's surname, Walsh; Emma and Lucia both graduating in July;
     Jánošík in unit 8, a national legend where the book's lesson uses real
