@@ -42,15 +42,15 @@ push to `main`). After changing a Vercel environment variable, redeploy.
 
 ### The phone app
 
-The plan, its open decisions and what the app does differently:
+The plan, the decisions (2026-10-27) and what the app does differently:
 [MOBILE.md](MOBILE.md).
 
-- [ ] **Install Xcode** from the Mac App Store and open it once. Only the
-  Command Line Tools are installed; the iOS simulator comes with Xcode.
-- [ ] **Decide** the open questions in MOBILE.md: approach, platforms, name and
-  bundle id, In-App Purchase or a link out, the domain first.
-- [ ] **Join the Apple Developer Program** ($99 a year) when TestFlight is
-  next; the simulator doesn't need it.
+- [ ] **Update macOS to 15.6 or later, then install Xcode 26** before the first
+  TestFlight build: Apple accepts uploads only from Xcode 26 since April 2026.
+  This Mac (macOS 14.0) got Xcode 15.4, enough for the simulator.
+- [ ] **Open Xcode once** to accept its licence and install the iOS simulator.
+- [ ] **RevenueCat account** and the Premium products in App Store Connect, when
+  payments in the app are next.
 
 ### Domain and name
 

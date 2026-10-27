@@ -90,15 +90,16 @@ const work = mkdtempSync(join(tmpdir(), "slovko-assets-"));
 let drawn = 0;
 
 /**
- * Renders an SVG to an 8-bit PNG: `opaque` drops the alpha channel (App Store icons may
- * have none), `flat` also keeps 64 colours, plenty for a launch screen and a sixth the size.
+ * Renders an SVG to an 8-bit PNG: `opaque` is plain RGB with no alpha channel (as App
+ * Store icons must be), `flat` keeps 64 colours, plenty for a launch screen and a sixth the size.
  */
 function png(source: string, target: string, kind: "alpha" | "opaque" | "flat" = "opaque") {
   const file = join(work, `${drawn++}.svg`);
   writeFileSync(file, source);
   mkdirSync(dirname(target), { recursive: true });
   const options = { alpha: [], opaque: ["-alpha", "off"], flat: ["-alpha", "off", "-colors", "64"] }[kind];
-  execFileSync("magick", [file, ...options, "-depth", "8", "-strip", kind === "flat" ? `PNG8:${target}` : target]);
+  const format = { alpha: "PNG32", opaque: "PNG24", flat: "PNG8" }[kind];
+  execFileSync("magick", [file, ...options, "-depth", "8", "-strip", `${format}:${target}`]);
   console.log(target);
 }
 

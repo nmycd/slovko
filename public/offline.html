@@ -3,7 +3,8 @@
   Shown instead of a page that hasn't been kept for offline use yet (public/sw.js), and
   by the app when it can't reach the site at all (MOBILE.md). It stands alone: no
   scripts or fonts from the site, which may not be on the device. Its language is the
-  learner's pick (localStorage "slovko:locale"), else the device's.
+  learner's pick (localStorage "slovko:locale"), else the device's. The app's copy
+  (scripts/app-sync.ts) names the site in data-home: its buttons go there.
 -->
 <html lang="en">
   <head>
@@ -139,6 +140,14 @@
           document.querySelectorAll("[data-text]").forEach(function (el) {
             el.textContent = chosen[el.getAttribute("data-text")];
           });
+        }
+        // The app's own copy isn't on the site: both buttons go back to it.
+        var home = document.documentElement.getAttribute("data-home");
+        if (home) {
+          document.querySelector("a").href = home;
+          document.querySelector("button").onclick = function () {
+            location.replace(home);
+          };
         }
         document.querySelector("main").style.visibility = "visible";
       })();

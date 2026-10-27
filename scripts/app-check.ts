@@ -6,10 +6,12 @@
 //    reads window.Capacitor or the shell's user agent.
 // 2. The installable-app files exist: the manifest's icons and every launch screen.
 // 3. The shell this repo builds is new enough for the site (its SlovkoApp/N is at
-//    least MIN_SHELL), or every learner on it would be told to update.
+//    least MIN_SHELL), or every learner on it would be told to update; and the site it
+//    opens is one of its App-Bound Domains, or offline lessons stop working in the app.
 
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
+import config from "../capacitor.config";
 import { launchScreens, launchScreenUrl } from "../src/lib/launch-screens";
 import { MIN_SHELL } from "../src/lib/platform";
 
@@ -42,13 +44,17 @@ for (const screen of launchScreens) {
   }
 }
 
-// 3. The shell's version.
-if (existsSync("capacitor.config.ts")) {
-  const shell = /SlovkoApp\/(\d+)/.exec(readFileSync("capacitor.config.ts", "utf8"));
-  if (!shell) problems.push("capacitor.config.ts doesn't add SlovkoApp/N to the user agent");
-  else if (Number(shell[1]) < MIN_SHELL) {
-    problems.push(`the shell is SlovkoApp/${shell[1]}, below MIN_SHELL ${MIN_SHELL}: raise it in capacitor.config.ts`);
-  }
+// 3. The shell.
+const shell = /SlovkoApp\/(\d+)/.exec(config.appendUserAgent ?? "");
+if (!shell) problems.push("capacitor.config.ts doesn't add SlovkoApp/N to the user agent");
+else if (Number(shell[1]) < MIN_SHELL) {
+  problems.push(`the shell is SlovkoApp/${shell[1]}, below MIN_SHELL ${MIN_SHELL}: raise it in capacitor.config.ts`);
+}
+const host = new URL(config.server?.url ?? "http://missing").hostname;
+const plist = readFileSync("ios/App/App/Info.plist", "utf8");
+const bound = /<key>WKAppBoundDomains<\/key>\s*<array>([\s\S]*?)<\/array>/.exec(plist)?.[1] ?? "";
+if (!bound.includes(`<string>${host}</string>`)) {
+  problems.push(`ios/App/App/Info.plist: add ${host}, the site the shell opens, to WKAppBoundDomains`);
 }
 
 if (problems.length) {

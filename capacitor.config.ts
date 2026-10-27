@@ -1,0 +1,34 @@
+import type { CapacitorConfig } from "@capacitor/cli";
+
+// The phone app's shell (MOBILE.md): a native web view that opens the live site.
+// `npm run app:sync` copies this into the iOS project; rebuild the app after changing it.
+//
+// To try a local build of the site in the simulator, sync with its address:
+//   SLOVKO_APP_URL=http://localhost:3005/learn npm run app:sync
+const site = process.env.SLOVKO_APP_URL ?? "https://slovko-eight.vercel.app/learn";
+
+const config: CapacitorConfig = {
+  appId: "com.slovko.app",
+  appName: "Slovko",
+  // The shell's own files: only the page it shows when the site can't load at all
+  // (public/offline.html, copied by `npm run app:sync`).
+  webDir: "mobile/www",
+  // The shell's version, which src/lib/platform.ts reads. Raise it with every shell
+  // release that adds a plugin or a permission (MOBILE.md, "Keeping the two in step").
+  appendUserAgent: "SlovkoApp/1",
+  backgroundColor: "#fbf8f1",
+  server: {
+    url: site,
+    cleartext: site.startsWith("http:"),
+    errorPath: "offline.html",
+  },
+  ios: {
+    // WKWebView runs service workers (offline lessons) only on App-Bound Domains:
+    // the site's host is listed under WKAppBoundDomains in ios/App/App/Info.plist.
+    limitsNavigationsToAppBoundDomains: true,
+    // Keeps the page clear of the notch and the home indicator until it handles safe areas itself.
+    contentInset: "automatic",
+  },
+};
+
+export default config;

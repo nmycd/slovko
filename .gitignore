@@ -54,3 +54,6 @@ next-env.d.ts
 /illustrations/style-refs/
 /illustrations/test-renders/
 /illustrations/renders/
+
+# The phone app shell's own web folder, made by `npm run app:sync` (MOBILE.md)
+/mobile/www/

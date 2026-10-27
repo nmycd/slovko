@@ -3,7 +3,8 @@
 Slovko on phones comes two ways: the site itself, installable from the browser
 (Add to Home Screen), and a store app, a thin native shell that opens the same
 site. This page is the plan, the rules that keep the two in step, and the list
-of every way they differ. Started October 2026; the shell isn't built yet.
+of every way they differ. Started October 2026: the iOS shell is in `ios/`,
+not yet run in the simulator.
 
 ## How it's built
 
@@ -29,6 +30,28 @@ website in a frame (guideline 4.2), so the shell has to bring its own: streak
 reminders, lessons that work offline, haptics on answers, native sign-in with
 Google and Apple, and audio and the microphone without the browser's limits.
 
+## The shell
+
+| File | What |
+| --- | --- |
+| [capacitor.config.ts](capacitor.config.ts) | The app id (`com.slovko.app`), the address it opens (`/learn` on the site), the shell's version in the user agent (`SlovkoApp/1`), the error page |
+| `ios/` | The Xcode project (Capacitor 8, Swift Package Manager, iOS 15 and up). `ios/App/App/Info.plist` holds the microphone prompt, App-Bound Domains, light mode and portrait on iPhone |
+| `mobile/www/` | The shell's own files, made by `npm run app:sync` (git-ignored): `offline.html`, pointed back at the site |
+| [scripts/app-sync.ts](scripts/app-sync.ts) | Writes `mobile/www`, then `cap sync ios` copies the config into the Xcode project |
+
+```bash
+npm run app:sync
+```
+
+```bash
+npx cap open ios
+```
+
+The first prepares the shell, the second opens Xcode: pick a simulator and
+press Run (or `npx cap run ios` from the terminal). To try a local build of the
+site, sync with its address: `SLOVKO_APP_URL=http://localhost:3005/learn npm
+run app:sync`. Its icon and splash come from `npm run app:assets`.
+
 ## Keeping the two in step
 
 1. **One switch.** Only [src/lib/platform.ts](src/lib/platform.ts) knows
@@ -53,22 +76,25 @@ Google and Apple, and audio and the microphone without the browser's limits.
 
 ## Differences
 
-What's live works in browsers today; the app column is what the shell does
-once built.
+"Live" works in browsers today; "in the shell" is set up in `ios/` but not yet
+run; "planned" isn't built.
 
 | | Site (browser) | App | Status |
 | --- | --- | --- | --- |
-| **Installing** | Add to Home Screen: the manifest ([manifest.ts](src/app/manifest.ts)), icons and Safari launch screens (`npm run app:assets`) | From the App Store; the same icon and launch screen, drawn by the same script | Site live; app planned |
-| **Offline** | Pages, pictures and audio a learner has opened are kept ([sw.js](public/sw.js), see [Offline](#offline)) | The same service worker, which WKWebView runs only for App-Bound Domains (`WKAppBoundDomains` in Info.plist); when the site can't load at all, the shell shows its own copy of `offline.html` | Site live; app planned |
-| **Payments** | Stripe checkout on /pricing; the customer portal on /account | In-App Purchase (StoreKit, perhaps through RevenueCat), with a server check that sets `profiles.is_premium` as the Stripe webhook does; no Stripe buttons or prices in the app. Premium bought on the web works in the app (guideline 3.1.3(b)) | Planned; the owner decides IAP or link-out |
+| **Installing** | Add to Home Screen: the manifest ([manifest.ts](src/app/manifest.ts)), icons and Safari launch screens (`npm run app:assets`) | From the App Store; the same icon and launch screen, drawn by the same script | Site live; in the shell |
+| **Offline** | Pages, pictures and audio a learner has opened are kept ([sw.js](public/sw.js), see [Offline](#offline)) | The same service worker, which WKWebView runs only for App-Bound Domains (`WKAppBoundDomains` in Info.plist); when the site can't load at all, the shell shows its own copy of `offline.html` | Site live; in the shell, untested |
+| **Payments** | Stripe checkout on /pricing; the customer portal on /account | In-App Purchase (StoreKit, perhaps through RevenueCat), with a server check that sets `profiles.is_premium` as the Stripe webhook does; no Stripe buttons or prices in the app. Premium bought on the web works in the app (guideline 3.1.3(b)) | Planned (RevenueCat, see Decisions) |
 | **Sign-in** | Email and password; Google through Supabase's redirect | Google refuses its sign-in page inside web views, so native Google Sign-In, and then Sign in with Apple too (guideline 4.8), both through `supabase.auth.signInWithIdToken`. Email and password work as on the site | Planned |
 | **Email links** (confirm, reset) | Open the site | Open in Safari, not the app, until Universal Links are set up (an `apple-app-site-association` file on the domain) | Planned |
 | **Reminders** | None | A daily streak reminder: local notifications first (no server, no push keys), push later | Planned |
 | **Haptics** | None | A tap on right and wrong answers | Planned |
-| **Microphone** (speaking) | `getUserMedia`, 16 kHz WAV to `/api/stt` | The same in the web view, plus `NSMicrophoneUsageDescription` and possibly a second, per-site permission prompt: test it | Planned |
+| **Microphone** (speaking) | `getUserMedia`, 16 kHz WAV to `/api/stt` | The same in the web view, after the app's prompt (`NSMicrophoneUsageDescription`, English only so far) and possibly a second, per-site one: test it | In the shell, untested |
 | **Audio** | Browser autoplay rules; the volume slider where the page may set the volume | The shell lets clips play without a tap; iOS still leaves the volume to the buttons | Planned |
 | **Links to other sites** | Open in the browser | Open in Safari (Capacitor's default for other hosts) | Planned |
 | **Updating** | Always the latest | The web part always the latest; below `MIN_SHELL`, "please update" | Live (never shown yet) |
+| **Start page** | Whatever was opened; the installed site starts on /learn | Always /learn | In the shell |
+| **Rotation** | Any | iPhone: portrait only; iPad: any | In the shell |
+| **Safe areas** (notch, home indicator) | The browser's bars keep the page clear | The web view insets the page (`contentInset: "automatic"`); fixed bars at the bottom may still sit under the home indicator until the CSS handles `env(safe-area-inset-*)` | In the shell, untested |
 | **Deleting the account** | By hand, on request (DEBT.md) | Apple requires deleting the account from inside the app (guideline 5.1.1(v)) | Needed before submitting |
 
 ## Offline
@@ -124,51 +150,54 @@ For every change to the site, before pushing:
 
 Once the shell runs in the simulator, add: open the change there.
 
-## Open decisions (the owner's)
+## Decisions
 
-1. **Approach:** the Capacitor shell above (recommended), or a native rewrite.
-2. **Platforms:** iOS first; Android after or at once. Capacitor makes the
-   Android shell cheap (Android Studio, a $25 one-time Play account); Google
-   Play has payment rules of its own, much like Apple's.
-3. **Name and bundle id.** The App Store name must be unique across the store
-   (30 characters) and "Slovko" may be taken (DEBT.md, *Domain and name*);
-   "Slovko: Learn Slovak" in the store and "Slovko" under the icon would work.
-   The bundle id (`com.slovko.app`, say) can never change once the app exists
-   in App Store Connect; it's usually your domain reversed.
-4. **Payments in the iOS app:** In-App Purchase, or a link out to the web
-   checkout. As of 2026, a link out is free only on the US storefront (a 2025
-   court order); in the EU and a few other countries it needs Apple's
-   entitlement and still pays Apple a fee, and in most countries it isn't
-   allowed. Most Slovko learners live in Slovakia, so IAP is the practical
-   way; check the current rules before deciding. RevenueCat handles receipts,
-   renewals and the webhook (free while revenue is small). Apple keeps 15%
-   under its Small Business Program. The tester phase gives every account
-   Premium, so TestFlight testers need no purchases yet.
-5. **The domain, before the first release.** The shell opens a fixed address.
-   Moving the site later means a new shell, while old ones keep opening the
-   old address, which would then have to stay up and redirect.
-6. **The Apple Developer Program** ($99 a year): not needed for the
-   simulator; needed for TestFlight, Sign in with Apple, push and the App
-   Store. As an individual, the store shows your name as the seller; as an
-   organization it needs a company and a D-U-N-S number.
+Taken by the owner on 2026-10-27:
+
+1. **A Capacitor shell,** not a native rewrite.
+2. **iOS first, Android later.** The Android shell is cheap to add (Android
+   Studio, a $25 one-time Play account); Google Play has payment rules of its
+   own, much like Apple's.
+3. **"Slovko", `com.slovko.app`.** The bundle id can change freely until the
+   app is registered with Apple (Xcode's first signed build or App Store
+   Connect), then never. The App Store name must be unique across the store
+   (30 characters); if plain "Slovko" is taken, "Slovko: Learn Slovak" in the
+   store and "Slovko" under the icon. (DEBT.md, *Domain and name*: the name
+   itself may clash.)
+4. **In-App Purchase through RevenueCat.** Apple's purchase sheet; RevenueCat
+   checks receipts and renewals and calls our server, which sets
+   `profiles.is_premium` as the Stripe webhook does. Stripe stays on the web,
+   and Premium bought there works in the app (guideline 3.1.3(b)). Why not a
+   link out: as of 2026 it's free only on the US storefront (a 2025 court
+   order); in the EU it needs Apple's entitlement and still pays a fee, and
+   most countries don't allow it, while most Slovko learners live in Slovakia.
+   Apple keeps 15% under its Small Business Program. The tester phase gives
+   every account Premium, so TestFlight testers need no purchases yet.
+5. **The Vercel address for now.** The shell opens a fixed address, built into
+   every copy. Switch to the domain before the first App Store release
+   (TestFlight builds can change freely); after that, a move needs a new shell
+   while old ones keep opening the old address, which would have to stay up
+   and redirect.
+6. **The Apple Developer Program:** joined as an individual (the store shows
+   the owner's name as the seller).
 
 ## Needs the owner
 
-- **Install Xcode** from the Mac App Store (and open it once to accept the
-  licence). Only the Command Line Tools are installed, and the iOS simulator
-  comes with Xcode. CocoaPods isn't needed: Capacitor 8 uses Swift Package
-  Manager.
-- **The decisions above.**
+- **macOS 15.6 or later, then Xcode 26,** before the first TestFlight build.
+  Since April 2026 Apple accepts uploads only from Xcode 26 (iOS 26 SDK), which
+  needs macOS Sequoia 15.6 or later. This Mac has macOS 14.0, so the App Store
+  gave it Xcode 15.4: enough for the simulator, if Capacitor 8 builds with it.
+- **Open Xcode once** to accept its licence and install the iOS simulator.
 - **Before submitting:** a privacy policy and support URL (DEBT.md, *Legal
   pages*), App Store privacy answers (email, progress, tester analytics,
   speech sent for transcription), account deletion in the app, screenshots.
 
 ## Next steps
 
-1. The shell in the iOS simulator: `capacitor.config.ts`, `ios/`, the
-   shell's user agent and App-Bound Domains, its icon and splash
-   (`npm run app:assets` draws them once `ios/` exists).
+1. The shell in the iOS simulator: sign-in with email, a lesson, audio, the
+   microphone, offline (does the service worker run?), the error page,
+   rotation and safe areas.
 2. Native sign-in (Google, Apple), then hiding Stripe in the app.
 3. Native value: reminders, haptics, saving lessons ahead for offline.
-4. Payments as decided, account deletion, legal pages.
-5. TestFlight for testers, then review.
+4. RevenueCat and In-App Purchase, account deletion, legal pages.
+5. TestFlight for testers (Xcode 26), then review.

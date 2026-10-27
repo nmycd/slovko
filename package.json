@@ -16,7 +16,8 @@
     "morph:check": "tsx scripts/morph-check.ts",
     "model-test:check": "tsx scripts/model-test-check.ts",
     "app:assets": "tsx scripts/app-assets.ts",
-    "app:check": "tsx scripts/app-check.ts"
+    "app:check": "tsx scripts/app-check.ts",
+    "app:sync": "tsx scripts/app-sync.ts && cap sync ios"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",
@@ -28,6 +29,9 @@
     "ts-fsrs": "^5.4.2"
   },
   "devDependencies": {
+    "@capacitor/cli": "8.5.3",
+    "@capacitor/core": "8.5.3",
+    "@capacitor/ios": "8.5.3",
     "@tailwindcss/turbopack": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
