@@ -15,12 +15,19 @@ const config: CapacitorConfig = {
   webDir: "mobile/www",
   // The shell's version, which src/lib/platform.ts reads. Raise it with every shell
   // release that adds a plugin or a permission (MOBILE.md, "Keeping the two in step").
-  appendUserAgent: "SlovkoApp/1",
+  appendUserAgent: "SlovkoApp/2",
   backgroundColor: "#fbf8f1",
   server: {
     url: site,
     cleartext: site.startsWith("http:"),
     errorPath: "offline.html",
+  },
+  plugins: {
+    // Native sign-in (src/lib/native-sign-in.ts). The providers we don't use are left
+    // out of the build, the Facebook SDK above all.
+    SocialLogin: {
+      providers: { google: true, apple: true, facebook: false, twitter: false },
+    },
   },
   ios: {
     // WKWebView runs service workers (offline lessons) only on App-Bound Domains:
