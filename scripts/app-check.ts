@@ -1,0 +1,58 @@
+// Quick checks that the site still suits the app (MOBILE.md, "Checking a change").
+//
+//   npm run -s app:check
+//
+// 1. Only src/lib/platform.ts tells the web and the app apart: no other file under src/
+//    reads window.Capacitor or the shell's user agent.
+// 2. The installable-app files exist: the manifest's icons and every launch screen.
+// 3. The shell this repo builds is new enough for the site (its SlovkoApp/N is at
+//    least MIN_SHELL), or every learner on it would be told to update.
+
+import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
+import { join, relative } from "node:path";
+import { launchScreens, launchScreenUrl } from "../src/lib/launch-screens";
+import { MIN_SHELL } from "../src/lib/platform";
+
+const problems: string[] = [];
+
+function files(dir: string): string[] {
+  return readdirSync(dir).flatMap((name) => {
+    const path = join(dir, name);
+    return statSync(path).isDirectory() ? files(path) : /\.(ts|tsx|js|mjs)$/.test(name) ? [path] : [];
+  });
+}
+
+// 1. One switch.
+for (const file of files("src")) {
+  if (file === join("src", "lib", "platform.ts")) continue;
+  const text = readFileSync(file, "utf8");
+  for (const needle of ["Capacitor", "SlovkoApp", "webkit.messageHandlers"]) {
+    if (text.includes(needle)) problems.push(`${relative(".", file)} mentions ${needle}: ask src/lib/platform.ts instead`);
+  }
+}
+
+// 2. Icons and launch screens.
+const manifest = readFileSync("src/app/manifest.ts", "utf8");
+for (const [, src] of manifest.matchAll(/src: "([^"]+)"/g)) {
+  if (!existsSync(join("public", src))) problems.push(`the manifest's ${src} is missing: npm run app:assets`);
+}
+for (const screen of launchScreens) {
+  if (!existsSync(join("public", launchScreenUrl(screen)))) {
+    problems.push(`launch screen ${launchScreenUrl(screen)} is missing: npm run app:assets`);
+  }
+}
+
+// 3. The shell's version.
+if (existsSync("capacitor.config.ts")) {
+  const shell = /SlovkoApp\/(\d+)/.exec(readFileSync("capacitor.config.ts", "utf8"));
+  if (!shell) problems.push("capacitor.config.ts doesn't add SlovkoApp/N to the user agent");
+  else if (Number(shell[1]) < MIN_SHELL) {
+    problems.push(`the shell is SlovkoApp/${shell[1]}, below MIN_SHELL ${MIN_SHELL}: raise it in capacitor.config.ts`);
+  }
+}
+
+if (problems.length) {
+  for (const problem of problems) console.log(`✗ ${problem}`);
+  process.exit(1);
+}
+console.log("✓ app checks pass");

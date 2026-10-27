@@ -890,7 +890,13 @@ npm run i18n:sync -- --check
 npx tsc --noEmit && npx eslint src
 ```
 
-For A2 and B1, the first two with `--course a2` and `--course b1` as well.
+```bash
+npm run -s app:check
+```
+
+For A2 and B1, the first two with `--course a2` and `--course b1` as well. The
+last checks that the site still suits the phone app; for a change to the
+interface, also go through [MOBILE.md](MOBILE.md), "Checking a change".
 
 Then commit and push to `main`: Vercel deploys it. Commits are authored as
 `nmycd` (see the repo history).

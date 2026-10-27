@@ -122,6 +122,10 @@ export const uk: Messages = {
   "common.dismiss": "Закрити",
   "common.error": "Щось пішло не так.",
 
+  "app.update.title": "Оновіть Slovko",
+  "app.update.body": "Ця версія застосунку більше не працює з курсом. Установіть найновішу, щоб навчатися далі. Ваш прогрес збережено.",
+  "app.update.button": "Оновити",
+
   "lesson.quit": "Вийти з уроку",
   "lesson.volume": "Гучність",
   "lesson.seeRule": "Подивитися правило",

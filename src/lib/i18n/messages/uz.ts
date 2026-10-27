@@ -128,6 +128,10 @@ export const uz: Messages = {
   "common.dismiss": "Yopish",
   "common.error": "Nimadir xato ketdi.",
 
+  "app.update.title": "Slovko ilovasini yangilang",
+  "app.update.body": "Ilovaning bu versiyasi endi kurs bilan ishlamaydi. Oʻqishni davom ettirish uchun eng soʻnggi versiyasini oʻrnating. Natijalaringiz saqlangan.",
+  "app.update.button": "Yangilash",
+
   // Lesson player
   "lesson.quit": "Darsdan chiqish",
   "lesson.volume": "Ovoz balandligi",

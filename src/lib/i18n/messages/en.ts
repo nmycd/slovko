@@ -128,6 +128,11 @@ export const en = {
   "common.dismiss": "Dismiss",
   "common.error": "Something went wrong.",
 
+  // The app, when it's older than the site supports (MOBILE.md)
+  "app.update.title": "Please update Slovko",
+  "app.update.body": "This version of the app no longer works with the course. Install the latest one to keep learning. Your progress is saved.",
+  "app.update.button": "Update",
+
   // Lesson player
   "lesson.quit": "Quit lesson",
   "lesson.volume": "Volume",

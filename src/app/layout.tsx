@@ -1,6 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, Literata, Noto_Sans_Georgian, Noto_Serif_Georgian, Onest } from "next/font/google";
 import { AppProvider } from "@/components/app-provider";
+import { ServiceWorker } from "@/components/service-worker";
+import { ShellGate } from "@/components/shell-gate";
+import { launchScreenMedia, launchScreens, launchScreenUrl } from "@/lib/launch-screens";
 import "./globals.css";
 
 // latin-ext covers Slovak letters like ľ, ĺ, ŕ, ď, ť, ň, ô (and Uzbek); cyrillic
@@ -38,6 +41,12 @@ const notoSerifGeorgian = Noto_Serif_Georgian({
 export const metadata: Metadata = {
   title: { default: "Slovko · Learn Slovak", template: "%s · Slovko" },
   description: "Learn Slovak with short, playful lessons, real voice audio and speaking practice.",
+  // Added to the home screen from Safari: its name there, and a launch screen per device.
+  appleWebApp: {
+    capable: true,
+    title: "Slovko",
+    startupImage: launchScreens.map((s) => ({ url: launchScreenUrl(s), media: launchScreenMedia(s) })),
+  },
 };
 
 export const viewport: Viewport = {
@@ -51,7 +60,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${literata.variable} ${onest.variable} ${notoSansGeorgian.variable} ${notoSerifGeorgian.variable} ${plexMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col font-sans">
-        <AppProvider>{children}</AppProvider>
+        <AppProvider>
+          {children}
+          <ShellGate />
+        </AppProvider>
+        <ServiceWorker />
       </body>
     </html>
   );

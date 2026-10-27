@@ -33,6 +33,8 @@ browser's speech synthesis and speaking exercises can be skipped.
 | `src/app/api/stt` | ElevenLabs speech-to-text (Scribe), biased towards the expected sentence's words. Requires sign-in, with hidden per-user and monthly caps (`src/lib/stt-quota.ts`). Each answer is logged (no audio) in `stt_attempts`. |
 | `src/app/api/stripe/*` | Checkout, customer portal, webhook. |
 | `supabase/migrations/` | Database schema with RLS. |
+| `src/lib/platform.ts` | Browser or phone app: the one place that tells them apart. The app, its plan and every way it differs from the site: [MOBILE.md](MOBILE.md). |
+| `public/sw.js` | Service worker: keeps opened pages, pictures and audio for offline use. Icons and launch screens: `npm run app:assets`. |
 
 ## Native languages
 

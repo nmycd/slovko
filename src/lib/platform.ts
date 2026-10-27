@@ -1,0 +1,62 @@
+// Where Slovko runs: in a browser, or inside the app, a native shell (Capacitor) that
+// loads this same site (MOBILE.md). This module is the one place that tells them apart:
+// anything that behaves differently in the app asks here, never window.Capacitor or the
+// user agent itself, and every such difference has an entry in MOBILE.md.
+//
+// A web deploy reaches every installed app at once, old ones too, while the shell's
+// native side changes only with a store release. So web code checks `hasPlugin` before
+// each native call and falls back without it, and shells older than MIN_SHELL are asked
+// to update (components/shell-gate.tsx). No hooks here, so server code may import it.
+
+/** The shell adds its version to the web view's user agent: "SlovkoApp/1". */
+const SHELL_AGENT = /\bSlovkoApp\/(\d+)\b/;
+
+/**
+ * The oldest shell the web code still works in. Raise it only when the site can no
+ * longer run in older shells (it needs a plugin they lack, say); those then show
+ * "please update" instead of the app.
+ */
+export const MIN_SHELL = 1;
+
+/** Store pages that the "please update" screen links to, once the apps are listed. */
+const STORE_URLS: Record<AppPlatform, string | null> = { ios: null, android: null };
+
+export type AppPlatform = "ios" | "android";
+export type Platform = "web" | AppPlatform;
+
+type CapacitorGlobal = { isPluginAvailable?: (name: string) => boolean };
+
+/** The shell's version from a user agent, or null for a browser. Also usable on the server, with the request's. */
+export function shellVersion(userAgent: string): number | null {
+  const match = SHELL_AGENT.exec(userAgent);
+  return match ? Number(match[1]) : null;
+}
+
+const userAgent = () => (typeof navigator === "undefined" ? "" : navigator.userAgent);
+
+/** Where this page runs: "web" in a browser and on the server. */
+export function currentPlatform(ua = userAgent()): Platform {
+  if (shellVersion(ua) === null) return "web";
+  return /\bAndroid\b/.test(ua) ? "android" : "ios";
+}
+
+/** Whether this page runs inside the app. */
+export const isApp = () => currentPlatform() !== "web";
+
+/** Whether the shell has a native plugin (Capacitor's name, "Haptics"): check before every native call. */
+export function hasPlugin(name: string): boolean {
+  if (typeof window === "undefined") return false;
+  const capacitor = (window as { Capacitor?: CapacitorGlobal }).Capacitor;
+  return capacitor?.isPluginAvailable?.(name) ?? false;
+}
+
+/** Whether this app is older than the web code supports. False in a browser. */
+export function shellTooOld(ua = userAgent()): boolean {
+  const version = shellVersion(ua);
+  return version !== null && version < MIN_SHELL;
+}
+
+/** The app's page in its store, for "please update"; null until it's listed. */
+export function storeUrl(platform: Platform): string | null {
+  return platform === "web" ? null : STORE_URLS[platform];
+}

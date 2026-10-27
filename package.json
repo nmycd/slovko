@@ -14,7 +14,9 @@
     "plan:spelling": "tsx scripts/plan-spelling.ts",
     "course:coverage": "tsx scripts/course-coverage.ts",
     "morph:check": "tsx scripts/morph-check.ts",
-    "model-test:check": "tsx scripts/model-test-check.ts"
+    "model-test:check": "tsx scripts/model-test-check.ts",
+    "app:assets": "tsx scripts/app-assets.ts",
+    "app:check": "tsx scripts/app-check.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

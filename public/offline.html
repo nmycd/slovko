@@ -1,0 +1,147 @@
+<!doctype html>
+<!--
+  Shown instead of a page that hasn't been kept for offline use yet (public/sw.js), and
+  by the app when it can't reach the site at all (MOBILE.md). It stands alone: no
+  scripts or fonts from the site, which may not be on the device. Its language is the
+  learner's pick (localStorage "slovko:locale"), else the device's.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbf8f1" />
+    <title>Slovko</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      html {
+        font-size: clamp(90%, 0.3213vw + 9.774px, 112.5%);
+      }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: 1.5rem;
+        box-sizing: border-box;
+        background: #fbf8f1;
+        color: #1f1e1b;
+        font-family: system-ui, sans-serif;
+        text-align: center;
+      }
+      main {
+        max-width: 24rem;
+        visibility: hidden;
+      }
+      .mark {
+        display: inline-grid;
+        place-items: center;
+        width: 3rem;
+        height: 3rem;
+        border-radius: 50%;
+        background: #b5bd68;
+        color: #3e5a3e;
+        font: 500 1.5rem Georgia, serif;
+      }
+      h1 {
+        margin: 1.25rem 0 0;
+        font: 500 1.75rem Georgia, serif;
+        color: #1f1e1b;
+      }
+      p {
+        margin: 0.75rem 0 0;
+        color: #6b6a63;
+        line-height: 1.5;
+      }
+      .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+        margin-top: 1.75rem;
+      }
+      button,
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 3rem;
+        padding: 0.75rem 1.5rem;
+        border-radius: 0.75rem;
+        box-sizing: border-box;
+        font: 600 1rem system-ui, sans-serif;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      button {
+        border: 0;
+        background: #3e5a3e;
+        color: #fbf8f1;
+      }
+      a {
+        border: 1.5px solid #d3cfc1;
+        color: #3e5a3e;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span class="mark" aria-hidden="true">S</span>
+      <h1 data-text="title">You're offline</h1>
+      <p data-text="body">This page isn't saved on this device yet. Lessons you've already opened work without a connection.</p>
+      <div class="actions">
+        <button type="button" data-text="retry" onclick="location.reload()">Try again</button>
+        <a href="/learn" data-text="learn">Back to lessons</a>
+      </div>
+    </main>
+    <script>
+      (function () {
+        var texts = {
+          uk: {
+            title: "Немає з’єднання",
+            body: "Ця сторінка ще не збережена на пристрої. Уроки, які ви вже відкривали, працюють і без інтернету.",
+            retry: "Спробувати ще раз",
+            learn: "Повернутися до уроків",
+          },
+          ru: {
+            title: "Нет соединения",
+            body: "Эта страница ещё не сохранена на устройстве. Уроки, которые вы уже открывали, работают и без интернета.",
+            retry: "Попробовать ещё раз",
+            learn: "Вернуться к урокам",
+          },
+          uz: {
+            title: "Internet aloqasi yoʻq",
+            body: "Bu sahifa hali qurilmangizda saqlanmagan. Avval ochgan darslaringiz internetsiz ham ishlaydi.",
+            retry: "Qayta urinib koʻrish",
+            learn: "Darslarga qaytish",
+          },
+          ka: {
+            title: "ინტერნეტთან კავშირი არ არის",
+            body: "ეს გვერდი ჯერ არ არის შენახული ამ მოწყობილობაზე. გაკვეთილები, რომლებიც უკვე გახსენით, ინტერნეტის გარეშეც მუშაობს.",
+            retry: "ხელახლა ცდა",
+            learn: "გაკვეთილებზე დაბრუნება",
+          },
+        };
+        var locale = null;
+        try {
+          locale = localStorage.getItem("slovko:locale");
+        } catch (e) {}
+        if (!locale) {
+          var preferred = navigator.languages || [navigator.language];
+          for (var i = 0; i < preferred.length && !locale; i++) {
+            var base = String(preferred[i]).toLowerCase().split("-")[0];
+            if (base === "en" || texts[base]) locale = base;
+          }
+        }
+        var chosen = texts[locale];
+        if (chosen) {
+          document.documentElement.lang = locale;
+          document.querySelectorAll("[data-text]").forEach(function (el) {
+            el.textContent = chosen[el.getAttribute("data-text")];
+          });
+        }
+        document.querySelector("main").style.visibility = "visible";
+      })();
+    </script>
+  </body>
+</html>

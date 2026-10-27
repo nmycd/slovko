@@ -40,6 +40,18 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   domain, Resend only delivers to your Resend account's own address. Once the
   domain is verified, set `CONTACT_FROM_EMAIL` too.
 
+### The phone app
+
+The plan, its open decisions and what the app does differently:
+[MOBILE.md](MOBILE.md).
+
+- [ ] **Install Xcode** from the Mac App Store and open it once. Only the
+  Command Line Tools are installed; the iOS simulator comes with Xcode.
+- [ ] **Decide** the open questions in MOBILE.md: approach, platforms, name and
+  bundle id, In-App Purchase or a link out, the domain first.
+- [ ] **Join the Apple Developer Program** ($99 a year) when TestFlight is
+  next; the simulator doesn't need it.
+
 ### Domain and name
 
 - [ ] **Pick and buy a domain.** slovko.com, slovko.app and slovko.sk are taken
@@ -101,6 +113,10 @@ push to `main`). After changing a Vercel environment variable, redeploy.
 - **No automated tests or CI.** Checks are `npm run validate:course`,
   `npm run i18n:sync -- --check`, `npx tsc --noEmit` and `npx eslint src`, all
   run by hand. Worth a small GitHub Actions workflow running those on push.
+- **Offline copies are new** (October 2026). A service worker (`public/sw.js`)
+  keeps pages, pictures and audio a learner has opened, for offline use. If it
+  misbehaves, the kill switch is `OFFLINE_COPIES` in
+  `src/components/service-worker.tsx` (MOBILE.md, "Offline").
 - **No error tracking.** Production errors are only visible in Vercel's logs.
   Consider Sentry (or Vercel's own tools). Usage analytics are the tester
   tables (ANALYTICS.md), nothing on pages or traffic.

@@ -128,6 +128,10 @@ export const ka: Messages = {
   "common.dismiss": "დახურვა",
   "common.error": "რაღაც შეცდომა მოხდა.",
 
+  "app.update.title": "განაახლეთ Slovko",
+  "app.update.body": "აპლიკაციის ეს ვერსია კურსთან აღარ მუშაობს. სწავლის გასაგრძელებლად დააინსტალირეთ უახლესი ვერსია. თქვენი პროგრესი შენახულია.",
+  "app.update.button": "განახლება",
+
   // Lesson player
   "lesson.quit": "გაკვეთილიდან გასვლა",
   "lesson.volume": "ხმის დონე",
