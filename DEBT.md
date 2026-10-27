@@ -233,9 +233,10 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   skips the review proposed, in `research/comparison/kk1/decisions.tsv` (local).
 - **B1 is written, not launched (October 2026).** Ten units, 270 lessons (20 of
   them reading) and about 3,900 exercises, written, reviewed, edited and
-  translated by AI through the one-pass pipeline (CONTENT-PIPELINE.md). It is kept
-  to staff (`earlyAccess: "staff"` in `src/lib/course/courses.ts`): testers see
-  its tab say "coming soon" and can't open it. What's open:
+  translated by AI through the one-pass pipeline (CONTENT-PIPELINE.md). It is open
+  to testers (`earlyAccess: "dev"` in `src/lib/course/courses.ts`, since
+  2026-10-27), not launched: everyone signed in can play it while `everyoneTests`
+  is on. What's open:
   - **The 20 reading texts are drafts,** two a unit, waiting for the owner's
     approval.
   - **Pictures and audio are made** (2026-10-27): 340 new pictures (about $17.46)

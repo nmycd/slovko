@@ -64,8 +64,8 @@ export const courses: Course[] = [
     freeUnits: 1,
     reviewFromUnit: 1,
     launched: false,
-    // Kept to the developers until the owner lets testers in ("dev") or launches it.
-    earlyAccess: "staff",
+    // Open to testers (every signed-in account while `everyoneTests` is on) until launch.
+    earlyAccess: "dev",
     soon: { title: "courses.b1.title", body: "courses.b1.body" },
   },
 ];

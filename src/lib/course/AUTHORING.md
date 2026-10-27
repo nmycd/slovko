@@ -54,8 +54,8 @@ never change. B1 works exactly like A2, with `b1` for `a2`:
   ones still need Premium): `"dev"`, the default, is dev-mode accounts (every
   signed-in tester during the tester phase), and everyone else's tab says
   "coming soon"; `"staff"` is the real developers only (`app_metadata.dev`), and
-  everyone else's tab says "coming soon" too. **B1 is kept to staff**; letting testers in is
-  one line, `earlyAccess: "dev"` on B1's entry. Launching is one line too:
+  everyone else's tab says "coming soon" too. **B1 is open to testers** (`earlyAccess:
+  "dev"`, since 2026-10-27). Launching is one line:
   `launched: true` (the pricing page then lists "The whole B1 course").
 
 ## Using the textbook (and what not to copy)
