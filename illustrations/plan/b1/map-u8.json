@@ -1,0 +1,378 @@
+{
+  "b1-u8-l1#bicykel-je-prec": {
+    "picture": "A June morning in front of Emma and Lucia's block of flats: Emma, her tote bag on her shoulder, has just come out of the front door to ride to work and stops dead by the bike stand. Between a neighbour's bike and a child's bike there is an empty gap where her pale-blue bike with the wicker basket stood last night. She claps a hand to her mouth.",
+    "book": null
+  },
+  "b1-u8-l1#ukradnut": {
+    "picture": "Late at night in front of the girls' block, under a streetlamp, every window dark: the bike thief, the hood of his dark hoodie up, quietly wheels Emma's pale-blue bike with the wicker basket away from the bike stand, glancing back over his shoulder.",
+    "book": null
+  },
+  "b1-u8-l1#choice-emma-vyjde-rano": {
+    "reuse": "b1-u8-l1#bicykel-je-prec",
+    "book": null
+  },
+  "b1-u8-l1#zamok-na-bicykel": {
+    "reuse": "b1-u8-l2#zamknut",
+    "book": null
+  },
+  "b1-u8-l1#poskodeny": {
+    "picture": "The next morning by the bike stand in front of the girls' block: Emma holds up her black bike lock in both hands, its thick cable cut clean through and the two ends hanging apart, and stares at it in disbelief.",
+    "book": null
+  },
+  "b1-u8-l1#podozrivy": {
+    "picture": "Late in the evening, seen over pani Bednárová's shoulder from her window two floors below the girls' flat: in her quilted pale-blue dressing gown, she peers through her lace curtain, frowning, at the bike thief, the hood of his dark hoodie up, who lingers by the bike stand under the streetlamp below and looks the bikes over one by one.",
+    "book": null
+  },
+  "b1-u8-l1#choice-vcera-vecer-tu-stal": {
+    "reuse": "b1-u8-l1#podozrivy",
+    "book": null
+  },
+  "b1-u8-l1#do-kelu": {
+    "reuse": "b1-u8-l1#bicykel-je-prec",
+    "book": null
+  },
+  "b1-u8-l2#nemohla-som-sa-ti-dovolat": {
+    "picture": "Split picture of a phone call nobody answers. Left: by the bike stand in front of the block, Emma, upset, holds her phone to her ear, waiting and waiting. Right: at the same moment, in a university seminar room, Lucia, dressed smartly, sits at her state exam facing three examiners at a long table; in the open bag at her feet, her phone lights up without a sound.",
+    "book": null
+  },
+  "b1-u8-l2#tichy-rezim": {
+    "picture": "In a university corridor outside the exam room, Lucia, dressed smartly for her state exam in a white blouse, a folder of notes under her arm, switches her phone to silent: on its screen, a small bell symbol with a line through it.",
+    "book": null
+  },
+  "b1-u8-l2#choice-preco-lucia-nezdvihla": {
+    "reuse": "b1-u8-l2#nemohla-som-sa-ti-dovolat",
+    "book": null
+  },
+  "b1-u8-l2#ja-som-ti-to-hovorila": {
+    "picture": "Afternoon in the kitchen of Emma and Lucia's flat: Lucia, still in her smart white blouse from her state exam, stands with her hands on her hips and her eyebrows raised. Emma, slumped at the table by the window, holds up her cut black bike lock with a sulky, guilty face.",
+    "book": null
+  },
+  "b1-u8-l2#choice-co-povie-lucia": {
+    "reuse": "b1-u8-l2#ja-som-ti-to-hovorila",
+    "book": null
+  },
+  "b1-u8-l2#pivnica": {
+    "picture": "The basement of the girls' block: a narrow, dimly lit concrete corridor lined with storerooms behind wooden slatted doors, one for each flat. Lucia holds open the door of theirs: inside are cardboard boxes, an old pair of skis, a shelf of jam jars and plenty of room for a bike. She points inside and gives Emma a meaningful look; Emma sighs.",
+    "book": null
+  },
+  "b1-u8-l2#zamknut": {
+    "picture": "A warm June evening in front of the girls' block: Emma crouches by the bike stand beside the front door and locks her pale-blue bike with the wicker basket to it with her black lock, giving the lock a tug to check it holds.",
+    "book": null
+  },
+  "b1-u8-l2#policia": {
+    "picture": "The police station in Karlova Ves from outside on a June morning: a small, plain building with a police car parked by the door, blue lights on its roof. Emma, her tote bag on her shoulder, walks up the steps to the door with a determined face.",
+    "book": null
+  },
+  "b1-u8-l3#co-sa-vam-stalo": {
+    "picture": "Inside the small police station in Karlova Ves: at the counter, the police officer looks up from her computer with a kind, attentive face as Emma, upset, tells her what has happened, her passport in her hand. A bubble above Emma shows her pale-blue bike with the wicker basket. Behind Emma, a bench by the wall and a noticeboard of blank notices.",
+    "book": null
+  },
+  "b1-u8-l3#nahlasit-kradez": {
+    "reuse": "b1-u8-l3#co-sa-vam-stalo",
+    "book": null
+  },
+  "b1-u8-l3#choice-co-povie-emma": {
+    "reuse": "b1-u8-l3#co-sa-vam-stalo",
+    "book": null
+  },
+  "b1-u8-l3#policajt": {
+    "reuse": "b1-u8-l3#co-sa-vam-stalo",
+    "book": null
+  },
+  "b1-u8-l3#doklad": {
+    "reuse": "b1-u8-l3#co-sa-vam-stalo",
+    "book": null
+  },
+  "b1-u8-l3#kde-a-kedy-sa-to-stalo": {
+    "reuse": "b1-u8-l4#vypoved",
+    "book": null
+  },
+  "b1-u8-l3#choice-kde-bol-bicykel": {
+    "reuse": "b1-u8-l2#zamknut",
+    "book": null
+  },
+  "b1-u8-l3#odcudzit": {
+    "reuse": "b1-u8-l1#ukradnut",
+    "book": null
+  },
+  "b1-u8-l3#choice-co-vam-bolo-odcudzene": {
+    "reuse": "b1-u8-l3#co-sa-vam-stalo",
+    "book": null
+  },
+  "b1-u8-l3#je-nejaka-sanca": {
+    "reuse": "b1-u8-l4#vypoved",
+    "book": null
+  },
+  "b1-u8-l4#vypoved": {
+    "picture": "At a desk in the police station in Karlova Ves, the police officer has printed out Emma's statement: she turns the sheet round on the desk and holds out a pen, and Emma, sitting opposite, reads it through carefully before she signs. Emma's passport lies open beside the computer.",
+    "book": null
+  },
+  "b1-u8-l4#choice-ste-majitelkou": {
+    "reuse": "b1-u8-l4#vypoved",
+    "book": null
+  },
+  "b1-u8-l4#choice-precitajte-si": {
+    "reuse": "b1-u8-l4#vypoved",
+    "book": null
+  },
+  "b1-u8-l4#potvrdenie-o-kradezi": {
+    "picture": "At the desk in the police station, the police officer presses a round stamp onto a printed sheet, the confirmation of the theft, and hands it across to Emma, who takes it with relief and slips it into a plastic folder for the insurance company.",
+    "book": null
+  },
+  "b1-u8-l4#oblast": {
+    "reuse": "b1-u2-l9#sidlisko",
+    "book": null
+  },
+  "b1-u8-l4#cenne-veci": {
+    "picture": "On a street in Karlova Ves, the police officer, on patrol, bends to look through the window of a parked car: on the back seat, in full view, lie a laptop, a handbag, a camera and a phone. She shakes her head disapprovingly.",
+    "book": null
+  },
+  "b1-u8-l5#pachatel": {
+    "picture": "At the desk in the police station, pani Bednárová, in her dark-green print dress with the white collar and brooch, describes the man she saw to the police officer, who types: pani Bednárová holds one hand up high to show how tall he was and touches her own cheek with the other, where his scar was. A bubble above her shows the bike thief as she remembers him, full length, his hood down: tall and slim, short dark hair, a thin moustache, a small scar on one cheek, a dark hoodie and black trousers.",
+    "book": null
+  },
+  "b1-u8-l5#stihlej-postavy": {
+    "reuse": "b1-u8-l5#pachatel",
+    "book": null
+  },
+  "b1-u8-l5#choice-svedkyna-hovori": {
+    "reuse": "b1-u8-l5#pachatel",
+    "book": null
+  },
+  "b1-u8-l5#plesaty": {
+    "picture": "In pani Bednárová's flat, pán Bednár, bald with a white fringe, bends over his old canvas tool bag looking for a screwdriver; the ceiling lamp gleams on the top of his bald head, and pani Bednárová, passing behind him, pats it fondly with a smile.",
+    "book": null
+  },
+  "b1-u8-l5#jazva": {
+    "reuse": "b1-u8-l5#pachatel",
+    "book": null
+  },
+  "b1-u8-l5#mikina-s-kapucnou": {
+    "reuse": "b1-u8-l1#podozrivy",
+    "book": null
+  },
+  "b1-u8-l6#policia-ziada-verejnost": {
+    "picture": "In the entrance hall of the girls' block, by the letterboxes, a police appeal is pinned to the noticeboard: a drawing of a man's face, with short dark hair, a thin moustache and a small scar on one cheek, above blank lines. Neighbours on their way out stop to look at it, and pani Bednárová taps the drawing knowingly.",
+    "book": null
+  },
+  "b1-u8-l6#choice-zavolajte-nam-kedykolvek": {
+    "reuse": "b1-u8-l6#policia-ziada-verejnost",
+    "book": null
+  },
+  "b1-u8-l7#kavovar": {
+    "picture": "Evening in the living room of Marek's flat: at the table by the big window, Marek, in his red flannel shirt, beams at his laptop. On the screen, a big, shiny professional coffee machine with two spouts, beside a big red sticker with a percent symbol. A bubble above him shows the same machine on the counter of his new bistro, steaming.",
+    "book": null
+  },
+  "b1-u8-l7#podvod": {
+    "picture": "In the living room of Marek's flat, a week later: Marek stares at his laptop in dismay, his bank card in his hand; where the e-shop was, the screen shows only a blank page with a sad-face symbol. Veronika, behind him with her arms folded, shakes her head.",
+    "book": null
+  },
+  "b1-u8-l7#choice-co-sa-stalo-marekovi": {
+    "reuse": "b1-u8-l7#podvod",
+    "book": null
+  },
+  "b1-u8-l7#oklamat": {
+    "reuse": "b1-u8-l7#podvod",
+    "book": null
+  },
+  "b1-u8-l7#zablokovat-kartu": {
+    "picture": "In Marek's flat, Marek, his phone pressed to his ear, calls his bank and holds up his bank card; a bubble above him shows the card with a big padlock across it. Veronika, beside him, nods firmly.",
+    "book": null
+  },
+  "b1-u8-l7#choice-marek-vola-do-banky": {
+    "reuse": "b1-u8-l7#zablokovat-kartu",
+    "book": null
+  },
+  "b1-u8-l7#trestne-oznamenie": {
+    "picture": "At the counter of a police station, Marek, in his red flannel shirt, hands a police officer, a grey-haired man of about 55 in the police's dark-blue uniform with a light-blue shirt, a folder of printed e-mails and screenshots of the e-shop. The officer pats a tall pile of similar folders on the counter beside him: Marek isn't the first.",
+    "book": null
+  },
+  "b1-u8-l7#obet": {
+    "reuse": "b1-u8-l7#trestne-oznamenie",
+    "book": null
+  },
+  "b1-u8-l8#choice-zavolam-vam": {
+    "reuse": "b1-u8-l4#vypoved",
+    "book": null
+  },
+  "b1-u8-l9#bulvar": {
+    "picture": "At a newspaper kiosk on a street corner, Lucia holds up two newspapers side by side and compares them, one eyebrow raised: in her left hand a tabloid, its front page a jumble of huge red headline bars, nothing legible, and a big dramatic photo of flashing police lights; in her right a serious daily with neat grey columns and one small photo.",
+    "book": null
+  },
+  "b1-u8-l9#lupez": {
+    "picture": "A street in Petržalka among tall blocks of flats: outside a bank branch, two police cars with blue lights flashing and a strip of red-and-white police tape across the door. A police officer takes notes from a bank clerk, a young woman, shaken but unhurt; curious passers-by stop on the pavement to look.",
+    "book": null
+  },
+  "b1-u8-l9#choice-v-petrzalke-prepadli": {
+    "reuse": "b1-u8-l9#lupez",
+    "book": null
+  },
+  "b1-u8-l9#pobocka": {
+    "reuse": "b1-u6-l6#pobocka",
+    "book": null
+  },
+  "b1-u8-l9#financna-hotovost": {
+    "reuse": "a2-u7-l12#bankomat",
+    "book": null
+  },
+  "b1-u8-l9#choice-ktora-veta-je-zo": {
+    "reuse": "b1-u8-l9#bulvar",
+    "book": null
+  },
+  "b1-u8-l10#kradez-zlodej-lupez-lupic": {
+    "reuse": "b1-u8-l1#ukradnut",
+    "book": null
+  },
+  "b1-u8-l10#podvodnik": {
+    "reuse": "b1-u8-l11#sud",
+    "book": null
+  },
+  "b1-u8-l10#vrazda-vrah": {
+    "reuse": "b1-u8-l10#choice-mama-najradsej-cita",
+    "book": null
+  },
+  "b1-u8-l10#choice-mama-najradsej-cita": {
+    "picture": "Evening in the Šimkos' living room in Žilina: Lucia's mum, curled up in the corner of the sofa, reads a thick detective novel with a dark cover, gripped, biting her lip as she turns the page. Her tea has gone cold on the table beside a pile of more detective novels.",
+    "book": null
+  },
+  "b1-u8-l10#kradez-bicykla": {
+    "reuse": "b1-u8-l1#ukradnut",
+    "book": null
+  },
+  "b1-u8-l11#sud": {
+    "picture": "A wood-panelled courtroom: the judge, a woman of about 55 with short grey hair and rimless glasses, in a black robe, sits at the raised bench. An elderly woman in a neat grey coat stands at the witness stand and testifies, pointing at the accused, a man of about 40 with slicked-back fair hair in a shiny grey suit, who sits beside his lawyer, a young man in a dark suit. In the public seats at the back, Lucia takes notes in her notebook.",
+    "book": null
+  },
+  "b1-u8-l11#sudca": {
+    "picture": "In the wood-panelled courtroom, the judge, a woman of about 55 with short grey hair and rimless glasses, in a black robe, stands at the raised bench and reads out the verdict from a sheet of paper. The accused, a man of about 40 with slicked-back fair hair in a shiny grey suit, stands before her with his head bowed, his lawyer, a young man in a dark suit, beside him.",
+    "book": null
+  },
+  "b1-u8-l11#pravnik": {
+    "reuse": "b1-u8-l11#sud",
+    "book": null
+  },
+  "b1-u8-l11#choice-kto-rozhoduje": {
+    "reuse": "b1-u8-l11#sudca",
+    "book": null
+  },
+  "b1-u8-l11#choice-co-robil-muz": {
+    "reuse": "b1-u8-l11#sud",
+    "book": null
+  },
+  "b1-u8-l11#obvineny-z-podvodu": {
+    "reuse": "b1-u8-l11#sud",
+    "book": null
+  },
+  "b1-u8-l11#svedcit": {
+    "reuse": "b1-u8-l11#sud",
+    "book": null
+  },
+  "b1-u8-l11#vinny": {
+    "reuse": "b1-u8-l11#sudca",
+    "book": null
+  },
+  "b1-u8-l11#odsudit": {
+    "reuse": "b1-u8-l11#sudca",
+    "book": null
+  },
+  "b1-u8-l11#choice-nikto-nie-je-nad": {
+    "reuse": "b1-u8-l11#sudca",
+    "book": null
+  },
+  "b1-u8-l14#choice-pani-walshova": {
+    "reuse": "b1-u8-l14#garaz",
+    "book": null
+  },
+  "b1-u8-l14#garaz": {
+    "picture": "In Dúbravka, in a row of garages, one garage door is rolled up: inside, about thirty bikes are crammed together, wheels and handlebars tangled. Two uniformed police officers carry bikes out, and the police officer, her phone to her ear and smiling, lifts Emma's pale-blue bike with the wicker basket out of the heap.",
+    "book": null
+  },
+  "b1-u8-l14#zadrzat": {
+    "picture": "A car park among the tall blocks of Petržalka: the bike thief, in his dark hoodie, has brought a bike to sell to a buyer who answered his online ad. The buyer, a plain-clothes police officer, a broad young man in jeans and a T-shirt, holds up his police badge, and two uniformed officers step up on either side of the thief, who freezes, his hands still on the handlebars and his face falling.",
+    "book": null
+  },
+  "b1-u8-l14#dobre-to-dopadlo": {
+    "picture": "A sunny June afternoon in front of the girls' block: Emma has her pale-blue bike back, a little scratched, its wicker basket slightly bent. Beaming, she hugs pani Bednárová, who pats her back, pleased and a little embarrassed, while Lucia, holding the bike, laughs beside them.",
+    "book": null
+  },
+  "b1-u8-l14#podozrivy-z-kradeze": {
+    "reuse": "b1-u8-l14#zadrzat",
+    "book": null
+  },
+  "b1-u8-l14#choice-ktory-titulok": {
+    "reuse": "b1-u8-l9#bulvar",
+    "book": null
+  },
+  "b1-u8-l15#choice-na-zaciatku-knihy": {
+    "reuse": "b1-u8-l10#choice-mama-najradsej-cita",
+    "book": null
+  },
+  "b1-u8-l17#zbojnik": {
+    "picture": "Long ago, high in the wooded mountains of Slovak legend: a young outlaw in a white linen shirt with wide sleeves, a broad leather belt, tight trousers and a black hat with a feather, a long-handled shepherd's axe over his shoulder, stands on a rock above a forest valley; behind him, his band of outlaws sit round a campfire among the pines.",
+    "book": null
+  },
+  "b1-u8-l17#povest": {
+    "picture": "At home in the village, Samko lies on his tummy on the sofa, for once without his tablet, reading a big picture book of old Slovak legends. A bubble above the book shows outlaws in white linen shirts and feathered hats taking a bag of gold coins from a fat, rich lord in a carriage and handing the coins to poor villagers outside their cottages.",
+    "book": null
+  },
+  "b1-u8-l17#choice-co-robili-zbojnici": {
+    "reuse": "b1-u8-l17#povest",
+    "book": null
+  },
+  "b1-u8-l17#dej-filmu": {
+    "reuse": "b1-u8-l17#v-hlavnej-ulohe",
+    "book": null
+  },
+  "b1-u8-l17#v-hlavnej-ulohe": {
+    "picture": "In a dark cinema, Tomáš and Bara sit side by side with a box of popcorn between them. On the big screen, the film's hero, a handsome actor with long dark hair, in a white linen shirt and a black hat with a feather, gallops on a horse through a mountain forest. Bara watches spellbound; Tomáš has stopped eating his popcorn.",
+    "book": null
+  },
+  "b1-u8-l17#hrdina": {
+    "reuse": "b1-u8-l17#v-hlavnej-ulohe",
+    "book": null
+  },
+  "b1-u8-l17#choice-ako-sa-ti-pacil": {
+    "reuse": "b1-u8-l17#v-hlavnej-ulohe",
+    "book": null
+  },
+  "b1-u8-l18#vreckar": {
+    "picture": "On a crowded tram in Bratislava, passengers pressed together and holding the straps: a young man in a cap slips two fingers into the open backpack of a tourist absorbed in his city map and lifts out his wallet. Beside them, Emma holds her tote bag in front of her with both arms and has spotted him.",
+    "book": null
+  },
+  "b1-u8-l18#penazenka": {
+    "reuse": "b1-u8-l18#choice-co-sa-stalo-bare",
+    "book": null
+  },
+  "b1-u8-l18#choice-co-sa-stalo-bare": {
+    "picture": "A big, busy railway station in Vienna on a June evening: on the platform, Bara, in her navy dress with small white dots, searches through her open handbag in dismay; a bubble shows what is missing: her purse, with her cards and ID card in it. Tomáš, beside her with their bags, watches their train pull out of the station without them.",
+    "book": null
+  },
+  "b1-u8-l18#ma-dlhe-prsty": {
+    "reuse": "b1-u8-l18#vreckar",
+    "book": null
+  },
+  "b1-u8-l18#choice-pozor-na-neho": {
+    "reuse": "b1-u8-l18#vreckar",
+    "book": null
+  },
+  "b1-u8-l18#tlacenica": {
+    "reuse": "b1-u8-l18#vreckar",
+    "book": null
+  },
+  "b1-u8-l18#chranit-sa-pred": {
+    "reuse": "b1-u8-l18#vreckar",
+    "book": null
+  },
+  "b1-u8-l18#choice-na-policii-jej-dali": {
+    "reuse": "b1-u8-l18#choice-co-sa-stalo-bare",
+    "book": null
+  },
+  "b1-u8-l20#choice-prisla-som-nahlasit": {
+    "reuse": "b1-u8-l3#co-sa-vam-stalo",
+    "book": null
+  },
+  "b1-u8-l20#choice-ma-dlhe-prsty": {
+    "reuse": "b1-u8-l18#vreckar",
+    "book": null
+  }
+}

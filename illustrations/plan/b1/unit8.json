@@ -1,0 +1,758 @@
+{
+  "unit": "b1-u8",
+  "pictures": 34,
+  "items": [
+    {
+      "lesson": "b1-u8-l1",
+      "exercise": "bicykel-je-prec",
+      "type": "intro",
+      "text": "Bicykel je preč! = The bike's gone!",
+      "picture": "A June morning in front of Emma and Lucia's block of flats: Emma, her tote bag on her shoulder, has just come out of the front door to ride to work and stops dead by the bike stand. Between a neighbour's bike and a child's bike there is an empty gap where her pale-blue bike with the wicker basket stood last night. She claps a hand to her mouth.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l1",
+      "exercise": "ukradnut",
+      "type": "intro",
+      "text": "ukradnúť = to steal",
+      "picture": "Late at night in front of the girls' block, under a streetlamp, every window dark: the bike thief, the hood of his dark hoodie up, quietly wheels Emma's pale-blue bike with the wicker basket away from the bike stand, glancing back over his shoulder.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l1",
+      "exercise": "choice-emma-vyjde-rano",
+      "type": "choice",
+      "text": "Emma comes out of the block in the morning, and her bike isn't there. What does she say?",
+      "reuse": "b1-u8-l1#bicykel-je-prec",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l1",
+      "exercise": "zamok-na-bicykel",
+      "type": "intro",
+      "text": "zámok na bicykel = bike lock",
+      "reuse": "b1-u8-l2#zamknut",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l1",
+      "exercise": "poskodeny",
+      "type": "intro",
+      "text": "poškodený = damaged",
+      "picture": "The next morning by the bike stand in front of the girls' block: Emma holds up her black bike lock in both hands, its thick cable cut clean through and the two ends hanging apart, and stares at it in disbelief.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l1",
+      "exercise": "podozrivy",
+      "type": "intro",
+      "text": "podozrivý = suspicious",
+      "picture": "Late in the evening, seen over pani Bednárová's shoulder from her window two floors below the girls' flat: in her quilted pale-blue dressing gown, she peers through her lace curtain, frowning, at the bike thief, the hood of his dark hoodie up, who lingers by the bike stand under the streetlamp below and looks the bikes over one by one.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l1",
+      "exercise": "choice-vcera-vecer-tu-stal",
+      "type": "choice",
+      "text": "Včera večer tu stál nejaký podozrivý muž. Pozeral sa na bicykle. What did pani Bednárová see last night?",
+      "reuse": "b1-u8-l1#podozrivy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l1",
+      "exercise": "do-kelu",
+      "type": "intro",
+      "text": "Do kelu! = Damn it!",
+      "reuse": "b1-u8-l1#bicykel-je-prec",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l2",
+      "exercise": "nemohla-som-sa-ti-dovolat",
+      "type": "intro",
+      "text": "Nemohla som sa ti dovolať. = I couldn't get through to you. (a woman speaking)",
+      "picture": "Split picture of a phone call nobody answers. Left: by the bike stand in front of the block, Emma, upset, holds her phone to her ear, waiting and waiting. Right: at the same moment, in a university seminar room, Lucia, dressed smartly, sits at her state exam facing three examiners at a long table; in the open bag at her feet, her phone lights up without a sound.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l2",
+      "exercise": "tichy-rezim",
+      "type": "intro",
+      "text": "tichý režim = silent mode",
+      "picture": "In a university corridor outside the exam room, Lucia, dressed smartly for her state exam in a white blouse, a folder of notes under her arm, switches her phone to silent: on its screen, a small bell symbol with a line through it.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l2",
+      "exercise": "choice-preco-lucia-nezdvihla",
+      "type": "choice",
+      "text": "Prepáč, mala som štátnu skúšku. Prepla som mobil na tichý režim. Why didn't Lucia answer the phone?",
+      "reuse": "b1-u8-l2#nemohla-som-sa-ti-dovolat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l2",
+      "exercise": "ja-som-ti-to-hovorila",
+      "type": "intro",
+      "text": "Ja som ti to hovorila! = I told you so!",
+      "picture": "Afternoon in the kitchen of Emma and Lucia's flat: Lucia, still in her smart white blouse from her state exam, stands with her hands on her hips and her eyebrows raised. Emma, slumped at the table by the window, holds up her cut black bike lock with a sulky, guilty face.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l2",
+      "exercise": "choice-co-povie-lucia",
+      "type": "choice",
+      "text": "Lucia had warned Emma not to leave her bike outside. What does she say now?",
+      "reuse": "b1-u8-l2#ja-som-ti-to-hovorila",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l2",
+      "exercise": "pivnica",
+      "type": "intro",
+      "text": "pivnica = cellar",
+      "picture": "The basement of the girls' block: a narrow, dimly lit concrete corridor lined with storerooms behind wooden slatted doors, one for each flat. Lucia holds open the door of theirs: inside are cardboard boxes, an old pair of skis, a shelf of jam jars and plenty of room for a bike. She points inside and gives Emma a meaningful look; Emma sighs.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l2",
+      "exercise": "zamknut",
+      "type": "intro",
+      "text": "zamknúť = to lock",
+      "picture": "A warm June evening in front of the girls' block: Emma crouches by the bike stand beside the front door and locks her pale-blue bike with the wicker basket to it with her black lock, giving the lock a tug to check it holds.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l2",
+      "exercise": "policia",
+      "type": "intro",
+      "text": "polícia = the police",
+      "picture": "The police station in Karlova Ves from outside on a June morning: a small, plain building with a police car parked by the door, blue lights on its roof. Emma, her tote bag on her shoulder, walks up the steps to the door with a determined face.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l3",
+      "exercise": "co-sa-vam-stalo",
+      "type": "intro",
+      "text": "Čo sa vám stalo? = What's happened (to you)?",
+      "picture": "Inside the small police station in Karlova Ves: at the counter, the police officer looks up from her computer with a kind, attentive face as Emma, upset, tells her what has happened, her passport in her hand. A bubble above Emma shows her pale-blue bike with the wicker basket. Behind Emma, a bench by the wall and a noticeboard of blank notices.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l3",
+      "exercise": "nahlasit-kradez",
+      "type": "intro",
+      "text": "nahlásiť krádež = to report a theft",
+      "reuse": "b1-u8-l3#co-sa-vam-stalo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l3",
+      "exercise": "choice-co-povie-emma",
+      "type": "choice",
+      "text": "Dobrý deň. Čo sa vám stalo? The officer asks Emma what has happened. What does she say?",
+      "reuse": "b1-u8-l3#co-sa-vam-stalo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l3",
+      "exercise": "policajt",
+      "type": "intro",
+      "text": "policajt = police officer",
+      "reuse": "b1-u8-l3#co-sa-vam-stalo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l3",
+      "exercise": "doklad",
+      "type": "intro",
+      "text": "doklad = document, ID",
+      "reuse": "b1-u8-l3#co-sa-vam-stalo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l3",
+      "exercise": "kde-a-kedy-sa-to-stalo",
+      "type": "intro",
+      "text": "Kde a kedy sa to stalo? = Where and when did it happen?",
+      "reuse": "b1-u8-l4#vypoved",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l3",
+      "exercise": "choice-kde-bol-bicykel",
+      "type": "choice",
+      "text": "Bol zamknutý pred domom na Lipovej ulici. Where was the bike?",
+      "reuse": "b1-u8-l2#zamknut",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l3",
+      "exercise": "odcudzit",
+      "type": "intro",
+      "text": "odcudziť = to steal (official)",
+      "reuse": "b1-u8-l1#ukradnut",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l3",
+      "exercise": "choice-co-vam-bolo-odcudzene",
+      "type": "choice",
+      "text": "Čo vám bolo odcudzené? The officer asks Emma this. What does she answer?",
+      "reuse": "b1-u8-l3#co-sa-vam-stalo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l3",
+      "exercise": "je-nejaka-sanca",
+      "type": "intro",
+      "text": "Je nejaká šanca, že ho ešte uvidím? = Is there any chance I'll see it again?",
+      "reuse": "b1-u8-l4#vypoved",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l4",
+      "exercise": "vypoved",
+      "type": "intro",
+      "text": "výpoveď na polícii = statement to the police",
+      "picture": "At a desk in the police station in Karlova Ves, the police officer has printed out Emma's statement: she turns the sheet round on the desk and holds out a pen, and Emma, sitting opposite, reads it through carefully before she signs. Emma's passport lies open beside the computer.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l4",
+      "exercise": "choice-ste-majitelkou",
+      "type": "choice",
+      "text": "The officer asks: „Ste majiteľkou bicykla?“ What does she want to know?",
+      "reuse": "b1-u8-l4#vypoved",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l4",
+      "exercise": "choice-precitajte-si",
+      "type": "choice",
+      "text": "Prečítajte si výpoveď a podpíšte ju, prosím. What does the officer ask Emma to do?",
+      "reuse": "b1-u8-l4#vypoved",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l4",
+      "exercise": "potvrdenie-o-kradezi",
+      "type": "intro",
+      "text": "potvrdenie o krádeži = confirmation of the theft",
+      "picture": "At the desk in the police station, the police officer presses a round stamp onto a printed sheet, the confirmation of the theft, and hands it across to Emma, who takes it with relief and slips it into a plastic folder for the insurance company.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l4",
+      "exercise": "oblast",
+      "type": "intro",
+      "text": "oblasť = area",
+      "reuse": "b1-u2-l9#sidlisko",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l4",
+      "exercise": "cenne-veci",
+      "type": "intro",
+      "text": "cenné veci = valuables",
+      "picture": "On a street in Karlova Ves, the police officer, on patrol, bends to look through the window of a parked car: on the back seat, in full view, lie a laptop, a handbag, a camera and a phone. She shakes her head disapprovingly.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l5",
+      "exercise": "pachatel",
+      "type": "intro",
+      "text": "páchateľ = offender, perpetrator",
+      "picture": "At the desk in the police station, pani Bednárová, in her dark-green print dress with the white collar and brooch, describes the man she saw to the police officer, who types: pani Bednárová holds one hand up high to show how tall he was and touches her own cheek with the other, where his scar was. A bubble above her shows the bike thief as she remembers him, full length, his hood down: tall and slim, short dark hair, a thin moustache, a small scar on one cheek, a dark hoodie and black trousers.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l5",
+      "exercise": "stihlej-postavy",
+      "type": "intro",
+      "text": "štíhlej postavy = of slim build",
+      "reuse": "b1-u8-l5#pachatel",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l5",
+      "exercise": "choice-svedkyna-hovori",
+      "type": "choice",
+      "text": "Bol vysoký asi 180 centimetrov, štíhlej postavy, mal krátke tmavé vlasy. How does pani Bednárová describe the man?",
+      "reuse": "b1-u8-l5#pachatel",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l5",
+      "exercise": "plesaty",
+      "type": "intro",
+      "text": "plešatý = bald",
+      "picture": "In pani Bednárová's flat, pán Bednár, bald with a white fringe, bends over his old canvas tool bag looking for a screwdriver; the ceiling lamp gleams on the top of his bald head, and pani Bednárová, passing behind him, pats it fondly with a smile.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l5",
+      "exercise": "jazva",
+      "type": "intro",
+      "text": "jazva = scar",
+      "reuse": "b1-u8-l5#pachatel",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l5",
+      "exercise": "mikina-s-kapucnou",
+      "type": "intro",
+      "text": "mikina s kapucňou = hoodie",
+      "reuse": "b1-u8-l1#podozrivy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l6",
+      "exercise": "policia-ziada-verejnost",
+      "type": "intro",
+      "text": "Polícia žiada verejnosť o pomoc. = The police are asking the public for help.",
+      "picture": "In the entrance hall of the girls' block, by the letterboxes, a police appeal is pinned to the noticeboard: a drawing of a man's face, with short dark hair, a thin moustache and a small scar on one cheek, above blank lines. Neighbours on their way out stop to look at it, and pani Bednárová taps the drawing knowingly.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l6",
+      "exercise": "choice-zavolajte-nam-kedykolvek",
+      "type": "choice",
+      "text": "Zavolajte nám kedykoľvek. What does this mean?",
+      "reuse": "b1-u8-l6#policia-ziada-verejnost",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l7",
+      "exercise": "kavovar",
+      "type": "intro",
+      "text": "kávovar = coffee machine",
+      "picture": "Evening in the living room of Marek's flat: at the table by the big window, Marek, in his red flannel shirt, beams at his laptop. On the screen, a big, shiny professional coffee machine with two spouts, beside a big red sticker with a percent symbol. A bubble above him shows the same machine on the counter of his new bistro, steaming.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l7",
+      "exercise": "podvod",
+      "type": "intro",
+      "text": "podvod = fraud, scam",
+      "picture": "In the living room of Marek's flat, a week later: Marek stares at his laptop in dismay, his bank card in his hand; where the e-shop was, the screen shows only a blank page with a sad-face symbol. Veronika, behind him with her arms folded, shakes her head.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l7",
+      "exercise": "choice-co-sa-stalo-marekovi",
+      "type": "choice",
+      "text": "Marek zaplatil za kávovar kartou, ale kávovar neprišiel a e-shop zmizol. What happened to Marek?",
+      "reuse": "b1-u8-l7#podvod",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l7",
+      "exercise": "oklamat",
+      "type": "intro",
+      "text": "oklamať = to deceive, to take in",
+      "reuse": "b1-u8-l7#podvod",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l7",
+      "exercise": "zablokovat-kartu",
+      "type": "intro",
+      "text": "zablokovať kartu = to block a card",
+      "picture": "In Marek's flat, Marek, his phone pressed to his ear, calls his bank and holds up his bank card; a bubble above him shows the card with a big padlock across it. Veronika, beside him, nods firmly.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l7",
+      "exercise": "choice-marek-vola-do-banky",
+      "type": "choice",
+      "text": "Marek calls his bank. What does he say?",
+      "reuse": "b1-u8-l7#zablokovat-kartu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l7",
+      "exercise": "trestne-oznamenie",
+      "type": "intro",
+      "text": "trestné oznámenie = criminal complaint",
+      "picture": "At the counter of a police station, Marek, in his red flannel shirt, hands a police officer, a grey-haired man of about 55 in the police's dark-blue uniform with a light-blue shirt, a folder of printed e-mails and screenshots of the e-shop. The officer pats a tall pile of similar folders on the counter beside him: Marek isn't the first.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l7",
+      "exercise": "obet",
+      "type": "intro",
+      "text": "obeť = victim",
+      "reuse": "b1-u8-l7#trestne-oznamenie",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l8",
+      "exercise": "choice-zavolam-vam",
+      "type": "choice",
+      "text": "The officer said: „Zavolám vám, keď niečo zistíme.“ How does Emma pass it on?",
+      "reuse": "b1-u8-l4#vypoved",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l9",
+      "exercise": "bulvar",
+      "type": "intro",
+      "text": "bulvár = the tabloids",
+      "picture": "At a newspaper kiosk on a street corner, Lucia holds up two newspapers side by side and compares them, one eyebrow raised: in her left hand a tabloid, its front page a jumble of huge red headline bars, nothing legible, and a big dramatic photo of flashing police lights; in her right a serious daily with neat grey columns and one small photo.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l9",
+      "exercise": "lupez",
+      "type": "intro",
+      "text": "lúpež = robbery",
+      "picture": "A street in Petržalka among tall blocks of flats: outside a bank branch, two police cars with blue lights flashing and a strip of red-and-white police tape across the door. A police officer takes notes from a bank clerk, a young woman, shaken but unhurt; curious passers-by stop on the pavement to look.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l9",
+      "exercise": "choice-v-petrzalke-prepadli",
+      "type": "choice",
+      "text": "V Petržalke prepadli banku. What happened in Petržalka?",
+      "reuse": "b1-u8-l9#lupez",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l9",
+      "exercise": "pobocka",
+      "type": "intro",
+      "text": "pobočka = branch",
+      "reuse": "b1-u6-l6#pobocka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l9",
+      "exercise": "financna-hotovost",
+      "type": "intro",
+      "text": "finančná hotovosť = cash (formal)",
+      "reuse": "a2-u7-l12#bankomat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l9",
+      "exercise": "choice-ktora-veta-je-zo",
+      "type": "choice",
+      "text": "Which sentence is from the serious daily?",
+      "reuse": "b1-u8-l9#bulvar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l10",
+      "exercise": "kradez-zlodej-lupez-lupic",
+      "type": "intro",
+      "text": "krádež – zlodej, lúpež – lupič = theft – thief, robbery – robber",
+      "reuse": "b1-u8-l1#ukradnut",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l10",
+      "exercise": "podvodnik",
+      "type": "intro",
+      "text": "podvodník = fraudster",
+      "reuse": "b1-u8-l11#sud",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l10",
+      "exercise": "vrazda-vrah",
+      "type": "intro",
+      "text": "vražda – vrah = murder – murderer",
+      "reuse": "b1-u8-l10#choice-mama-najradsej-cita",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l10",
+      "exercise": "choice-mama-najradsej-cita",
+      "type": "choice",
+      "text": "Mama najradšej číta detektívky. Vždy chce vedieť, kto je vrah. What does Lucia's mum like reading?",
+      "picture": "Evening in the Šimkos' living room in Žilina: Lucia's mum, curled up in the corner of the sofa, reads a thick detective novel with a dark cover, gripped, biting her lip as she turns the page. Her tea has gone cold on the table beside a pile of more detective novels.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l10",
+      "exercise": "kradez-bicykla",
+      "type": "intro",
+      "text": "krádež bicykla = bike theft",
+      "reuse": "b1-u8-l1#ukradnut",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l11",
+      "exercise": "sud",
+      "type": "intro",
+      "text": "súd = court",
+      "picture": "A wood-panelled courtroom: the judge, a woman of about 55 with short grey hair and rimless glasses, in a black robe, sits at the raised bench. An elderly woman in a neat grey coat stands at the witness stand and testifies, pointing at the accused, a man of about 40 with slicked-back fair hair in a shiny grey suit, who sits beside his lawyer, a young man in a dark suit. In the public seats at the back, Lucia takes notes in her notebook.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l11",
+      "exercise": "sudca",
+      "type": "intro",
+      "text": "sudca = judge",
+      "picture": "In the wood-panelled courtroom, the judge, a woman of about 55 with short grey hair and rimless glasses, in a black robe, stands at the raised bench and reads out the verdict from a sheet of paper. The accused, a man of about 40 with slicked-back fair hair in a shiny grey suit, stands before her with his head bowed, his lawyer, a young man in a dark suit, beside him.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l11",
+      "exercise": "pravnik",
+      "type": "intro",
+      "text": "právnik = lawyer",
+      "reuse": "b1-u8-l11#sud",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l11",
+      "exercise": "choice-kto-rozhoduje",
+      "type": "choice",
+      "text": "Who decides in court?",
+      "reuse": "b1-u8-l11#sudca",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l11",
+      "exercise": "choice-co-robil-muz",
+      "type": "choice",
+      "text": "Telefonoval starým ľuďom, tvrdil, že je ich vnuk, a žiadal od nich peniaze. What did the man in court do?",
+      "reuse": "b1-u8-l11#sud",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l11",
+      "exercise": "obvineny-z-podvodu",
+      "type": "intro",
+      "text": "obvinený z podvodu = charged with fraud",
+      "reuse": "b1-u8-l11#sud",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l11",
+      "exercise": "svedcit",
+      "type": "intro",
+      "text": "svedčiť = to testify",
+      "reuse": "b1-u8-l11#sud",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l11",
+      "exercise": "vinny",
+      "type": "intro",
+      "text": "vinný = guilty",
+      "reuse": "b1-u8-l11#sudca",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l11",
+      "exercise": "odsudit",
+      "type": "intro",
+      "text": "odsúdiť = to sentence, to convict",
+      "reuse": "b1-u8-l11#sudca",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l11",
+      "exercise": "choice-nikto-nie-je-nad",
+      "type": "choice",
+      "text": "Nikto nie je nad zákonom. What does this mean?",
+      "reuse": "b1-u8-l11#sudca",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l14",
+      "exercise": "choice-pani-walshova",
+      "type": "choice",
+      "text": "Pani Walshová? Máme pre vás dobrú správu. Našli sme váš bicykel. Why is the police officer calling Emma?",
+      "reuse": "b1-u8-l14#garaz",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l14",
+      "exercise": "garaz",
+      "type": "intro",
+      "text": "garáž = garage",
+      "picture": "In Dúbravka, in a row of garages, one garage door is rolled up: inside, about thirty bikes are crammed together, wheels and handlebars tangled. Two uniformed police officers carry bikes out, and the police officer, her phone to her ear and smiling, lifts Emma's pale-blue bike with the wicker basket out of the heap.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l14",
+      "exercise": "zadrzat",
+      "type": "intro",
+      "text": "zadržať = to detain",
+      "picture": "A car park among the tall blocks of Petržalka: the bike thief, in his dark hoodie, has brought a bike to sell to a buyer who answered his online ad. The buyer, a plain-clothes police officer, a broad young man in jeans and a T-shirt, holds up his police badge, and two uniformed officers step up on either side of the thief, who freezes, his hands still on the handlebars and his face falling.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l14",
+      "exercise": "dobre-to-dopadlo",
+      "type": "intro",
+      "text": "Dobre to dopadlo. = It turned out well.",
+      "picture": "A sunny June afternoon in front of the girls' block: Emma has her pale-blue bike back, a little scratched, its wicker basket slightly bent. Beaming, she hugs pani Bednárová, who pats her back, pleased and a little embarrassed, while Lucia, holding the bike, laughs beside them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l14",
+      "exercise": "podozrivy-z-kradeze",
+      "type": "intro",
+      "text": "podozrivý z krádeže = suspected of theft",
+      "reuse": "b1-u8-l14#zadrzat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l14",
+      "exercise": "choice-ktory-titulok",
+      "type": "choice",
+      "text": "Which headline is from a tabloid site?",
+      "reuse": "b1-u8-l9#bulvar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l15",
+      "exercise": "choice-na-zaciatku-knihy",
+      "type": "choice",
+      "text": "Na začiatku knihy unesú syna jedného podnikateľa. In Lucia's mum's detective novel, what happens at the start?",
+      "reuse": "b1-u8-l10#choice-mama-najradsej-cita",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l17",
+      "exercise": "zbojnik",
+      "type": "intro",
+      "text": "zbojník = outlaw, highwayman",
+      "picture": "Long ago, high in the wooded mountains of Slovak legend: a young outlaw in a white linen shirt with wide sleeves, a broad leather belt, tight trousers and a black hat with a feather, a long-handled shepherd's axe over his shoulder, stands on a rock above a forest valley; behind him, his band of outlaws sit round a campfire among the pines.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l17",
+      "exercise": "povest",
+      "type": "intro",
+      "text": "povesť = legend, folk tale",
+      "picture": "At home in the village, Samko lies on his tummy on the sofa, for once without his tablet, reading a big picture book of old Slovak legends. A bubble above the book shows outlaws in white linen shirts and feathered hats taking a bag of gold coins from a fat, rich lord in a carriage and handing the coins to poor villagers outside their cottages.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l17",
+      "exercise": "choice-co-robili-zbojnici",
+      "type": "choice",
+      "text": "Brali bohatým a dávali chudobným. What did the outlaws do, according to the legend?",
+      "reuse": "b1-u8-l17#povest",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l17",
+      "exercise": "dej-filmu",
+      "type": "intro",
+      "text": "dej filmu = the plot of the film",
+      "reuse": "b1-u8-l17#v-hlavnej-ulohe",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l17",
+      "exercise": "v-hlavnej-ulohe",
+      "type": "intro",
+      "text": "v hlavnej úlohe = in the lead role",
+      "picture": "In a dark cinema, Tomáš and Bara sit side by side with a box of popcorn between them. On the big screen, the film's hero, a handsome actor with long dark hair, in a white linen shirt and a black hat with a feather, gallops on a horse through a mountain forest. Bara watches spellbound; Tomáš has stopped eating his popcorn.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l17",
+      "exercise": "hrdina",
+      "type": "intro",
+      "text": "hrdina = hero",
+      "reuse": "b1-u8-l17#v-hlavnej-ulohe",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l17",
+      "exercise": "choice-ako-sa-ti-pacil",
+      "type": "choice",
+      "text": "Bara asks Tomáš what he thought of the film. Which answer gives a reason?",
+      "reuse": "b1-u8-l17#v-hlavnej-ulohe",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l18",
+      "exercise": "vreckar",
+      "type": "intro",
+      "text": "vreckár = pickpocket",
+      "picture": "On a crowded tram in Bratislava, passengers pressed together and holding the straps: a young man in a cap slips two fingers into the open backpack of a tourist absorbed in his city map and lifts out his wallet. Beside them, Emma holds her tote bag in front of her with both arms and has spotted him.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l18",
+      "exercise": "penazenka",
+      "type": "intro",
+      "text": "peňaženka = purse, wallet",
+      "reuse": "b1-u8-l18#choice-co-sa-stalo-bare",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l18",
+      "exercise": "choice-co-sa-stalo-bare",
+      "type": "choice",
+      "text": "Na stanici vo Viedni jej niekto ukradol peňaženku a zmeškali sme vlak. What happened to Bara in Vienna?",
+      "picture": "A big, busy railway station in Vienna on a June evening: on the platform, Bara, in her navy dress with small white dots, searches through her open handbag in dismay; a bubble shows what is missing: her purse, with her cards and ID card in it. Tomáš, beside her with their bags, watches their train pull out of the station without them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l18",
+      "exercise": "ma-dlhe-prsty",
+      "type": "intro",
+      "text": "Má dlhé prsty. = He's light-fingered.",
+      "reuse": "b1-u8-l18#vreckar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l18",
+      "exercise": "choice-pozor-na-neho",
+      "type": "choice",
+      "text": "Pozor na neho, má dlhé prsty. What does Lucia mean?",
+      "reuse": "b1-u8-l18#vreckar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l18",
+      "exercise": "tlacenica",
+      "type": "intro",
+      "text": "tlačenica = crush, crowd",
+      "reuse": "b1-u8-l18#vreckar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l18",
+      "exercise": "chranit-sa-pred",
+      "type": "intro",
+      "text": "chrániť sa pred = to protect yourself from",
+      "reuse": "b1-u8-l18#vreckar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l18",
+      "exercise": "choice-na-policii-jej-dali",
+      "type": "choice",
+      "text": "Na polícii jej dali potvrdenie o krádeži dokladov. What did Bara get from the police in Vienna?",
+      "reuse": "b1-u8-l18#choice-co-sa-stalo-bare",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l20",
+      "exercise": "choice-prisla-som-nahlasit",
+      "type": "choice",
+      "text": "Dobrý deň, prišla som nahlásiť krádež bicykla. Listen. Why has she come?",
+      "reuse": "b1-u8-l3#co-sa-vam-stalo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u8-l20",
+      "exercise": "choice-ma-dlhe-prsty",
+      "type": "choice",
+      "text": "Lucia says about someone: „Má dlhé prsty.“ What kind of person is he?",
+      "reuse": "b1-u8-l18#vreckar",
+      "book": null
+    }
+  ]
+}

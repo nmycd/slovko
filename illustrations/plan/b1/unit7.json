@@ -1,0 +1,846 @@
+{
+  "unit": "b1-u7",
+  "pictures": 34,
+  "items": [
+    {
+      "lesson": "b1-u7-l1",
+      "exercise": "orchester",
+      "type": "intro",
+      "text": "orchester = orchestra",
+      "picture": "The ballet at Bara's theatre, seen from the side of the front rows: down in the orchestra pit in front of the stage, the orchestra, all in black, plays under the small lamps of its music stands while the conductor raises his baton. Among the violins, Bara plays with her eyes half closed. Above the pit, on the brightly lit stage, dancers in white whirl past.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l1",
+      "exercise": "premiera-baletu",
+      "type": "intro",
+      "text": "premiéra baletu = a ballet premiere",
+      "picture": "The first night of a new ballet at Bara's theatre, seen from the back of the auditorium: every red velvet seat is full and people lean out of the gilded balconies. On the brightly lit stage, before painted scenery of a moonlit forest, a ballerina in a white tutu rises on her toes while a male dancer leaps high beside her, and a row of dancers in white sweeps across behind them. In front of the stage the orchestra plays in its pit.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l1",
+      "exercise": "co-si-mam-obliect",
+      "type": "intro",
+      "text": "Čo si mám obliecť? = What should I wear?",
+      "reuse": "b1-u3-firemny-vecierok#co-by-si-si-obliekla",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l1",
+      "exercise": "spolocenske-oblecenie",
+      "type": "intro",
+      "text": "spoločenské oblečenie = formal wear",
+      "reuse": "b1-u7-l3#podme-si-dat-pohar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l1",
+      "exercise": "choice-do-divadla-nemusis",
+      "type": "choice",
+      "text": "Do divadla nemusíš mať spoločenské oblečenie. Emma asks Lucia what to wear. What does Lucia say?",
+      "reuse": "b1-u3-firemny-vecierok#co-by-si-si-obliekla",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l1",
+      "exercise": "elegantny",
+      "type": "intro",
+      "text": "elegantný = elegant, smart",
+      "picture": "Premiere night in the grand foyer of Bara's theatre: Emma, Lucia and Tomáš, dressed up smartly, stop by one of the tall mirrors near the cloakroom. Emma wears an elegant deep-green dress, Lucia an elegant cream silk blouse with a black skirt, and Tomáš his dark suit with a dark shirt and no tie. Emma smooths her dress, pleased, while Lucia straightens Tomáš's collar.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l1",
+      "exercise": "bluzka",
+      "type": "intro",
+      "text": "blúzka = blouse",
+      "reuse": "b1-u7-l1#elegantny",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l1",
+      "exercise": "choice-co-si-mam-obliect",
+      "type": "choice",
+      "text": "Čo si mám obliecť na premiéru? Emma asks Lucia this. Which answer fits?",
+      "reuse": "b1-u3-firemny-vecierok#co-by-si-si-obliekla",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l2",
+      "exercise": "hladisko",
+      "type": "intro",
+      "text": "hľadisko = auditorium",
+      "picture": "The auditorium of Bara's theatre just before the ballet: rows of red velvet seats, every one taken, gilded balconies full to the top, a big chandelier glowing as the lights begin to dim. Some people are in their best clothes, a few young ones in T-shirts. All over the house, people switch off their phones; in the fifth row Emma, Lucia and Tomáš do the same, the little screens going dark.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l2",
+      "exercise": "rad",
+      "type": "intro",
+      "text": "rad = row",
+      "reuse": "b1-u1-l1#rad",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l2",
+      "exercise": "sedadlo",
+      "type": "intro",
+      "text": "sedadlo = seat",
+      "reuse": "b1-u7-l2#choice-prepacte-to-je",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l2",
+      "exercise": "choice-prepacte-to-je",
+      "type": "choice",
+      "text": "A man you don't know is sitting in your seat. What do you say?",
+      "picture": "In the fifth row of the auditorium at Bara's theatre, a stranger, a bald middle-aged man in a grey jacket, has settled into Emma's red velvet seat with his coat on his knees. Emma, her ticket in her hand, leans towards him with a polite, apologetic smile and points at the seat; Lucia and Tomáš wait in the row behind her.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l2",
+      "exercise": "javisko",
+      "type": "intro",
+      "text": "javisko = stage",
+      "reuse": "b1-u7-l1#orchester",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l2",
+      "exercise": "opona",
+      "type": "intro",
+      "text": "opona = (stage) curtain",
+      "picture": "The ballet begins at Bara's theatre: the heavy red velvet curtain rises slowly, its gold-fringed hem lifting off the stage to reveal dancers in white standing still in a pale blue light, while the audience watches from the darkened rows in front.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l2",
+      "exercise": "choice-orchester-nehra-na",
+      "type": "choice",
+      "text": "Orchester nehrá na javisku, ale pred ním. Where does the orchestra play during the ballet?",
+      "reuse": "b1-u7-l1#orchester",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l2",
+      "exercise": "vypnite-si-prosim-mobily",
+      "type": "intro",
+      "text": "Vypnite si, prosím, mobily. = Please switch off your phones.",
+      "reuse": "b1-u7-l2#hladisko",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l3",
+      "exercise": "podme-si-dat-pohar",
+      "type": "intro",
+      "text": "Poďme si dať pohár šampanského! = Let's have a glass of champagne!",
+      "picture": "The interval in the grand foyer of Bara's theatre, under chandeliers and between tall mirrors: at the bar, Tomáš, in his dark suit with no tie, turns round with glasses of champagne and raises one, grinning. Emma reaches for a glass, delighted, and Lucia laughs; Bara, in the orchestra's all-black clothes, has slipped out to join them for a moment. Around them the audience chats over drinks: ladies in long evening dresses, men in suits and ties.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l3",
+      "exercise": "choice-podme-si-dat",
+      "type": "choice",
+      "text": "Poďme si dať pohár šampanského! Tomáš suggests a drink, and Emma would like one. What does she say?",
+      "reuse": "b1-u7-l3#podme-si-dat-pohar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l3",
+      "exercise": "tanecnik",
+      "type": "intro",
+      "text": "tanečník = dancer",
+      "reuse": "b1-u7-l1#premiera-baletu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l3",
+      "exercise": "kostymy-a-kulisy",
+      "type": "intro",
+      "text": "kostýmy a kulisy = costumes and scenery",
+      "reuse": "b1-u7-l6#zakulisie",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l3",
+      "exercise": "choice-ako-sa-ti-paci",
+      "type": "choice",
+      "text": "Ako sa ti páči predstavenie? Lucia asks Emma this. Which answer gives a verdict?",
+      "reuse": "b1-u7-l3#podme-si-dat-pohar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l3",
+      "exercise": "ist-naplno",
+      "type": "intro",
+      "text": "ísť naplno = to give it everything",
+      "reuse": "b1-u7-l1#premiera-baletu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l4",
+      "exercise": "divak",
+      "type": "intro",
+      "text": "divák = spectator, viewer",
+      "reuse": "b1-u7-l2#hladisko",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l4",
+      "exercise": "tlieskat",
+      "type": "intro",
+      "text": "tlieskať = to applaud, to clap",
+      "picture": "The end of the ballet premiere at Bara's theatre: the dancers bow in a line at the front of the stage, bouquets at their feet, and the whole audience is on its feet clapping. In the fifth row Emma, glowing, claps with her hands held high and Lucia cheers, while Tomáš, who said ballet bored him, claps hardest of all.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l4",
+      "exercise": "piskat-a-kricat",
+      "type": "intro",
+      "text": "pískať a kričať = to whistle and to shout",
+      "reuse": "b1-u3-sport#rozhodca",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l4",
+      "exercise": "bola-som-nadsena",
+      "type": "intro",
+      "text": "Bola som nadšená! = I was thrilled!",
+      "reuse": "b1-u7-l4#tlieskat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l4",
+      "exercise": "opera",
+      "type": "intro",
+      "text": "opera = opera",
+      "picture": "Evening in Tomáš's flat in Rača: Bara has put an opera on one of the two big screens on his desk, where a soprano in a flowing gown sings on a grand stage with her arms spread wide. Bara sways along with her eyes closed, enchanted; Tomáš, on the chair beside her, winces and tugs at his collar, his nerves on edge.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l4",
+      "exercise": "znervoznovat",
+      "type": "intro",
+      "text": "znervózňovať = to make nervous, to get on someone's nerves",
+      "reuse": "b1-u7-l4#opera",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l4",
+      "exercise": "choice-najradsej-mam-divadlo",
+      "type": "choice",
+      "text": "Najradšej mám divadlo: atmosféra je tam jedinečná a javisko je blízko. Why does Emma like the theatre best?",
+      "reuse": "b1-u7-l2#hladisko",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l5",
+      "exercise": "cinohra",
+      "type": "intro",
+      "text": "činohra = drama (spoken theatre)",
+      "picture": "A play on the stage of a town theatre: in a lamplit drawing-room set, two actors in period costume, a man in a long coat and a woman in a long dress, face each other; he speaks passionately with an outstretched hand while she turns away. The audience listens in the dark rows in front.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l5",
+      "exercise": "herec",
+      "type": "intro",
+      "text": "herec = actor",
+      "reuse": "b1-u7-l5#cinohra",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l5",
+      "exercise": "komedia-a-tragedia",
+      "type": "intro",
+      "text": "komédia a tragédia = comedy and tragedy",
+      "picture": "Two halves, the same theatre audience on two evenings. Left, a comedy: on the stage a waiter trips and a tray of cream cakes flies into the air, and the audience roars with laughter. Right, a tragedy: on a dark stage a woman in black kneels weeping over a fallen man, and the audience sits hushed, a lady dabbing her eyes with a handkerchief.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l5",
+      "exercise": "babkove-divadlo",
+      "type": "intro",
+      "text": "bábkové divadlo = puppet theatre",
+      "picture": "At a puppet theatre: on a small stage with a painted castle behind, wooden marionettes on strings, a king, a princess and a green dragon, act out a fairy tale, the puppeteers' hands just visible above. In the front rows a school class watches spellbound; Samko laughs and points at the dragon.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l6",
+      "exercise": "ked-som-bola-mala",
+      "type": "intro",
+      "text": "Keď som bola malá, chodila som s mamou do divadla. = When I was little, I used to go to the theatre with my mum.",
+      "picture": "A memory of Dublin, years ago: Emma as a little girl of about six, her auburn hair in bunches and her freckled face eager, in her best dress, holds Emma's mum's hand as they climb the steps of an old theatre one evening. Emma looks up at the glowing entrance, wide-eyed with excitement.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l6",
+      "exercise": "trapny",
+      "type": "intro",
+      "text": "trápny = embarrassing, awkward",
+      "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l6",
+      "exercise": "zakulisie",
+      "type": "intro",
+      "text": "zákulisie = backstage",
+      "picture": "Backstage at Bara's theatre after the premiere: Bara, in the orchestra's all-black clothes, shows Emma, Lucia and Tomáš round behind the stage, among tall painted scenery flats of a moonlit forest, rails of glittering ballet costumes and tutus, and ropes and pulleys hanging from above. In the background, dancers in practice clothes stretch at a barre. Emma stares round in wonder.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l6",
+      "exercise": "choice-divadlo-by-mohlo",
+      "type": "choice",
+      "text": "Lucia asks how a theatre could bring in young people. Which answer is an idea?",
+      "reuse": "b1-u7-l6#zakulisie",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l7",
+      "exercise": "co-davaju-v-kine",
+      "type": "intro",
+      "text": "Čo dávajú v kine? = What's on at the cinema?",
+      "picture": "In the foyer of a cinema, Emma and Lucia stand before a wall of film posters with pictures only and no words: a dark house under a full moon, a couple kissing in the rain, a family tangled up in a collapsing tent, a whale under the sea, a man running across rooftops at night. Lucia points at the one with the collapsing tent, and Emma laughs.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l7",
+      "exercise": "choice-ideme-v-piatok",
+      "type": "choice",
+      "text": "Ideme v piatok do kina? Emma suggests the cinema, and Lucia would like to go. What does she say?",
+      "reuse": "b1-u7-l7#co-davaju-v-kine",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l7",
+      "exercise": "zaner",
+      "type": "intro",
+      "text": "žáner = genre",
+      "reuse": "b1-u7-l7#co-davaju-v-kine",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l7",
+      "exercise": "horor-a-triler",
+      "type": "intro",
+      "text": "horor a triler = horror film and thriller",
+      "picture": "Two halves at the cinema. Left, a horror film: on the big screen a pale ghostly figure stands at the end of a dark corridor, and Lucia hides her face behind her hands. Right, a thriller: on the screen a man in a dark coat runs across night-time rooftops, and Tomáš sits on the edge of his seat, gripping the armrest.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l7",
+      "exercise": "na-dnesny-vecer-by",
+      "type": "intro",
+      "text": "Na dnešný večer by som si vybrala komédiu. = For tonight I'd pick a comedy.",
+      "reuse": "b1-u7-l7#co-davaju-v-kine",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l7",
+      "exercise": "pukance",
+      "type": "intro",
+      "text": "pukance = popcorn",
+      "reuse": "u4-l2#kino",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l8",
+      "exercise": "reziser",
+      "type": "intro",
+      "text": "režisér = director (of a film or play)",
+      "reuse": "b1-u7-l8#natocit-film",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l8",
+      "exercise": "natocit-film",
+      "type": "intro",
+      "text": "natočiť film = to shoot a film",
+      "picture": "A low-budget film shoot in an old Bratislava courtyard: the young director, a woman of about 30 with a short black bob under a baseball cap, crouches beside a small camera on a tripod and calls directions to two young actors on a bench. Her friends are the whole crew: one holds a microphone on a long pole made from a broom handle, another lights the scene with a desk lamp on an extension cable, and a third holds up a blank clapperboard.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l8",
+      "exercise": "nizkorozpoctovy",
+      "type": "intro",
+      "text": "nízkorozpočtový = low-budget",
+      "reuse": "b1-u7-l8#natocit-film",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l8",
+      "exercise": "choice-je-to-nizkorozpoctovy",
+      "type": "choice",
+      "text": "Je to nízkorozpočtový film, natočili ho s kamarátmi. Why did they shoot the film with friends?",
+      "reuse": "b1-u7-l8#natocit-film",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l8",
+      "exercise": "choice-nie-je-to-komercny",
+      "type": "choice",
+      "text": "Nie je to komerčný film: natočili ho za malé peniaze s kamarátmi. What kind of film is it?",
+      "reuse": "b1-u7-l8#natocit-film",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l8",
+      "exercise": "choice-film-sme-natocili",
+      "type": "choice",
+      "text": "Film sme natočili za tri týždne, s veľmi malým rozpočtom. What does the director tell Lucia?",
+      "reuse": "b1-u7-l8#natocit-film",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l9",
+      "exercise": "hlavna-postava",
+      "type": "intro",
+      "text": "hlavná postava = main character",
+      "picture": "In a darkened cinema, the big screen shows the film's main character: a young woman doctor in a raincoat, a suitcase in her hand, steps off a bus into a quiet Slovak village street at dawn, home from abroad, mountains behind her. In the rows below, the audience's heads are dark against the light; Emma and Lucia watch, rapt.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l9",
+      "exercise": "choice-o-com-je",
+      "type": "choice",
+      "text": "O čom je ten film? Lucia asks Emma about the film. Which answer tells her what it's about?",
+      "reuse": "b1-u7-l9#hlavna-postava",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l9",
+      "exercise": "platno",
+      "type": "intro",
+      "text": "plátno = (cinema) screen",
+      "reuse": "b1-u7-l9#hlavna-postava",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l9",
+      "exercise": "ziskat-cenu",
+      "type": "intro",
+      "text": "získať cenu = to win a prize",
+      "reuse": "a2-u1-l14#gratulujem",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l10",
+      "exercise": "vernisaz",
+      "type": "intro",
+      "text": "vernisáž = (exhibition) opening",
+      "picture": "The opening of Lucia's first exhibition in the small gallery in the Old Town: the white room with its wooden floor is crowded with guests holding glasses of wine, looking at the big framed photo portraits on the walls. In the middle, babka Helena stands before her own portrait, which shows her in her kitchen with a big wooden spoon in her hand, and claps a hand to her cheek in delighted disbelief. Lucia, in an elegant black dress, her black camera on its strap, beams beside her; Lucia's mum and Lucia's dad smile behind them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l10",
+      "exercise": "portret",
+      "type": "intro",
+      "text": "portrét = portrait",
+      "picture": "A big framed photo portrait on the white wall of Lucia's gallery: pani Bednárová sits very upright in an armchair in her flat, in her long seventies dress in bright orange and yellow flowers, her hands folded in her lap and her old sewing machine by the window behind her. She gazes out with a proud little smile.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l10",
+      "exercise": "fotografka",
+      "type": "intro",
+      "text": "fotografka = photographer",
+      "reuse": "b1-u2-l22#architektura",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l10",
+      "exercise": "vystavovat",
+      "type": "intro",
+      "text": "vystavovať = to exhibit, to show (in a gallery)",
+      "reuse": "b1-u7-l10#vernisaz",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l10",
+      "exercise": "povedomy",
+      "type": "intro",
+      "text": "povedomý = familiar (you think you know them)",
+      "picture": "At the opening in Lucia's gallery, a young woman student with a glass of wine stops in front of the big portrait of pán Kováč, which shows him in his porter's lodge with his ring of keys. She tilts her head and narrows her eyes, one finger raised: she's sure she knows that face from somewhere.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l10",
+      "exercise": "choice-ako-sa-ti-vystava",
+      "type": "choice",
+      "text": "Ako sa ti páči výstava? Lucia asks you this. What could you say?",
+      "reuse": "b1-u7-l10#vernisaz",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l10",
+      "exercise": "choice-babka-helena-vidi",
+      "type": "choice",
+      "text": "Babka Helena sees her own portrait. What does she say?",
+      "reuse": "b1-u7-l10#vernisaz",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l11",
+      "exercise": "umenie",
+      "type": "intro",
+      "text": "umenie = art",
+      "reuse": "b1-u7-l11#choice-vedla-luciinej-vystavy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l11",
+      "exercise": "umelec",
+      "type": "intro",
+      "text": "umelec = artist",
+      "reuse": "b1-u7-l11#maliar-a-sochar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l11",
+      "exercise": "maliar-a-sochar",
+      "type": "intro",
+      "text": "maliar a sochár = painter and sculptor",
+      "picture": "Two halves. Left: in a sunny attic studio, a painter in a paint-spattered smock works at an easel on a big canvas, a palette of colours in his hand. Right: in a dusty workshop, a sculptor in goggles taps a chisel with a hammer, carving a figure out of a block of white stone.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l11",
+      "exercise": "choice-vedla-luciinej-vystavy",
+      "type": "choice",
+      "text": "Vedľa Luciinej výstavy sú obrazy jedného mladého maliara a dve sochy. What else is there in the gallery?",
+      "picture": "The second room of Lucia's gallery: on the white walls hang big modern paintings by a young painter, bold splashes and stripes of colour, and among them one painting of flowers and birds in the bright patterns of folk embroidery. Two sculptures stand on plinths, a smooth bronze head and a tall figure carved in wood. Babka Helena, who frowned at the splashes, has stopped in front of the folk-pattern painting and smiles at it, while Samko sits cross-legged on the floor drawing the sculptures in his exercise book.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l11",
+      "exercise": "dielo",
+      "type": "intro",
+      "text": "dielo = work (of art or writing)",
+      "reuse": "b1-u7-l11#choice-vedla-luciinej-vystavy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l11",
+      "exercise": "moderny",
+      "type": "intro",
+      "text": "moderný = modern",
+      "reuse": "b1-u7-l11#choice-vedla-luciinej-vystavy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l11",
+      "exercise": "ludove-motivy",
+      "type": "intro",
+      "text": "ľudové motívy = folk motifs",
+      "reuse": "b1-u7-l11#choice-vedla-luciinej-vystavy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l11",
+      "exercise": "choice-moderne-umenie-mi",
+      "type": "choice",
+      "text": "Moderné umenie mi nič nehovorí, ale tento obraz sa mi páči. What does babka Helena think?",
+      "reuse": "b1-u7-l11#choice-vedla-luciinej-vystavy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l12",
+      "exercise": "basnik",
+      "type": "intro",
+      "text": "básnik = poet",
+      "picture": "A poetry evening in a small bookshop café: a grey-haired poet in a long scarf stands by a lamp and reads a poem aloud from a slim book, one hand lifted. The listeners on rows of chairs hang on his words, Lucia among them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l12",
+      "exercise": "basen",
+      "type": "intro",
+      "text": "báseň = poem",
+      "reuse": "b1-u7-l12#basnik",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l12",
+      "exercise": "rozpravka",
+      "type": "intro",
+      "text": "rozprávka = fairy tale",
+      "picture": "Bedtime at ujo Pavol's house in the village: Samko lies in bed under his duvet, and teta Mirka, sitting on the edge of the bed, reads him a fairy tale from a big picture book open at a drawing of a dragon and a princess before a castle. Samko, wide awake, stares at the picture.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l14",
+      "exercise": "moda",
+      "type": "intro",
+      "text": "móda = fashion",
+      "reuse": "b1-u7-l14#v-sedemdesiatych-rokoch",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l14",
+      "exercise": "krajcirka",
+      "type": "intro",
+      "text": "krajčírka = dressmaker",
+      "picture": "In pani Bednárová's flat, at her old sewing machine by the window, pani Bednárová, a tape measure round her neck, sews a length of flowered fabric, guiding it under the needle with practised hands. On the table beside her lie bolts of patterned fabric, a paper sewing pattern cut out by hand, big scissors and a pincushion. Emma, sitting nearby with a cup of coffee, watches, fascinated.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l14",
+      "exercise": "sit",
+      "type": "intro",
+      "text": "šiť = to sew",
+      "reuse": "b1-u7-l14#krajcirka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l14",
+      "exercise": "v-sedemdesiatych-rokoch",
+      "type": "intro",
+      "text": "v sedemdesiatych rokoch = in the seventies",
+      "picture": "A memory of the seventies: on a sunny Bratislava street of the time, boxy old cars parked at the kerb, a young pani Bednárová, slim, with dark curls and no glasses, walks arm in arm with a girlfriend. She wears the long dress in bright orange and yellow flowers that she sewed herself; her friend wears flared trousers and a blouse with a wide collar.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l14",
+      "exercise": "choice-tieto-saty-som",
+      "type": "choice",
+      "text": "Tieto šaty som si ušila sama v sedemdesiatych rokoch. Where is pani Bednárová's dress from?",
+      "reuse": "b1-u7-l10#portret",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l14",
+      "exercise": "latka-a-vzor",
+      "type": "intro",
+      "text": "látka a vzor = fabric and pattern",
+      "reuse": "b1-u7-l14#krajcirka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l14",
+      "exercise": "choice-v-sedemdesiatych-rokoch",
+      "type": "choice",
+      "text": "V sedemdesiatych rokoch boli v móde dlhé sukne a veselé farby. What was in fashion in the seventies?",
+      "reuse": "b1-u7-l14#v-sedemdesiatych-rokoch",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l14",
+      "exercise": "choice-kedysi-sme-mali",
+      "type": "choice",
+      "text": "Kedysi sme mali málo šiat, ale všetky sme si ušili samy. What does pani Bednárová say about the old days?",
+      "reuse": "b1-u7-l14#krajcirka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l16",
+      "exercise": "sperk",
+      "type": "intro",
+      "text": "šperk = piece of jewellery",
+      "picture": "At the big kitchen table in the Šimkos' house in Žilina, babka Helena opens her old wooden jewellery box for Lucia: inside, on faded velvet, lie a necklace of red coral beads, a pair of drop earrings, a silver bracelet and a few rings. Lucia, delighted, holds the necklace up against herself; babka Helena smiles, small gold earrings in her own ears.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l16",
+      "exercise": "nausnice-a-nahrdelnik",
+      "type": "intro",
+      "text": "náušnice a náhrdelník = earrings and a necklace",
+      "reuse": "b1-u7-l16#sperk",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l16",
+      "exercise": "naramok",
+      "type": "intro",
+      "text": "náramok = bracelet",
+      "reuse": "b1-u7-l16#sperk",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l16",
+      "exercise": "parochna",
+      "type": "intro",
+      "text": "parochňa = wig",
+      "picture": "A grand ballroom in the eighteenth century, lit by candles: a gentleman in a long white powdered wig with rolled curls and a ribbon, a silk coat and knee breeches bows low to a lady in an enormously wide skirt and a tall powdered wig, who hides a smile behind her fan.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l17",
+      "exercise": "sportove-oblecenie",
+      "type": "intro",
+      "text": "športové oblečenie = sportswear",
+      "reuse": "b1-u4-l6#bojovat-so-stresom",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l17",
+      "exercise": "kroj",
+      "type": "intro",
+      "text": "kroj = folk costume",
+      "reuse": "u4-l2#muzeum",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l18",
+      "exercise": "navrhar",
+      "type": "intro",
+      "text": "návrhár = (fashion) designer",
+      "picture": "In her small, bright studio, a young fashion designer, a woman of about 25 with a short platinum crop and big round earrings, pins a dress made from pieces of old striped and checked men's shirts onto a tailor's dummy. A heap of old shirts waits on the table, and on a rail behind her hangs her collection, every piece with a blank paper tag. Lucia, notebook in hand, interviews her for the magazine.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l18",
+      "exercise": "kolekcia",
+      "type": "intro",
+      "text": "kolekcia = collection",
+      "reuse": "b1-u7-l18#navrhar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l18",
+      "exercise": "recyklovat",
+      "type": "intro",
+      "text": "recyklovať = to recycle",
+      "reuse": "b1-u7-l18#navrhar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l18",
+      "exercise": "choice-mlada-navrharka-usila",
+      "type": "choice",
+      "text": "Mladá návrhárka ušila kolekciu zo starých košieľ. What's special about her collection?",
+      "reuse": "b1-u7-l18#navrhar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l18",
+      "exercise": "doplnok",
+      "type": "intro",
+      "text": "doplnok = accessory",
+      "reuse": "a2-u3-darceky#sal-a-rukavice",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l18",
+      "exercise": "choice-na-visacke-je",
+      "type": "choice",
+      "text": "Na každej visačke je cena a krátka správa: Nosíš recyklovanú košeľu! What's on the designer's labels?",
+      "reuse": "b1-u7-l18#navrhar",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l22",
+      "exercise": "v-popredi",
+      "type": "intro",
+      "text": "v popredí = in the foreground",
+      "picture": "A photo Lucia took under the apple trees in ujo Pavol's long garden: in the foreground, close up, Samko grins at the camera with the gap in his front teeth and holds up a red apple; in the background, small and far away by the henhouse, babka Helena stands in her apron and waves.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l22",
+      "exercise": "v-pozadi",
+      "type": "intro",
+      "text": "v pozadí = in the background",
+      "reuse": "b1-u7-l22#v-popredi",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l22",
+      "exercise": "choice-v-popredi-je",
+      "type": "choice",
+      "text": "V popredí je Samko, v pozadí stojí babka Helena. Where's Samko in the photo?",
+      "reuse": "b1-u7-l22#v-popredi",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l22",
+      "exercise": "usmievat-sa",
+      "type": "intro",
+      "text": "usmievať sa = to smile",
+      "reuse": "b1-u7-l22#choice-na-novej-fotke",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l22",
+      "exercise": "svadobna-fotografia",
+      "type": "intro",
+      "text": "svadobná fotografia = wedding photo",
+      "reuse": "b1-u3-generacie#generacia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l22",
+      "exercise": "choice-na-novej-fotke",
+      "type": "choice",
+      "text": "Lucia puts her new photo of babka next to an old one. What does Emma say?",
+      "picture": "On the low table in Lucia's room in the flat, Lucia lays her new colour photo of babka Helena beside an old black-and-white photo of babka as a young woman with long dark hair: in both, babka smiles exactly the same wide, warm smile. Emma leans over them and points from one to the other, delighted.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l24",
+      "exercise": "choice-opera-ma-znervoznuje",
+      "type": "choice",
+      "text": "Opera ma znervózňuje. Tomáš says opera gets on his nerves. What does Bara answer?",
+      "reuse": "b1-u7-l4#opera",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l25",
+      "exercise": "noc-muzei",
+      "type": "intro",
+      "text": "noc múzeí = museum night",
+      "picture": "Museum night in Bratislava: late in the evening, an old museum building on a square is lit up in coloured lights, every window glowing, and a crowd of families with children streams in through its open doors. Emma and Lucia walk towards it with Lucia's mum and Samko, who tugs at Lucia's hand to hurry her.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l25",
+      "exercise": "choice-v-sobotu-je",
+      "type": "choice",
+      "text": "V sobotu je noc múzeí: múzeá sú otvorené až do polnoci. What's on on Saturday?",
+      "reuse": "b1-u7-l25#noc-muzei",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l25",
+      "exercise": "detske-muzeum",
+      "type": "intro",
+      "text": "detské múzeum = children's museum",
+      "picture": "The children's museum on museum night, a bright room full of hands-on displays where children crank wheels, pull levers and try on costumes. At a long workshop table among other children painting and drawing, Samko, his tongue between his teeth, paints a dragon with a big brush; Lucia, crouching beside him, admires it.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l25",
+      "exercise": "expozicia",
+      "type": "intro",
+      "text": "expozícia = (permanent) exhibition, display",
+      "reuse": "u4-l2#muzeum",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l25",
+      "exercise": "obdivovat",
+      "type": "intro",
+      "text": "obdivovať = to admire",
+      "reuse": "u4-l2#muzeum",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l25",
+      "exercise": "choice-v-tvorivej-dielni",
+      "type": "choice",
+      "text": "V tvorivej dielni deti maľujú a kreslia. What do the children do in the workshop?",
+      "reuse": "b1-u7-l25#detske-muzeum",
+      "book": null
+    },
+    {
+      "lesson": "b1-u7-l26",
+      "exercise": "choice-podme-si-dat",
+      "type": "choice",
+      "text": "Poďme si dať pohár šampanského! Listen. What does Tomáš suggest?",
+      "reuse": "b1-u7-l3#podme-si-dat-pohar",
+      "book": null
+    }
+  ]
+}

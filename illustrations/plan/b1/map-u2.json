@@ -1,0 +1,290 @@
+{
+  "b1-u2-l1#realitna-kancelaria": {
+    "picture": "A small, bright estate agency on a Bratislava street: its shop window and walls are covered with photos of flats and houses. Pán Mráz rises from his desk with his big salesman's smile and holds out his hand to Tomáš, who has just come in.",
+    "book": null
+  },
+  "b1-u2-l1#byt-na-predaj": {
+    "reuse": "b1-u2-l1#realitna-kancelaria",
+    "book": null
+  },
+  "b1-u2-l1#makler": {
+    "reuse": "b1-u2-l1#realitna-kancelaria",
+    "book": null
+  },
+  "b1-u2-l1#choice-rad-by-som-sa": {
+    "reuse": "b1-u2-l1#realitna-kancelaria",
+    "book": null
+  },
+  "b1-u2-l1#o-aku-nehnutelnost-mate-zaujem": {
+    "reuse": "b1-u2-l1#realitna-kancelaria",
+    "book": null
+  },
+  "b1-u2-l1#novostavba": {
+    "picture": "A light-coloured new-build block of flats in Rača, with big windows and balconies, vineyards on the hills behind it. Pán Mráz waits at the entrance with his leather folder and waves as Tomáš, Emma and Lucia walk up the path.",
+    "book": null
+  },
+  "b1-u2-l1#neviem-sa-rozhodnut": {
+    "picture": "At pán Mráz's desk in the estate agency, three big photos lie side by side: an old townhouse in the centre of Bratislava, a family house with a garden in a village, and a light-coloured new-build block with vineyards behind it. Tomáš, chin in hand, looks from one to the other, torn; pán Mráz waits with his big smile.",
+    "book": null
+  },
+  "b1-u2-l1#choice-mohli-by-ste-mi": {
+    "reuse": "b1-u2-l1#realitna-kancelaria",
+    "book": null
+  },
+  "b1-u2-l2#rodinny-dom": {
+    "picture": "A family house in a quiet village near Bratislava: one storey and a red roof, a lawn with a swing and two fruit trees, a tall hedge and a wooden fence all round. A cat dozes on the sunny doorstep; nobody else is in sight.",
+    "book": null
+  },
+  "b1-u2-l2#rekonstrukcia": {
+    "picture": "In ujo Pavol's village, the old house next door to his is being done up: scaffolding round its walls, a brand-new red-tiled roof, a skip full of old bricks by the gate. A young couple in work clothes carry in planks, and ujo Pavol chats to them over his wooden fence.",
+    "book": null
+  },
+  "b1-u2-l2#choice-byt-je-v-centre": {
+    "reuse": "b1-u2-l1#neviem-sa-rozhodnut",
+    "book": null
+  },
+  "b1-u2-l2#pokoj-a-sukromie": {
+    "reuse": "b1-u2-l2#rodinny-dom",
+    "book": null
+  },
+  "b1-u2-l2#choice-je-to-idealne": {
+    "reuse": "b1-u2-l1#neviem-sa-rozhodnut",
+    "book": null
+  },
+  "b1-u2-l3#orientovany-na-juh": {
+    "reuse": "u3-l5#svetly-tmavy",
+    "book": null
+  },
+  "b1-u2-l3#lodzia": {
+    "picture": "A November afternoon on the loggia of Emma and Lucia's flat, set into the building with walls on three sides and a waist-high front wall: Emma and Lucia sit on two folding chairs with mugs of tea, blankets round their shoulders. Herbs in pots, a drying rack with laundry, and beyond the wall the estate's yellowing trees and the other blocks.",
+    "book": null
+  },
+  "b1-u2-l3#garaz-v-suterene": {
+    "picture": "A clean, brightly lit underground garage beneath the new-build block in Rača: concrete pillars and rows of painted parking bays, a ramp up to daylight. Pán Mráz shows Tomáš an empty bay with a sweep of his hand, and Tomáš nods, pleased.",
+    "book": null
+  },
+  "b1-u2-l3#naklady-na-byvanie": {
+    "picture": "At the kitchen table of their flat, Emma and Lucia go through the month's bills: a pile of opened envelopes and blank bills, a calculator, and two equal piles of banknotes, one for each of them. Lucia taps at the calculator and Emma winces.",
+    "book": null
+  },
+  "b1-u2-l4#obhliadka": {
+    "picture": "The viewing in the empty new flat in Rača: new pale wooden floors, bare white walls, a balcony door with vineyards on the hills beyond. Pán Mráz shows the living room with a sweep of his arm; Tomáš stands in the middle, arms spread, beaming; Emma and Lucia look out through the balcony door.",
+    "book": null
+  },
+  "b1-u2-l4#pockam-vas-pred-vchodom": {
+    "reuse": "b1-u2-l1#novostavba",
+    "book": null
+  },
+  "b1-u2-l4#dohodnute": {
+    "reuse": "a2-u2-l2#plati",
+    "book": null
+  },
+  "b1-u2-l4#pridate-sa": {
+    "reuse": "b1-u2-l5#potrebujem-sa-s-vami-poradit",
+    "book": null
+  },
+  "b1-u2-l4#je-to-presne-to-co": {
+    "reuse": "b1-u2-l4#obhliadka",
+    "book": null
+  },
+  "b1-u2-l4#choice-tomasovi-sa-byt-velmi": {
+    "reuse": "b1-u2-l4#obhliadka",
+    "book": null
+  },
+  "b1-u2-l5#potrebujem-sa-s-vami-poradit": {
+    "picture": "Evening in the kitchen of Emma and Lucia's flat: at the table by the window, Tomáš turns his laptop towards Emma and Lucia to show them photos of the new-build flat in Rača, a calculator and a stack of papers beside it, and asks what they think. The two lean in to look.",
+    "book": null
+  },
+  "b1-u2-l5#aky-mas-na-to-nazor": {
+    "reuse": "b1-u2-l5#potrebujem-sa-s-vami-poradit",
+    "book": null
+  },
+  "b1-u2-l5#choice-podla-mna-je-to": {
+    "reuse": "b1-u2-l5#potrebujem-sa-s-vami-poradit",
+    "book": null
+  },
+  "b1-u2-l5#zobrat-si-hypoteku": {
+    "picture": "At a bank, Tomáš sits at an adviser's desk and signs a thick contract for his mortgage. The adviser, a woman of about 40 in a dark suit with a blank name badge, points to a chart of monthly repayments on her screen.",
+    "book": null
+  },
+  "b1-u2-l5#uz-ma-to-nebavi": {
+    "reuse": "a2-u10-l7#mam-toho-po",
+    "book": null
+  },
+  "b1-u2-l6#grammar-prenajat-or-prenajat-si": {
+    "reuse": "b1-u2-l12#najomna-zmluva",
+    "book": null
+  },
+  "b1-u2-l7#uver": {
+    "reuse": "b1-u2-l5#zobrat-si-hypoteku",
+    "book": null
+  },
+  "b1-u2-l7#setrit": {
+    "picture": "At his desk at home, Tomáš drops a handful of coins into a big glass jar already half full of coins and folded banknotes; a photo of a block of flats is propped against the jar.",
+    "book": null
+  },
+  "b1-u2-l7#choice-chcel-by-som-sa-informovat": {
+    "reuse": "b1-u2-l5#zobrat-si-hypoteku",
+    "book": null
+  },
+  "b1-u2-l9#sidlisko": {
+    "picture": "The housing estate in Karlova Ves on a grey November afternoon: long, pale blocks of flats among grass and trees with the last yellow leaves, cars parked along the road, a playground between the blocks. Emma and Lucia walk home along the path with shopping bags.",
+    "book": null
+  },
+  "b1-u2-l9#panelak": {
+    "picture": "Emma and Lucia's block of flats: a long, pale panelák with rows of identical windows and loggias, a bike stand by the front door. Emma, at the entrance, looks up and waves; Lucia waves back from their loggia on the fourth floor.",
+    "book": null
+  },
+  "b1-u2-l9#detske-ihrisko": {
+    "picture": "A children's playground between the blocks of the estate: swings, a slide, a climbing frame and a sandpit. Small children in woolly hats play, and two mothers chat on a bench beside a pushchair.",
+    "book": null
+  },
+  "b1-u2-l9#rybicky-v-akvariu": {
+    "picture": "An aquarium on a shelf in a neighbour's living room: little orange and blue fish swim among green water plants and rising bubbles. Lucia bends down to watch them, her nose almost touching the glass.",
+    "book": null
+  },
+  "b1-u2-l9#morca": {
+    "picture": "Two guinea pigs, one ginger and white, one black, sit in a cage lined with hay. Emma kneels beside it and holds a carrot through the bars, and one of them nibbles it.",
+    "book": null
+  },
+  "b1-u2-l9#korytnacka-a-had": {
+    "picture": "Two halves. Left: a tortoise munches a lettuce leaf on a living-room rug. Right: a slim green snake lies coiled on a branch inside a glass tank.",
+    "book": null
+  },
+  "b1-u2-l9#choice-v-zmluve-je": {
+    "reuse": "b1-u2-l12#najomna-zmluva",
+    "book": null
+  },
+  "b1-u2-l10#sviatok-vsetkych-svatych": {
+    "picture": "Evening on All Saints' Day at the cemetery in ujo Pavol's village: hundreds of candles in red and white glass lanterns glow on the graves among pots of chrysanthemums. Babka Helena sets a lit candle on a grave, with ujo Pavol, teta Mirka, Samko and Lucia standing quietly round her; Emma, a step behind, looks round at the sea of lights in wonder.",
+    "book": null
+  },
+  "b1-u2-l10#vidiek": {
+    "reuse": "u4-l1#dedina",
+    "book": null
+  },
+  "b1-u2-l10#chovat-sliepky": {
+    "picture": "In ujo Pavol's garden, by the henhouse: ujo Pavol scatters grain in the run, and his brown hens and two white ducks crowd round his feet. Samko holds up a fresh egg to show Emma, who laughs.",
+    "book": null
+  },
+  "b1-u2-l10#pestovat-zeleninu": {
+    "picture": "Late summer in the garden behind the family's house in the village: teta Mirka, in a straw hat, picks ripe tomatoes and red peppers from her neat vegetable beds into a basket, with rows of lettuce, beans and cabbages growing beside them.",
+    "book": null
+  },
+  "b1-u2-l10#krava-ovca-prasa": {
+    "picture": "At a small farm at the edge of the village, fields and woods behind: a cow, three sheep and a pink pig in a muddy yard behind a wooden fence. Samko, standing on the bottom rail, points them out to Emma.",
+    "book": null
+  },
+  "b1-u2-l10#ovocny-strom": {
+    "picture": "A grey November day in the long garden behind the family's house in the village: under the old apple trees, Emma and Lucia gather the last red apples from the grass into baskets; a few apples still hang among the nearly bare branches.",
+    "book": null
+  },
+  "b1-u2-l12#stahovat-sa": {
+    "picture": "Moving day at Marek's flat: the narrow hallway is piled high with cardboard boxes of books. Veronika, in jeans and a jumper, her hair tied back, carries in yet another heavy box, while Marek, squeezed against the wall behind the pile, looks round for somewhere to put it.",
+    "book": null
+  },
+  "b1-u2-l12#choice-cim-viac-veci": {
+    "reuse": "b1-u2-l12#stahovat-sa",
+    "book": null
+  },
+  "b1-u2-l12#najomna-zmluva": {
+    "picture": "At the kitchen table of Emma and Lucia's flat, pani Bednárová runs her finger along a line of the lease as she goes through it with Emma and Lucia, peering closely through her big glasses. A set of keys lies on the table beside the pages.",
+    "book": null
+  },
+  "b1-u2-l12#prenajimatelka": {
+    "reuse": "b1-u2-l12#najomna-zmluva",
+    "book": null
+  },
+  "b1-u2-l12#kurenie": {
+    "picture": "A cold November evening in Emma's room in the flat: Emma, in a thick jumper and a woolly scarf, sits on the floor and presses her hands against the warm radiator under the window, eyes closed with relief.",
+    "book": null
+  },
+  "b1-u2-l13#kvapka-kohutik": {
+    "picture": "Late at night in the girls' bathroom in the flat: a drop falls from the old tap into the washbasin, another already hanging from it. Emma, in pyjamas and rubbing her eyes, stands in the doorway and stares at it, unable to sleep.",
+    "book": null
+  },
+  "b1-u2-l13#instalater": {
+    "picture": "In the girls' bathroom in the flat, a plumber, a burly man of about 50 in blue overalls, kneels under the washbasin with a big wrench, his toolbox open on the floor beside him; Emma watches from the doorway.",
+    "book": null
+  },
+  "b1-u2-l13#choice-pani-bednarova-v-kupelni": {
+    "reuse": "b1-u2-l13#kvapka-kohutik",
+    "book": null
+  },
+  "b1-u2-l13#upchal-sa-odtok": {
+    "picture": "In the kitchen of Emma and Lucia's flat, the sink is full to the brim with grey, soapy water that won't drain away. Lucia pumps at the plughole with a plunger, and Emma, beside her, holds her nose.",
+    "book": null
+  },
+  "b1-u2-l13#pokazila-sa-pracka": {
+    "picture": "In the bathroom of Emma and Lucia's flat, the washing machine has stopped in the middle of a wash: its round door is full of grey water and wet clothes, and a puddle spreads across the floor. Lucia kneels in front of it in despair, as pán Bednár comes in with his old canvas tool bag.",
+    "book": null
+  },
+  "b1-u2-l13#susedia-nas-vytopili": {
+    "picture": "In the bathroom of Emma and Lucia's flat, water drips from a big brown stain spreading across the ceiling. Emma holds a bucket under the drips while Lucia throws towels onto the wet floor and looks up in dismay.",
+    "book": null
+  },
+  "b1-u2-l13#choice-voda-tecie-zo-stropu": {
+    "reuse": "b1-u2-l13#susedia-nas-vytopili",
+    "book": null
+  },
+  "b1-u2-l14#kulturne-vyzitie": {
+    "reuse": "u4-l2#divadlo",
+    "book": null
+  },
+  "b1-u2-l14#zivotne-prostredie": {
+    "reuse": "a2-u7-l9#les",
+    "book": null
+  },
+  "b1-u2-l14#liezt-na-nervy": {
+    "reuse": "a2-u10-l2#doprava",
+    "book": null
+  },
+  "b1-u2-l22#architektura": {
+    "picture": "The Blue Church in Bratislava's Old Town: a small Art Nouveau church painted pale sky-blue, with a round bell tower, a roof of shiny blue tiles and white decorations like icing on a cake. Lucia photographs it with her black camera for the magazine, while Emma looks up at it.",
+    "book": null
+  },
+  "b1-u2-l22#stavba": {
+    "reuse": "u4-l1#most",
+    "book": null
+  },
+  "b1-u2-l22#choice-modry-kostolik-je": {
+    "reuse": "b1-u2-l22#architektura",
+    "book": null
+  },
+  "b1-u2-l22#drevenica": {
+    "picture": "Vlkolínec, a village high in the hills of Liptov: a row of old log houses with wooden shingle roofs and log walls painted soft blue and ochre, a wooden bell tower, a stream running down the middle of the street, forested hills behind. A few visitors stroll up the street.",
+    "book": null
+  },
+  "b1-u2-l22#ludova-architektura": {
+    "reuse": "b1-u2-l22#drevenica",
+    "book": null
+  },
+  "b1-u2-l22#ma-tvar-obrateneho-stola": {
+    "reuse": "u4-l1#hrad-je-stary",
+    "book": null
+  },
+  "b1-u2-l22#choice-najznamejsou-stavbou": {
+    "reuse": "u4-l1#hrad-je-stary",
+    "book": null
+  },
+  "b1-u2-l23#vsade-dobre-doma-najlepsie": {
+    "picture": "Babka Helena, just home from a trip, sinks into her armchair in the Šimkos' living room in Žilina with a happy sigh, her slippers on and a cup of tea in her hands; her little suitcase still stands by the door.",
+    "book": null
+  },
+  "b1-u2-l23#cite-sa-ako-doma": {
+    "reuse": "a2-u3-sviatky#navsteva",
+    "book": null
+  },
+  "b1-u2-l23#nevytiahnut-paty-z-domu": {
+    "reuse": "a2-u5-l8#byt-na-pn-ke",
+    "book": null
+  },
+  "b1-u2-l23#najst-druhy-domov": {
+    "reuse": "u4-l1#mesto",
+    "book": null
+  },
+  "b1-u2-l24#choice-pridate-sa": {
+    "reuse": "b1-u2-l5#potrebujem-sa-s-vami-poradit",
+    "book": null
+  }
+}

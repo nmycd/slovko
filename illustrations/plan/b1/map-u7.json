@@ -1,0 +1,422 @@
+{
+  "b1-u7-l1#orchester": {
+    "picture": "The ballet at Bara's theatre, seen from the side of the front rows: down in the orchestra pit in front of the stage, the orchestra, all in black, plays under the small lamps of its music stands while the conductor raises his baton. Among the violins, Bara plays with her eyes half closed. Above the pit, on the brightly lit stage, dancers in white whirl past.",
+    "book": null
+  },
+  "b1-u7-l1#premiera-baletu": {
+    "picture": "The first night of a new ballet at Bara's theatre, seen from the back of the auditorium: every red velvet seat is full and people lean out of the gilded balconies. On the brightly lit stage, before painted scenery of a moonlit forest, a ballerina in a white tutu rises on her toes while a male dancer leaps high beside her, and a row of dancers in white sweeps across behind them. In front of the stage the orchestra plays in its pit.",
+    "book": null
+  },
+  "b1-u7-l1#co-si-mam-obliect": {
+    "reuse": "b1-u3-firemny-vecierok#co-by-si-si-obliekla",
+    "book": null
+  },
+  "b1-u7-l1#spolocenske-oblecenie": {
+    "reuse": "b1-u7-l3#podme-si-dat-pohar",
+    "book": null
+  },
+  "b1-u7-l1#choice-do-divadla-nemusis": {
+    "reuse": "b1-u3-firemny-vecierok#co-by-si-si-obliekla",
+    "book": null
+  },
+  "b1-u7-l1#elegantny": {
+    "picture": "Premiere night in the grand foyer of Bara's theatre: Emma, Lucia and Tomáš, dressed up smartly, stop by one of the tall mirrors near the cloakroom. Emma wears an elegant deep-green dress, Lucia an elegant cream silk blouse with a black skirt, and Tomáš his dark suit with a dark shirt and no tie. Emma smooths her dress, pleased, while Lucia straightens Tomáš's collar.",
+    "book": null
+  },
+  "b1-u7-l1#bluzka": {
+    "reuse": "b1-u7-l1#elegantny",
+    "book": null
+  },
+  "b1-u7-l1#choice-co-si-mam-obliect": {
+    "reuse": "b1-u3-firemny-vecierok#co-by-si-si-obliekla",
+    "book": null
+  },
+  "b1-u7-l2#hladisko": {
+    "picture": "The auditorium of Bara's theatre just before the ballet: rows of red velvet seats, every one taken, gilded balconies full to the top, a big chandelier glowing as the lights begin to dim. Some people are in their best clothes, a few young ones in T-shirts. All over the house, people switch off their phones; in the fifth row Emma, Lucia and Tomáš do the same, the little screens going dark.",
+    "book": null
+  },
+  "b1-u7-l2#rad": {
+    "reuse": "b1-u1-l1#rad",
+    "book": null
+  },
+  "b1-u7-l2#sedadlo": {
+    "reuse": "b1-u7-l2#choice-prepacte-to-je",
+    "book": null
+  },
+  "b1-u7-l2#choice-prepacte-to-je": {
+    "picture": "In the fifth row of the auditorium at Bara's theatre, a stranger, a bald middle-aged man in a grey jacket, has settled into Emma's red velvet seat with his coat on his knees. Emma, her ticket in her hand, leans towards him with a polite, apologetic smile and points at the seat; Lucia and Tomáš wait in the row behind her.",
+    "book": null
+  },
+  "b1-u7-l2#javisko": {
+    "reuse": "b1-u7-l1#orchester",
+    "book": null
+  },
+  "b1-u7-l2#opona": {
+    "picture": "The ballet begins at Bara's theatre: the heavy red velvet curtain rises slowly, its gold-fringed hem lifting off the stage to reveal dancers in white standing still in a pale blue light, while the audience watches from the darkened rows in front.",
+    "book": null
+  },
+  "b1-u7-l2#choice-orchester-nehra-na": {
+    "reuse": "b1-u7-l1#orchester",
+    "book": null
+  },
+  "b1-u7-l2#vypnite-si-prosim-mobily": {
+    "reuse": "b1-u7-l2#hladisko",
+    "book": null
+  },
+  "b1-u7-l3#podme-si-dat-pohar": {
+    "picture": "The interval in the grand foyer of Bara's theatre, under chandeliers and between tall mirrors: at the bar, Tomáš, in his dark suit with no tie, turns round with glasses of champagne and raises one, grinning. Emma reaches for a glass, delighted, and Lucia laughs; Bara, in the orchestra's all-black clothes, has slipped out to join them for a moment. Around them the audience chats over drinks: ladies in long evening dresses, men in suits and ties.",
+    "book": null
+  },
+  "b1-u7-l3#choice-podme-si-dat": {
+    "reuse": "b1-u7-l3#podme-si-dat-pohar",
+    "book": null
+  },
+  "b1-u7-l3#tanecnik": {
+    "reuse": "b1-u7-l1#premiera-baletu",
+    "book": null
+  },
+  "b1-u7-l3#kostymy-a-kulisy": {
+    "reuse": "b1-u7-l6#zakulisie",
+    "book": null
+  },
+  "b1-u7-l3#choice-ako-sa-ti-paci": {
+    "reuse": "b1-u7-l3#podme-si-dat-pohar",
+    "book": null
+  },
+  "b1-u7-l3#ist-naplno": {
+    "reuse": "b1-u7-l1#premiera-baletu",
+    "book": null
+  },
+  "b1-u7-l4#divak": {
+    "reuse": "b1-u7-l2#hladisko",
+    "book": null
+  },
+  "b1-u7-l4#tlieskat": {
+    "picture": "The end of the ballet premiere at Bara's theatre: the dancers bow in a line at the front of the stage, bouquets at their feet, and the whole audience is on its feet clapping. In the fifth row Emma, glowing, claps with her hands held high and Lucia cheers, while Tomáš, who said ballet bored him, claps hardest of all.",
+    "book": null
+  },
+  "b1-u7-l4#piskat-a-kricat": {
+    "reuse": "b1-u3-sport#rozhodca",
+    "book": null
+  },
+  "b1-u7-l4#bola-som-nadsena": {
+    "reuse": "b1-u7-l4#tlieskat",
+    "book": null
+  },
+  "b1-u7-l4#opera": {
+    "picture": "Evening in Tomáš's flat in Rača: Bara has put an opera on one of the two big screens on his desk, where a soprano in a flowing gown sings on a grand stage with her arms spread wide. Bara sways along with her eyes closed, enchanted; Tomáš, on the chair beside her, winces and tugs at his collar, his nerves on edge.",
+    "book": null
+  },
+  "b1-u7-l4#znervoznovat": {
+    "reuse": "b1-u7-l4#opera",
+    "book": null
+  },
+  "b1-u7-l4#choice-najradsej-mam-divadlo": {
+    "reuse": "b1-u7-l2#hladisko",
+    "book": null
+  },
+  "b1-u7-l5#cinohra": {
+    "picture": "A play on the stage of a town theatre: in a lamplit drawing-room set, two actors in period costume, a man in a long coat and a woman in a long dress, face each other; he speaks passionately with an outstretched hand while she turns away. The audience listens in the dark rows in front.",
+    "book": null
+  },
+  "b1-u7-l5#herec": {
+    "reuse": "b1-u7-l5#cinohra",
+    "book": null
+  },
+  "b1-u7-l5#komedia-a-tragedia": {
+    "picture": "Two halves, the same theatre audience on two evenings. Left, a comedy: on the stage a waiter trips and a tray of cream cakes flies into the air, and the audience roars with laughter. Right, a tragedy: on a dark stage a woman in black kneels weeping over a fallen man, and the audience sits hushed, a lady dabbing her eyes with a handkerchief.",
+    "book": null
+  },
+  "b1-u7-l5#babkove-divadlo": {
+    "picture": "At a puppet theatre: on a small stage with a painted castle behind, wooden marionettes on strings, a king, a princess and a green dragon, act out a fairy tale, the puppeteers' hands just visible above. In the front rows a school class watches spellbound; Samko laughs and points at the dragon.",
+    "book": null
+  },
+  "b1-u7-l6#ked-som-bola-mala": {
+    "picture": "A memory of Dublin, years ago: Emma as a little girl of about six, her auburn hair in bunches and her freckled face eager, in her best dress, holds Emma's mum's hand as they climb the steps of an old theatre one evening. Emma looks up at the glowing entrance, wide-eyed with excitement.",
+    "book": null
+  },
+  "b1-u7-l6#trapny": {
+    "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+    "book": null
+  },
+  "b1-u7-l6#zakulisie": {
+    "picture": "Backstage at Bara's theatre after the premiere: Bara, in the orchestra's all-black clothes, shows Emma, Lucia and Tomáš round behind the stage, among tall painted scenery flats of a moonlit forest, rails of glittering ballet costumes and tutus, and ropes and pulleys hanging from above. In the background, dancers in practice clothes stretch at a barre. Emma stares round in wonder.",
+    "book": null
+  },
+  "b1-u7-l6#choice-divadlo-by-mohlo": {
+    "reuse": "b1-u7-l6#zakulisie",
+    "book": null
+  },
+  "b1-u7-l7#co-davaju-v-kine": {
+    "picture": "In the foyer of a cinema, Emma and Lucia stand before a wall of film posters with pictures only and no words: a dark house under a full moon, a couple kissing in the rain, a family tangled up in a collapsing tent, a whale under the sea, a man running across rooftops at night. Lucia points at the one with the collapsing tent, and Emma laughs.",
+    "book": null
+  },
+  "b1-u7-l7#choice-ideme-v-piatok": {
+    "reuse": "b1-u7-l7#co-davaju-v-kine",
+    "book": null
+  },
+  "b1-u7-l7#zaner": {
+    "reuse": "b1-u7-l7#co-davaju-v-kine",
+    "book": null
+  },
+  "b1-u7-l7#horor-a-triler": {
+    "picture": "Two halves at the cinema. Left, a horror film: on the big screen a pale ghostly figure stands at the end of a dark corridor, and Lucia hides her face behind her hands. Right, a thriller: on the screen a man in a dark coat runs across night-time rooftops, and Tomáš sits on the edge of his seat, gripping the armrest.",
+    "book": null
+  },
+  "b1-u7-l7#na-dnesny-vecer-by": {
+    "reuse": "b1-u7-l7#co-davaju-v-kine",
+    "book": null
+  },
+  "b1-u7-l7#pukance": {
+    "reuse": "u4-l2#kino",
+    "book": null
+  },
+  "b1-u7-l8#reziser": {
+    "reuse": "b1-u7-l8#natocit-film",
+    "book": null
+  },
+  "b1-u7-l8#natocit-film": {
+    "picture": "A low-budget film shoot in an old Bratislava courtyard: the young director, a woman of about 30 with a short black bob under a baseball cap, crouches beside a small camera on a tripod and calls directions to two young actors on a bench. Her friends are the whole crew: one holds a microphone on a long pole made from a broom handle, another lights the scene with a desk lamp on an extension cable, and a third holds up a blank clapperboard.",
+    "book": null
+  },
+  "b1-u7-l8#nizkorozpoctovy": {
+    "reuse": "b1-u7-l8#natocit-film",
+    "book": null
+  },
+  "b1-u7-l8#choice-je-to-nizkorozpoctovy": {
+    "reuse": "b1-u7-l8#natocit-film",
+    "book": null
+  },
+  "b1-u7-l8#choice-nie-je-to-komercny": {
+    "reuse": "b1-u7-l8#natocit-film",
+    "book": null
+  },
+  "b1-u7-l8#choice-film-sme-natocili": {
+    "reuse": "b1-u7-l8#natocit-film",
+    "book": null
+  },
+  "b1-u7-l9#hlavna-postava": {
+    "picture": "In a darkened cinema, the big screen shows the film's main character: a young woman doctor in a raincoat, a suitcase in her hand, steps off a bus into a quiet Slovak village street at dawn, home from abroad, mountains behind her. In the rows below, the audience's heads are dark against the light; Emma and Lucia watch, rapt.",
+    "book": null
+  },
+  "b1-u7-l9#choice-o-com-je": {
+    "reuse": "b1-u7-l9#hlavna-postava",
+    "book": null
+  },
+  "b1-u7-l9#platno": {
+    "reuse": "b1-u7-l9#hlavna-postava",
+    "book": null
+  },
+  "b1-u7-l9#ziskat-cenu": {
+    "reuse": "a2-u1-l14#gratulujem",
+    "book": null
+  },
+  "b1-u7-l10#vernisaz": {
+    "picture": "The opening of Lucia's first exhibition in the small gallery in the Old Town: the white room with its wooden floor is crowded with guests holding glasses of wine, looking at the big framed photo portraits on the walls. In the middle, babka Helena stands before her own portrait, which shows her in her kitchen with a big wooden spoon in her hand, and claps a hand to her cheek in delighted disbelief. Lucia, in an elegant black dress, her black camera on its strap, beams beside her; Lucia's mum and Lucia's dad smile behind them.",
+    "book": null
+  },
+  "b1-u7-l10#portret": {
+    "picture": "A big framed photo portrait on the white wall of Lucia's gallery: pani Bednárová sits very upright in an armchair in her flat, in her long seventies dress in bright orange and yellow flowers, her hands folded in her lap and her old sewing machine by the window behind her. She gazes out with a proud little smile.",
+    "book": null
+  },
+  "b1-u7-l10#fotografka": {
+    "reuse": "b1-u2-l22#architektura",
+    "book": null
+  },
+  "b1-u7-l10#vystavovat": {
+    "reuse": "b1-u7-l10#vernisaz",
+    "book": null
+  },
+  "b1-u7-l10#povedomy": {
+    "picture": "At the opening in Lucia's gallery, a young woman student with a glass of wine stops in front of the big portrait of pán Kováč, which shows him in his porter's lodge with his ring of keys. She tilts her head and narrows her eyes, one finger raised: she's sure she knows that face from somewhere.",
+    "book": null
+  },
+  "b1-u7-l10#choice-ako-sa-ti-vystava": {
+    "reuse": "b1-u7-l10#vernisaz",
+    "book": null
+  },
+  "b1-u7-l10#choice-babka-helena-vidi": {
+    "reuse": "b1-u7-l10#vernisaz",
+    "book": null
+  },
+  "b1-u7-l11#umenie": {
+    "reuse": "b1-u7-l11#choice-vedla-luciinej-vystavy",
+    "book": null
+  },
+  "b1-u7-l11#umelec": {
+    "reuse": "b1-u7-l11#maliar-a-sochar",
+    "book": null
+  },
+  "b1-u7-l11#maliar-a-sochar": {
+    "picture": "Two halves. Left: in a sunny attic studio, a painter in a paint-spattered smock works at an easel on a big canvas, a palette of colours in his hand. Right: in a dusty workshop, a sculptor in goggles taps a chisel with a hammer, carving a figure out of a block of white stone.",
+    "book": null
+  },
+  "b1-u7-l11#choice-vedla-luciinej-vystavy": {
+    "picture": "The second room of Lucia's gallery: on the white walls hang big modern paintings by a young painter, bold splashes and stripes of colour, and among them one painting of flowers and birds in the bright patterns of folk embroidery. Two sculptures stand on plinths, a smooth bronze head and a tall figure carved in wood. Babka Helena, who frowned at the splashes, has stopped in front of the folk-pattern painting and smiles at it, while Samko sits cross-legged on the floor drawing the sculptures in his exercise book.",
+    "book": null
+  },
+  "b1-u7-l11#dielo": {
+    "reuse": "b1-u7-l11#choice-vedla-luciinej-vystavy",
+    "book": null
+  },
+  "b1-u7-l11#moderny": {
+    "reuse": "b1-u7-l11#choice-vedla-luciinej-vystavy",
+    "book": null
+  },
+  "b1-u7-l11#ludove-motivy": {
+    "reuse": "b1-u7-l11#choice-vedla-luciinej-vystavy",
+    "book": null
+  },
+  "b1-u7-l11#choice-moderne-umenie-mi": {
+    "reuse": "b1-u7-l11#choice-vedla-luciinej-vystavy",
+    "book": null
+  },
+  "b1-u7-l12#basnik": {
+    "picture": "A poetry evening in a small bookshop café: a grey-haired poet in a long scarf stands by a lamp and reads a poem aloud from a slim book, one hand lifted. The listeners on rows of chairs hang on his words, Lucia among them.",
+    "book": null
+  },
+  "b1-u7-l12#basen": {
+    "reuse": "b1-u7-l12#basnik",
+    "book": null
+  },
+  "b1-u7-l12#rozpravka": {
+    "picture": "Bedtime at ujo Pavol's house in the village: Samko lies in bed under his duvet, and teta Mirka, sitting on the edge of the bed, reads him a fairy tale from a big picture book open at a drawing of a dragon and a princess before a castle. Samko, wide awake, stares at the picture.",
+    "book": null
+  },
+  "b1-u7-l14#moda": {
+    "reuse": "b1-u7-l14#v-sedemdesiatych-rokoch",
+    "book": null
+  },
+  "b1-u7-l14#krajcirka": {
+    "picture": "In pani Bednárová's flat, at her old sewing machine by the window, pani Bednárová, a tape measure round her neck, sews a length of flowered fabric, guiding it under the needle with practised hands. On the table beside her lie bolts of patterned fabric, a paper sewing pattern cut out by hand, big scissors and a pincushion. Emma, sitting nearby with a cup of coffee, watches, fascinated.",
+    "book": null
+  },
+  "b1-u7-l14#sit": {
+    "reuse": "b1-u7-l14#krajcirka",
+    "book": null
+  },
+  "b1-u7-l14#v-sedemdesiatych-rokoch": {
+    "picture": "A memory of the seventies: on a sunny Bratislava street of the time, boxy old cars parked at the kerb, a young pani Bednárová, slim, with dark curls and no glasses, walks arm in arm with a girlfriend. She wears the long dress in bright orange and yellow flowers that she sewed herself; her friend wears flared trousers and a blouse with a wide collar.",
+    "book": null
+  },
+  "b1-u7-l14#choice-tieto-saty-som": {
+    "reuse": "b1-u7-l10#portret",
+    "book": null
+  },
+  "b1-u7-l14#latka-a-vzor": {
+    "reuse": "b1-u7-l14#krajcirka",
+    "book": null
+  },
+  "b1-u7-l14#choice-v-sedemdesiatych-rokoch": {
+    "reuse": "b1-u7-l14#v-sedemdesiatych-rokoch",
+    "book": null
+  },
+  "b1-u7-l14#choice-kedysi-sme-mali": {
+    "reuse": "b1-u7-l14#krajcirka",
+    "book": null
+  },
+  "b1-u7-l16#sperk": {
+    "picture": "At the big kitchen table in the Šimkos' house in Žilina, babka Helena opens her old wooden jewellery box for Lucia: inside, on faded velvet, lie a necklace of red coral beads, a pair of drop earrings, a silver bracelet and a few rings. Lucia, delighted, holds the necklace up against herself; babka Helena smiles, small gold earrings in her own ears.",
+    "book": null
+  },
+  "b1-u7-l16#nausnice-a-nahrdelnik": {
+    "reuse": "b1-u7-l16#sperk",
+    "book": null
+  },
+  "b1-u7-l16#naramok": {
+    "reuse": "b1-u7-l16#sperk",
+    "book": null
+  },
+  "b1-u7-l16#parochna": {
+    "picture": "A grand ballroom in the eighteenth century, lit by candles: a gentleman in a long white powdered wig with rolled curls and a ribbon, a silk coat and knee breeches bows low to a lady in an enormously wide skirt and a tall powdered wig, who hides a smile behind her fan.",
+    "book": null
+  },
+  "b1-u7-l17#sportove-oblecenie": {
+    "reuse": "b1-u4-l6#bojovat-so-stresom",
+    "book": null
+  },
+  "b1-u7-l17#kroj": {
+    "reuse": "u4-l2#muzeum",
+    "book": null
+  },
+  "b1-u7-l18#navrhar": {
+    "picture": "In her small, bright studio, a young fashion designer, a woman of about 25 with a short platinum crop and big round earrings, pins a dress made from pieces of old striped and checked men's shirts onto a tailor's dummy. A heap of old shirts waits on the table, and on a rail behind her hangs her collection, every piece with a blank paper tag. Lucia, notebook in hand, interviews her for the magazine.",
+    "book": null
+  },
+  "b1-u7-l18#kolekcia": {
+    "reuse": "b1-u7-l18#navrhar",
+    "book": null
+  },
+  "b1-u7-l18#recyklovat": {
+    "reuse": "b1-u7-l18#navrhar",
+    "book": null
+  },
+  "b1-u7-l18#choice-mlada-navrharka-usila": {
+    "reuse": "b1-u7-l18#navrhar",
+    "book": null
+  },
+  "b1-u7-l18#doplnok": {
+    "reuse": "a2-u3-darceky#sal-a-rukavice",
+    "book": null
+  },
+  "b1-u7-l18#choice-na-visacke-je": {
+    "reuse": "b1-u7-l18#navrhar",
+    "book": null
+  },
+  "b1-u7-l22#v-popredi": {
+    "picture": "A photo Lucia took under the apple trees in ujo Pavol's long garden: in the foreground, close up, Samko grins at the camera with the gap in his front teeth and holds up a red apple; in the background, small and far away by the henhouse, babka Helena stands in her apron and waves.",
+    "book": null
+  },
+  "b1-u7-l22#v-pozadi": {
+    "reuse": "b1-u7-l22#v-popredi",
+    "book": null
+  },
+  "b1-u7-l22#choice-v-popredi-je": {
+    "reuse": "b1-u7-l22#v-popredi",
+    "book": null
+  },
+  "b1-u7-l22#usmievat-sa": {
+    "reuse": "b1-u7-l22#choice-na-novej-fotke",
+    "book": null
+  },
+  "b1-u7-l22#svadobna-fotografia": {
+    "reuse": "b1-u3-generacie#generacia",
+    "book": null
+  },
+  "b1-u7-l22#choice-na-novej-fotke": {
+    "picture": "On the low table in Lucia's room in the flat, Lucia lays her new colour photo of babka Helena beside an old black-and-white photo of babka as a young woman with long dark hair: in both, babka smiles exactly the same wide, warm smile. Emma leans over them and points from one to the other, delighted.",
+    "book": null
+  },
+  "b1-u7-l24#choice-opera-ma-znervoznuje": {
+    "reuse": "b1-u7-l4#opera",
+    "book": null
+  },
+  "b1-u7-l25#noc-muzei": {
+    "picture": "Museum night in Bratislava: late in the evening, an old museum building on a square is lit up in coloured lights, every window glowing, and a crowd of families with children streams in through its open doors. Emma and Lucia walk towards it with Lucia's mum and Samko, who tugs at Lucia's hand to hurry her.",
+    "book": null
+  },
+  "b1-u7-l25#choice-v-sobotu-je": {
+    "reuse": "b1-u7-l25#noc-muzei",
+    "book": null
+  },
+  "b1-u7-l25#detske-muzeum": {
+    "picture": "The children's museum on museum night, a bright room full of hands-on displays where children crank wheels, pull levers and try on costumes. At a long workshop table among other children painting and drawing, Samko, his tongue between his teeth, paints a dragon with a big brush; Lucia, crouching beside him, admires it.",
+    "book": null
+  },
+  "b1-u7-l25#expozicia": {
+    "reuse": "u4-l2#muzeum",
+    "book": null
+  },
+  "b1-u7-l25#obdivovat": {
+    "reuse": "u4-l2#muzeum",
+    "book": null
+  },
+  "b1-u7-l25#choice-v-tvorivej-dielni": {
+    "reuse": "b1-u7-l25#detske-muzeum",
+    "book": null
+  },
+  "b1-u7-l26#choice-podme-si-dat": {
+    "reuse": "b1-u7-l3#podme-si-dat-pohar",
+    "book": null
+  }
+}

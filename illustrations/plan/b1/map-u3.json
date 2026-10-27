@@ -1,0 +1,390 @@
+{
+  "b1-u3-l1#domace-prace": {
+    "picture": "Saturday morning in the narrow hallway of Emma and Lucia's flat, the two of them roll up their sleeves for the housework: Lucia, a scarf tied over her hair, holds the hoover, and Emma, in yellow rubber gloves, holds a mop and bucket; a full laundry basket, an iron, a duster and a watering can wait on the floor round them.",
+    "book": null
+  },
+  "b1-u3-l1#vysavat": {
+    "picture": "Saturday morning in Lucia's room in the flat: Lucia hoovers the landlady's red patterned carpet round the low table, the cord of the hoover trailing behind her.",
+    "book": null
+  },
+  "b1-u3-l1#utierat-prach": {
+    "picture": "In the girls' living room in the flat, Emma wipes the dust off the shelves of the bookcase with a yellow duster; a little cloud of dust rises and she wrinkles her nose, about to sneeze.",
+    "book": null
+  },
+  "b1-u3-l1#prat-a-zehlit": {
+    "picture": "Two halves in Emma and Lucia's flat. Left: in the bathroom, Lucia loads a heap of dirty clothes into the washing machine. Right: in her room, Emma irons a white blouse on an ironing board, a pile of folded clothes beside her.",
+    "book": null
+  },
+  "b1-u3-l1#polievat-kvety": {
+    "picture": "In Emma's room in the flat, Emma waters the plants in pots on the windowsill above her desk with a small watering can.",
+    "book": null
+  },
+  "b1-u3-l1#domacnost": {
+    "reuse": "b1-u3-l1#domace-prace",
+    "book": null
+  },
+  "b1-u3-l1#choice-ako-mate-rozdelene": {
+    "reuse": "b1-u3-l1#domace-prace",
+    "book": null
+  },
+  "b1-u3-l1#umyvat-podlahu": {
+    "picture": "In the girls' kitchen in the flat, the four chairs stand upside down on the table by the window, and Emma, in yellow rubber gloves, washes the wet, shiny floor with a mop and bucket.",
+    "book": null
+  },
+  "b1-u3-pozvanka#vecierok": {
+    "picture": "Saturday evening, the girls' first party in Lucia's room in the flat: the room is full of friends with glasses in their hands, fairy lights over the bookcase, music playing. Tomáš dances in the middle of the red patterned carpet with a glass of red wine; Marek and Veronika laugh on the sofa; Daniel and Petra chat by the bookcase; Emma and Lucia clink glasses by the glass door to the loggia.",
+    "book": null
+  },
+  "b1-u3-pozvanka#srdecne-vas-pozyvame": {
+    "picture": "At the door of pani Bednárová's flat, two floors below theirs, Emma and Lucia hand pani Bednárová a homemade invitation card decorated with drawn balloons and no words; she holds it up close to her big glasses, surprised and pleased.",
+    "book": null
+  },
+  "b1-u3-pozvanka#choice-pozvanka-prineste-si": {
+    "reuse": "b1-u3-pozvanka#srdecne-vas-pozyvame",
+    "book": null
+  },
+  "b1-u3-pozvanka#host-a-hostitel": {
+    "reuse": "b1-u3-hostia#som-rada-ze-ste-prisli",
+    "book": null
+  },
+  "b1-u3-pozvanka#choice-pozyvame-pani-bednarovu": {
+    "reuse": "b1-u3-pozvanka#srdecne-vas-pozyvame",
+    "book": null
+  },
+  "b1-u3-pozvanka#obcerstvenie": {
+    "reuse": "u5-l1#syr-a-sunka",
+    "book": null
+  },
+  "b1-u3-pozvanka#partia": {
+    "reuse": "b1-u3-pozvanka#vecierok",
+    "book": null
+  },
+  "b1-u3-hostia#som-rada-ze-ste-prisli": {
+    "picture": "A snowy December evening at the front door of Emma and Lucia's flat: Lucia, dressed up for the party, opens the door wide and welcomes Marek and Veronika, snow on their coats; Veronika holds a bunch of flowers and Marek a bottle of wine. Emma comes up the narrow hallway behind Lucia, smiling.",
+    "book": null
+  },
+  "b1-u3-hostia#trafit": {
+    "picture": "A snowy December evening on the housing estate in Karlova Ves: long, pale panelák blocks that all look the same, rows of lit windows, parked cars and a playground between them. Marek and Veronika, a bottle of wine and a bunch of flowers in their hands, stand lost between two blocks: Marek peers at the map on his phone while Veronika points the other way.",
+    "book": null
+  },
+  "b1-u3-hostia#islo-sa-nam-dobre": {
+    "reuse": "b1-u3-hostia#som-rada-ze-ste-prisli",
+    "book": null
+  },
+  "b1-u3-hostia#choice-ako-sa-vam-islo": {
+    "reuse": "b1-u3-hostia#trafit",
+    "book": null
+  },
+  "b1-u3-hostia#to-si-nemusel": {
+    "reuse": "u5-l6#kytica",
+    "book": null
+  },
+  "b1-u3-hostia#dovolte-aby-som-vas": {
+    "picture": "At the party in Lucia's room, Emma introduces two guests to each other: with an open hand she presents Petra, off duty without her headset, to Daniel, and Daniel, grinning, shakes Petra's hand.",
+    "book": null
+  },
+  "b1-u3-hostia#uz-som-o-tebe-vela-pocul": {
+    "reuse": "b1-u3-hostia#dovolte-aby-som-vas",
+    "book": null
+  },
+  "b1-u3-hostia#choice-daniel-toto-je-petra": {
+    "reuse": "b1-u3-hostia#dovolte-aby-som-vas",
+    "book": null
+  },
+  "b1-u3-hostia#navzajom": {
+    "reuse": "b1-u3-hostia#dovolte-aby-som-vas",
+    "book": null
+  },
+  "b1-u3-hostia#pochvalit": {
+    "picture": "At the party in Lucia's room, round the low table laid with the dishes Lucia cooked all day, Marek, the cook, tastes a forkful and gives his sister a big thumbs up; the guests around him nod with their mouths full, and Lucia beams.",
+    "book": null
+  },
+  "b1-u3-nic-sa-nestalo#koberec": {
+    "reuse": "b1-u3-l1#vysavat",
+    "book": null
+  },
+  "b1-u3-nic-sa-nestalo#vyliat": {
+    "picture": "Later at the party in Lucia's room: Tomáš, dancing, swings his arm and red wine splashes out of his glass onto the landlady's red patterned carpet. He freezes, aghast, the guests around him gasp, and Emma is already hurrying over with a cloth.",
+    "book": null
+  },
+  "b1-u3-nic-sa-nestalo#choice-tomas-vylial-vino": {
+    "reuse": "b1-u3-nic-sa-nestalo#vyliat",
+    "book": null
+  },
+  "b1-u3-nic-sa-nestalo#dam-to-do-poriadku": {
+    "reuse": "b1-u3-nic-sa-nestalo#vyliat",
+    "book": null
+  },
+  "b1-u3-nic-sa-nestalo#sused-a-susedka": {
+    "picture": "In the small lift of the girls' block, Emma steps in and says hello to two neighbours already inside: a middle-aged man in a tracksuit with a bag of rubbish, and a young woman with a toddler on her hip. Both smile and greet her back.",
+    "book": null
+  },
+  "b1-u3-nic-sa-nestalo#prisny": {
+    "reuse": "b1-u3-nic-sa-nestalo#stisit-hudbu",
+    "book": null
+  },
+  "b1-u3-nic-sa-nestalo#stisit-hudbu": {
+    "picture": "Half past ten at night at the front door of Emma and Lucia's flat: pani Bednárová, in her quilted pale-blue dressing gown, stands stern on the landing with a finger raised. Emma, at the door, looks guilty, and behind her Lucia hurries down the hallway turning down the volume on a small speaker; party guests peek out of the room at the end.",
+    "book": null
+  },
+  "b1-u3-nic-sa-nestalo#upozornit": {
+    "reuse": "b1-u3-nic-sa-nestalo#stisit-hudbu",
+    "book": null
+  },
+  "b1-u3-nic-sa-nestalo#choice-pani-bednarova-je-prisna": {
+    "reuse": "b1-u3-nic-sa-nestalo#stisit-hudbu",
+    "book": null
+  },
+  "b1-u3-ospravedlnenie#ospravedlnit-sa": {
+    "picture": "Sunday morning in Emma's room in the flat: Emma sits at her desk under the window and writes a careful letter by hand on good paper, an envelope ready beside it; she bites her pen, looking sorry.",
+    "book": null
+  },
+  "b1-u3-ospravedlnenie#vazena-pani": {
+    "reuse": "b1-u3-ospravedlnenie#ospravedlnit-sa",
+    "book": null
+  },
+  "b1-u3-ospravedlnenie#choice-preco-emma-pise": {
+    "reuse": "b1-u3-ospravedlnenie#ospravedlnit-sa",
+    "book": null
+  },
+  "b1-u3-ospravedlnenie#vyrusit": {
+    "picture": "Late at night, two floors below the party, in the dark bedroom of pani Bednárová's flat: pani Bednárová lies wide awake in bed staring up at the ceiling, where the lampshade trembles and little musical notes drift down from the flat above; beside her, pán Bednár pulls his pillow over his head.",
+    "book": null
+  },
+  "b1-u3-ospravedlnenie#velmi-ma-to-mrzi": {
+    "reuse": "b1-u3-ospravedlnenie#ospravedlnit-sa",
+    "book": null
+  },
+  "b1-u3-ospravedlnenie#choice-mila-emma": {
+    "picture": "At the front door of the girls' flat, pani Bednárová, in her dark-green dress, holds out a plate of Christmas biscuits with a folded note on top and a kind little smile; Emma, surprised and touched, takes it with both hands.",
+    "book": null
+  },
+  "b1-u3-ospravedlnenie#choice-coskoro-opat-uvidime": {
+    "reuse": "b1-u3-ospravedlnenie#choice-mila-emma",
+    "book": null
+  },
+  "b1-u3-generacie#generacia": {
+    "picture": "Two generations over coffee in pani Bednárová's flat: at a small table with an embroidered cloth, coffee cups and a plate of biscuits, pani Bednárová shows Emma an old framed black-and-white wedding photo of herself as a very young bride beside her husband. Behind them, the glass-fronted cabinet of good china, the wall clock and her old sewing machine by the window.",
+    "book": null
+  },
+  "b1-u3-generacie#choice-vydala-som-sa-mlada": {
+    "reuse": "b1-u3-generacie#generacia",
+    "book": null
+  },
+  "b1-u3-generacie#kedysi-a-dnes": {
+    "reuse": "a2-u10-l2#kedysi-tu-bolo",
+    "book": null
+  },
+  "b1-u3-nazory#choice-kto-ma-robit-domace-prace": {
+    "reuse": "b1-u3-generacie#generacia",
+    "book": null
+  },
+  "b1-u3-nazory#choice-prave-naopak": {
+    "reuse": "b1-u3-generacie#generacia",
+    "book": null
+  },
+  "b1-u3-detstvo#detstvo": {
+    "picture": "Over coffee in her flat, pani Bednárová tells Emma about her childhood, smiling at the memory; a big bubble shows a quiet street long ago with hardly any cars, where a crowd of children in old-fashioned clothes play outside: girls skip a rope, boys chase a ball, one climbs a tree, and pani Bednárová as a small curly-haired girl jumps in the middle.",
+    "book": null
+  },
+  "b1-u3-detstvo#ked-som-bola-mala": {
+    "reuse": "b1-u3-detstvo#detstvo",
+    "book": null
+  },
+  "b1-u3-detstvo#choice-cele-dni-vonku": {
+    "reuse": "b1-u3-detstvo#detstvo",
+    "book": null
+  },
+  "b1-u3-detstvo#volnost": {
+    "reuse": "b1-u3-detstvo#detstvo",
+    "book": null
+  },
+  "b1-u3-samko#nudit-sa": {
+    "reuse": "a2-u8-l13#nuda",
+    "book": null
+  },
+  "b1-u3-samko#choice-samko-pri-tablete": {
+    "picture": "A winter afternoon at Samko's home in the village: Samko lies on the sofa with his tablet held up in front of his face, grinning at a game. Outside the window the garden lies under fresh snow, a sledge leaning on the fence; teta Mirka, in the doorway, sighs with her hands on her hips.",
+    "book": null
+  },
+  "b1-u3-samko#stratit-sa": {
+    "reuse": "a2-u7-l14#zabludit",
+    "book": null
+  },
+  "b1-u3-samko#prezvonit": {
+    "picture": "Split picture. Left: a winter morning at the gate of the village school, Samko, his schoolbag on his back, holds his mobile to his ear for one ring and already lowers it. Right: in the big kitchen at home, teta Mirka glances at her phone lighting up on the table and smiles, relieved, without picking it up.",
+    "book": null
+  },
+  "b1-u3-samko#choice-prezvon-mi": {
+    "reuse": "b1-u3-samko#prezvonit",
+    "book": null
+  },
+  "b1-u3-samko#zabavny": {
+    "reuse": "b1-u3-samko#choice-samko-pri-tablete",
+    "book": null
+  },
+  "b1-u3-samko#choice-dnes-je-lepsie": {
+    "reuse": "b1-u3-samko#prezvonit",
+    "book": null
+  },
+  "b1-u3-sport#zapas": {
+    "picture": "Samko's ice hockey match at a small indoor ice rink: Samko, in a plain blue jersey and a white helmet, shoots the puck past the goalkeeper into the net and throws up his stick, and his teammates rush to hug him. In the seats behind the glass, Lucia and teta Mirka leap to their feet, cheering.",
+    "book": null
+  },
+  "b1-u3-sport#dat-gol": {
+    "reuse": "b1-u3-sport#zapas",
+    "book": null
+  },
+  "b1-u3-sport#choice-ako-skoncil-zapas": {
+    "reuse": "b1-u3-sport#zapas",
+    "book": null
+  },
+  "b1-u3-sport#rozhodca": {
+    "picture": "At Samko's ice hockey match, the referee in a black-and-white striped shirt blows his whistle and points to the side of the ice. In the seats behind the glass, teta Mirka, on her feet, shouts at him and shakes her fist, while Lucia, beside her, tugs at her sleeve, embarrassed.",
+    "book": null
+  },
+  "b1-u3-sport#choice-samkov-rekord": {
+    "reuse": "b1-u3-sport#zapas",
+    "book": null
+  },
+  "b1-u3-sa-patri#slusny-a-zdvorily": {
+    "reuse": "u1-l2#prosim",
+    "book": null
+  },
+  "b1-u3-sa-patri#podat-ruku": {
+    "reuse": "u1-l3#tesi-ma",
+    "book": null
+  },
+  "b1-u3-sa-patri#podrzat-dvere": {
+    "reuse": "u1-l2#prosim",
+    "book": null
+  },
+  "b1-u3-sa-patri#dat-prednost": {
+    "picture": "At the checkout of a small supermarket, Emma, her basket full, steps back with an open hand to let the pensioner, who holds only a loaf of bread, go ahead of her; he raises his hat to her in thanks.",
+    "book": null
+  },
+  "b1-u3-sa-patri#uvolnit-miesto-starsiemu": {
+    "reuse": "u1-l2#nech-sa-paci",
+    "book": null
+  },
+  "b1-u3-sa-patri#choice-stara-pani-v-elektricke": {
+    "reuse": "u1-l2#nech-sa-paci",
+    "book": null
+  },
+  "b1-u3-sa-patri#choice-patri-sa-pozdravit": {
+    "reuse": "b1-u3-nic-sa-nestalo#sused-a-susedka",
+    "book": null
+  },
+  "b1-u3-sa-patri#je-zakazane-fajcit": {
+    "picture": "A tram stop in Bratislava on a cold day: on the glass of the shelter, a round no-smoking symbol, a crossed-out cigarette with no words. Rasťo, a cigarette between his lips and a lighter in his hand, stops short as Emma points at the symbol with a warning look.",
+    "book": null
+  },
+  "b1-u3-sa-patri#choice-ak-budes-fajcit": {
+    "reuse": "b1-u3-sa-patri#je-zakazane-fajcit",
+    "book": null
+  },
+  "b1-u3-firemny-vecierok#firemny-vecierok": {
+    "picture": "The office Christmas party in the party room at Tomáš's company: colleagues in their best clothes stand with drinks round a buffet and a decorated Christmas tree. At the big karaoke screen, which shows only coloured lights and no words, Rasťo bellows into a microphone with his eyes shut, horribly off key; Emma and Petra cringe, Tomáš hides his face in his hand, and pán Hudák forces a polite smile.",
+    "book": null
+  },
+  "b1-u3-firemny-vecierok#spolocenska-udalost": {
+    "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+    "book": null
+  },
+  "b1-u3-firemny-vecierok#co-by-si-si-obliekla": {
+    "picture": "In Emma's room in the flat, Emma stands at her open wardrobe holding up two dresses, a blue one and a black one, and turns to Lucia for advice; Lucia, sitting cross-legged on the sofa bed, points at the blue one. A pair of trainers lies on the floor.",
+    "book": null
+  },
+  "b1-u3-firemny-vecierok#choice-spolocenska-udalost": {
+    "reuse": "b1-u3-firemny-vecierok#co-by-si-si-obliekla",
+    "book": null
+  },
+  "b1-u3-firemny-vecierok#tykat-a-vykat": {
+    "picture": "At the office Christmas party, pán Hudák, a glass of wine in one hand, holds out the other to Emma with a warm smile, offering to say ty; Emma, in a blue dress, surprised and pleased, clinks her glass with his and shakes his hand.",
+    "book": null
+  },
+  "b1-u3-firemny-vecierok#choice-navrhujem-aby-sme-si-tykali": {
+    "reuse": "b1-u3-firemny-vecierok#tykat-a-vykat",
+    "book": null
+  },
+  "b1-u3-firemny-vecierok#choice-kto-ponuka-tykanie": {
+    "reuse": "b1-u3-firemny-vecierok#tykat-a-vykat",
+    "book": null
+  },
+  "b1-u3-co-tym-chces-povedat#skakat-do-reci": {
+    "picture": "At the office Christmas party, pán Hudák stands by the Christmas tree giving a speech, a glass in his hand; Rasťo, his phone in his other hand, cuts in loudly with a raised finger, and pán Hudák breaks off and frowns at him while the colleagues around them roll their eyes.",
+    "book": null
+  },
+  "b1-u3-co-tym-chces-povedat#choice-raso-skakal-do-reci": {
+    "reuse": "b1-u3-co-tym-chces-povedat#skakat-do-reci",
+    "book": null
+  },
+  "b1-u3-co-tym-chces-povedat#trapny": {
+    "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+    "book": null
+  },
+  "b1-u3-co-tym-chces-povedat#to-mi-ani-nespominaj": {
+    "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+    "book": null
+  },
+  "b1-u3-co-tym-chces-povedat#choice-ako-bolo-na-vecierku": {
+    "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+    "book": null
+  },
+  "b1-u3-co-tym-chces-povedat#to-bola-katastrofa": {
+    "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+    "book": null
+  },
+  "b1-u3-dublin#rozdiel": {
+    "picture": "Two halves, two Christmases. Left: Christmas Eve in Žilina, dark and snowy outside: Lucia, Lucia's mum, Lucia's dad and babka Helena at a candlelit table with fried carp and potato salad, the lit tree in the corner. Right: Christmas morning in Emma's family home in Ireland: Emma, Emma's mum and Emma's brother and sister, still in their pyjamas, open presents under the tree, and a big roast turkey waits on the kitchen table behind them.",
+    "book": null
+  },
+  "b1-u3-dublin#choice-aky-je-rozdiel": {
+    "reuse": "b1-u3-dublin#rozdiel",
+    "book": null
+  },
+  "b1-u3-dublin#maju-spolocne-to-ze": {
+    "reuse": "b1-u3-dublin#rozdiel",
+    "book": null
+  },
+  "b1-u3-dublin#tradicia": {
+    "reuse": "a2-u3-stedry-vecer#stedry-vecer",
+    "book": null
+  },
+  "b1-u3-dublin#cudovat-sa": {
+    "reuse": "a2-u3-pocity#prekvapeny",
+    "book": null
+  },
+  "b1-u3-sarah#nadseny": {
+    "picture": "Christmas morning in the cosy living room of Emma's family home in Ireland: Sarah, the younger of Emma's brother and sister, kneels by an open box under the tree and hugs Sarah's dog, the new puppy, beaming with joy as it licks her face. Emma and Emma's mum watch from the sofa, smiling.",
+    "book": null
+  },
+  "b1-u3-sarah#choice-mila-lucia": {
+    "reuse": "b1-u3-sarah#nadseny",
+    "book": null
+  },
+  "b1-u3-sarah#choice-necudujem-sa-sarah": {
+    "reuse": "b1-u3-sarah#nadseny",
+    "book": null
+  },
+  "b1-u3-sarah#krmit-nakrmit": {
+    "picture": "In the kitchen of Emma's family home in Ireland, Sarah, the younger of Emma's brother and sister, crouches and pours dog food into a bowl, and Sarah's dog, wagging its tail, dives in; Emma, home for Christmas, watches from the doorway.",
+    "book": null
+  },
+  "b1-u3-sarah#mat-obavy": {
+    "reuse": "a2-u8-l2#neboj-sa",
+    "book": null
+  },
+  "b1-u3-sarah#zufaly": {
+    "picture": "The puppy's first night in Emma's family home in Ireland, three in the morning: in the dark kitchen Sarah's dog sits in its basket and howls, and Emma's mum, in a dressing gown, her hair a mess, holds her head in her hands, at her wits' end. Emma, in pyjamas, blinks sleepily in the doorway.",
+    "book": null
+  },
+  "b1-u3-sarah#choice-otec-bol-zufaly": {
+    "reuse": "b1-u3-sarah#zufaly",
+    "book": null
+  },
+  "b1-u3-sarah#mat-radost": {
+    "reuse": "b1-u3-sarah#nadseny",
+    "book": null
+  }
+}

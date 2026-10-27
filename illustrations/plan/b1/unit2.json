@@ -1,0 +1,582 @@
+{
+  "unit": "b1-u2",
+  "pictures": 34,
+  "items": [
+    {
+      "lesson": "b1-u2-l1",
+      "exercise": "realitna-kancelaria",
+      "type": "intro",
+      "text": "realitná kancelária = estate agency",
+      "picture": "A small, bright estate agency on a Bratislava street: its shop window and walls are covered with photos of flats and houses. Pán Mráz rises from his desk with his big salesman's smile and holds out his hand to Tomáš, who has just come in.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l1",
+      "exercise": "byt-na-predaj",
+      "type": "intro",
+      "text": "byt na predaj = flat for sale",
+      "reuse": "b1-u2-l1#realitna-kancelaria",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l1",
+      "exercise": "makler",
+      "type": "intro",
+      "text": "maklér = estate agent",
+      "reuse": "b1-u2-l1#realitna-kancelaria",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l1",
+      "exercise": "choice-rad-by-som-sa",
+      "type": "choice",
+      "text": "Dobrý deň, rád by som sa informoval o bytoch na predaj. What does Tomáš want at the agency?",
+      "reuse": "b1-u2-l1#realitna-kancelaria",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l1",
+      "exercise": "o-aku-nehnutelnost-mate-zaujem",
+      "type": "intro",
+      "text": "O akú nehnuteľnosť máte záujem? = What kind of property are you interested in?",
+      "reuse": "b1-u2-l1#realitna-kancelaria",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l1",
+      "exercise": "novostavba",
+      "type": "intro",
+      "text": "novostavba = new build",
+      "picture": "A light-coloured new-build block of flats in Rača, with big windows and balconies, vineyards on the hills behind it. Pán Mráz waits at the entrance with his leather folder and waves as Tomáš, Emma and Lucia walk up the path.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l1",
+      "exercise": "neviem-sa-rozhodnut",
+      "type": "intro",
+      "text": "Neviem sa rozhodnúť. = I can't decide.",
+      "picture": "At pán Mráz's desk in the estate agency, three big photos lie side by side: an old townhouse in the centre of Bratislava, a family house with a garden in a village, and a light-coloured new-build block with vineyards behind it. Tomáš, chin in hand, looks from one to the other, torn; pán Mráz waits with his big smile.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l1",
+      "exercise": "choice-mohli-by-ste-mi",
+      "type": "choice",
+      "text": "Tomáš wants the agent to tell him more about the flats. What does he say?",
+      "reuse": "b1-u2-l1#realitna-kancelaria",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l2",
+      "exercise": "rodinny-dom",
+      "type": "intro",
+      "text": "rodinný dom = family house",
+      "picture": "A family house in a quiet village near Bratislava: one storey and a red roof, a lawn with a swing and two fruit trees, a tall hedge and a wooden fence all round. A cat dozes on the sunny doorstep; nobody else is in sight.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l2",
+      "exercise": "rekonstrukcia",
+      "type": "intro",
+      "text": "rekonštrukcia = renovation",
+      "picture": "In ujo Pavol's village, the old house next door to his is being done up: scaffolding round its walls, a brand-new red-tiled roof, a skip full of old bricks by the gate. A young couple in work clothes carry in planks, and ujo Pavol chats to them over his wooden fence.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l2",
+      "exercise": "choice-byt-je-v-centre",
+      "type": "choice",
+      "text": "Byt je v centre a má veľké svetlé izby. Nevýhodou je, že potrebuje rekonštrukciu. What's the problem with the flat in the centre?",
+      "reuse": "b1-u2-l1#neviem-sa-rozhodnut",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l2",
+      "exercise": "pokoj-a-sukromie",
+      "type": "intro",
+      "text": "pokoj a súkromie = peace and privacy",
+      "reuse": "b1-u2-l2#rodinny-dom",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l2",
+      "exercise": "choice-je-to-idealne",
+      "type": "choice",
+      "text": "Je to ideálne pre rodinu, ktorá chce pokoj a súkromie. Which offer is pán Mráz talking about?",
+      "reuse": "b1-u2-l1#neviem-sa-rozhodnut",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l3",
+      "exercise": "orientovany-na-juh",
+      "type": "intro",
+      "text": "orientovaný na juh = south-facing",
+      "reuse": "u3-l5#svetly-tmavy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l3",
+      "exercise": "lodzia",
+      "type": "intro",
+      "text": "lodžia = loggia",
+      "picture": "A November afternoon on the loggia of Emma and Lucia's flat, set into the building with walls on three sides and a waist-high front wall: Emma and Lucia sit on two folding chairs with mugs of tea, blankets round their shoulders. Herbs in pots, a drying rack with laundry, and beyond the wall the estate's yellowing trees and the other blocks.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l3",
+      "exercise": "garaz-v-suterene",
+      "type": "intro",
+      "text": "garáž v suteréne = garage in the basement",
+      "picture": "A clean, brightly lit underground garage beneath the new-build block in Rača: concrete pillars and rows of painted parking bays, a ramp up to daylight. Pán Mráz shows Tomáš an empty bay with a sweep of his hand, and Tomáš nods, pleased.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l3",
+      "exercise": "naklady-na-byvanie",
+      "type": "intro",
+      "text": "náklady na bývanie = housing costs",
+      "picture": "At the kitchen table of their flat, Emma and Lucia go through the month's bills: a pile of opened envelopes and blank bills, a calculator, and two equal piles of banknotes, one for each of them. Lucia taps at the calculator and Emma winces.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l4",
+      "exercise": "obhliadka",
+      "type": "intro",
+      "text": "obhliadka = viewing",
+      "picture": "The viewing in the empty new flat in Rača: new pale wooden floors, bare white walls, a balcony door with vineyards on the hills beyond. Pán Mráz shows the living room with a sweep of his arm; Tomáš stands in the middle, arms spread, beaming; Emma and Lucia look out through the balcony door.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l4",
+      "exercise": "pockam-vas-pred-vchodom",
+      "type": "intro",
+      "text": "Počkám vás pred vchodom. = I'll wait for you at the entrance.",
+      "reuse": "b1-u2-l1#novostavba",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l4",
+      "exercise": "dohodnute",
+      "type": "intro",
+      "text": "Dohodnuté. = Agreed.",
+      "reuse": "a2-u2-l2#plati",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l4",
+      "exercise": "pridate-sa",
+      "type": "intro",
+      "text": "Pridáte sa? = Will you join me?",
+      "reuse": "b1-u2-l5#potrebujem-sa-s-vami-poradit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l4",
+      "exercise": "je-to-presne-to-co",
+      "type": "intro",
+      "text": "Je to presne to, čo hľadám. = It's exactly what I'm looking for.",
+      "reuse": "b1-u2-l4#obhliadka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l4",
+      "exercise": "choice-tomasovi-sa-byt-velmi",
+      "type": "choice",
+      "text": "At the viewing, Tomáš likes the flat very much. What does he tell the agent?",
+      "reuse": "b1-u2-l4#obhliadka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l5",
+      "exercise": "potrebujem-sa-s-vami-poradit",
+      "type": "intro",
+      "text": "Potrebujem sa s vami poradiť. = I need your advice.",
+      "picture": "Evening in the kitchen of Emma and Lucia's flat: at the table by the window, Tomáš turns his laptop towards Emma and Lucia to show them photos of the new-build flat in Rača, a calculator and a stack of papers beside it, and asks what they think. The two lean in to look.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l5",
+      "exercise": "aky-mas-na-to-nazor",
+      "type": "intro",
+      "text": "Aký máš na to názor? = What do you think about it?",
+      "reuse": "b1-u2-l5#potrebujem-sa-s-vami-poradit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l5",
+      "exercise": "choice-podla-mna-je-to",
+      "type": "choice",
+      "text": "Podľa mňa je to výborný nápad. Lucia hears Tomáš's plan to buy a flat. What does she think?",
+      "reuse": "b1-u2-l5#potrebujem-sa-s-vami-poradit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l5",
+      "exercise": "zobrat-si-hypoteku",
+      "type": "intro",
+      "text": "zobrať si hypotéku = to take out a mortgage",
+      "picture": "At a bank, Tomáš sits at an adviser's desk and signs a thick contract for his mortgage. The adviser, a woman of about 40 in a dark suit with a blank name badge, points to a chart of monthly repayments on her screen.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l5",
+      "exercise": "uz-ma-to-nebavi",
+      "type": "intro",
+      "text": "Už ma to nebaví. = I'm fed up with it.",
+      "reuse": "a2-u10-l7#mam-toho-po",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l6",
+      "exercise": "grammar-prenajat-or-prenajat-si",
+      "type": "grammar",
+      "text": "Prenajať or prenajať si: let or rent",
+      "reuse": "b1-u2-l12#najomna-zmluva",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l7",
+      "exercise": "uver",
+      "type": "intro",
+      "text": "úver = loan",
+      "reuse": "b1-u2-l5#zobrat-si-hypoteku",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l7",
+      "exercise": "setrit",
+      "type": "intro",
+      "text": "šetriť = to save (money)",
+      "picture": "At his desk at home, Tomáš drops a handful of coins into a big glass jar already half full of coins and folded banknotes; a photo of a block of flats is propped against the jar.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l7",
+      "exercise": "choice-chcel-by-som-sa-informovat",
+      "type": "choice",
+      "text": "At the bank, Tomáš wants to ask about a mortgage. What does he say?",
+      "reuse": "b1-u2-l5#zobrat-si-hypoteku",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l9",
+      "exercise": "sidlisko",
+      "type": "intro",
+      "text": "sídlisko = housing estate",
+      "picture": "The housing estate in Karlova Ves on a grey November afternoon: long, pale blocks of flats among grass and trees with the last yellow leaves, cars parked along the road, a playground between the blocks. Emma and Lucia walk home along the path with shopping bags.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l9",
+      "exercise": "panelak",
+      "type": "intro",
+      "text": "panelák = block of flats",
+      "picture": "Emma and Lucia's block of flats: a long, pale panelák with rows of identical windows and loggias, a bike stand by the front door. Emma, at the entrance, looks up and waves; Lucia waves back from their loggia on the fourth floor.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l9",
+      "exercise": "detske-ihrisko",
+      "type": "intro",
+      "text": "detské ihrisko = children's playground",
+      "picture": "A children's playground between the blocks of the estate: swings, a slide, a climbing frame and a sandpit. Small children in woolly hats play, and two mothers chat on a bench beside a pushchair.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l9",
+      "exercise": "rybicky-v-akvariu",
+      "type": "intro",
+      "text": "rybičky v akváriu = fish in an aquarium",
+      "picture": "An aquarium on a shelf in a neighbour's living room: little orange and blue fish swim among green water plants and rising bubbles. Lucia bends down to watch them, her nose almost touching the glass.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l9",
+      "exercise": "morca",
+      "type": "intro",
+      "text": "morča = guinea pig",
+      "picture": "Two guinea pigs, one ginger and white, one black, sit in a cage lined with hay. Emma kneels beside it and holds a carrot through the bars, and one of them nibbles it.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l9",
+      "exercise": "korytnacka-a-had",
+      "type": "intro",
+      "text": "korytnačka a had = tortoise and snake",
+      "picture": "Two halves. Left: a tortoise munches a lettuce leaf on a living-room rug. Right: a slim green snake lies coiled on a branch inside a glass tank.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l9",
+      "exercise": "choice-v-zmluve-je",
+      "type": "choice",
+      "text": "V zmluve je, že v byte nesmiete chovať zvieratá. What does pani Bednárová, the landlady, say?",
+      "reuse": "b1-u2-l12#najomna-zmluva",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l10",
+      "exercise": "sviatok-vsetkych-svatych",
+      "type": "intro",
+      "text": "Sviatok všetkých svätých = All Saints' Day",
+      "picture": "Evening on All Saints' Day at the cemetery in ujo Pavol's village: hundreds of candles in red and white glass lanterns glow on the graves among pots of chrysanthemums. Babka Helena sets a lit candle on a grave, with ujo Pavol, teta Mirka, Samko and Lucia standing quietly round her; Emma, a step behind, looks round at the sea of lights in wonder.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l10",
+      "exercise": "vidiek",
+      "type": "intro",
+      "text": "vidiek = the countryside",
+      "reuse": "u4-l1#dedina",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l10",
+      "exercise": "chovat-sliepky",
+      "type": "intro",
+      "text": "chovať sliepky = to keep hens",
+      "picture": "In ujo Pavol's garden, by the henhouse: ujo Pavol scatters grain in the run, and his brown hens and two white ducks crowd round his feet. Samko holds up a fresh egg to show Emma, who laughs.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l10",
+      "exercise": "pestovat-zeleninu",
+      "type": "intro",
+      "text": "pestovať zeleninu = to grow vegetables",
+      "picture": "Late summer in the garden behind the family's house in the village: teta Mirka, in a straw hat, picks ripe tomatoes and red peppers from her neat vegetable beds into a basket, with rows of lettuce, beans and cabbages growing beside them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l10",
+      "exercise": "krava-ovca-prasa",
+      "type": "intro",
+      "text": "krava, ovca, prasa = cow, sheep, pig",
+      "picture": "At a small farm at the edge of the village, fields and woods behind: a cow, three sheep and a pink pig in a muddy yard behind a wooden fence. Samko, standing on the bottom rail, points them out to Emma.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l10",
+      "exercise": "ovocny-strom",
+      "type": "intro",
+      "text": "ovocný strom = fruit tree",
+      "picture": "A grey November day in the long garden behind the family's house in the village: under the old apple trees, Emma and Lucia gather the last red apples from the grass into baskets; a few apples still hang among the nearly bare branches.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l12",
+      "exercise": "stahovat-sa",
+      "type": "intro",
+      "text": "sťahovať sa = to move (house)",
+      "picture": "Moving day at Marek's flat: the narrow hallway is piled high with cardboard boxes of books. Veronika, in jeans and a jumper, her hair tied back, carries in yet another heavy box, while Marek, squeezed against the wall behind the pile, looks round for somewhere to put it.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l12",
+      "exercise": "choice-cim-viac-veci",
+      "type": "choice",
+      "text": "Čím viac vecí, tým menej miesta! Marek watches Veronika's boxes come in. What does he mean?",
+      "reuse": "b1-u2-l12#stahovat-sa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l12",
+      "exercise": "najomna-zmluva",
+      "type": "intro",
+      "text": "nájomná zmluva = lease, tenancy agreement",
+      "picture": "At the kitchen table of Emma and Lucia's flat, pani Bednárová runs her finger along a line of the lease as she goes through it with Emma and Lucia, peering closely through her big glasses. A set of keys lies on the table beside the pages.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l12",
+      "exercise": "prenajimatelka",
+      "type": "intro",
+      "text": "prenajímateľka = landlady",
+      "reuse": "b1-u2-l12#najomna-zmluva",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l12",
+      "exercise": "kurenie",
+      "type": "intro",
+      "text": "kúrenie = heating",
+      "picture": "A cold November evening in Emma's room in the flat: Emma, in a thick jumper and a woolly scarf, sits on the floor and presses her hands against the warm radiator under the window, eyes closed with relief.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l13",
+      "exercise": "kvapka-kohutik",
+      "type": "intro",
+      "text": "Kvapká kohútik. = The tap is dripping.",
+      "picture": "Late at night in the girls' bathroom in the flat: a drop falls from the old tap into the washbasin, another already hanging from it. Emma, in pyjamas and rubbing her eyes, stands in the doorway and stares at it, unable to sleep.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l13",
+      "exercise": "instalater",
+      "type": "intro",
+      "text": "inštalatér = plumber",
+      "picture": "In the girls' bathroom in the flat, a plumber, a burly man of about 50 in blue overalls, kneels under the washbasin with a big wrench, his toolbox open on the floor beside him; Emma watches from the doorway.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l13",
+      "exercise": "choice-pani-bednarova-v-kupelni",
+      "type": "choice",
+      "text": "Pani Bednárová, v kúpeľni kvapká kohútik. Emma tells the landlady. Who will pani Bednárová call?",
+      "reuse": "b1-u2-l13#kvapka-kohutik",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l13",
+      "exercise": "upchal-sa-odtok",
+      "type": "intro",
+      "text": "Upchal sa odtok. = The drain's blocked.",
+      "picture": "In the kitchen of Emma and Lucia's flat, the sink is full to the brim with grey, soapy water that won't drain away. Lucia pumps at the plughole with a plunger, and Emma, beside her, holds her nose.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l13",
+      "exercise": "pokazila-sa-pracka",
+      "type": "intro",
+      "text": "Pokazila sa práčka. = The washing machine has broken down.",
+      "picture": "In the bathroom of Emma and Lucia's flat, the washing machine has stopped in the middle of a wash: its round door is full of grey water and wet clothes, and a puddle spreads across the floor. Lucia kneels in front of it in despair, as pán Bednár comes in with his old canvas tool bag.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l13",
+      "exercise": "susedia-nas-vytopili",
+      "type": "intro",
+      "text": "Susedia nás vytopili. = The neighbours have flooded our flat.",
+      "picture": "In the bathroom of Emma and Lucia's flat, water drips from a big brown stain spreading across the ceiling. Emma holds a bucket under the drips while Lucia throws towels onto the wet floor and looks up in dismay.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l13",
+      "exercise": "choice-voda-tecie-zo-stropu",
+      "type": "choice",
+      "text": "Water is coming through the bathroom ceiling. Emma knocks on the door upstairs. What does she say?",
+      "reuse": "b1-u2-l13#susedia-nas-vytopili",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l14",
+      "exercise": "kulturne-vyzitie",
+      "type": "intro",
+      "text": "kultúrne vyžitie = things to do, cultural life",
+      "reuse": "u4-l2#divadlo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l14",
+      "exercise": "zivotne-prostredie",
+      "type": "intro",
+      "text": "životné prostredie = the environment",
+      "reuse": "a2-u7-l9#les",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l14",
+      "exercise": "liezt-na-nervy",
+      "type": "intro",
+      "text": "liezť na nervy = to get on someone's nerves",
+      "reuse": "a2-u10-l2#doprava",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l22",
+      "exercise": "architektura",
+      "type": "intro",
+      "text": "architektúra = architecture",
+      "picture": "The Blue Church in Bratislava's Old Town: a small Art Nouveau church painted pale sky-blue, with a round bell tower, a roof of shiny blue tiles and white decorations like icing on a cake. Lucia photographs it with her black camera for the magazine, while Emma looks up at it.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l22",
+      "exercise": "stavba",
+      "type": "intro",
+      "text": "stavba = building, structure",
+      "reuse": "u4-l1#most",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l22",
+      "exercise": "choice-modry-kostolik-je",
+      "type": "choice",
+      "text": "Modrý kostolík je postavený v secesnom štýle. What does Lucia write about the Blue Church?",
+      "reuse": "b1-u2-l22#architektura",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l22",
+      "exercise": "drevenica",
+      "type": "intro",
+      "text": "drevenica = log house, wooden house",
+      "picture": "Vlkolínec, a village high in the hills of Liptov: a row of old log houses with wooden shingle roofs and log walls painted soft blue and ochre, a wooden bell tower, a stream running down the middle of the street, forested hills behind. A few visitors stroll up the street.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l22",
+      "exercise": "ludova-architektura",
+      "type": "intro",
+      "text": "ľudová architektúra = folk architecture",
+      "reuse": "b1-u2-l22#drevenica",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l22",
+      "exercise": "ma-tvar-obrateneho-stola",
+      "type": "intro",
+      "text": "Má tvar obráteného stola. = It's shaped like an upside-down table.",
+      "reuse": "u4-l1#hrad-je-stary",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l22",
+      "exercise": "choice-najznamejsou-stavbou",
+      "type": "choice",
+      "text": "Lucia's article says: Najznámejšou stavbou mesta je hrad. What does it mean?",
+      "reuse": "u4-l1#hrad-je-stary",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l23",
+      "exercise": "vsade-dobre-doma-najlepsie",
+      "type": "intro",
+      "text": "Všade dobre, doma najlepšie. = There's no place like home.",
+      "picture": "Babka Helena, just home from a trip, sinks into her armchair in the Šimkos' living room in Žilina with a happy sigh, her slippers on and a cup of tea in her hands; her little suitcase still stands by the door.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l23",
+      "exercise": "cite-sa-ako-doma",
+      "type": "intro",
+      "text": "Cíťte sa ako doma! = Make yourselves at home!",
+      "reuse": "a2-u3-sviatky#navsteva",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l23",
+      "exercise": "nevytiahnut-paty-z-domu",
+      "type": "intro",
+      "text": "nevytiahnuť päty z domu = not to set foot outside",
+      "reuse": "a2-u5-l8#byt-na-pn-ke",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l23",
+      "exercise": "najst-druhy-domov",
+      "type": "intro",
+      "text": "nájsť druhý domov = to find a second home",
+      "reuse": "u4-l1#mesto",
+      "book": null
+    },
+    {
+      "lesson": "b1-u2-l24",
+      "exercise": "choice-pridate-sa",
+      "type": "choice",
+      "text": "Tomáš invites Emma and Lucia to the viewing. What does he ask?",
+      "reuse": "b1-u2-l5#potrebujem-sa-s-vami-poradit",
+      "book": null
+    }
+  ]
+}

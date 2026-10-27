@@ -1,0 +1,686 @@
+{
+  "unit": "b1-u10",
+  "pictures": 34,
+  "items": [
+    {
+      "lesson": "b1-u10-l1",
+      "exercise": "promocia",
+      "type": "intro",
+      "text": "promócia = graduation (ceremony)",
+      "picture": "Emma's graduation ceremony in the university's great hall, tall windows along the walls. On the raised stage the professors sit at a long table in black gowns with chains of office; the dean, in a black gown and a chain of office, hands Emma her diploma in a dark folder and shakes her hand. Emma is dressed up for the day in a smart sage-green dress. Below, in the family rows, Emma's mum and Emma's dad clap and cheer, Liam whistles through his fingers and Sarah waves both arms.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l1",
+      "exercise": "mozeme-si-tykat",
+      "type": "intro",
+      "text": "Môžeme si tykať? = Shall we say ty to each other?",
+      "picture": "In the crowded foyer of the great hall after the ceremony, pani Horváthová, beaming, holds out her hand to Emma, offering to say ty. Emma, dressed up in a smart sage-green dress, her diploma in a dark folder under her arm, shakes it, surprised and touched.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l1",
+      "exercise": "choice-emma-gratulujem-uz",
+      "type": "choice",
+      "text": "Emma, gratulujem! Už nie ste moja študentka, tak si môžeme tykať. What does pani Horváthová suggest after the ceremony?",
+      "reuse": "b1-u10-l1#mozeme-si-tykat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l1",
+      "exercise": "pamatas-sa-este-na",
+      "type": "intro",
+      "text": "Pamätáš sa ešte na Daniela? = Do you still remember Daniel?",
+      "reuse": "b1-u10-l1#su-to-uz-cele-veky",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l1",
+      "exercise": "su-to-uz-cele-veky",
+      "type": "intro",
+      "text": "Sú to už celé veky! = It's been ages!",
+      "picture": "In the crowded foyer of the great hall after the ceremony, Daniel, back from Munich after months away, pushes through the crowd with a bunch of flowers and his wide grin. Emma, dressed up in a smart sage-green dress, and Lucia spot him and rush towards him with open arms, delighted.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l1",
+      "exercise": "choice-daniel-su-to",
+      "type": "choice",
+      "text": "Daniel! Sú to už celé veky! – Ahojte! Dlho sme sa nevideli. Gratulujem vám! Daniel comes up to Emma and Lucia. What do they say?",
+      "reuse": "b1-u10-l1#su-to-uz-cele-veky",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l1",
+      "exercise": "tlmocit",
+      "type": "intro",
+      "text": "tlmočiť = to interpret",
+      "picture": "On the steps outside the university's main building after the ceremony, the two families meet for the first time. On one side stand Emma's mum, Emma's dad, Liam and Sarah; on the other Lucia's mum, Lucia's dad and Lucia. Lucia's dad shakes Emma's dad's hand warmly, and Emma, dressed up in a smart sage-green dress, her diploma folder under her arm, stands between them, turning from one to the other to pass on what each of them says.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l1",
+      "exercise": "v-kruhu-rodiny",
+      "type": "intro",
+      "text": "v kruhu rodiny = with the family, among family",
+      "reuse": "b1-u10-l1#tlmocit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l2",
+      "exercise": "grammar-ovci-the-family",
+      "type": "grammar",
+      "text": "The whole family: -ovci",
+      "reuse": "b1-u10-l1#tlmocit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l3",
+      "exercise": "urcite-si-musia-pozriet",
+      "type": "intro",
+      "text": "Určite si musia pozrieť Spiš. = They really must see Spiš.",
+      "reuse": "a2-u1-l14#spissky-hrad",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l3",
+      "exercise": "choice-co-by-sme",
+      "type": "choice",
+      "text": "Čo by sme im odporučili? – Podľa mňa si určite musia pozrieť Spišský hrad. Je blízko Košíc. What does Tomáš recommend?",
+      "reuse": "a2-u1-l14#spissky-hrad",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l3",
+      "exercise": "spissky-hrad-patri-k",
+      "type": "intro",
+      "text": "Spišský hrad patrí k najväčším hradom v Európe. = Spiš Castle is one of the biggest castles in Europe.",
+      "reuse": "a2-u1-l14#spissky-hrad",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l3",
+      "exercise": "pamiatky-unesco",
+      "type": "intro",
+      "text": "pamiatky UNESCO = UNESCO (World Heritage) sites",
+      "reuse": "b1-u2-l22#drevenica",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l3",
+      "exercise": "dat-dokopy",
+      "type": "intro",
+      "text": "dať dokopy = to put together",
+      "reuse": "a2-u7-l1#mat-v-plane",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l3",
+      "exercise": "aky-program-pre-nich",
+      "type": "intro",
+      "text": "Aký program pre nich pripravíme? = What programme shall we put together for them?",
+      "reuse": "a2-u7-l1#mat-v-plane",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l5",
+      "exercise": "zrucanina",
+      "type": "intro",
+      "text": "zrúcanina = ruin",
+      "reuse": "a2-u1-l14#spissky-hrad",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l5",
+      "exercise": "zachovany",
+      "type": "intro",
+      "text": "zachovaný = preserved",
+      "reuse": "a2-u7-l4#vstupenka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l5",
+      "exercise": "zamok-a-kastiel",
+      "type": "intro",
+      "text": "zámok a kaštieľ = chateau and manor house",
+      "picture": "Three small scenes side by side, three kinds of old noble house. Left: a castle of thick stone walls and towers high on a steep rocky hill, built to defend the valley below. Middle: a grand chateau with many pointed towers and turrets, standing in a park of old trees and lawns. Right: a smaller country manor house, white with a red roof and a little porch with columns, among fields and an orchard.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l5",
+      "exercise": "choice-ktory-postavili-na",
+      "type": "choice",
+      "text": "Which one was built to defend, often high on a hill?",
+      "reuse": "b1-u10-l5#zamok-a-kastiel",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l5",
+      "exercise": "choice-hrad-mal-vela",
+      "type": "choice",
+      "text": "Hrad mal veľa vlastníkov. Najdlhšie patril grófom Čákiovcom. What does the guide say?",
+      "reuse": "b1-u10-l5#v-skratke",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l5",
+      "exercise": "v-skratke",
+      "type": "intro",
+      "text": "v skratke = in short",
+      "picture": "Spiš Castle on a hot July day: in its vast grassy courtyard, among broken white walls with a round tower against the sky, a guide, a young man with a lanyard, talks on and on to a small group of visitors, and Emma's dad, at the front, raises his hand with yet another question. Emma has turned to Emma's mum and sums it all up for her in a few words, counting on her fingers. Behind them, Liam and Sarah sit on a low stone wall, chin in hand, bored.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l5",
+      "exercise": "choice-hrad-v-roku",
+      "type": "choice",
+      "text": "Hrad v roku 1780 vyhorel. Odvtedy ho nikto neopravil, a tak je z neho zrúcanina. The guide speaks. Which is Emma's right summary?",
+      "reuse": "b1-u10-l5#v-skratke",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l5",
+      "exercise": "v-levoci-je-najvyssi",
+      "type": "intro",
+      "text": "V Levoči je najvyšší drevený gotický oltár na svete. = Levoča has the tallest wooden Gothic altar in the world.",
+      "picture": "Inside the Gothic church in Levoča, under a high vaulted ceiling: the carved wooden altar rises almost to the vault, a tower of gilded pinnacles, painted panels and carved figures of saints. Emma's mum and Emma's dad crane their necks to gaze up at it in wonder; Emma, beside them, points out the top, while Liam and Sarah, small next to it, stare up with their mouths open.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l5",
+      "exercise": "choice-v-levoci-je",
+      "type": "choice",
+      "text": "Na námestí v Levoči je stará radnica a v kostole je najvyšší drevený oltár na svete. What do the Walshes see in Levoča?",
+      "reuse": "b1-u10-l5#v-levoci-je-najvyssi",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l7",
+      "exercise": "choice-ako-sa-ide",
+      "type": "choice",
+      "text": "In Levoča you want to ask the way to the castle. What do you say?",
+      "reuse": "u4-l2#prepacte-kde-je",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l8",
+      "exercise": "ladova-jaskyna",
+      "type": "intro",
+      "text": "ľadová jaskyňa = ice cave",
+      "picture": "Inside an ice cave in summer: a floor of thick frozen ice, walls of blue-white ice, icicles and ice columns lit by lamps, a wooden walkway with a railing. Emma's dad, who left his own jacket in the car, is squeezed into Liam's black zip-up jacket, far too small for him, its sleeves halfway up his arms; Liam, in his green football shirt, hugs himself and shivers. Emma's mum and Sarah, zipped up in their jackets, laugh, and Emma, in hers, laughs with them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l8",
+      "exercise": "choice-vnutri-je-aj",
+      "type": "choice",
+      "text": "Vnútri je aj v lete okolo nula stupňov. Zoberte si bundy! What does the guide at the ice cave tell the visitors?",
+      "reuse": "b1-u10-l8#ladova-jaskyna",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l8",
+      "exercise": "tazit-striebro",
+      "type": "intro",
+      "text": "ťažiť striebro = to mine silver",
+      "reuse": "a2-u7-l14#skanzen",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l8",
+      "exercise": "dreveny-kostol",
+      "type": "intro",
+      "text": "drevený kostol = wooden church",
+      "picture": "An old wooden church in a village in eastern Slovakia, built all of dark logs: steep roofs of wooden shingles and three wooden towers with onion-shaped tops, the tallest at the front, the others stepping down behind it. A low wooden fence and old lime trees round it, green wooded hills behind.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l8",
+      "exercise": "prales",
+      "type": "intro",
+      "text": "prales = primeval forest",
+      "picture": "An ancient beech forest in the far east of Slovakia that no one has ever cut down: enormous grey-trunked beeches towering up, fallen giants lying across the ground covered in moss and mushrooms, young trees growing up in the gaps, sunlight slanting through the green leaves. A tiny hiker on the path looks up at the huge trees.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l8",
+      "exercise": "ake-pamiatky-unesco-su",
+      "type": "intro",
+      "text": "Aké pamiatky UNESCO sú vo vašej krajine? = Which UNESCO sites are there in your country?",
+      "picture": "Vlkolínec, on its street of old log houses painted soft blue and ochre: a guide, a friendly woman of about 40 in a fleece with a lanyard, asks Emma's mum and Emma's dad something with curious interest. Emma answers for them, and a big bubble above her shows Newgrange in Ireland: a huge round grassy mound with a wall of white stones round its front and a low dark entrance, a big carved stone lying before it.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l8",
+      "exercise": "choice-v-irsku-je",
+      "type": "choice",
+      "text": "V Írsku je napríklad Newgrange. Je to starý hrob, ktorý je starší ako pyramídy. What does Emma tell the guide about Newgrange?",
+      "reuse": "b1-u10-l8#ake-pamiatky-unesco-su",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l10",
+      "exercise": "zamok-vyzera-ako",
+      "type": "intro",
+      "text": "Zámok vyzerá ako z rozprávky. = The chateau looks like something out of a fairy tale.",
+      "picture": "Bojnice Chateau, like something out of a fairy tale: pale walls crowded with pointed towers, turrets, battlements and steep dark roofs, on a green hill above a park of old trees. Emma, Emma's mum, Emma's dad, Liam and Sarah walk up the path towards it; Sarah stops and gazes up at it, enchanted.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l10",
+      "exercise": "choice-bojnicky-zamok-patri",
+      "type": "choice",
+      "text": "Bojnický zámok patrí k najnavštevovanejším pamiatkam na Slovensku. What does Emma read about Bojnice Chateau?",
+      "reuse": "b1-u10-l10#zamok-vyzera-ako",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l10",
+      "exercise": "zbierka",
+      "type": "intro",
+      "text": "zbierka = collection",
+      "reuse": "a2-u2-l10#zbierat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l10",
+      "exercise": "exponat",
+      "type": "intro",
+      "text": "exponát = exhibit",
+      "picture": "A grand room inside Bojnice Chateau: a carved wooden ceiling, paintings in heavy gilded frames on the walls, and old clocks of every size on show along a red rope. Emma's dad leans over the rope to touch an ornate gilded clock; the room's attendant, a stern elderly woman on a chair in the corner, raises a finger to stop him, and Emma's mum tugs his sleeve. Emma hides a smile.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l10",
+      "exercise": "choice-na-zamku-su",
+      "type": "choice",
+      "text": "Na zámku sú krásne izby a veľká zbierka obrazov a starých hodín. What can the Walshes see inside the chateau?",
+      "reuse": "b1-u10-l10#exponat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l11",
+      "exercise": "choice-festival-sa-kona",
+      "type": "choice",
+      "text": "Festival sa koná každý rok v tom istom čase, prvý júlový víkend. When does the festival take place?",
+      "reuse": "b1-u10-l11#folklor",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l11",
+      "exercise": "folklor",
+      "type": "intro",
+      "text": "folklór = folklore, folk music and dance",
+      "picture": "A folk festival in a village in Liptov on a summer evening, mountains behind: on an open-air wooden stage, a folk ensemble dances in richly embroidered folk costumes, the girls in white blouses, full red skirts and ribboned headdresses, the young men in white shirts, embroidered waistcoats and black hats, while musicians play fiddles and a double bass. On the benches in front, Emma, Emma's mum, Emma's dad, Liam, Sarah, Lucia, Lucia's mum and Lucia's dad watch and clap.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l11",
+      "exercise": "kroj",
+      "type": "intro",
+      "text": "kroj = folk costume",
+      "reuse": "b1-u10-l11#folklor",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l11",
+      "exercise": "fujara",
+      "type": "intro",
+      "text": "fujara = fujara (a long shepherd's flute)",
+      "picture": "At the folk festival, an old shepherd in a broad-brimmed black hat, a white linen shirt and a wide leather belt stands playing a fujara, a long wooden shepherd's flute taller than he is, held upright in front of him. Lucia's dad listens with his eyes closed, moved; Emma's dad, beside him, stares at the flute, spellbound.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l11",
+      "exercise": "choice-ocko-ma-najradsej",
+      "type": "choice",
+      "text": "Ocko má najradšej fujaru. Hovorí, že to je zvuk hôr. What does Lucia say about her dad?",
+      "reuse": "b1-u10-l11#fujara",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l11",
+      "exercise": "jarmok",
+      "type": "intro",
+      "text": "jarmok = fair, market",
+      "picture": "The fair at the folk festival: a row of wooden stalls under the trees selling folk crafts, painted pottery, carved wooden spoons and toys, embroidered cloths, and strings of plaited and smoked sheep's cheese. At a stall of wooden flutes, Emma's dad proudly holds up the fujara he has just bought, nearly as tall as he is; Emma's mum shakes her head, laughing, and the craftsman, an old man with a white moustache, counts the money.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l13",
+      "exercise": "bryndzove-halusky",
+      "type": "intro",
+      "text": "bryndzové halušky = potato dumplings with sheep's cheese",
+      "reuse": "u1-l2#choice-nech-sa-paci",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l13",
+      "exercise": "salas",
+      "type": "intro",
+      "text": "salaš = sheep farm (in the mountains)",
+      "picture": "A salaš on a high mountain meadow: a log hut with a shingle roof and smoke rising from its chimney, sheep in a wooden pen beside it, long wooden tables outside. In the open doorway, the shepherd, an old man in a broad-brimmed hat and a wide leather belt, presses warm white sheep's cheese into a ball over a wooden tub, showing Emma, Emma's dad and Sarah how it is made.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l13",
+      "exercise": "choice-valach-nam-ukazal",
+      "type": "choice",
+      "text": "Valach nám ukázal, ako sa robí syr. What did the shepherd show them?",
+      "reuse": "b1-u10-l13#salas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l13",
+      "exercise": "som-vegetarianka",
+      "type": "intro",
+      "text": "Som vegetariánka. = I'm a vegetarian. (a woman speaking)",
+      "picture": "Lunch at the long wooden tables outside the salaš: a waitress, a young woman in a white blouse and a dark apron, holds out a plate of halušky topped with fried bacon. Emma's mum smiles and shakes her head, a hand raised: she doesn't eat meat. Emma, beside her, turns to the waitress to ask for halušky without the bacon.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l13",
+      "exercise": "choice-mama-je-vegetarianka",
+      "type": "choice",
+      "text": "Emma's mum is a vegetarian. What does Emma ask the waiter?",
+      "reuse": "b1-u10-l13#som-vegetarianka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l13",
+      "exercise": "choice-dnes-ponukame-bryndzove",
+      "type": "choice",
+      "text": "Dnes ponúkame: bryndzové pirohy, halušky so slaninou a grilovanú klobásu. Which dish is fine for Emma's mum?",
+      "reuse": "b1-u10-l13#som-vegetarianka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l13",
+      "exercise": "tradicne-jedlo",
+      "type": "intro",
+      "text": "tradičné jedlo = traditional dish",
+      "reuse": "u1-l2#choice-nech-sa-paci",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l13",
+      "exercise": "stiplavy",
+      "type": "intro",
+      "text": "štipľavý = hot, spicy",
+      "picture": "At the wooden table outside the salaš, Liam has just bitten into a small red hot pepper from a dish of pickled peppers: his face is bright red, his eyes water, and he fans his open mouth with his hand. Sarah laughs, and Emma pushes a glass of water towards him.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l14",
+      "exercise": "slivovica",
+      "type": "intro",
+      "text": "slivovica = plum brandy",
+      "picture": "Dinner at the Šimkos' house in Žilina, the big dining table full of dishes: Lucia's dad, beaming, pours homemade plum brandy from a plain unlabelled bottle into a small glass for Emma's dad, who holds up his thumb and finger close together: just a little. Round the table, Lucia's mum, babka Helena, Emma's mum, Emma, Lucia, Liam and Sarah look on, smiling.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l14",
+      "exercise": "choice-pan-walsh-ochutnajte",
+      "type": "choice",
+      "text": "Pán Walsh, ochutnajte našu domácu slivovicu! – Ďakujem, ale len trochu. What does Lucia's dad offer Emma's dad?",
+      "reuse": "b1-u10-l14#slivovica",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l14",
+      "exercise": "pripit-si",
+      "type": "intro",
+      "text": "pripiť si = to drink to, to toast",
+      "reuse": "u5-l6#choice-na-zdravie",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l16",
+      "exercise": "suroviny",
+      "type": "intro",
+      "text": "suroviny = ingredients",
+      "picture": "In the small kitchen of Bistro Helena, behind the hatch: the ingredients for halušky are laid out on the steel counter, a heap of raw potatoes, a bag of flour, an egg, a jar of salt, a block of white sheep's cheese and a slab of bacon. Babka Helena, visiting, points to each one in turn, and Marek, in his chef's jacket, nods.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l16",
+      "exercise": "osupat",
+      "type": "intro",
+      "text": "ošúpať = to peel",
+      "reuse": "u5-obchod#zemiaky-a-cibula",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l16",
+      "exercise": "vriaca-voda",
+      "type": "intro",
+      "text": "vriaca voda = boiling water",
+      "picture": "In the kitchen of Bistro Helena, Marek, in his chef's jacket, holds a wooden board of thick potato dough over a big pot of bubbling, boiling water and scrapes little pieces of the dough into it with a knife; steam billows up round him.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l16",
+      "exercise": "scedit",
+      "type": "intro",
+      "text": "scediť = to drain",
+      "picture": "In the kitchen of Bistro Helena, Marek, in his chef's jacket, tips a big pot into a colander in the sink: the cooked halušky tumble into it and the hot water drains away in a cloud of steam.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l18",
+      "exercise": "slavnostne-otvorenie",
+      "type": "intro",
+      "text": "slávnostné otvorenie = grand opening",
+      "picture": "A warm July evening in Karlova Ves, Bistro Helena's grand opening: outside the bright little bistro, its big windows lit up and a blank sign over the door, Marek in his chef's jacket and babka Helena cut a red ribbon across the doorway together with a big pair of scissors. A crowd of guests claps round them: Emma, Lucia, Veronika and Tomáš, Emma's mum, Emma's dad, Liam and Sarah, Lucia's mum and Lucia's dad.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l18",
+      "exercise": "choice-dakujem-vsetkym-ze",
+      "type": "choice",
+      "text": "Ďakujem všetkým, že ste prišli. Bistro sa volá po babke Helene, lebo všetky recepty sú jej. Why is the bistro called Helena?",
+      "reuse": "b1-u10-l18#slavnostne-otvorenie",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l18",
+      "exercise": "som-na-teba-hrda",
+      "type": "intro",
+      "text": "Som na teba hrdá. = I'm proud of you. (a woman speaking)",
+      "picture": "Inside Bistro Helena on its opening night, among busy wooden tables, small babka Helena reaches up to hug Marek, in his chef's jacket, who bends down to her; she beams up at him, proud, a tear in her eye.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l18",
+      "exercise": "choice-co-poviete-marekovi",
+      "type": "choice",
+      "text": "What can you say to Marek on his opening night?",
+      "reuse": "b1-u10-l18#slavnostne-otvorenie",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l18",
+      "exercise": "plnka",
+      "type": "intro",
+      "text": "plnka = filling",
+      "picture": "On the counter of Bistro Helena, a plate of plump steamed buns dusted with sugar and drizzled with melted butter: one is torn open to show its dark poppy-seed filling, another its brown walnut filling. Sarah reaches for one.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l18",
+      "exercise": "choice-dnes-ponukame-halusky",
+      "type": "choice",
+      "text": "Dnes ponúkame bryndzové halušky, pirohy a parené buchty s orechovou alebo makovou plnkou. What can the guests have for dessert?",
+      "reuse": "b1-u10-l18#plnka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l18",
+      "exercise": "cestoviny-a-stava",
+      "type": "intro",
+      "text": "cestoviny a šťava = pasta and juice",
+      "picture": "At a table in Bistro Helena on its opening night, Sarah tucks into a big bowl of pasta with grated cheese, a tall glass of orange juice beside it; Liam, on the next chair, eyes her plate.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l18",
+      "exercise": "zostavam-tu-este-rok",
+      "type": "intro",
+      "text": "Zostávam tu ešte rok. = I'm staying here another year.",
+      "picture": "On the opening night, at a table by the big window of Bistro Helena, Emma, her arm round Lucia's shoulders, tells Emma's mum and Emma's dad her news: she is staying in Bratislava. Emma's mum, moved and a little sad, reaches across the table for Emma's hand, and Emma's dad smiles proudly.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l18",
+      "exercise": "choice-mami-rozhodla-som",
+      "type": "choice",
+      "text": "Mami, rozhodla som sa. Od septembra mám prácu na plný úväzok a zostávam s Luciou v byte. What does Emma tell her mum?",
+      "reuse": "b1-u10-l18#zostavam-tu-este-rok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l18",
+      "exercise": "budes-nam-chybat",
+      "type": "intro",
+      "text": "Budeš nám chýbať. = We'll miss you.",
+      "picture": "Bratislava airport the next morning, by the departures gate: Emma's mum hugs Emma tight, tears in her eyes. Emma's dad waits beside the suitcases with his fujara under his arm, and Liam and Sarah wave goodbye.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l19",
+      "exercise": "vazna-hudba",
+      "type": "intro",
+      "text": "vážna hudba = classical music",
+      "picture": "A chamber concert in an old palace in Bratislava's Old Town: a hall with crystal chandeliers, gilded mirrors and a painted ceiling, rows of chairs full of listeners. At the front a string quartet plays, two violins, a viola and a cello, the musicians all in black; Emma and Lucia listen in the second row, rapt.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l19",
+      "exercise": "choice-na-jesen-je",
+      "type": "choice",
+      "text": "Na jeseň je v Bratislave festival vážnej hudby a v zime koncerty komornej hudby v starých palácoch. What does Emma recommend for autumn and winter?",
+      "reuse": "b1-u10-l19#vazna-hudba",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l22",
+      "exercise": "zachovavat-tradicie",
+      "type": "intro",
+      "text": "zachovávať tradície = to keep up traditions",
+      "reuse": "b1-u10-l11#folklor",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l23",
+      "exercise": "cintorin",
+      "type": "intro",
+      "text": "cintorín = cemetery",
+      "reuse": "b1-u2-l10#sviatok-vsetkych-svatych",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l23",
+      "exercise": "choice-druheho-novembra-idu",
+      "type": "choice",
+      "text": "Druhého novembra idú ľudia na cintorín a zapália sviečky na hroboch svojej rodiny. What happens on 2 November?",
+      "reuse": "b1-u2-l10#sviatok-vsetkych-svatych",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l23",
+      "exercise": "cintorin-je-miesto",
+      "type": "intro",
+      "text": "Cintorín je miesto, kde sú hroby. = A cemetery is a place where there are graves.",
+      "reuse": "b1-u2-l10#sviatok-vsetkych-svatych",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l23",
+      "exercise": "mikulas",
+      "type": "intro",
+      "text": "Mikuláš = St Nicholas (6 December)",
+      "picture": "The evening of 5 December in the big kitchen of ujo Pavol's house in the village: St Nicholas has come, a tall figure with a long white beard, a tall white-and-gold bishop's hat, a red cloak and a golden crook, with an angel, a girl in a white dress with paper wings, and a devil, a boy in black with little horns and a rattling chain. Samko stands before them reciting a poem, his hands behind his back; behind him on the windowsill wait his cleaned, polished boots.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l23",
+      "exercise": "choice-na-mikulasa-davaju",
+      "type": "choice",
+      "text": "Na Mikuláša dávajú deti do okna vyčistené topánky a ráno v nich nájdu sladkosti. What do children do for St Nicholas?",
+      "reuse": "b1-u10-l23#mikulas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l23",
+      "exercise": "kolednici",
+      "type": "intro",
+      "text": "koledníci = carol singers",
+      "picture": "A snowy evening after Christmas in ujo Pavol's village: three boys dressed as the Three Kings, in white robes and paper crowns, one holding up a golden star on a pole, sing carols at the door of the house. Teta Mirka, at the open door, listens with a smile, a plate of cakes ready in her hand.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l23",
+      "exercise": "choice-ako-vysvetluje-kolednik",
+      "type": "choice",
+      "text": "How does Emma's guide explain “koledník”?",
+      "reuse": "b1-u10-l23#kolednici",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l24",
+      "exercise": "velka-noc",
+      "type": "intro",
+      "text": "Veľká noc = Easter",
+      "reuse": "b1-u10-l24#sibacka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l24",
+      "exercise": "sibacka",
+      "type": "intro",
+      "text": "šibačka = Easter Monday whipping",
+      "picture": "Easter Monday morning in ujo Pavol's yard in the village: Samko and two village boys, with whips of plaited willow twigs tied with ribbons, have caught Emma; one of them swings a bucket and splashes water over her. Emma shrieks and laughs, dripping wet, and holds out a basket of painted eggs and chocolates to them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l24",
+      "exercise": "choice-na-velkonocny-pondelok",
+      "type": "choice",
+      "text": "Na Veľkonočný pondelok chodia chlapci po domoch, šibú dievčatá korbáčom a polievajú ich vodou. What happens on Easter Monday?",
+      "reuse": "b1-u10-l24#sibacka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l24",
+      "exercise": "postavit-maj",
+      "type": "intro",
+      "text": "postaviť máj = to put up a maypole",
+      "picture": "The evening of 30 April on the small square of ujo Pavol's village, by the church: young men raise a maypole, a tall slim spruce trunk stripped bare, its green top hung with colourful ribbons, pushing it upright with long poles and ropes. Villagers watch and clap, and Samko cheers from ujo Pavol's shoulders.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l24",
+      "exercise": "choice-tridsiateho-aprila-postavili",
+      "type": "choice",
+      "text": "Tridsiateho apríla postavili chlapci na námestí máj. What did the boys do?",
+      "reuse": "b1-u10-l24#postavit-maj",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l25",
+      "exercise": "vela-zdravia-a-stastia",
+      "type": "intro",
+      "text": "Veľa zdravia a šťastia! = Lots of health and happiness!",
+      "reuse": "u5-l6#vela-zdravia-stastia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u10-l26",
+      "exercise": "choice-hrad-bol-postaveny",
+      "type": "choice",
+      "text": "Hrad bol postavený v trinástom storočí a v roku 1780 vyhorel. Listen. What happened to the castle?",
+      "reuse": "a2-u1-l14#spissky-hrad",
+      "book": null
+    }
+  ]
+}

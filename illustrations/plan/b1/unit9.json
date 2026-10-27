@@ -1,0 +1,774 @@
+{
+  "unit": "b1-u9",
+  "pictures": 34,
+  "items": [
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "co-sa-deje",
+      "type": "intro",
+      "text": "Čo sa deje? = What's going on?",
+      "picture": "An evening in early June: Emma comes home to the flat, her tote bag still on her shoulder, and stops in the doorway of Lucia's room. Lucia, on her sofa under the window, her phone to her ear, is laughing in disbelief with one hand over her mouth; Emma raises her eyebrows, curious to know what's going on.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "choice-co-sa-deje-lucia",
+      "type": "choice",
+      "text": "Emma comes home and finds Lucia laughing on the phone. What does she ask?",
+      "reuse": "b1-u9-l1#co-sa-deje",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "starosta",
+      "type": "intro",
+      "text": "starosta = mayor (of a village or small town)",
+      "picture": "On the steps of the village hall in a small village near Žilina, a plain one-storey building, the mayor, a kindly white-haired man of about 70 with a white moustache, wears the mayor's chain of office, a heavy chain with a large round medallion, over his dark suit. He shakes hands with a young couple he has just married, the bride in white, while their guests throw petals.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "kandidovat-za-starostu",
+      "type": "intro",
+      "text": "kandidovať za starostu = to stand for mayor",
+      "picture": "In the big kitchen of ujo Pavol's house, ujo Pavol, in his moss-green shirt with the sleeves rolled up, sits at the table and signs the form that makes him a candidate for mayor. Teta Mirka, behind him, squeezes his shoulders proudly, and Samko looks up from his tablet. A bubble above ujo Pavol shows him on the steps of the village hall, the mayor's chain of office round his neck.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "choice-ujo-pavol-bude-kandidovat",
+      "type": "choice",
+      "text": "Ujo Pavol bude kandidovať za starostu! Lucia has news from home. What is it?",
+      "reuse": "b1-u9-l1#kandidovat-za-starostu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "robis-si-zo-mna-srandu",
+      "type": "intro",
+      "text": "Robíš si zo mňa srandu? = Are you kidding me?",
+      "picture": "In Lucia's room in the flat, Lucia, her phone just put down, tells Emma the news from home and nods eagerly; a small bubble above her shows ujo Pavol with the mayor's chain of office round his neck. Emma, beside her on the sofa, stares at her with her mouth open and her hands raised, half laughing, unable to believe it.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "choice-robis-si-srandu",
+      "type": "choice",
+      "text": "Lucia says ujo Pavol is standing for mayor. Emma can't believe it. What does she say?",
+      "reuse": "b1-u9-l1#robis-si-zo-mna-srandu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "odstupit",
+      "type": "intro",
+      "text": "odstúpiť = to resign, to step down",
+      "picture": "In the mayor's small office in the village hall, the same mayor, a white-haired man of about 70 with a white moustache, now pale and unwell, a walking stick hooked over his chair, sadly lifts the mayor's chain of office over his head and lays it on his desk beside a signed letter. His secretary, a woman of about 50, takes the letter, sorry to see him go.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "volby",
+      "type": "intro",
+      "text": "voľby = election, elections",
+      "reuse": "b1-u9-l18#volebna-miestnost",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "volit",
+      "type": "intro",
+      "text": "voliť = to vote, to elect",
+      "reuse": "b1-u9-l18#volebna-miestnost",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "choice-emma-nemoze-volit-tam",
+      "type": "choice",
+      "text": "Ja tam voliť nemôžem, v tej dedine nebývam. Can Emma vote in ujo Pavol's village?",
+      "reuse": "b1-u9-l18#sprevadzat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l1",
+      "exercise": "nezavisly-kandidat",
+      "type": "intro",
+      "text": "nezávislý kandidát = an independent candidate",
+      "reuse": "b1-u9-l1#kandidovat-za-starostu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l2",
+      "exercise": "prezident",
+      "type": "intro",
+      "text": "prezident = president",
+      "picture": "A state welcome: a president, an invented grey-haired man in a dark suit who is nobody real, walks along a red carpet past a guard of honour in dress uniforms and white gloves, who stand to attention; behind them, a row of flags on tall poles in front of a pale palace.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l2",
+      "exercise": "kral",
+      "type": "intro",
+      "text": "kráľ = king",
+      "picture": "A king from a fairy tale, nobody real: an old king with a long white beard, a golden crown and a red velvet cloak trimmed with white fur sits on his throne in a castle hall, a sceptre in his hand, while courtiers bow before him.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l2",
+      "exercise": "hlava-statu",
+      "type": "intro",
+      "text": "hlava štátu = head of state",
+      "reuse": "b1-u9-l2#prezident",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l2",
+      "exercise": "obcan",
+      "type": "intro",
+      "text": "občan = citizen",
+      "reuse": "b1-u9-l18#volebna-miestnost",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l2",
+      "exercise": "aky-je-v-tom-rozdiel",
+      "type": "intro",
+      "text": "Aký je v tom rozdiel? = What's the difference?",
+      "reuse": "b1-u3-dublin#rozdiel",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l2",
+      "exercise": "vladnut",
+      "type": "intro",
+      "text": "vládnuť = to rule, to reign",
+      "reuse": "b1-u9-l2#kral",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l2",
+      "exercise": "choice-kral-vladne-cely-zivot",
+      "type": "choice",
+      "text": "Kráľ vládne celý život, ale prezidenta volia občania. What's the difference, according to Emma?",
+      "reuse": "b1-u9-l2#kral",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l2",
+      "exercise": "monarchia",
+      "type": "intro",
+      "text": "monarchia = monarchy",
+      "reuse": "b1-u9-l2#kral",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l2",
+      "exercise": "demokracia",
+      "type": "intro",
+      "text": "demokracia = democracy",
+      "reuse": "b1-u9-l18#volebna-miestnost",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l3",
+      "exercise": "parlament",
+      "type": "intro",
+      "text": "parlament = parliament",
+      "picture": "Inside a parliament's debating chamber: curved rows of desks rise in a semicircle, filled with MPs in dark suits, invented men and women, nobody real. At the front the chairman sits at a raised table under the Slovak coat of arms, a red shield with a white double cross on three blue hills, and most of the MPs raise their hands to vote for a law.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l3",
+      "exercise": "poslanec",
+      "type": "intro",
+      "text": "poslanec = member of parliament, MP",
+      "reuse": "b1-u9-l3#parlament",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l3",
+      "exercise": "vlada",
+      "type": "intro",
+      "text": "vláda = government",
+      "picture": "A government meeting in a grand room with tall windows: round a long oval table sit the prime minister at its head and the ministers along both sides, invented men and women in dark suits, nobody real, with papers, laptops and glasses of water in front of them; the Slovak flag stands in the corner.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l3",
+      "exercise": "predseda-vlady",
+      "type": "intro",
+      "text": "predseda vlády = prime minister",
+      "reuse": "b1-u9-l3#vlada",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l3",
+      "exercise": "minister",
+      "type": "intro",
+      "text": "minister = minister",
+      "reuse": "b1-u9-l3#vlada",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l3",
+      "exercise": "zakon",
+      "type": "intro",
+      "text": "zákon = law",
+      "reuse": "b1-u9-l3#parlament",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l5",
+      "exercise": "vzniknut",
+      "type": "intro",
+      "text": "vzniknúť = to come into being, to be founded",
+      "picture": "Midnight on New Year's Eve, as 1992 turns into 1993, in Bratislava: on a snowy square a crowd in winter coats and hats cheers and hugs as the new Slovak flag, white, blue and red with the coat of arms, rises up a tall pole for the first time; fireworks burst in the sky over the white castle with four corner towers on its hill.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l5",
+      "exercise": "choice-kedy-vznikla",
+      "type": "choice",
+      "text": "Slovenská republika vznikla 1. januára 1993. When was the Slovak Republic founded?",
+      "reuse": "b1-u9-l5#vzniknut",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l5",
+      "exercise": "rozdelit-sa",
+      "type": "intro",
+      "text": "rozdeliť sa = to split, to divide",
+      "picture": "A map of Czechoslovakia as it was until the end of 1992, a long country in the middle of Europe, splitting in two along its inner border like a biscuit snapped in half: the western part, the Czech Republic, with a little Czech flag on a pole, drifts a little apart from the eastern part, Slovakia, with a little Slovak flag; the neighbouring countries lie in pale grey around them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l5",
+      "exercise": "to-nie-je-pravda",
+      "type": "intro",
+      "text": "To nie je pravda. = That's not true.",
+      "picture": "At the kitchen table in Emma and Lucia's flat, Emma practises her seminar talk on her laptop, pointing at a slide with a timeline of little pictures and no words. Lucia, beside her with a mug of tea, shakes her head and raises one finger to correct her, smiling; Emma stops mid-sentence.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l5",
+      "exercise": "choice-rozdelilo-sa-1989",
+      "type": "choice",
+      "text": "Emma says Czechoslovakia split up in 1989. What does Lucia say?",
+      "reuse": "b1-u9-l5#to-nie-je-pravda",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l5",
+      "exercise": "europska-unia",
+      "type": "intro",
+      "text": "Európska únia = the European Union",
+      "picture": "A sunny May Day in 2004 on a square in Bratislava: a crowd with balloons cheers as the blue flag of the European Union, a circle of twelve gold stars, is raised for the first time on a tall pole beside the Slovak flag, white, blue and red with the coat of arms.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l5",
+      "exercise": "vstupit-do",
+      "type": "intro",
+      "text": "vstúpiť do = to join, to enter",
+      "reuse": "b1-u9-l5#europska-unia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l5",
+      "exercise": "cudzinec",
+      "type": "intro",
+      "text": "cudzinec = foreigner",
+      "reuse": "b1-u1-l19#cudzinecka-policia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l5",
+      "exercise": "cast",
+      "type": "intro",
+      "text": "časť = part",
+      "reuse": "a2-u7-l13#sever-a-juh",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l5",
+      "exercise": "vyrocie",
+      "type": "intro",
+      "text": "výročie = anniversary",
+      "reuse": "b1-u9-l5#vzniknut",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l7",
+      "exercise": "statny-znak",
+      "type": "intro",
+      "text": "štátny znak = coat of arms (of a state)",
+      "picture": "The Slovak coat of arms, big and clear, carved in stone and painted above the entrance of an official building in Bratislava: a red shield with a white double cross standing on the middle of three blue hills.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l7",
+      "exercise": "dvojkriz",
+      "type": "intro",
+      "text": "dvojkríž = double cross",
+      "reuse": "b1-u9-l7#statny-znak",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l7",
+      "exercise": "choice-co-je-na-znaku",
+      "type": "choice",
+      "text": "Biely dvojkríž na troch modrých vrchoch. What's on the Slovak coat of arms?",
+      "reuse": "b1-u9-l7#statny-znak",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l7",
+      "exercise": "symbolizovat",
+      "type": "intro",
+      "text": "symbolizovať = to symbolise, to stand for",
+      "reuse": "b1-u9-l7#statny-znak",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l7",
+      "exercise": "vlajka",
+      "type": "intro",
+      "text": "vlajka = flag",
+      "picture": "Two flags flap side by side on tall poles in the wind against a blue sky: the Slovak flag, three horizontal stripes of white, blue and red with the coat of arms near the pole, and the Irish flag, three vertical stripes of green, white and orange.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l7",
+      "exercise": "mier",
+      "type": "intro",
+      "text": "mier = peace",
+      "picture": "Peace: a white dove with an olive twig in its beak flies over a green meadow, where two men, one in a green jumper and one in an orange jumper, shake hands warmly and smile.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l7",
+      "exercise": "hymna",
+      "type": "intro",
+      "text": "hymna = national anthem",
+      "picture": "Before a football match in a full stadium: the Slovak team, in white shirts, stands in a line on the pitch with their hands on their hearts, singing the national anthem, the Slovak flag held up beside them. In the stands, Lucia, a white, blue and red scarf round her neck, sings along proudly, and Emma, beside her, stands quietly and listens.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l7",
+      "exercise": "choice-vlajka-eu",
+      "type": "choice",
+      "text": "Na vlajke Európskej únie je dvanásť žltých hviezd. How many stars are there on the EU flag?",
+      "reuse": "b1-u9-l5#europska-unia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l9",
+      "exercise": "osobnost",
+      "type": "intro",
+      "text": "osobnosť = personality; a famous figure",
+      "picture": "At pani Horváthová's seminar in the Slovak classroom, Emma gives her talk beside a big screen showing three old portraits side by side: Ľudovít Štúr, a 19th-century scholar with long dark hair and sideburns in a dark coat with a high collar; Milan Rastislav Štefánik, a slim man with a moustache in a French general's uniform and cap; and the Empress Maria Theresa in a powdered wig and a pearl-trimmed gown. Pani Horváthová and the students round the big table listen.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l9",
+      "exercise": "zivotopis",
+      "type": "intro",
+      "text": "životopis = biography; CV",
+      "reuse": "u8-l1#zivotopis",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l9",
+      "exercise": "stat-sa-znamym",
+      "type": "intro",
+      "text": "stať sa známym = to become well known",
+      "reuse": "a2-u1-l12#celebrita",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l9",
+      "exercise": "nezavislost",
+      "type": "intro",
+      "text": "nezávislosť = independence",
+      "reuse": "b1-u9-l5#vzniknut",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l9",
+      "exercise": "choice-nebol-prezidentom",
+      "type": "choice",
+      "text": "Emma thinks Štúr was a president. How does Lucia correct her?",
+      "reuse": "b1-u9-l5#to-nie-je-pravda",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l10",
+      "exercise": "je-mi-to-jedno",
+      "type": "intro",
+      "text": "Je mi to jedno. = I don't mind. / I don't care.",
+      "picture": "In the open-plan sales office, Emma, in her mustard cardigan over a white blouse, eagerly shows Rasťo the news of the village election on her phone. Rasťo, at the next desk, leans back with his own phone in his other hand, shrugs with a bored face and waves the subject away. Emma frowns at him, puzzled.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l10",
+      "exercise": "politika",
+      "type": "intro",
+      "text": "politika = politics",
+      "reuse": "b1-u9-l3#parlament",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l10",
+      "exercise": "zaujimat-sa-o",
+      "type": "intro",
+      "text": "zaujímať sa o = to be interested in",
+      "reuse": "b1-u9-l10#je-mi-to-jedno",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l10",
+      "exercise": "choice-rasto-je-mi-jedno",
+      "type": "choice",
+      "text": "Politika ma nezaujíma. Je mi jedno, kto vyhrá. What does Rasťo think?",
+      "reuse": "b1-u9-l10#je-mi-to-jedno",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l10",
+      "exercise": "vyjadrit-svoj-nazor",
+      "type": "intro",
+      "text": "vyjadriť svoj názor = to express your opinion",
+      "reuse": "b1-u9-l19#jediny",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l10",
+      "exercise": "nechaj-to-tak",
+      "type": "intro",
+      "text": "Nechaj to tak. = Let it go. / Drop it.",
+      "reuse": "b1-u9-l10#je-mi-to-jedno",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l10",
+      "exercise": "choice-nechaj-to-tak",
+      "type": "choice",
+      "text": "Rasťo doesn't want to talk about politics any more. What does he say?",
+      "reuse": "b1-u9-l10#je-mi-to-jedno",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l10",
+      "exercise": "zvlastne",
+      "type": "intro",
+      "text": "Zvláštne. = Strange. / That's odd.",
+      "reuse": "b1-u9-l10#je-mi-to-jedno",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l11",
+      "exercise": "choice-treba-uvarit",
+      "type": "choice",
+      "text": "Treba, aby niekto uvaril pre celú dedinu. What's needed for the village meeting?",
+      "reuse": "b1-u9-l12#prisiel-si-ako-na-zavolanie",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l12",
+      "exercise": "predvolebna-kampan",
+      "type": "intro",
+      "text": "predvolebná kampaň = election campaign",
+      "picture": "Campaigning in ujo Pavol's village on a June afternoon: ujo Pavol, in his moss-green shirt with the sleeves rolled up, goes from gate to gate along the main road with a bag of leaflets, handing one to an old woman at her garden gate and shaking her hand. Across the road, teta Mirka and Samko put leaflets into the letterboxes on the fences.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l12",
+      "exercise": "obec",
+      "type": "intro",
+      "text": "obec = municipality, village",
+      "reuse": "u4-l1#dedina",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l12",
+      "exercise": "letak",
+      "type": "intro",
+      "text": "leták = leaflet",
+      "picture": "At the big table in ujo Pavol's kitchen lies a stack of freshly printed leaflets with no words on them: on the top one, Lucia's photo of ujo Pavol in his dark jacket in front of the village school, and below it three small pictures, a pavement, a laptop and a market stall. Lucia, her black camera on its strap round her neck, and teta Mirka fold leaflets, and Samko counts them into piles.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l12",
+      "exercise": "volic",
+      "type": "intro",
+      "text": "volič = voter",
+      "reuse": "b1-u9-l12#kulturny-dom",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l12",
+      "exercise": "kulturny-dom",
+      "type": "intro",
+      "text": "kultúrny dom = village hall",
+      "picture": "Sunday at five in the village hall in ujo Pavol's village, a plain one-storey building: inside, the rows of chairs are full of villagers of all ages. On the small stage, ujo Pavol, in a dark jacket over his moss-green shirt, presents his programme, pointing at a big board with three drawings and no words: children walking on a pavement, a laptop, and a market stall full of vegetables. The villagers listen, and some clap.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l12",
+      "exercise": "prisiel-si-ako-na-zavolanie",
+      "type": "intro",
+      "text": "Prišiel si ako na zavolanie! = You've come just at the right moment! (to a man)",
+      "picture": "Sunday afternoon behind the village hall: teta Mirka, flustered, stands among a huge empty cauldron on a tripod over a fire, sacks of onions and potatoes and a heap of meat, not knowing where to start, when Marek, in his red flannel shirt, walks round the corner. She throws up her arms in relief and delight.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l12",
+      "exercise": "choice-marek-prisiel",
+      "type": "choice",
+      "text": "Marek, prišiel si ako na zavolanie! Treba uvariť pre sto ľudí. Why does teta Mirka say this to Marek?",
+      "reuse": "b1-u9-l12#prisiel-si-ako-na-zavolanie",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l12",
+      "exercise": "super",
+      "type": "intro",
+      "text": "súper = rival, opponent",
+      "picture": "On the small square by the church in ujo Pavol's village, the two candidates for mayor meet: ujo Pavol, in his moss-green shirt with the sleeves rolled up, and pán Mikula, in his sharp dark-blue suit and open white shirt, a big watch on his wrist, shake hands, each with a polite smile and a challenging look. A few villagers stop to watch.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l13",
+      "exercise": "volebny-program",
+      "type": "intro",
+      "text": "volebný program = election programme",
+      "reuse": "b1-u9-l12#kulturny-dom",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l13",
+      "exercise": "choice-co-nie-je-v-programe",
+      "type": "choice",
+      "text": "V programe má chodník ku škole, rýchly internet a trh každú sobotu. What isn't in ujo Pavol's programme?",
+      "reuse": "b1-u9-l12#kulturny-dom",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l13",
+      "exercise": "chranit",
+      "type": "intro",
+      "text": "chrániť = to protect",
+      "picture": "Two halves of the main road through a small village near Žilina, the school at the end of it. Left, today: children with schoolbags walk to school along the edge of the road, which has no pavement, as a lorry rushes past close beside them. Right, as the new mayor will build it: the same road with a new pavement behind a low railing, the same children walking safely to school while the cars pass at a distance.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l16",
+      "exercise": "vysielat",
+      "type": "intro",
+      "text": "vysielať = to broadcast",
+      "reuse": "b1-u4-l24#rozhlas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l16",
+      "exercise": "pri-mikrofone",
+      "type": "intro",
+      "text": "pri mikrofóne = at the microphone",
+      "picture": "In a small studio of the regional radio, a red on-air lamp lit above the door: ujo Pavol, in a dark jacket over his moss-green shirt, headphones on, sits at a big microphone, a little nervous, and answers a question. Across the desk the reporter, a cheerful woman of about 40 with short grey hair and her own headphones, leans towards her microphone.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l16",
+      "exercise": "choice-zakladom-programu",
+      "type": "choice",
+      "text": "Čo je základom vášho programu? On the radio, the reporter asks ujo Pavol this. Which answer fits?",
+      "reuse": "b1-u9-l16#pri-mikrofone",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l16",
+      "exercise": "choice-v-spravach-hovorili",
+      "type": "choice",
+      "text": "V správach hovorili, že v sobotu budú v obci nové voľby. What did they say on the news?",
+      "reuse": "b1-u9-l16#posluchac",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l16",
+      "exercise": "posluchac",
+      "type": "intro",
+      "text": "poslucháč = listener",
+      "picture": "Thursday evening before the election, in the kitchen of Emma and Lucia's flat: Emma and Lucia sit at the table by the window and lean in close to a small radio, listening hard to an interview; Lucia has her fingers crossed on both hands.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l16",
+      "exercise": "privrzenec",
+      "type": "intro",
+      "text": "prívrženec = supporter, follower",
+      "reuse": "b1-u9-l12#kulturny-dom",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l18",
+      "exercise": "sprevadzat",
+      "type": "intro",
+      "text": "sprevádzať = to accompany",
+      "picture": "Saturday morning, polling day in the village near Žilina: Emma walks arm in arm with teta Mirka along the main road up to the gate of the village school, which is the polling station today; other villagers go in and out of its door.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l18",
+      "exercise": "volebna-miestnost",
+      "type": "intro",
+      "text": "volebná miestnosť = polling station",
+      "picture": "The polling station in a classroom of the village school, the desks pushed aside: at a long table three members of the election commission, villagers with lists, check the voters' identity cards. Teta Mirka drops her envelope into the ballot box, a wooden box with a slot in the lid, while an old man steps out from behind the curtain of a voting booth.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l18",
+      "exercise": "hlasovaci-listok",
+      "type": "intro",
+      "text": "hlasovací lístok = ballot paper",
+      "picture": "Behind the curtain of the voting booth, teta Mirka bends over her ballot paper, a sheet with a short list of names shown only as grey lines, each with a little box beside it, and marks one box with a pen; an empty envelope lies ready beside it.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l18",
+      "exercise": "volebna-schranka",
+      "type": "intro",
+      "text": "volebná schránka = ballot box",
+      "reuse": "b1-u9-l18#volebna-miestnost",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l18",
+      "exercise": "hlas",
+      "type": "intro",
+      "text": "hlas = vote; voice",
+      "picture": "Late at night in the polling station, the election commission counts the votes: the ballot papers lie sorted into two piles on the long table, one pile only a little taller than the other. In the doorway ujo Pavol, teta Mirka, Lucia and Emma wait, holding their breath.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l18",
+      "exercise": "sklamany",
+      "type": "intro",
+      "text": "sklamaný = disappointed",
+      "picture": "Sunday morning on the small square by the church in the village: pán Mikula, in his dark-blue suit, stands alone with his hands in his pockets and his shoulders down, disappointed, staring at the ground.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l18",
+      "exercise": "ulavilo-sa-mi",
+      "type": "intro",
+      "text": "Uľavilo sa mi. = What a relief! / I'm relieved.",
+      "picture": "After midnight outside the village school, the result has just come: teta Mirka cries with joy and hugs ujo Pavol, who stays calm and smiles. Lucia, beside them, lets out a long breath with a hand on her chest, hugely relieved, and Emma claps.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l18",
+      "exercise": "choice-komu-si-dala-hlas",
+      "type": "choice",
+      "text": "Komu si dala hlas, teta? What is Lucia asking?",
+      "reuse": "b1-u9-l18#hlasovaci-listok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l18",
+      "exercise": "choice-gratulujem-ujo",
+      "type": "choice",
+      "text": "Late at night the result comes: ujo Pavol has won, and teta Mirka is thrilled. What does Lucia say to him?",
+      "reuse": "b1-u9-l18#ulavilo-sa-mi",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l18",
+      "exercise": "choice-to-ma-mrzi-mikula",
+      "type": "choice",
+      "text": "The next day you meet pán Mikula. He lost by seven votes and he's disappointed. What do you say?",
+      "reuse": "b1-u9-l18#sklamany",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l19",
+      "exercise": "podobny",
+      "type": "intro",
+      "text": "podobný = similar",
+      "reuse": "a2-u3-vyzor#kuceravy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l19",
+      "exercise": "rozdielny",
+      "type": "intro",
+      "text": "rozdielny = different",
+      "reuse": "b1-u3-dublin#rozdiel",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l19",
+      "exercise": "jediny",
+      "type": "intro",
+      "text": "jediný = the only (one)",
+      "picture": "At pani Horváthová's seminar, the students sit round the big table in the Slovak classroom, each with a small paper flag on a stick in front of them: most are Slovak, a few are from other countries, and in front of Emma stands the only Irish one, green, white and orange. Pani Horváthová turns to Emma with an open hand, asking for her opinion.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l19",
+      "exercise": "choice-jedina-or-jedinecna",
+      "type": "choice",
+      "text": "Emma is the only Irish student in the group. Which word fits?",
+      "reuse": "b1-u9-l19#jediny",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l19",
+      "exercise": "volebne-pravo",
+      "type": "intro",
+      "text": "volebné právo = the right to vote",
+      "reuse": "b1-u9-l18#volebna-miestnost",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l19",
+      "exercise": "aky-mate-nazor",
+      "type": "intro",
+      "text": "Aký máte názor? = What's your opinion?",
+      "reuse": "b1-u9-l19#jediny",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l20",
+      "exercise": "choice-v-spravach-audio",
+      "type": "choice",
+      "text": "Voliči v obci pri Žiline zvolili za starostu nezávislého kandidáta. Listen to the news. What happened?",
+      "reuse": "b1-u4-l24#rozhlas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l20",
+      "exercise": "choice-rozhovor-audio",
+      "type": "choice",
+      "text": "Základom môjho programu je podpora mladých rodín. Pokiaľ ma zvolíte, postavíme chodník ku škole a nezvýšime dane. On the radio, the reporter asks ujo Pavol what his programme is based on. Listen to his answer. What's his main point?",
+      "reuse": "b1-u9-l16#pri-mikrofone",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l20",
+      "exercise": "choice-co-sa-deje-kamarat",
+      "type": "choice",
+      "text": "Your friend looks worried. What do you ask?",
+      "reuse": "b1-u1-l2#ty-to-zvladnes",
+      "book": null
+    },
+    {
+      "lesson": "b1-u9-l20",
+      "exercise": "choice-spravy-vysledok-audio",
+      "type": "choice",
+      "text": "V sobotu si obec pri Žiline zvolila nového starostu. Nezávislý kandidát vyhral o sedem hlasov. Voličom sľúbil chodník ku škole a rýchly internet. Listen to the news on Sunday morning. What's the main point?",
+      "reuse": "b1-u4-l24#rozhlas",
+      "book": null
+    }
+  ]
+}

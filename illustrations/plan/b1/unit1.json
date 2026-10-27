@@ -1,0 +1,622 @@
+{
+  "unit": "b1-u1",
+  "pictures": 34,
+  "items": [
+    {
+      "lesson": "b1-u1-l1",
+      "exercise": "promocia",
+      "type": "intro",
+      "text": "promócia = graduation ceremony",
+      "picture": "Martina's graduation ceremony in the university's great hall, tall windows along the walls. On the raised stage the rector, the dean and the professors sit at a long table in black gowns with chains of office; the dean, a woman with short grey hair, steps forward and hands Martina, dressed up in a smart dark-blue dress, her diploma in a dark folder, shaking her hand. Graduates in their best clothes fill the front rows, families behind them; Emma and Lucia clap from the third row.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l1",
+      "exercise": "absolvent",
+      "type": "intro",
+      "text": "absolvent = graduate",
+      "reuse": "b1-u1-l1#promocia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l1",
+      "exercise": "rad",
+      "type": "intro",
+      "text": "rad = row (of seats)",
+      "picture": "In the university's great hall before the ceremony, the long rows of seats are filling up. Lucia, in the third row, has laid her coat over the empty seat beside her; a man standing in the row points at it, asking if it's free. Emma sits on Lucia's other side.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l1",
+      "exercise": "choice-je-tu-volne",
+      "type": "choice",
+      "text": "In the hall a man asks Lucia: “Je tu voľné?” She's keeping the seat for Marek. What does she say?",
+      "reuse": "b1-u1-l1#rad",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l1",
+      "exercise": "no-konecne",
+      "type": "intro",
+      "text": "No konečne! = At last!",
+      "picture": "During the ceremony in the great hall, Marek, red-faced and out of breath, squeezes along the third row towards the seat Lucia has kept for him. Lucia snatches her coat off it and whispers to him, half relieved and half cross; Emma glances at her watch.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l1",
+      "exercise": "choice-marek-prisiel-neskoro",
+      "type": "choice",
+      "text": "Marek arrives twenty minutes late. What does Lucia whisper?",
+      "reuse": "b1-u1-l1#no-konecne",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l1",
+      "exercise": "tichsie-prosim",
+      "type": "intro",
+      "text": "Tichšie, prosím! = Quieter, please!",
+      "picture": "In the great hall during the speeches, Marek and Lucia whisper and giggle in the third row. An elderly lady in the row in front turns round, frowning, a finger to her lips; Emma, beside them, sinks lower in her seat, embarrassed.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l1",
+      "exercise": "rektor-a-dekan",
+      "type": "intro",
+      "text": "rektor a dekan = rector and dean",
+      "reuse": "b1-u1-l1#prihovor",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l1",
+      "exercise": "prihovor",
+      "type": "intro",
+      "text": "príhovor = (short) speech",
+      "picture": "In the university's great hall, the dean, a woman with short grey hair in a black gown and a chain of office, gives a short speech at the lectern on the stage. Behind her at the long table sit the rector, a white-haired man with a heavy chain of office, and the professors in black gowns. The graduates listen from the front rows.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l2",
+      "exercise": "blahozelam-k-promocii",
+      "type": "intro",
+      "text": "Blahoželám k promócii! = Congratulations on your graduation!",
+      "picture": "After the ceremony, in the crowded foyer of the great hall: Martina, dressed up in a smart dark-blue dress, holds her diploma in a dark folder. Emma hugs her and hands her a bunch of flowers, while Lucia and Marek clap and cheer beside them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l2",
+      "exercise": "prajem-ti-vela-uspechov",
+      "type": "intro",
+      "text": "Prajem ti veľa úspechov. = I wish you every success.",
+      "reuse": "b1-u1-l2#blahozelam-k-promocii",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l2",
+      "exercise": "ty-to-zvladnes",
+      "type": "intro",
+      "text": "Ty to zvládneš! = You can do it!",
+      "picture": "In the café near the university, Martina sits hunched over her coffee, worried about her chances. Emma leans across the little round table, squeezes her arm and gives her an encouraging smile and a thumbs up.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l2",
+      "exercise": "choice-mam-pohovor-v-radiu",
+      "type": "choice",
+      "text": "Chcem pracovať v rádiu, ale neviem, či mám šancu. Martina tells Emma her news. What does Emma say to encourage her?",
+      "reuse": "b1-u1-l2#ty-to-zvladnes",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l2",
+      "exercise": "vy-dvaja-sa-k-sebe",
+      "type": "intro",
+      "text": "Vy dvaja sa k sebe hodíte. = You two are made for each other.",
+      "reuse": "a2-u9-l18#priatelka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l2",
+      "exercise": "to-ste-urcite-nemysleli",
+      "type": "intro",
+      "text": "To ste určite nemysleli vážne! = Surely you didn't mean that!",
+      "picture": "In the crowded foyer of the great hall after the ceremony, a smug man of about 60 in a tweed jacket scoffs at Martina's diploma. Lucia turns round to face him, firm but polite, eyebrows raised; Martina and Emma look on.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l2",
+      "exercise": "choice-novinari-nenajdu-pracu",
+      "type": "choice",
+      "text": "Žurnalistika? Novinári dnes nenájdu prácu. A man behind them says this. How does Lucia, a journalism student, answer him?",
+      "reuse": "b1-u1-l2#to-ste-urcite-nemysleli",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l3",
+      "exercise": "divak",
+      "type": "intro",
+      "text": "divák = viewer, spectator",
+      "reuse": "a2-u1-l12#relacia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l5",
+      "exercise": "doktor-mediciny",
+      "type": "intro",
+      "text": "doktor medicíny = doctor of medicine (MUDr.)",
+      "reuse": "a2-u5-l8#kde-vas-boli",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l5",
+      "exercise": "choice-docent-uci",
+      "type": "choice",
+      "text": "Docent učí na univerzite a robí výskum. What does a docent do?",
+      "reuse": "u7-l1#prednaska",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l5",
+      "exercise": "prekladatel",
+      "type": "intro",
+      "text": "prekladateľ = translator",
+      "picture": "At her desk in the open-plan sales office, Emma, in her mustard cardigan over a white blouse, translates a long e-mail into English: a thick dictionary lies open beside her keyboard, and she looks from one window on her screen to the other.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l5",
+      "exercise": "pravnik",
+      "type": "intro",
+      "text": "právnik = lawyer",
+      "picture": "In a law firm's office lined with shelves of thick law books, a young lawyer in a dark suit sits at his desk and explains a contract to a worried middle-aged couple across from him, pointing to a clause with his pen.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l5",
+      "exercise": "choice-peter-je-advokat",
+      "type": "choice",
+      "text": "Peter vyštudoval právnickú fakultu. Je advokát a pracuje v advokátskej kancelárii. Where does Peter work?",
+      "reuse": "b1-u1-l5#pravnik",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l6",
+      "exercise": "skolka",
+      "type": "intro",
+      "text": "škôlka = nursery school, kindergarten",
+      "picture": "A bright nursery-school room with low tables and little chairs: small children build towers of wooden blocks and draw with crayons, while a young teacher sits on the carpet reading a picture book to a few of them, coats hanging on low hooks by the door.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l6",
+      "exercise": "ziak",
+      "type": "intro",
+      "text": "žiak = pupil",
+      "picture": "A classroom at the village primary school: Samko sits at his desk among the other pupils, an open exercise book in front of him, and puts up his hand eagerly, while the teacher stands at the blackboard.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l6",
+      "exercise": "choice-samko-je-ziak",
+      "type": "choice",
+      "text": "Samko je žiak základnej školy. V bežný deň má vyučovanie od ôsmej do jednej. When does Samko have lessons?",
+      "reuse": "b1-u1-l6#ziak",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l6",
+      "exercise": "gymnazium",
+      "type": "intro",
+      "text": "gymnázium = grammar school (an academic secondary school)",
+      "reuse": "b1-u1-l6#maturita",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l6",
+      "exercise": "maturita",
+      "type": "intro",
+      "text": "maturita = school-leaving exam",
+      "picture": "Lucia, a few years younger and still at her gymnázium in Žilina, takes her oral school-leaving exam: in a classroom dressed up in a white blouse and a dark skirt, she stands before a table of three teachers and answers, her hands clasped; on the table lies a pile of folded slips of paper, the questions she drew hers from.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l6",
+      "exercise": "choice-na-maturitu-som-sa",
+      "type": "choice",
+      "text": "Na maturitu som sa musela naučiť učivo zo štyroch rokov. What does Lucia remember about her maturita?",
+      "reuse": "b1-u1-l6#maturita",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l6",
+      "exercise": "studijny-pobyt",
+      "type": "intro",
+      "text": "študijný pobyt = study stay (abroad)",
+      "picture": "Martina's semester abroad in Vienna: with a suitcase and a backpack, she stands excited in front of a grand old university building with columns, a city map in her hand, among other students from abroad pulling their suitcases.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l6",
+      "exercise": "choice-martina-bola-na-erasme",
+      "type": "choice",
+      "text": "Martina bola jeden semester na študijnom pobyte vo Viedni. What does this tell you about Martina?",
+      "reuse": "b1-u1-l6#studijny-pobyt",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l6",
+      "exercise": "celozivotne-vzdelavanie",
+      "type": "intro",
+      "text": "celoživotné vzdelávanie = lifelong learning",
+      "picture": "An evening computer course for older people: grey-haired men and women sit at laptops in a classroom. A grandmother proudly points at her screen, while a young instructor leans over to help a grandfather with the mouse.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l7",
+      "exercise": "bakalarska-praca",
+      "type": "intro",
+      "text": "bakalárska práca = bachelor's thesis",
+      "picture": "In her room in the new flat, Emma works on her bachelor's thesis at her desk under the window: her laptop open on an online shop, printed pages of charts and notes spread around it, a few shop receipts and a paper shopping bag beside the desk, the map of Europe on the wall above.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l7",
+      "exercise": "choice-moja-bakalarska-praca",
+      "type": "choice",
+      "text": "Moja bakalárska práca je o nakupovaní cez internet a v obchodoch. What is Emma's thesis about?",
+      "reuse": "b1-u1-l7#bakalarska-praca",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l7",
+      "exercise": "obhajit",
+      "type": "intro",
+      "text": "obhájiť = to defend (a thesis)",
+      "picture": "Martina defends her thesis in a university seminar room: she stands beside a screen showing a chart and answers a question from three professors sitting at a long table, her bound thesis lying open in front of them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l7",
+      "exercise": "statnice",
+      "type": "intro",
+      "text": "štátnice = state exams (the final exams)",
+      "reuse": "b1-u1-l7#obhajit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l7",
+      "exercise": "choice-na-martininom-diplome",
+      "type": "choice",
+      "text": "Na diplome je študijný odbor, získaný titul, podpis rektora a pečiatka univerzity. Martina shows Emma her diploma. What's on it?",
+      "reuse": "b1-u1-l2#blahozelam-k-promocii",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l8",
+      "exercise": "nezamestnany",
+      "type": "intro",
+      "text": "nezamestnaný = unemployed",
+      "picture": "A weekday morning: outside the window people hurry to work, while Martina, still in a T-shirt, sits at the table in her small flat with her chin in her hand, circling job ads in a newspaper beside her open laptop, a pile of printed CVs and a cold coffee next to her.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l8",
+      "exercise": "urad-prace",
+      "type": "intro",
+      "text": "úrad práce = job centre",
+      "picture": "The job centre's waiting room: rows of plastic chairs full of people waiting, a row of counter windows along one wall with a screen above them. Just inside the door, Martina pulls a paper queue ticket from a ticket machine.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l8",
+      "exercise": "motivacny-list",
+      "type": "intro",
+      "text": "motivačný list = cover letter",
+      "picture": "At the kitchen table in Emma's new flat, Emma goes through Martina's printed cover letter with a pen, making notes in the margin, Martina's CV beside it. Martina, next to her, watches anxiously and bites her lip.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l8",
+      "exercise": "pracovna-zmluva",
+      "type": "intro",
+      "text": "pracovná zmluva = employment contract",
+      "picture": "In pán Hudák's glass-walled corner office, Emma, in her mustard cardigan over a white blouse, signs her employment contract, a few printed pages, at his desk; pán Hudák, smiling, waits to shake her hand.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l8",
+      "exercise": "vypoved",
+      "type": "intro",
+      "text": "výpoveď = notice (to leave a job)",
+      "picture": "In a small office, a young man in a shirt and tie, smiling a little awkwardly, hands an envelope with his notice to his boss, a bald man at the desk, who looks up in surprise. A cardboard box of the young man's things waits by the door.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l8",
+      "exercise": "zarabat",
+      "type": "intro",
+      "text": "zarábať = to earn",
+      "reuse": "b1-u1-l17#vyplata",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l12",
+      "exercise": "poradove-cislo",
+      "type": "intro",
+      "text": "poradové číslo = queue number (ticket)",
+      "reuse": "b1-u1-l8#urad-prace",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l12",
+      "exercise": "choice-pokyny-vezmite-si",
+      "type": "choice",
+      "text": "Pokyny: Vezmite si poradové číslo a čakajte, kým vás zavolajú. Martina reads the instructions by the door. What must she do first?",
+      "reuse": "b1-u1-l8#urad-prace",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l12",
+      "exercise": "zaevidovat-sa",
+      "type": "intro",
+      "text": "zaevidovať sa = to register (at an office)",
+      "picture": "At a counter in the job centre, Martina registers as a job seeker: she slides her ID card and her diploma across the desk to the clerk, a plump woman of about 50 with short curly grey hair and a lilac cardigan, who types her details into the computer.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l12",
+      "exercise": "uchadzac",
+      "type": "intro",
+      "text": "uchádzač = applicant, candidate",
+      "picture": "In a corridor of the office building, outside pán Hudák's glass-walled office, five candidates in their best clothes wait on a row of chairs with folders on their knees: three men and two women. Emma, in her mustard cardigan over a white blouse, nervously reads over her notes.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l12",
+      "exercise": "choice-dalsi-prosim-co",
+      "type": "choice",
+      "text": "Ďalší, prosím! Čo potrebujete? The clerk calls Martina's number. What does Martina say?",
+      "reuse": "b1-u1-l12#zaevidovat-sa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l12",
+      "exercise": "pockajte-chvilu",
+      "type": "intro",
+      "text": "Počkajte chvíľu. = Wait a moment, please.",
+      "picture": "At her counter in the job centre, the clerk, a plump woman of about 50 with short curly grey hair and a lilac cardigan, takes a phone call and holds up one finger to Martina without looking up; Martina waits on the other side of the desk with her papers, drumming her fingers.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l12",
+      "exercise": "obciansky-preukaz",
+      "type": "intro",
+      "text": "občiansky preukaz = ID card",
+      "reuse": "b1-u1-l12#zaevidovat-sa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l12",
+      "exercise": "choice-potrebujem-vas-obciansky",
+      "type": "choice",
+      "text": "Potrebujem váš občiansky preukaz, maturitné vysvedčenie, diplom a životopis. Potom vyplníte žiadosť. What does the clerk want from Martina?",
+      "reuse": "b1-u1-l12#zaevidovat-sa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l12",
+      "exercise": "trvaly-pobyt",
+      "type": "intro",
+      "text": "trvalý pobyt = permanent (registered) address",
+      "reuse": "u9-l5#trvale-bydlisko",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l16",
+      "exercise": "potrebujem-tvoju-pomoc",
+      "type": "intro",
+      "text": "Potrebujem tvoju pomoc. = I need your help.",
+      "picture": "Split picture of a phone call. Left: Martina, at a table with her laptop and a printed cover letter full of crossings-out, holds her phone to her ear with a pleading look. Right: Emma, curled up on the sofa bed in her room in the new flat, answers, ready to help.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l16",
+      "exercise": "choice-ahoj-emma-potrebujem",
+      "type": "choice",
+      "text": "Ahoj, Emma, potrebujem tvoju pomoc. Prosím ťa, pozrieš sa mi na motivačný list? Martina phones Emma. What does she want?",
+      "reuse": "b1-u1-l16#potrebujem-tvoju-pomoc",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l16",
+      "exercise": "pracovna-ponuka",
+      "type": "intro",
+      "text": "pracovná ponuka = job offer, job ad",
+      "reuse": "u8-l1#staz",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l17",
+      "exercise": "obchodne-oddelenie",
+      "type": "intro",
+      "text": "obchodné oddelenie = sales department",
+      "picture": "The sales department at pán Hudák's Bratislava office: an open-plan room with desks in pairs and colleagues at work. Emma, in her mustard cardigan over a white blouse, types at her computer, while Rasťo, at the desk next to hers, talks loudly on his phone; at the far end, pán Hudák's glass-walled corner office.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l17",
+      "exercise": "asistentka",
+      "type": "intro",
+      "text": "asistentka = assistant",
+      "reuse": "a2-u6-l4#poviem-mu-to",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l17",
+      "exercise": "kolko-rokov-praxe-mate",
+      "type": "intro",
+      "text": "Koľko rokov praxe máte? = How many years' experience have you got?",
+      "reuse": "u8-l1#pohovor",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l17",
+      "exercise": "nacierno",
+      "type": "intro",
+      "text": "načierno = off the books, illegally",
+      "picture": "Behind a half-built house, a builder in dusty work clothes glances round and quickly pockets a few banknotes the foreman slips him: no papers, no contract.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l17",
+      "exercise": "ozveme-sa-vam",
+      "type": "intro",
+      "text": "Ozveme sa vám. = We'll be in touch.",
+      "picture": "At the end of the interview, at the door of his glass-walled office, pán Hudák shakes Emma's hand with a polite, giving-nothing-away smile; Emma, in her mustard cardigan over a white blouse, her folder under her arm, smiles back hopefully.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l17",
+      "exercise": "vyplata",
+      "type": "intro",
+      "text": "výplata = pay, payday",
+      "picture": "Payday at her desk in the open-plan sales office: Emma looks at the banking app on her phone and beams, her first pay has come in; Rasťo, at the next desk, leans over curiously to look.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l18",
+      "exercise": "osobny-dotaznik",
+      "type": "intro",
+      "text": "osobný dotazník = personal details form",
+      "reuse": "u9-l5#dotaznik",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l18",
+      "exercise": "choice-rodne-meno",
+      "type": "choice",
+      "text": "Emma fills in the form. What does “Rodné meno” ask for?",
+      "reuse": "u9-l5#dotaznik",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l18",
+      "exercise": "pin-kod",
+      "type": "intro",
+      "text": "PIN kód = PIN",
+      "picture": "At a cash machine in the wall of a building, Emma shields the keypad with her other hand as she types in her PIN; the man queueing behind her politely looks away.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l18",
+      "exercise": "choice-ake-cislo-topanok",
+      "type": "choice",
+      "text": "Aké číslo topánok nosíš? — Tridsaťosem. What is the question about?",
+      "reuse": "a2-u8-l9#vyskusat-si",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l18",
+      "exercise": "deka",
+      "type": "intro",
+      "text": "deka = ten grams",
+      "reuse": "u5-l1#kolko-stoji-sunka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l18",
+      "exercise": "neda-sa-nic-robit",
+      "type": "intro",
+      "text": "Nedá sa nič robiť. = There's nothing you can do.",
+      "picture": "Just inside the door of the job centre, the ticket machine is dead, its screen dark and a blank sheet of paper taped over it. Martina turns to the people waiting behind her, shrugs and spreads her hands with a resigned smile.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l18",
+      "exercise": "choice-automat-na-listky",
+      "type": "choice",
+      "text": "The ticket machine at the office is broken. What does Martina say with a shrug?",
+      "reuse": "b1-u1-l18#neda-sa-nic-robit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l18",
+      "exercise": "oznam",
+      "type": "intro",
+      "text": "oznam = notice, announcement",
+      "picture": "Martina comes up the steps to the job centre and stops at its locked glass door: a notice, a plain sheet of paper, is taped to the glass, and the waiting room behind it is dark and empty.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l18",
+      "exercise": "choice-oznam-v-piatok",
+      "type": "choice",
+      "text": "Oznam: V piatok je úrad zatvorený. Read the notice on the office door. What does it say?",
+      "reuse": "b1-u1-l18#oznam",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l19",
+      "exercise": "cudzinecka-policia",
+      "type": "intro",
+      "text": "cudzinecká polícia = foreign police (the office for foreigners)",
+      "picture": "The foreign police office: in a plain waiting room, people from many countries wait on rows of chairs with passports and forms in their hands. At a counter window, an official, a woman of about 50 with short dark hair, reading glasses and a light-blue blouse, checks Emma's passport and her filled-in form and presses a stamp onto a copy.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l19",
+      "exercise": "nahlasit",
+      "type": "intro",
+      "text": "nahlásiť = to report, to notify",
+      "reuse": "b1-u1-l19#cudzinecka-policia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l19",
+      "exercise": "uradnik",
+      "type": "intro",
+      "text": "úradník = official, clerk",
+      "reuse": "b1-u1-l19#cudzinecka-policia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l19",
+      "exercise": "tlacivo",
+      "type": "intro",
+      "text": "tlačivo = (official) form",
+      "reuse": "u9-l5#vypiste-prosim-dotaznik",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l19",
+      "exercise": "doklad",
+      "type": "intro",
+      "text": "doklad = (identity) document",
+      "reuse": "b1-u1-l19#cudzinecka-policia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l19",
+      "exercise": "choice-pokyny-pre-ziadatelov",
+      "type": "choice",
+      "text": "Pokyny pre žiadateľov: Prineste pas alebo občiansky preukaz a vyplnené tlačivo. Vodičský preukaz nestačí. Read the instructions. What must applicants bring?",
+      "reuse": "b1-u1-l19#cudzinecka-policia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l19",
+      "exercise": "choice-aka-je-lehota",
+      "type": "choice",
+      "text": "Aká je lehota? — Potvrdenie vám pošleme do desiatich dní. How long will Emma wait for her certificate?",
+      "reuse": "b1-u1-l19#cudzinecka-policia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u1-l21",
+      "exercise": "choice-tak-vela-stastia-na",
+      "type": "choice",
+      "text": "Tak veľa šťastia na pohovore! A ozývaj sa! What does Emma ask Martina to do?",
+      "reuse": "b1-u1-l2#ty-to-zvladnes",
+      "book": null
+    }
+  ]
+}

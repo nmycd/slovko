@@ -1,0 +1,338 @@
+{
+  "b1-u6-l1#potrebujem-nieco-nove-na-seba": {
+    "picture": "In Lucia's room in the flat, Lucia stands by her sofa, which is heaped with old clothes she has pulled out, and holds up a faded, stretched top with a sigh. Emma, leaning in the doorway, laughs.",
+    "book": null
+  },
+  "b1-u6-l1#choice-nechces-ist-so-mnou": {
+    "reuse": "b1-u6-l1#potrebujem-nieco-nove-na-seba",
+    "book": null
+  },
+  "b1-u6-l1#internetovy-obchod": {
+    "picture": "Emma, curled up on the sofa bed in her room in the flat, scrolls through an online clothes shop on her laptop: rows of small photos of jackets fill the screen, and she clicks on a dark-green one. Rain runs down the window behind her.",
+    "book": null
+  },
+  "b1-u6-l1#sedi-mi-to": {
+    "picture": "In the changing room of a clothes shop in the shopping centre, the curtain pulled back, Lucia turns in front of the mirror in a navy jacket that fits her perfectly, the shoulders just right and the sleeves ending at her wrists. She smiles, pleased, and Emma, waiting outside, gives her a thumbs up.",
+    "book": null
+  },
+  "b1-u6-l1#hodi-sa-mi-to": {
+    "picture": "At the mirror in a clothes shop in the shopping centre, Emma holds a deep-green jacket up against herself: the colour goes beautifully with her auburn hair, and she smiles. Lucia, beside her, nods approvingly; a bright pink jacket Emma has just tried hangs back on the rail.",
+    "book": null
+  },
+  "b1-u6-l1#velkost": {
+    "reuse": "a2-u3-darceky#vymenit",
+    "book": null
+  },
+  "b1-u6-l1#choice-bunda-mi-nesedi": {
+    "picture": "In Emma's room in the flat, an opened cardboard parcel and its wrapping lie on the sofa bed. Emma tries on the dark-green jacket she ordered online, and it is far too big: the sleeves hang down over her hands and the shoulders droop. Lucia, in the doorway, bursts out laughing.",
+    "book": null
+  },
+  "b1-u6-l1#vratit-tovar": {
+    "picture": "At the post office counter, Emma hands the clerk, a cheerful grey-haired man, a taped-up parcel: she is sending the too-big dark-green jacket back to the online shop. A bubble above her shows the jacket folded in its box and her money flying back into her purse.",
+    "book": null
+  },
+  "b1-u6-l1#vyzdvihnut-balik": {
+    "picture": "Outside a supermarket, at a parcel box, a wall of small metal lockers with one little door standing open: Emma, her phone in one hand, lifts a cardboard parcel out of the locker.",
+    "book": null
+  },
+  "b1-u6-l2#bakalarska-praca": {
+    "reuse": "b1-u1-l7#bakalarska-praca",
+    "book": null
+  },
+  "b1-u6-l2#recenzia": {
+    "picture": "On the tram, Lucia reads reviews on her phone before buying new headphones: under a photo of the headphones, rows of gold stars, some full and some empty, beside little round profile pictures, the text too small to read. She frowns at one with a single star.",
+    "book": null
+  },
+  "b1-u6-l3#zaruka": {
+    "reuse": "b1-u6-l3#reklamacia",
+    "book": null
+  },
+  "b1-u6-l3#reklamacia": {
+    "picture": "At the counter of an electronics shop, Lucia lays her broken headphones on the counter, one earcup hanging off by its wire, together with the receipt and the guarantee card. The shop assistant, a young man with a blank name badge, turns the headphones over and nods politely.",
+    "book": null
+  },
+  "b1-u6-l3#choice-lucii-sa-pokazili": {
+    "picture": "In Lucia's room in the flat, Lucia holds up her headphones in dismay: the headband has snapped and one earcup dangles by its wire. Her phone lies on the low table beside the box the headphones came in.",
+    "book": null
+  },
+  "b1-u6-l3#uctenka": {
+    "reuse": "b1-u6-l3#reklamacia",
+    "book": null
+  },
+  "b1-u6-l3#chybny": {
+    "reuse": "b1-u6-l3#choice-lucii-sa-pokazili",
+    "book": null
+  },
+  "b1-u6-l3#zakaznik": {
+    "reuse": "u5-obchod#platim-kartou",
+    "book": null
+  },
+  "b1-u6-l3#choice-predavacka-hovori-lucii": {
+    "reuse": "b1-u6-l3#reklamacia",
+    "book": null
+  },
+  "b1-u6-l3#choice-sluchadla-posleme-do": {
+    "reuse": "b1-u6-l3#reklamacia",
+    "book": null
+  },
+  "b1-u6-l3#vypredaj": {
+    "picture": "A clothes shop in the shopping centre during a big sale: a big red percent symbol on the window, red tags on every rack, and a crowd of shoppers rummaging through heaps of jumpers on a table. Lucia squeezes out of the crowd, beaming, a sweater over her arm.",
+    "book": null
+  },
+  "b1-u6-l3#ochotny-personal": {
+    "reuse": "u4-l3#predavac",
+    "book": null
+  },
+  "b1-u6-l4#e-mailova-schranka": {
+    "picture": "In pani Bednárová's flat, at the computer on her little desk, Emma sets up an e-mail account for her: Emma points at the screen, where a new, empty inbox has just opened, and pani Bednárová leans in close to the screen through her big brown-framed glasses, one finger hovering over the mouse. Her old sewing machine stands by the window behind them.",
+    "book": null
+  },
+  "b1-u6-l4#choice-pani-bednarova-chce": {
+    "reuse": "b1-u6-l4#e-mailova-schranka",
+    "book": null
+  },
+  "b1-u6-l4#heslo": {
+    "picture": "At the computer in her flat, pani Bednárová types her new password with one finger: on the screen, a row of dots fills a box beside a little padlock symbol. She shields the keyboard with her other hand, and Emma, beside her, politely looks away with a smile.",
+    "book": null
+  },
+  "b1-u6-l4#prihlasit-sa": {
+    "reuse": "b1-u6-l4#heslo",
+    "book": null
+  },
+  "b1-u6-l4#dorucene-spravy": {
+    "reuse": "b1-u6-l4#e-mailova-schranka",
+    "book": null
+  },
+  "b1-u6-l4#obrazovka": {
+    "reuse": "b1-u6-l4#e-mailova-schranka",
+    "book": null
+  },
+  "b1-u6-l4#choice-kliknite-sem": {
+    "reuse": "b1-u6-l4#e-mailova-schranka",
+    "book": null
+  },
+  "b1-u6-l5#internet-banking": {
+    "reuse": "b1-u1-l17#vyplata",
+    "book": null
+  },
+  "b1-u6-l5#zostatok-na-ucte": {
+    "picture": "At the computer in pani Bednárová's flat, Emma shows her her bank account online: the bank's page is open on the screen, its figures too small to read, and Emma points to one line. Pani Bednárová, peering through her big glasses, puts a hand to her chest with relief: the rent has arrived. Two cups of coffee and a plate of biscuits stand on an embroidered cloth beside the keyboard.",
+    "book": null
+  },
+  "b1-u6-l5#choice-pani-bednarova-sa-pyta": {
+    "reuse": "b1-u6-l5#zostatok-na-ucte",
+    "book": null
+  },
+  "b1-u6-l5#choice-do-banky-skoro-nechodim": {
+    "reuse": "b1-u1-l17#vyplata",
+    "book": null
+  },
+  "b1-u6-l6#pobocka": {
+    "picture": "Inside a bank branch: a ticket machine by the door, customers waiting on a row of chairs with paper tickets in their hands, cashier windows along one wall. At an adviser's desk, Emma, in her mustard cardigan, opens a savings account: the bank adviser, a woman of about 40 in a dark suit with a blank name badge, slides a new bank card across the desk to her.",
+    "book": null
+  },
+  "b1-u6-l6#otvorit-si-ucet": {
+    "reuse": "b1-u6-l6#pobocka",
+    "book": null
+  },
+  "b1-u6-l6#choice-emma-na-pobocke": {
+    "reuse": "b1-u6-l6#pobocka",
+    "book": null
+  },
+  "b1-u6-l6#vybrat-peniaze": {
+    "reuse": "a2-u7-l12#bankomat",
+    "book": null
+  },
+  "b1-u6-l6#uver": {
+    "reuse": "b1-u2-l5#zobrat-si-hypoteku",
+    "book": null
+  },
+  "b1-u6-l6#choice-budete-platit-v-hotovosti": {
+    "reuse": "b1-u6-l6#pobocka",
+    "book": null
+  },
+  "b1-u6-l7#kadernicka": {
+    "picture": "At the hairdresser's: Lucia sits in the chair in front of a big mirror, a black cape round her shoulders, her long dark-brown hair let down from its ponytail and her round glasses on the counter. The hairdresser, a cheerful woman of about 40 with short platinum hair and a black apron, lifts a lock of Lucia's hair with a comb, scissors in her other hand; a bowl of hair dye and a brush wait on the trolley beside them.",
+    "book": null
+  },
+  "b1-u6-l7#dam-sa-ostrihat": {
+    "reuse": "b1-u6-l7#kadernicka",
+    "book": null
+  },
+  "b1-u6-l7#choice-lucia-ide-ku-kadernicke": {
+    "reuse": "b1-u6-l7#kadernicka",
+    "book": null
+  },
+  "b1-u6-l7#opravar": {
+    "picture": "In the bathroom of Emma and Lucia's flat, a repairman of about 45 in grey overalls kneels in front of the washing machine with its front panel off, a torch in his hand and his toolbox open beside him. Pani Bednárová watches from the doorway, her purse ready to pay him in cash, and pán Bednár, behind her with his old canvas tool bag, looks on sheepishly.",
+    "book": null
+  },
+  "b1-u6-l7#servis": {
+    "picture": "In a small bike repair shop, bikes hanging from hooks in the ceiling and tools along the wall: a mechanic in a dark apron fits a new tyre to Emma's pale-blue city bike with the wicker basket, which stands in a repair stand. Emma watches, her black bike lock in her hand.",
+    "book": null
+  },
+  "b1-u6-l7#cistiaren": {
+    "picture": "At the counter of a dry cleaner's, rows of clothes in clear plastic covers hanging on a rail behind it: Tomáš, in a dark shirt, hands his dark suit jacket over the counter, and the woman behind it points out a little stain on the lapel.",
+    "book": null
+  },
+  "b1-u6-l7#choice-kam-ide-emma-s-bicyklom": {
+    "reuse": "b1-u6-l7#servis",
+    "book": null
+  },
+  "b1-u6-l9#autoskola": {
+    "picture": "Lucia at the wheel of a small white driving-school car with a blank sign on its roof, on a quiet street: she grips the wheel tensely with both hands, while her instructor, a calm grey-haired man of about 60 with a moustache and a checked shirt, sits beside her with his foot near his own brake pedal and points ahead.",
+    "book": null
+  },
+  "b1-u6-l9#choice-lucia-chce-mat-vodicak": {
+    "reuse": "b1-u6-l9#autoskola",
+    "book": null
+  },
+  "b1-u6-l9#krizovatka": {
+    "picture": "A busy crossroads in Bratislava seen from a little above: four streets meet, with traffic lights on the corners and zebra crossings on every side. Cars wait at a red light while a tram crosses, and among them stands the small white driving-school car with a blank sign on its roof.",
+    "book": null
+  },
+  "b1-u6-l9#priechod-pre-chodcov": {
+    "picture": "On a street in Bratislava, Lucia has just braked hard in the small white driving-school car, which stops right in front of a zebra crossing; she and her instructor, the calm grey-haired man with a moustache and a checked shirt, lurch forward against their seat belts, as a mother pushing a pram steps onto the crossing.",
+    "book": null
+  },
+  "b1-u6-l9#brzdit": {
+    "reuse": "b1-u6-l9#priechod-pre-chodcov",
+    "book": null
+  },
+  "b1-u6-l9#predbiehat": {
+    "picture": "On a motorway, Tomáš's old dark-blue estate car with the roof box pulls out into the left lane, its indicator blinking, to overtake a slow lorry.",
+    "book": null
+  },
+  "b1-u6-l9#tankovat": {
+    "picture": "At a petrol station, Tomáš fills up his old dark-blue estate car with the roof box: he holds the nozzle in the tank at the pump, while other cars wait at the pumps behind him.",
+    "book": null
+  },
+  "b1-u6-l9#choice-kde-tankujete": {
+    "reuse": "b1-u6-l9#tankovat",
+    "book": null
+  },
+  "b1-u6-l9#nehoda": {
+    "picture": "At a crossroads in town, two cars have crashed into each other: a crumpled bumper and broken headlight glass lie on the road. One driver stands holding his head, the other talks on his phone, and a police car pulls up with its blue lights flashing.",
+    "book": null
+  },
+  "b1-u6-l10#administrativa": {
+    "picture": "Late at night in a small doctors' office at the hospital, the clock on the wall nearly at midnight: Veronika, in her white coat over blue scrubs, sits at a computer surrounded by piles of forms and folders, rubbing her tired eyes, a cold cup of coffee beside the keyboard.",
+    "book": null
+  },
+  "b1-u6-l10#choice-v-minulosti-mal-lekar": {
+    "reuse": "b1-u6-l10#administrativa",
+    "book": null
+  },
+  "b1-u6-l10#liecba": {
+    "reuse": "a2-u5-l8#sadra",
+    "book": null
+  },
+  "b1-u6-l11#respekt": {
+    "reuse": "b1-u6-l11#disciplina",
+    "book": null
+  },
+  "b1-u6-l11#disciplina": {
+    "picture": "In the Slovak classroom after a seminar, pani Horváthová tells Emma and a few other students about her own school days. A big bubble shows a classroom long ago: pupils in old-fashioned clothes sit silently in straight rows of wooden desks with their hands folded, while a stern teacher stands at the blackboard; in the front row sits pani Horváthová as a girl with a neat short bob, sitting up very straight.",
+    "book": null
+  },
+  "b1-u6-l11#choice-ked-som-chodila-do-skoly": {
+    "reuse": "b1-u6-l11#disciplina",
+    "book": null
+  },
+  "b1-u6-l11#udrzat-poriadok": {
+    "picture": "A classroom at a school today: a young woman teacher at the front claps her hands for quiet, but the pupils chat across their desks, one looks at his phone under the desk, laptops stand open, and a paper plane sails across the room.",
+    "book": null
+  },
+  "b1-u6-l11#posluchat": {
+    "reuse": "b1-u6-l11#disciplina",
+    "book": null
+  },
+  "b1-u6-l11#choice-dnes-musi-byt-ucitel": {
+    "reuse": "b1-u6-l11#udrzat-poriadok",
+    "book": null
+  },
+  "b1-u6-l21#ist-do-dochodku": {
+    "picture": "Pán Kováč's last day at the dormitory: students crowd round the porter's lodge to say goodbye. Emma hands him a bunch of flowers, a student holds out a cake, and Lucia, her black camera on its strap, takes his photo. Pán Kováč, moved, takes off his flat cap; his big ring of keys lies on the ledge, under the big clock on the wall.",
+    "book": null
+  },
+  "b1-u6-l21#choice-pan-kovac-ide-v-maji": {
+    "reuse": "b1-u6-l21#ist-do-dochodku",
+    "book": null
+  },
+  "b1-u6-l21#vratnik": {
+    "reuse": "u3-l1#vratnica",
+    "book": null
+  },
+  "b1-u6-l21#zanikat": {
+    "picture": "At the dormitory entrance, new electronic gates with card readers have gone in: students tap their cards on the readers and walk through. Beside them, the porter's lodge window is dark and empty, the chair pushed in under the desk and the big clock still on the wall.",
+    "book": null
+  },
+  "b1-u6-l21#choice-preco-zanika-profesia": {
+    "reuse": "b1-u6-l21#zanikat",
+    "book": null
+  },
+  "b1-u6-l21#nahradit": {
+    "reuse": "b1-u6-l21#zanikat",
+    "book": null
+  },
+  "b1-u6-l21#nezamestnanost": {
+    "reuse": "b1-u1-l8#nezamestnany",
+    "book": null
+  },
+  "b1-u6-l22#podnikat": {
+    "picture": "Evening at the kitchen table in Emma and Lucia's flat: Marek, beaming, spreads out his own drawing of a small bistro with wooden tables between big windows. Lucia throws her arms round his neck, thrilled; Veronika, arms folded, raises a doubtful eyebrow; Emma opens her laptop, ready to start on a business plan.",
+    "book": null
+  },
+  "b1-u6-l22#choice-marek-chce-otvorit": {
+    "reuse": "b1-u6-l22#podnikat",
+    "book": null
+  },
+  "b1-u6-l22#peniaze-nespadnu-z-neba": {
+    "picture": "On a pavement in Karlova Ves near a tram stop, outside an empty little shop with big bare windows, the place Marek wants for his bistro: Marek stands with his arms spread wide and his face turned up to the empty sky, smiling dreamily, as if waiting for banknotes to fall on him. Veronika, beside him, tugs at his sleeve and shakes her head.",
+    "book": null
+  },
+  "b1-u6-l22#choice-mal-by-si-sa-vratit": {
+    "reuse": "b1-u6-l22#peniaze-nespadnu-z-neba",
+    "book": null
+  },
+  "b1-u6-l23#plny-uvazok": {
+    "picture": "In pán Hudák's glass-walled corner office, pán Hudák leans forward over his desk and makes Emma an offer with an open hand and a broad smile; Emma, in her mustard cardigan over a white blouse, sitting across from him, is surprised and delighted. Through the glass, in the open-plan sales office, Rasťo cranes his neck from his desk to see.",
+    "book": null
+  },
+  "b1-u6-l23#choice-od-septembra-by-si": {
+    "reuse": "b1-u6-l23#plny-uvazok",
+    "book": null
+  },
+  "b1-u6-l23#pracovna-zmluva": {
+    "reuse": "b1-u1-l8#pracovna-zmluva",
+    "book": null
+  },
+  "b1-u6-l23#choice-beriem-pracovnu-zmluvu": {
+    "reuse": "b1-u1-l8#pracovna-zmluva",
+    "book": null
+  },
+  "b1-u6-l24#nadcas": {
+    "reuse": "b1-u6-l10#administrativa",
+    "book": null
+  },
+  "b1-u6-l24#kolektiv": {
+    "reuse": "u8-l1#zamestnanec-zamestnankyna",
+    "book": null
+  },
+  "b1-u6-l24#povysenie": {
+    "picture": "In the open-plan office at pán Hudák's company, pán Hudák shakes Tomáš's hand warmly, congratulating him on his promotion, while the colleagues around them clap. Tomáš, in his dark jacket and dark shirt, grins a little shyly, and Emma claps from her desk.",
+    "book": null
+  },
+  "b1-u6-l24#dat-vypoved": {
+    "reuse": "b1-u1-l8#vypoved",
+    "book": null
+  },
+  "b1-u6-l26#choice-chcete-vybrat-peniaze": {
+    "reuse": "b1-u6-l6#pobocka",
+    "book": null
+  },
+  "b1-u6-l26#choice-veronika-peniaze-nespadnu": {
+    "reuse": "b1-u6-l22#peniaze-nespadnu-z-neba",
+    "book": null
+  }
+}

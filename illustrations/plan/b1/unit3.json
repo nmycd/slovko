@@ -1,0 +1,782 @@
+{
+  "unit": "b1-u3",
+  "pictures": 34,
+  "items": [
+    {
+      "lesson": "b1-u3-l1",
+      "exercise": "domace-prace",
+      "type": "intro",
+      "text": "domáce práce = housework",
+      "picture": "Saturday morning in the narrow hallway of Emma and Lucia's flat, the two of them roll up their sleeves for the housework: Lucia, a scarf tied over her hair, holds the hoover, and Emma, in yellow rubber gloves, holds a mop and bucket; a full laundry basket, an iron, a duster and a watering can wait on the floor round them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-l1",
+      "exercise": "vysavat",
+      "type": "intro",
+      "text": "vysávať = to hoover, to vacuum",
+      "picture": "Saturday morning in Lucia's room in the flat: Lucia hoovers the landlady's red patterned carpet round the low table, the cord of the hoover trailing behind her.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-l1",
+      "exercise": "utierat-prach",
+      "type": "intro",
+      "text": "utierať prach = to dust",
+      "picture": "In the girls' living room in the flat, Emma wipes the dust off the shelves of the bookcase with a yellow duster; a little cloud of dust rises and she wrinkles her nose, about to sneeze.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-l1",
+      "exercise": "prat-a-zehlit",
+      "type": "intro",
+      "text": "prať a žehliť = to do the washing and the ironing",
+      "picture": "Two halves in Emma and Lucia's flat. Left: in the bathroom, Lucia loads a heap of dirty clothes into the washing machine. Right: in her room, Emma irons a white blouse on an ironing board, a pile of folded clothes beside her.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-l1",
+      "exercise": "polievat-kvety",
+      "type": "intro",
+      "text": "polievať kvety = to water the plants",
+      "picture": "In Emma's room in the flat, Emma waters the plants in pots on the windowsill above her desk with a small watering can.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-l1",
+      "exercise": "domacnost",
+      "type": "intro",
+      "text": "domácnosť = household, home",
+      "reuse": "b1-u3-l1#domace-prace",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-l1",
+      "exercise": "choice-ako-mate-rozdelene",
+      "type": "choice",
+      "text": "Ako máte rozdelené domáce práce? Marek asks the girls this. What does he want to know?",
+      "reuse": "b1-u3-l1#domace-prace",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-l1",
+      "exercise": "umyvat-podlahu",
+      "type": "intro",
+      "text": "umývať podlahu = to wash the floor",
+      "picture": "In the girls' kitchen in the flat, the four chairs stand upside down on the table by the window, and Emma, in yellow rubber gloves, washes the wet, shiny floor with a mop and bucket.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-pozvanka",
+      "exercise": "vecierok",
+      "type": "intro",
+      "text": "večierok = party (in the evening)",
+      "picture": "Saturday evening, the girls' first party in Lucia's room in the flat: the room is full of friends with glasses in their hands, fairy lights over the bookcase, music playing. Tomáš dances in the middle of the red patterned carpet with a glass of red wine; Marek and Veronika laugh on the sofa; Daniel and Petra chat by the bookcase; Emma and Lucia clink glasses by the glass door to the loggia.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-pozvanka",
+      "exercise": "srdecne-vas-pozyvame",
+      "type": "intro",
+      "text": "Srdečne vás pozývame na náš prvý večierok. = You are warmly invited to our first party.",
+      "picture": "At the door of pani Bednárová's flat, two floors below theirs, Emma and Lucia hand pani Bednárová a homemade invitation card decorated with drawn balloons and no words; she holds it up close to her big glasses, surprised and pleased.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-pozvanka",
+      "exercise": "choice-pozvanka-prineste-si",
+      "type": "choice",
+      "text": "Pozvánka: v sobotu o siedmej, Lipová 8, štvrté poschodie. Prineste si dobrú náladu! Lucia's invitation. What should the guests bring?",
+      "reuse": "b1-u3-pozvanka#srdecne-vas-pozyvame",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-pozvanka",
+      "exercise": "host-a-hostitel",
+      "type": "intro",
+      "text": "hosť a hostiteľ = guest and host",
+      "reuse": "b1-u3-hostia#som-rada-ze-ste-prisli",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-pozvanka",
+      "exercise": "choice-pozyvame-pani-bednarovu",
+      "type": "choice",
+      "text": "The girls invite pani Bednárová, their landlady, too. Which fits?",
+      "reuse": "b1-u3-pozvanka#srdecne-vas-pozyvame",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-pozvanka",
+      "exercise": "obcerstvenie",
+      "type": "intro",
+      "text": "občerstvenie = refreshments, food and drink",
+      "reuse": "u5-l1#syr-a-sunka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-pozvanka",
+      "exercise": "partia",
+      "type": "intro",
+      "text": "partia = crowd, group of friends",
+      "reuse": "b1-u3-pozvanka#vecierok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-hostia",
+      "exercise": "som-rada-ze-ste-prisli",
+      "type": "intro",
+      "text": "Som rada, že ste prišli. = I'm glad you've come. (a woman speaking)",
+      "picture": "A snowy December evening at the front door of Emma and Lucia's flat: Lucia, dressed up for the party, opens the door wide and welcomes Marek and Veronika, snow on their coats; Veronika holds a bunch of flowers and Marek a bottle of wine. Emma comes up the narrow hallway behind Lucia, smiling.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-hostia",
+      "exercise": "trafit",
+      "type": "intro",
+      "text": "trafiť = to find the way",
+      "picture": "A snowy December evening on the housing estate in Karlova Ves: long, pale panelák blocks that all look the same, rows of lit windows, parked cars and a playground between them. Marek and Veronika, a bottle of wine and a bunch of flowers in their hands, stand lost between two blocks: Marek peers at the map on his phone while Veronika points the other way.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-hostia",
+      "exercise": "islo-sa-nam-dobre",
+      "type": "intro",
+      "text": "Išlo sa nám dobre. = We had a good journey.",
+      "reuse": "b1-u3-hostia#som-rada-ze-ste-prisli",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-hostia",
+      "exercise": "choice-ako-sa-vam-islo",
+      "type": "choice",
+      "text": "Ako sa vám išlo? – Išlo sa nám dobre, ale nevedeli sme trafiť. How was Marek and Veronika's journey?",
+      "reuse": "b1-u3-hostia#trafit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-hostia",
+      "exercise": "to-si-nemusel",
+      "type": "intro",
+      "text": "To si nemusel! = You shouldn't have! (to a man)",
+      "reuse": "u5-l6#kytica",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-hostia",
+      "exercise": "dovolte-aby-som-vas",
+      "type": "intro",
+      "text": "Dovoľte, aby som vás predstavila. = Allow me to introduce you. (a woman speaking)",
+      "picture": "At the party in Lucia's room, Emma introduces two guests to each other: with an open hand she presents Petra, off duty without her headset, to Daniel, and Daniel, grinning, shakes Petra's hand.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-hostia",
+      "exercise": "uz-som-o-tebe-vela-pocul",
+      "type": "intro",
+      "text": "Už som o tebe veľa počul. = I've heard a lot about you. (a man speaking)",
+      "reuse": "b1-u3-hostia#dovolte-aby-som-vas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-hostia",
+      "exercise": "choice-daniel-toto-je-petra",
+      "type": "choice",
+      "text": "Daniel, toto je Petra, moja kolegyňa. Emma introduces Petra, her colleague, to Daniel. What does Daniel say?",
+      "reuse": "b1-u3-hostia#dovolte-aby-som-vas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-hostia",
+      "exercise": "navzajom",
+      "type": "intro",
+      "text": "navzájom = each other, one another",
+      "reuse": "b1-u3-hostia#dovolte-aby-som-vas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-hostia",
+      "exercise": "pochvalit",
+      "type": "intro",
+      "text": "pochváliť = to praise",
+      "picture": "At the party in Lucia's room, round the low table laid with the dishes Lucia cooked all day, Marek, the cook, tastes a forkful and gives his sister a big thumbs up; the guests around him nod with their mouths full, and Lucia beams.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nic-sa-nestalo",
+      "exercise": "koberec",
+      "type": "intro",
+      "text": "koberec = carpet, rug",
+      "reuse": "b1-u3-l1#vysavat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nic-sa-nestalo",
+      "exercise": "vyliat",
+      "type": "intro",
+      "text": "vyliať = to spill",
+      "picture": "Later at the party in Lucia's room: Tomáš, dancing, swings his arm and red wine splashes out of his glass onto the landlady's red patterned carpet. He freezes, aghast, the guests around him gasp, and Emma is already hurrying over with a cloth.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nic-sa-nestalo",
+      "exercise": "choice-tomas-vylial-vino",
+      "type": "choice",
+      "text": "Prepáčte, vylial som víno na koberec! – Nič sa nestalo. What has happened?",
+      "reuse": "b1-u3-nic-sa-nestalo#vyliat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nic-sa-nestalo",
+      "exercise": "dam-to-do-poriadku",
+      "type": "intro",
+      "text": "Dám to do poriadku. = I'll sort it out.",
+      "reuse": "b1-u3-nic-sa-nestalo#vyliat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nic-sa-nestalo",
+      "exercise": "sused-a-susedka",
+      "type": "intro",
+      "text": "sused a susedka = neighbours (a man and a woman)",
+      "picture": "In the small lift of the girls' block, Emma steps in and says hello to two neighbours already inside: a middle-aged man in a tracksuit with a bag of rubbish, and a young woman with a toddler on her hip. Both smile and greet her back.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nic-sa-nestalo",
+      "exercise": "prisny",
+      "type": "intro",
+      "text": "prísny = strict",
+      "reuse": "b1-u3-nic-sa-nestalo#stisit-hudbu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nic-sa-nestalo",
+      "exercise": "stisit-hudbu",
+      "type": "intro",
+      "text": "stíšiť hudbu = to turn the music down",
+      "picture": "Half past ten at night at the front door of Emma and Lucia's flat: pani Bednárová, in her quilted pale-blue dressing gown, stands stern on the landing with a finger raised. Emma, at the door, looks guilty, and behind her Lucia hurries down the hallway turning down the volume on a small speaker; party guests peek out of the room at the end.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nic-sa-nestalo",
+      "exercise": "upozornit",
+      "type": "intro",
+      "text": "upozorniť = to remind, to warn",
+      "reuse": "b1-u3-nic-sa-nestalo#stisit-hudbu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nic-sa-nestalo",
+      "exercise": "choice-pani-bednarova-je-prisna",
+      "type": "choice",
+      "text": "Pani Bednárová je prísna a stále nás upozorňuje na nočný pokoj, ale je to dobrá žena. What is pani Bednárová like, according to Lucia?",
+      "reuse": "b1-u3-nic-sa-nestalo#stisit-hudbu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-ospravedlnenie",
+      "exercise": "ospravedlnit-sa",
+      "type": "intro",
+      "text": "ospravedlniť sa = to apologise",
+      "picture": "Sunday morning in Emma's room in the flat: Emma sits at her desk under the window and writes a careful letter by hand on good paper, an envelope ready beside it; she bites her pen, looking sorry.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-ospravedlnenie",
+      "exercise": "vazena-pani",
+      "type": "intro",
+      "text": "Vážená pani = Dear Mrs (in a formal letter)",
+      "reuse": "b1-u3-ospravedlnenie#ospravedlnit-sa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-ospravedlnenie",
+      "exercise": "choice-preco-emma-pise",
+      "type": "choice",
+      "text": "Vážená pani Bednárová, chcela by som sa Vám ospravedlniť za včerajší večer. Why is Emma writing?",
+      "reuse": "b1-u3-ospravedlnenie#ospravedlnit-sa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-ospravedlnenie",
+      "exercise": "vyrusit",
+      "type": "intro",
+      "text": "vyrušiť = to disturb",
+      "picture": "Late at night, two floors below the party, in the dark bedroom of pani Bednárová's flat: pani Bednárová lies wide awake in bed staring up at the ceiling, where the lampshade trembles and little musical notes drift down from the flat above; beside her, pán Bednár pulls his pillow over his head.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-ospravedlnenie",
+      "exercise": "velmi-ma-to-mrzi",
+      "type": "intro",
+      "text": "Veľmi ma to mrzí. = I'm very sorry about it.",
+      "reuse": "b1-u3-ospravedlnenie#ospravedlnit-sa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-ospravedlnenie",
+      "exercise": "choice-mila-emma",
+      "type": "choice",
+      "text": "Milá Emma, ďakujem za milý list. Nemusíte sa ospravedlňovať. Najprv som bola trochu sklamaná, ale teraz sa už nehnevám. Aj ja som bola mladá. Pani Bednárová answers with a note and a plate of Christmas biscuits. How does she feel?",
+      "picture": "At the front door of the girls' flat, pani Bednárová, in her dark-green dress, holds out a plate of Christmas biscuits with a folded note on top and a kind little smile; Emma, surprised and touched, takes it with both hands.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-ospravedlnenie",
+      "exercise": "choice-coskoro-opat-uvidime",
+      "type": "choice",
+      "text": "Dúfam, že sa čoskoro opäť uvidíme. Príďte ku mne na kávu! What does pani Bednárová suggest at the end of her note?",
+      "reuse": "b1-u3-ospravedlnenie#choice-mila-emma",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-generacie",
+      "exercise": "generacia",
+      "type": "intro",
+      "text": "generácia = generation",
+      "picture": "Two generations over coffee in pani Bednárová's flat: at a small table with an embroidered cloth, coffee cups and a plate of biscuits, pani Bednárová shows Emma an old framed black-and-white wedding photo of herself as a very young bride beside her husband. Behind them, the glass-fronted cabinet of good china, the wall clock and her old sewing machine by the window.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-generacie",
+      "exercise": "choice-vydala-som-sa-mlada",
+      "type": "choice",
+      "text": "Vydala som sa veľmi mladá a celé roky som sa starala o domácnosť. Tak som si predstavovala šťastný život. What does pani Bednárová tell Emma?",
+      "reuse": "b1-u3-generacie#generacia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-generacie",
+      "exercise": "kedysi-a-dnes",
+      "type": "intro",
+      "text": "kedysi a dnes = in the old days and today",
+      "reuse": "a2-u10-l2#kedysi-tu-bolo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nazory",
+      "exercise": "choice-kto-ma-robit-domace-prace",
+      "type": "choice",
+      "text": "A čo vy, Emma? Kto má podľa vás robiť domáce práce? Pani Bednárová asks Emma this. Which reply gives an opinion and the reason for it?",
+      "reuse": "b1-u3-generacie#generacia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-nazory",
+      "exercise": "choice-prave-naopak",
+      "type": "choice",
+      "text": "Vy mladí asi neviete variť. Pani Bednárová says this. Emma disagrees strongly. What does she say?",
+      "reuse": "b1-u3-generacie#generacia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-detstvo",
+      "exercise": "detstvo",
+      "type": "intro",
+      "text": "detstvo = childhood",
+      "picture": "Over coffee in her flat, pani Bednárová tells Emma about her childhood, smiling at the memory; a big bubble shows a quiet street long ago with hardly any cars, where a crowd of children in old-fashioned clothes play outside: girls skip a rope, boys chase a ball, one climbs a tree, and pani Bednárová as a small curly-haired girl jumps in the middle.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-detstvo",
+      "exercise": "ked-som-bola-mala",
+      "type": "intro",
+      "text": "Keď som bola malá… = When I was little… (a woman speaking)",
+      "reuse": "b1-u3-detstvo#detstvo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-detstvo",
+      "exercise": "choice-cele-dni-vonku",
+      "type": "choice",
+      "text": "Keď som bola malá, celé dni sme sa hrali vonku. What does pani Bednárová remember?",
+      "reuse": "b1-u3-detstvo#detstvo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-detstvo",
+      "exercise": "volnost",
+      "type": "intro",
+      "text": "voľnosť = freedom",
+      "reuse": "b1-u3-detstvo#detstvo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-samko",
+      "exercise": "nudit-sa",
+      "type": "intro",
+      "text": "nudiť sa = to be bored",
+      "reuse": "a2-u8-l13#nuda",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-samko",
+      "exercise": "choice-samko-pri-tablete",
+      "type": "choice",
+      "text": "Samko trávi celé dni pri tablete. Vonku sa vraj nudí a deň bez tabletu si nevie predstaviť. What does Samko do all day?",
+      "picture": "A winter afternoon at Samko's home in the village: Samko lies on the sofa with his tablet held up in front of his face, grinning at a game. Outside the window the garden lies under fresh snow, a sledge leaning on the fence; teta Mirka, in the doorway, sighs with her hands on her hips.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-samko",
+      "exercise": "stratit-sa",
+      "type": "intro",
+      "text": "stratiť sa = to get lost",
+      "reuse": "a2-u7-l14#zabludit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-samko",
+      "exercise": "prezvonit",
+      "type": "intro",
+      "text": "prezvoniť = to give a missed call",
+      "picture": "Split picture. Left: a winter morning at the gate of the village school, Samko, his schoolbag on his back, holds his mobile to his ear for one ring and already lowers it. Right: in the big kitchen at home, teta Mirka glances at her phone lighting up on the table and smiles, relieved, without picking it up.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-samko",
+      "exercise": "choice-prezvon-mi",
+      "type": "choice",
+      "text": "Keď prídeš do školy, prezvoň mi. – Mami, veď ti prezváňam každý deň! What does teta Mirka want Samko to do?",
+      "reuse": "b1-u3-samko#prezvonit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-samko",
+      "exercise": "zabavny",
+      "type": "intro",
+      "text": "zábavný = fun, entertaining",
+      "reuse": "b1-u3-samko#choice-samko-pri-tablete",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-samko",
+      "exercise": "choice-dnes-je-lepsie",
+      "type": "choice",
+      "text": "Dnes je lepšie, že deti majú mobil a môžu hneď zavolať. Lucia compares then and now. What does she think is better today?",
+      "reuse": "b1-u3-samko#prezvonit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sport",
+      "exercise": "zapas",
+      "type": "intro",
+      "text": "zápas = match, game",
+      "picture": "Samko's ice hockey match at a small indoor ice rink: Samko, in a plain blue jersey and a white helmet, shoots the puck past the goalkeeper into the net and throws up his stick, and his teammates rush to hug him. In the seats behind the glass, Lucia and teta Mirka leap to their feet, cheering.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sport",
+      "exercise": "dat-gol",
+      "type": "intro",
+      "text": "dať gól = to score a goal",
+      "reuse": "b1-u3-sport#zapas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sport",
+      "exercise": "choice-ako-skoncil-zapas",
+      "type": "choice",
+      "text": "Samkov tím vyhral 3:2 a Samko dal dva góly. Bol to pre neho veľký zážitok. How did the match end?",
+      "reuse": "b1-u3-sport#zapas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sport",
+      "exercise": "rozhodca",
+      "type": "intro",
+      "text": "rozhodca = referee",
+      "picture": "At Samko's ice hockey match, the referee in a black-and-white striped shirt blows his whistle and points to the side of the ice. In the seats behind the glass, teta Mirka, on her feet, shouts at him and shakes her fist, while Lucia, beside her, tugs at her sleeve, embarrassed.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sport",
+      "exercise": "choice-samkov-rekord",
+      "type": "choice",
+      "text": "Päť gólov v jednom zápase: to je Samkov nový rekord! A few weeks later, after another match. Why is it a record?",
+      "reuse": "b1-u3-sport#zapas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sa-patri",
+      "exercise": "slusny-a-zdvorily",
+      "type": "intro",
+      "text": "slušný a zdvorilý = polite and courteous",
+      "reuse": "u1-l2#prosim",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sa-patri",
+      "exercise": "podat-ruku",
+      "type": "intro",
+      "text": "podať ruku = to shake hands",
+      "reuse": "u1-l3#tesi-ma",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sa-patri",
+      "exercise": "podrzat-dvere",
+      "type": "intro",
+      "text": "podržať dvere = to hold the door",
+      "reuse": "u1-l2#prosim",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sa-patri",
+      "exercise": "dat-prednost",
+      "type": "intro",
+      "text": "dať prednosť = to let someone go first",
+      "picture": "At the checkout of a small supermarket, Emma, her basket full, steps back with an open hand to let the pensioner, who holds only a loaf of bread, go ahead of her; he raises his hat to her in thanks.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sa-patri",
+      "exercise": "uvolnit-miesto-starsiemu",
+      "type": "intro",
+      "text": "uvoľniť miesto staršiemu = to give up your seat to an older person",
+      "reuse": "u1-l2#nech-sa-paci",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sa-patri",
+      "exercise": "choice-stara-pani-v-elektricke",
+      "type": "choice",
+      "text": "An older lady gets on a full tram. What's the polite thing to do?",
+      "reuse": "u1-l2#nech-sa-paci",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sa-patri",
+      "exercise": "choice-patri-sa-pozdravit",
+      "type": "choice",
+      "text": "Na Slovensku sa patrí pozdraviť, keď nastúpite do výťahu, a v električke uvoľňovať miesto starším. What are the customs in Slovakia, according to Lucia?",
+      "reuse": "b1-u3-nic-sa-nestalo#sused-a-susedka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sa-patri",
+      "exercise": "je-zakazane-fajcit",
+      "type": "intro",
+      "text": "Je zakázané fajčiť. = Smoking is forbidden.",
+      "picture": "A tram stop in Bratislava on a cold day: on the glass of the shelter, a round no-smoking symbol, a crossed-out cigarette with no words. Rasťo, a cigarette between his lips and a lighter in his hand, stops short as Emma points at the symbol with a warning look.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sa-patri",
+      "exercise": "choice-ak-budes-fajcit",
+      "type": "choice",
+      "text": "A sign at the tram stop says “Je zakázané fajčiť.” What does a friend warn you?",
+      "reuse": "b1-u3-sa-patri#je-zakazane-fajcit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-firemny-vecierok",
+      "exercise": "firemny-vecierok",
+      "type": "intro",
+      "text": "firemný večierok = office party",
+      "picture": "The office Christmas party in the party room at Tomáš's company: colleagues in their best clothes stand with drinks round a buffet and a decorated Christmas tree. At the big karaoke screen, which shows only coloured lights and no words, Rasťo bellows into a microphone with his eyes shut, horribly off key; Emma and Petra cringe, Tomáš hides his face in his hand, and pán Hudák forces a polite smile.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-firemny-vecierok",
+      "exercise": "spolocenska-udalost",
+      "type": "intro",
+      "text": "spoločenská udalosť = social occasion",
+      "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-firemny-vecierok",
+      "exercise": "co-by-si-si-obliekla",
+      "type": "intro",
+      "text": "Čo by si si obliekla? = What would you wear? (to a woman)",
+      "picture": "In Emma's room in the flat, Emma stands at her open wardrobe holding up two dresses, a blue one and a black one, and turns to Lucia for advice; Lucia, sitting cross-legged on the sofa bed, points at the blue one. A pair of trainers lies on the floor.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-firemny-vecierok",
+      "exercise": "choice-spolocenska-udalost",
+      "type": "choice",
+      "text": "Firemný večierok je spoločenská udalosť, nechoď tam v teniskách. What does Lucia advise?",
+      "reuse": "b1-u3-firemny-vecierok#co-by-si-si-obliekla",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-firemny-vecierok",
+      "exercise": "tykat-a-vykat",
+      "type": "intro",
+      "text": "tykať a vykať = to say ty and to say vy",
+      "picture": "At the office Christmas party, pán Hudák, a glass of wine in one hand, holds out the other to Emma with a warm smile, offering to say ty; Emma, in a blue dress, surprised and pleased, clinks her glass with his and shakes his hand.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-firemny-vecierok",
+      "exercise": "choice-navrhujem-aby-sme-si-tykali",
+      "type": "choice",
+      "text": "Emma, navrhujem, aby sme si tykali. Som Ľubo. At the party Mr Hudák says this to Emma. What does he suggest?",
+      "reuse": "b1-u3-firemny-vecierok#tykat-a-vykat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-firemny-vecierok",
+      "exercise": "choice-kto-ponuka-tykanie",
+      "type": "choice",
+      "text": "Mr Hudák is Emma's boss and older. Who may offer to say ty?",
+      "reuse": "b1-u3-firemny-vecierok#tykat-a-vykat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-co-tym-chces-povedat",
+      "exercise": "skakat-do-reci",
+      "type": "intro",
+      "text": "skákať do reči = to interrupt",
+      "picture": "At the office Christmas party, pán Hudák stands by the Christmas tree giving a speech, a glass in his hand; Rasťo, his phone in his other hand, cuts in loudly with a raised finger, and pán Hudák breaks off and frowns at him while the colleagues around them roll their eyes.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-co-tym-chces-povedat",
+      "exercise": "choice-raso-skakal-do-reci",
+      "type": "choice",
+      "text": "Pán Hudák hovoril o výsledkoch firmy, ale Rasťo mu stále skákal do reči. What did Rasťo do during Mr Hudák's speech?",
+      "reuse": "b1-u3-co-tym-chces-povedat#skakat-do-reci",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-co-tym-chces-povedat",
+      "exercise": "trapny",
+      "type": "intro",
+      "text": "trápny = embarrassing",
+      "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-co-tym-chces-povedat",
+      "exercise": "to-mi-ani-nespominaj",
+      "type": "intro",
+      "text": "To mi ani nespomínaj! = Don't even mention it!",
+      "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-co-tym-chces-povedat",
+      "exercise": "choice-ako-bolo-na-vecierku",
+      "type": "choice",
+      "text": "Ako bolo na večierku? – To mi ani nespomínaj! Rasťo spieval karaoke. Bolo to trápne. On Monday Lucia asks about the party. How was it for Emma?",
+      "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-co-tym-chces-povedat",
+      "exercise": "to-bola-katastrofa",
+      "type": "intro",
+      "text": "To bola katastrofa! = It was a disaster!",
+      "reuse": "b1-u3-firemny-vecierok#firemny-vecierok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-dublin",
+      "exercise": "rozdiel",
+      "type": "intro",
+      "text": "rozdiel = difference",
+      "picture": "Two halves, two Christmases. Left: Christmas Eve in Žilina, dark and snowy outside: Lucia, Lucia's mum, Lucia's dad and babka Helena at a candlelit table with fried carp and potato salad, the lit tree in the corner. Right: Christmas morning in Emma's family home in Ireland: Emma, Emma's mum and Emma's brother and sister, still in their pyjamas, open presents under the tree, and a big roast turkey waits on the kitchen table behind them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-dublin",
+      "exercise": "choice-aky-je-rozdiel",
+      "type": "choice",
+      "text": "Na Slovensku je najdôležitejší Štedrý večer, v Írsku prvý sviatok vianočný. What's the difference, according to Emma?",
+      "reuse": "b1-u3-dublin#rozdiel",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-dublin",
+      "exercise": "maju-spolocne-to-ze",
+      "type": "intro",
+      "text": "Majú spoločné to, že… = What they have in common is that…",
+      "reuse": "b1-u3-dublin#rozdiel",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-dublin",
+      "exercise": "tradicia",
+      "type": "intro",
+      "text": "tradícia = tradition",
+      "reuse": "a2-u3-stedry-vecer#stedry-vecer",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-dublin",
+      "exercise": "cudovat-sa",
+      "type": "intro",
+      "text": "čudovať sa = to be surprised, to wonder",
+      "reuse": "a2-u3-pocity#prekvapeny",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sarah",
+      "exercise": "nadseny",
+      "type": "intro",
+      "text": "nadšený = thrilled",
+      "picture": "Christmas morning in the cosy living room of Emma's family home in Ireland: Sarah, the younger of Emma's brother and sister, kneels by an open box under the tree and hugs Sarah's dog, the new puppy, beaming with joy as it licks her face. Emma and Emma's mum watch from the sofa, smiling.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sarah",
+      "exercise": "choice-mila-lucia",
+      "type": "choice",
+      "text": "Milá Lucia, Sarah dostala na Vianoce psa. Je úplne nadšená! Emma's e-mail. What has happened at home?",
+      "reuse": "b1-u3-sarah#nadseny",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sarah",
+      "exercise": "choice-necudujem-sa-sarah",
+      "type": "choice",
+      "text": "Nečudujem sa, že je Sarah šťastná. Chcela psa už dlho. What does Lucia write back?",
+      "reuse": "b1-u3-sarah#nadseny",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sarah",
+      "exercise": "krmit-nakrmit",
+      "type": "intro",
+      "text": "kŕmiť / nakŕmiť = to feed",
+      "picture": "In the kitchen of Emma's family home in Ireland, Sarah, the younger of Emma's brother and sister, crouches and pours dog food into a bowl, and Sarah's dog, wagging its tail, dives in; Emma, home for Christmas, watches from the doorway.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sarah",
+      "exercise": "mat-obavy",
+      "type": "intro",
+      "text": "mať obavy = to be worried",
+      "reuse": "a2-u8-l2#neboj-sa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sarah",
+      "exercise": "zufaly",
+      "type": "intro",
+      "text": "zúfalý = desperate, at your wits' end",
+      "picture": "The puppy's first night in Emma's family home in Ireland, three in the morning: in the dark kitchen Sarah's dog sits in its basket and howls, and Emma's mum, in a dressing gown, her hair a mess, holds her head in her hands, at her wits' end. Emma, in pyjamas, blinks sleepily in the doorway.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sarah",
+      "exercise": "choice-otec-bol-zufaly",
+      "type": "choice",
+      "text": "Pes v noci plakal a nikto nemohol spať. Mama bola zúfalá. And how did Emma's mum feel after the first night?",
+      "reuse": "b1-u3-sarah#zufaly",
+      "book": null
+    },
+    {
+      "lesson": "b1-u3-sarah",
+      "exercise": "mat-radost",
+      "type": "intro",
+      "text": "mať radosť = to be pleased, to be delighted",
+      "reuse": "b1-u3-sarah#nadseny",
+      "book": null
+    }
+  ]
+}

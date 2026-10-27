@@ -1,0 +1,274 @@
+{
+  "b1-u5-l1#cestovna-kancelaria": {
+    "picture": "A small travel agency on a Bratislava street in March: posters of sunny beaches and snowy mountains on the walls, racks of glossy brochures. Marek and Veronika sit side by side at the desk; across it the travel agent, a smiling woman of about 35 with a sleek dark ponytail and a navy blazer, spreads out several glossy catalogues open at photos of hotels, and Marek leans in to read one.",
+    "book": null
+  },
+  "b1-u5-l1#potrebujeme-si-oddychnut": {
+    "picture": "Late at night in the living room of Marek's flat: Veronika, in blue scrubs, back from a long hospital shift, and Marek, in his white chef's jacket, back from a weekend shift at the restaurant, have both collapsed onto the sofa side by side, eyes half shut, too tired even to take their shoes off.",
+    "book": null
+  },
+  "b1-u5-l1#choice-preco-su-v-cestovke": {
+    "reuse": "b1-u5-l1#cestovna-kancelaria",
+    "book": null
+  },
+  "b1-u5-l1#wellness-pobyt": {
+    "picture": "In the travel agency, Veronika holds a glossy brochure and daydreams with a blissful smile; a big bubble above her shows her and Marek in white bathrobes at a spa: a warm indoor pool under tall windows onto wooded mountains, a wooden sauna, a massage table with folded towels.",
+    "book": null
+  },
+  "b1-u5-l1#co-mate-v-ponuke": {
+    "reuse": "b1-u5-l1#cestovna-kancelaria",
+    "book": null
+  },
+  "b1-u5-l1#choice-rad-by-som-zazil": {
+    "reuse": "b1-u5-l1#cestovna-kancelaria",
+    "book": null
+  },
+  "b1-u5-l1#luxus-nepotrebujem": {
+    "picture": "At the desk in the travel agency, the travel agent, a smiling woman of about 35 with a sleek dark ponytail and a navy blazer, proudly holds up a brochure photo of a palatial five-star hotel with crystal chandeliers and a golf course. Veronika smiles politely and shakes her head, one hand raised: no, thank you; Marek, beside her, looks relieved.",
+    "book": null
+  },
+  "b1-u5-l1#choice-ponuka-golf": {
+    "reuse": "b1-u5-l1#luxus-nepotrebujem",
+    "book": null
+  },
+  "b1-u5-l2#polpenzia": {
+    "picture": "Two halves at the same table by the window in the dining room of a spa hotel in the Low Tatras, wooded mountains outside. Left, morning: Marek and Veronika at breakfast with coffee, rolls and eggs. Right, evening: the two of them at dinner with soup and a hearty main course; Marek leans back patting his stomach and Veronika smiles, both very happy with the food.",
+    "book": null
+  },
+  "b1-u5-l2#choice-strava-doprava-poistenie": {
+    "reuse": "b1-u5-l1#cestovna-kancelaria",
+    "book": null
+  },
+  "b1-u5-l2#dvojlozkova-izba": {
+    "picture": "Marek and Veronika wheel their suitcases into their double room at the spa hotel in the Low Tatras: a big double bed with white bedding and two bedside lamps, and through the open glass door of the balcony a wide view of wooded mountains under a blue sky. Veronika heads straight for the balcony, delighted.",
+    "book": null
+  },
+  "b1-u5-l2#vyhlad-na-hory": {
+    "reuse": "b1-u5-l2#dvojlozkova-izba",
+    "book": null
+  },
+  "b1-u5-l2#stvorhviezdickovy-hotel": {
+    "picture": "A big modern four-star spa hotel high in the Low Tatras, at a thousand metres, wooded mountains rising behind it: glass and pale wood, rows of balconies, four gold stars beside the entrance. Marek and Veronika stand in front of it with their suitcases, looking up, impressed.",
+    "book": null
+  },
+  "b1-u5-l2#choice-hotel-je-vo-vyske": {
+    "reuse": "b1-u5-l2#stvorhviezdickovy-hotel",
+    "book": null
+  },
+  "b1-u5-l2#choice-katalog-co-zaplatia": {
+    "reuse": "b1-u5-l1#cestovna-kancelaria",
+    "book": null
+  },
+  "b1-u5-l3#katalog": {
+    "picture": "At the kitchen table by the window in Emma and Lucia's flat, Lucia drops three thick, glossy holiday brochures, their covers showing blue sea, beaches and white seaside towns; Emma, a mug of tea in her hand, reaches for one, her eyes lighting up.",
+    "book": null
+  },
+  "b1-u5-l3#damska-jazda": {
+    "picture": "A girls' trip: Emma and Lucia, in sunglasses and summer dresses, arm in arm and laughing, wheel their suitcases along a sunny seaside promenade lined with palm trees, the sea sparkling beside them.",
+    "book": null
+  },
+  "b1-u5-l3#poznavaci-zajazd": {
+    "picture": "A sightseeing tour in the old walled town of Dubrovník by the sea: a group of tourists with cameras follow a guide holding up a closed red umbrella along a sunny street of pale stone, old churches and palaces around them. Lucia, among them, takes a photo with her camera, and Emma gazes up at a bell tower.",
+    "book": null
+  },
+  "b1-u5-l3#choice-na-poznavacom-zajazde": {
+    "reuse": "b1-u5-l3#poznavaci-zajazd",
+    "book": null
+  },
+  "b1-u5-l3#apartman": {
+    "picture": "A small, bright holiday flat by the sea: a kitchen corner with a little stove and a fridge, a table, two beds, and a balcony door open onto the blue sea. Lucia unpacks groceries in the kitchen corner while Emma throws the balcony door wide open.",
+    "book": null
+  },
+  "b1-u5-l3#prehovorit-niekoho": {
+    "picture": "On the sofa in Lucia's room in the flat, Lucia holds a brochure open at a photo of a walled old town by the sea and talks Emma round, pleading with a big grin, hands clasped; Emma, who had her arms crossed, starts to laugh and gives in, throwing up her hands.",
+    "book": null
+  },
+  "b1-u5-l3#suhlasim": {
+    "reuse": "b1-u5-l3#prehovorit-niekoho",
+    "book": null
+  },
+  "b1-u5-l4#plaz": {
+    "picture": "A wide sandy beach on the Adriatic on a hot August day: turquoise sea, colourful towels, people swimming and playing in the shallows. Emma and Lucia walk barefoot along the water's edge, their sandals in their hands.",
+    "book": null
+  },
+  "b1-u5-l4#opalovat-sa": {
+    "picture": "On a sandy beach, Lucia, in a swimsuit and sunglasses, lies on her back on a striped towel, sunbathing with her eyes closed and a book face down on her stomach; the sun blazes in a clear sky.",
+    "book": null
+  },
+  "b1-u5-l4#lezadlo-a-slnecnik": {
+    "picture": "On a sandy beach, a neat row of white sunbeds under big blue-and-white parasols; Emma, in a swimsuit, stretches out on one sunbed in the shade of its parasol.",
+    "book": null
+  },
+  "b1-u5-l4#choice-lezadlo-a-slnecnik-stoja": {
+    "reuse": "b1-u5-l4#lezadlo-a-slnecnik",
+    "book": null
+  },
+  "b1-u5-l4#potapat-sa": {
+    "picture": "Under the clear blue sea: Bara, in a swimsuit, a diving mask and fins, dives down among rocks, seagrass and little silver fish, a stream of bubbles rising behind her.",
+    "book": null
+  },
+  "b1-u5-l4#stanovat": {
+    "reuse": "a2-u8-l1#stan",
+    "book": null
+  },
+  "b1-u5-l5#kontinent": {
+    "picture": "Samko's geography homework on a video call: at a desk in his room at home in the village, Samko spins a big globe, a world map with the continents in different soft colours on the wall behind him, and no names or letters on either. On the laptop beside him, Emma and Lucia lean towards the camera, pointing and explaining.",
+    "book": null
+  },
+  "b1-u5-l5#ocean": {
+    "picture": "The open Atlantic off the west coast of Ireland: huge grey-green waves roll in from the far horizon and break white against tall cliffs, seabirds wheeling above. Tiny on the clifftop, Emma looks out over the water, her hair blowing.",
+    "book": null
+  },
+  "b1-u5-l5#choice-ktory-ocean-je": {
+    "reuse": "b1-u5-l5#kontinent",
+    "book": null
+  },
+  "b1-u5-l5#pohorie": {
+    "reuse": "a2-u1-l14#hory",
+    "book": null
+  },
+  "b1-u5-l5#pust": {
+    "picture": "A desert under a blazing sun: golden sand dunes rolling to the horizon, a line of camels with their riders crossing them, not a cloud or a plant in sight.",
+    "book": null
+  },
+  "b1-u5-l5#choice-pozri-sa-na-zemegulu": {
+    "reuse": "b1-u5-l5#kontinent",
+    "book": null
+  },
+  "b1-u5-l5#grammar-north-na-sever": {
+    "reuse": "a2-u7-l13#sever-a-juh",
+    "book": null
+  },
+  "b1-u5-l5#choice-pozri-sa-na-mapu": {
+    "reuse": "b1-u5-l5#kontinent",
+    "book": null
+  },
+  "b1-u5-l6#triedit-odpad": {
+    "picture": "By the recycling bins beside Emma and Lucia's block of flats: a yellow bin for plastics, a blue one for paper and a green one for glass. Pani Bednárová, in her dark-green dress, holds up a plastic bottle and points firmly at the yellow bin; Emma, holding a bag full of bottles and cardboard, nods, while Lucia drops a pile of old newspapers into the blue one.",
+    "book": null
+  },
+  "b1-u5-l6#choice-plastove-flase-patria": {
+    "reuse": "b1-u5-l6#triedit-odpad",
+    "book": null
+  },
+  "b1-u5-l6#setrit-energiu": {
+    "picture": "Evening in Emma's room in the flat: on her way out, Emma flicks off the light switch by the door, her laptop shut and its charger unplugged on the desk; the room goes dark behind her.",
+    "book": null
+  },
+  "b1-u5-l6#chranit-prirodu": {
+    "picture": "Earth Day in the woods above Bratislava: a group of volunteers in gloves pick up litter along a forest path, filling big bags with plastic bottles and cans. Lucia and Emma work side by side; Lucia pulls an old tyre out of a stream and Emma holds the bag open.",
+    "book": null
+  },
+  "b1-u5-l6#choice-ochrana-prirody-je": {
+    "reuse": "b1-u5-l6#chranit-prirodu",
+    "book": null
+  },
+  "b1-u5-l6#znecistenie-ovzdusia": {
+    "picture": "Rush hour on a busy city road on a hazy day: a long queue of cars and lorries puffs grey exhaust into the air, factory chimneys smoke in the distance, and the sky is a dirty brownish grey. Emma, on her pale-blue bike with the wicker basket, waits at the lights among them, coughing, a scarf pulled over her nose.",
+    "book": null
+  },
+  "b1-u5-l7#choice-tomas-vysiel-na-chleb": {
+    "reuse": "b1-u5-l9#choice-rano-svietilo-slnko",
+    "book": null
+  },
+  "b1-u5-l9#turisticke-topanky": {
+    "picture": "Early morning in the car park in the Vrátna valley in the Malá Fatra, wooded mountains above: by Tomáš's old dark-blue estate car, Tomáš, Emma and Marek lace up sturdy brown walking boots, backpacks at their feet. Bara hops out of the car in spotless white trainers, with no jacket and no water bottle, and Tomáš stares at her feet in disbelief.",
+    "book": null
+  },
+  "b1-u5-l9#lanovka": {
+    "picture": "Rain over the Malá Fatra: small cable-car cabins glide down on their cable over the wet forest. In one of them sit Tomáš, Bara, Emma and Marek, soaked to the skin; Bara leans on Tomáš's shoulder, and Marek wrings the water out of his cap.",
+    "book": null
+  },
+  "b1-u5-l9#choice-rano-svietilo-slnko": {
+    "picture": "Two halves of one hike up Chleb in the Malá Fatra. Left, morning: Tomáš, in his grey hoodie, leads Bara, Emma and Marek up a forest path in bright sunshine, Bara cheerful in a thin top and white trainers. Right, later, on the bare, grassy summit: dark clouds have rolled in and rain pours down; the four huddle together soaked, Bara shivering, while Emma pours her a cup of hot tea from a flask.",
+    "book": null
+  },
+  "b1-u5-l9#opalovaci-krem": {
+    "picture": "In the morning sun in the car park in the Vrátna valley, Marek, in his red flannel shirt and walking boots, holds out a tube of sun cream to Bara; Bara, in a thin top and white trainers, laughs and waves it away, her face turned up to the sun.",
+    "book": null
+  },
+  "b1-u5-l9#spalit-sa": {
+    "picture": "The evening after the hike, Bara looks at herself in a bathroom mirror: her nose and cheeks are bright red with sunburn. She winces and touches her nose gingerly, then can't help laughing.",
+    "book": null
+  },
+  "b1-u5-l9#choice-co-si-ma-zobrat": {
+    "reuse": "b1-u5-l9#turisticke-topanky",
+    "book": null
+  },
+  "b1-u5-l11#choice-lucia-hlada-ceny": {
+    "reuse": "b1-u5-l3#katalog",
+    "book": null
+  },
+  "b1-u5-l13#spokojny": {
+    "reuse": "b1-u5-l2#polpenzia",
+    "book": null
+  },
+  "b1-u5-l16#srdecny-pozdrav": {
+    "reuse": "a2-u7-l15#pohladnica",
+    "book": null
+  },
+  "b1-u5-l20#dobrodruzstvo": {
+    "picture": "A long weekend in the Slovak Paradise: in a narrow, rocky gorge, Tomáš, in his grey hoodie with a backpack, climbs a steep metal ladder right beside a roaring waterfall, gripping the rungs, spray all around him and a huge grin on his face.",
+    "book": null
+  },
+  "b1-u5-l20#stopovat": {
+    "picture": "Years ago, Marek as a student, in his red flannel shirt with a big backpack, stands at the side of a sunny coast road in Croatia with his thumb out, the sea glittering below; a small car slows down to pick him up.",
+    "book": null
+  },
+  "b1-u5-l20#choice-marek-ako-student": {
+    "reuse": "b1-u5-l20#stopovat",
+    "book": null
+  },
+  "b1-u5-l20#choice-tomas-predlzeny-vikend": {
+    "reuse": "b1-u5-l20#dobrodruzstvo",
+    "book": null
+  },
+  "b1-u5-l20#choice-emma-najlepsia": {
+    "reuse": "a2-u7-l15#nezabudnutelny",
+    "book": null
+  },
+  "b1-u5-l21#pokazit-dovolenku": {
+    "reuse": "b1-u5-l21#vedla-hotela-bola-stavba",
+    "book": null
+  },
+  "b1-u5-l21#vedla-hotela-bola-stavba": {
+    "picture": "Seven in the morning at the spa hotel in the Low Tatras: right next to the hotel, a building site with a tall crane, a digger and workers in hard hats, dust and din. On their balcony, Marek and Veronika, woken up in their pyjamas, press their hands over their ears.",
+    "book": null
+  },
+  "b1-u5-l21#realita-bola-ina": {
+    "picture": "Two halves. Left, as a glossy catalogue promised it: the spa hotel's indoor pool, warm blue water under tall windows onto the mountains, happy guests swimming. Right, the reality: the same pool drained and empty, roped off with red-and-white tape, a ladder and buckets standing in it; Marek and Veronika, in white bathrobes and slippers with towels over their arms, stare at it in dismay.",
+    "book": null
+  },
+  "b1-u5-l21#nespokojny": {
+    "reuse": "b1-u5-l21#realita-bola-ina",
+    "book": null
+  },
+  "b1-u5-l21#stazovat-sa": {
+    "picture": "At the reception desk of the spa hotel, Veronika, firm but polite, complains to the receptionist, a young man in a dark waistcoat and a white shirt, counting her points off on her fingers; he spreads his hands apologetically. Marek stands behind her with his arms crossed. Through the window behind the desk, the crane of the building site next door.",
+    "book": null
+  },
+  "b1-u5-l21#choice-na-recepcii": {
+    "reuse": "b1-u5-l21#stazovat-sa",
+    "book": null
+  },
+  "b1-u5-l21#choice-ako-vam-mozem-pomoct": {
+    "reuse": "b1-u5-l21#stazovat-sa",
+    "book": null
+  },
+  "b1-u5-l22#vazena-pani-riaditelka": {
+    "picture": "Back home at the table by the big window in the living room of Marek's flat, Veronika sits up straight and types a careful, formal letter on her laptop, printed photos of the closed pool and the building site and a bill spread out beside her. Marek, on the sofa, shakes his head, sceptical.",
+    "book": null
+  },
+  "b1-u5-l22#obraciam-sa-na-vas": {
+    "reuse": "b1-u5-l22#vazena-pani-riaditelka",
+    "book": null
+  },
+  "b1-u5-l22#reklamacia": {
+    "reuse": "b1-u5-l22#vazena-pani-riaditelka",
+    "book": null
+  },
+  "b1-u5-l22#ziadam-o-vratenie-penazi": {
+    "reuse": "b1-u5-l22#vazena-pani-riaditelka",
+    "book": null
+  }
+}

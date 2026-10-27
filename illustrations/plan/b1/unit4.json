@@ -1,0 +1,630 @@
+{
+  "unit": "b1-u4",
+  "pictures": 34,
+  "items": [
+    {
+      "lesson": "b1-u4-l1",
+      "exercise": "nestalo-sa-to-prvykrat",
+      "type": "intro",
+      "text": "Nestalo sa to prvýkrát! = It's not the first time!",
+      "picture": "Sunday morning in the kitchen of Emma and Lucia's flat, snow on the window sill outside: the sink is piled high with last night's dirty plates, pans and mugs. Emma, in her mustard cardigan, stands in front of it with her arms folded, cross; Lucia, in pyjamas, her hair in a messy ponytail, shuffles in behind her, sleepy and guilty.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l1",
+      "exercise": "choice-zase-je-drez",
+      "type": "choice",
+      "text": "Zase je drez plný riadu. Nestalo sa to prvýkrát! Emma comes into the kitchen. What is she complaining about?",
+      "reuse": "b1-u4-l1#nestalo-sa-to-prvykrat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l1",
+      "exercise": "prekaza-mi-to",
+      "type": "intro",
+      "text": "Prekáža mi to. = It bothers me.",
+      "reuse": "b1-u4-l1#nestalo-sa-to-prvykrat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l1",
+      "exercise": "prepac-nevedela-som-ze",
+      "type": "intro",
+      "text": "Prepáč, nevedela som, že ti to prekáža. = Sorry, I didn't know it bothered you. (a woman speaking)",
+      "reuse": "b1-u4-l26#odpustit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l1",
+      "exercise": "citim-dym",
+      "type": "intro",
+      "text": "Cítim dym! = I can smell smoke!",
+      "picture": "Sunday morning: Emma stops in the kitchen doorway of the girls' flat, wrinkling her nose and waving a hand in front of her face. On the stove sits a frying pan with a blackened, burnt dinner in it, and a faint haze of smoke still hangs under the ceiling.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l1",
+      "exercise": "choice-prepac-o-druhej",
+      "type": "choice",
+      "text": "Prepáč, o druhej v noci som si varila večeru a trochu som ju pripálila. Lucia explains the smell. What happened?",
+      "reuse": "b1-u4-l1#citim-dym",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l1",
+      "exercise": "uzavierka",
+      "type": "intro",
+      "text": "uzávierka = deadline (for an article, an issue)",
+      "picture": "Two in the morning in Lucia's room in the girls' flat: by the light of a single lamp, Lucia types fast at her laptop on the low table, the student magazine's page layouts (blank boxes and photos) spread around her and three empty mugs beside them. The alarm clock next to her shows two o'clock; the window is dark.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l1",
+      "exercise": "prestan-byt-ironicka",
+      "type": "intro",
+      "text": "Prestaň byť ironická! = Stop being sarcastic! (to a woman)",
+      "picture": "In the kitchen of the girls' flat, Emma turns from the overflowing sink with a wide, fake smile and a sarcastic thumbs up. Lucia, in pyjamas, a mug in one hand, puts the other on her hip and glares back at her, not amused.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l1",
+      "exercise": "choice-super-zase-plny",
+      "type": "choice",
+      "text": "Super, zase plný drez! Emma sighs and says this. What does she mean?",
+      "reuse": "b1-u4-l1#prestan-byt-ironicka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l2",
+      "exercise": "kto-je-za",
+      "type": "intro",
+      "text": "Kto je za? = Who's in favour?",
+      "picture": "A Sunday afternoon meeting of the student magazine's editors in its small, cluttered editorial office at the university. Lucia, at the head of the shared table, calls a vote and counts the hands on her fingers: Daniel and a young man in a beanie raise theirs; Kristína and a young woman in a yellow jumper keep their hands down and shake their heads.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l2",
+      "exercise": "je-to-nerozhodne",
+      "type": "intro",
+      "text": "Je to nerozhodné. = It's a tie.",
+      "reuse": "b1-u4-l2#kto-je-za",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l2",
+      "exercise": "choice-za-su-dvaja",
+      "type": "choice",
+      "text": "Za sú dvaja, proti sú tiež dvaja. Lucia counts the hands. What's the result?",
+      "reuse": "b1-u4-l2#kto-je-za",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l2",
+      "exercise": "neodbocujte-od-temy",
+      "type": "intro",
+      "text": "Neodbočujte od témy! = Don't change the subject! (to a group)",
+      "picture": "At the editors' meeting in the student magazine's office, Daniel shows Kristína a football match on his phone and mimes a kick, and the two of them grin; Lucia, at the head of the table, frowns and raps the table with her pen to bring them back to the point.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l2",
+      "exercise": "choice-daniel-a-kristina",
+      "type": "choice",
+      "text": "Daniel and Kristína start talking about football. What does Lucia say?",
+      "reuse": "b1-u4-l2#neodbocujte-od-temy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l3",
+      "exercise": "trpezlivy-a-netrpezlivy",
+      "type": "intro",
+      "text": "trpezlivý a netrpezlivý = patient and impatient",
+      "picture": "Two halves. Left: in the Slovak classroom, pani Horváthová calmly explains something once more to a puzzled student, smiling and pointing at a drawing on the whiteboard. Right: Tomáš waits at a snowy tram stop, glancing at his watch and tapping his foot, impatient, with no tram in sight.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l4",
+      "exercise": "temperament",
+      "type": "intro",
+      "text": "temperament = temperament",
+      "picture": "Four strangers at a tram stop in winter, just as the tram pulls away in front of them, each reacting in their own way: a plump, cheerful man laughs and waves after it; a red-faced man in a suit shakes his fist and shouts; a calm young man sits down on the bench and opens a book; a pale young woman sinks onto the bench with her head in her hands.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l4",
+      "exercise": "zvedavy",
+      "type": "intro",
+      "text": "zvedavý = curious; nosy",
+      "picture": "Two halves for the two meanings. Left: in ujo Pavol's garden, Samko crouches over a beetle with a magnifying glass, fascinated, his mouth open with another question. Right: on the landing of the girls' block of flats, a nosy neighbour, an old man in a vest and slippers, peers out through the crack of his door at Emma as she carries in a big parcel.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l5",
+      "exercise": "pestra-strava",
+      "type": "intro",
+      "text": "pestrá strava = a varied diet",
+      "picture": "At the small table by the living-room window in Marek's flat, Veronika sets down a colourful lunch: a big bowl of mixed salad, grilled fish, rice, steamed broccoli and carrots, wholemeal bread, a bowl of fruit and a jug of water.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l5",
+      "exercise": "pravidelny-pohyb",
+      "type": "intro",
+      "text": "pravidelný pohyb = regular exercise",
+      "reuse": "b1-u4-l6#bojovat-so-stresom",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l5",
+      "exercise": "mastne-jedla",
+      "type": "intro",
+      "text": "mastné jedlá = fatty food",
+      "reuse": "u6-l1#hranolky",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l5",
+      "exercise": "drzat-dietu",
+      "type": "intro",
+      "text": "držať diétu = to be on a diet",
+      "picture": "In the narrow kitchen of his flat, Marek, in his red flannel shirt, sighs over a small bowl of green salad and firmly pushes away a plate of sugared doughnuts and a plate of fried cheese with chips.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l5",
+      "exercise": "choice-marek-drzi-dietu",
+      "type": "choice",
+      "text": "Marek drží diétu: neje sladkosti ani mastné jedlá. What does this mean?",
+      "reuse": "b1-u4-l5#drzat-dietu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l6",
+      "exercise": "stres",
+      "type": "intro",
+      "text": "stres = stress",
+      "reuse": "b1-u4-l6#som-vystresovana",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l6",
+      "exercise": "som-vystresovana",
+      "type": "intro",
+      "text": "Som vystresovaná. = I'm stressed. (a woman speaking)",
+      "picture": "Exam time in January, late evening in Emma's room in the girls' flat: Emma sits at her desk under the window, buried in piles of textbooks and notes, clutching her hair; on the wall calendar three days are circled in red. Veronika, her coat still on, looks round the door, concerned.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l6",
+      "exercise": "choice-ako-sa-citis",
+      "type": "choice",
+      "text": "Ako sa cítiš, Emma? Emma has three exams this week. Veronika asks how she is. What does Emma say?",
+      "reuse": "b1-u4-l6#som-vystresovana",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l6",
+      "exercise": "bojovat-so-stresom",
+      "type": "intro",
+      "text": "bojovať so stresom = to deal with stress",
+      "picture": "A cold, bright January morning: Emma, in a woolly hat and running clothes, jogs along a snowy path in a park, cheeks red and breath steaming, her face calm and relaxed.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l6",
+      "exercise": "robis-zbytocnu-paniku",
+      "type": "intro",
+      "text": "Robíš zbytočnú paniku. = You're panicking for nothing.",
+      "picture": "In Emma's room, Veronika sits beside Emma on the sofa bed, laughing kindly, her hands on Emma's shoulders; Emma, teary-eyed among her notes, manages a small smile.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l6",
+      "exercise": "choice-nezvladnem-to",
+      "type": "choice",
+      "text": "Emma says: Nezvládnem to! How can Veronika cheer her up?",
+      "reuse": "b1-u4-l6#robis-zbytocnu-paniku",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l7",
+      "exercise": "uraz",
+      "type": "intro",
+      "text": "úraz = injury (from an accident)",
+      "picture": "Night in the hospital's A&E in January, snow and ice glittering outside the glass doors. The rows of plastic chairs are full of people hurt on the ice: a man with his arm in a sling, a woman holding an ice pack to her wrist, an old man with a bandaged head, a young man on crutches. Veronika, in her white coat over blue scrubs, her hair tied back, calls the next patient from her clipboard.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l7",
+      "exercise": "choice-v-noci-sme",
+      "type": "choice",
+      "text": "V noci sme mali osem úrazov. Ľudia padali na ľade. What was Veronika's night like?",
+      "reuse": "b1-u4-l7#uraz",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l7",
+      "exercise": "kost-a-sval",
+      "type": "intro",
+      "text": "kosť a sval = bone and muscle",
+      "reuse": "a2-u5-l8#zlomenina",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l7",
+      "exercise": "rana-a-krv",
+      "type": "intro",
+      "text": "rana a krv = a wound and blood",
+      "picture": "In the hospital's treatment room, Veronika, in blue scrubs and gloves, cleans a bleeding cut on a young man's forearm, a little red blood on the gauze, and winds a white bandage round it; the young man winces.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l7",
+      "exercise": "osetrit",
+      "type": "intro",
+      "text": "ošetriť = to treat, to dress (a wound)",
+      "reuse": "b1-u4-l7#rana-a-krv",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l8",
+      "exercise": "prevencia",
+      "type": "intro",
+      "text": "prevencia = prevention",
+      "reuse": "b1-u4-l8#ockovanie",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l8",
+      "exercise": "ockovanie",
+      "type": "intro",
+      "text": "očkovanie = vaccination",
+      "picture": "At the doctor's surgery, Emma, her sleeve rolled up, gets her flu jab: the nurse gives her an injection in the upper arm, and Emma looks away, scrunching up her face.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l8",
+      "exercise": "pecen-a-oblicky",
+      "type": "intro",
+      "text": "pečeň a obličky = the liver and the kidneys",
+      "picture": "In a hospital corridor, Veronika, in her white coat over blue scrubs, points with her pen at an anatomy chart on the wall, with no labels: the outline of a human body showing the brain, heart, lungs, liver and kidneys, the liver and the two kidneys picked out in deep red. Emma leans in to look.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l8",
+      "exercise": "priznak",
+      "type": "intro",
+      "text": "príznak = symptom",
+      "reuse": "u9-lekar#mam-horucku",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l8",
+      "exercise": "skodi-to-zdraviu",
+      "type": "intro",
+      "text": "Škodí to zdraviu. = It's bad for your health.",
+      "picture": "Outside the office building in the winter cold, Rasťo smokes a cigarette and doubles over coughing, his phone in his other hand; Emma, on her way in, waves the smoke away with a disapproving look.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l8",
+      "exercise": "cukrovka",
+      "type": "intro",
+      "text": "cukrovka = diabetes",
+      "picture": "At his kitchen table, a grey-haired man of about 65 in a checked shirt pricks his fingertip and checks his blood sugar on a small meter; an insulin pen lies beside it.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l8",
+      "exercise": "choice-ludia-s-cukrovkou",
+      "type": "choice",
+      "text": "Ľudia s cukrovkou nesmú jesť veľa sladkostí. What does this mean?",
+      "reuse": "b1-u4-l8#cukrovka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l11",
+      "exercise": "grammar-tykat-vykat",
+      "type": "grammar",
+      "text": "Tykať or vykať?",
+      "reuse": "b1-u3-firemny-vecierok#tykat-a-vykat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l13",
+      "exercise": "sviatocny",
+      "type": "intro",
+      "text": "sviatočný = festive, special (for a holiday)",
+      "picture": "A memory of Košice, years ago: on a sunny Sunday morning, Tomáš as a boy of about eight, in a white shirt and a little waistcoat, his hair neatly combed, walks to church holding his grandma's hand; she wears a black headscarf and her best dark coat. His parents, younger, follow in their Sunday best, his mother in her plum-coloured blouse and string of pearls. Ahead rises a big Gothic cathedral.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l13",
+      "exercise": "choice-kedysi-sme-sa",
+      "type": "choice",
+      "text": "Kedysi sme sa v nedeľu sviatočne obliekali a chodili sme s babkou do kostola. What did Tomáš's family do on Sundays when he was a boy?",
+      "reuse": "b1-u4-l13#sviatocny",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l13",
+      "exercise": "odkazat",
+      "type": "intro",
+      "text": "odkázať = to send word, to pass on a message",
+      "picture": "Split picture of a phone call on a Sunday morning. Left: Tomáš, in his grey hoodie among unpacked boxes in his new flat in Rača, holds his phone to his ear. Right: Tomáš's father, in his dark-blue V-neck jumper, answers at home in Košice and nods towards the window, where a church tower stands across the street.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l13",
+      "exercise": "choice-mama-je-v",
+      "type": "choice",
+      "text": "Mama je v kostole. Odkazuje ti, aby si jej večer zavolal. Tomáš's father answers the phone. What does his mother want?",
+      "reuse": "b1-u4-l13#odkazat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l13",
+      "exercise": "choice-dnes-v-nedelu",
+      "type": "choice",
+      "text": "Dnes veľa ľudí v nedeľu pracuje alebo ide do nákupného centra. What does this say about Sundays today?",
+      "reuse": "a2-u2-l1#nakupne-centrum",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l14",
+      "exercise": "som-sam",
+      "type": "intro",
+      "text": "Som sám. = I'm on my own. (a man speaking)",
+      "picture": "Sunday evening in Tomáš's new flat in Rača: bare walls, a few unpacked boxes, the grey sofa and one lamp lit. Tomáš sits alone on the sofa with a single mug, looking at his silent phone; outside the dark window, the lit windows of the other blocks.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l14",
+      "exercise": "osamely",
+      "type": "intro",
+      "text": "osamelý = lonely",
+      "reuse": "b1-u4-l14#som-sam",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l14",
+      "exercise": "choice-prva-nedela-v",
+      "type": "choice",
+      "text": "Prvá nedeľa v novom byte. Ticho, nikto nevolá. Som tu sám. Tomáš posts this on Sunday evening. How does he feel?",
+      "reuse": "b1-u4-l14#som-sam",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l14",
+      "exercise": "chatovat",
+      "type": "intro",
+      "text": "chatovať = to chat (online)",
+      "picture": "Late evening in Tomáš's flat in Rača: at his big desk with two screens, Tomáš smiles as he types; one screen shows a chess game, the other a chat window of blank bubbles. A bubble shows Bara backstage at her theatre, in the orchestra's all-black clothes, her violin case beside her, typing back on her phone with a cheeky grin.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l15",
+      "exercise": "date-si-sisku",
+      "type": "intro",
+      "text": "Dáte si šišku? = Will you have a doughnut? (to vy)",
+      "picture": "Sunday evening in the kitchen of the girls' flat: pani Bednárová, in her green print dress with the white collar, holds out a plate of round, sugar-dusted doughnuts. Emma has already bitten into one; Lucia, on a diet, hesitates and breaks off just a tiny piece.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l15",
+      "exercise": "choice-pani-bednarova-ponuka",
+      "type": "choice",
+      "text": "Pani Bednárová offers Lucia a doughnut, but Lucia is on a diet. What does she say?",
+      "reuse": "b1-u4-l15#date-si-sisku",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l15",
+      "exercise": "nocny-pokoj",
+      "type": "intro",
+      "text": "nočný pokoj = quiet hours (at night)",
+      "reuse": "b1-u3-nic-sa-nestalo#stisit-hudbu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l15",
+      "exercise": "choice-dievcata-po-desiatej",
+      "type": "choice",
+      "text": "Dievčatá, po desiatej je nočný pokoj. Susedom prekáža hluk. What is pani Bednárová reminding the girls about?",
+      "reuse": "b1-u3-nic-sa-nestalo#stisit-hudbu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l15",
+      "exercise": "dohodnut-sa",
+      "type": "intro",
+      "text": "dohodnúť sa = to agree (on something)",
+      "picture": "At the kitchen table in the girls' flat, Emma and Lucia shake hands over a sheet of paper with their new house rules, drawn as little pictures only: a stack of plates, a bathtub, a crescent moon. Both smile, relieved.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l15",
+      "exercise": "choice-urobme-kompromis",
+      "type": "choice",
+      "text": "Lucia doesn't want to wash up every other day, but she wants to meet Emma halfway. What does she say?",
+      "reuse": "b1-u4-l15#dohodnut-sa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l16",
+      "exercise": "lezie-mi-to-na-nervy",
+      "type": "intro",
+      "text": "Lezie mi to na nervy. = It gets on my nerves.",
+      "picture": "In the open-plan sales office, Rasťo leans back in his chair with his feet on the desk, laughing loudly into his phone. At the next desk, Emma, in her mustard cardigan over a white blouse, grits her teeth and presses her fingers into her ears, trying to work.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l16",
+      "exercise": "choice-rasto-telefonuje",
+      "type": "choice",
+      "text": "Emma's colleague Rasťo phones his friends all day long. What does Emma say?",
+      "reuse": "b1-u4-l16#lezie-mi-to-na-nervy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l16",
+      "exercise": "ponorkova-choroba",
+      "type": "intro",
+      "text": "ponorková choroba = cabin fever",
+      "picture": "After a week of snow, snow is piled high on the window sill of the girls' kitchen. Emma and Lucia, in baggy jumpers and with messy hair, among piles of exam notes and dirty mugs, snap at each other across the kitchen table, both scowling.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l16",
+      "exercise": "choice-emma-a-lucia",
+      "type": "choice",
+      "text": "A week of snow and exams: Emma and Lucia haven't left the flat, and they snap at each other. What have they got?",
+      "reuse": "b1-u4-l16#ponorkova-choroba",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l18",
+      "exercise": "grammar-sa-or-si-dressing",
+      "type": "grammar",
+      "text": "Češe sa, or češe si vlasy?",
+      "reuse": "u9-l4#grammar-si-yourself",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l22",
+      "exercise": "teambuilding",
+      "type": "intro",
+      "text": "teambuilding = team-building (event)",
+      "picture": "A February team-building weekend in the snowy mountains: pán Hudák's staff, in winter jackets and woolly hats, on a treasure hunt through deep snow among fir trees. Tomáš, a map in his hand, strides at the front and points the way; Emma, Rasťo and two colleagues follow him, and pán Hudák, in a ski jacket, watches from the side with a thermos, pleased.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l22",
+      "exercise": "vodca",
+      "type": "intro",
+      "text": "vodca = leader",
+      "reuse": "b1-u4-l22#teambuilding",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l22",
+      "exercise": "vyrazilo-mi-to-dych",
+      "type": "intro",
+      "text": "Vyrazilo mi to dych. = It took my breath away.",
+      "picture": "On a snowy mountain top on the team-building weekend, Emma stops with her hand on her chest and her mouth open in wonder: below her, white peaks and dark forests stretch away under a clear blue sky.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l23",
+      "exercise": "nazivo",
+      "type": "intro",
+      "text": "naživo = in person, live",
+      "reuse": "b1-u4-l25#schodzka-naslepo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l24",
+      "exercise": "spravodajstvo",
+      "type": "intro",
+      "text": "spravodajstvo = news (programmes, coverage)",
+      "reuse": "u10-l1#spravy",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l24",
+      "exercise": "choice-spravodajstvo-vysielame",
+      "type": "choice",
+      "text": "Spravodajstvo vysielame každú hodinu. Martina now works for a radio station. What does she say?",
+      "reuse": "b1-u4-l24#rozhlas",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l24",
+      "exercise": "rozhlas",
+      "type": "intro",
+      "text": "rozhlas = radio (broadcasting)",
+      "picture": "In a radio station's studio, Martina, her big headphones on, reads the news into a large microphone from a sheet of paper, a red on-air lamp lit above the door; through the glass, a sound engineer at the mixing desk gives her a thumbs up.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l24",
+      "exercise": "reklama",
+      "type": "intro",
+      "text": "reklama = advert, advertising",
+      "reuse": "a2-u4-l6#letenka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l24",
+      "exercise": "zverejnit",
+      "type": "intro",
+      "text": "zverejniť = to publish, to post",
+      "reuse": "a2-u8-l13#prispevok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l25",
+      "exercise": "stretnime-sa-konecne",
+      "type": "intro",
+      "text": "Stretnime sa konečne! = Let's meet at last!",
+      "reuse": "b1-u4-l25#schodzka-naslepo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l25",
+      "exercise": "choice-rada-by-som",
+      "type": "choice",
+      "text": "Rada by som ťa spoznala naživo. What does Bara write?",
+      "reuse": "b1-u4-l14#chatovat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l25",
+      "exercise": "schodzka-naslepo",
+      "type": "intro",
+      "text": "schôdzka naslepo = a blind date",
+      "picture": "A February afternoon in a café: Tomáš, in his dark jacket and dark shirt, sits by the window with an untouched coffee, nervously watching the door. Bara, in her long camel coat and cherry-red beret, her violin case on her back, has just come in; she recognises him by his beard and points at him with a wide, cheeky smile.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l25",
+      "exercise": "mat-rovnaku-krvnu-skupinu",
+      "type": "intro",
+      "text": "mať rovnakú krvnú skupinu = to be on the same wavelength",
+      "picture": "Later at the café table, Tomáš and Bara have each pulled a book out of their bags, and it's the very same book with the same plain cover; they look at each other and burst out laughing.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l25",
+      "exercise": "choice-tomas-a-bara-maju",
+      "type": "choice",
+      "text": "Tomáš and Bara like the same books, the same music and the same jokes. What do their friends say?",
+      "reuse": "b1-u4-l25#mat-rovnaku-krvnu-skupinu",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l26",
+      "exercise": "priatelstvo",
+      "type": "intro",
+      "text": "priateľstvo = friendship",
+      "reuse": "u6-l4#cestujem-s-kamaratmi",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l26",
+      "exercise": "manzelstvo",
+      "type": "intro",
+      "text": "manželstvo = marriage",
+      "reuse": "u4-rodina#zenaty-vydata",
+      "book": null
+    },
+    {
+      "lesson": "b1-u4-l26",
+      "exercise": "odpustit",
+      "type": "intro",
+      "text": "odpustiť = to forgive",
+      "picture": "In the kitchen of the girls' flat, Lucia, in yellow rubber gloves by the now empty sink, turns to Emma with her hands clasped and a sorry, pleading face; Emma smiles and opens her arms to hug her.",
+      "book": null
+    }
+  ]
+}

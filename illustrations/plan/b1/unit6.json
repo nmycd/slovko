@@ -1,0 +1,678 @@
+{
+  "unit": "b1-u6",
+  "pictures": 34,
+  "items": [
+    {
+      "lesson": "b1-u6-l1",
+      "exercise": "potrebujem-nieco-nove-na-seba",
+      "type": "intro",
+      "text": "Potrebujem niečo nové na seba. = I need something new to wear.",
+      "picture": "In Lucia's room in the flat, Lucia stands by her sofa, which is heaped with old clothes she has pulled out, and holds up a faded, stretched top with a sigh. Emma, leaning in the doorway, laughs.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l1",
+      "exercise": "choice-nechces-ist-so-mnou",
+      "type": "choice",
+      "text": "Nechceš ísť so mnou do nákupného centra? Potrebujem niečo nové na seba. Lucia asks Emma along. Where to, and why?",
+      "reuse": "b1-u6-l1#potrebujem-nieco-nove-na-seba",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l1",
+      "exercise": "internetovy-obchod",
+      "type": "intro",
+      "text": "internetový obchod = online shop",
+      "picture": "Emma, curled up on the sofa bed in her room in the flat, scrolls through an online clothes shop on her laptop: rows of small photos of jackets fill the screen, and she clicks on a dark-green one. Rain runs down the window behind her.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l1",
+      "exercise": "sedi-mi-to",
+      "type": "intro",
+      "text": "Sedí mi to. = It fits me.",
+      "picture": "In the changing room of a clothes shop in the shopping centre, the curtain pulled back, Lucia turns in front of the mirror in a navy jacket that fits her perfectly, the shoulders just right and the sleeves ending at her wrists. She smiles, pleased, and Emma, waiting outside, gives her a thumbs up.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l1",
+      "exercise": "hodi-sa-mi-to",
+      "type": "intro",
+      "text": "Hodí sa mi to. = It suits me.",
+      "picture": "At the mirror in a clothes shop in the shopping centre, Emma holds a deep-green jacket up against herself: the colour goes beautifully with her auburn hair, and she smiles. Lucia, beside her, nods approvingly; a bright pink jacket Emma has just tried hangs back on the rail.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l1",
+      "exercise": "velkost",
+      "type": "intro",
+      "text": "veľkosť = size",
+      "reuse": "a2-u3-darceky#vymenit",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l1",
+      "exercise": "choice-bunda-mi-nesedi",
+      "type": "choice",
+      "text": "Emma's new jacket is too big. What does she say?",
+      "picture": "In Emma's room in the flat, an opened cardboard parcel and its wrapping lie on the sofa bed. Emma tries on the dark-green jacket she ordered online, and it is far too big: the sleeves hang down over her hands and the shoulders droop. Lucia, in the doorway, bursts out laughing.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l1",
+      "exercise": "vratit-tovar",
+      "type": "intro",
+      "text": "vrátiť tovar = to return goods",
+      "picture": "At the post office counter, Emma hands the clerk, a cheerful grey-haired man, a taped-up parcel: she is sending the too-big dark-green jacket back to the online shop. A bubble above her shows the jacket folded in its box and her money flying back into her purse.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l1",
+      "exercise": "vyzdvihnut-balik",
+      "type": "intro",
+      "text": "vyzdvihnúť balík = to pick up a parcel",
+      "picture": "Outside a supermarket, at a parcel box, a wall of small metal lockers with one little door standing open: Emma, her phone in one hand, lifts a cardboard parcel out of the locker.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l2",
+      "exercise": "bakalarska-praca",
+      "type": "intro",
+      "text": "bakalárska práca = bachelor's thesis",
+      "reuse": "b1-u1-l7#bakalarska-praca",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l2",
+      "exercise": "recenzia",
+      "type": "intro",
+      "text": "recenzia = review",
+      "picture": "On the tram, Lucia reads reviews on her phone before buying new headphones: under a photo of the headphones, rows of gold stars, some full and some empty, beside little round profile pictures, the text too small to read. She frowns at one with a single star.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l3",
+      "exercise": "zaruka",
+      "type": "intro",
+      "text": "záruka = guarantee",
+      "reuse": "b1-u6-l3#reklamacia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l3",
+      "exercise": "reklamacia",
+      "type": "intro",
+      "text": "reklamácia = complaint (about faulty goods)",
+      "picture": "At the counter of an electronics shop, Lucia lays her broken headphones on the counter, one earcup hanging off by its wire, together with the receipt and the guarantee card. The shop assistant, a young man with a blank name badge, turns the headphones over and nods politely.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l3",
+      "exercise": "choice-lucii-sa-pokazili",
+      "type": "choice",
+      "text": "Lucii sa po troch mesiacoch pokazili slúchadlá. What has happened to Lucia?",
+      "picture": "In Lucia's room in the flat, Lucia holds up her headphones in dismay: the headband has snapped and one earcup dangles by its wire. Her phone lies on the low table beside the box the headphones came in.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l3",
+      "exercise": "uctenka",
+      "type": "intro",
+      "text": "účtenka = receipt",
+      "reuse": "b1-u6-l3#reklamacia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l3",
+      "exercise": "chybny",
+      "type": "intro",
+      "text": "chybný = faulty",
+      "reuse": "b1-u6-l3#choice-lucii-sa-pokazili",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l3",
+      "exercise": "zakaznik",
+      "type": "intro",
+      "text": "zákazník = customer",
+      "reuse": "u5-obchod#platim-kartou",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l3",
+      "exercise": "choice-predavacka-hovori-lucii",
+      "type": "choice",
+      "text": "The shop assistant speaks to Lucia. Which is right?",
+      "reuse": "b1-u6-l3#reklamacia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l3",
+      "exercise": "choice-sluchadla-posleme-do",
+      "type": "choice",
+      "text": "Slúchadlá pošleme do záručného servisu. Ak sa nedajú opraviť, vrátime vám peniaze. The shop assistant answers Lucia. What will the shop do?",
+      "reuse": "b1-u6-l3#reklamacia",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l3",
+      "exercise": "vypredaj",
+      "type": "intro",
+      "text": "výpredaj = sale",
+      "picture": "A clothes shop in the shopping centre during a big sale: a big red percent symbol on the window, red tags on every rack, and a crowd of shoppers rummaging through heaps of jumpers on a table. Lucia squeezes out of the crowd, beaming, a sweater over her arm.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l3",
+      "exercise": "ochotny-personal",
+      "type": "intro",
+      "text": "ochotný personál = helpful staff",
+      "reuse": "u4-l3#predavac",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l4",
+      "exercise": "e-mailova-schranka",
+      "type": "intro",
+      "text": "e-mailová schránka = e-mail account",
+      "picture": "In pani Bednárová's flat, at the computer on her little desk, Emma sets up an e-mail account for her: Emma points at the screen, where a new, empty inbox has just opened, and pani Bednárová leans in close to the screen through her big brown-framed glasses, one finger hovering over the mouse. Her old sewing machine stands by the window behind them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l4",
+      "exercise": "choice-pani-bednarova-chce",
+      "type": "choice",
+      "text": "Emma, chcela by som mať e-mail. Pomohli by ste mi? What does pani Bednárová want?",
+      "reuse": "b1-u6-l4#e-mailova-schranka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l4",
+      "exercise": "heslo",
+      "type": "intro",
+      "text": "heslo = password",
+      "picture": "At the computer in her flat, pani Bednárová types her new password with one finger: on the screen, a row of dots fills a box beside a little padlock symbol. She shields the keyboard with her other hand, and Emma, beside her, politely looks away with a smile.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l4",
+      "exercise": "prihlasit-sa",
+      "type": "intro",
+      "text": "prihlásiť sa = to log in; to sign up",
+      "reuse": "b1-u6-l4#heslo",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l4",
+      "exercise": "dorucene-spravy",
+      "type": "intro",
+      "text": "doručené správy = inbox (messages received)",
+      "reuse": "b1-u6-l4#e-mailova-schranka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l4",
+      "exercise": "obrazovka",
+      "type": "intro",
+      "text": "obrazovka = screen",
+      "reuse": "b1-u6-l4#e-mailova-schranka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l4",
+      "exercise": "choice-kliknite-sem",
+      "type": "choice",
+      "text": "Emma shows pani Bednárová what to do. Which is right?",
+      "reuse": "b1-u6-l4#e-mailova-schranka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l5",
+      "exercise": "internet-banking",
+      "type": "intro",
+      "text": "internet banking = online banking",
+      "reuse": "b1-u1-l17#vyplata",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l5",
+      "exercise": "zostatok-na-ucte",
+      "type": "intro",
+      "text": "zostatok na účte = account balance",
+      "picture": "At the computer in pani Bednárová's flat, Emma shows her her bank account online: the bank's page is open on the screen, its figures too small to read, and Emma points to one line. Pani Bednárová, peering through her big glasses, puts a hand to her chest with relief: the rent has arrived. Two cups of coffee and a plate of biscuits stand on an embroidered cloth beside the keyboard.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l5",
+      "exercise": "choice-pani-bednarova-sa-pyta",
+      "type": "choice",
+      "text": "Prišlo už nájomné? Ukážte mi, prosím, zostatok na účte. What does pani Bednárová want to know?",
+      "reuse": "b1-u6-l5#zostatok-na-ucte",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l5",
+      "exercise": "choice-do-banky-skoro-nechodim",
+      "type": "choice",
+      "text": "Do banky skoro nechodím, všetko robím cez internet banking. How often does Emma go to the bank?",
+      "reuse": "b1-u1-l17#vyplata",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l6",
+      "exercise": "pobocka",
+      "type": "intro",
+      "text": "pobočka = branch",
+      "picture": "Inside a bank branch: a ticket machine by the door, customers waiting on a row of chairs with paper tickets in their hands, cashier windows along one wall. At an adviser's desk, Emma, in her mustard cardigan, opens a savings account: the bank adviser, a woman of about 40 in a dark suit with a blank name badge, slides a new bank card across the desk to her.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l6",
+      "exercise": "otvorit-si-ucet",
+      "type": "intro",
+      "text": "otvoriť si účet = to open an account",
+      "reuse": "b1-u6-l6#pobocka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l6",
+      "exercise": "choice-emma-na-pobocke",
+      "type": "choice",
+      "text": "Dobrý deň, chcela by som si otvoriť sporiaci účet. What does Emma want?",
+      "reuse": "b1-u6-l6#pobocka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l6",
+      "exercise": "vybrat-peniaze",
+      "type": "intro",
+      "text": "vybrať peniaze = to withdraw money",
+      "reuse": "a2-u7-l12#bankomat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l6",
+      "exercise": "uver",
+      "type": "intro",
+      "text": "úver = loan (from a bank)",
+      "reuse": "b1-u2-l5#zobrat-si-hypoteku",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l6",
+      "exercise": "choice-budete-platit-v-hotovosti",
+      "type": "choice",
+      "text": "Budete platiť v hotovosti, alebo kartou? What does the bank clerk want to know?",
+      "reuse": "b1-u6-l6#pobocka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l7",
+      "exercise": "kadernicka",
+      "type": "intro",
+      "text": "kaderníčka = hairdresser",
+      "picture": "At the hairdresser's: Lucia sits in the chair in front of a big mirror, a black cape round her shoulders, her long dark-brown hair let down from its ponytail and her round glasses on the counter. The hairdresser, a cheerful woman of about 40 with short platinum hair and a black apron, lifts a lock of Lucia's hair with a comb, scissors in her other hand; a bowl of hair dye and a brush wait on the trolley beside them.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l7",
+      "exercise": "dam-sa-ostrihat",
+      "type": "intro",
+      "text": "Dám sa ostrihať. = I'm going to have my hair cut.",
+      "reuse": "b1-u6-l7#kadernicka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l7",
+      "exercise": "choice-lucia-ide-ku-kadernicke",
+      "type": "choice",
+      "text": "Zajtra idem ku kaderníčke. Dám sa ostrihať a zafarbiť. What will Lucia have done tomorrow?",
+      "reuse": "b1-u6-l7#kadernicka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l7",
+      "exercise": "opravar",
+      "type": "intro",
+      "text": "opravár = repairman",
+      "picture": "In the bathroom of Emma and Lucia's flat, a repairman of about 45 in grey overalls kneels in front of the washing machine with its front panel off, a torch in his hand and his toolbox open beside him. Pani Bednárová watches from the doorway, her purse ready to pay him in cash, and pán Bednár, behind her with his old canvas tool bag, looks on sheepishly.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l7",
+      "exercise": "servis",
+      "type": "intro",
+      "text": "servis = service centre, repair shop",
+      "picture": "In a small bike repair shop, bikes hanging from hooks in the ceiling and tools along the wall: a mechanic in a dark apron fits a new tyre to Emma's pale-blue city bike with the wicker basket, which stands in a repair stand. Emma watches, her black bike lock in her hand.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l7",
+      "exercise": "cistiaren",
+      "type": "intro",
+      "text": "čistiareň = dry cleaner's",
+      "picture": "At the counter of a dry cleaner's, rows of clothes in clear plastic covers hanging on a rail behind it: Tomáš, in a dark shirt, hands his dark suit jacket over the counter, and the woman behind it points out a little stain on the lapel.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l7",
+      "exercise": "choice-kam-ide-emma-s-bicyklom",
+      "type": "choice",
+      "text": "Emmin bicykel potrebuje nové brzdy a pneumatiku. Where does Emma take her bike?",
+      "reuse": "b1-u6-l7#servis",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l9",
+      "exercise": "autoskola",
+      "type": "intro",
+      "text": "autoškola = driving school",
+      "picture": "Lucia at the wheel of a small white driving-school car with a blank sign on its roof, on a quiet street: she grips the wheel tensely with both hands, while her instructor, a calm grey-haired man of about 60 with a moustache and a checked shirt, sits beside her with his foot near his own brake pedal and points ahead.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l9",
+      "exercise": "choice-lucia-chce-mat-vodicak",
+      "type": "choice",
+      "text": "Lucia chce mať vodičák do leta. What does Lucia want?",
+      "reuse": "b1-u6-l9#autoskola",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l9",
+      "exercise": "krizovatka",
+      "type": "intro",
+      "text": "križovatka = crossroads, junction",
+      "picture": "A busy crossroads in Bratislava seen from a little above: four streets meet, with traffic lights on the corners and zebra crossings on every side. Cars wait at a red light while a tram crosses, and among them stands the small white driving-school car with a blank sign on its roof.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l9",
+      "exercise": "priechod-pre-chodcov",
+      "type": "intro",
+      "text": "priechod pre chodcov = pedestrian crossing",
+      "picture": "On a street in Bratislava, Lucia has just braked hard in the small white driving-school car, which stops right in front of a zebra crossing; she and her instructor, the calm grey-haired man with a moustache and a checked shirt, lurch forward against their seat belts, as a mother pushing a pram steps onto the crossing.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l9",
+      "exercise": "brzdit",
+      "type": "intro",
+      "text": "brzdiť = to brake",
+      "reuse": "b1-u6-l9#priechod-pre-chodcov",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l9",
+      "exercise": "predbiehat",
+      "type": "intro",
+      "text": "predbiehať = to overtake",
+      "picture": "On a motorway, Tomáš's old dark-blue estate car with the roof box pulls out into the left lane, its indicator blinking, to overtake a slow lorry.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l9",
+      "exercise": "tankovat",
+      "type": "intro",
+      "text": "tankovať = to fill up (with petrol)",
+      "picture": "At a petrol station, Tomáš fills up his old dark-blue estate car with the roof box: he holds the nozzle in the tank at the pump, while other cars wait at the pumps behind him.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l9",
+      "exercise": "choice-kde-tankujete",
+      "type": "choice",
+      "text": "Where do you fill up?",
+      "reuse": "b1-u6-l9#tankovat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l9",
+      "exercise": "nehoda",
+      "type": "intro",
+      "text": "nehoda = accident",
+      "picture": "At a crossroads in town, two cars have crashed into each other: a crumpled bumper and broken headlight glass lie on the road. One driver stands holding his head, the other talks on his phone, and a police car pulls up with its blue lights flashing.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l10",
+      "exercise": "administrativa",
+      "type": "intro",
+      "text": "administratíva = paperwork",
+      "picture": "Late at night in a small doctors' office at the hospital, the clock on the wall nearly at midnight: Veronika, in her white coat over blue scrubs, sits at a computer surrounded by piles of forms and folders, rubbing her tired eyes, a cold cup of coffee beside the keyboard.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l10",
+      "exercise": "choice-v-minulosti-mal-lekar",
+      "type": "choice",
+      "text": "V minulosti mal lekár viac času na pacientov. V súčasnosti robí veľa administratívy. According to Veronika, what has changed?",
+      "reuse": "b1-u6-l10#administrativa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l10",
+      "exercise": "liecba",
+      "type": "intro",
+      "text": "liečba = treatment",
+      "reuse": "a2-u5-l8#sadra",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l11",
+      "exercise": "respekt",
+      "type": "intro",
+      "text": "rešpekt = respect",
+      "reuse": "b1-u6-l11#disciplina",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l11",
+      "exercise": "disciplina",
+      "type": "intro",
+      "text": "disciplína = discipline",
+      "picture": "In the Slovak classroom after a seminar, pani Horváthová tells Emma and a few other students about her own school days. A big bubble shows a classroom long ago: pupils in old-fashioned clothes sit silently in straight rows of wooden desks with their hands folded, while a stern teacher stands at the blackboard; in the front row sits pani Horváthová as a girl with a neat short bob, sitting up very straight.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l11",
+      "exercise": "choice-ked-som-chodila-do-skoly",
+      "type": "choice",
+      "text": "Keď som chodila do školy, žiaci sedeli ticho a mali pred učiteľmi rešpekt. What was school like when pani Horváthová was a pupil?",
+      "reuse": "b1-u6-l11#disciplina",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l11",
+      "exercise": "udrzat-poriadok",
+      "type": "intro",
+      "text": "udržať poriadok = to keep order",
+      "picture": "A classroom at a school today: a young woman teacher at the front claps her hands for quiet, but the pupils chat across their desks, one looks at his phone under the desk, laptops stand open, and a paper plane sails across the room.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l11",
+      "exercise": "posluchat",
+      "type": "intro",
+      "text": "poslúchať = to do as you're told",
+      "reuse": "b1-u6-l11#disciplina",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l11",
+      "exercise": "choice-dnes-musi-byt-ucitel",
+      "type": "choice",
+      "text": "Dnes musí byť učiteľ aj trochu psychológ. What does pani Horváthová say about teachers today?",
+      "reuse": "b1-u6-l11#udrzat-poriadok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l21",
+      "exercise": "ist-do-dochodku",
+      "type": "intro",
+      "text": "ísť do dôchodku = to retire",
+      "picture": "Pán Kováč's last day at the dormitory: students crowd round the porter's lodge to say goodbye. Emma hands him a bunch of flowers, a student holds out a cake, and Lucia, her black camera on its strap, takes his photo. Pán Kováč, moved, takes off his flat cap; his big ring of keys lies on the ledge, under the big clock on the wall.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l21",
+      "exercise": "choice-pan-kovac-ide-v-maji",
+      "type": "choice",
+      "text": "Pán Kováč ide v máji do dôchodku. What's happening to pán Kováč?",
+      "reuse": "b1-u6-l21#ist-do-dochodku",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l21",
+      "exercise": "vratnik",
+      "type": "intro",
+      "text": "vrátnik = porter",
+      "reuse": "u3-l1#vratnica",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l21",
+      "exercise": "zanikat",
+      "type": "intro",
+      "text": "zanikať = to disappear, to die out",
+      "picture": "At the dormitory entrance, new electronic gates with card readers have gone in: students tap their cards on the readers and walk through. Beside them, the porter's lodge window is dark and empty, the chair pushed in under the desk and the big clock still on the wall.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l21",
+      "exercise": "choice-preco-zanika-profesia",
+      "type": "choice",
+      "text": "Na internáte budú elektronické brány a študenti budú mať karty. Why is the porter's job disappearing at the dorm?",
+      "reuse": "b1-u6-l21#zanikat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l21",
+      "exercise": "nahradit",
+      "type": "intro",
+      "text": "nahradiť = to replace",
+      "reuse": "b1-u6-l21#zanikat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l21",
+      "exercise": "nezamestnanost",
+      "type": "intro",
+      "text": "nezamestnanosť = unemployment",
+      "reuse": "b1-u1-l8#nezamestnany",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l22",
+      "exercise": "podnikat",
+      "type": "intro",
+      "text": "podnikať = to run a business",
+      "picture": "Evening at the kitchen table in Emma and Lucia's flat: Marek, beaming, spreads out his own drawing of a small bistro with wooden tables between big windows. Lucia throws her arms round his neck, thrilled; Veronika, arms folded, raises a doubtful eyebrow; Emma opens her laptop, ready to start on a business plan.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l22",
+      "exercise": "choice-marek-chce-otvorit",
+      "type": "choice",
+      "text": "Chcem si otvoriť vlastné bistro. Bude sa volať Bistro Helena, ako babka. What's Marek's plan?",
+      "reuse": "b1-u6-l22#podnikat",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l22",
+      "exercise": "peniaze-nespadnu-z-neba",
+      "type": "intro",
+      "text": "Peniaze nespadnú z neba. = Money doesn't grow on trees.",
+      "picture": "On a pavement in Karlova Ves near a tram stop, outside an empty little shop with big bare windows, the place Marek wants for his bistro: Marek stands with his arms spread wide and his face turned up to the empty sky, smiling dreamily, as if waiting for banknotes to fall on him. Veronika, beside him, tugs at his sleeve and shakes her head.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l22",
+      "exercise": "choice-mal-by-si-sa-vratit",
+      "type": "choice",
+      "text": "Veronika says: Mal by si sa vrátiť späť na zem. What does she mean?",
+      "reuse": "b1-u6-l22#peniaze-nespadnu-z-neba",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l23",
+      "exercise": "plny-uvazok",
+      "type": "intro",
+      "text": "plný úväzok = full-time job",
+      "picture": "In pán Hudák's glass-walled corner office, pán Hudák leans forward over his desk and makes Emma an offer with an open hand and a broad smile; Emma, in her mustard cardigan over a white blouse, sitting across from him, is surprised and delighted. Through the glass, in the open-plan sales office, Rasťo cranes his neck from his desk to see.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l23",
+      "exercise": "choice-od-septembra-by-si",
+      "type": "choice",
+      "text": "Od septembra by si u nás mohla pracovať na plný úväzok. What does Hudák offer Emma?",
+      "reuse": "b1-u6-l23#plny-uvazok",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l23",
+      "exercise": "pracovna-zmluva",
+      "type": "intro",
+      "text": "pracovná zmluva = employment contract",
+      "reuse": "b1-u1-l8#pracovna-zmluva",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l23",
+      "exercise": "choice-beriem-pracovnu-zmluvu",
+      "type": "choice",
+      "text": "Beriem pracovnú zmluvu. Potrebujem istotu: plat každý mesiac a platenú dovolenku. What does Emma decide, and why?",
+      "reuse": "b1-u1-l8#pracovna-zmluva",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l24",
+      "exercise": "nadcas",
+      "type": "intro",
+      "text": "nadčas = overtime",
+      "reuse": "b1-u6-l10#administrativa",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l24",
+      "exercise": "kolektiv",
+      "type": "intro",
+      "text": "kolektív = team (of colleagues)",
+      "reuse": "u8-l1#zamestnanec-zamestnankyna",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l24",
+      "exercise": "povysenie",
+      "type": "intro",
+      "text": "povýšenie = promotion",
+      "picture": "In the open-plan office at pán Hudák's company, pán Hudák shakes Tomáš's hand warmly, congratulating him on his promotion, while the colleagues around them clap. Tomáš, in his dark jacket and dark shirt, grins a little shyly, and Emma claps from her desk.",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l24",
+      "exercise": "dat-vypoved",
+      "type": "intro",
+      "text": "dať výpoveď = to hand in your notice",
+      "reuse": "b1-u1-l8#vypoved",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l26",
+      "exercise": "choice-chcete-vybrat-peniaze",
+      "type": "choice",
+      "text": "Chcete peniaze vybrať, alebo vložiť? Listen. What does the bank clerk ask?",
+      "reuse": "b1-u6-l6#pobocka",
+      "book": null
+    },
+    {
+      "lesson": "b1-u6-l26",
+      "exercise": "choice-veronika-peniaze-nespadnu",
+      "type": "choice",
+      "text": "Marek talks about his bistro. Veronika: Peniaze nespadnú z neba. What does she mean?",
+      "reuse": "b1-u6-l22#peniaze-nespadnu-z-neba",
+      "book": null
+    }
+  ]
+}
