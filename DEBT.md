@@ -47,8 +47,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 
 - [ ] **Update macOS to 15.6 or later, then install Xcode 26** before the first
   TestFlight build: Apple accepts uploads only from Xcode 26 since April 2026.
-  This Mac (macOS 14.0) got Xcode 15.4, enough for the simulator.
-- [ ] **Open Xcode once** to accept its licence and install the iOS simulator.
+  This Mac (macOS 14.0) got Xcode 15.4, which builds the shell for the
+  simulator.
 - [ ] **RevenueCat account** and the Premium products in App Store Connect, when
   payments in the app are next.
 

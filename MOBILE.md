@@ -3,8 +3,9 @@
 Slovko on phones comes two ways: the site itself, installable from the browser
 (Add to Home Screen), and a store app, a thin native shell that opens the same
 site. This page is the plan, the rules that keep the two in step, and the list
-of every way they differ. Started October 2026: the iOS shell is in `ios/`,
-not yet run in the simulator.
+of every way they differ. Started October 2026: the iOS shell is in `ios/` and
+runs in the simulator (Xcode 15.4, iOS 17.5); not yet on a phone or in
+TestFlight.
 
 ## How it's built
 
@@ -48,9 +49,13 @@ npx cap open ios
 ```
 
 The first prepares the shell, the second opens Xcode: pick a simulator and
-press Run (or `npx cap run ios` from the terminal). To try a local build of the
-site, sync with its address: `SLOVKO_APP_URL=http://localhost:3005/learn npm
-run app:sync`. Its icon and splash come from `npm run app:assets`.
+press Run (or `npx cap run ios` from the terminal). Its icon and splash come
+from `npm run app:assets`.
+
+To test lessons without signing in, point the shell at a guest-mode production
+copy of the site (README.md; the simulator reaches the Mac's localhost):
+`SLOVKO_APP_URL=http://localhost:3005/lesson/u1-l1 npm run app:sync`, then
+build and run. Sync again without it before building anything for others.
 
 ## Keeping the two in step
 
@@ -76,25 +81,25 @@ run app:sync`. Its icon and splash come from `npm run app:assets`.
 
 ## Differences
 
-"Live" works in browsers today; "in the shell" is set up in `ios/` but not yet
-run; "planned" isn't built.
+"Live" works in browsers today; "in the shell" works in the app in the
+simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 
 | | Site (browser) | App | Status |
 | --- | --- | --- | --- |
 | **Installing** | Add to Home Screen: the manifest ([manifest.ts](src/app/manifest.ts)), icons and Safari launch screens (`npm run app:assets`) | From the App Store; the same icon and launch screen, drawn by the same script | Site live; in the shell |
-| **Offline** | Pages, pictures and audio a learner has opened are kept ([sw.js](public/sw.js), see [Offline](#offline)) | The same service worker, which WKWebView runs only for App-Bound Domains (`WKAppBoundDomains` in Info.plist); when the site can't load at all, the shell shows its own copy of `offline.html` | Site live; in the shell, untested |
+| **Offline** | Pages, pictures and audio a learner has opened are kept ([sw.js](public/sw.js), see [Offline](#offline)) | The same service worker, which WKWebView runs only for App-Bound Domains (`WKAppBoundDomains` in Info.plist); when the site can't load at all, the shell shows its own copy of `offline.html` | Site live; in the shell (a lesson reopens with the server down; a fresh install offline gets the shell's page) |
 | **Payments** | Stripe checkout on /pricing; the customer portal on /account | In-App Purchase (StoreKit, perhaps through RevenueCat), with a server check that sets `profiles.is_premium` as the Stripe webhook does; no Stripe buttons or prices in the app. Premium bought on the web works in the app (guideline 3.1.3(b)) | Planned (RevenueCat, see Decisions) |
 | **Sign-in** | Email and password; Google through Supabase's redirect | Google refuses its sign-in page inside web views, so native Google Sign-In, and then Sign in with Apple too (guideline 4.8), both through `supabase.auth.signInWithIdToken`. Email and password work as on the site | Planned |
 | **Email links** (confirm, reset) | Open the site | Open in Safari, not the app, until Universal Links are set up (an `apple-app-site-association` file on the domain) | Planned |
 | **Reminders** | None | A daily streak reminder: local notifications first (no server, no push keys), push later | Planned |
 | **Haptics** | None | A tap on right and wrong answers | Planned |
-| **Microphone** (speaking) | `getUserMedia`, 16 kHz WAV to `/api/stt` | The same in the web view, after the app's prompt (`NSMicrophoneUsageDescription`, English only so far) and possibly a second, per-site one: test it | In the shell, untested |
-| **Audio** | Browser autoplay rules; the volume slider where the page may set the volume | The shell lets clips play without a tap; iOS still leaves the volume to the buttons | Planned |
+| **Microphone** (speaking) | `getUserMedia`, 16 kHz WAV to `/api/stt` | The same in the web view, after the app's prompt (`NSMicrophoneUsageDescription`, English only so far); no second, per-site prompt | In the shell (the microphone opens; a whole speaking exercise not tried) |
+| **Audio** | Browser autoplay rules; the volume slider where the page may set the volume | Clips play without a tap. The simulator shows the volume slider; check on a phone, where iOS leaves the volume to the buttons | In the shell |
 | **Links to other sites** | Open in the browser | Open in Safari (Capacitor's default for other hosts) | Planned |
 | **Updating** | Always the latest | The web part always the latest; below `MIN_SHELL`, "please update" | Live (never shown yet) |
 | **Start page** | Whatever was opened; the installed site starts on /learn | Always /learn | In the shell |
 | **Rotation** | Any | iPhone: portrait only; iPad: any | In the shell |
-| **Safe areas** (notch, home indicator) | The browser's bars keep the page clear | The web view insets the page (`contentInset: "automatic"`); fixed bars at the bottom may still sit under the home indicator until the CSS handles `env(safe-area-inset-*)` | In the shell, untested |
+| **Safe areas** (notch, home indicator) | The browser's bars keep the page clear | The web view insets the page (`contentInset: "automatic"`); the header and a lesson's bottom bar clear the notch and the home indicator | In the shell |
 | **Deleting the account** | By hand, on request (DEBT.md) | Apple requires deleting the account from inside the app (guideline 5.1.1(v)) | Needed before submitting |
 
 ## Offline
@@ -148,7 +153,8 @@ For every change to the site, before pushing:
   shell's allowed hosts once the shell exists.
 - Run `npm run -s app:check`, and test the change at phone width.
 
-Once the shell runs in the simulator, add: open the change there.
+For a change to the interface, also open it in the simulator (see
+[The shell](#the-shell)).
 
 ## Decisions
 
@@ -186,17 +192,16 @@ Taken by the owner on 2026-10-27:
 - **macOS 15.6 or later, then Xcode 26,** before the first TestFlight build.
   Since April 2026 Apple accepts uploads only from Xcode 26 (iOS 26 SDK), which
   needs macOS Sequoia 15.6 or later. This Mac has macOS 14.0, so the App Store
-  gave it Xcode 15.4: enough for the simulator, if Capacitor 8 builds with it.
-- **Open Xcode once** to accept its licence and install the iOS simulator.
+  gave it Xcode 15.4, which builds and runs the shell in the simulator.
 - **Before submitting:** a privacy policy and support URL (DEBT.md, *Legal
   pages*), App Store privacy answers (email, progress, tester analytics,
   speech sent for transcription), account deletion in the app, screenshots.
 
 ## Next steps
 
-1. The shell in the iOS simulator: sign-in with email, a lesson, audio, the
-   microphone, offline (does the service worker run?), the error page,
-   rotation and safe areas.
+1. On a real iPhone (Xcode signs it with the developer account): sign-in
+   with email, a whole lesson with speaking, the keyboard on typed answers,
+   the volume, reminders' permission.
 2. Native sign-in (Google, Apple), then hiding Stripe in the app.
 3. Native value: reminders, haptics, saving lessons ahead for offline.
 4. RevenueCat and In-App Purchase, account deletion, legal pages.
