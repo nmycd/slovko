@@ -17,7 +17,17 @@ export function ServiceWorker() {
   useEffect(() => {
     if (!("serviceWorker" in navigator)) return;
     if (OFFLINE_COPIES && process.env.NODE_ENV === "production") {
-      navigator.serviceWorker.register("/sw.js", { scope: "/", updateViaCache: "none" }).catch(() => {});
+      const controlled = navigator.serviceWorker.controller !== null;
+      navigator.serviceWorker
+        .register("/sw.js", { scope: "/", updateViaCache: "none" })
+        .then(() => navigator.serviceWorker.ready)
+        .then((registration) => {
+          // This page loaded before the worker took over: tell it what to keep.
+          if (controlled) return;
+          const files = performance.getEntriesByType("resource").map((entry) => entry.name);
+          registration.active?.postMessage({ page: location.href, files });
+        })
+        .catch(() => {});
       return;
     }
     void navigator.serviceWorker.getRegistrations().then((registrations) => {

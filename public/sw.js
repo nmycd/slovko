@@ -36,11 +36,17 @@ self.addEventListener("activate", (event) => {
       const names = await caches.keys();
       await Promise.all(names.filter((n) => n.startsWith("slovko-") && !(n in LIMITS)).map((n) => caches.delete(n)));
       await self.clients.claim();
-      // The page that registered the worker loaded without it: keep it too.
-      const open = await self.clients.matchAll({ type: "window" });
-      await Promise.all(open.map((client) => keepPage(client.url)));
     })(),
   );
+});
+
+// A page that loaded before the worker took over (the first visit, a hard reload) sends
+// its address and the files it fetched (service-worker.tsx): kept too, so it works
+// offline from the first visit.
+self.addEventListener("message", (event) => {
+  const { page, files } = event.data ?? {};
+  if (typeof page !== "string" || !Array.isArray(files)) return;
+  event.waitUntil(Promise.all([keepPage(page), ...files.map(keepFile)]));
 });
 
 self.addEventListener("fetch", (event) => {
@@ -102,11 +108,21 @@ function keepable(name, response) {
 }
 
 async function keepPage(url) {
-  const { pathname } = new URL(url);
-  if (pathname.startsWith("/api/") || pathname.startsWith("/auth/")) return;
   try {
-    const response = await fetch(url, { credentials: "same-origin" });
+    const { origin, pathname } = new URL(url);
+    if (origin !== self.location.origin || pathname.startsWith("/api/") || pathname.startsWith("/auth/")) return;
+    const response = await fetch(url);
     if (keepable(PAGES, response)) await keep(PAGES, pageKey(url), response);
+  } catch {}
+}
+
+async function keepFile(url) {
+  try {
+    const { origin, pathname, href } = new URL(url);
+    const name = origin === self.location.origin && cacheFor({ mode: "no-cors" }, pathname);
+    if (!name || (await caches.match(href, { cacheName: name }))) return;
+    const response = await fetch(href);
+    if (keepable(name, response)) await keep(name, href, response);
   } catch {}
 }
 
