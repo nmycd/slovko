@@ -1,11 +1,17 @@
 "use client";
 
 import { useRouter, useSearchParams } from "next/navigation";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
+import { AppleIcon } from "@/components/icons";
 import { LanguageCards } from "@/components/language-picker";
+import { nativeProviders, signInNatively, type NativeProvider } from "@/lib/native-sign-in";
+import { isApp } from "@/lib/platform";
 import { safeNext } from "@/lib/redirect";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
+
+const noopSubscribe = () => () => {};
+const NONE: NativeProvider[] = [];
 
 export function LoginForm() {
   const supabase = getSupabaseBrowser();
@@ -25,6 +31,10 @@ export function LoginForm() {
   const [message, setMessage] = useState<{ kind: "error" | "info" | "taken"; text: string } | null>(
     params.get("error") ? { kind: "error", text: t("login.linkError") } : null,
   );
+  // In the app, Google refuses its web sign-in (web views), so only the phone's own
+  // sign-in is offered there (MOBILE.md, "Sign-in"); a shell without it offers email only.
+  const inApp = useSyncExternalStore(noopSubscribe, isApp, () => false);
+  const native = useSyncExternalStore(noopSubscribe, nativeProviders, () => NONE);
 
   if (!supabase) {
     return (
@@ -81,6 +91,19 @@ export function LoginForm() {
 
   async function google() {
     await supabase?.auth.signInWithOAuth({ provider: "google", options: { redirectTo: redirectTo() } });
+  }
+
+  async function signInWith(provider: NativeProvider) {
+    if (!supabase) return;
+    setBusy(true);
+    setMessage(null);
+    try {
+      if (await signInNatively(supabase, provider)) router.push(next);
+    } catch (error) {
+      console.error(error);
+      setMessage({ kind: "error", text: t("login.nativeFailed") });
+    }
+    setBusy(false);
   }
 
   return (
@@ -144,12 +167,31 @@ export function LoginForm() {
         </button>
       </form>
 
-      <div className="my-6 flex items-center gap-3 text-sm font-bold text-muted">
-        <span className="h-0.5 flex-1 bg-border" /> {t("login.or")} <span className="h-0.5 flex-1 bg-border" />
-      </div>
-      <button type="button" onClick={google} className="btn btn-ghost w-full">
-        {t("login.google")}
-      </button>
+      {(!inApp || native.length > 0) && (
+        <div className="my-6 flex items-center gap-3 text-sm font-bold text-muted">
+          <span className="h-0.5 flex-1 bg-border" /> {t("login.or")} <span className="h-0.5 flex-1 bg-border" />
+        </div>
+      )}
+      {inApp ? (
+        <div className="space-y-3">
+          {native.map((provider) => (
+            <button
+              key={provider}
+              type="button"
+              disabled={busy}
+              onClick={() => void signInWith(provider)}
+              className={`btn w-full ${provider === "apple" ? "btn-apple" : "btn-ghost"}`}
+            >
+              {provider === "apple" && <AppleIcon size={18} />}
+              {t(provider === "apple" ? "login.apple" : "login.google")}
+            </button>
+          ))}
+        </div>
+      ) : (
+        <button type="button" onClick={google} className="btn btn-ghost w-full">
+          {t("login.google")}
+        </button>
+      )}
 
       <p className="mt-8 text-center text-muted">
         {t(mode === "signin" ? "login.newHere" : "login.haveAccount")}{" "}

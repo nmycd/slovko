@@ -136,6 +136,12 @@ body {
     --btn-fg: var(--brand);
     border: 1px solid var(--border-strong);
   }
+  /* Sign in with Apple: black and white, as Apple's guidelines ask. */
+  .btn-apple {
+    --btn-bg: #000;
+    --btn-hover: #1f1e1b;
+    --btn-fg: #fff;
+  }
   .btn-ghost {
     --btn-bg: transparent;
     --btn-hover: var(--surface);

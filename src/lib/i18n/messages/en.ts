@@ -261,6 +261,8 @@ export const en = {
   "login.createAccount": "Create account",
   "login.or": "or",
   "login.google": "Continue with Google",
+  "login.apple": "Continue with Apple",
+  "login.nativeFailed": "Signing in didn't work. Try again, or use your email.",
   "login.newHere": "New here?",
   "login.haveAccount": "Already have an account?",
   "login.toSignUp": "Create an account",

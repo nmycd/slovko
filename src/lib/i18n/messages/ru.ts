@@ -251,6 +251,8 @@ export const ru: Messages = {
   "login.createAccount": "Создать аккаунт",
   "login.or": "или",
   "login.google": "Продолжить с Google",
+  "login.apple": "Продолжить с Apple",
+  "login.nativeFailed": "Не удалось войти. Попробуйте ещё раз или войдите по эл. почте.",
   "login.newHere": "Впервые здесь?",
   "login.haveAccount": "Уже есть аккаунт?",
   "login.toSignUp": "Создать аккаунт",

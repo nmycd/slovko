@@ -89,7 +89,7 @@ simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 | **Installing** | Add to Home Screen: the manifest ([manifest.ts](src/app/manifest.ts)), icons and Safari launch screens (`npm run app:assets`) | From the App Store; the same icon and launch screen, drawn by the same script | Site live; in the shell |
 | **Offline** | Pages, pictures and audio a learner has opened are kept ([sw.js](public/sw.js), see [Offline](#offline)) | The same service worker, which WKWebView runs only for App-Bound Domains (`WKAppBoundDomains` in Info.plist); when the site can't load at all, the shell shows its own copy of `offline.html` | Site live; in the shell (a lesson reopens with the server down; a fresh install offline gets the shell's page) |
 | **Payments** | Stripe checkout on /pricing; the customer portal on /account | In-App Purchase (StoreKit, perhaps through RevenueCat), with a server check that sets `profiles.is_premium` as the Stripe webhook does; no Stripe buttons or prices in the app. Premium bought on the web works in the app (guideline 3.1.3(b)) | Planned (RevenueCat, see Decisions) |
-| **Sign-in** | Email and password; Google through Supabase's redirect | Google refuses its sign-in page inside web views, so native Google Sign-In, and then Sign in with Apple too (guideline 4.8), both through `supabase.auth.signInWithIdToken`. Email and password work as on the site | Planned |
+| **Sign-in** | Email and password; Google through Supabase's redirect | Google refuses its sign-in page inside web views, so the app asks the phone: Sign in with Apple (required beside Google, guideline 4.8), and Google once its iOS client exists ([native-sign-in.ts](src/lib/native-sign-in.ts), the shell's SocialLogin plugin). The ID token goes to `supabase.auth.signInWithIdToken` with a hashed nonce. The web's Google button is hidden in the app; a shell without the plugin offers email only. Email and password work as on the site | Web side live (tested with a stand-in plugin); the plugin waits for Xcode 26 and the [setup](#setting-up-sign-in) |
 | **Email links** (confirm, reset) | Open the site | Open in Safari, not the app, until Universal Links are set up (an `apple-app-site-association` file on the domain) | Planned |
 | **Reminders** | None | A daily streak reminder: local notifications first (no server, no push keys), push later | Planned |
 | **Haptics** | None | A tap on right and wrong answers | Planned |
@@ -187,22 +187,55 @@ Taken by the owner on 2026-10-27:
 6. **The Apple Developer Program:** joined as an individual (the store shows
    the owner's name as the seller).
 
+## Setting up sign-in
+
+The web side is live; the shell's half (the SocialLogin plugin,
+`@capgo/capacitor-social-login`, its Sign in with Apple entitlement, and
+`SlovkoApp/2`) waits on the branch `claude/mobile-app-ce9c0e` until it builds
+with Xcode 26. What the owner sets up, in any order:
+
+1. **Apple** (developer.apple.com → Certificates, Identifiers & Profiles →
+   Identifiers → +): an App ID, explicit, `com.slovko.app`, with **Sign In with
+   Apple** ticked. This registers the bundle id for good. (Xcode can do the
+   same when it first signs the app with your team.)
+2. **Supabase** (Authentication → Sign In / Providers → Apple): enable it and
+   put `com.slovko.app` under Client IDs. The secret key fields are for Sign in
+   with Apple on the web and can stay empty.
+3. **Google Cloud** (the project that holds the web OAuth client Supabase
+   uses → APIs & Services → Credentials → Create credentials → OAuth client
+   ID): type **iOS**, bundle ID `com.slovko.app`. Its client ID (ending in
+   `.apps.googleusercontent.com`) isn't secret: it goes into
+   `GOOGLE_IOS_CLIENT_ID` in [native-sign-in.ts](src/lib/native-sign-in.ts)
+   and, reversed, into the shell's URL schemes (`npm run -s app:check` says
+   which).
+4. **Supabase** (Providers → Google): add that iOS client ID to Client IDs,
+   after the web one, comma-separated. Leave "Skip nonce checks" off.
+
+Then, with Xcode 26: build, and sign in with Apple and Google in the simulator
+(signed into an Apple ID in its Settings) or on a phone. Signing in is the
+owner's to do.
+
 ## Needs the owner
 
-- **macOS 15.6 or later, then Xcode 26,** before the first TestFlight build.
-  Since April 2026 Apple accepts uploads only from Xcode 26 (iOS 26 SDK), which
-  needs macOS Sequoia 15.6 or later. This Mac has macOS 14.0, so the App Store
-  gave it Xcode 15.4, which builds and runs the shell in the simulator.
+- **macOS 15.6 or later, then Xcode 26.** Since April 2026 Apple accepts
+  uploads only from Xcode 26 (iOS 26 SDK), which needs macOS Sequoia 15.6 or
+  later. This Mac has macOS 14.0, so the App Store gave it Xcode 15.4, which
+  runs the bare shell in the simulator but compiles no Capacitor plugin
+  written in Swift (sign-in, haptics, reminders): Capacitor 8's core comes
+  built by Swift 6.2, whose interface Xcode 15.4's Swift 5.10 can't read.
+- **[Setting up sign-in](#setting-up-sign-in)** above.
 - **Before submitting:** a privacy policy and support URL (DEBT.md, *Legal
   pages*), App Store privacy answers (email, progress, tester analytics,
   speech sent for transcription), account deletion in the app, screenshots.
 
 ## Next steps
 
-1. On a real iPhone (Xcode signs it with the developer account): sign-in
-   with email, a whole lesson with speaking, the keyboard on typed answers,
-   the volume, reminders' permission.
-2. Native sign-in (Google, Apple), then hiding Stripe in the app.
-3. Native value: reminders, haptics, saving lessons ahead for offline.
-4. RevenueCat and In-App Purchase, account deletion, legal pages.
-5. TestFlight for testers (Xcode 26), then review.
+1. With Xcode 26: the sign-in plugin builds, Apple and Google sign-in work,
+   then the shell's half goes to main.
+2. On a real iPhone (Xcode signs it with the developer account): a whole
+   lesson with speaking, the keyboard on typed answers, the volume.
+3. Hiding Stripe in the app.
+4. Native value: reminders, haptics, saving lessons ahead for offline.
+5. RevenueCat and In-App Purchase, account deletion (for a Sign in with Apple
+   account, also revoking its Apple token, as Apple requires), legal pages.
+6. TestFlight for testers, then review.

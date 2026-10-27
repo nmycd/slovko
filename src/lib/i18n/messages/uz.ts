@@ -260,6 +260,8 @@ export const uz: Messages = {
   "login.createAccount": "Hisob yaratish",
   "login.or": "yoki",
   "login.google": "Google orqali davom etish",
+  "login.apple": "Apple orqali davom etish",
+  "login.nativeFailed": "Kirib boʻlmadi. Qayta urinib koʻring yoki elektron pochta orqali kiring.",
   "login.newHere": "Birinchi marta keldingizmi?",
   "login.haveAccount": "Hisobingiz bormi?",
   "login.toSignUp": "Hisob yaratish",

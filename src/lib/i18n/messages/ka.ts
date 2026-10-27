@@ -260,6 +260,8 @@ export const ka: Messages = {
   "login.createAccount": "ანგარიშის შექმნა",
   "login.or": "ან",
   "login.google": "Google-ით გაგრძელება",
+  "login.apple": "Apple-ით გაგრძელება",
+  "login.nativeFailed": "შესვლა ვერ მოხერხდა. სცადეთ ხელახლა ან შედით ელფოსტით.",
   "login.newHere": "პირველად ხართ აქ?",
   "login.haveAccount": "უკვე გაქვთ ანგარიში?",
   "login.toSignUp": "ანგარიშის შექმნა",

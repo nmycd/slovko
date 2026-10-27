@@ -251,6 +251,8 @@ export const uk: Messages = {
   "login.createAccount": "Створити акаунт",
   "login.or": "або",
   "login.google": "Продовжити з Google",
+  "login.apple": "Продовжити з Apple",
+  "login.nativeFailed": "Не вдалося увійти. Спробуйте ще раз або увійдіть через ел. пошту.",
   "login.newHere": "Уперше тут?",
   "login.haveAccount": "Уже маєте акаунт?",
   "login.toSignUp": "Створити акаунт",

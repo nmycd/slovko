@@ -24,7 +24,7 @@ const STORE_URLS: Record<AppPlatform, string | null> = { ios: null, android: nul
 export type AppPlatform = "ios" | "android";
 export type Platform = "web" | AppPlatform;
 
-type CapacitorGlobal = { isPluginAvailable?: (name: string) => boolean };
+type CapacitorGlobal = { isPluginAvailable?: (name: string) => boolean; Plugins?: Record<string, unknown> };
 
 /** The shell's version from a user agent, or null for a browser. Also usable on the server, with the request's. */
 export function shellVersion(userAgent: string): number | null {
@@ -43,11 +43,21 @@ export function currentPlatform(ua = userAgent()): Platform {
 /** Whether this page runs inside the app. */
 export const isApp = () => currentPlatform() !== "web";
 
+const capacitor = () =>
+  typeof window === "undefined" ? undefined : (window as { Capacitor?: CapacitorGlobal }).Capacitor;
+
 /** Whether the shell has a native plugin (Capacitor's name, "Haptics"): check before every native call. */
 export function hasPlugin(name: string): boolean {
-  if (typeof window === "undefined") return false;
-  const capacitor = (window as { Capacitor?: CapacitorGlobal }).Capacitor;
-  return capacitor?.isPluginAvailable?.(name) ?? false;
+  return capacitor()?.isPluginAvailable?.(name) ?? false;
+}
+
+/**
+ * A native plugin's methods, as the shell exposes them, or null in a browser and in a
+ * shell without it. `T` describes the methods used (the plugin's own types stay out of
+ * the web bundle).
+ */
+export function nativePlugin<T>(name: string): T | null {
+  return hasPlugin(name) ? ((capacitor()?.Plugins?.[name] as T | undefined) ?? null) : null;
 }
 
 /** Whether this app is older than the web code supports. False in a browser. */

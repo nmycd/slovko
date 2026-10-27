@@ -8,11 +8,14 @@
 // 3. The shell this repo builds is new enough for the site (its SlovkoApp/N is at
 //    least MIN_SHELL), or every learner on it would be told to update; and the site it
 //    opens is one of its App-Bound Domains, or offline lessons stop working in the app.
+// 4. Google's iOS client, once set, is the shell's URL scheme too (reversed), or
+//    Google's sign-in refuses to start.
 
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import config from "../capacitor.config";
 import { launchScreens, launchScreenUrl } from "../src/lib/launch-screens";
+import { GOOGLE_IOS_CLIENT_ID } from "../src/lib/native-sign-in";
 import { MIN_SHELL } from "../src/lib/platform";
 
 const problems: string[] = [];
@@ -55,6 +58,14 @@ const plist = readFileSync("ios/App/App/Info.plist", "utf8");
 const bound = /<key>WKAppBoundDomains<\/key>\s*<array>([\s\S]*?)<\/array>/.exec(plist)?.[1] ?? "";
 if (!bound.includes(`<string>${host}</string>`)) {
   problems.push(`ios/App/App/Info.plist: add ${host}, the site the shell opens, to WKAppBoundDomains`);
+}
+
+// 4. Google's iOS client.
+if (GOOGLE_IOS_CLIENT_ID) {
+  const scheme = GOOGLE_IOS_CLIENT_ID.split(".").reverse().join(".");
+  if (!plist.includes(`<string>${scheme}</string>`)) {
+    problems.push(`ios/App/App/Info.plist: add ${scheme} (GOOGLE_IOS_CLIENT_ID reversed) to CFBundleURLSchemes`);
+  }
 }
 
 if (problems.length) {
