@@ -1,0 +1,5120 @@
+{
+  "b1-u1.titleEn": {
+    "en": "Graduations and interviews",
+    "t": "კურსდამთავრება და გასაუბრებები"
+  },
+  "b1-u1.topics": {
+    "en": [
+      "A graduation ceremony",
+      "Congratulations, regret and encouragement",
+      "A report with figures",
+      "Degrees, titles and professions",
+      "From nursery school to lifelong learning",
+      "The final year: thesis and state exams",
+      "Looking for a job",
+      "At the job centre",
+      "A job ad, a cover letter, an interview",
+      "Personal numbers and forms",
+      "At the foreign police"
+    ],
+    "t": [
+      "დიპლომების გადაცემის ცერემონია",
+      "მილოცვა, სინანული და გამხნევება",
+      "რეპორტაჟი ციფრებით",
+      "ხარისხები, წოდებები და პროფესიები",
+      "საბავშვო ბაღიდან უწყვეტ განათლებამდე",
+      "ბოლო კურსი: სადიპლომო ნაშრომი და სახელმწიფო გამოცდები",
+      "სამსახურის ძებნა",
+      "დასაქმების სამსახურში",
+      "ვაკანსია, სამოტივაციო წერილი, გასაუბრება",
+      "პირადი ნომრები და ანკეტები",
+      "უცხოელთა პოლიციაში"
+    ]
+  },
+  "b1-u1.grammar": {
+    "en": [
+      "More, fewer, by how many; väčšina, menšina",
+      "Ten, kto…; to, čo…; miesto, kde…",
+      "Particles: konečne, naozaj, vôbec, aspoň, takmer, …, však?",
+      "Nielen – ale aj, ani – ani; aj or tiež",
+      "Number nouns: päťka, dvadsaťpäťka",
+      "Men in the plural: subject and object; the object first",
+      "Aspect: absolvovať, promovať and new pairs",
+      "People in the plural: úradníci, Angličania, sudcovia"
+    ],
+    "t": [
+      "მეტი, ნაკლები, რამდენით; väčšina, menšina",
+      "Ten, kto…; to, čo…; miesto, kde…",
+      "ნაწილაკები: konečne, naozaj, vôbec, aspoň, takmer, …, však?",
+      "Nielen – ale aj, ani – ani; aj თუ tiež",
+      "რიცხვისგან ნაწარმოები სახელები: päťka, dvadsaťpäťka",
+      "კაცები მრავლობითში: ქვემდებარე და ობიექტი; ობიექტი წინ",
+      "ასპექტი: absolvovať, promovať და ახალი წყვილები",
+      "ადამიანები მრავლობითში: úradníci, Angličania, sudcovia"
+    ]
+  },
+  "b1-u1-l1.titleEn": {
+    "en": "At the graduation",
+    "t": "დიპლომების გადაცემაზე"
+  },
+  "b1-u1-l1.promocia.en": {
+    "en": "graduation ceremony",
+    "t": "დიპლომების გადაცემის ცერემონია"
+  },
+  "b1-u1-l1.promocia.note": {
+    "en": "Martina has finished her master's in journalism (**žurnalistika**). In October she has her **promócia**: a ceremony in the great hall, the **aula**, where the dean **odovzdáva** (hands over) the diplomas.",
+    "t": "მარტინამ ჟურნალისტიკის (**žurnalistika**) მაგისტრატურა დაამთავრა. ოქტომბერში მისი **promócia** იქნება: ცერემონია სააქტო დარბაზში, **aula**-ში, სადაც დეკანი დიპლომებს **odovzdáva** (გადასცემს)."
+  },
+  "b1-u1-l1.absolvent.en": {
+    "en": "graduate",
+    "t": "კურსდამთავრებული"
+  },
+  "b1-u1-l1.absolvent.note": {
+    "en": "Someone who has finished a school or a university: absolvent gymnázia, absolventka žurnalistiky. To graduate at a promócia is **promovať**.",
+    "t": "ის, ვინც სკოლა ან უნივერსიტეტი დაამთავრა: absolvent gymnázia (გიმნაზიის კურსდამთავრებული), absolventka žurnalistiky (ჟურნალისტიკის კურსდამთავრებული ქალი). ცერემონიაზე დიპლომის აღება არის **promovať**."
+  },
+  "b1-u1-l1.choice-vo-stvrtok-ma-martina.question": {
+    "en": "Lucia texts Emma. What's happening on Thursday?",
+    "t": "ლუცია ემას ესემესს სწერს. რა ხდება ხუთშაბათს?"
+  },
+  "b1-u1-l1.choice-vo-stvrtok-ma-martina.options": {
+    "en": [
+      "Martina's graduation ceremony.",
+      "Martina's last exam.",
+      "A lecture in the great hall."
+    ],
+    "t": [
+      "მარტინას დიპლომის გადაცემის ცერემონია.",
+      "მარტინას ბოლო გამოცდა.",
+      "ლექცია სააქტო დარბაზში."
+    ]
+  },
+  "b1-u1-l1.rad.en": {
+    "en": "row (of seats)",
+    "t": "რიგი (დარბაზში)"
+  },
+  "b1-u1-l1.rad.note": {
+    "en": "Sedíme v treťom **rade**. = We're sitting in the third row. Martina sedí vľavo, v prvom rade; my sme **na druhej strane**, on the other side.",
+    "t": "Sedíme v treťom **rade**. = მესამე რიგში ვსხედვართ. Martina sedí vľavo, v prvom rade (მარტინა მარცხნივ, პირველ რიგში ზის); my sme **na druhej strane**, ჩვენ კი მეორე მხარეს ვართ."
+  },
+  "b1-u1-l1.choice-je-tu-volne.question": {
+    "en": "In the hall a man asks Lucia: “Je tu voľné?” She's keeping the seat for Marek. What does she say?",
+    "t": "დარბაზში ერთი კაცი ლუციას ეკითხება: „Je tu voľné?“ ლუციას ეს ადგილი მარეკისთვის აქვს დაკავებული. რას ეუბნება?"
+  },
+  "b1-u1-l1.choice-je-tu-volne.why": {
+    "en": "The seat is taken, **obsadené**, and **prepáčte** keeps it polite with a stranger. Áno would give the seat away.",
+    "t": "ადგილი დაკავებულია, **obsadené**, ხოლო **prepáčte** უცნობთან საუბარს თავაზიანს ხდის. Áno-თი ადგილს დაუთმობდა."
+  },
+  "b1-u1-l1.fill-sedime-v-tretom.en": {
+    "en": "We're sitting in the third row, on the other side.",
+    "t": "მესამე რიგში ვსხედვართ, მეორე მხარეს."
+  },
+  "b1-u1-l1.fill-sedime-v-tretom.why": {
+    "en": "**V** for where takes the locative, and rad takes **-e**: v treťom **rade**, like v obchode.",
+    "t": "**V** „სად?“-ის მნიშვნელობით lokál-ს (ადგილობით ბრუნვას) მოითხოვს, rad კი **-e**-ს იღებს: v treťom **rade**, როგორც v obchode."
+  },
+  "b1-u1-l1.no-konecne.en": {
+    "en": "At last!",
+    "t": "როგორც იქნა!"
+  },
+  "b1-u1-l1.no-konecne.note": {
+    "en": "Relief, with a little reproach, when someone at last turns up or something at last happens. **konečne** = at last, finally.",
+    "t": "შვება, ცოტაოდენი საყვედურით, როცა ვინმე როგორც იქნა მოვიდა ან რაღაც როგორც იქნა მოხდა. **konečne** = როგორც იქნა, ბოლოს და ბოლოს."
+  },
+  "b1-u1-l1.build-prepac-meskam-autobus.prompt": {
+    "en": "Sorry I'm late, the bus was stuck in a traffic jam. (to your sister)",
+    "t": "მაპატიე, ვაგვიანებ, ავტობუსი საცობში იდგა. (დას)"
+  },
+  "b1-u1-l1.build-prepac-meskam-autobus.traps": {
+    "en": [
+      "You're talking to one person you call ty, your sister: **Prepáč**. Prepáčte is for vy.",
+      "**V** for where takes the locative: v **zápche**."
+    ],
+    "t": [
+      "ერთ ადამიანს, თქვენს დას, ty-თი მიმართავთ: **Prepáč**. Prepáčte vy-სთვისაა.",
+      "**V** „სად?“-ის მნიშვნელობით lokál-ს (ადგილობით ბრუნვას) მოითხოვს: v **zápche**."
+    ]
+  },
+  "b1-u1-l1.choice-marek-prisiel-neskoro.question": {
+    "en": "Marek arrives twenty minutes late. What does Lucia whisper?",
+    "t": "მარეკი ოცი წუთით აგვიანებს. რას ჩასჩურჩულებს ლუცია?"
+  },
+  "b1-u1-l1.choice-marek-prisiel-neskoro.why": {
+    "en": "**No konečne!** greets someone who is at last here, with relief and a little reproach. Vitaj späť is for someone back after a long time away.",
+    "t": "**No konečne!**-ით ესალმებიან იმას, ვინც როგორც იქნა მოვიდა: შვებით და ცოტაოდენი საყვედურით. Vitaj späť იმისთვისაა, ვინც დიდი ხნის შემდეგ დაბრუნდა."
+  },
+  "b1-u1-l1.tichsie-prosim.en": {
+    "en": "Quieter, please!",
+    "t": "უფრო ჩუმად, თუ შეიძლება!"
+  },
+  "b1-u1-l1.tichsie-prosim.note": {
+    "en": "**tichšie** is ticho in the comparative. More polite: **Mohli by ste byť tichšie?**",
+    "t": "**tichšie** არის ticho შედარებით ხარისხში. უფრო თავაზიანად: **Mohli by ste byť tichšie?**"
+  },
+  "b1-u1-l1.fill-prepacte-mohli-by-ste.en": {
+    "en": "Excuse me, could you be a bit quieter?",
+    "t": "უკაცრავად, ცოტა უფრო ჩუმად ხომ ვერ იქნებოდით?"
+  },
+  "b1-u1-l1.fill-prepacte-mohli-by-ste.why": {
+    "en": "A polite request to someone you call vy takes the conditional with the -li form: **mohli** by ste. Mohol by si is for ty.",
+    "t": "თავაზიანი თხოვნა ადამიანისადმი, ვისაც vy-თი მიმართავთ, პირობით ფორმაში დგას, -li ფორმით: **mohli** by ste. Mohol by si ty-სთვისაა."
+  },
+  "b1-u1-l1.rektor-a-dekan.en": {
+    "en": "rector and dean",
+    "t": "რექტორი და დეკანი"
+  },
+  "b1-u1-l1.rektor-a-dekan.note": {
+    "en": "The **rektor** heads a university, the **dekan** a faculty (fakulta). The dean's deputy is a **prodekan**.",
+    "t": "**rektor** უნივერსიტეტს ხელმძღვანელობს, **dekan** კი ფაკულტეტს (fakulta). დეკანის მოადგილე არის **prodekan**."
+  },
+  "b1-u1-l1.prihovor.en": {
+    "en": "(short) speech",
+    "t": "(მოკლე) სიტყვა, მიმართვა"
+  },
+  "b1-u1-l1.prihovor.note": {
+    "en": "Pani dekanka mala krátky **príhovor**. A speech starts: Vážený pán rektor, vážená pani dekanka, milí absolventi…",
+    "t": "Pani dekanka mala krátky **príhovor**. (ქალბატონმა დეკანმა მოკლე სიტყვა წარმოთქვა.) სიტყვა ასე იწყება: Vážený pán rektor, vážená pani dekanka, milí absolventi… (პატივცემულო ბატონო რექტორო, პატივცემულო ქალბატონო დეკანო, ძვირფასო კურსდამთავრებულებო…)"
+  },
+  "b1-u1-l1.fill-pani-dekanka-odovzdala.en": {
+    "en": "The dean handed Martina her diploma.",
+    "t": "ქალბატონმა დეკანმა მარტინას დიპლომი გადასცა."
+  },
+  "b1-u1-l1.fill-pani-dekanka-odovzdala.why": {
+    "en": "One diploma, handed over and done: the perfective **odovzdala**, from odovzdať. Odovzdávala is the process, diploma after diploma.",
+    "t": "ერთი დიპლომი, გადაცემული და დასრულებული: სრული ასპექტი, **odovzdala**, odovzdať-იდან. Odovzdávala პროცესია, დიპლომი დიპლომის მიყოლებით (ქართულშიც ასეა: გადასცა და გადასცემდა)."
+  },
+  "b1-u1-l1.match-promocia.pairs": {
+    "en": [
+      "graduation ceremony",
+      "graduate",
+      "speech",
+      "row",
+      "dean"
+    ],
+    "t": [
+      "დიპლომების გადაცემის ცერემონია",
+      "კურსდამთავრებული",
+      "სიტყვა",
+      "რიგი",
+      "დეკანი"
+    ]
+  },
+  "b1-u1-l1.speak-no-konecne-sedime.en": {
+    "en": "At last! We're sitting in the third row.",
+    "t": "როგორც იქნა! მესამე რიგში ვსხედვართ."
+  },
+  "b1-u1-l1.build-pani-dekanka-mala.answers": {
+    "en": [
+      "The dean gave a short speech.",
+      "The dean made a short speech."
+    ],
+    "t": [
+      "ქალბატონმა დეკანმა მოკლე სიტყვა წარმოთქვა.",
+      "დეკანმა მოკლე სიტყვა წარმოთქვა.",
+      "ქალბატონმა დეკანმა მოკლე სიტყვით მიმართა.",
+      "დეკანმა მოკლე სიტყვით მიმართა."
+    ]
+  },
+  "b1-u1-l1.build-pani-dekanka-mala.distractors": {
+    "en": [
+      "long",
+      "rector"
+    ],
+    "t": [
+      "გრძელი",
+      "რექტორმა"
+    ]
+  },
+  "b1-u1-l2.titleEn": {
+    "en": "Congratulations!",
+    "t": "გილოცავ!"
+  },
+  "b1-u1-l2.blahozelam-k-promocii.en": {
+    "en": "Congratulations on your graduation!",
+    "t": "გილოცავ დიპლომის აღებას!"
+  },
+  "b1-u1-l2.blahozelam-k-promocii.note": {
+    "en": "**blahoželať k** + the dative: k promócii, k narodeninám. The answer is simply **Ďakujem!**",
+    "t": "**blahoželať k** + datív (მიცემითი ბრუნვა): k promócii, k narodeninám (დაბადების დღეს). პასუხი უბრალოდ **Ďakujem!** არის."
+  },
+  "b1-u1-l2.fill-martina-blahozelam-ti.en": {
+    "en": "Martina, congratulations on your graduation!",
+    "t": "მარტინა, გილოცავ დიპლომის აღებას!"
+  },
+  "b1-u1-l2.fill-martina-blahozelam-ti.why": {
+    "en": "**K** takes the dative, and words in -ia take **-ii**: k **promócii**, like k Lucii.",
+    "t": "**K** datív-ს (მიცემით ბრუნვას) მოითხოვს, -ia-ზე დაბოლოებული სიტყვები კი **-ii**-ს იღებენ: k **promócii**, როგორც k Lucii."
+  },
+  "b1-u1-l2.prajem-ti-vela-uspechov.en": {
+    "en": "I wish you every success.",
+    "t": "გისურვებ დიდ წარმატებებს."
+  },
+  "b1-u1-l2.prajem-ti-vela-uspechov.note": {
+    "en": "You know veľa + the genitive from A2: veľa **úspechov**, veľa **zdravia**, veľa šťastia. In a card or a letter, **Ti** and **Tvoj** often take a capital.",
+    "t": "A2-დან იცით, რომ veľa-ს შემდეგ genitív (ნათესაობითი ბრუნვა) მოდის: veľa **úspechov**, veľa **zdravia** (ჯანმრთელობა), veľa šťastia (ბედნიერება). ბარათში ან წერილში **Ti** და **Tvoj** ხშირად დიდი ასოთი იწერება."
+  },
+  "b1-u1-l2.fill-prajem-ti-vela.en": {
+    "en": "I wish you every success at work!",
+    "t": "გისურვებ დიდ წარმატებებს სამსახურში!"
+  },
+  "b1-u1-l2.fill-prajem-ti-vela.why": {
+    "en": "After **veľa**, things you can count take the genitive plural: **úspechov**.",
+    "t": "**veľa**-ს შემდეგ თვლადი საგნები genitív-ის (ნათესაობითი ბრუნვის) მრავლობითში დგას: **úspechov**."
+  },
+  "b1-u1-l2.pracovna-prilezitost.en": {
+    "en": "job opportunity",
+    "t": "სამუშაო შესაძლებლობა"
+  },
+  "b1-u1-l2.pracovna-prilezitost.note": {
+    "en": "**príležitosť** = an opportunity: Je to pre ňu veľká príležitosť. A chance of success is a **šanca**: Mám šancu?",
+    "t": "**príležitosť** = შესაძლებლობა: Je to pre ňu veľká príležitosť. (ეს მისთვის დიდი შესაძლებლობაა.) წარმატების შანსი კი არის **šanca**: Mám šancu? (შანსი მაქვს?)"
+  },
+  "b1-u1-l2.build-prajem-ti-vela-zdravia.prompt": {
+    "en": "I wish you good health and plenty of job opportunities.",
+    "t": "გისურვებ ჯანმრთელობას და ბევრ სამუშაო შესაძლებლობას."
+  },
+  "b1-u1-l2.build-prajem-ti-vela-zdravia.traps": {
+    "en": [
+      "After **veľa**, the genitive: zdravie → **zdravia**.",
+      "After veľa, things you can count take the genitive plural, with a long í: **príležitostí**."
+    ],
+    "t": [
+      "**veľa**-ს შემდეგ genitív (ნათესაობითი ბრუნვა) მოდის: zdravie → **zdravia**.",
+      "veľa-ს შემდეგ თვლადი საგნები genitív-ის მრავლობითში დგას, გრძელი í-თი: **príležitostí**."
+    ]
+  },
+  "b1-u1-l2.fill-skoda-ze-tomas.en": {
+    "en": "It's a pity Tomáš couldn't come.",
+    "t": "სამწუხაროა, რომ ტომაში ვერ მოვიდა."
+  },
+  "b1-u1-l2.fill-skoda-ze-tomas.why": {
+    "en": "You regret a fact, so it's **že**: škoda, **že**… Či passes on a yes/no question, aby a request.",
+    "t": "ნანობთ იმას, რაც მოხდა, ამიტომ **že**: škoda, **že**… Či „კი თუ არა“ კითხვას გადმოსცემს, aby კი თხოვნას (ქართულში სამივე „რომ“ ან „თუ“ იქნებოდა)."
+  },
+  "b1-u1-l2.ty-to-zvladnes.en": {
+    "en": "You can do it!",
+    "t": "შენ ამას შეძლებ!"
+  },
+  "b1-u1-l2.ty-to-zvladnes.note": {
+    "en": "You know **zvládnuť** from A2: this is how you encourage a friend. To someone you call vy: **Vy to zvládnete!**",
+    "t": "**zvládnuť** A2-დან იცით: ასე ამხნევებენ მეგობარს. ვისაც vy-თი მიმართავთ, მას ეტყვით: **Vy to zvládnete!**"
+  },
+  "b1-u1-l2.choice-mam-pohovor-v-radiu.question": {
+    "en": "Martina tells Emma her news. What does Emma say to encourage her?",
+    "t": "მარტინა ემას თავის ამბავს უყვება. რას ეუბნება ემა გასამხნევებლად?"
+  },
+  "b1-u1-l2.choice-mam-pohovor-v-radiu.why": {
+    "en": "**Ty to zvládneš!** encourages. To je škoda is regret, and No konečne greets something that has at last happened.",
+    "t": "**Ty to zvládneš!** ამხნევებს. To je škoda სინანულია, No konečne კი იმას ესალმება, რაც როგორც იქნა მოხდა."
+  },
+  "b1-u1-l2.vy-dvaja-sa-k-sebe.en": {
+    "en": "You two are made for each other.",
+    "t": "თქვენ ორნი ერთმანეთს უხდებით."
+  },
+  "b1-u1-l2.vy-dvaja-sa-k-sebe.note": {
+    "en": "**hodiť sa k sebe** = to go well together, of people or of things: Tie farby sa k sebe hodia. Lucia says it to Marek and Veronika.",
+    "t": "**hodiť sa k sebe** = ერთმანეთს უხდება, ერთმანეთს ერგება — ადამიანებზეც და ნივთებზეც: Tie farby sa k sebe hodia. (ეს ფერები ერთმანეთს უხდება.) ლუცია ამას მარეკსა და ვერონიკას ეუბნება."
+  },
+  "b1-u1-l2.speak-my-dvaja-sa.en": {
+    "en": "We're made for each other.",
+    "t": "ჩვენ ორნი ერთმანეთს ვუხდებით."
+  },
+  "b1-u1-l2.to-ste-urcite-nemysleli.en": {
+    "en": "Surely you didn't mean that!",
+    "t": "ეს, ალბათ, სერიოზულად არ გიგულისხმიათ!"
+  },
+  "b1-u1-l2.to-ste-urcite-nemysleli.note": {
+    "en": "A firm but polite answer to a rude remark. **myslieť vážne** = to mean it. To a friend: To si určite nemyslel vážne!",
+    "t": "მტკიცე, მაგრამ თავაზიანი პასუხი უხეშ შენიშვნაზე. **myslieť vážne** = სერიოზულად გულისხმობა. მეგობარს: To si určite nemyslel vážne!"
+  },
+  "b1-u1-l2.choice-novinari-nenajdu-pracu.question": {
+    "en": "A man behind them says this. How does Lucia, a journalism student, answer him?",
+    "t": "მათ უკან მჯდომი კაცი ამას ამბობს. რას პასუხობს ლუცია, ჟურნალისტიკის სტუდენტი?"
+  },
+  "b1-u1-l2.choice-novinari-nenajdu-pracu.why": {
+    "en": "He's a stranger, so **vy**: To **ste** určite nemysleli vážne! It objects firmly, but politely.",
+    "t": "ის უცნობია, ამიტომ **vy**: To **ste** určite nemysleli vážne! ეს მტკიცე, მაგრამ თავაზიანი პროტესტია."
+  },
+  "b1-u1-l2.match-blahozelam.pairs": {
+    "en": [
+      "Congratulations on your graduation!",
+      "You can do it!",
+      "At last!",
+      "What a pity!",
+      "job opportunity"
+    ],
+    "t": [
+      "გილოცავ დიპლომის აღებას!",
+      "შენ ამას შეძლებ!",
+      "როგორც იქნა!",
+      "რა სამწუხაროა!",
+      "სამუშაო შესაძლებლობა"
+    ]
+  },
+  "b1-u1-l2.build-mila-martina-blahozelam.prompt": {
+    "en": "Write in Martina's card: Dear Martina, congratulations on your graduation, and I wish you every success!",
+    "t": "დაწერეთ მარტინას ბარათზე: ძვირფასო მარტინა, გილოცავ დიპლომის აღებას და გისურვებ დიდ წარმატებებს!"
+  },
+  "b1-u1-l2.build-mila-martina-blahozelam.traps": {
+    "en": [
+      "A card to a friend opens with **Milá**; Vážená is for a formal letter to a stranger."
+    ],
+    "t": [
+      "მეგობრისთვის ბარათი **Milá**-თი იწყება; Vážená უცნობისადმი ოფიციალური წერილისთვისაა."
+    ]
+  },
+  "b1-u1-l2.build-skoda-ze-tomas.answers": {
+    "en": [
+      "It's a pity Tomáš couldn't come to the graduation.",
+      "It's a shame Tomáš couldn't come to the graduation.",
+      "It's a pity that Tomáš couldn't come to the graduation.",
+      "It's a shame that Tomáš couldn't come to the graduation."
+    ],
+    "t": [
+      "სამწუხაროა, რომ ტომაში დიპლომების გადაცემაზე ვერ მოვიდა.",
+      "სამწუხაროა, რომ ტომაში ვერ მოვიდა დიპლომების გადაცემაზე.",
+      "საწყენია, რომ ტომაში დიპლომების გადაცემაზე ვერ მოვიდა.",
+      "საწყენია, რომ ტომაში ვერ მოვიდა დიპლომების გადაცემაზე."
+    ]
+  },
+  "b1-u1-l2.build-skoda-ze-tomas.distractors": {
+    "en": [
+      "wouldn't",
+      "wedding"
+    ],
+    "t": [
+      "ქორწილზე",
+      "არ"
+    ]
+  },
+  "b1-u1-l3.titleEn": {
+    "en": "An article for Bodka",
+    "t": "სტატია ჟურნალ „ბოდკასთვის“"
+  },
+  "b1-u1-l3.konat-sa.en": {
+    "en": "to take place",
+    "t": "გამართვა, ჩატარება (ღონისძიების)"
+  },
+  "b1-u1-l3.konat-sa.note": {
+    "en": "A formal word for byť: Promócia **sa konala** v aule. = The ceremony took place in the great hall.",
+    "t": "byť-ის ოფიციალური შესატყვისი: Promócia **sa konala** v aule. = ცერემონია სააქტო დარბაზში გაიმართა."
+  },
+  "b1-u1-l3.build-promocia-sa-konala.prompt": {
+    "en": "The ceremony took place in the great hall.",
+    "t": "ცერემონია სააქტო დარბაზში გაიმართა."
+  },
+  "b1-u1-l3.build-promocia-sa-konala.traps": {
+    "en": [
+      "**V** for where takes the locative: v **aule**.",
+      "Promócia is feminine, so the past ends in **-la**: konala."
+    ],
+    "t": [
+      "**V** „სად?“-ის მნიშვნელობით lokál-ს (ადგილობით ბრუნვას) მოითხოვს: v **aule**.",
+      "Promócia მდედრობითი სქესისაა, ამიტომ წარსული **-la**-ზე ბოლოვდება: konala."
+    ]
+  },
+  "b1-u1-l3.zucastnit-sa.en": {
+    "en": "to take part, to attend",
+    "t": "მონაწილეობის მიღება, დასწრება"
+  },
+  "b1-u1-l3.zucastnit-sa.note": {
+    "en": "With **na** and the locative: zúčastniť sa **na** promócii. Na promócii sa zúčastnilo **takmer** (almost) tristo absolventov.",
+    "t": "**na**-სა და lokál-თან (ადგილობით ბრუნვასთან) ერთად: zúčastniť sa **na** promócii (ცერემონიაზე დასწრება). Na promócii sa zúčastnilo **takmer** (თითქმის) tristo absolventov. = ცერემონიას თითქმის სამასი კურსდამთავრებული დაესწრო."
+  },
+  "b1-u1-l3.fill-na-promocii-sa-zucastnilo.en": {
+    "en": "Almost three hundred graduates attended the ceremony.",
+    "t": "ცერემონიას თითქმის სამასი კურსდამთავრებული დაესწრო."
+  },
+  "b1-u1-l3.fill-na-promocii-sa-zucastnilo.why": {
+    "en": "From five up, the noun takes the genitive plural, **absolventov**, and the verb ends in -lo: zúčastnilo.",
+    "t": "ხუთიდან ზემოთ არსებითი სახელი genitív-ის (ნათესაობითი ბრუნვის) მრავლობითში დგას, **absolventov**, ზმნა კი -lo-ზე ბოლოვდება: zúčastnilo. (ქართულში რიცხვის შემდეგ მხოლობითია: სამასი კურსდამთავრებული.)"
+  },
+  "b1-u1-l3.externe-studium.en": {
+    "en": "part-time study",
+    "t": "დაუსწრებელი სწავლება"
+  },
+  "b1-u1-l3.externe-studium.note": {
+    "en": "**štúdium** = studies. Full-time study is **denné** štúdium; externí študenti pracujú a študujú cez víkendy.",
+    "t": "**štúdium** = სწავლა. დასწრებული სწავლება არის **denné** štúdium; externí študenti pracujú a študujú cez víkendy (დაუსწრებელი სწავლების სტუდენტები მუშაობენ და შაბათ-კვირას სწავლობენ)."
+  },
+  "b1-u1-l3.choice-vacsina-studovala-v-dennom.question": {
+    "en": "What does Lucia write?",
+    "t": "რას წერს ლუცია?"
+  },
+  "b1-u1-l3.choice-vacsina-studovala-v-dennom.options": {
+    "en": [
+      "Most studied full-time, thirty part-time.",
+      "Most studied part-time, thirty full-time.",
+      "Thirty graduates studied abroad."
+    ],
+    "t": [
+      "უმეტესობა დასწრებულ სწავლებაზე იყო, ოცდაათი — დაუსწრებელზე.",
+      "უმეტესობა დაუსწრებელ სწავლებაზე იყო, ოცდაათი — დასწრებულზე.",
+      "ოცდაათი კურსდამთავრებული საზღვარგარეთ სწავლობდა."
+    ]
+  },
+  "b1-u1-l3.zahranicny.en": {
+    "en": "foreign, from abroad",
+    "t": "უცხოური, უცხოელი, საზღვარგარეთიდან"
+  },
+  "b1-u1-l3.zahranicny.note": {
+    "en": "From **zahraničie**, abroad, as in študovať v zahraničí (A2). **Zahraniční** absolventi = graduates from abroad.",
+    "t": "**zahraničie**-დან (საზღვარგარეთი), როგორც študovať v zahraničí (A2). **Zahraniční** absolventi = უცხოელი კურსდამთავრებულები."
+  },
+  "b1-u1-l3.fill-tento-rok-promovalo-tridsatdva.en": {
+    "en": "Thirty-two students from abroad graduated this year.",
+    "t": "წელს ოცდათორმეტმა უცხოელმა სტუდენტმა აიღო დიპლომი."
+  },
+  "b1-u1-l3.fill-tento-rok-promovalo-tridsatdva.why": {
+    "en": "From five up, the noun and its adjective take the genitive plural, and adjectives end in **-ých**: **zahraničných** študentov.",
+    "t": "ხუთიდან ზემოთ არსებითი სახელიც და მისი ზედსართავიც genitív-ის (ნათესაობითი ბრუნვის) მრავლობითში დგას, ზედსართავები კი **-ých**-ზე ბოლოვდება: **zahraničných** študentov."
+  },
+  "b1-u1-l3.cena-rektora.en": {
+    "en": "the rector's prize",
+    "t": "რექტორის ჯილდო"
+  },
+  "b1-u1-l3.cena-rektora.note": {
+    "en": "**cena** is a price, and also a prize. **Získať** = to win, to gain: získať cenu, titul, diplom, prácu.",
+    "t": "**cena** ფასია და ჯილდოც. **Získať** = მოპოვება, მიღება: získať cenu, titul, diplom, prácu (ჯილდოს, ხარისხის, დიპლომის, სამსახურის მიღება)."
+  },
+  "b1-u1-l3.fill-cenu-rektora-ziskalo.en": {
+    "en": "Twenty graduates won the rector's prize.",
+    "t": "რექტორის ჯილდო ოცმა კურსდამთავრებულმა მიიღო."
+  },
+  "b1-u1-l3.fill-cenu-rektora-ziskalo.why": {
+    "en": "From five up, the genitive plural: dvadsať **absolventov**, with the verb in -lo: získalo.",
+    "t": "ხუთიდან ზემოთ genitív-ის (ნათესაობითი ბრუნვის) მრავლობითი: dvadsať **absolventov**, ზმნა კი -lo-ზე: získalo."
+  },
+  "b1-u1-l3.fill-dvaja-zahranicni-absolventi.en": {
+    "en": "Two graduates from abroad won the dean's prize.",
+    "t": "დეკანის ჯილდო ორმა უცხოელმა კურსდამთავრებულმა მიიღო."
+  },
+  "b1-u1-l3.fill-dvaja-zahranicni-absolventi.why": {
+    "en": "With **dvaja**, traja, štyria the verb is plural: **získali**. The -lo form starts at five.",
+    "t": "**dvaja**, traja, štyria-ს შემდეგ ზმნა მრავლობითშია: **získali**. -lo ფორმა ხუთიდან იწყება."
+  },
+  "b1-u1-l3.divak.en": {
+    "en": "viewer, spectator",
+    "t": "მაყურებელი"
+  },
+  "b1-u1-l3.divak.note": {
+    "en": "Promóciu pozerali aj **diváci** na internete.",
+    "t": "Promóciu pozerali aj **diváci** na internete. = ცერემონიას ინტერნეტითაც უყურებდნენ მაყურებლები."
+  },
+  "b1-u1-l3.choice-promociu-pozeralo-na-internete.question": {
+    "en": "How many people watched the ceremony online?",
+    "t": "რამდენი ადამიანი უყურებდა ცერემონიას ინტერნეტით?"
+  },
+  "b1-u1-l3.choice-promociu-pozeralo-na-internete.options": {
+    "en": [
+      "More than a thousand.",
+      "Almost a thousand.",
+      "A hundred."
+    ],
+    "t": [
+      "ათასზე მეტი.",
+      "თითქმის ათასი.",
+      "ასი."
+    ]
+  },
+  "b1-u1-l3.mimoriadny-vysledok.en": {
+    "en": "an exceptional result",
+    "t": "განსაკუთრებული შედეგი"
+  },
+  "b1-u1-l3.mimoriadny-vysledok.note": {
+    "en": "**výsledok** = a result (plural výsledky). **Úspech** = success, **úspešný** = successful; **významný** = important: významný deň.",
+    "t": "**výsledok** = შედეგი (მრავლობითი: výsledky). **Úspech** = წარმატება, **úspešný** = წარმატებული; **významný** = მნიშვნელოვანი: významný deň."
+  },
+  "b1-u1-l3.build-pre-absolventov-je-to.answers": {
+    "en": [
+      "It's an important day for the graduates.",
+      "For the graduates it's an important day.",
+      "It's a big day for the graduates.",
+      "For the graduates it's a big day."
+    ],
+    "t": [
+      "ეს კურსდამთავრებულებისთვის მნიშვნელოვანი დღეა.",
+      "კურსდამთავრებულებისთვის ეს მნიშვნელოვანი დღეა.",
+      "ეს კურსდამთავრებულებისთვის დიდი დღეა.",
+      "კურსდამთავრებულებისთვის ეს დიდი დღეა."
+    ]
+  },
+  "b1-u1-l3.build-pre-absolventov-je-to.distractors": {
+    "en": [
+      "guests",
+      "night"
+    ],
+    "t": [
+      "სტუმრებისთვის",
+      "ღამეა"
+    ]
+  },
+  "b1-u1-l3.choice-prihovor-mal-pan-prodekan.question": {
+    "en": "Who spoke first at the ceremony?",
+    "t": "ვინ წარმოთქვა სიტყვა ცერემონიაზე პირველმა?"
+  },
+  "b1-u1-l3.choice-prihovor-mal-pan-prodekan.options": {
+    "en": [
+      "The vice-dean.",
+      "The dean.",
+      "The rector."
+    ],
+    "t": [
+      "დეკანის მოადგილემ.",
+      "დეკანმა.",
+      "რექტორმა."
+    ]
+  },
+  "b1-u1-l3.speak-promocia-sa-konala.en": {
+    "en": "The ceremony took place in the great hall.",
+    "t": "ცერემონია სააქტო დარბაზში გაიმართა."
+  },
+  "b1-u1-l3.match-konat-sa.pairs": {
+    "en": [
+      "to take place",
+      "to take part",
+      "foreign",
+      "viewer",
+      "part-time study"
+    ],
+    "t": [
+      "გამართვა",
+      "მონაწილეობის მიღება",
+      "უცხოური",
+      "მაყურებელი",
+      "დაუსწრებელი სწავლება"
+    ]
+  },
+  "b1-u1-l4.titleEn": {
+    "en": "Two more",
+    "t": "ორით მეტი"
+  },
+  "b1-u1-l4.grammar-more-fewer-by-how-many.title": {
+    "en": "More, fewer, and by how many",
+    "t": "მეტი, ნაკლები და რამდენით"
+  },
+  "b1-u1-l4.grammar-more-fewer-by-how-many.body": {
+    "en": [
+      "You know veľa → **viac** → **najviac** and málo → **menej** → **najmenej** from A2. Viac and menej compare with **ako**: Tento rok promovalo viac študentov ako minulý rok.",
+      "To say by how many, use **o** and the number, as in o dva roky starší: o desať viac, o päť menej. Counting men or a mixed group, 1 to 4 take the object form: o **jedného**, o **dvoch**, o **troch**, o **štyroch**."
+    ],
+    "t": [
+      "A2-დან იცით veľa → **viac** → **najviac** და málo → **menej** → **najmenej**. Viac და menej **ako**-თი („ვიდრე“) ადარებენ: Tento rok promovalo viac študentov ako minulý rok. (წელს უფრო მეტმა სტუდენტმა აიღო დიპლომი, ვიდრე შარშან.)",
+      "რამდენით, ამას **o** და რიცხვი გამოხატავს, როგორც o dva roky starší (ორი წლით უფროსი): o desať viac (ათით მეტი), o päť menej (ხუთით ნაკლები). ქართულში ეს „-ით“ დაბოლოებაა. კაცებს ან შერეულ ჯგუფს თუ ითვლით, 1–4 ობიექტის ფორმას იღებს: o **jedného**, o **dvoch**, o **troch**, o **štyroch**."
+    ]
+  },
+  "b1-u1-l4.grammar-more-fewer-by-how-many.table.head": {
+    "en": [
+      "",
+      "more",
+      "fewer"
+    ],
+    "t": [
+      "",
+      "მეტი",
+      "ნაკლები"
+    ]
+  },
+  "b1-u1-l4.grammar-more-fewer-by-how-many.table.rows": {
+    "en": [
+      [
+        "1 (people)",
+        "o **jedného** viac",
+        "o **jedného** menej"
+      ],
+      [
+        "2, 3, 4 (people)",
+        "o **dvoch** viac",
+        "o **troch** menej"
+      ],
+      [
+        "5 and up",
+        "o päť viac",
+        "o desať menej"
+      ],
+      [
+        "the most, the fewest",
+        "**naj**viac",
+        "**naj**menej"
+      ]
+    ],
+    "t": [
+      [
+        "1 (ადამიანი)",
+        "o **jedného** viac",
+        "o **jedného** menej"
+      ],
+      [
+        "2, 3, 4 (ადამიანი)",
+        "o **dvoch** viac",
+        "o **troch** menej"
+      ],
+      [
+        "5 და მეტი",
+        "o päť viac",
+        "o desať menej"
+      ],
+      [
+        "ყველაზე მეტი, ყველაზე ნაკლები",
+        "**naj**viac",
+        "**naj**menej"
+      ]
+    ]
+  },
+  "b1-u1-l4.grammar-more-fewer-by-how-many.examples": {
+    "en": [
+      "There were two fewer graduates from abroad than last year.",
+      "Economics had the most graduates."
+    ],
+    "t": [
+      "უცხოელი კურსდამთავრებულები შარშანდელზე ორით ნაკლები იყო.",
+      "ყველაზე მეტი კურსდამთავრებული ეკონომიკაზე იყო."
+    ]
+  },
+  "b1-u1-l4.grammar-vacsina-mensina.title": {
+    "en": "Väčšina and menšina: most, a minority",
+    "t": "Väčšina და menšina: უმეტესობა, უმცირესობა"
+  },
+  "b1-u1-l4.grammar-vacsina-mensina.body": {
+    "en": [
+      "You know **väčšina** (most) from A2, with the genitive plural and a singular verb: Väčšina turistov je z Rakúska. **Menšina** (a minority, the smaller part) works the same way, and both can take **z nich** (of them): menšina z nich.",
+      "In the past the verb is feminine, like väčšina itself: Väčšina absolventov si **našla** prácu."
+    ],
+    "t": [
+      "**väčšina** (უმეტესობა) A2-დან იცით: მას genitív-ის (ნათესაობითი ბრუნვის) მრავლობითი და მხოლობითი ზმნა მოსდევს: Väčšina turistov je z Rakúska. (ტურისტების უმეტესობა ავსტრიიდანაა.) **Menšina** (უმცირესობა, უფრო მცირე ნაწილი) ასევე იქცევა, და ორივეს შეიძლება მოჰყვეს **z nich** (მათგან): menšina z nich.",
+      "წარსულში ზმნა მდედრობითშია, რადგან თვითონ väčšina მდედრობითია: Väčšina absolventov si **našla** prácu. (ქართულშიც მხოლობითია: უმეტესობამ იპოვა.)"
+    ]
+  },
+  "b1-u1-l4.grammar-vacsina-mensina.table.head": {
+    "en": [
+      "Slovak",
+      "English"
+    ],
+    "t": [
+      "სლოვაკურად",
+      "ქართულად"
+    ]
+  },
+  "b1-u1-l4.grammar-vacsina-mensina.table.rows": {
+    "en": [
+      [
+        "väčšina absolventov",
+        "most graduates"
+      ],
+      [
+        "väčšina z nich",
+        "most of them"
+      ],
+      [
+        "menšina študentov",
+        "a minority of the students"
+      ]
+    ],
+    "t": [
+      [
+        "väčšina absolventov",
+        "კურსდამთავრებულების უმეტესობა"
+      ],
+      [
+        "väčšina z nich",
+        "მათი უმეტესობა"
+      ],
+      [
+        "menšina študentov",
+        "სტუდენტების უმცირესობა"
+      ]
+    ]
+  },
+  "b1-u1-l4.grammar-vacsina-mensina.examples": {
+    "en": [
+      "Most graduates found a job.",
+      "A minority of them want to work abroad."
+    ],
+    "t": [
+      "კურსდამთავრებულების უმეტესობამ სამსახური იპოვა.",
+      "მათ უმცირესობას საზღვარგარეთ მუშაობა უნდა."
+    ]
+  },
+  "b1-u1-l4.fill-tento-rok-promovalo-viac.en": {
+    "en": "More students graduated this year than last year.",
+    "t": "წელს უფრო მეტმა სტუდენტმა აიღო დიპლომი, ვიდრე შარშან."
+  },
+  "b1-u1-l4.fill-tento-rok-promovalo-viac.why": {
+    "en": "**Viac** compares with **ako**: viac … **ako** minulý rok.",
+    "t": "**Viac** **ako**-თი („ვიდრე“) ადარებს: viac … **ako** minulý rok."
+  },
+  "b1-u1-l4.fill-zahranicnych-studentov-je.en": {
+    "en": "There are three more students from abroad this year than last year.",
+    "t": "წელს უცხოელი სტუდენტები შარშანდელზე სამით მეტია."
+  },
+  "b1-u1-l4.fill-zahranicnych-studentov-je.why": {
+    "en": "By how many people: **o** + the object form, and three men or a mixed group is **troch**, as in mám troch bratov.",
+    "t": "რამდენი ადამიანით: **o** + ობიექტის ფორმა, სამი კაცი ან შერეული ჯგუფი კი არის **troch**, როგორც mám troch bratov (სამი ძმა მყავს)."
+  },
+  "b1-u1-l4.fill-tento-rok-mame-o-tri.en": {
+    "en": "This year we've got three more exams than last year.",
+    "t": "წელს შარშანდელზე სამი გამოცდით მეტი გვაქვს."
+  },
+  "b1-u1-l4.fill-tento-rok-mame-o-tri.why": {
+    "en": "Exams are things, so the number doesn't change: o **tri** skúšky. Troch and traja are for men.",
+    "t": "გამოცდები ნივთებია, ამიტომ რიცხვი არ იცვლება: o **tri** skúšky. Troch და traja კაცებისთვისაა."
+  },
+  "b1-u1-l4.choice-vacsina-studentov-pracuje.question": {
+    "en": "Which sentence says that most students work?",
+    "t": "რომელი წინადადება ამბობს, რომ სტუდენტების უმეტესობა მუშაობს?"
+  },
+  "b1-u1-l4.choice-vacsina-studentov-pracuje.why": {
+    "en": "**Väčšina** is the bigger part, most; menšina is the smaller part.",
+    "t": "**Väčšina** უფრო დიდი ნაწილია, უმეტესობა; menšina უფრო მცირე ნაწილია."
+  },
+  "b1-u1-l4.fill-vacsina-absolventov-si.en": {
+    "en": "Most graduates found a job within six months.",
+    "t": "კურსდამთავრებულების უმეტესობამ ნახევარ წელიწადში იპოვა სამსახური."
+  },
+  "b1-u1-l4.fill-vacsina-absolventov-si.why": {
+    "en": "The subject is **väčšina**, a feminine noun, so the verb is singular and feminine: **našla**.",
+    "t": "ქვემდებარე **väčšina**-ა, მდედრობითი სქესის არსებითი სახელი, ამიტომ ზმნა მხოლობითში და მდედრობითშია: **našla**."
+  },
+  "b1-u1-l4.build-vacsina-z-nich-chce.prompt": {
+    "en": "Most of them want to work at home.",
+    "t": "მათ უმეტესობას სამშობლოში მუშაობა უნდა."
+  },
+  "b1-u1-l4.build-vacsina-z-nich-chce.traps": {
+    "en": [
+      "**Väčšina** is one noun, so the verb is singular: **chce**.",
+      "Most is **väčšina**, the bigger part. Menšina is the smaller part."
+    ],
+    "t": [
+      "**Väčšina** ერთი არსებითი სახელია, ამიტომ ზმნა მხოლობითშია: **chce**.",
+      "„უმეტესობა“ არის **väčšina**, უფრო დიდი ნაწილი. Menšina უფრო მცირე ნაწილია."
+    ]
+  },
+  "b1-u1-l4.fill-mensina-absolventov-pracuje.en": {
+    "en": "A minority of the graduates work abroad, most at home.",
+    "t": "კურსდამთავრებულების უმცირესობა საზღვარგარეთ მუშაობს, უმეტესობა — სამშობლოში."
+  },
+  "b1-u1-l4.fill-mensina-absolventov-pracuje.why": {
+    "en": "The bigger part, at home, is the **väčšina**, so the smaller part abroad is the **menšina**.",
+    "t": "უფრო დიდი ნაწილი, სამშობლოში, არის **väčšina**, ამიტომ უფრო მცირე ნაწილი, საზღვარგარეთ, არის **menšina**."
+  },
+  "b1-u1-l4.fill-promociu-pozeralo-tisic.en": {
+    "en": "A thousand viewers watched the ceremony online.",
+    "t": "ცერემონიას ინტერნეტით ათასი მაყურებელი უყურებდა."
+  },
+  "b1-u1-l4.fill-promociu-pozeralo-tisic.why": {
+    "en": "From five up, and with sto or tisíc, the genitive plural: **divákov**. The verb ends in -lo: pozeralo.",
+    "t": "ხუთიდან ზემოთ, ასევე sto-სა და tisíc-ის შემდეგ, genitív-ის (ნათესაობითი ბრუნვის) მრავლობითი: **divákov**. ზმნა -lo-ზე ბოლოვდება: pozeralo."
+  },
+  "b1-u1-l4.choice-traja-absolventi-ziskali.question": {
+    "en": "Which sentence is correct?",
+    "t": "რომელი წინადადებაა სწორი?"
+  },
+  "b1-u1-l4.choice-traja-absolventi-ziskali.why": {
+    "en": "With **traja** (and dvaja, štyria), the plural and a plural verb: traja absolventi **získali**. The -ov and -lo forms start at five.",
+    "t": "**traja**-სთან (და dvaja-სთან, štyria-სთან) მრავლობითი და მრავლობითი ზმნა: traja absolventi **získali**. -ov და -lo ფორმები ხუთიდან იწყება."
+  },
+  "b1-u1-l4.choice-podla-udajov-fakulty.question": {
+    "en": "Lucia reads the faculty's figures. What does she write in her article?",
+    "t": "ლუცია ფაკულტეტის მონაცემებს კითხულობს. რას წერს სტატიაში?"
+  },
+  "b1-u1-l4.choice-podla-udajov-fakulty.why": {
+    "en": "300 is twenty more than 280: o dvadsať … **viac**.",
+    "t": "300 280-ზე ოცით მეტია: o dvadsať … **viac**."
+  },
+  "b1-u1-l4.fill-najviac-absolventov-bolo.en": {
+    "en": "Economics had the most graduates, law the fewest.",
+    "t": "ყველაზე მეტი კურსდამთავრებული ეკონომიკაზე იყო, ყველაზე ნაკლები — სამართალზე."
+  },
+  "b1-u1-l4.fill-najviac-absolventov-bolo.why": {
+    "en": "Paired with najmenej (the fewest), it's **najviac**, the most. Viac would need ako.",
+    "t": "najmenej-თან (ყველაზე ნაკლები) წყვილში **najviac** დგას, ყველაზე მეტი. Viac-ს ako დასჭირდებოდა."
+  },
+  "b1-u1-l4.build-tento-rok-promovalo-o.answers": {
+    "en": [
+      "Twenty more students graduated this year than last year.",
+      "This year twenty more students graduated than last year."
+    ],
+    "t": [
+      "წელს შარშანდელზე ოცით მეტმა სტუდენტმა აიღო დიპლომი.",
+      "წელს ოცით მეტმა სტუდენტმა აიღო დიპლომი, ვიდრე შარშან.",
+      "წელს დიპლომი შარშანდელზე ოცით მეტმა სტუდენტმა აიღო."
+    ]
+  },
+  "b1-u1-l4.build-tento-rok-promovalo-o.distractors": {
+    "en": [
+      "fewer",
+      "most"
+    ],
+    "t": [
+      "ნაკლებმა",
+      "ყველაზე"
+    ]
+  },
+  "b1-u1-l4.speak-vacsina-z-nich-si.en": {
+    "en": "Most of them found a job.",
+    "t": "მათმა უმეტესობამ სამსახური იპოვა."
+  },
+  "b1-u1-l5.titleEn": {
+    "en": "Degrees and professions",
+    "t": "ხარისხები და პროფესიები"
+  },
+  "b1-u1-l5.titul.en": {
+    "en": "(academic) title, degree",
+    "t": "(აკადემიური) ხარისხი, წოდება"
+  },
+  "b1-u1-l5.titul.note": {
+    "en": "After a bachelor's you get the title **Bc.**, after a master's **Mgr.** or **Ing.** Martina získala titul Mgr.; pán Hudák je Ing. Ľubomír Hudák.",
+    "t": "ბაკალავრიატის შემდეგ იღებთ ხარისხს **Bc.**, მაგისტრატურის შემდეგ კი **Mgr.** ან **Ing.** Martina získala titul Mgr. (მარტინამ მაგისტრის ხარისხი მიიღო); pán Hudák je Ing. Ľubomír Hudák (ბატონი ჰუდაკი ინჟინერი ლიუბომირ ჰუდაკია)."
+  },
+  "b1-u1-l5.bakalar-a-magister.en": {
+    "en": "bachelor and master",
+    "t": "ბაკალავრი და მაგისტრი"
+  },
+  "b1-u1-l5.bakalar-a-magister.note": {
+    "en": "**Bc.** = bakalár, **Mgr.** = magister, **Ing.** = inžinier (technical subjects and economics) all go before the name; **PhD.** goes after it. University teachers, who also do research (**výskum**): **doc.** (docent), **prof.** (profesor).",
+    "t": "**Bc.** = bakalár (ბაკალავრი), **Mgr.** = magister (მაგისტრი), **Ing.** = inžinier (ინჟინერი: ტექნიკური საგნები და ეკონომიკა) სახელის წინ იწერება; **PhD.** კი სახელის შემდეგ. უნივერსიტეტის მასწავლებლები, რომლებიც კვლევასაც (**výskum**) აწარმოებენ: **doc.** (docent, დოცენტი), **prof.** (profesor, პროფესორი)."
+  },
+  "b1-u1-l5.choice-emma-ziska-titul.question": {
+    "en": "Emma is in the last year of her bachelor's in economics. Which title will she get in July?",
+    "t": "ემა ეკონომიკის ბაკალავრიატის ბოლო კურსზეა. რომელ ხარისხს მიიღებს ივლისში?"
+  },
+  "b1-u1-l5.choice-emma-ziska-titul.why": {
+    "en": "A bachelor's ends with **Bc.**, bakalár. Mgr. comes after a master's, and MUDr. is a doctor of medicine.",
+    "t": "ბაკალავრიატი **Bc.**-თი, bakalár-ით მთავრდება. Mgr. მაგისტრატურის შემდეგ მოდის, MUDr. კი მედიცინის დოქტორია."
+  },
+  "b1-u1-l5.doktor-mediciny.en": {
+    "en": "doctor of medicine (MUDr.)",
+    "t": "მედიცინის დოქტორი (MUDr.)"
+  },
+  "b1-u1-l5.doktor-mediciny.note": {
+    "en": "Veronika má titul **MUDr.**: in the hospital they call her **pani doktorka**. Slovaks often address people by their title: pán inžinier, pán profesor.",
+    "t": "Veronika má titul **MUDr.**: საავადმყოფოში მას **pani doktorka**-ს (ქალბატონო ექიმო) ეძახიან. სლოვაკები ხშირად მიმართავენ ადამიანებს წოდებით: pán inžinier, pán profesor."
+  },
+  "b1-u1-l5.fill-dobry-den-pan-inzinier.en": {
+    "en": "Hello, Mr Hudák! (to Ing. Hudák)",
+    "t": "გამარჯობათ, ბატონო ჰუდაკ! (Ing. ჰუდაკს)"
+  },
+  "b1-u1-l5.fill-dobry-den-pan-inzinier.why": {
+    "en": "When you address someone, the title keeps its basic form: **pán inžinier**, pani doktorka.",
+    "t": "ვინმეს რომ მიმართავთ, წოდება ძირითად ფორმაში რჩება: **pán inžinier**, pani doktorka."
+  },
+  "b1-u1-l5.match-tituly.pairs": {
+    "en": [
+      "bachelor (Bc.)",
+      "master (Mgr.)",
+      "engineer (Ing.)",
+      "associate professor (doc.)",
+      "professor (prof.)"
+    ],
+    "t": [
+      "ბაკალავრი (Bc.)",
+      "მაგისტრი (Mgr.)",
+      "ინჟინერი (Ing.)",
+      "დოცენტი (doc.)",
+      "პროფესორი (prof.)"
+    ]
+  },
+  "b1-u1-l5.choice-docent-uci.question": {
+    "en": "What does a docent do?",
+    "t": "რას აკეთებს დოცენტი?"
+  },
+  "b1-u1-l5.choice-docent-uci.options": {
+    "en": [
+      "Teaches at a university and does research.",
+      "Treats patients in a hospital.",
+      "Works at a law firm."
+    ],
+    "t": [
+      "უნივერსიტეტში ასწავლის და კვლევას აწარმოებს.",
+      "საავადმყოფოში პაციენტებს მკურნალობს.",
+      "საადვოკატო ბიუროში მუშაობს."
+    ]
+  },
+  "b1-u1-l5.povolanie.en": {
+    "en": "profession, occupation",
+    "t": "პროფესია, საქმიანობა"
+  },
+  "b1-u1-l5.povolanie.note": {
+    "en": "On a form: **Povolanie**: študentka. Lucia asks for her magazine: Ktoré povolania sú dnes najžiadanejšie? = Which jobs are most in demand today?",
+    "t": "ანკეტაში: **Povolanie**: študentka (პროფესია: სტუდენტი). ლუცია თავისი ჟურნალისთვის კითხულობს: Ktoré povolania sú dnes najžiadanejšie? = რომელი პროფესიებია დღეს ყველაზე მოთხოვნადი?"
+  },
+  "b1-u1-l5.build-programator-je-dnes.answers": {
+    "en": [
+      "Programmer is a job in great demand today.",
+      "Today programmer is a job in great demand.",
+      "Programmer is a very popular job today."
+    ],
+    "t": [
+      "პროგრამისტი დღეს ძალიან მოთხოვნადი პროფესიაა.",
+      "დღეს პროგრამისტი ძალიან მოთხოვნადი პროფესიაა.",
+      "პროგრამისტი დღეს ძალიან პოპულარული პროფესიაა."
+    ]
+  },
+  "b1-u1-l5.build-programator-je-dnes.distractors": {
+    "en": [
+      "teacher",
+      "rare"
+    ],
+    "t": [
+      "მასწავლებელი",
+      "იშვიათი"
+    ]
+  },
+  "b1-u1-l5.prekladatel.en": {
+    "en": "translator",
+    "t": "მთარგმნელი"
+  },
+  "b1-u1-l5.prekladatel.note": {
+    "en": "**prekladať** / **preložiť** = to translate; a translation is a **preklad**. Emma v práci občas prekladá maily a iné **texty** do angličtiny.",
+    "t": "**prekladať** / **preložiť** = თარგმნა; თარგმანი არის **preklad**. Emma v práci občas prekladá maily a iné **texty** do angličtiny. = ემა სამსახურში ზოგჯერ მეილებს და სხვა ტექსტებს ინგლისურად თარგმნის."
+  },
+  "b1-u1-l5.fill-emma-prelozila-mail.en": {
+    "en": "Emma translated the e-mail into English in ten minutes.",
+    "t": "ემამ მეილი ინგლისურად ათ წუთში თარგმნა."
+  },
+  "b1-u1-l5.fill-emma-prelozila-mail.why": {
+    "en": "Done, with a result in ten minutes: the perfective **preložila**. Prekladala is the process.",
+    "t": "გაკეთებულია, შედეგით, ათ წუთში: სრული ასპექტი, **preložila**. Prekladala პროცესია (ქართულშიც: თარგმნა და თარგმნიდა)."
+  },
+  "b1-u1-l5.pravnik.en": {
+    "en": "lawyer",
+    "t": "იურისტი"
+  },
+  "b1-u1-l5.pravnik.note": {
+    "en": "A právnik has studied **právo**, law. A lawyer in court is an **advokát**, who works in an **advokátska kancelária**, a law firm.",
+    "t": "právnik-ს **právo**, სამართალი, აქვს ნასწავლი. სასამართლოში იურისტი არის **advokát** (ადვოკატი), რომელიც **advokátska kancelária**-ში, საადვოკატო ბიუროში, მუშაობს."
+  },
+  "b1-u1-l5.choice-peter-je-advokat.question": {
+    "en": "Where does Peter work?",
+    "t": "სად მუშაობს პეტერი?"
+  },
+  "b1-u1-l5.choice-peter-je-advokat.options": {
+    "en": [
+      "At a law firm.",
+      "At a court.",
+      "At a university."
+    ],
+    "t": [
+      "საადვოკატო ბიუროში.",
+      "სასამართლოში.",
+      "უნივერსიტეტში."
+    ]
+  },
+  "b1-u1-l5.fill-martina-sa-chce-stat.en": {
+    "en": "Martina wants to become a radio journalist.",
+    "t": "მარტინას უნდა, რადიოს ჟურნალისტი გახდეს."
+  },
+  "b1-u1-l5.fill-martina-sa-chce-stat.why": {
+    "en": "**Stať sa** takes the instrumental: redaktorka → stať sa **redaktorkou**.",
+    "t": "**Stať sa** inštrumentál-ს (მოქმედებით ბრუნვას) მოითხოვს: redaktorka → stať sa **redaktorkou**."
+  },
+  "b1-u1-l5.fill-veronika-je-lekarkou.en": {
+    "en": "Veronika is a doctor at the hospital.",
+    "t": "ვერონიკა საავადმყოფოში ექიმია."
+  },
+  "b1-u1-l5.fill-veronika-je-lekarkou.why": {
+    "en": "After byť, a job can take the instrumental, a little more formal: je **lekárkou**. Je lekárka is right too.",
+    "t": "byť-ის შემდეგ პროფესია შეიძლება inštrumentál-ში (მოქმედებით ბრუნვაში) იდგეს, ეს ცოტა უფრო ოფიციალურია: je **lekárkou**. Je lekárka-ც სწორია."
+  },
+  "b1-u1-l5.build-lucia-sa-stala-redaktorkou.prompt": {
+    "en": "Lucia became an editor of the magazine.",
+    "t": "ლუცია ჟურნალის რედაქტორი გახდა."
+  },
+  "b1-u1-l5.build-lucia-sa-stala-redaktorkou.traps": {
+    "en": [
+      "**Stať sa** takes the instrumental: **redaktorkou**.",
+      "An editor **of** the magazine: the genitive, **časopisu**."
+    ],
+    "t": [
+      "**Stať sa** inštrumentál-ს (მოქმედებით ბრუნვას) მოითხოვს: **redaktorkou**.",
+      "ჟურნალის რედაქტორი: genitív (ნათესაობითი ბრუნვა), **časopisu**."
+    ]
+  },
+  "b1-u1-l5.choice-ake-mas-plany.question": {
+    "en": "Lucia asks Emma about her plans. Which answer fits?",
+    "t": "ლუცია ემას მის გეგმებზე ეკითხება. რომელი პასუხი შეეფერება?"
+  },
+  "b1-u1-l5.speak-cim-sa-chces-stat.en": {
+    "en": "What do you want to become?",
+    "t": "ვინ გინდა გახდე?"
+  },
+  "b1-u1-l6.titleEn": {
+    "en": "From nursery school to university",
+    "t": "საბავშვო ბაღიდან უნივერსიტეტამდე"
+  },
+  "b1-u1-l6.skolka.en": {
+    "en": "nursery school, kindergarten",
+    "t": "საბავშვო ბაღი"
+  },
+  "b1-u1-l6.skolka.note": {
+    "en": "Officially **materská škola**. Then comes the **základná škola** (primary school, nine years) and a **stredná škola** (secondary school).",
+    "t": "ოფიციალურად **materská škola**. შემდეგ მოდის **základná škola** (საბაზო სკოლა, ცხრა წელი) და **stredná škola** (საშუალო სკოლა)."
+  },
+  "b1-u1-l6.ziak.en": {
+    "en": "pupil",
+    "t": "მოსწავლე"
+  },
+  "b1-u1-l6.ziak.note": {
+    "en": "At school you're a **žiak**, at university a študent. On a **bežný** (ordinary) school day there's **vyučovanie** (lessons), and **učivo**, what you have to learn.",
+    "t": "სკოლაში **žiak** ხართ, უნივერსიტეტში კი študent. **bežný** (ჩვეულებრივ) სასკოლო დღეს არის **vyučovanie** (გაკვეთილები) და **učivo**, ის, რაც უნდა ისწავლოთ."
+  },
+  "b1-u1-l6.choice-samko-je-ziak.question": {
+    "en": "When does Samko have lessons?",
+    "t": "როდის აქვს სამკოს გაკვეთილები?"
+  },
+  "b1-u1-l6.choice-samko-je-ziak.options": {
+    "en": [
+      "From eight to one.",
+      "From one to eight.",
+      "Only in the afternoon."
+    ],
+    "t": [
+      "რვიდან ერთამდე.",
+      "ერთიდან რვამდე.",
+      "მხოლოდ შუადღის შემდეგ."
+    ]
+  },
+  "b1-u1-l6.fill-samko-chodi-do.en": {
+    "en": "Samko goes to primary school.",
+    "t": "სამკო საბაზო სკოლაში დადის."
+  },
+  "b1-u1-l6.fill-samko-chodi-do.why": {
+    "en": "**Do** takes the genitive, and the adjective agrees: základná škola → do **základnej** školy.",
+    "t": "**Do** genitív-ს (ნათესაობით ბრუნვას) მოითხოვს, ზედსართავი კი ეთანხმება: základná škola → do **základnej** školy."
+  },
+  "b1-u1-l6.gymnazium.en": {
+    "en": "grammar school (an academic secondary school)",
+    "t": "გიმნაზია (აკადემიური საშუალო სკოლა)"
+  },
+  "b1-u1-l6.gymnazium.note": {
+    "en": "Four years that end with the **maturita**. Lucia chodila na gymnázium v Žiline.",
+    "t": "ოთხი წელი, რომელიც **maturita**-თი მთავრდება. Lucia chodila na gymnázium v Žiline. = ლუცია ჟილინაში, გიმნაზიაში დადიოდა."
+  },
+  "b1-u1-l6.maturita.en": {
+    "en": "school-leaving exam",
+    "t": "გამოსაშვები გამოცდები"
+  },
+  "b1-u1-l6.maturita.note": {
+    "en": "**maturovať** = to take it; you get a **maturitné vysvedčenie**, a school-leaving certificate, which you need for university.",
+    "t": "**maturovať** = გამოსაშვები გამოცდების ჩაბარება; იღებთ **maturitné vysvedčenie**-ს, ატესტატს, რომელიც უნივერსიტეტში ჩასაბარებლად გჭირდებათ."
+  },
+  "b1-u1-l6.fill-po-gymnaziu-lucia.en": {
+    "en": "After grammar school Lucia started studying journalism.",
+    "t": "გიმნაზიის შემდეგ ლუციამ ჟურნალისტიკის სწავლა დაიწყო."
+  },
+  "b1-u1-l6.fill-po-gymnaziu-lucia.why": {
+    "en": "**Po** (after) takes the locative: po **gymnáziu**, like po obede.",
+    "t": "**Po** („შემდეგ“) lokál-ს (ადგილობით ბრუნვას) მოითხოვს: po **gymnáziu**, როგორც po obede."
+  },
+  "b1-u1-l6.build-maturovala-som-na-gymnaziu.prompt": {
+    "en": "I took my school-leaving exam at a grammar school in Žilina. (a woman speaking)",
+    "t": "გამოსაშვები გამოცდები ჟილინაში, გიმნაზიაში ჩავაბარე. (ამბობს ქალი)"
+  },
+  "b1-u1-l6.build-maturovala-som-na-gymnaziu.traps": {
+    "en": [
+      "**Na** for where takes the locative: na **gymnáziu**.",
+      "**V** for where takes the locative: v **Žiline**."
+    ],
+    "t": [
+      "**Na** „სად?“-ის მნიშვნელობით lokál-ს (ადგილობით ბრუნვას) მოითხოვს: na **gymnáziu**.",
+      "**V** „სად?“-ის მნიშვნელობით lokál-ს (ადგილობით ბრუნვას) მოითხოვს: v **Žiline**."
+    ]
+  },
+  "b1-u1-l6.choice-na-maturitu-som-sa.question": {
+    "en": "What does Lucia remember about her maturita?",
+    "t": "რა ახსოვს ლუციას გამოსაშვები გამოცდებიდან?"
+  },
+  "b1-u1-l6.choice-na-maturitu-som-sa.options": {
+    "en": [
+      "She had to learn four years' worth of material.",
+      "It lasted four days.",
+      "She took it four times."
+    ],
+    "t": [
+      "ოთხი წლის მასალა უნდა ესწავლა.",
+      "ოთხ დღეს გაგრძელდა.",
+      "ოთხჯერ ჩააბარა."
+    ]
+  },
+  "b1-u1-l6.prestupit.en": {
+    "en": "to transfer (to another school)",
+    "t": "გადასვლა (სხვა სასწავლებელში)"
+  },
+  "b1-u1-l6.prestupit.note": {
+    "en": "You know it for changing trains (A2). Emma začala študovať v Dubline, potom **prestúpila** na univerzitu v Bratislave. The imperfective is prestupovať.",
+    "t": "მატარებლის გამოცვლის მნიშვნელობით A2-დან იცით. Emma začala študovať v Dubline, potom **prestúpila** na univerzitu v Bratislave. = ემამ სწავლა დუბლინში დაიწყო, შემდეგ ბრატისლავის უნივერსიტეტში გადავიდა. უსრული ასპექტი: prestupovať."
+  },
+  "b1-u1-l6.build-emma-zacala-studovat.prompt": {
+    "en": "Emma talks about her studies: I started studying in Dublin and then transferred to Bratislava.",
+    "t": "ემა თავის სწავლაზე ყვება: სწავლა დუბლინში დავიწყე, შემდეგ ბრატისლავაში გადავედი."
+  },
+  "b1-u1-l6.build-emma-zacala-studovat.traps": {
+    "en": [
+      "Emma is a woman, so her past ends in **-la**: **začala** som, prestúpila som.",
+      "**Do** (to, into) takes the genitive: do **Bratislavy**. V Bratislave is where you are."
+    ],
+    "t": [
+      "ემა ქალია, ამიტომ მისი წარსული **-la**-ზე ბოლოვდება: **začala** som, prestúpila som.",
+      "**Do** („-ში“, საით?) genitív-ს (ნათესაობით ბრუნვას) მოითხოვს: do **Bratislavy**. V Bratislave „სად?“-ს პასუხობს."
+    ]
+  },
+  "b1-u1-l6.studijny-pobyt.en": {
+    "en": "study stay (abroad)",
+    "t": "სასწავლო სტაჟირება (საზღვარგარეთ)"
+  },
+  "b1-u1-l6.studijny-pobyt.note": {
+    "en": "With **Erasmus**, students spend a semester or two at a university abroad: they go **na Erasmus**.",
+    "t": "**Erasmus**-ით სტუდენტები ერთ ან ორ სემესტრს საზღვარგარეთის უნივერსიტეტში ატარებენ: მიდიან **na Erasmus**."
+  },
+  "b1-u1-l6.choice-martina-bola-na-erasme.question": {
+    "en": "What does this tell you about Martina?",
+    "t": "რას გეუბნებათ ეს მარტინაზე?"
+  },
+  "b1-u1-l6.choice-martina-bola-na-erasme.options": {
+    "en": [
+      "She studied in Vienna for a semester.",
+      "She lives in Vienna.",
+      "She worked in Vienna for a year."
+    ],
+    "t": [
+      "ერთი სემესტრი ვენაში სწავლობდა.",
+      "ვენაში ცხოვრობს.",
+      "ერთი წელი ვენაში მუშაობდა."
+    ]
+  },
+  "b1-u1-l6.build-po-studiu-chcem-ist.prompt": {
+    "en": "After my studies I want to go and work abroad for a year.",
+    "t": "სწავლის შემდეგ მინდა, ერთი წლით საზღვარგარეთ წავიდე სამუშაოდ."
+  },
+  "b1-u1-l6.build-po-studiu-chcem-ist.traps": {
+    "en": [
+      "Going there: **do** + the genitive, do **zahraničia**. V zahraničí is where you are.",
+      "After chcem ísť comes the infinitive: ísť **pracovať**."
+    ],
+    "t": [
+      "იქ წასვლა: **do** + genitív (ნათესაობითი ბრუნვა), do **zahraničia**. V zahraničí „სად?“-ს პასუხობს.",
+      "chcem ísť-ის შემდეგ ინფინიტივი მოდის: ísť **pracovať**."
+    ]
+  },
+  "b1-u1-l6.celozivotne-vzdelavanie.en": {
+    "en": "lifelong learning",
+    "t": "უწყვეტი განათლება"
+  },
+  "b1-u1-l6.celozivotne-vzdelavanie.note": {
+    "en": "**vzdelávať sa** = to keep learning: courses for adults (**dospelí**), or the univerzita tretieho veku for retired people.",
+    "t": "**vzdelávať sa** = სწავლის გაგრძელება: კურსები ზრდასრულებისთვის (**dospelí**) ან univerzita tretieho veku (მესამე ასაკის უნივერსიტეტი) პენსიონერებისთვის."
+  },
+  "b1-u1-l6.build-aj-dospeli-sa-mozu.answers": {
+    "en": [
+      "Adults can keep learning too.",
+      "Adults too can keep learning.",
+      "Adults can also keep learning.",
+      "Adults can continue learning too."
+    ],
+    "t": [
+      "ზრდასრულებსაც შეუძლიათ სწავლის გაგრძელება.",
+      "სწავლის გაგრძელება ზრდასრულებსაც შეუძლიათ.",
+      "ზრდასრულებსაც შეუძლიათ, რომ სწავლა გააგრძელონ.",
+      "ზრდასრულებსაც შეუძლიათ განათლების გაგრძელება."
+    ]
+  },
+  "b1-u1-l6.build-aj-dospeli-sa-mozu.distractors": {
+    "en": [
+      "children",
+      "must"
+    ],
+    "t": [
+      "ბავშვებსაც",
+      "უნდა"
+    ]
+  },
+  "b1-u1-l6.match-skoly.pairs": {
+    "en": [
+      "nursery school",
+      "primary school",
+      "grammar school",
+      "school-leaving exam",
+      "university"
+    ],
+    "t": [
+      "საბავშვო ბაღი",
+      "საბაზო სკოლა",
+      "გიმნაზია",
+      "გამოსაშვები გამოცდები",
+      "უმაღლესი სასწავლებელი"
+    ]
+  },
+  "b1-u1-l6.speak-chodila-som-na-gymnazium.en": {
+    "en": "I went to a grammar school.",
+    "t": "გიმნაზიაში დავდიოდი."
+  },
+  "b1-u1-l7.titleEn": {
+    "en": "The final year",
+    "t": "ბოლო კურსი"
+  },
+  "b1-u1-l7.bakalarska-praca.en": {
+    "en": "bachelor's thesis",
+    "t": "საბაკალავრო ნაშრომი"
+  },
+  "b1-u1-l7.bakalarska-praca.note": {
+    "en": "For a master's you write a **diplomová práca**. Emma and Lucia hand in their bachelor's theses in the spring.",
+    "t": "მაგისტრატურაში წერენ **diplomová práca**-ს, სამაგისტრო ნაშრომს. ემა და ლუცია საბაკალავრო ნაშრომებს გაზაფხულზე ჩააბარებენ."
+  },
+  "b1-u1-l7.tema.en": {
+    "en": "topic",
+    "t": "თემა"
+  },
+  "b1-u1-l7.tema.note": {
+    "en": "A foreign word, but feminine like žena: tá téma, o tej **téme**. Emma's is about shopping, **nakupovanie** (from nakupovať).",
+    "t": "უცხო სიტყვაა, მაგრამ მდედრობითია, როგორც žena: tá téma, o tej **téme**. ემას თემა საყიდლებზე სიარულს, **nakupovanie**-ს (nakupovať-იდან) ეხება."
+  },
+  "b1-u1-l7.choice-moja-bakalarska-praca.question": {
+    "en": "What is Emma's thesis about?",
+    "t": "რას ეხება ემას ნაშრომი?"
+  },
+  "b1-u1-l7.choice-moja-bakalarska-praca.options": {
+    "en": [
+      "Shopping online and in shops.",
+      "Online banking.",
+      "The shops of Bratislava."
+    ],
+    "t": [
+      "ინტერნეტით და მაღაზიებში ყიდვას.",
+      "ინტერნეტბანკს.",
+      "ბრატისლავის მაღაზიებს."
+    ]
+  },
+  "b1-u1-l7.build-lucia-pise-bakalarsku.answers": {
+    "en": [
+      "Lucia is writing her bachelor's thesis on photography in newspapers.",
+      "Lucia is writing her bachelor's thesis about photography in newspapers.",
+      "Lucia is writing a bachelor's thesis on photography in newspapers.",
+      "Lucia is writing a bachelor's thesis about photography in newspapers."
+    ],
+    "t": [
+      "ლუცია საბაკალავრო ნაშრომს გაზეთებში ფოტოგრაფიაზე წერს.",
+      "ლუცია საბაკალავრო ნაშრომს წერს ფოტოგრაფიაზე გაზეთებში.",
+      "ლუცია წერს საბაკალავრო ნაშრომს ფოტოგრაფიაზე გაზეთებში.",
+      "ლუცია საბაკალავრო ნაშრომს გაზეთების ფოტოგრაფიაზე წერს."
+    ]
+  },
+  "b1-u1-l7.build-lucia-pise-bakalarsku.distractors": {
+    "en": [
+      "magazines",
+      "wrote"
+    ],
+    "t": [
+      "ჟურნალებში",
+      "დაწერა"
+    ]
+  },
+  "b1-u1-l7.obhajit.en": {
+    "en": "to defend (a thesis)",
+    "t": "დაცვა (ნაშრომისა)"
+  },
+  "b1-u1-l7.obhajit.note": {
+    "en": "The imperfective is **obhajovať**, and the defence is the **obhajoba**: Bakalársku prácu obhájime v júni.",
+    "t": "უსრული ასპექტი არის **obhajovať**, დაცვა კი **obhajoba**: Bakalársku prácu obhájime v júni. = საბაკალავრო ნაშრომს ივნისში დავიცავთ."
+  },
+  "b1-u1-l7.statnice.en": {
+    "en": "state exams (the final exams)",
+    "t": "სახელმწიფო გამოცდები (დამამთავრებელი)"
+  },
+  "b1-u1-l7.statnice.note": {
+    "en": "Colloquial for **štátne skúšky**, the final exams of a degree, in June. **Urobiť štátnice** = to pass them.",
+    "t": "**štátne skúšky**-ის სასაუბრო ფორმა: სწავლის დამამთავრებელი გამოცდები, ივნისში. **Urobiť štátnice** = სახელმწიფო გამოცდების ჩაბარება."
+  },
+  "b1-u1-l7.fill-v-juni-nas-cakaju.en": {
+    "en": "Our state exams are in June.",
+    "t": "ივნისში სახელმწიფო გამოცდები გველის."
+  },
+  "b1-u1-l7.fill-v-juni-nas-cakaju.why": {
+    "en": "Štátnice is the subject here (they're waiting for us), so it keeps its basic form: **štátnice**.",
+    "t": "Štátnice აქ ქვემდებარეა (ისინი გველიან), ამიტომ ძირითად ფორმაში რჩება: **štátnice**."
+  },
+  "b1-u1-l7.zapocet.en": {
+    "en": "pass for a course's coursework",
+    "t": "ჩათვლა (კურსის სამუშაოსთვის)"
+  },
+  "b1-u1-l7.zapocet.note": {
+    "en": "You get it in the **zápočtový týždeň**, the last week of the semester; without it you can't take the exam. Then comes the **skúškové obdobie**, the exam period, when teachers **skúšajú** (examine) students.",
+    "t": "მას **zápočtový týždeň**-ში, სემესტრის ბოლო კვირაში, იღებენ; მის გარეშე გამოცდაზე ვერ გახვალთ. შემდეგ მოდის **skúškové obdobie**, საგამოცდო პერიოდი, როცა მასწავლებლები სტუდენტებს **skúšajú** (გამოცდიან)."
+  },
+  "b1-u1-l7.choice-v-decembri-je-zapoctovy.question": {
+    "en": "What happens in December?",
+    "t": "რა ხდება დეკემბერში?"
+  },
+  "b1-u1-l7.choice-v-decembri-je-zapoctovy.options": {
+    "en": [
+      "The last week for coursework passes.",
+      "The state exams.",
+      "The entrance exams."
+    ],
+    "t": [
+      "ჩათვლების ბოლო კვირა.",
+      "სახელმწიფო გამოცდები.",
+      "მისაღები გამოცდები."
+    ]
+  },
+  "b1-u1-l7.fill-na-skuske-ma-skusal.en": {
+    "en": "In my economics exam I was examined by the associate professor.",
+    "t": "ეკონომიკის გამოცდაზე დოცენტმა გამომცადა."
+  },
+  "b1-u1-l7.fill-na-skuske-ma-skusal.why": {
+    "en": "Examining a student is **skúšať**: ma **skúšal**. Skúsiť means to try.",
+    "t": "სტუდენტის გამოცდა არის **skúšať**: ma **skúšal**. Skúsiť ცდას ნიშნავს."
+  },
+  "b1-u1-l7.prijimacky.en": {
+    "en": "entrance exams",
+    "t": "მისაღები გამოცდები"
+  },
+  "b1-u1-l7.prijimacky.note": {
+    "en": "Colloquial for **prijímacie skúšky**. If you pass, there's the **zápis**, the enrolment, where you sign up for your studies.",
+    "t": "**prijímacie skúšky**-ის სასაუბრო ფორმა. თუ ჩააბარეთ, მოდის **zápis**, ჩარიცხვა, როცა სწავლაზე რეგისტრირდებით."
+  },
+  "b1-u1-l7.match-studium.pairs": {
+    "en": [
+      "entrance exams",
+      "enrolment",
+      "pass for coursework",
+      "state exams",
+      "bachelor's thesis"
+    ],
+    "t": [
+      "მისაღები გამოცდები",
+      "ჩარიცხვა",
+      "ჩათვლა",
+      "სახელმწიფო გამოცდები",
+      "საბაკალავრო ნაშრომი"
+    ]
+  },
+  "b1-u1-l7.fill-kolko-kreditov-ti-este.en": {
+    "en": "How many credits are you still missing?",
+    "t": "კიდევ რამდენი კრედიტი გაკლია?"
+  },
+  "b1-u1-l7.fill-kolko-kreditov-ti-este.why": {
+    "en": "**Koľko** + the genitive plural takes a singular verb, like päť študentov prišlo: **chýba**.",
+    "t": "**Koľko** + genitív-ის (ნათესაობითი ბრუნვის) მრავლობითი მხოლობით ზმნას იღებს, როგორც päť študentov prišlo: **chýba**."
+  },
+  "b1-u1-l7.build-v-juni-obhajime.prompt": {
+    "en": "We'll defend our theses in June.",
+    "t": "ივნისში საბაკალავრო ნაშრომებს დავიცავთ."
+  },
+  "b1-u1-l7.build-v-juni-obhajime.traps": {
+    "en": [
+      "One defence, done, in the future: the perfective **obhájime**. Obhajujeme is happening now.",
+      "**V** + a month takes the locative: v **júni**."
+    ],
+    "t": [
+      "ერთი დაცვა, დასრულებული, მომავალში: სრული ასპექტი, **obhájime**. Obhajujeme ახლა ხდება.",
+      "**V** + თვე lokál-ს (ადგილობით ბრუნვას) მოითხოვს: v **júni**."
+    ]
+  },
+  "b1-u1-l7.fill-ak-urobim-statnice.en": {
+    "en": "If I pass my state exams, I'll have the title Bc.",
+    "t": "თუ სახელმწიფო გამოცდებს ჩავაბარებ, Bc. ხარისხი მექნება."
+  },
+  "b1-u1-l7.fill-ak-urobim-statnice.why": {
+    "en": "A result in the future after **ak**: the perfective **urobím**.",
+    "t": "შედეგი მომავალში, **ak**-ის შემდეგ: სრული ასპექტი, **urobím**."
+  },
+  "b1-u1-l7.studijny-odbor.en": {
+    "en": "field of study",
+    "t": "სპეციალობა"
+  },
+  "b1-u1-l7.studijny-odbor.note": {
+    "en": "On a diploma: the študijný odbor, the **získaný akademický titul** (degree obtained), the **podpis** (signature) of the rector and the dean, and the university's **pečiatka** (stamp).",
+    "t": "დიპლომზე წერია študijný odbor (სპეციალობა), **získaný akademický titul** (მინიჭებული აკადემიური ხარისხი), რექტორისა და დეკანის **podpis** (ხელმოწერა) და უნივერსიტეტის **pečiatka** (ბეჭედი)."
+  },
+  "b1-u1-l7.choice-na-martininom-diplome.question": {
+    "en": "Martina shows Emma her diploma. What's on it?",
+    "t": "მარტინა ემას თავის დიპლომს აჩვენებს. რა წერია მასზე?"
+  },
+  "b1-u1-l7.choice-na-martininom-diplome.options": {
+    "en": [
+      "Her field of study, her degree, the rector's signature, the stamp.",
+      "Her marks from every exam.",
+      "Her address and birth number."
+    ],
+    "t": [
+      "სპეციალობა, ხარისხი, რექტორის ხელმოწერა, ბეჭედი.",
+      "ყველა გამოცდის ნიშნები.",
+      "მისამართი და პირადი ნომერი."
+    ]
+  },
+  "b1-u1-l7.speak-v-juni-mame-statnice.en": {
+    "en": "We've got our state exams in June.",
+    "t": "ივნისში სახელმწიფო გამოცდები გვაქვს."
+  },
+  "b1-u1-l8.titleEn": {
+    "en": "I'm looking for a job",
+    "t": "სამსახურს ვეძებ"
+  },
+  "b1-u1-l8.nezamestnany.en": {
+    "en": "unemployed",
+    "t": "უმუშევარი"
+  },
+  "b1-u1-l8.nezamestnany.note": {
+    "en": "The opposite is **zamestnaný**. Martina je po škole zatiaľ nezamestnaná.",
+    "t": "საპირისპიროა **zamestnaný** (დასაქმებული). Martina je po škole zatiaľ nezamestnaná. = მარტინა სწავლის დამთავრების შემდეგ ჯერჯერობით უმუშევარია."
+  },
+  "b1-u1-l8.urad-prace.en": {
+    "en": "job centre",
+    "t": "დასაქმების სამსახური"
+  },
+  "b1-u1-l8.urad-prace.note": {
+    "en": "The state office where the unemployed register (**evidujú sa**). People also find work through a **personálna agentúra** (a recruitment agency) and inzeráty (A1).",
+    "t": "სახელმწიფო დაწესებულება, სადაც უმუშევრები აღრიცხვაზე დგებიან (**evidujú sa**). სამსახურს **personálna agentúra**-ს (საკადრო სააგენტოს) და inzeráty-ს (განცხადებების, A1) მეშვეობითაც პოულობენ."
+  },
+  "b1-u1-l8.choice-kde-sa-martina-eviduje.question": {
+    "en": "Martina is unemployed. Where does she register?",
+    "t": "მარტინა უმუშევარია. სად დგება აღრიცხვაზე?"
+  },
+  "b1-u1-l8.motivacny-list.en": {
+    "en": "cover letter",
+    "t": "სამოტივაციო წერილი"
+  },
+  "b1-u1-l8.motivacny-list.note": {
+    "en": "It goes with your **životopis** (A1) and your **žiadosť**, the application: žiadosť o prácu.",
+    "t": "მას ერთვის **životopis** (რეზიუმე, A1) და **žiadosť**, განაცხადი: žiadosť o prácu (განაცხადი სამუშაოზე)."
+  },
+  "b1-u1-l8.pracovna-zmluva.en": {
+    "en": "employment contract",
+    "t": "შრომითი ხელშეკრულება"
+  },
+  "b1-u1-l8.pracovna-zmluva.note": {
+    "en": "**podpísať zmluvu** = to sign a contract.",
+    "t": "**podpísať zmluvu** = ხელშეკრულების ხელმოწერა."
+  },
+  "b1-u1-l8.vypoved.en": {
+    "en": "notice (to leave a job)",
+    "t": "სამსახურიდან წასვლის განცხადება"
+  },
+  "b1-u1-l8.vypoved.note": {
+    "en": "**dať výpoveď** = to hand in your notice; **dostať výpoveď** = to be given notice. A firm can also **prepustiť** people, dismiss them.",
+    "t": "**dať výpoveď** = სამსახურიდან წასვლა (განცხადების დაწერა); **dostať výpoveď** = სამსახურიდან დათხოვნა. ფირმას შეუძლია ადამიანების **prepustiť**-იც, ანუ გათავისუფლება."
+  },
+  "b1-u1-l8.choice-martina-posiela.question": {
+    "en": "Martina applies for a job at a radio station. What does she send?",
+    "t": "მარტინა რადიოში სამუშაოზე განაცხადს აკეთებს. რას აგზავნის?"
+  },
+  "b1-u1-l8.fill-peter-nasiel-lepsiu.en": {
+    "en": "Peter found a better job, so he handed in his notice.",
+    "t": "პეტერმა უკეთესი სამსახური იპოვა, ამიტომ სამსახურიდან წასვლის განცხადება დაწერა."
+  },
+  "b1-u1-l8.fill-peter-nasiel-lepsiu.why": {
+    "en": "He's leaving by choice, so he **dal** výpoveď, handed it in. Dostať výpoveď would mean the firm sent him away.",
+    "t": "საკუთარი ნებით მიდის, ამიტომ **dal** výpoveď, თვითონ დაწერა განცხადება. Dostať výpoveď ნიშნავდა, რომ ფირმამ დაითხოვა."
+  },
+  "b1-u1-l8.grammar-one-root-zamestn.title": {
+    "en": "One root: zamestn-",
+    "t": "ერთი ძირი: zamestn-"
+  },
+  "b1-u1-l8.grammar-one-root-zamestn.body": {
+    "en": [
+      "You know **zamestnanec** and **zamestnávateľ** from A1. Many more words grow from the same root. With **sa**, zamestnať means to get a job yourself: Martina sa chce zamestnať v rádiu."
+    ],
+    "t": [
+      "**zamestnanec** და **zamestnávateľ** A1-დან იცით. იმავე ძირიდან ბევრი სხვა სიტყვაც იწარმოება, როგორც ქართულში: დასაქმება, დამსაქმებელი, დასაქმებული. **sa**-თი zamestnať ნიშნავს, რომ თვითონ იწყებთ სამსახურს: Martina sa chce zamestnať v rádiu. (მარტინას რადიოში დასაქმება უნდა.)"
+    ]
+  },
+  "b1-u1-l8.grammar-one-root-zamestn.table.head": {
+    "en": [
+      "Slovak",
+      "English"
+    ],
+    "t": [
+      "სლოვაკურად",
+      "ქართულად"
+    ]
+  },
+  "b1-u1-l8.grammar-one-root-zamestn.table.rows": {
+    "en": [
+      [
+        "zamestnať (niekoho)",
+        "to employ (someone)"
+      ],
+      [
+        "zamestnať **sa**",
+        "to get a job"
+      ],
+      [
+        "zamestnáva**teľ**",
+        "employer"
+      ],
+      [
+        "zamestna**nec**",
+        "employee"
+      ],
+      [
+        "zamestna**nie**",
+        "job, employment"
+      ],
+      [
+        "(**ne**)zamestnaný",
+        "(un)employed"
+      ],
+      [
+        "**ne**zamestnan**osť**",
+        "unemployment"
+      ]
+    ],
+    "t": [
+      [
+        "zamestnať (niekoho)",
+        "(ვინმეს) დასაქმება"
+      ],
+      [
+        "zamestnať **sa**",
+        "დასაქმება, სამსახურის დაწყება"
+      ],
+      [
+        "zamestnáva**teľ**",
+        "დამსაქმებელი"
+      ],
+      [
+        "zamestna**nec**",
+        "დაქირავებული თანამშრომელი"
+      ],
+      [
+        "zamestna**nie**",
+        "სამსახური, დასაქმება"
+      ],
+      [
+        "(**ne**)zamestnaný",
+        "დასაქმებული / უმუშევარი"
+      ],
+      [
+        "**ne**zamestnan**osť**",
+        "უმუშევრობა"
+      ]
+    ]
+  },
+  "b1-u1-l8.grammar-one-root-zamestn.examples": {
+    "en": [
+      "The company employs a hundred people.",
+      "Martina wants to get a job at a radio station."
+    ],
+    "t": [
+      "ფირმა ას ადამიანს ასაქმებს.",
+      "მარტინას რადიოში დასაქმება უნდა."
+    ]
+  },
+  "b1-u1-l8.fill-po-studiu-sa-chcem.en": {
+    "en": "After my studies I want to get a job in Bratislava.",
+    "t": "სწავლის შემდეგ ბრატისლავაში დასაქმება მინდა."
+  },
+  "b1-u1-l8.fill-po-studiu-sa-chcem.why": {
+    "en": "Getting a job yourself, once: **zamestnať sa**. Zamestnávať is what an employer does, and zamestnanie is a noun.",
+    "t": "თვითონ, ერთხელ, სამსახურის დაწყება: **zamestnať sa**. Zamestnávať დამსაქმებლის საქმეა, zamestnanie კი არსებითი სახელია."
+  },
+  "b1-u1-l8.fill-v-bratislave-je.en": {
+    "en": "Unemployment is low in Bratislava.",
+    "t": "ბრატისლავაში უმუშევრობა დაბალია."
+  },
+  "b1-u1-l8.fill-v-bratislave-je.why": {
+    "en": "Unemployment, the thing, is **nezamestnanosť**, and nízka needs a feminine noun. Nezamestnaný is a person.",
+    "t": "უმუშევრობა, როგორც მოვლენა, არის **nezamestnanosť**, nízka-ს კი მდედრობითი არსებითი სახელი სჭირდება. Nezamestnaný ადამიანია."
+  },
+  "b1-u1-l8.zarabat.en": {
+    "en": "to earn",
+    "t": "(ფულის) გამომუშავება"
+  },
+  "b1-u1-l8.zarabat.note": {
+    "en": "The perfective is **zarobiť**: Koľko si zarobila? Your monthly salary is your **plat**.",
+    "t": "სრული ასპექტი: **zarobiť**: Koľko si zarobila? (რამდენი გამოიმუშავე?) თვიური ხელფასი არის **plat**."
+  },
+  "b1-u1-l8.build-firma-prepustila-desat.prompt": {
+    "en": "The company has dismissed ten employees.",
+    "t": "ფირმამ ათი თანამშრომელი გაათავისუფლა."
+  },
+  "b1-u1-l8.build-firma-prepustila-desat.traps": {
+    "en": [
+      "From five up, the genitive plural: desať **zamestnancov**.",
+      "Firma is feminine, so the past ends in -la: **prepustila**."
+    ],
+    "t": [
+      "ხუთიდან ზემოთ genitív-ის (ნათესაობითი ბრუნვის) მრავლობითი: desať **zamestnancov**.",
+      "Firma მდედრობითია, ამიტომ წარსული -la-ზე ბოლოვდება: **prepustila**."
+    ]
+  },
+  "b1-u1-l8.choice-ake-je-poradie.question": {
+    "en": "Which is the usual order of a job hunt?",
+    "t": "როგორია სამსახურის ძებნის ჩვეულებრივი თანმიმდევრობა?"
+  },
+  "b1-u1-l8.choice-ake-je-poradie.why": {
+    "en": "First the ad (inzerát), then the application (žiadosť), the interview (pohovor) and at the end the contract (zmluva).",
+    "t": "ჯერ ვაკანსიის განცხადება (inzerát), შემდეგ განაცხადი (žiadosť), გასაუბრება (pohovor) და ბოლოს ხელშეკრულება (zmluva)."
+  },
+  "b1-u1-l8.build-martina-hlada-pracu-cez.answers": {
+    "en": [
+      "Martina is looking for a job through a recruitment agency.",
+      "Martina is looking for work through a recruitment agency."
+    ],
+    "t": [
+      "მარტინა სამსახურს საკადრო სააგენტოს მეშვეობით ეძებს.",
+      "მარტინა საკადრო სააგენტოს მეშვეობით ეძებს სამსახურს.",
+      "მარტინა სამუშაოს საკადრო სააგენტოს მეშვეობით ეძებს."
+    ]
+  },
+  "b1-u1-l8.build-martina-hlada-pracu-cez.distractors": {
+    "en": [
+      "found",
+      "school"
+    ],
+    "t": [
+      "იპოვა",
+      "სკოლის"
+    ]
+  },
+  "b1-u1-l8.match-praca.pairs": {
+    "en": [
+      "unemployed",
+      "job centre",
+      "notice",
+      "employment contract",
+      "to earn"
+    ],
+    "t": [
+      "უმუშევარი",
+      "დასაქმების სამსახური",
+      "წასვლის განცხადება",
+      "შრომითი ხელშეკრულება",
+      "გამომუშავება"
+    ]
+  },
+  "b1-u1-l8.speak-hladam-si-pracu.en": {
+    "en": "I'm looking for a job.",
+    "t": "სამსახურს ვეძებ."
+  },
+  "b1-u1-l9.titleEn": {
+    "en": "Whoever is looking for work",
+    "t": "ის, ვინც სამსახურს ეძებს"
+  },
+  "b1-u1-l9.grammar-ten-kto-to-co.title": {
+    "en": "Ten, kto…; to, čo…",
+    "t": "Ten, kto…; to, čo…: ის, ვინც…; ის, რაც…"
+  },
+  "b1-u1-l9.grammar-ten-kto-to-co.body": {
+    "en": [
+      "To describe a person by what they do, Slovak says **ten, kto** (the one who, whoever): Absolvent je ten, kto skončil štúdium. For a woman you can say **tá, ktorá**.",
+      "For a thing or an idea it's **to, čo** (what, the thing that), and after všetko, nič and niečo it's **čo** too: Napíš všetko, čo vieš. A comma always comes before kto and čo."
+    ],
+    "t": [
+      "ადამიანის აღსაწერად იმით, რასაც აკეთებს, სლოვაკური ამბობს **ten, kto** (ის, ვინც), ზუსტად როგორც ქართული: Absolvent je ten, kto skončil štúdium. ქალზე შეიძლება ითქვას **tá, ktorá**.",
+      "ნივთზე ან აზრზე ამბობენ **to, čo** (ის, რაც), და všetko, nič და niečo-ს შემდეგაც **čo** მოდის: Napíš všetko, čo vieš. (დაწერე ყველაფერი, რაც იცი.) kto-სა და čo-ს წინ ყოველთვის მძიმე იწერება."
+    ]
+  },
+  "b1-u1-l9.grammar-ten-kto-to-co.table.head": {
+    "en": [
+      "Slovak",
+      "English"
+    ],
+    "t": [
+      "სლოვაკურად",
+      "ქართულად"
+    ]
+  },
+  "b1-u1-l9.grammar-ten-kto-to-co.table.rows": {
+    "en": [
+      [
+        "ten, **kto**…",
+        "the one who…, whoever…"
+      ],
+      [
+        "tá, **ktorá**…",
+        "the one (a woman) who…"
+      ],
+      [
+        "to, **čo**…",
+        "what…, the thing that…"
+      ],
+      [
+        "všetko, **čo**…",
+        "everything that…"
+      ]
+    ],
+    "t": [
+      [
+        "ten, **kto**…",
+        "ის, ვინც…"
+      ],
+      [
+        "tá, **ktorá**…",
+        "ის (ქალი), ვინც…"
+      ],
+      [
+        "to, **čo**…",
+        "ის, რაც…"
+      ],
+      [
+        "všetko, **čo**…",
+        "ყველაფერი, რაც…"
+      ]
+    ]
+  },
+  "b1-u1-l9.grammar-ten-kto-to-co.examples": {
+    "en": [
+      "A graduate is someone who has finished their studies.",
+      "Do what makes you happy."
+    ],
+    "t": [
+      "კურსდამთავრებული ის არის, ვინც სწავლა დაამთავრა.",
+      "აკეთე ის, რაც გახარებს."
+    ]
+  },
+  "b1-u1-l9.grammar-miesto-kde.title": {
+    "en": "Miesto, kde…: places",
+    "t": "Miesto, kde…: ადგილები"
+  },
+  "b1-u1-l9.grammar-miesto-kde.body": {
+    "en": [
+      "For places, **kde** (where), **kam** (where to) and **odkiaľ** (where from) join two sentences, as ktorý does (A2). A comma comes before them.",
+      "Choose by the verb, as in a question: Kde sedí? Kam ide? Odkiaľ prišla?"
+    ],
+    "t": [
+      "ადგილებზე **kde** (სად), **kam** (საით) და **odkiaľ** (საიდან) ორ წინადადებას აერთებს, როგორც ktorý (A2). მათ წინ მძიმე იწერება. ქართულშიც ასეა: ადგილი, სადაც…; ქალაქი, საიდანაც…",
+      "აირჩიეთ ზმნის მიხედვით, როგორც კითხვაში: Kde sedí? Kam ide? Odkiaľ prišla? ქართულში „სად მიდის?“-იც ითქმის, სლოვაკურში კი მიმართულებაზე მხოლოდ kam-ია."
+    ]
+  },
+  "b1-u1-l9.grammar-miesto-kde.table.head": {
+    "en": [
+      "Slovak",
+      "English"
+    ],
+    "t": [
+      "სლოვაკურად",
+      "ქართულად"
+    ]
+  },
+  "b1-u1-l9.grammar-miesto-kde.table.rows": {
+    "en": [
+      [
+        "miesto, **kde**…",
+        "the place where…"
+      ],
+      [
+        "kaviareň, **kam**…",
+        "the café (where) … to"
+      ],
+      [
+        "mesto, **odkiaľ**…",
+        "the town … from"
+      ]
+    ],
+    "t": [
+      [
+        "miesto, **kde**…",
+        "ადგილი, სადაც…"
+      ],
+      [
+        "kaviareň, **kam**…",
+        "კაფე, სადაც (საითაც) … მივდივართ"
+      ],
+      [
+        "mesto, **odkiaľ**…",
+        "ქალაქი, საიდანაც…"
+      ]
+    ]
+  },
+  "b1-u1-l9.grammar-miesto-kde.examples": {
+    "en": [
+      "The great hall is where graduations are held.",
+      "That's the café we go to for lunch."
+    ],
+    "t": [
+      "სააქტო დარბაზი ის ადგილია, სადაც დიპლომების გადაცემის ცერემონიები იმართება.",
+      "ეს ის კაფეა, სადაც სადილად დავდივართ."
+    ]
+  },
+  "b1-u1-l9.fill-prekladatel-je-ten.en": {
+    "en": "A translator is someone who translates texts.",
+    "t": "მთარგმნელი ის არის, ვინც ტექსტებს თარგმნის."
+  },
+  "b1-u1-l9.fill-prekladatel-je-ten.why": {
+    "en": "A person: **ten, kto**. Čo is for things, kde for places.",
+    "t": "ადამიანი: **ten, kto**. Čo ნივთებისთვისაა, kde ადგილებისთვის."
+  },
+  "b1-u1-l9.fill-do-motivacneho-listu.en": {
+    "en": "In the cover letter, write everything you can do.",
+    "t": "სამოტივაციო წერილში დაწერე ყველაფერი, რისი გაკეთებაც შეგიძლია."
+  },
+  "b1-u1-l9.fill-do-motivacneho-listu.why": {
+    "en": "After **všetko**, a thing: **čo**.",
+    "t": "**všetko**-ს შემდეგ, ნივთზე: **čo**."
+  },
+  "b1-u1-l9.fill-urad-prace-je-miesto.en": {
+    "en": "The job centre is where the unemployed register.",
+    "t": "დასაქმების სამსახური ის ადგილია, სადაც უმუშევრები აღრიცხვაზე დგებიან."
+  },
+  "b1-u1-l9.fill-urad-prace-je-miesto.why": {
+    "en": "Something happens there: **kde**, where.",
+    "t": "იქ რაღაც ხდება: **kde**, სად."
+  },
+  "b1-u1-l9.fill-zilina-je-mesto-kam.en": {
+    "en": "Žilina is the town Lucia travels to every month.",
+    "t": "ჟილინა ის ქალაქია, სადაც ლუცია ყოველთვე მიემგზავრება."
+  },
+  "b1-u1-l9.fill-zilina-je-mesto-kam.why": {
+    "en": "Travelling there is a direction: **kam**, where to.",
+    "t": "იქ მგზავრობა მიმართულებაა: **kam**, საით (ქართულში აქაც „სადაც“ ითქმის)."
+  },
+  "b1-u1-l9.fill-dublin-je-mesto.en": {
+    "en": "Dublin is the city Emma came from.",
+    "t": "დუბლინი ის ქალაქია, საიდანაც ემა ჩამოვიდა."
+  },
+  "b1-u1-l9.fill-dublin-je-mesto.why": {
+    "en": "She came from there: **odkiaľ**, where from, as in Odkiaľ si?",
+    "t": "იქიდან მოვიდა: **odkiaľ**, საიდან, როგორც Odkiaľ si?"
+  },
+  "b1-u1-l9.build-zamestnavatel-je-ten.prompt": {
+    "en": "An employer is someone who employs people.",
+    "t": "დამსაქმებელი ის არის, ვინც ადამიანებს ასაქმებს."
+  },
+  "b1-u1-l9.build-zamestnavatel-je-ten.traps": {
+    "en": [
+      "A person: **ten, kto**. Čo is for things.",
+      "People are the object here, and ľudia has its own object form: **ľudí**."
+    ],
+    "t": [
+      "ადამიანი: **ten, kto**. Čo ნივთებისთვისაა.",
+      "ადამიანები აქ ობიექტია, ľudia-ს კი თავისი ობიექტის ფორმა აქვს: **ľudí**."
+    ]
+  },
+  "b1-u1-l9.choice-ktora-veta-nezamestnany.question": {
+    "en": "Which sentence defines “nezamestnaný”?",
+    "t": "რომელი წინადადება განმარტავს სიტყვას „nezamestnaný“?"
+  },
+  "b1-u1-l9.fill-kancelaria-kam-ideme.en": {
+    "en": "The office we're going to is on the second floor.",
+    "t": "ოფისი, სადაც მივდივართ, მესამე სართულზეა."
+  },
+  "b1-u1-l9.fill-kancelaria-kam-ideme.why": {
+    "en": "We're going there: **kam**, where to.",
+    "t": "იქ მივდივართ: **kam**, საით."
+  },
+  "b1-u1-l9.build-ten-kto-pride-posledny.answers": {
+    "en": [
+      "Whoever comes last pays for the coffee.",
+      "The one who comes last pays for the coffee.",
+      "Whoever arrives last pays for the coffee.",
+      "The one who arrives last pays for the coffee."
+    ],
+    "t": [
+      "ვინც ბოლოს მოვა, ის იხდის ყავის ფულს.",
+      "ის, ვინც ბოლოს მოვა, ყავის ფულს იხდის.",
+      "ვინც ბოლოს მოვა, ყავის ფულს ის იხდის.",
+      "ვინც ბოლოს მოვა, ყავის ფულს ის გადაიხდის."
+    ]
+  },
+  "b1-u1-l9.build-ten-kto-pride-posledny.distractors": {
+    "en": [
+      "first",
+      "tea"
+    ],
+    "t": [
+      "პირველი",
+      "ჩაის"
+    ]
+  },
+  "b1-u1-l9.choice-luciina-hadanka.question": {
+    "en": "A riddle in Lucia's magazine. What is it?",
+    "t": "გამოცანა ლუციას ჟურნალში. რა არის ეს?"
+  },
+  "b1-u1-l9.fill-kupim-ti-to-co.en": {
+    "en": "I'll buy you what you need.",
+    "t": "გიყიდი იმას, რაც გჭირდება."
+  },
+  "b1-u1-l9.fill-kupim-ti-to-co.why": {
+    "en": "A thing: **to, čo**.",
+    "t": "ნივთი: **to, čo**."
+  },
+  "b1-u1-l9.speak-rob-to-co-ta.en": {
+    "en": "Do what makes you happy.",
+    "t": "აკეთე ის, რაც გახარებს."
+  },
+  "b1-u1-l10.titleEn": {
+    "en": "At last!",
+    "t": "როგორც იქნა!"
+  },
+  "b1-u1-l10.grammar-particles-attitude.title": {
+    "en": "Particles: how you feel about it",
+    "t": "ნაწილაკები: როგორ უყურებთ ამას"
+  },
+  "b1-u1-l10.grammar-particles-attitude.body": {
+    "en": [
+      "Particles are short words that add your attitude: relief, certainty, a limit. You know **už**, **ešte**, **iba** / **len**, **určite**, **možno**, **asi**, **mimochodom** and Naozaj? from A2, and **konečne** and **takmer** from lessons 1 and 3. Two are new: **vôbec** and **aspoň**.",
+      "**Vôbec** strengthens a “no” and needs a negative verb, like nikto and nič: Vôbec tomu nerozumiem."
+    ],
+    "t": [
+      "ნაწილაკები მოკლე სიტყვებია, რომლებიც თქვენს დამოკიდებულებას გამოხატავს: შვებას, დარწმუნებულობას, ზღვარს. A2-დან იცით **už**, **ešte**, **iba** / **len**, **určite**, **možno**, **asi**, **mimochodom** და Naozaj?, ხოლო **konečne** და **takmer** პირველი და მესამე გაკვეთილიდან. ორი ახალია: **vôbec** და **aspoň**.",
+      "**Vôbec** „არა“-ს აძლიერებს და უარყოფით ზმნას მოითხოვს, როგორც nikto და nič: Vôbec tomu nerozumiem. (საერთოდ არ მესმის.) ქართულიც ასე ამბობს: საერთოდ არ…"
+    ]
+  },
+  "b1-u1-l10.grammar-particles-attitude.table.head": {
+    "en": [
+      "particle",
+      "what it adds",
+      "example"
+    ],
+    "t": [
+      "ნაწილაკი",
+      "რას ამატებს",
+      "მაგალითი"
+    ]
+  },
+  "b1-u1-l10.grammar-particles-attitude.table.rows": {
+    "en": [
+      [
+        "**konečne**",
+        "at last (relief)",
+        "Konečne mám voľno!"
+      ],
+      [
+        "**naozaj**",
+        "really, truly",
+        "Naozaj ma to teší."
+      ],
+      [
+        "**vôbec**",
+        "(not) at all",
+        "Vôbec nemám čas."
+      ],
+      [
+        "**aspoň**",
+        "at least",
+        "Daj si aspoň kávu."
+      ],
+      [
+        "**takmer**, skoro",
+        "almost",
+        "Takmer všetci prišli."
+      ]
+    ],
+    "t": [
+      [
+        "**konečne**",
+        "როგორც იქნა (შვება)",
+        "Konečne mám voľno!"
+      ],
+      [
+        "**naozaj**",
+        "მართლა, ნამდვილად",
+        "Naozaj ma to teší."
+      ],
+      [
+        "**vôbec**",
+        "საერთოდ (არ)",
+        "Vôbec nemám čas."
+      ],
+      [
+        "**aspoň**",
+        "სულ მცირე, … მაინც",
+        "Daj si aspoň kávu."
+      ],
+      [
+        "**takmer**, skoro",
+        "თითქმის",
+        "Takmer všetci prišli."
+      ]
+    ]
+  },
+  "b1-u1-l10.grammar-particles-attitude.examples": {
+    "en": [
+      "At last you're here!",
+      "Emma really does speak Slovak well."
+    ],
+    "t": [
+      "როგორც იქნა, მოხვედი!",
+      "ემა მართლა კარგად ლაპარაკობს სლოვაკურად."
+    ]
+  },
+  "b1-u1-l10.grammar-vsak-question-tag.title": {
+    "en": "…, však? Asking someone to agree",
+    "t": "…, však? თანხმობის თხოვნა"
+  },
+  "b1-u1-l10.grammar-vsak-question-tag.body": {
+    "en": [
+      "At the end of a question, **však?** asks the other person to agree, like “isn't it?” or “won't you?” in English. It never changes: Prídeš, však? To je Martina, však?",
+      "Inside a statement, však means “but, however”: Chcela prísť, nemala však čas. Which particle fits always depends on the situation."
+    ],
+    "t": [
+      "კითხვის ბოლოს **však?** მეორე ადამიანს თანხმობას სთხოვს, როგორც ქართული „ხომ?“. ის არასდროს იცვლება: Prídeš, však? (ხომ მოხვალ?) To je Martina, však? (ეს მარტინაა, ხომ?)",
+      "მტკიცებით წინადადებაში však ნიშნავს „მაგრამ, თუმცა“: Chcela prísť, nemala však čas. (მოსვლა უნდოდა, თუმცა დრო არ ჰქონდა.) რომელი ნაწილაკი ერგება, ყოველთვის სიტუაციაზეა დამოკიდებული."
+    ]
+  },
+  "b1-u1-l10.grammar-vsak-question-tag.examples": {
+    "en": [
+      "You're coming to the graduation, aren't you?",
+      "That's Martina, isn't it?"
+    ],
+    "t": [
+      "დიპლომების გადაცემაზე ხომ მოხვალ?",
+      "ეს მარტინაა, ხომ?"
+    ]
+  },
+  "b1-u1-l10.fill-peter-hladal-pracu.en": {
+    "en": "Peter looked for a job for six months, and now at last he's got one!",
+    "t": "პეტერი ნახევარი წელი ეძებდა სამსახურს და ახლა, როგორც იქნა, აქვს!"
+  },
+  "b1-u1-l10.fill-peter-hladal-pracu.why": {
+    "en": "After a long wait, relief: **konečne**, at last.",
+    "t": "დიდი ლოდინის შემდეგ შვება: **konečne**, როგორც იქნა."
+  },
+  "b1-u1-l10.fill-pred-skuskou-nemam.en": {
+    "en": "I've got no time at all before my exam.",
+    "t": "გამოცდის წინ საერთოდ არ მაქვს დრო."
+  },
+  "b1-u1-l10.fill-pred-skuskou-nemam.why": {
+    "en": "With a negative verb, **vôbec** means “not at all”: nemám **vôbec** čas.",
+    "t": "უარყოფით ზმნასთან **vôbec** ნიშნავს „საერთოდ არ“: nemám **vôbec** čas."
+  },
+  "b1-u1-l10.fill-nemas-cas-na-obed.en": {
+    "en": "No time for lunch? At least have a coffee.",
+    "t": "სადილის დრო არ გაქვს? ყავა მაინც დალიე."
+  },
+  "b1-u1-l10.fill-nemas-cas-na-obed.why": {
+    "en": "**Aspoň** = at least, the minimum: if not lunch, then at least a coffee.",
+    "t": "**Aspoň** = სულ მცირე, მინიმუმი: თუ სადილი არა, ყავა მაინც."
+  },
+  "b1-u1-l10.fill-na-promociu-prisli.en": {
+    "en": "Almost everyone came to the graduation; only Tomáš was missing.",
+    "t": "დიპლომების გადაცემაზე თითქმის ყველა მოვიდა, მხოლოდ ტომაში აკლდა."
+  },
+  "b1-u1-l10.fill-na-promociu-prisli.why": {
+    "en": "**Takmer** = almost: everyone but one.",
+    "t": "**Takmer** = თითქმის: ყველა, ერთის გარდა."
+  },
+  "b1-u1-l10.choice-prides-aj-ty-vsak.question": {
+    "en": "You think Emma is coming, and you want her to confirm it. What do you ask?",
+    "t": "ფიქრობთ, რომ ემა მოდის, და გინდათ, რომ ეს დაგიდასტუროთ. რას ეკითხებით?"
+  },
+  "b1-u1-l10.choice-prides-aj-ty-vsak.why": {
+    "en": "At the end of a question, **však?** asks for agreement, like “aren't you?”.",
+    "t": "კითხვის ბოლოს **však?** თანხმობას ითხოვს, როგორც „ხომ?“."
+  },
+  "b1-u1-l10.choice-prides-v-sobotu-vsak.question": {
+    "en": "Martina asks you this. You'll be there for sure. What do you answer?",
+    "t": "მარტინა ამას გეკითხებათ. აუცილებლად იქნებით. რას უპასუხებთ?"
+  },
+  "b1-u1-l10.choice-prides-v-sobotu-vsak.why": {
+    "en": "She asks you to agree, and you're sure: **Určite!** Vôbec nie is a firm no, and takmer (almost) can't answer a yes/no question.",
+    "t": "თანხმობას გთხოვთ და თქვენ დარწმუნებული ხართ: **Určite!** (აუცილებლად!) Vôbec nie მტკიცე „არა“-ა, takmer (თითქმის) კი „კი თუ არა“ კითხვას ვერ უპასუხებს."
+  },
+  "b1-u1-l10.fill-martina-naozaj-chce.en": {
+    "en": "Martina really does want to work in radio, not for a newspaper.",
+    "t": "მარტინას მართლა რადიოში უნდა მუშაობა და არა გაზეთში."
+  },
+  "b1-u1-l10.fill-martina-naozaj-chce.why": {
+    "en": "**Naozaj** in a statement says that it's really true.",
+    "t": "მტკიცებით წინადადებაში **Naozaj** ამბობს, რომ ეს მართლა ასეა."
+  },
+  "b1-u1-l10.build-vobec-tomu-nerozumiem.prompt": {
+    "en": "I don't understand it at all.",
+    "t": "ეს საერთოდ არ მესმის."
+  },
+  "b1-u1-l10.build-vobec-tomu-nerozumiem.traps": {
+    "en": [
+      "**Vôbec** needs a negative verb: **nerozumiem**.",
+      "Not at all is **vôbec**; aspoň means “at least”."
+    ],
+    "t": [
+      "**Vôbec** უარყოფით ზმნას მოითხოვს: **nerozumiem**.",
+      "„საერთოდ (არ)“ არის **vôbec**; aspoň ნიშნავს „სულ მცირე“."
+    ]
+  },
+  "b1-u1-l10.fill-este-vobec-nie.en": {
+    "en": "Have you finished your bachelor's thesis yet? — Not at all; I've only got the topic.",
+    "t": "საბაკალავრო ნაშრომი უკვე დაასრულე? — ჯერ საერთოდ არა, მხოლოდ თემა მაქვს."
+  },
+  "b1-u1-l10.fill-este-vobec-nie.why": {
+    "en": "**Vôbec nie** is a strong no, not at all: she's only got the topic. Takmer (almost) and aspoň (at least) don't make a no stronger.",
+    "t": "**Vôbec nie** მტკიცე „არა“-ა, საერთოდ არა: მას მხოლოდ თემა აქვს. Takmer (თითქმის) და aspoň (სულ მცირე) „არა“-ს არ აძლიერებენ."
+  },
+  "b1-u1-l10.fill-martina-urcite-dostane.en": {
+    "en": "Martina will definitely get the job; she's excellent.",
+    "t": "მარტინა იმ სამსახურს აუცილებლად მიიღებს, ის შესანიშნავია."
+  },
+  "b1-u1-l10.fill-martina-urcite-dostane.why": {
+    "en": "Emma is sure: **určite**, definitely.",
+    "t": "ემა დარწმუნებულია: **určite**, აუცილებლად."
+  },
+  "b1-u1-l10.choice-mimochodom-martina-ma.question": {
+    "en": "What does mimochodom add here?",
+    "t": "რას ამატებს აქ mimochodom?"
+  },
+  "b1-u1-l10.choice-mimochodom-martina-ma.options": {
+    "en": [
+      "A side remark: by the way.",
+      "Certainty: for sure.",
+      "A limit: only."
+    ],
+    "t": [
+      "გაკვრით ნათქვამს: სხვათა შორის.",
+      "დარწმუნებულობას: აუცილებლად.",
+      "ზღვარს: მხოლოდ."
+    ]
+  },
+  "b1-u1-l10.choice-mimochodom-martina-ma.why": {
+    "en": "**Mimochodom** brings in something on the side: by the way.",
+    "t": "**Mimochodom** რაღაცას გაკვრით შემოიტანს: სხვათა შორის."
+  },
+  "b1-u1-l10.build-asi-pridem-neskor.answers": {
+    "en": [
+      "I'll probably come later, but I'll definitely come.",
+      "I'll probably be later, but I'll definitely come.",
+      "I'll probably come later, but I'll come for sure."
+    ],
+    "t": [
+      "ალბათ მოგვიანებით მოვალ, მაგრამ აუცილებლად მოვალ.",
+      "ალბათ გვიან მოვალ, მაგრამ აუცილებლად მოვალ.",
+      "ალბათ მოგვიანებით მოვალ, მაგრამ მოვალ აუცილებლად."
+    ]
+  },
+  "b1-u1-l10.build-asi-pridem-neskor.distractors": {
+    "en": [
+      "never",
+      "early"
+    ],
+    "t": [
+      "არასდროს",
+      "ადრე"
+    ]
+  },
+  "b1-u1-l10.choice-emma-uz-si-hotova.question": {
+    "en": "Lucia is waiting at the door. Emma needs five more minutes. What does she answer?",
+    "t": "ლუცია კართან ელოდება. ემას კიდევ ხუთი წუთი სჭირდება. რას პასუხობს?"
+  },
+  "b1-u1-l10.choice-emma-uz-si-hotova.why": {
+    "en": "Five minutes left is nearly done: **Takmer**, almost. Vôbec nie would mean she hasn't even started, and konečne is relief that something has at last happened.",
+    "t": "ხუთი წუთი დარჩა, ესე იგი თითქმის მზადაა: **Takmer**, თითქმის. Vôbec nie ნიშნავდა, რომ ჯერ არც დაუწყია, konečne კი შვებაა, რომ რაღაც როგორც იქნა მოხდა."
+  },
+  "b1-u1-l10.fill-vy-ste-martinina-mama.en": {
+    "en": "You're Martina's mum, aren't you?",
+    "t": "თქვენ მარტინას დედა ხართ, ხომ?"
+  },
+  "b1-u1-l10.fill-vy-ste-martinina-mama.why": {
+    "en": "At the end of a question, **však** asks the other person to agree.",
+    "t": "კითხვის ბოლოს **však** მეორე ადამიანს თანხმობას სთხოვს."
+  },
+  "b1-u1-l10.speak-konecne-mam-volny.en": {
+    "en": "At last I've got a free weekend!",
+    "t": "როგორც იქნა, თავისუფალი შაბათ-კვირა მაქვს!"
+  },
+  "b1-u1-l11.titleEn": {
+    "en": "Not only, but also",
+    "t": "არა მარტო, არამედ"
+  },
+  "b1-u1-l11.grammar-nielen-ani-ani.title": {
+    "en": "Nielen – ale aj, ani – ani",
+    "t": "Nielen – ale aj, ani – ani: არა მარტო…, არამედ…; არც…, არც…"
+  },
+  "b1-u1-l11.grammar-nielen-ani-ani.body": {
+    "en": [
+      "Some conjunctions come in two parts. **Nielen …, ale aj …** = not only …, but also …: Emma hovorí nielen po anglicky, ale aj po slovensky.",
+      "**Ani …, ani …** = neither … nor …. The verb is negative, as with nikto and nič: Nemám ani čas, ani peniaze."
+    ],
+    "t": [
+      "ზოგი კავშირი ორი ნაწილისგან შედგება. **Nielen …, ale aj …** = არა მარტო …, არამედ … : Emma hovorí nielen po anglicky, ale aj po slovensky. (ემა არა მარტო ინგლისურად, არამედ სლოვაკურადაც ლაპარაკობს.)",
+      "**Ani …, ani …** = არც …, არც …. ზმნა უარყოფითია, როგორც nikto-სა და nič-თან: Nemám ani čas, ani peniaze. (არც დრო მაქვს, არც ფული.) ქართულში „არც“ თვითონ უარყოფს, სლოვაკურს კი ზმნაზეც სჭირდება ne-."
+    ]
+  },
+  "b1-u1-l11.grammar-nielen-ani-ani.table.head": {
+    "en": [
+      "Slovak",
+      "English"
+    ],
+    "t": [
+      "სლოვაკურად",
+      "ქართულად"
+    ]
+  },
+  "b1-u1-l11.grammar-nielen-ani-ani.table.rows": {
+    "en": [
+      [
+        "**nielen** X, **ale aj** Y",
+        "not only X, but also Y"
+      ],
+      [
+        "**ani** X, **ani** Y + ne-",
+        "neither X nor Y"
+      ],
+      [
+        "X **alebo** Y",
+        "X or Y"
+      ]
+    ],
+    "t": [
+      [
+        "**nielen** X, **ale aj** Y",
+        "არა მარტო X, არამედ Y-ც"
+      ],
+      [
+        "**ani** X, **ani** Y + ne-",
+        "არც X, არც Y"
+      ],
+      [
+        "X **alebo** Y",
+        "X ან Y"
+      ]
+    ]
+  },
+  "b1-u1-l11.grammar-nielen-ani-ani.examples": {
+    "en": [
+      "Martina speaks not only English, but German too.",
+      "I drink neither coffee nor tea."
+    ],
+    "t": [
+      "მარტინა არა მარტო ინგლისურად, არამედ გერმანულადაც ლაპარაკობს.",
+      "არც ყავას ვსვამ, არც ჩაის."
+    ]
+  },
+  "b1-u1-l11.grammar-aj-or-tiez.title": {
+    "en": "Aj or tiež: where they go",
+    "t": "Aj თუ tiež: სად დგება"
+  },
+  "b1-u1-l11.grammar-aj-or-tiez.body": {
+    "en": [
+      "Both mean “also, too”, but they stand in different places. **Aj** goes before the word it adds: Aj Lucia píše prácu. Aj ja!",
+      "**Tiež** goes after it, often at the end: Emma píše prácu a Lucia **tiež**. So at the start of a sentence use aj, at the end tiež; in the middle both are fine: Lucia tiež píše prácu."
+    ],
+    "t": [
+      "ორივე ნიშნავს „-ც, ასევე“, მაგრამ სხვადასხვა ადგილას დგება. **Aj** იმ სიტყვის წინ დგება, რომელსაც ამატებს: Aj Lucia píše prácu. (ლუციაც წერს ნაშრომს.) Aj ja! (მეც!)",
+      "**Tiež** მის შემდეგ დგება, ხშირად ბოლოს: Emma píše prácu a Lucia **tiež**. (ემა ნაშრომს წერს, ლუციაც.) ასე რომ, წინადადების დასაწყისში aj იხმარეთ, ბოლოს tiež; შუაში ორივე გამოდგება: Lucia tiež píše prácu."
+    ]
+  },
+  "b1-u1-l11.grammar-aj-or-tiez.table.head": {
+    "en": [
+      "",
+      "right",
+      "not"
+    ],
+    "t": [
+      "",
+      "სწორია",
+      "არასწორია"
+    ]
+  },
+  "b1-u1-l11.grammar-aj-or-tiez.table.rows": {
+    "en": [
+      [
+        "at the start",
+        "**Aj** Lucia píše prácu.",
+        "Tiež Lucia…"
+      ],
+      [
+        "at the end",
+        "… a Lucia **tiež**.",
+        "… a Lucia aj."
+      ]
+    ],
+    "t": [
+      [
+        "დასაწყისში",
+        "**Aj** Lucia píše prácu.",
+        "Tiež Lucia…"
+      ],
+      [
+        "ბოლოს",
+        "… a Lucia **tiež**.",
+        "… a Lucia aj."
+      ]
+    ]
+  },
+  "b1-u1-l11.grammar-aj-or-tiez.examples": {
+    "en": [
+      "I'm going to the graduation too.",
+      "Emma is writing a thesis, and so is Lucia."
+    ],
+    "t": [
+      "მეც მივდივარ დიპლომების გადაცემაზე.",
+      "ემა ნაშრომს წერს, ლუციაც."
+    ]
+  },
+  "b1-u1-l11.fill-tomas-pracuje-nielen.en": {
+    "en": "Tomáš works not only in the office, but at home too.",
+    "t": "ტომაში არა მარტო ოფისში, არამედ სახლშიც მუშაობს."
+  },
+  "b1-u1-l11.fill-tomas-pracuje-nielen.why": {
+    "en": "**Nielen** pairs with **ale aj**: not only …, but also …",
+    "t": "**Nielen**-ს წყვილად **ale aj** მოსდევს: არა მარტო …, არამედ …"
+  },
+  "b1-u1-l11.fill-martina-zatial-nema.en": {
+    "en": "So far Martina has neither a job nor any money.",
+    "t": "მარტინას ჯერჯერობით არც სამსახური აქვს, არც ფული."
+  },
+  "b1-u1-l11.fill-martina-zatial-nema.why": {
+    "en": "Neither … nor is **ani …, ani …**, with the negative nemá.",
+    "t": "„არც …, არც …“ არის **ani …, ani …**, უარყოფითი nemá-თი."
+  },
+  "b1-u1-l11.fill-martina-hlada-pracu-a.en": {
+    "en": "Martina is looking for a job, and so are her classmates.",
+    "t": "მარტინა სამსახურს ეძებს, მისი თანაკურსელებიც."
+  },
+  "b1-u1-l11.fill-martina-hlada-pracu-a.why": {
+    "en": "At the end it's **tiež**: … a jej spolužiaci tiež. Aj stands before the word it adds.",
+    "t": "ბოლოს **tiež** დგება: … a jej spolužiaci tiež. Aj იმ სიტყვის წინ დგება, რომელსაც ამატებს."
+  },
+  "b1-u1-l11.fill-aj-martina-si-hlada.en": {
+    "en": "Martina is looking for a job too.",
+    "t": "მარტინაც ეძებს სამსახურს."
+  },
+  "b1-u1-l11.fill-aj-martina-si-hlada.why": {
+    "en": "At the start, before the word it adds, it's **aj**. Tiež doesn't start a sentence.",
+    "t": "დასაწყისში, იმ სიტყვის წინ, რომელსაც ამატებს, **aj** დგება. Tiež წინადადებას არ იწყებს."
+  },
+  "b1-u1-l11.fill-martina-dnes-nepride.en": {
+    "en": "Martina isn't coming today because she has an interview.",
+    "t": "მარტინა დღეს არ მოვა, რადგან გასაუბრება აქვს."
+  },
+  "b1-u1-l11.fill-martina-dnes-nepride.why": {
+    "en": "The second part gives the reason: **lebo**, because. Preto would bring the result.",
+    "t": "მეორე ნაწილი მიზეზს ასახელებს: **lebo**, რადგან. Preto შედეგს შემოიტანდა."
+  },
+  "b1-u1-l11.fill-martina-ma-zajtra-pohovor.en": {
+    "en": "Martina has an interview tomorrow, so she isn't coming today.",
+    "t": "მარტინას ხვალ გასაუბრება აქვს, ამიტომ დღეს არ მოვა."
+  },
+  "b1-u1-l11.fill-martina-ma-zajtra-pohovor.why": {
+    "en": "First the cause, then **preto** and the result.",
+    "t": "ჯერ მიზეზი, შემდეგ **preto** და შედეგი."
+  },
+  "b1-u1-l11.build-emma-studuje-nielen.prompt": {
+    "en": "Emma studies not only economics, but also Slovak.",
+    "t": "ემა არა მარტო ეკონომიკას, არამედ სლოვაკურსაც სწავლობს."
+  },
+  "b1-u1-l11.build-emma-studuje-nielen.traps": {
+    "en": [
+      "Not only … but also is **nielen …, ale aj**. Ani is for neither … nor.",
+      "Before the word it adds: ale **aj** slovenčinu."
+    ],
+    "t": [
+      "„არა მარტო …, არამედ“ არის **nielen …, ale aj**. Ani „არც …, არც“-ისთვისაა.",
+      "იმ სიტყვის წინ, რომელსაც ამატებს: ale **aj** slovenčinu."
+    ]
+  },
+  "b1-u1-l11.choice-nemam-ani-cas.question": {
+    "en": "Which sentence is correct?",
+    "t": "რომელი წინადადებაა სწორი?"
+  },
+  "b1-u1-l11.choice-nemam-ani-cas.why": {
+    "en": "**Ani …, ani …** needs a negative verb, as nikto and nič do: **nemám**.",
+    "t": "**Ani …, ani …** უარყოფით ზმნას მოითხოვს, როგორც nikto და nič: **nemám**."
+  },
+  "b1-u1-l11.fill-bakalarska-praca-je-kratsia.en": {
+    "en": "A bachelor's thesis is shorter than a master's thesis.",
+    "t": "საბაკალავრო ნაშრომი სამაგისტროზე მოკლეა."
+  },
+  "b1-u1-l11.fill-bakalarska-praca-je-kratsia.why": {
+    "en": "Comparing: the comparative + **ako** (or než).",
+    "t": "შედარება: შედარებითი ხარისხი + **ako** (ან než), „ვიდრე“."
+  },
+  "b1-u1-l11.build-aj-lucia-bola.prompt": {
+    "en": "Lucia was at the graduation too.",
+    "t": "ლუციაც იყო დიპლომების გადაცემაზე."
+  },
+  "b1-u1-l11.build-aj-lucia-bola.traps": {
+    "en": [
+      "Also, too is **aj**; ani is for neither … nor.",
+      "**Na** for where takes the locative: na **promócii**."
+    ],
+    "t": [
+      "„-ც, ასევე“ არის **aj**; ani „არც …, არც“-ისთვისაა.",
+      "**Na** „სად?“-ის მნიშვნელობით lokál-ს (ადგილობით ბრუნვას) მოითხოვს: na **promócii**."
+    ]
+  },
+  "b1-u1-l11.build-pohovor-bol-lahsi.answers": {
+    "en": [
+      "The interview was easier than I expected.",
+      "The interview was easier than I'd expected."
+    ],
+    "t": [
+      "გასაუბრება უფრო ადვილი იყო, ვიდრე ველოდი.",
+      "გასაუბრება იმაზე ადვილი იყო, ვიდრე ველოდი.",
+      "გასაუბრება მოსალოდნელზე ადვილი იყო."
+    ]
+  },
+  "b1-u1-l11.build-pohovor-bol-lahsi.distractors": {
+    "en": [
+      "harder",
+      "longer"
+    ],
+    "t": [
+      "რთული",
+      "გრძელი"
+    ]
+  },
+  "b1-u1-l11.speak-nemam-ani-cas.en": {
+    "en": "I've got neither time nor money.",
+    "t": "არც დრო მაქვს, არც ფული."
+  },
+  "b1-u1-l12.titleEn": {
+    "en": "At the job centre",
+    "t": "დასაქმების სამსახურში"
+  },
+  "b1-u1-l12.poradove-cislo.en": {
+    "en": "queue number (ticket)",
+    "t": "რიგის ნომერი (ბილეთი)"
+  },
+  "b1-u1-l12.poradove-cislo.note": {
+    "en": "In many offices you take a ticket from a machine and wait for your number on the screen. The instructions (**pokyny**) are on the wall.",
+    "t": "ბევრ დაწესებულებაში აპარატიდან ბილეთს იღებთ და ელოდებით, როდის გამოჩნდება თქვენი ნომერი ეკრანზე. ინსტრუქციები (**pokyny**) კედელზეა."
+  },
+  "b1-u1-l12.choice-pokyny-vezmite-si.question": {
+    "en": "Martina reads the instructions by the door. What must she do first?",
+    "t": "მარტინა კართან ინსტრუქციებს კითხულობს. პირველ რიგში რა უნდა გააკეთოს?"
+  },
+  "b1-u1-l12.choice-pokyny-vezmite-si.options": {
+    "en": [
+      "Take a queue number.",
+      "Fill in a form.",
+      "Phone the office."
+    ],
+    "t": [
+      "რიგის ნომერი აიღოს.",
+      "ანკეტა შეავსოს.",
+      "დაწესებულებაში დარეკოს."
+    ]
+  },
+  "b1-u1-l12.zaevidovat-sa.en": {
+    "en": "to register (at an office)",
+    "t": "აღრიცხვაზე დადგომა (დაწესებულებაში)"
+  },
+  "b1-u1-l12.zaevidovat-sa.note": {
+    "en": "The imperfective is **evidovať sa**. Chcem sa zaevidovať ako uchádzačka o zamestnanie. = I'd like to register as a job seeker.",
+    "t": "უსრული ასპექტი: **evidovať sa**. Chcem sa zaevidovať ako uchádzačka o zamestnanie. = მინდა, სამუშაოს მაძიებლად აღრიცხვაზე დავდგე."
+  },
+  "b1-u1-l12.uchadzac.en": {
+    "en": "applicant, candidate",
+    "t": "კანდიდატი, განმცხადებელი"
+  },
+  "b1-u1-l12.uchadzac.note": {
+    "en": "**uchádzať sa o** + the accusative = to apply for: uchádzať sa o prácu, o miesto. A **uchádzač o zamestnanie** is a job seeker.",
+    "t": "**uchádzať sa o** + akuzatív (ბრალდებითი ბრუნვა) = რაიმეზე განაცხადის შეტანა: uchádzať sa o prácu, o miesto (სამუშაოზე, ადგილზე). **uchádzač o zamestnanie** სამუშაოს მაძიებელია."
+  },
+  "b1-u1-l12.choice-dalsi-prosim-co.question": {
+    "en": "The clerk calls Martina's number. What does Martina say?",
+    "t": "მოხელე მარტინას ნომერს იძახებს. რას ამბობს მარტინა?"
+  },
+  "b1-u1-l12.fill-martina-sa-uchadza-o.en": {
+    "en": "Martina is applying for a job as a radio journalist.",
+    "t": "მარტინა რადიოში ჟურნალისტის ადგილზე აკეთებს განაცხადს."
+  },
+  "b1-u1-l12.fill-martina-sa-uchadza-o.why": {
+    "en": "**Uchádzať sa o** takes the accusative, and miesto is neuter, so it doesn't change: o **miesto**.",
+    "t": "**Uchádzať sa o** akuzatív-ს (ბრალდებით ბრუნვას) მოითხოვს, miesto კი საშუალო სქესისაა, ამიტომ არ იცვლება: o **miesto**."
+  },
+  "b1-u1-l12.pockajte-chvilu.en": {
+    "en": "Wait a moment, please.",
+    "t": "ცოტა ხნით მოიცადეთ."
+  },
+  "b1-u1-l12.pockajte-chvilu.note": {
+    "en": "Officials say it a lot. To a friend: **Počkaj chvíľu.** A wait that drags on is time lost: **strácať čas** = to waste time.",
+    "t": "მოხელეები ამას ხშირად ამბობენ. მეგობარს: **Počkaj chvíľu.** გაწელილი ლოდინი დაკარგული დროა: **strácať čas** = დროის კარგვა."
+  },
+  "b1-u1-l12.obciansky-preukaz.en": {
+    "en": "ID card",
+    "t": "პირადობის მოწმობა"
+  },
+  "b1-u1-l12.obciansky-preukaz.note": {
+    "en": "Slovak citizens show it at every office; foreigners show a **pas**. Some offices also want your **rodný list** (birth certificate) or your maturitné vysvedčenie. Máte ho **so sebou**? = Have you got it with you?",
+    "t": "სლოვაკეთის მოქალაქეები მას ყველა დაწესებულებაში აჩვენებენ, უცხოელები კი **pas**-ს (პასპორტს). ზოგ დაწესებულებას თქვენი **rodný list** (დაბადების მოწმობა) ან maturitné vysvedčenie (ატესტატი) სჭირდება. Máte ho **so sebou**? = თან გაქვთ?"
+  },
+  "b1-u1-l12.choice-potrebujem-vas-obciansky.question": {
+    "en": "What does the clerk want from Martina?",
+    "t": "რა სჭირდება მოხელეს მარტინასგან?"
+  },
+  "b1-u1-l12.choice-potrebujem-vas-obciansky.options": {
+    "en": [
+      "Her ID card, school-leaving certificate, diploma and CV; then an application.",
+      "Her passport and birth certificate.",
+      "Only her diploma."
+    ],
+    "t": [
+      "პირადობის მოწმობა, ატესტატი, დიპლომი და რეზიუმე; შემდეგ განაცხადი.",
+      "პასპორტი და დაბადების მოწმობა.",
+      "მხოლოდ დიპლომი."
+    ]
+  },
+  "b1-u1-l12.build-mate-so-sebou.prompt": {
+    "en": "Have you got your ID card and your CV with you?",
+    "t": "პირადობის მოწმობა და რეზიუმე თან გაქვთ?"
+  },
+  "b1-u1-l12.build-mate-so-sebou.traps": {
+    "en": [
+      "The clerk calls Martina **vy**: **Máte**…?",
+      "It's what you have, the object, and masculine things don't change: **preukaz**."
+    ],
+    "t": [
+      "მოხელე მარტინას **vy**-თი მიმართავს: **Máte**…?",
+      "ეს ის არის, რაც გაქვთ, ობიექტი, მამრობითი ნივთები კი არ იცვლება: **preukaz**."
+    ]
+  },
+  "b1-u1-l12.trvaly-pobyt.en": {
+    "en": "permanent (registered) address",
+    "t": "მუდმივი მისამართი (რეგისტრაციის)"
+  },
+  "b1-u1-l12.trvaly-pobyt.note": {
+    "en": "Like trvalé bydlisko (A1), the official word. A second address, where you live for now, is your **prechodný pobyt**.",
+    "t": "ოფიციალური სიტყვაა, როგორც trvalé bydlisko (A1). მეორე მისამართი, სადაც ამჟამად ცხოვრობთ, არის **prechodný pobyt** (დროებითი მისამართი)."
+  },
+  "b1-u1-l12.fill-trvaly-pobyt-mam.en": {
+    "en": "My permanent address is in Žilina, my temporary one in Bratislava.",
+    "t": "მუდმივი მისამართი ჟილინაში მაქვს, დროებითი კი ბრატისლავაში."
+  },
+  "b1-u1-l12.fill-trvaly-pobyt-mam.why": {
+    "en": "A second address, where you live for now, is your **prechodný** pobyt; trvalý is the permanent one.",
+    "t": "მეორე მისამართი, სადაც ამჟამად ცხოვრობთ, არის **prechodný** pobyt; trvalý მუდმივია."
+  },
+  "b1-u1-l12.podpora-v-nezamestnanosti.en": {
+    "en": "unemployment benefit",
+    "t": "უმუშევრობის შემწეობა"
+  },
+  "b1-u1-l12.podpora-v-nezamestnanosti.note": {
+    "en": "Officially **dávka** v nezamestnanosti. You get it only after working, and paying insurance, for long enough.",
+    "t": "ოფიციალურად **dávka** v nezamestnanosti. მას მხოლოდ მაშინ იღებთ, თუ საკმარისად დიდხანს იმუშავეთ და დაზღვევა გადაიხადეთ."
+  },
+  "b1-u1-l12.choice-podporu-nedostanete.question": {
+    "en": "Why won't Martina get unemployment benefit?",
+    "t": "რატომ არ მიიღებს მარტინა უმუშევრობის შემწეობას?"
+  },
+  "b1-u1-l12.choice-podporu-nedostanete.options": {
+    "en": [
+      "She hasn't worked yet.",
+      "She already has a job.",
+      "She lives abroad."
+    ],
+    "t": [
+      "ჯერ არ უმუშავია.",
+      "უკვე აქვს სამსახური.",
+      "საზღვარგარეთ ცხოვრობს."
+    ]
+  },
+  "b1-u1-l12.fill-mohli-by-ste-mi-povedat-kam.en": {
+    "en": "Excuse me, could you tell me where I should go?",
+    "t": "უკაცრავად, ხომ ვერ მეტყვით, სად უნდა წავიდე?"
+  },
+  "b1-u1-l12.fill-mohli-by-ste-mi-povedat-kam.why": {
+    "en": "Going somewhere: the question Kam mám ísť? keeps **kam**, where to. Kde is where something is.",
+    "t": "სადმე წასვლა: კითხვა Kam mám ísť? ინარჩუნებს **kam**-ს, საით. Kde ისაა, სადაც რაღაც იმყოფება."
+  },
+  "b1-u1-l12.listen-martina-sa-zaevidovala.en": {
+    "en": "Martina has registered at the job centre.",
+    "t": "მარტინა დასაქმების სამსახურში აღრიცხვაზე დადგა."
+  },
+  "b1-u1-l12.speak-chcem-sa-zaevidovat.en": {
+    "en": "I'd like to register at the job centre.",
+    "t": "მინდა, დასაქმების სამსახურში აღრიცხვაზე დავდგე."
+  },
+  "b1-u1-viete-kde.titleEn": {
+    "en": "Do you know where…?",
+    "t": "იცით, სად…?"
+  },
+  "b1-u1-viete-kde.grammar-viete-kde-ci.title": {
+    "en": "Viete, kde…? Asking politely",
+    "t": "Viete, kde…? თავაზიანი კითხვა"
+  },
+  "b1-u1-viete-kde.grammar-viete-kde-ci.body": {
+    "en": [
+      "To ask a stranger or an official politely, put a frame before your question: **Viete, …?** (Do you know…?), **Neviete, …?** (Do you happen to know…?), **Viete mi povedať, …?** or **Mohli by ste mi povedať, …?** (Can you / Could you tell me…?). A comma comes after the frame.",
+      "A question with a question word keeps it, and the words after it keep their order: Kde je pošta? → Viete, **kde** je pošta? A yes/no question takes **či** (whether, if), as in Pýtal sa, či… (A2): Je tu bankomat? → Neviete, **či** je tu bankomat?"
+    ],
+    "t": [
+      "უცნობისთვის ან მოხელისთვის თავაზიანად რომ იკითხოთ, კითხვის წინ ჩარჩო დაამატეთ: **Viete, …?** (იცით…?), **Neviete, …?** (ხომ არ იცით…?), **Viete mi povedať, …?** ან **Mohli by ste mi povedať, …?** (შეგიძლიათ მითხრათ / ხომ ვერ მეტყვით…?). ჩარჩოს შემდეგ მძიმე იწერება.",
+      "კითხვითი სიტყვიანი კითხვა მას ინარჩუნებს, და მის შემდეგ სიტყვების რიგიც არ იცვლება: Kde je pošta? → Viete, **kde** je pošta? „კი თუ არა“ კითხვა **či**-ს (თუ) იღებს, როგორც Pýtal sa, či… (A2): Je tu bankomat? → Neviete, **či** je tu bankomat? (ხომ არ იცით, აქ ბანკომატი თუ არის?)"
+    ]
+  },
+  "b1-u1-viete-kde.grammar-viete-kde-ci.table.head": {
+    "en": [
+      "you want to know",
+      "asked politely"
+    ],
+    "t": [
+      "რისი გაგება გინდათ",
+      "თავაზიანად"
+    ]
+  },
+  "b1-u1-viete-kde.grammar-viete-kde-ci.table.rows": {
+    "en": [
+      [
+        "Kde je pošta?",
+        "Viete, **kde** je pošta?"
+      ],
+      [
+        "Kedy odchádza vlak?",
+        "Mohli by ste mi povedať, **kedy** odchádza vlak?"
+      ],
+      [
+        "Koľko to stojí?",
+        "Neviete, **koľko** to stojí?"
+      ],
+      [
+        "Kto mi môže pomôcť?",
+        "Viete, **kto** mi môže pomôcť?"
+      ],
+      [
+        "Je tu bankomat?",
+        "Neviete, **či** je tu bankomat?"
+      ]
+    ],
+    "t": [
+      [
+        "Kde je pošta?",
+        "Viete, **kde** je pošta?"
+      ],
+      [
+        "Kedy odchádza vlak?",
+        "Mohli by ste mi povedať, **kedy** odchádza vlak?"
+      ],
+      [
+        "Koľko to stojí?",
+        "Neviete, **koľko** to stojí?"
+      ],
+      [
+        "Kto mi môže pomôcť?",
+        "Viete, **kto** mi môže pomôcť?"
+      ],
+      [
+        "Je tu bankomat?",
+        "Neviete, **či** je tu bankomat?"
+      ]
+    ]
+  },
+  "b1-u1-viete-kde.grammar-viete-kde-ci.examples": {
+    "en": [
+      "Excuse me, do you know if there's a cash machine round here?",
+      "Do you happen to know how I get to the main station?"
+    ],
+    "t": [
+      "უკაცრავად, ხომ არ იცით, აქ სადმე ბანკომატი თუ არის?",
+      "ხომ არ იცით, მთავარ სადგურამდე როგორ მივიდე?"
+    ]
+  },
+  "b1-u1-viete-kde.fill-neviete-ci-je-posta.en": {
+    "en": "Excuse me, do you happen to know if the post office is open on Saturday?",
+    "t": "უკაცრავად, ხომ არ იცით, ფოსტა შაბათს ღიაა თუ არა?"
+  },
+  "b1-u1-viete-kde.fill-neviete-ci-je-posta.why": {
+    "en": "A yes/no question goes into the frame with **či**, whether. Ak is the “if” of a condition (Ak prídeš…), and že passes on a fact.",
+    "t": "„კი თუ არა“ კითხვა ჩარჩოში **či**-თი შედის. Ak პირობის „თუ“-ა (Ak prídeš… = თუ მოხვალ…), že კი ფაქტს გადმოსცემს. ქართულში აქ ორივე „თუ“-ა, სლოვაკურში კი სხვადასხვა სიტყვაა."
+  },
+  "b1-u1-viete-kde.fill-neviete-kolko-ludi.en": {
+    "en": "Do you happen to know how many people are still ahead of us?",
+    "t": "ხომ არ იცით, ჩვენ წინ კიდევ რამდენი ადამიანია?"
+  },
+  "b1-u1-viete-kde.fill-neviete-kolko-ludi.why": {
+    "en": "How many keeps its question word, **koľko**, with the genitive plural: koľko ľudí.",
+    "t": "„რამდენი“ თავის კითხვით სიტყვას, **koľko**-ს, ინარჩუნებს, genitív-ის (ნათესაობითი ბრუნვის) მრავლობითით: koľko ľudí."
+  },
+  "b1-u1-viete-kde.choice-martina-sa-pyta-na-chodbe.question": {
+    "en": "At the job centre, Martina asks a stranger in the corridor. Which question fits?",
+    "t": "დასაქმების სამსახურში მარტინა დერეფანში უცნობს ეკითხება. რომელი კითხვა შეეფერება?"
+  },
+  "b1-u1-viete-kde.choice-martina-sa-pyta-na-chodbe.why": {
+    "en": "A stranger gets **vy** and a polite frame: Prepáčte, **neviete**…? Ahoj and vieš are for a friend, and a bare command sounds rude.",
+    "t": "უცნობს **vy**-თი და თავაზიანი ჩარჩოთი მიმართავენ: Prepáčte, **neviete**…? Ahoj და vieš მეგობრისთვისაა, შიშველი ბრძანება კი უხეშად ჟღერს."
+  },
+  "b1-u1-viete-kde.build-neviete-ako-sa-dostanem.prompt": {
+    "en": "Do you happen to know how I get to the job centre? (to a stranger)",
+    "t": "ხომ არ იცით, დასაქმების სამსახურამდე როგორ მივიდე? (უცნობს)"
+  },
+  "b1-u1-viete-kde.build-neviete-ako-sa-dostanem.traps": {
+    "en": [
+      "To a stranger, **vy**: **Neviete**…?",
+      "**Dostať sa** (to get somewhere) comes with **sa**."
+    ],
+    "t": [
+      "უცნობს **vy**-თი: **Neviete**…?",
+      "**Dostať sa** (სადმე მისვლა, მოხვედრა) **sa**-თი იხმარება."
+    ]
+  },
+  "b1-u1-viete-kde.fill-kedy-odchadza-posledny-vlak.en": {
+    "en": "Could you tell me when the last train to Žilina leaves?",
+    "t": "ხომ ვერ მეტყვით, ჟილინაში ბოლო მატარებელი როდის გადის?"
+  },
+  "b1-u1-viete-kde.fill-kedy-odchadza-posledny-vlak.why": {
+    "en": "A question about time keeps its question word, **kedy**. Keď (when) is no question word: it joins a statement, as in Keď prídem, zavolám.",
+    "t": "დროზე კითხვა თავის კითხვით სიტყვას, **kedy**-ს, ინარჩუნებს. Keď (როცა) კითხვითი სიტყვა არ არის: ის მტკიცებით წინადადებას აერთებს, როგორც Keď prídem, zavolám. (როცა მოვალ, დაგირეკავ.)"
+  },
+  "b1-u1-viete-kde.build-neviete-ci-tu-mozem.answers": {
+    "en": [
+      "Do you know if I can pay by card here?",
+      "Do you know if I can pay here by card?"
+    ],
+    "t": [
+      "ხომ არ იცით, აქ ბარათით გადახდა შემიძლია თუ არა?",
+      "ხომ არ იცით, შემიძლია თუ არა აქ ბარათით გადახდა?",
+      "ხომ არ იცით, აქ ბარათით თუ შემიძლია გადახდა?"
+    ]
+  },
+  "b1-u1-viete-kde.build-neviete-ci-tu-mozem.distractors": {
+    "en": [
+      "when",
+      "cash"
+    ],
+    "t": [
+      "როდის",
+      "ნაღდით"
+    ]
+  },
+  "b1-u1-viete-kde.fill-viete-kto-mi-pomoze.en": {
+    "en": "Excuse me, do you know who'll help me with the application?",
+    "t": "უკაცრავად, იცით, ვინ დამეხმარება განაცხადში?"
+  },
+  "b1-u1-viete-kde.fill-viete-kto-mi-pomoze.why": {
+    "en": "The one who helps is the subject, so it's **kto**, as in Kto mi pomôže? Koho asks about the object, komu about to whom.",
+    "t": "ვინც ეხმარება, ქვემდებარეა, ამიტომ **kto**, როგორც Kto mi pomôže? Koho ობიექტზე კითხულობს, komu კი „ვის?“ ფორმაზე."
+  },
+  "b1-u1-viete-kde.build-viete-mi-povedat-co.prompt": {
+    "en": "Can you tell me what I should bring? (Martina, to the clerk)",
+    "t": "შეგიძლიათ მითხრათ, რა უნდა მოვიტანო? (მარტინა მოხელეს)"
+  },
+  "b1-u1-viete-kde.build-viete-mi-povedat-co.traps": {
+    "en": [
+      "To the clerk, **vy**: **Viete** mi povedať…?",
+      "The question Čo mám priniesť? keeps **čo**. Či is only for a yes/no question."
+    ],
+    "t": [
+      "მოხელეს **vy**-თი: **Viete** mi povedať…?",
+      "კითხვა Čo mám priniesť? ინარჩუნებს **čo**-ს. Či მხოლოდ „კი თუ არა“ კითხვისთვისაა."
+    ]
+  },
+  "b1-u1-viete-kde.build-mohli-by-ste-kde-si-mozem.prompt": {
+    "en": "Could you tell me where I can get a queue number?",
+    "t": "ხომ ვერ მეტყვით, სად შემიძლია რიგის ნომრის აღება?"
+  },
+  "b1-u1-viete-kde.build-mohli-by-ste-kde-si-mozem.traps": {
+    "en": [
+      "Where you can do something: **kde**, as in Kde si môžem vziať…? Kam asks where to."
+    ],
+    "t": [
+      "სად შეგიძლიათ რაღაცის გაკეთება: **kde**, როგორც Kde si môžem vziať…? Kam „საით?“-ს ეკითხება."
+    ]
+  },
+  "b1-u1-viete-kde.speak-viete-ci-je-tu-bankomat.en": {
+    "en": "Do you know if there's a cash machine here?",
+    "t": "იცით, აქ ბანკომატი თუ არის?"
+  },
+  "b1-u1-l13.titleEn": {
+    "en": "Go to room five",
+    "t": "მიდით მეხუთე ოთახში"
+  },
+  "b1-u1-l13.grammar-number-nouns.title": {
+    "en": "Jednotka, dvojka, päťka: numbers as nouns",
+    "t": "Jednotka, dvojka, päťka: რიცხვები არსებით სახელებად"
+  },
+  "b1-u1-l13.grammar-number-nouns.body": {
+    "en": [
+      "In everyday Slovak, a room, a tram, a bus or a till is often called by a noun made from its number: Choďte na **päťku**. = Go to room 5. Električka **deviatka** = the number 9 tram.",
+      "They're feminine and change like kniha: na päťk**u** (where to), pred päťk**ou**, v päťk**e**."
+    ],
+    "t": [
+      "ყოველდღიურ სლოვაკურში ოთახს, ტრამვაის, ავტობუსს ან სალაროს ხშირად მისი ნომრისგან ნაწარმოები არსებითი სახელით მოიხსენიებენ: Choďte na **päťku**. = მიდით მეხუთე ოთახში. Električka **deviatka** = ცხრიანი ტრამვაი. ქართულიც ასე აკეთებს: ცხრიანი, ოთხიანი.",
+      "ისინი მდედრობითია და kniha-სავით იცვლება: na päťk**u** (საით), pred päťk**ou**, v päťk**e**."
+    ]
+  },
+  "b1-u1-l13.grammar-number-nouns.table.head": {
+    "en": [
+      "number",
+      "noun"
+    ],
+    "t": [
+      "რიცხვი",
+      "არსებითი სახელი"
+    ]
+  },
+  "b1-u1-l13.grammar-number-nouns.table.rows": {
+    "en": [
+      [
+        "1",
+        "jednot**ka**"
+      ],
+      [
+        "2",
+        "dvoj**ka**"
+      ],
+      [
+        "3",
+        "troj**ka**"
+      ],
+      [
+        "4",
+        "štvor**ka**"
+      ],
+      [
+        "5",
+        "päť**ka**"
+      ],
+      [
+        "6",
+        "šest**ka**"
+      ],
+      [
+        "7",
+        "sedmič**ka**"
+      ],
+      [
+        "8",
+        "osmič**ka**"
+      ]
+    ],
+    "t": [
+      [
+        "1",
+        "jednot**ka**"
+      ],
+      [
+        "2",
+        "dvoj**ka**"
+      ],
+      [
+        "3",
+        "troj**ka**"
+      ],
+      [
+        "4",
+        "štvor**ka**"
+      ],
+      [
+        "5",
+        "päť**ka**"
+      ],
+      [
+        "6",
+        "šest**ka**"
+      ],
+      [
+        "7",
+        "sedmič**ka**"
+      ],
+      [
+        "8",
+        "osmič**ka**"
+      ]
+    ]
+  },
+  "b1-u1-l13.grammar-number-nouns.examples": {
+    "en": [
+      "Go to room 5, please.",
+      "I go to uni on the number 9 tram."
+    ],
+    "t": [
+      "მიდით მეხუთე ოთახში, თუ შეიძლება.",
+      "უნივერსიტეტში ცხრიანი ტრამვაით დავდივარ."
+    ]
+  },
+  "b1-u1-l13.grammar-bigger-numbers-grades.title": {
+    "en": "Bigger numbers, and grades",
+    "t": "უფრო დიდი რიცხვები და ნიშნები"
+  },
+  "b1-u1-l13.grammar-bigger-numbers-grades.body": {
+    "en": [
+      "The pattern goes on: 9 **deviatka**, 10 **desiatka**, 11 **jedenástka**, 12 **dvanástka**, 20 **dvadsiatka**, 25 **dvadsaťpäťka**. Long bus numbers are usually just said: autobus číslo 93.",
+      "School grades are numbers too: **jednotka** is the best, **päťka** the worst."
+    ],
+    "t": [
+      "წესი გრძელდება: 9 **deviatka**, 10 **desiatka**, 11 **jedenástka**, 12 **dvanástka**, 20 **dvadsiatka**, 25 **dvadsaťpäťka**. ავტობუსის გრძელ ნომრებს ჩვეულებრივ უბრალოდ ამბობენ: autobus číslo 93.",
+      "სასკოლო ნიშნებიც რიცხვებია: **jednotka** საუკეთესოა, **päťka** კი ყველაზე ცუდი. ყურადღება: ძველი ქართული „ხუთიანისგან“ განსხვავებით, სლოვაკური päťka ცუდი ნიშანია!"
+    ]
+  },
+  "b1-u1-l13.grammar-bigger-numbers-grades.examples": {
+    "en": [
+      "Go to room 25.",
+      "Samko got top marks at school."
+    ],
+    "t": [
+      "მიდით ოცდამეხუთე ოთახში.",
+      "სამკომ სკოლაში საუკეთესო ნიშანი მიიღო."
+    ]
+  },
+  "b1-u1-l13.fill-chodte-prosim-na.en": {
+    "en": "Please go to room 5.",
+    "t": "მიდით, თუ შეიძლება, მეხუთე ოთახში."
+  },
+  "b1-u1-l13.fill-chodte-prosim-na.why": {
+    "en": "**Na** for where to takes the object form: päťka → na **päťku**, like na poštu.",
+    "t": "**Na** „საით?“-ის მნიშვნელობით ობიექტის ფორმას მოითხოვს: päťka → na **päťku**, როგორც na poštu."
+  },
+  "b1-u1-l13.fill-cakajte-pred.en": {
+    "en": "Wait outside room 5; they'll call you.",
+    "t": "მეხუთე ოთახთან დაელოდეთ, დაგიძახებენ."
+  },
+  "b1-u1-l13.fill-cakajte-pred.why": {
+    "en": "**Pred** for where takes the instrumental: pred **päťkou**.",
+    "t": "**Pred** „სად?“-ის მნიშვნელობით inštrumentál-ს (მოქმედებით ბრუნვას) მოითხოვს: pred **päťkou**."
+  },
+  "b1-u1-l13.choice-k-nam-sa-dostanete.question": {
+    "en": "What does the clerk mean?",
+    "t": "რას გულისხმობს მოხელე?"
+  },
+  "b1-u1-l13.choice-k-nam-sa-dostanete.options": {
+    "en": [
+      "Take the number 9 tram.",
+      "Go to room 9.",
+      "Come at nine."
+    ],
+    "t": [
+      "ცხრიანი ტრამვაით წამოდით.",
+      "მეცხრე ოთახში შედით.",
+      "ცხრა საათზე მოდით."
+    ]
+  },
+  "b1-u1-l13.choice-k-nam-sa-dostanete.why": {
+    "en": "**Električkou deviatkou**: the instrumental of how you travel, by tram number 9.",
+    "t": "**Električkou deviatkou**: inštrumentál (მოქმედებითი ბრუნვა) იმისა, რითაც მგზავრობთ, ცხრიანი ტრამვაით."
+  },
+  "b1-u1-l13.fill-do-karlovej-vsi-chodim.en": {
+    "en": "I get to Karlova Ves on the number 4 tram.",
+    "t": "კარლოვა ვესში ოთხიანი ტრამვაით დავდივარ."
+  },
+  "b1-u1-l13.fill-do-karlovej-vsi-chodim.why": {
+    "en": "How you travel takes the instrumental, with no s: električkou **štvorkou**.",
+    "t": "ის, რითაც მგზავრობთ, inštrumentál-ში (მოქმედებით ბრუნვაში) დგას, s-ის გარეშე: električkou **štvorkou**."
+  },
+  "b1-u1-l13.fill-martina-ma-pohovor-v.en": {
+    "en": "Martina's interview is in room 25 on the second floor.",
+    "t": "მარტინას გასაუბრება ოცდამეხუთე ოთახში აქვს, მესამე სართულზე."
+  },
+  "b1-u1-l13.fill-martina-ma-pohovor-v.why": {
+    "en": "**V** for where takes the locative: v dvadsaťpäťk**e**, like v knihe.",
+    "t": "**V** „სად?“-ის მნიშვნელობით lokál-ს (ადგილობით ბრუნვას) მოითხოვს: v dvadsaťpäťk**e**, როგორც v knihe."
+  },
+  "b1-u1-l13.match-cisla-ako-slova.pairs": {
+    "en": [
+      "number one",
+      "number three",
+      "number five",
+      "number ten",
+      "number twenty-five"
+    ],
+    "t": [
+      "ერთიანი",
+      "სამიანი",
+      "ხუთიანი",
+      "ათიანი",
+      "ოცდახუთიანი"
+    ]
+  },
+  "b1-u1-l13.choice-mami-dostal-som-patku.question": {
+    "en": "Samko comes home from school. How did his day go?",
+    "t": "სამკო სკოლიდან შინ მოდის. როგორ ჩაიარა მისმა დღემ?"
+  },
+  "b1-u1-l13.choice-mami-dostal-som-patku.options": {
+    "en": [
+      "Badly: five is the worst grade.",
+      "Very well: five is the best grade.",
+      "He was in classroom 5."
+    ],
+    "t": [
+      "ცუდად: ხუთიანი ყველაზე ცუდი ნიშანია.",
+      "ძალიან კარგად: ხუთიანი საუკეთესო ნიშანია.",
+      "მეხუთე საკლასო ოთახში იყო."
+    ]
+  },
+  "b1-u1-l13.choice-mami-dostal-som-patku.why": {
+    "en": "At school **päťka** is the worst grade and **jednotka** the best.",
+    "t": "სკოლაში **päťka** ყველაზე ცუდი ნიშანია, **jednotka** კი საუკეთესო (ძველი ქართული „ხუთიანის“ საპირისპიროდ)."
+  },
+  "b1-u1-l13.build-dvadsatpatka-je-na.prompt": {
+    "en": "Room 25 is on the second floor.",
+    "t": "ოცდამეხუთე ოთახი მესამე სართულზეა."
+  },
+  "b1-u1-l13.build-dvadsatpatka-je-na.traps": {
+    "en": [
+      "It's the subject here, so it keeps its basic form: **dvadsaťpäťka**.",
+      "**Na** for where takes the locative: na druhom **poschodí**."
+    ],
+    "t": [
+      "აქ ის ქვემდებარეა, ამიტომ ძირითად ფორმაში რჩება: **dvadsaťpäťka**.",
+      "**Na** „სად?“-ის მნიშვნელობით lokál-ს (ადგილობით ბრუნვას) მოითხოვს: na druhom **poschodí**."
+    ]
+  },
+  "b1-u1-l13.fill-na-stanicu-sa-dostanete.en": {
+    "en": "You can get to the station on the number 2 or the number 3.",
+    "t": "სადგურამდე ორიანით ან სამიანით მიხვალთ."
+  },
+  "b1-u1-l13.fill-na-stanicu-sa-dostanete.why": {
+    "en": "How you travel takes the instrumental: **dvojkou** alebo trojkou.",
+    "t": "ის, რითაც მგზავრობთ, inštrumentál-ში (მოქმედებით ბრუნვაში) დგას: **dvojkou** alebo trojkou."
+  },
+  "b1-u1-l13.build-preco-tu-stracame.answers": {
+    "en": [
+      "Why are we wasting time here?",
+      "Why are we wasting our time here?"
+    ],
+    "t": [
+      "რატომ ვკარგავთ აქ დროს?",
+      "აქ რატომ ვკარგავთ დროს?",
+      "რატომ ვკარგავთ დროს აქ?"
+    ]
+  },
+  "b1-u1-l13.build-preco-tu-stracame.distractors": {
+    "en": [
+      "losing",
+      "money"
+    ],
+    "t": [
+      "ვკარგავდით",
+      "ფულს"
+    ]
+  },
+  "b1-u1-l13.speak-chodte-na-dvadsatpatku.en": {
+    "en": "Go to room 25.",
+    "t": "მიდით ოცდამეხუთე ოთახში."
+  },
+  "b1-u1-l14.titleEn": {
+    "en": "He invited three candidates",
+    "t": "სამი კანდიდატი მოიწვია"
+  },
+  "b1-u1-l14.grammar-plural-subject-object.title": {
+    "en": "Who? Whom? Men in the plural",
+    "t": "ვინ? ვის? კაცები მრავლობითში"
+  },
+  "b1-u1-l14.grammar-plural-subject-object.body": {
+    "en": [
+      "You know both from A1. As the subject (kto?), men end in **-i**, **-ia** or **-ovia**: uchádzači, rodičia, kolegovia. As the object (koho?), they end in **-ov**, with tých, našich, nových and dvoch, troch, štyroch: Pozval troch nových uchádzačov.",
+      "Women, things and animals have one form for both: Uchádzačky čakajú. Pozval uchádzačky."
+    ],
+    "t": [
+      "ორივე A1-დან იცით. ქვემდებარედ (kto?) კაცები **-i**, **-ia** ან **-ovia**-ზე ბოლოვდება: uchádzači, rodičia, kolegovia. ობიექტად (koho?) კი **-ov**-ზე, tých, našich, nových და dvoch, troch, štyroch-თან ერთად: Pozval troch nových uchádzačov. (სამი ახალი კანდიდატი მოიწვია.)",
+      "ქალებს, ნივთებსა და ცხოველებს ორივესთვის ერთი ფორმა აქვთ: Uchádzačky čakajú. Pozval uchádzačky."
+    ]
+  },
+  "b1-u1-l14.grammar-plural-subject-object.table.head": {
+    "en": [
+      "",
+      "kto? čo? (subject)",
+      "koho? čo? (object)"
+    ],
+    "t": [
+      "",
+      "kto? čo? (ქვემდებარე)",
+      "koho? čo? (ობიექტი)"
+    ]
+  },
+  "b1-u1-l14.grammar-plural-subject-object.table.rows": {
+    "en": [
+      [
+        "men",
+        "tí dvaja noví uchádzač**i**",
+        "tých dvoch nových uchádzač**ov**"
+      ],
+      [
+        "men",
+        "kolegovia, rodičia",
+        "koleg**ov**, rodič**ov**"
+      ],
+      [
+        "women",
+        "tie dve nové uchádzačky",
+        "tie dve nové uchádzačky"
+      ],
+      [
+        "things",
+        "tie dva pohovory",
+        "tie dva pohovory"
+      ]
+    ],
+    "t": [
+      [
+        "კაცები",
+        "tí dvaja noví uchádzač**i**",
+        "tých dvoch nových uchádzač**ov**"
+      ],
+      [
+        "კაცები",
+        "kolegovia, rodičia",
+        "koleg**ov**, rodič**ov**"
+      ],
+      [
+        "ქალები",
+        "tie dve nové uchádzačky",
+        "tie dve nové uchádzačky"
+      ],
+      [
+        "ნივთები",
+        "tie dva pohovory",
+        "tie dva pohovory"
+      ]
+    ]
+  },
+  "b1-u1-l14.grammar-plural-subject-object.examples": {
+    "en": [
+      "Three candidates are waiting in the corridor.",
+      "Mr Hudák invited three candidates."
+    ],
+    "t": [
+      "დერეფანში სამი კანდიდატი ელოდება.",
+      "ბატონმა ჰუდაკმა სამი კანდიდატი მოიწვია."
+    ]
+  },
+  "b1-u1-l14.grammar-object-first.title": {
+    "en": "The endings decide who does what",
+    "t": "დაბოლოებები წყვეტს, ვინ რას აკეთებს"
+  },
+  "b1-u1-l14.grammar-object-first.body": {
+    "en": [
+      "Because the endings show the subject and the object, the object can come first: **Uchádzačov** pozval pán Hudák. It says the same as Pán Hudák pozval uchádzačov; what comes last is the new or important part.",
+      "Intonation helps too: a yes/no question rises at the end (Pozval pán Hudák uchádzačov? ↗), and a question with kto or čo falls (Kto pozval uchádzačov? ↘)."
+    ],
+    "t": [
+      "რადგან დაბოლოებები აჩვენებს, რომელია ქვემდებარე და რომელი ობიექტი, ობიექტი შეიძლება წინ იდგეს: **Uchádzačov** pozval pán Hudák. ეს იგივეა, რაც Pán Hudák pozval uchádzačov; ბოლოს ის დგას, რაც ახალი ან მნიშვნელოვანია. ქართულშიც ასეა: კანდიდატები ბატონმა ჰუდაკმა მოიწვია.",
+      "ინტონაციაც გეხმარებათ: „კი თუ არა“ კითხვა ბოლოს მაღლა იწევს (Pozval pán Hudák uchádzačov? ↗), kto-თი ან čo-თი დასმული კითხვა კი დაბლა ეშვება (Kto pozval uchádzačov? ↘)."
+    ]
+  },
+  "b1-u1-l14.grammar-object-first.examples": {
+    "en": [
+      "It was Mr Hudák who invited the candidates.",
+      "Who invited the candidates?"
+    ],
+    "t": [
+      "კანდიდატები სწორედ ბატონმა ჰუდაკმა მოიწვია.",
+      "ვინ მოიწვია კანდიდატები?"
+    ]
+  },
+  "b1-u1-l14.fill-firma-hlada-novych.en": {
+    "en": "The company is looking for new employees.",
+    "t": "ფირმა ახალ თანამშრომლებს ეძებს."
+  },
+  "b1-u1-l14.fill-firma-hlada-novych.why": {
+    "en": "Men (or a mixed group) as the object take **-ov**: nových **zamestnancov**.",
+    "t": "კაცები (ან შერეული ჯგუფი) ობიექტად **-ov**-ს იღებენ: nových **zamestnancov**."
+  },
+  "b1-u1-l14.fill-na-pohovor-cakaju-dvaja.en": {
+    "en": "Two candidates are waiting for the interview.",
+    "t": "გასაუბრებას ორი კანდიდატი ელოდება."
+  },
+  "b1-u1-l14.fill-na-pohovor-cakaju-dvaja.why": {
+    "en": "They're the subject (kto čaká?), so men take -i: dvaja **uchádzači**.",
+    "t": "ისინი ქვემდებარეა (kto čaká?), ამიტომ კაცები -i-ს იღებენ: dvaja **uchádzači**."
+  },
+  "b1-u1-l14.fill-pozval-aj-dve.en": {
+    "en": "Mr Hudák also invited two women candidates.",
+    "t": "ბატონმა ჰუდაკმა ორი ქალი კანდიდატიც მოიწვია."
+  },
+  "b1-u1-l14.fill-pozval-aj-dve.why": {
+    "en": "Women as the object keep the subject form: dve **uchádzačky**.",
+    "t": "ქალები ობიექტად ქვემდებარის ფორმას ინარჩუნებენ: dve **uchádzačky**."
+  },
+  "b1-u1-l14.choice-studentov-pozval-pan-rektor.question": {
+    "en": "Who invited whom?",
+    "t": "ვინ ვინ მოიწვია?"
+  },
+  "b1-u1-l14.choice-studentov-pozval-pan-rektor.options": {
+    "en": [
+      "The rector invited the students.",
+      "The students invited the rector."
+    ],
+    "t": [
+      "რექტორმა სტუდენტები მოიწვია.",
+      "სტუდენტებმა რექტორი მოიწვიეს."
+    ]
+  },
+  "b1-u1-l14.choice-studentov-pozval-pan-rektor.why": {
+    "en": "**Študentov** ends in -ov, the object form; pán rektor is the subject, even at the end.",
+    "t": "**Študentov** -ov-ზე ბოლოვდება, ეს ობიექტის ფორმაა; pán rektor ქვემდებარეა, თუმცა ბოლოს დგას."
+  },
+  "b1-u1-l14.fill-martina-mala-uz-tri.en": {
+    "en": "Martina has had three interviews already.",
+    "t": "მარტინას უკვე სამი გასაუბრება ჰქონდა."
+  },
+  "b1-u1-l14.fill-martina-mala-uz-tri.why": {
+    "en": "Things in the plural have one form for subject and object: tri **pohovory**. -ov comes from five up.",
+    "t": "მრავლობითში ნივთებს ქვემდებარისა და ობიექტისთვის ერთი ფორმა აქვთ: tri **pohovory**. -ov ხუთიდან იწყება."
+  },
+  "b1-u1-l14.build-firma-zamestnala-dvoch.prompt": {
+    "en": "The company has taken on two new programmers.",
+    "t": "ფირმამ ორი ახალი პროგრამისტი დაასაქმა."
+  },
+  "b1-u1-l14.build-firma-zamestnala-dvoch.traps": {
+    "en": [
+      "As the object, two men is **dvoch**.",
+      "Men as the object take **-ov**: **programátorov**."
+    ],
+    "t": [
+      "ობიექტად ორი კაცი არის **dvoch**.",
+      "კაცები ობიექტად **-ov**-ს იღებენ: **programátorov**."
+    ]
+  },
+  "b1-u1-l14.choice-ktora-otazka-klesa.question": {
+    "en": "In which question does your voice fall at the end?",
+    "t": "რომელ კითხვაში ეშვება ხმა ბოლოს დაბლა?"
+  },
+  "b1-u1-l14.choice-ktora-otazka-klesa.why": {
+    "en": "A question with **kto** or čo falls at the end; a yes/no question rises.",
+    "t": "**kto**-თი ან čo-თი დასმული კითხვა ბოლოს დაბლა ეშვება; „კი თუ არა“ კითხვა მაღლა იწევს."
+  },
+  "b1-u1-l14.fill-koho-hladate.en": {
+    "en": "Who are you looking for? — Mr Hudák.",
+    "t": "ვის ეძებთ? — ბატონ ჰუდაკს."
+  },
+  "b1-u1-l14.fill-koho-hladate.why": {
+    "en": "The person you're looking for is the object: **Koho**? Kto asks about the subject.",
+    "t": "ადამიანი, ვისაც ეძებთ, ობიექტია: **Koho**? Kto ქვემდებარეზე კითხულობს."
+  },
+  "b1-u1-l14.build-diplomy-dostali-vsetci.answers": {
+    "en": [
+      "All the graduates got diplomas.",
+      "All the graduates received diplomas.",
+      "All the graduates got their diplomas.",
+      "All the graduates received their diplomas."
+    ],
+    "t": [
+      "დიპლომები ყველა კურსდამთავრებულმა მიიღო.",
+      "ყველა კურსდამთავრებულმა მიიღო დიპლომი.",
+      "ყველა კურსდამთავრებულმა დიპლომი მიიღო.",
+      "დიპლომი ყველა კურსდამთავრებულმა მიიღო."
+    ]
+  },
+  "b1-u1-l14.build-diplomy-dostali-vsetci.distractors": {
+    "en": [
+      "gave",
+      "one"
+    ],
+    "t": [
+      "გასცა",
+      "ერთმა"
+    ]
+  },
+  "b1-u1-l14.speak-pan-hudak-pozval-troch.en": {
+    "en": "Mr Hudák invited three candidates.",
+    "t": "ბატონმა ჰუდაკმა სამი კანდიდატი მოიწვია."
+  },
+  "b1-u1-l15.titleEn": {
+    "en": "Going through an interview",
+    "t": "გასაუბრების გავლა"
+  },
+  "b1-u1-l15.grammar-both-aspects.title": {
+    "en": "Absolvovať, promovať: both at once",
+    "t": "Absolvovať, promovať: ორივე ასპექტი ერთად"
+  },
+  "b1-u1-l15.grammar-both-aspects.body": {
+    "en": [
+      "Most verbs come in pairs (A2): zarábať → zarobiť, získavať → získať. A few have one form for both aspects: **absolvovať** (to go through, to complete: pohovor, kurz, štúdium) and **promovať** (to graduate).",
+      "The context tells you which: Martina **promovala** v októbri (once, done). Každý rok tu **promuje** veľa študentov (again and again). Like a perfective, the present can point to the future: V júli promujem."
+    ],
+    "t": [
+      "ზმნების უმეტესობა წყვილებად არსებობს (A2): zarábať → zarobiť, získavať → získať. რამდენიმეს ორივე ასპექტისთვის ერთი ფორმა აქვს, ეს ორასპექტიანი ზმნებია: **absolvovať** (გავლა, დასრულება: pohovor, kurz, štúdium — გასაუბრება, კურსი, სწავლა) და **promovať** (დიპლომის აღება).",
+      "რომელია, კონტექსტი გეუბნებათ: Martina **promovala** v októbri (ერთხელ, დასრულებული). Každý rok tu **promuje** veľa študentov (ისევ და ისევ). როგორც სრული ასპექტის ზმნისა, მისი აწმყო შეიძლება მომავალზე მიუთითებდეს: V júli promujem. (ივლისში დიპლომს ვიღებ.)"
+    ]
+  },
+  "b1-u1-l15.grammar-both-aspects.table.head": {
+    "en": [
+      "",
+      "again, in progress",
+      "once, done"
+    ],
+    "t": [
+      "",
+      "განმეორებით, პროცესში",
+      "ერთხელ, დასრულებული"
+    ]
+  },
+  "b1-u1-l15.grammar-both-aspects.table.rows": {
+    "en": [
+      [
+        "absolvovať",
+        "Každý týždeň absolvuje pohovory.",
+        "Včera absolvovala pohovor."
+      ],
+      [
+        "promovať",
+        "Každý rok tu promuje veľa študentov.",
+        "Martina promovala v októbri."
+      ]
+    ],
+    "t": [
+      [
+        "absolvovať",
+        "Každý týždeň absolvuje pohovory.",
+        "Včera absolvovala pohovor."
+      ],
+      [
+        "promovať",
+        "Každý rok tu promuje veľa študentov.",
+        "Martina promovala v októbri."
+      ]
+    ]
+  },
+  "b1-u1-l15.grammar-both-aspects.examples": {
+    "en": [
+      "Emma has already done two Slovak courses.",
+      "I'm graduating in July."
+    ],
+    "t": [
+      "ემამ უკვე სლოვაკური ენის ორი კურსი გაიარა.",
+      "ივლისში დიპლომს ვიღებ."
+    ]
+  },
+  "b1-u1-l15.grammar-new-pairs.title": {
+    "en": "New pairs from this unit",
+    "t": "ამ თავის ახალი წყვილები"
+  },
+  "b1-u1-l15.grammar-new-pairs.body": {
+    "en": [
+      "These follow the patterns you know: a prefix (evidovať → **za**evidovať), or a shorter perfective (získ**ava**ť → získať, vyp**ĺňa**ť → vyplniť)."
+    ],
+    "t": [
+      "ეს წყვილები ნაცნობ წესებს მიჰყვება: პრეფიქსი (evidovať → **za**evidovať) ან უფრო მოკლე სრული ასპექტი (získ**ava**ť → získať, vyp**ĺňa**ť → vyplniť)."
+    ]
+  },
+  "b1-u1-l15.grammar-new-pairs.table.head": {
+    "en": [
+      "imperfective",
+      "perfective"
+    ],
+    "t": [
+      "უსრული ასპექტი",
+      "სრული ასპექტი"
+    ]
+  },
+  "b1-u1-l15.grammar-new-pairs.table.rows": {
+    "en": [
+      [
+        "zarábať",
+        "zarobiť"
+      ],
+      [
+        "získavať",
+        "získať"
+      ],
+      [
+        "evidovať",
+        "**za**evidovať"
+      ],
+      [
+        "vypĺňať",
+        "vyplniť"
+      ],
+      [
+        "odovzdávať",
+        "odovzdať"
+      ],
+      [
+        "zúčastňovať sa",
+        "zúčastniť sa"
+      ],
+      [
+        "oznamovať",
+        "oznámiť"
+      ],
+      [
+        "prihlasovať sa",
+        "prihlásiť sa"
+      ]
+    ],
+    "t": [
+      [
+        "zarábať",
+        "zarobiť"
+      ],
+      [
+        "získavať",
+        "získať"
+      ],
+      [
+        "evidovať",
+        "**za**evidovať"
+      ],
+      [
+        "vypĺňať",
+        "vyplniť"
+      ],
+      [
+        "odovzdávať",
+        "odovzdať"
+      ],
+      [
+        "zúčastňovať sa",
+        "zúčastniť sa"
+      ],
+      [
+        "oznamovať",
+        "oznámiť"
+      ],
+      [
+        "prihlasovať sa",
+        "prihlásiť sa"
+      ]
+    ]
+  },
+  "b1-u1-l15.grammar-new-pairs.examples": {
+    "en": [
+      "I earn quite a lot from student jobs.",
+      "Over the summer I earned a thousand euros."
+    ],
+    "t": [
+      "დროებით სამუშაოებზე საკმაოდ ბევრ ფულს ვშოულობ.",
+      "ზაფხულში ათასი ევრო გამოვიმუშავე."
+    ]
+  },
+  "b1-u1-l15.fill-na-brigade-zarabam.en": {
+    "en": "In my student job I earn eight euros an hour.",
+    "t": "დროებით სამუშაოზე საათში რვა ევროს ვშოულობ."
+  },
+  "b1-u1-l15.fill-na-brigade-zarabam.why": {
+    "en": "Per hour, again and again: the imperfective **zarábam**. Zarobím is one sum, in the future.",
+    "t": "საათობრივად, ისევ და ისევ: უსრული ასპექტი, **zarábam**. Zarobím ერთი თანხაა, მომავალში."
+  },
+  "b1-u1-l15.fill-peter-vcera-absolvoval.en": {
+    "en": "Peter had his interview at the bank yesterday.",
+    "t": "პეტერმა გუშინ ბანკში გასაუბრება გაიარა."
+  },
+  "b1-u1-l15.fill-peter-vcera-absolvoval.why": {
+    "en": "Včera points to the past, and absolvovať has one form for both aspects: **absolvoval**.",
+    "t": "Včera წარსულზე მიუთითებს, absolvovať-ს კი ორივე ასპექტისთვის ერთი ფორმა აქვს: **absolvoval**."
+  },
+  "b1-u1-l15.fill-na-urade-prace-ma-zajtra.en": {
+    "en": "They'll register me at the job centre tomorrow.",
+    "t": "ხვალ დასაქმების სამსახურში აღრიცხვაზე ამიყვანენ."
+  },
+  "b1-u1-l15.fill-na-urade-prace-ma-zajtra.why": {
+    "en": "Once, done, tomorrow: the perfective **zaevidujú**.",
+    "t": "ერთხელ, დასრულებული, ხვალ: სრული ასპექტი, **zaevidujú**."
+  },
+  "b1-u1-l15.choice-cele-rano-budem.question": {
+    "en": "Which means “I'll be filling in forms all morning”?",
+    "t": "რომელი ნიშნავს „მთელი დილა ანკეტების შევსებით ვიქნები დაკავებული“?"
+  },
+  "b1-u1-l15.choice-cele-rano-budem.why": {
+    "en": "A stretch of time takes the imperfective with budem: **budem vypĺňať**. A perfective never goes with budem.",
+    "t": "დროის მონაკვეთი budem-თან ერთად უსრულ ასპექტს მოითხოვს: **budem vypĺňať**. სრული ასპექტის ზმნა budem-თან არასდროს დგება."
+  },
+  "b1-u1-l15.fill-hladala-som-pracu.en": {
+    "en": "I looked for a job for three months, and at last I found one.",
+    "t": "სამი თვე ვეძებდი სამსახურს და, როგორც იქნა, ვიპოვე."
+  },
+  "b1-u1-l15.fill-hladala-som-pracu.why": {
+    "en": "**Hľadať** (to look for) pairs with a different verb, **nájsť** (to find): the result is **našla**.",
+    "t": "**Hľadať** (ძებნა) სხვა ზმნასთან წყვილდება, **nájsť**-თან (პოვნა): შედეგი არის **našla**. ქართულშიც ასეა: ვეძებდი, ვიპოვე."
+  },
+  "b1-u1-l15.fill-myslis-ze-ma-vezmu.en": {
+    "en": "Do you think the radio station will take me on?",
+    "t": "როგორ გგონია, რადიოში ამიყვანენ?"
+  },
+  "b1-u1-l15.fill-myslis-ze-ma-vezmu.why": {
+    "en": "Once, in the future: the perfective **vezmú**, from vziať. Berú is happening now, or again and again.",
+    "t": "ერთხელ, მომავალში: სრული ასპექტი, **vezmú**, vziať-იდან. Berú ახლა ხდება ან ისევ და ისევ."
+  },
+  "b1-u1-l15.fill-na-promociach-sa-kazdy-rok.en": {
+    "en": "Every year parents and grandparents come to the graduations too.",
+    "t": "დიპლომების გადაცემის ცერემონიებს ყოველწლიურად მშობლები და ბებია-ბაბუებიც ესწრებიან."
+  },
+  "b1-u1-l15.fill-na-promociach-sa-kazdy-rok.why": {
+    "en": "Every year, again and again: the imperfective **zúčastňujú sa**.",
+    "t": "ყოველ წელს, ისევ და ისევ: უსრული ასპექტი, **zúčastňujú sa**."
+  },
+  "b1-u1-l15.build-zajtra-sa-prihlasim.prompt": {
+    "en": "Tomorrow I'll sign up for the course.",
+    "t": "ხვალ კურსზე ჩავეწერები."
+  },
+  "b1-u1-l15.build-zajtra-sa-prihlasim.traps": {
+    "en": [
+      "Once, tomorrow: the perfective **prihlásim**, whose present points to the future.",
+      "**Na** for where to takes the object form: na **kurz**."
+    ],
+    "t": [
+      "ერთხელ, ხვალ: სრული ასპექტი, **prihlásim**, რომლის აწმყო მომავალზე მიუთითებს.",
+      "**Na** „საით?“-ის მნიშვნელობით ობიექტის ფორმას მოითხოვს: na **kurz**."
+    ]
+  },
+  "b1-u1-l15.grammar-more-pairs.title": {
+    "en": "More everyday pairs",
+    "t": "კიდევ რამდენიმე ყოველდღიური წყვილი"
+  },
+  "b1-u1-l15.grammar-more-pairs.body": {
+    "en": [
+      "Eight more everyday pairs. As always, the perfective is the one for a single result, and its present points to the future: Zajtra **zistím**, kedy je zápis."
+    ],
+    "t": [
+      "კიდევ რვა ყოველდღიური წყვილი. როგორც ყოველთვის, სრული ასპექტი ერთი შედეგისთვისაა, და მისი აწმყო მომავალზე მიუთითებს: Zajtra **zistím**, kedy je zápis."
+    ]
+  },
+  "b1-u1-l15.grammar-more-pairs.table.head": {
+    "en": [
+      "imperfective",
+      "perfective",
+      "meaning"
+    ],
+    "t": [
+      "უსრული ასპექტი",
+      "სრული ასპექტი",
+      "მნიშვნელობა"
+    ]
+  },
+  "b1-u1-l15.grammar-more-pairs.table.rows": {
+    "en": [
+      [
+        "zisťovať",
+        "zistiť",
+        "to find out"
+      ],
+      [
+        "zlepšovať",
+        "zlepšiť",
+        "to improve"
+      ],
+      [
+        "pripomínať",
+        "pripomenúť",
+        "to remind"
+      ],
+      [
+        "pridávať",
+        "pridať",
+        "to add"
+      ],
+      [
+        "vynechávať",
+        "vynechať",
+        "to leave out, to skip"
+      ],
+      [
+        "využívať",
+        "využiť",
+        "to make use of"
+      ],
+      [
+        "zapisovať (sa)",
+        "zapísať (sa)",
+        "to write down, to enrol"
+      ],
+      [
+        "rozmýšľať",
+        "rozmyslieť si",
+        "to think (over)"
+      ]
+    ],
+    "t": [
+      [
+        "zisťovať",
+        "zistiť",
+        "გარკვევა, გაგება"
+      ],
+      [
+        "zlepšovať",
+        "zlepšiť",
+        "გაუმჯობესება"
+      ],
+      [
+        "pripomínať",
+        "pripomenúť",
+        "შეხსენება"
+      ],
+      [
+        "pridávať",
+        "pridať",
+        "დამატება"
+      ],
+      [
+        "vynechávať",
+        "vynechať",
+        "გამოტოვება"
+      ],
+      [
+        "využívať",
+        "využiť",
+        "გამოყენება"
+      ],
+      [
+        "zapisovať (sa)",
+        "zapísať (sa)",
+        "ჩაწერა; sa-თი: ჩაწერა კურსზე"
+      ],
+      [
+        "rozmýšľať",
+        "rozmyslieť si",
+        "ფიქრი, დაფიქრება"
+      ]
+    ]
+  },
+  "b1-u1-l15.grammar-more-pairs.examples": {
+    "en": [
+      "Tomorrow I'll find out when enrolment is.",
+      "I improved my Slovak during my internship."
+    ],
+    "t": [
+      "ხვალ გავარკვევ, როდის არის ჩარიცხვა.",
+      "სტაჟირებაზე სლოვაკური გავიუმჯობესე."
+    ]
+  },
+  "b1-u1-l15.fill-lucia-mi-vzdy-pripomina.en": {
+    "en": "Lucia always reminds me when I have to hand in my work.",
+    "t": "ლუცია ყოველთვის მახსენებს, როდის უნდა ჩავაბარო ნაშრომი."
+  },
+  "b1-u1-l15.fill-lucia-mi-vzdy-pripomina.why": {
+    "en": "**Vždy**, again and again: the imperfective **pripomína**.",
+    "t": "**Vždy**, ისევ და ისევ: უსრული ასპექტი, **pripomína**."
+  },
+  "b1-u1-l15.fill-este-dnes-zistim.en": {
+    "en": "I'll find out today how many credits I'm missing.",
+    "t": "დღესვე გავარკვევ, რამდენი კრედიტი მაკლია."
+  },
+  "b1-u1-l15.fill-este-dnes-zistim.why": {
+    "en": "Once, with a result, today: the perfective **zistím**, whose present points to the future.",
+    "t": "ერთხელ, შედეგით, დღეს: სრული ასპექტი, **zistím**, რომლის აწმყო მომავალზე მიუთითებს."
+  },
+  "b1-u1-l15.fill-konecne-som-sa-zapisala.en": {
+    "en": "At last I've signed up for Mrs Horváthová's seminar!",
+    "t": "როგორც იქნა, ქალბატონ ჰორვატოვას სემინარზე ჩავეწერე!"
+  },
+  "b1-u1-l15.fill-konecne-som-sa-zapisala.why": {
+    "en": "Done at last, with a result: the perfective **zapísala sa**. Zapisovala would be the process of signing up.",
+    "t": "როგორც იქნა გაკეთდა, შედეგით: სრული ასპექტი, **zapísala sa**. Zapisovala ჩაწერის პროცესი იქნებოდა."
+  },
+  "b1-u1-l15.fill-emma-pridala-do-zivotopisu.en": {
+    "en": "Emma added her languages to her CV and left out her student jobs from secondary school.",
+    "t": "ემამ რეზიუმეში ენები დაამატა, საშუალო სკოლის დროინდელი დროებითი სამუშაოები კი გამოტოვა."
+  },
+  "b1-u1-l15.fill-emma-pridala-do-zivotopisu.why": {
+    "en": "Two things done, each with a result: perfectives, like pridala, so **vynechala**. Vynechávala would be a process or a habit.",
+    "t": "ორი გაკეთებული საქმე, თითოეული შედეგით: სრული ასპექტი, როგორც pridala, ამიტომ **vynechala**. Vynechávala პროცესი ან ჩვევა იქნებოდა."
+  },
+  "b1-u1-l15.build-rozmyslim-si-to.prompt": {
+    "en": "I'll think it over.",
+    "t": "ამაზე დავფიქრდები."
+  },
+  "b1-u1-l15.build-rozmyslim-si-to.traps": {
+    "en": [
+      "Thinking it over to a decision is one result: the perfective **rozmyslím si**, which points to the future.",
+      "This verb comes with **si**: rozmyslieť **si**."
+    ],
+    "t": [
+      "გადაწყვეტილებამდე დაფიქრება ერთი შედეგია: სრული ასპექტი, **rozmyslím si**, რომელიც მომავალზე მიუთითებს.",
+      "ეს ზმნა **si**-თი იხმარება: rozmyslieť **si**."
+    ]
+  },
+  "b1-u1-l15.choice-v-juli-promujem.question": {
+    "en": "Do these mean the same? “V júli promujem.” / “V júli budem promovať.”",
+    "t": "ერთსა და იმავეს ნიშნავს? „V júli promujem.“ / „V júli budem promovať.“"
+  },
+  "b1-u1-l15.choice-v-juli-promujem.options": {
+    "en": [
+      "Yes: promovať is both aspects, so both point to July.",
+      "No: the first is about now."
+    ],
+    "t": [
+      "კი: promovať ორასპექტიანია, ამიტომ ორივე ივლისზე მიუთითებს.",
+      "არა: პირველი ახლანდელ დროზეა."
+    ]
+  },
+  "b1-u1-l15.choice-v-juli-promujem.why": {
+    "en": "**Promovať** is imperfective and perfective at once, so its present form can point to the future, as a perfective's does.",
+    "t": "**Promovať** ერთდროულად უსრულიცაა და სრულიც, ამიტომ მისი აწმყოს ფორმა შეიძლება მომავალზე მიუთითებდეს, როგორც სრული ასპექტის ზმნისა."
+  },
+  "b1-u1-l15.speak-martina-promovala-v.en": {
+    "en": "Martina graduated in October.",
+    "t": "მარტინამ დიპლომი ოქტომბერში აიღო."
+  },
+  "b1-u1-l16.titleEn": {
+    "en": "A cover letter",
+    "t": "სამოტივაციო წერილი"
+  },
+  "b1-u1-l16.potrebujem-tvoju-pomoc.en": {
+    "en": "I need your help.",
+    "t": "შენი დახმარება მჭირდება."
+  },
+  "b1-u1-l16.potrebujem-tvoju-pomoc.note": {
+    "en": "To a friend, often followed by **Prosím ťa, …** (Would you…, please?). To someone you call vy: Potrebujem vašu pomoc.",
+    "t": "მეგობარს ასე ეუბნებიან, ხშირად **Prosím ťa, …**-თი (გთხოვ, …). ვისაც vy-თი მიმართავთ: Potrebujem vašu pomoc."
+  },
+  "b1-u1-l16.choice-ahoj-emma-potrebujem.question": {
+    "en": "Martina phones Emma. What does she want?",
+    "t": "მარტინა ემას ურეკავს. რა უნდა?"
+  },
+  "b1-u1-l16.choice-ahoj-emma-potrebujem.options": {
+    "en": [
+      "Emma to look at her cover letter.",
+      "Emma to write her CV for her.",
+      "Emma to phone the radio station."
+    ],
+    "t": [
+      "რომ ემამ მის სამოტივაციო წერილს შეხედოს.",
+      "რომ ემამ მის მაგივრად რეზიუმე დაწეროს.",
+      "რომ ემამ რადიოში დარეკოს."
+    ]
+  },
+  "b1-u1-l16.pracovna-ponuka.en": {
+    "en": "job offer, job ad",
+    "t": "ვაკანსია, სამუშაოს შეთავაზება"
+  },
+  "b1-u1-l16.pracovna-ponuka.note": {
+    "en": "An ad starts **Hľadáme**… (We're looking for…) and says what the firm offers: **Ponúkame**…",
+    "t": "განცხადება იწყება **Hľadáme**…-თი (ვეძებთ…) და ამბობს, რას გთავაზობთ ფირმა: **Ponúkame**… (გთავაზობთ…)"
+  },
+  "b1-u1-l16.poziadavky.en": {
+    "en": "requirements",
+    "t": "მოთხოვნები"
+  },
+  "b1-u1-l16.poziadavky.note": {
+    "en": "What an ad asks of you: vysokoškolské **vzdelanie**, languages, experience. One requirement is a požiadavka.",
+    "t": "რას მოგთხოვთ განცხადება: vysokoškolské **vzdelanie** (უმაღლესი განათლება), ენები, გამოცდილება. ერთი მოთხოვნა არის požiadavka."
+  },
+  "b1-u1-l16.prax.en": {
+    "en": "work experience",
+    "t": "სამუშაო გამოცდილება"
+  },
+  "b1-u1-l16.prax.note": {
+    "en": "**Prax v odbore** = experience in the field; in an ad, **prax vítaná** = experience welcome. One experience is a **skúsenosť**: Mám skúsenosti s prácou v rádiu.",
+    "t": "**Prax v odbore** = გამოცდილება სპეციალობით; განცხადებაში **prax vítaná** = გამოცდილება სასურველია. ერთი კონკრეტული გამოცდილება არის **skúsenosť**: Mám skúsenosti s prácou v rádiu. (რადიოში მუშაობის გამოცდილება მაქვს.)"
+  },
+  "b1-u1-l16.choice-radio-hlada-redaktora.question": {
+    "en": "Martina reads a radio station's ad. Is experience a must?",
+    "t": "მარტინა რადიოს განცხადებას კითხულობს. გამოცდილება აუცილებელია?"
+  },
+  "b1-u1-l16.choice-radio-hlada-redaktora.options": {
+    "en": [
+      "No: it's welcome, but not required.",
+      "Yes: at least two years.",
+      "The ad doesn't mention it."
+    ],
+    "t": [
+      "არა: სასურველია, მაგრამ არ მოითხოვენ.",
+      "კი: სულ მცირე ორი წელი.",
+      "განცხადებაში ამაზე არაფერი წერია."
+    ]
+  },
+  "b1-u1-l16.choice-radio-hlada-redaktora.why": {
+    "en": "**Vítaná** = welcome: experience helps, but it isn't a must.",
+    "t": "**Vítaná** = სასურველი (სიტყვასიტყვით „მისასალმებელი“): გამოცდილება გამოგადგებათ, მაგრამ აუცილებელი არ არის."
+  },
+  "b1-u1-l16.zrucnosti.en": {
+    "en": "skills",
+    "t": "უნარები"
+  },
+  "b1-u1-l16.zrucnosti.note": {
+    "en": "**Počítačové zručnosti** = computer skills. Your **kvalifikácia** = your qualifications.",
+    "t": "**Počítačové zručnosti** = კომპიუტერული უნარები. **kvalifikácia** = კვალიფიკაცია."
+  },
+  "b1-u1-l16.fill-pocas-studia-som-ziskala.en": {
+    "en": "During my studies I gained a lot of experience of working in radio.",
+    "t": "სწავლის დროს რადიოში მუშაობის დიდი გამოცდილება შევიძინე."
+  },
+  "b1-u1-l16.fill-pocas-studia-som-ziskala.why": {
+    "en": "After **veľa**, the genitive plural: skúsenosť → **skúseností**, with a long í.",
+    "t": "**veľa**-ს შემდეგ genitív-ის (ნათესაობითი ბრუნვის) მრავლობითი: skúsenosť → **skúseností**, გრძელი í-თი."
+  },
+  "b1-u1-l16.vyuzit.en": {
+    "en": "to make use of",
+    "t": "გამოყენება"
+  },
+  "b1-u1-l16.vyuzit.note": {
+    "en": "The imperfective is **využívať**. In a letter: Rada by som **využila** svoje **vedomosti** v praxi. = I'd like to put my knowledge into practice.",
+    "t": "უსრული ასპექტი: **využívať**. წერილში: Rada by som **využila** svoje **vedomosti** v praxi. = ჩემი ცოდნის პრაქტიკაში გამოყენება მსურს."
+  },
+  "b1-u1-l16.build-rada-by-som-vyuzila.prompt": {
+    "en": "I'd like to put my knowledge into practice. (a woman writing)",
+    "t": "ჩემი ცოდნის პრაქტიკაში გამოყენება მინდა. (წერს ქალი)"
+  },
+  "b1-u1-l16.build-rada-by-som-vyuzila.traps": {
+    "en": [
+      "A woman writes **rada** by som; rád is for a man.",
+      "**V** for where takes the locative: v **praxi**."
+    ],
+    "t": [
+      "ქალი წერს **rada** by som; rád კაცისთვისაა.",
+      "**V** „სად?“-ის მნიშვნელობით lokál-ს (ადგილობით ბრუნვას) მოითხოვს: v **praxi**."
+    ]
+  },
+  "b1-u1-l16.build-vazena-pani-riaditelka.prompt": {
+    "en": "Dear Director, I'm applying for the post of editor. (Martina, to a woman)",
+    "t": "პატივცემულო ქალბატონო დირექტორო, რედაქტორის თანამდებობაზე განაცხადს ვაკეთებ. (მარტინა, ქალს)"
+  },
+  "b1-u1-l16.build-vazena-pani-riaditelka.traps": {
+    "en": [
+      "A formal letter to a stranger opens with **Vážená** pani…; Milá is for a friend.",
+      "**Uchádzať sa o** takes the accusative: o **miesto**."
+    ],
+    "t": [
+      "უცნობისადმი ოფიციალური წერილი **Vážená** pani…-თი იწყება; Milá მეგობრისთვისაა.",
+      "**Uchádzať sa o** akuzatív-ს (ბრალდებით ბრუნვას) მოითხოვს: o **miesto**."
+    ]
+  },
+  "b1-u1-l16.choice-ako-martina-ukonci-list.question": {
+    "en": "How does Martina end her letter to the radio station?",
+    "t": "როგორ ამთავრებს მარტინა წერილს რადიოსთვის?"
+  },
+  "b1-u1-l16.choice-ako-martina-ukonci-list.why": {
+    "en": "A formal letter ends with **S pozdravom** (or S úctou). Ahoj and Maj sa are for friends.",
+    "t": "ოფიციალური წერილი **S pozdravom**-ით (პატივისცემით) ან S úctou-თი მთავრდება. Ahoj და Maj sa მეგობრებისთვისაა."
+  },
+  "b1-u1-l16.fill-v-liste-napis-preco.en": {
+    "en": "In the letter, write why you want to work for them in particular.",
+    "t": "წერილში დაწერე, რატომ გინდა მუშაობა სწორედ მათთან."
+  },
+  "b1-u1-l16.fill-v-liste-napis-preco.why": {
+    "en": "It's a question passed on: Prečo chceš…? keeps **prečo**. Pretože answers it, and preto gives a result.",
+    "t": "ეს გადმოცემული კითხვაა: Prečo chceš…? ინარჩუნებს **prečo**-ს. Pretože მასზე პასუხობს, preto კი შედეგს ასახელებს."
+  },
+  "b1-u1-l16.build-firma-hlada-ludi.answers": {
+    "en": [
+      "The company is looking for people with qualifications and experience.",
+      "The firm is looking for people with qualifications and experience."
+    ],
+    "t": [
+      "ფირმა კვალიფიკაციისა და გამოცდილების მქონე ადამიანებს ეძებს.",
+      "ფირმა ეძებს კვალიფიკაციისა და გამოცდილების მქონე ადამიანებს.",
+      "კომპანია კვალიფიკაციისა და გამოცდილების მქონე ადამიანებს ეძებს."
+    ]
+  },
+  "b1-u1-l16.build-firma-hlada-ludi.distractors": {
+    "en": [
+      "children",
+      "without"
+    ],
+    "t": [
+      "ბავშვებს",
+      "გარეშე"
+    ]
+  },
+  "b1-u1-l16.speak-uchadzam-sa-o-miesto.en": {
+    "en": "I'm applying for the post of editor.",
+    "t": "რედაქტორის თანამდებობაზე განაცხადს ვაკეთებ."
+  },
+  "b1-u1-l16.build-martina-bola-uspesna.answers": {
+    "en": [
+      "Martina was successful: they invited her for an interview.",
+      "Martina was successful: they invited her to an interview.",
+      "Martina was successful: she was invited for an interview.",
+      "Martina was successful: she was invited to an interview."
+    ],
+    "t": [
+      "მარტინა წარმატებული იყო: გასაუბრებაზე მიიწვიეს.",
+      "მარტინამ წარმატებას მიაღწია: გასაუბრებაზე მიიწვიეს.",
+      "მარტინა წარმატებული იყო: გასაუბრებაზე დაპატიჟეს.",
+      "მარტინამ წარმატებას მიაღწია: გასაუბრებაზე დაპატიჟეს."
+    ]
+  },
+  "b1-u1-l16.build-martina-bola-uspesna.distractors": {
+    "en": [
+      "unlucky",
+      "newspaper"
+    ],
+    "t": [
+      "წარუმატებელი",
+      "გაზეთში"
+    ]
+  },
+  "b1-u1-l17.titleEn": {
+    "en": "An interview with Mr Hudák",
+    "t": "გასაუბრება ბატონ ჰუდაკთან"
+  },
+  "b1-u1-l17.obchodne-oddelenie.en": {
+    "en": "sales department",
+    "t": "გაყიდვების განყოფილება"
+  },
+  "b1-u1-l17.obchodne-oddelenie.note": {
+    "en": "**obchod** is a shop, and also trade, business: obchodný zástupca = a sales representative. You know oddelenie from A1. Hudák's company is a **medzinárodná** (international) firm.",
+    "t": "**obchod** მაღაზიაა, მაგრამ ვაჭრობა, ბიზნესიც: obchodný zástupca = გაყიდვების წარმომადგენელი. oddelenie A1-დან იცით. ჰუდაკის ფირმა **medzinárodná** (საერთაშორისო) კომპანიაა."
+  },
+  "b1-u1-l17.asistentka.en": {
+    "en": "assistant",
+    "t": "ასისტენტი"
+  },
+  "b1-u1-l17.asistentka.note": {
+    "en": "Asistentka pána Hudáka je na **rodičovskej dovolenke** (parental leave), preto pán Hudák hľadá novú. Bez nej nemá čas ani na obed.",
+    "t": "Asistentka pána Hudáka je na **rodičovskej dovolenke** (დეკრეტულ შვებულებაში), preto pán Hudák hľadá novú. Bez nej nemá čas ani na obed. = ბატონ ჰუდაკის ასისტენტი დეკრეტულ შვებულებაშია, ამიტომ ბატონი ჰუდაკი ახალს ეძებს. მის გარეშე სადილისთვისაც არ სცალია."
+  },
+  "b1-u1-l17.choice-hladame-asistenta.question": {
+    "en": "Read the ad. What kind of job is it?",
+    "t": "წაიკითხეთ განცხადება. როგორი სამუშაოა?"
+  },
+  "b1-u1-l17.choice-hladame-asistenta.options": {
+    "en": [
+      "Part-time: twenty hours a week.",
+      "Full-time.",
+      "Two days a month."
+    ],
+    "t": [
+      "ნახევარი განაკვეთი: კვირაში ოცი საათი.",
+      "სრული განაკვეთი.",
+      "თვეში ორი დღე."
+    ]
+  },
+  "b1-u1-l17.kolko-rokov-praxe-mate.en": {
+    "en": "How many years' experience have you got?",
+    "t": "რამდენი წლის გამოცდილება გაქვთ?"
+  },
+  "b1-u1-l17.kolko-rokov-praxe-mate.note": {
+    "en": "Emma answers: **Mám pol roka praxe** zo stáže u vás. After an amount, prax goes into the genitive: pol roka **praxe**.",
+    "t": "ემა პასუხობს: **Mám pol roka praxe** zo stáže u vás. (თქვენთან სტაჟირებიდან ნახევარი წლის გამოცდილება მაქვს.) ოდენობის შემდეგ prax genitív-ში (ნათესაობით ბრუნვაში) დგას: pol roka **praxe**."
+  },
+  "b1-u1-l17.build-mam-rok-praxe.prompt": {
+    "en": "Mr Hudák asks: “Koľko rokov praxe máte?” Answer: I've got six months' experience, from my internship with you.",
+    "t": "ბატონი ჰუდაკი ეკითხება: „Koľko rokov praxe máte?“ უპასუხეთ: ნახევარი წლის გამოცდილება მაქვს, თქვენთან სტაჟირებიდან."
+  },
+  "b1-u1-l17.build-mam-rok-praxe.traps": {
+    "en": [
+      "After an amount, prax goes into the genitive: pol roka **praxe**.",
+      "**Pol** (half) takes the genitive: pol **roka**."
+    ],
+    "t": [
+      "ოდენობის შემდეგ prax genitív-ში (ნათესაობით ბრუნვაში) დგას: pol roka **praxe**.",
+      "**Pol** (ნახევარი) genitív-ს მოითხოვს: pol **roka**."
+    ]
+  },
+  "b1-u1-l17.fill-kolko-teraz-zarabate.en": {
+    "en": "How much do you earn at the moment?",
+    "t": "ამჟამად რამდენს იღებთ?"
+  },
+  "b1-u1-l17.fill-kolko-teraz-zarabate.why": {
+    "en": "A regular salary, now: the present of the imperfective, **zarábate**. Zarobíte would be the future.",
+    "t": "რეგულარული ხელფასი, ახლა: უსრული ასპექტის აწმყო, **zarábate**. Zarobíte მომავალი იქნებოდა."
+  },
+  "b1-u1-l17.build-chcela-by-som-zarabat.prompt": {
+    "en": "Mr Hudák asks: “Koľko by ste chceli zarábať?” Answer: I'd like to earn at least eight euros an hour. (a woman speaking)",
+    "t": "ბატონი ჰუდაკი ეკითხება: „Koľko by ste chceli zarábať?“ უპასუხეთ: მინდა, საათში სულ მცირე რვა ევრო გამოვიმუშაო. (ამბობს ქალი)"
+  },
+  "b1-u1-l17.build-chcela-by-som-zarabat.traps": {
+    "en": [
+      "A woman says **chcela** by som; chcel is for a man.",
+      "From five up, the genitive plural: osem **eur**. Eurá is for two to four."
+    ],
+    "t": [
+      "ქალი ამბობს **chcela** by som; chcel კაცისთვისაა.",
+      "ხუთიდან ზემოთ genitív-ის (ნათესაობითი ბრუნვის) მრავლობითი: osem **eur**. Eurá ორიდან ოთხამდეა."
+    ]
+  },
+  "b1-u1-l17.silna-stranka.en": {
+    "en": "strength, strong point",
+    "t": "ძლიერი მხარე"
+  },
+  "b1-u1-l17.silna-stranka.note": {
+    "en": "Aké sú vaše **silné stránky**? = What are your strengths? The opposite is a **slabá stránka**.",
+    "t": "Aké sú vaše **silné stránky**? = რა არის თქვენი ძლიერი მხარეები? საპირისპიროა **slabá stránka** (სუსტი მხარე)."
+  },
+  "b1-u1-l17.choice-ake-su-vase-silne.prompt": {
+    "en": "Mr Hudák asks: “Aké sú vaše silné stránky?” Answer: I'm hard-working and I've got good computer skills. (a woman speaking)",
+    "t": "ბატონი ჰუდაკი ეკითხება: „Aké sú vaše silné stránky?“ უპასუხეთ: შრომისმოყვარე ვარ და კომპიუტერთან მუშაობის კარგი უნარები მაქვს. (ამბობს ქალი)"
+  },
+  "b1-u1-l17.choice-ake-su-vase-silne.traps": {
+    "en": [
+      "A woman says **pracovitá**; pracovitý is for a man.",
+      "Skills, more than one: **zručnosti**, which dobré počítačové agree with."
+    ],
+    "t": [
+      "ქალი ამბობს **pracovitá**; pracovitý კაცისთვისაა.",
+      "უნარები, ერთზე მეტი: **zručnosti**, რომელსაც dobré počítačové ეთანხმება."
+    ]
+  },
+  "b1-u1-l17.nacierno.en": {
+    "en": "off the books, illegally",
+    "t": "არალეგალურად, ხელშეკრულების გარეშე"
+  },
+  "b1-u1-l17.nacierno.note": {
+    "en": "**Pracovať načierno** = without a contract or tax, which is against the law. Students find legal brigády through a **brigádnický servis**, a temp agency for students.",
+    "t": "**Pracovať načierno** = ხელშეკრულებისა და გადასახადების გარეშე მუშაობა, რაც კანონს ეწინააღმდეგება. სტუდენტები ლეგალურ brigády-ს (დროებით სამუშაოებს) **brigádnický servis**-ის, სტუდენტების დროებითი დასაქმების სააგენტოს, მეშვეობით პოულობენ."
+  },
+  "b1-u1-l17.fill-u-nas-ma-kazdy-zmluvu.en": {
+    "en": "Everyone here has a contract; nobody works off the books.",
+    "t": "ჩვენთან ყველას აქვს ხელშეკრულება, აქ არავინ მუშაობს არალეგალურად."
+  },
+  "b1-u1-l17.build-kedy-mozete-zacat.prompt": {
+    "en": "When can you start? (to Emma, formally)",
+    "t": "როდის შეგიძლიათ დაწყება? (ემას, ოფიციალურად)"
+  },
+  "b1-u1-l17.build-kedy-mozete-zacat.traps": {
+    "en": [
+      "In an interview it's **vy**: **môžete**.",
+      "Starting is one moment: the perfective **začať**."
+    ],
+    "t": [
+      "გასაუბრებაზე **vy**-თი მიმართავენ: **môžete**.",
+      "დაწყება ერთი მომენტია: სრული ასპექტი, **začať**."
+    ]
+  },
+  "b1-u1-l17.ozveme-sa-vam.en": {
+    "en": "We'll be in touch.",
+    "t": "დაგიკავშირდებით."
+  },
+  "b1-u1-l17.ozveme-sa-vam.note": {
+    "en": "**ozvať sa** = to get in touch: Ozveme sa vám do piatku. To a friend: **Ozvi sa!** The imperfective is **ozývať sa**: Prečo sa neozývaš? = Why haven't you been in touch?",
+    "t": "**ozvať sa** = დაკავშირება: Ozveme sa vám do piatku. (პარასკევამდე დაგიკავშირდებით.) მეგობარს: **Ozvi sa!** (დამიკავშირდი!) უსრული ასპექტი არის **ozývať sa**: Prečo sa neozývaš? = რატომ არ მეხმიანები?"
+  },
+  "b1-u1-l17.fill-lucia-po-pohovore-sa-ti.en": {
+    "en": "Lucia, I'll get in touch after the interview.",
+    "t": "ლუცია, გასაუბრების შემდეგ დაგიკავშირდები."
+  },
+  "b1-u1-l17.fill-lucia-po-pohovore-sa-ti.why": {
+    "en": "Emma is talking about herself, ja: **ozvem** sa. Ozveme is my, ozveš ty.",
+    "t": "ემა თავის თავზე ლაპარაკობს, ja: **ozvem** sa. Ozveme my-ს ფორმაა, ozveš ty-ს."
+  },
+  "b1-u1-l17.vyplata.en": {
+    "en": "pay, payday",
+    "t": "ხელფასი, ხელფასის დღე"
+  },
+  "b1-u1-l17.vyplata.note": {
+    "en": "**Výplata** je vždy desiateho. = Payday is always the tenth. The official word for your pay is **mzda**.",
+    "t": "**Výplata** je vždy desiateho. = ხელფასი ყოველთვის ათში ირიცხება. ხელფასის ოფიციალური სიტყვაა **mzda** (ანაზღაურება)."
+  },
+  "b1-u1-l17.fill-hodinova-mzda-je.en": {
+    "en": "The hourly wage is eight euros.",
+    "t": "საათობრივი ანაზღაურება რვა ევროა."
+  },
+  "b1-u1-l17.fill-hodinova-mzda-je.why": {
+    "en": "Pay per hour is the **mzda**, the wage; výplata is the money you get on payday.",
+    "t": "საათში გადახდილი თანხა არის **mzda**, ანაზღაურება; výplata ის ფულია, რომელსაც ხელფასის დღეს იღებთ."
+  },
+  "b1-u1-l17.build-od-pondelka-budem.prompt": {
+    "en": "From Monday I'll be working twenty hours a week.",
+    "t": "ორშაბათიდან კვირაში ოც საათს ვიმუშავებ."
+  },
+  "b1-u1-l17.build-od-pondelka-budem.traps": {
+    "en": [
+      "The future of an imperfective is budem + the infinitive: budem **pracovať**.",
+      "From five up, the genitive plural: dvadsať **hodín**."
+    ],
+    "t": [
+      "უსრული ასპექტის მომავალი არის budem + ინფინიტივი: budem **pracovať**.",
+      "ხუთიდან ზემოთ genitív-ის (ნათესაობითი ბრუნვის) მრავლობითი: dvadsať **hodín**."
+    ]
+  },
+  "b1-u1-l17.speak-kedy-mozem-zacat.en": {
+    "en": "When can I start?",
+    "t": "როდის შემიძლია დაწყება?"
+  },
+  "b1-u1-l18.titleEn": {
+    "en": "Numbers in our lives",
+    "t": "რიცხვები ჩვენს ცხოვრებაში"
+  },
+  "b1-u1-l18.osobny-dotaznik.en": {
+    "en": "personal details form",
+    "t": "პირადი მონაცემების ანკეტა"
+  },
+  "b1-u1-l18.osobny-dotaznik.note": {
+    "en": "You know dotazník (A1) and osobné údaje (A2). It asks for your **rodné meno** (your surname at birth), your titul and your trvalý pobyt.",
+    "t": "dotazník (A1) და osobné údaje (A2) იცით. ანკეტა გეკითხებათ **rodné meno**-ს (გვარს დაბადებისას), titul-ს (ხარისხს) და trvalý pobyt-ს (მუდმივ მისამართს)."
+  },
+  "b1-u1-l18.choice-rodne-meno.question": {
+    "en": "Emma fills in the form. What does “Rodné meno” ask for?",
+    "t": "ემა ანკეტას ავსებს. რას გეკითხებათ „Rodné meno“?"
+  },
+  "b1-u1-l18.choice-rodne-meno.options": {
+    "en": [
+      "Your surname at birth.",
+      "Your first name.",
+      "Your place of birth."
+    ],
+    "t": [
+      "გვარს დაბადებისას.",
+      "სახელს.",
+      "დაბადების ადგილს."
+    ]
+  },
+  "b1-u1-l18.choice-rodne-meno.why": {
+    "en": "**Rodné** comes from narodiť sa: the name you were born with, before a wedding.",
+    "t": "**Rodné** narodiť sa-დან (დაბადება) მოდის: სახელი, რომლითაც დაიბადეთ, ქორწინებამდე, როგორც ქართულში ქალიშვილობის გვარი."
+  },
+  "b1-u1-l18.rodne-cislo.en": {
+    "en": "birth number (personal ID number)",
+    "t": "პირადი ნომერი"
+  },
+  "b1-u1-l18.rodne-cislo.note": {
+    "en": "Every Slovak has one, made from the date of birth; it's on the občiansky preukaz. Emma writes her **číslo pasu**, her passport number.",
+    "t": "ყველა სლოვაკს აქვს, დაბადების თარიღისგან შედგენილი; ის občiansky preukaz-ზე (პირადობის მოწმობაზე) წერია. ემა წერს თავის **číslo pasu**-ს, პასპორტის ნომერს."
+  },
+  "b1-u1-l18.cislo-uctu.en": {
+    "en": "account number",
+    "t": "ანგარიშის ნომერი"
+  },
+  "b1-u1-l18.cislo-uctu.note": {
+    "en": "**účet** is a bill, and also a bank account: the firm sends your výplata to your account.",
+    "t": "**účet** ანგარიშია რესტორანში და საბანკო ანგარიშიც, ზუსტად როგორც ქართულში: ფირმა თქვენს výplata-ს (ხელფასს) ანგარიშზე გირიცხავთ."
+  },
+  "b1-u1-l18.build-ake-je-vase-cislo.prompt": {
+    "en": "What's your account number? (to Emma, formally)",
+    "t": "რა არის თქვენი ანგარიშის ნომერი? (ემას, ოფიციალურად)"
+  },
+  "b1-u1-l18.build-ake-je-vase-cislo.traps": {
+    "en": [
+      "At work, Emma is **vy**: **vaše**.",
+      "The number **of** an account: the genitive, **účtu**."
+    ],
+    "t": [
+      "სამსახურში ემას vy-თი მიმართავენ: **vaše**.",
+      "ანგარიშის ნომერი: genitív (ნათესაობითი ბრუნვა), **účtu**."
+    ]
+  },
+  "b1-u1-l18.pin-kod.en": {
+    "en": "PIN",
+    "t": "PIN კოდი"
+  },
+  "b1-u1-l18.pin-kod.note": {
+    "en": "A password is a **heslo**. Nikomu nehovor svoj PIN kód ani heslo!",
+    "t": "პაროლი არის **heslo**. Nikomu nehovor svoj PIN kód ani heslo! = არავის უთხრა შენი PIN კოდი ან პაროლი!"
+  },
+  "b1-u1-l18.fill-nikomu-nehovor-svoj.en": {
+    "en": "Don't tell anyone your PIN or your password.",
+    "t": "არავის უთხრა შენი PIN კოდი ან პაროლი."
+  },
+  "b1-u1-l18.fill-nikomu-nehovor-svoj.why": {
+    "en": "After a negative verb, “or” becomes **ani**: nehovor PIN kód **ani** heslo.",
+    "t": "უარყოფითი ზმნის შემდეგ „ან“ ხდება **ani**: nehovor PIN kód **ani** heslo."
+  },
+  "b1-u1-l18.choice-ake-cislo-topanok.question": {
+    "en": "What is the question about?",
+    "t": "რას ეხება კითხვა?"
+  },
+  "b1-u1-l18.choice-ake-cislo-topanok.options": {
+    "en": [
+      "Shoe size.",
+      "A phone number.",
+      "A house number."
+    ],
+    "t": [
+      "ფეხსაცმლის ზომას.",
+      "ტელეფონის ნომერს.",
+      "სახლის ნომერს."
+    ]
+  },
+  "b1-u1-l18.deka.en": {
+    "en": "ten grams",
+    "t": "ათი გრამი"
+  },
+  "b1-u1-l18.deka.note": {
+    "en": "At the counter: **Dvadsať deka** šunky, prosím. = 200 grams of ham, please. Deka never changes.",
+    "t": "დახლთან: **Dvadsať deka** šunky, prosím. = ორასი გრამი ლორი, თუ შეიძლება. Deka არასდროს იცვლება."
+  },
+  "b1-u1-l18.fill-dajte-mi-prosim-desat.en": {
+    "en": "A hundred grams of cheese, please.",
+    "t": "ასი გრამი ყველი მომეცით, თუ შეიძლება."
+  },
+  "b1-u1-l18.fill-dajte-mi-prosim-desat.why": {
+    "en": "**Deka** never changes, whatever the number: desať **deka**.",
+    "t": "**Deka** არასდროს იცვლება, რა რიცხვიც არ უნდა იყოს: desať **deka**."
+  },
+  "b1-u1-l18.neda-sa-nic-robit.en": {
+    "en": "There's nothing you can do.",
+    "t": "ვერაფერს იზამ."
+  },
+  "b1-u1-l18.neda-sa-nic-robit.note": {
+    "en": "Said with a shrug. **To stačí.** = That's enough. **stačiť** = to be enough.",
+    "t": "ამას მხრების აჩეჩვით ამბობენ. **To stačí.** = ეს საკმარისია. **stačiť** = ყოფნა, საკმარისი ყოფნა (ეყოფა)."
+  },
+  "b1-u1-l18.choice-automat-na-listky.question": {
+    "en": "The ticket machine at the office is broken. What does Martina say with a shrug?",
+    "t": "დაწესებულებაში ბილეთების აპარატი გაფუჭებულია. რას ამბობს მარტინა მხრების აჩეჩვით?"
+  },
+  "b1-u1-l18.choice-automat-na-listky.why": {
+    "en": "**Nedá sa nič robiť** accepts what you can't change. No konečne is relief, Blahoželám congratulations.",
+    "t": "**Nedá sa nič robiť**-ით იმას ეგუებით, რასაც ვერ შეცვლით. No konečne შვებაა, Blahoželám კი მილოცვა."
+  },
+  "b1-u1-l18.fill-staci-vam-dvadsat-deka.en": {
+    "en": "Is 200 grams enough? — Yes, that's enough.",
+    "t": "ორასი გრამი გეყოფათ? — დიახ, საკმარისია."
+  },
+  "b1-u1-l18.fill-staci-vam-dvadsat-deka.why": {
+    "en": "**To** (that) is one thing, so the verb takes the on form: to **stačí**.",
+    "t": "**To** (ეს) ერთი რამაა, ამიტომ ზმნა on-ის ფორმას იღებს: to **stačí**."
+  },
+  "b1-u1-l18.oznam.en": {
+    "en": "notice, announcement",
+    "t": "განცხადება, შეტყობინება"
+  },
+  "b1-u1-l18.oznam.note": {
+    "en": "On a door: **Oznam**: Výťah nefunguje. = Notice: the lift is out of order. **oznámiť** = to announce, to let people know.",
+    "t": "კარზე: **Oznam**: Výťah nefunguje. = განცხადება: ლიფტი არ მუშაობს. **oznámiť** = გამოცხადება, შეტყობინება."
+  },
+  "b1-u1-l18.choice-oznam-v-piatok.question": {
+    "en": "Read the notice on the office door. What does it say?",
+    "t": "წაიკითხეთ განცხადება დაწესებულების კარზე. რა წერია?"
+  },
+  "b1-u1-l18.choice-oznam-v-piatok.options": {
+    "en": [
+      "The office is closed on Friday.",
+      "The office opens on Friday.",
+      "The office moves on Friday."
+    ],
+    "t": [
+      "პარასკევს დაწესებულება დაკეტილია.",
+      "დაწესებულება პარასკევს იხსნება.",
+      "დაწესებულება პარასკევს სხვაგან გადადის."
+    ]
+  },
+  "b1-u1-l18.match-osobne-cisla.pairs": {
+    "en": [
+      "password",
+      "PIN",
+      "birth number",
+      "account number",
+      "queue number"
+    ],
+    "t": [
+      "პაროლი",
+      "PIN კოდი",
+      "პირადი ნომერი",
+      "ანგარიშის ნომერი",
+      "რიგის ნომერი"
+    ]
+  },
+  "b1-u1-l18.speak-dvadsat-deka-sunky.en": {
+    "en": "Two hundred grams of ham, please.",
+    "t": "ორასი გრამი ლორი, თუ შეიძლება."
+  },
+  "b1-u1-l19.titleEn": {
+    "en": "At the foreign police",
+    "t": "უცხოელთა პოლიციაში"
+  },
+  "b1-u1-l19.cudzinecka-policia.en": {
+    "en": "foreign police (the office for foreigners)",
+    "t": "უცხოელთა პოლიცია (უცხოელების საქმეთა სამსახური)"
+  },
+  "b1-u1-l19.cudzinecka-policia.note": {
+    "en": "Foreigners (**cudzinci**) register their stay there. Emma ide nahlásiť novú adresu: Lipová 8, Karlova Ves.",
+    "t": "უცხოელები (**cudzinci**) იქ თავიანთ ყოფნას არეგისტრირებენ. ემა მიდის, რომ ახალი მისამართი, Lipová 8, Karlova Ves, განაცხადოს: Emma ide nahlásiť novú adresu."
+  },
+  "b1-u1-l19.nahlasit.en": {
+    "en": "to report, to notify",
+    "t": "შეტყობინება, განცხადება (ოფიციალურად)"
+  },
+  "b1-u1-l19.nahlasit.note": {
+    "en": "The imperfective is **nahlasovať**: nahlásiť novú adresu, nahlásiť krádež (a theft) na polícii.",
+    "t": "უსრული ასპექტი: **nahlasovať**: nahlásiť novú adresu (ახალი მისამართის განცხადება), nahlásiť krádež na polícii (პოლიციისთვის ქურდობის შეტყობინება)."
+  },
+  "b1-u1-l19.choice-nahlasila-si-uz.question": {
+    "en": "What is Lucia asking?",
+    "t": "რას ეკითხება ლუცია?"
+  },
+  "b1-u1-l19.choice-nahlasila-si-uz.options": {
+    "en": [
+      "Whether Emma has reported her new address.",
+      "Whether Emma has lost her passport.",
+      "Whether Emma has found a flat."
+    ],
+    "t": [
+      "ემამ ახალი მისამართი თუ განაცხადა.",
+      "ემამ პასპორტი თუ დაკარგა.",
+      "ემამ ბინა თუ იპოვა."
+    ]
+  },
+  "b1-u1-l19.uradnik.en": {
+    "en": "official, clerk",
+    "t": "მოხელე, დაწესებულების თანამშრომელი"
+  },
+  "b1-u1-l19.uradnik.note": {
+    "en": "Úradníci work in an **úrad**, an office: úrad práce, mestský úrad (the town hall).",
+    "t": "მოხელეები (úradníci) **úrad**-ში, დაწესებულებაში, მუშაობენ: úrad práce, mestský úrad (მერია)."
+  },
+  "b1-u1-l19.tlacivo.en": {
+    "en": "(official) form",
+    "t": "(ოფიციალური) ბლანკი"
+  },
+  "b1-u1-l19.tlacivo.note": {
+    "en": "Like formulár (A2), the official word. On the wall: **Pokyny pre žiadateľov** = instructions for applicants.",
+    "t": "ოფიციალური სიტყვაა, როგორც formulár (A2). კედელზე: **Pokyny pre žiadateľov** = ინსტრუქციები განმცხადებლებისთვის."
+  },
+  "b1-u1-l19.fill-vyplnte-prosim-toto.en": {
+    "en": "Please fill in this form.",
+    "t": "ეს ბლანკი შეავსეთ, თუ შეიძლება."
+  },
+  "b1-u1-l19.fill-vyplnte-prosim-toto.why": {
+    "en": "It's what you fill in, the object, and neuter -o doesn't change: **tlačivo**.",
+    "t": "ეს ის არის, რასაც ავსებთ, ობიექტი, საშუალო სქესის -o კი არ იცვლება: **tlačivo**."
+  },
+  "b1-u1-l19.doklad.en": {
+    "en": "(identity) document",
+    "t": "(პირადობის) საბუთი"
+  },
+  "b1-u1-l19.doklad.note": {
+    "en": "**Doklady, prosím.** = Your documents, please: pas, občiansky or **vodičský preukaz** (driving licence). A copy is a **kópia**, an official stamp a **pečiatka**.",
+    "t": "**Doklady, prosím.** = საბუთები, თუ შეიძლება: pas, občiansky ან **vodičský preukaz** (მართვის მოწმობა). ასლი არის **kópia**, ოფიციალური ბეჭედი კი **pečiatka**."
+  },
+  "b1-u1-l19.choice-pokyny-pre-ziadatelov.question": {
+    "en": "Read the instructions. What must applicants bring?",
+    "t": "წაიკითხეთ ინსტრუქციები. რა უნდა მოიტანონ განმცხადებლებმა?"
+  },
+  "b1-u1-l19.choice-pokyny-pre-ziadatelov.options": {
+    "en": [
+      "A passport or ID card, and a completed form.",
+      "A driving licence and a photo.",
+      "Nothing: it's all online."
+    ],
+    "t": [
+      "პასპორტი ან პირადობის მოწმობა და შევსებული ბლანკი.",
+      "მართვის მოწმობა და ფოტო.",
+      "არაფერი: ყველაფერი ონლაინ კეთდება."
+    ]
+  },
+  "b1-u1-l19.potvrdenie-o-pobyte.en": {
+    "en": "residence certificate",
+    "t": "ცნობა ბინადრობის შესახებ"
+  },
+  "b1-u1-l19.potvrdenie-o-pobyte.note": {
+    "en": "Citizens of the EU (**občania EÚ**) don't need a **povolenie** (a permit) to live here: they register their stay and get this certificate.",
+    "t": "ევროკავშირის მოქალაქეებს (**občania EÚ**) აქ საცხოვრებლად **povolenie** (ნებართვა) არ სჭირდებათ: ისინი თავიანთ ყოფნას არეგისტრირებენ და ამ ცნობას იღებენ."
+  },
+  "b1-u1-l19.build-cudzinci-z-krajin.answers": {
+    "en": [
+      "Foreigners from countries outside the EU need a residence permit.",
+      "Foreigners from countries that aren't in the EU need a residence permit."
+    ],
+    "t": [
+      "იმ ქვეყნების უცხოელებს, რომლებიც ევროკავშირში არ არიან, ბინადრობის ნებართვა სჭირდებათ.",
+      "ევროკავშირის გარეთ მყოფი ქვეყნების უცხოელებს ბინადრობის ნებართვა სჭირდებათ.",
+      "უცხოელებს იმ ქვეყნებიდან, რომლებიც ევროკავშირში არ არიან, ბინადრობის ნებართვა სჭირდებათ."
+    ]
+  },
+  "b1-u1-l19.build-cudzinci-z-krajin.distractors": {
+    "en": [
+      "citizens",
+      "don't"
+    ],
+    "t": [
+      "მოქალაქეებს",
+      "უცხოელები"
+    ]
+  },
+  "b1-u1-l19.fill-viete-mi-povedat-kedy.en": {
+    "en": "Can you tell me when the certificate will be ready?",
+    "t": "შეგიძლიათ მითხრათ, როდის იქნება ცნობა მზად?"
+  },
+  "b1-u1-l19.fill-viete-mi-povedat-kedy.why": {
+    "en": "Asking about a time keeps the question word, as in Kedy bude…?: **kedy**. Či is only for yes/no questions.",
+    "t": "დროზე კითხვა კითხვით სიტყვას ინარჩუნებს, როგორც Kedy bude…?-ში: **kedy**. Či მხოლოდ „კი თუ არა“ კითხვებისთვისაა."
+  },
+  "b1-u1-l19.vybavit.en": {
+    "en": "to sort out (at an office)",
+    "t": "მოგვარება (დაწესებულებაში)"
+  },
+  "b1-u1-l19.vybavit.note": {
+    "en": "Emma všetko **vybavila** za pol hodiny. The time an office has, or that you have, is the **lehota**: Aká je lehota? = How long does it take?",
+    "t": "Emma všetko **vybavila** za pol hodiny. (ემამ ყველაფერი ნახევარ საათში მოაგვარა.) დრო, რომელიც დაწესებულებას ან თქვენ გაქვთ, არის **lehota**, ვადა: Aká je lehota? = რა ვადაა? რამდენ ხანს გრძელდება?"
+  },
+  "b1-u1-l19.choice-aka-je-lehota.question": {
+    "en": "How long will Emma wait for her certificate?",
+    "t": "რამდენ ხანს მოუწევს ემას ცნობის ლოდინი?"
+  },
+  "b1-u1-l19.choice-aka-je-lehota.options": {
+    "en": [
+      "Up to ten days.",
+      "Ten weeks.",
+      "She gets it today."
+    ],
+    "t": [
+      "ათ დღემდე.",
+      "ათი კვირა.",
+      "დღესვე მიიღებს."
+    ]
+  },
+  "b1-u1-l19.fill-vsetko-som-vybavila.en": {
+    "en": "Lucia, I sorted everything out at the police in half an hour!",
+    "t": "ლუცია, პოლიციაში ყველაფერი ნახევარ საათში მოვაგვარე!"
+  },
+  "b1-u1-l19.fill-vsetko-som-vybavila.why": {
+    "en": "All done, with a result in half an hour: the perfective **vybavila**. Vybavovala would be the process, still going on.",
+    "t": "ყველაფერი გაკეთებულია, შედეგით, ნახევარ საათში: სრული ასპექტი, **vybavila**. Vybavovala პროცესი იქნებოდა, რომელიც ჯერ კიდევ გრძელდება."
+  },
+  "b1-u1-l19.fill-uradnicka-dala-na-kopiu.en": {
+    "en": "The official stamped the copy.",
+    "t": "მოხელემ ასლს ბეჭედი დაასვა."
+  },
+  "b1-u1-l19.fill-uradnicka-dala-na-kopiu.why": {
+    "en": "The stamp is what she put on it, the object: pečiatka → **pečiatku**.",
+    "t": "ბეჭედი ის არის, რაც მან დაასვა, ობიექტი: pečiatka → **pečiatku**."
+  },
+  "b1-u1-l19.build-mohli-by-ste-mi-povedat.prompt": {
+    "en": "Could you tell me where room 12 is?",
+    "t": "ხომ ვერ მეტყვით, სად არის მეთორმეტე ოთახი?"
+  },
+  "b1-u1-l19.build-mohli-by-ste-mi-povedat.traps": {
+    "en": [
+      "To an official: vy and the polite conditional, **Mohli** by ste…?",
+      "Where something is: **kde**. Kam asks where to."
+    ],
+    "t": [
+      "მოხელეს vy-თი და თავაზიანი პირობითი ფორმით მიმართავენ: **Mohli** by ste…?",
+      "სად არის რაღაც: **kde**. Kam „საით?“-ს ეკითხება."
+    ]
+  },
+  "b1-u1-l19.match-na-urade.pairs": {
+    "en": [
+      "official",
+      "form",
+      "document",
+      "copy",
+      "stamp"
+    ],
+    "t": [
+      "მოხელე",
+      "ბლანკი",
+      "საბუთი",
+      "ასლი",
+      "ბეჭედი"
+    ]
+  },
+  "b1-u1-l19.speak-prisla-som-nahlasit.en": {
+    "en": "I've come to report my new address.",
+    "t": "ახალი მისამართის გასაცხადებლად მოვედი."
+  },
+  "b1-u1-l20.titleEn": {
+    "en": "Foreigners and officials",
+    "t": "უცხოელები და მოხელეები"
+  },
+  "b1-u1-l20.grammar-people-plural-endings.title": {
+    "en": "People in the plural: -i, -ia, -ovia",
+    "t": "ადამიანები მრავლობითში: -i, -ia, -ovia"
+  },
+  "b1-u1-l20.grammar-people-plural-endings.body": {
+    "en": [
+      "You know from A1 that most men's plurals take **-i**, with k → c (čašník → čašníci, so úradník → úradníci, politik → politici), and that some take -ia or -ovia. Cudzinec also loses its e: cudzinci.",
+      "Which ones? Words in **-an** and **-teľ** take **-ia**, and ľ is written l before it (the i keeps it soft): Angličan → Angličania, obyvateľ → obyvatelia. Words in **-a** take **-ovia**: sudca → sudcovia, like kolega → kolegovia. Talian → Taliani is an exception."
+    ],
+    "t": [
+      "A1-დან იცით, რომ კაცების უმეტესობის მრავლობითი **-i**-ს იღებს, k → c-თი (čašník → čašníci, ასევე úradník → úradníci, politik → politici), ზოგი კი -ia-ს ან -ovia-ს იღებს. Cudzinec, ამას გარდა, e-ს კარგავს: cudzinci.",
+      "რომლები? **-an**-ზე და **-teľ**-ზე დაბოლოებული სიტყვები **-ia**-ს იღებენ, და მის წინ ľ იწერება როგორც l (i მას რბილს ტოვებს): Angličan → Angličania, obyvateľ → obyvatelia. **-a**-ზე დაბოლოებული სიტყვები **-ovia**-ს იღებენ: sudca → sudcovia, როგორც kolega → kolegovia. Talian → Taliani გამონაკლისია."
+    ]
+  },
+  "b1-u1-l20.grammar-people-plural-endings.table.head": {
+    "en": [
+      "one",
+      "more than one"
+    ],
+    "t": [
+      "ერთი",
+      "ერთზე მეტი"
+    ]
+  },
+  "b1-u1-l20.grammar-people-plural-endings.table.rows": {
+    "en": [
+      [
+        "úradník",
+        "úradní**ci**"
+      ],
+      [
+        "politik",
+        "politi**ci**"
+      ],
+      [
+        "cudzinec",
+        "cudzin**ci**"
+      ],
+      [
+        "Angličan",
+        "Angličan**ia**"
+      ],
+      [
+        "občan",
+        "občan**ia**"
+      ],
+      [
+        "obyvateľ",
+        "obyvate**lia**"
+      ],
+      [
+        "podnikateľ",
+        "podnikate**lia**"
+      ],
+      [
+        "sudca",
+        "sudc**ovia**"
+      ]
+    ],
+    "t": [
+      [
+        "úradník",
+        "úradní**ci**"
+      ],
+      [
+        "politik",
+        "politi**ci**"
+      ],
+      [
+        "cudzinec",
+        "cudzin**ci**"
+      ],
+      [
+        "Angličan",
+        "Angličan**ia**"
+      ],
+      [
+        "občan",
+        "občan**ia**"
+      ],
+      [
+        "obyvateľ",
+        "obyvate**lia**"
+      ],
+      [
+        "podnikateľ",
+        "podnikate**lia**"
+      ],
+      [
+        "sudca",
+        "sudc**ovia**"
+      ]
+    ]
+  },
+  "b1-u1-l20.grammar-people-plural-endings.examples": {
+    "en": [
+      "The officials at the police station speak English.",
+      "English and Italian people were waiting at the police station."
+    ],
+    "t": [
+      "პოლიციაში მოხელეები ინგლისურად ლაპარაკობენ.",
+      "პოლიციაში ინგლისელებიც და იტალიელებიც ელოდნენ."
+    ]
+  },
+  "b1-u1-l20.grammar-people-every-case.title": {
+    "en": "The same people in every case",
+    "t": "იგივე ადამიანები ყველა ბრუნვაში"
+  },
+  "b1-u1-l20.grammar-people-every-case.body": {
+    "en": [
+      "In the other cases, people in the plural take the endings you know: **-ov** (koho? čoho?), **-om** (komu?), **-och** (o kom?), **-mi** or **-ami** (s kým?). Their adjectives end in -ých, -ým, -ými."
+    ],
+    "t": [
+      "სხვა ბრუნვებში მრავლობითში მყოფი ადამიანები ნაცნობ დაბოლოებებს იღებენ: **-ov** (koho? čoho?), **-om** (komu?), **-och** (o kom?), **-mi** ან **-ami** (s kým?). მათი ზედსართავები -ých, -ým, -ými-ზე ბოლოვდება."
+    ]
+  },
+  "b1-u1-l20.grammar-people-every-case.table.head": {
+    "en": [
+      "question",
+      "cudzinci",
+      "obyvatelia"
+    ],
+    "t": [
+      "კითხვა",
+      "cudzinci",
+      "obyvatelia"
+    ]
+  },
+  "b1-u1-l20.grammar-people-every-case.table.rows": {
+    "en": [
+      [
+        "koho? čoho?",
+        "cudzinc**ov**",
+        "obyvateľ**ov**"
+      ],
+      [
+        "komu?",
+        "cudzinc**om**",
+        "obyvateľ**om**"
+      ],
+      [
+        "o kom?",
+        "o cudzinc**och**",
+        "o obyvateľ**och**"
+      ],
+      [
+        "s kým?",
+        "s cudzinc**ami**",
+        "s obyvateľ**mi**"
+      ]
+    ],
+    "t": [
+      [
+        "koho? čoho?",
+        "cudzinc**ov**",
+        "obyvateľ**ov**"
+      ],
+      [
+        "komu?",
+        "cudzinc**om**",
+        "obyvateľ**om**"
+      ],
+      [
+        "o kom?",
+        "o cudzinc**och**",
+        "o obyvateľ**och**"
+      ],
+      [
+        "s kým?",
+        "s cudzinc**ami**",
+        "s obyvateľ**mi**"
+      ]
+    ]
+  },
+  "b1-u1-l20.grammar-people-every-case.examples": {
+    "en": [
+      "At the office we met English and Italian people.",
+      "We talked about Slovak politicians."
+    ],
+    "t": [
+      "დაწესებულებაში ინგლისელებსაც და იტალიელებსაც შევხვდით.",
+      "სლოვაკ პოლიტიკოსებზე ვლაპარაკობდით."
+    ]
+  },
+  "b1-u1-l20.fill-na-cudzineckej-policii-pracuju.en": {
+    "en": "Nice officials work at the foreign police.",
+    "t": "უცხოელთა პოლიციაში სასიამოვნო მოხელეები მუშაობენ."
+  },
+  "b1-u1-l20.fill-na-cudzineckej-policii-pracuju.why": {
+    "en": "Men as the subject: -ík → **-íci**, like Slovák → Slováci.",
+    "t": "კაცები ქვემდებარედ: -ík → **-íci**, როგორც Slovák → Slováci."
+  },
+  "b1-u1-l20.fill-na-policii-cakalo-vela.en": {
+    "en": "Lots of foreigners were waiting at the police station.",
+    "t": "პოლიციაში ბევრი უცხოელი ელოდებოდა."
+  },
+  "b1-u1-l20.fill-na-policii-cakalo-vela.why": {
+    "en": "After **veľa**, the genitive plural: **cudzincov**, and the verb ends in -lo.",
+    "t": "**veľa**-ს შემდეგ genitív-ის (ნათესაობითი ბრუნვის) მრავლობითი: **cudzincov**, ზმნა კი -lo-ზე ბოლოვდება."
+  },
+  "b1-u1-l20.fill-medzi-zahranicnymi-absolventmi.en": {
+    "en": "Among the graduates from abroad there were English and Italian people too.",
+    "t": "უცხოელ კურსდამთავრებულებს შორის ინგლისელებიც და იტალიელებიც იყვნენ."
+  },
+  "b1-u1-l20.fill-medzi-zahranicnymi-absolventmi.why": {
+    "en": "They're the subject, and nationalities in -an take **-ia**: **Angličania**.",
+    "t": "ისინი ქვემდებარეა, -an-ზე დაბოლოებული ეროვნებები კი **-ia**-ს იღებენ: **Angličania**."
+  },
+  "b1-u1-l20.fill-uradnicka-hovori-s.en": {
+    "en": "The official speaks English and German with foreigners.",
+    "t": "მოხელე უცხოელებს ინგლისურად და გერმანულად ელაპარაკება."
+  },
+  "b1-u1-l20.fill-uradnicka-hovori-s.why": {
+    "en": "**S** takes the instrumental, and these plurals end in **-ami**: s **cudzincami**.",
+    "t": "**S** inštrumentál-ს (მოქმედებით ბრუნვას) მოითხოვს, და ეს მრავლობითი **-ami**-ზე ბოლოვდება: s **cudzincami**."
+  },
+  "b1-u1-l20.fill-lucia-pise-clanok-o.en": {
+    "en": "Lucia is writing an article about young entrepreneurs.",
+    "t": "ლუცია ახალგაზრდა მეწარმეებზე სტატიას წერს."
+  },
+  "b1-u1-l20.fill-lucia-pise-clanok-o.why": {
+    "en": "**O** (about) takes the locative, plural **-och**: o mladých **podnikateľoch**.",
+    "t": "**O** („შესახებ“) lokál-ს (ადგილობით ბრუნვას) მოითხოვს, მრავლობითში **-och**: o mladých **podnikateľoch**."
+  },
+  "b1-u1-l20.choice-sudcovia-a-politici.question": {
+    "en": "Which is correct?",
+    "t": "რომელია სწორი?"
+  },
+  "b1-u1-l20.choice-sudcovia-a-politici.why": {
+    "en": "Sudca ends in -a, so it takes **-ovia**: sudcovia. Politik changes k to c and takes -i: **politici**.",
+    "t": "Sudca -a-ზე ბოლოვდება, ამიტომ **-ovia**-ს იღებს: sudcovia. Politik k-ს c-დ ცვლის და -i-ს იღებს: **politici**."
+  },
+  "b1-u1-l20.build-obcania-eu-nepotrebuju.prompt": {
+    "en": "EU citizens don't need a residence permit.",
+    "t": "ევროკავშირის მოქალაქეებს ბინადრობის ნებართვა არ სჭირდებათ."
+  },
+  "b1-u1-l20.build-obcania-eu-nepotrebuju.traps": {
+    "en": [
+      "They're the subject: občan takes **-ia**, **občania**.",
+      "Don't need: **ne**potrebujú."
+    ],
+    "t": [
+      "ისინი ქვემდებარეა: občan **-ia**-ს იღებს, **občania**.",
+      "„არ სჭირდებათ“: **ne**potrebujú."
+    ]
+  },
+  "b1-u1-l20.fill-firma-posiela-vyplatu.en": {
+    "en": "The company pays all its employees on the tenth.",
+    "t": "ფირმა ყველა თანამშრომელს ხელფასს ათში ურიცხავს."
+  },
+  "b1-u1-l20.fill-firma-posiela-vyplatu.why": {
+    "en": "To whom? The dative plural ends in **-om**: všetkým **zamestnancom**.",
+    "t": "ვის? datív-ის (მიცემითი ბრუნვის) მრავლობითი **-om**-ზე ბოლოვდება: všetkým **zamestnancom**."
+  },
+  "b1-u1-l20.choice-luciina-anketa.question": {
+    "en": "Lucia's poll of the faculty's foreign students. Which group is the biggest?",
+    "t": "ლუციას გამოკითხვა ფაკულტეტის უცხოელ სტუდენტებში. რომელი ჯგუფია ყველაზე დიდი?"
+  },
+  "b1-u1-l20.choice-luciina-anketa.options": {
+    "en": [
+      "The English.",
+      "The Italians.",
+      "The French."
+    ],
+    "t": [
+      "ინგლისელები.",
+      "იტალიელები.",
+      "ფრანგები."
+    ]
+  },
+  "b1-u1-l20.build-medzi-zamestnancami-firmy.answers": {
+    "en": [
+      "There are foreigners among the company's employees too.",
+      "There are also foreigners among the company's employees.",
+      "Among the company's employees there are also foreigners."
+    ],
+    "t": [
+      "ფირმის თანამშრომლებს შორის უცხოელებიც არიან.",
+      "ფირმის თანამშრომლებს შორის არიან უცხოელებიც.",
+      "უცხოელებიც არიან ფირმის თანამშრომლებს შორის."
+    ]
+  },
+  "b1-u1-l20.build-medzi-zamestnancami-firmy.distractors": {
+    "en": [
+      "customers",
+      "no"
+    ],
+    "t": [
+      "კლიენტებს",
+      "არ"
+    ]
+  },
+  "b1-u1-l20.fill-bratislava-ma-viac-ako.en": {
+    "en": "Bratislava has more than four hundred thousand inhabitants.",
+    "t": "ბრატისლავას ოთხას ათასზე მეტი მცხოვრები ჰყავს."
+  },
+  "b1-u1-l20.fill-bratislava-ma-viac-ako.why": {
+    "en": "After a number from five up, and tisíc, the genitive plural: **obyvateľov**.",
+    "t": "ხუთიდან ზემოთ რიცხვისა და tisíc-ის შემდეგ genitív-ის (ნათესაობითი ბრუნვის) მრავლობითი: **obyvateľov**."
+  },
+  "b1-u1-l20.speak-uradnici-boli-velmi.en": {
+    "en": "The officials were very nice.",
+    "t": "მოხელეები ძალიან თავაზიანები იყვნენ."
+  },
+  "b1-u1-pisanie.titleEn": {
+    "en": "Written practice",
+    "t": "წერითი ვარჯიში"
+  },
+  "b1-u1-pisanie.listen-martina-promovala-v.en": {
+    "en": "Martina graduated in October.",
+    "t": "მარტინამ დიპლომი ოქტომბერში აიღო."
+  },
+  "b1-u1-pisanie.listen-prajem-ti-vela.en": {
+    "en": "I wish you every success at work.",
+    "t": "გისურვებ დიდ წარმატებებს სამსახურში."
+  },
+  "b1-u1-pisanie.listen-vacsina-absolventov-si.en": {
+    "en": "Most graduates found a job.",
+    "t": "კურსდამთავრებულების უმეტესობამ სამსახური იპოვა."
+  },
+  "b1-u1-pisanie.listen-v-juni-mame-statnice.en": {
+    "en": "We've got our state exams in June.",
+    "t": "ივნისში სახელმწიფო გამოცდები გვაქვს."
+  },
+  "b1-u1-pisanie.listen-nemam-ani-cas.en": {
+    "en": "I've got neither time nor money.",
+    "t": "არც დრო მაქვს, არც ფული."
+  },
+  "b1-u1-pisanie.listen-uchadzam-sa-o-miesto.en": {
+    "en": "I'm applying for the post of assistant.",
+    "t": "ასისტენტის თანამდებობაზე განაცხადს ვაკეთებ."
+  },
+  "b1-u1-pisanie.listen-ake-je-vase-cislo.en": {
+    "en": "What's your account number?",
+    "t": "რა არის თქვენი ანგარიშის ნომერი?"
+  },
+  "b1-u1-l21.titleEn": {
+    "en": "Review",
+    "t": "გამეორება"
+  },
+  "b1-u1-l21.match-promocia-uchadzac.pairs": {
+    "en": [
+      "graduation ceremony",
+      "applicant",
+      "notice",
+      "form",
+      "state exams"
+    ],
+    "t": [
+      "დიპლომების გადაცემის ცერემონია",
+      "კანდიდატი",
+      "წასვლის განცხადება",
+      "ბლანკი",
+      "სახელმწიფო გამოცდები"
+    ]
+  },
+  "b1-u1-l21.fill-prajem-ti-vela-zdravia.en": {
+    "en": "I wish you good health and happiness.",
+    "t": "გისურვებ ჯანმრთელობას და ბედნიერებას."
+  },
+  "b1-u1-l21.fill-prajem-ti-vela-zdravia.why": {
+    "en": "After **veľa**, the genitive: zdravie → **zdravia**.",
+    "t": "**veľa**-ს შემდეგ genitív (ნათესაობითი ბრუნვა) მოდის: zdravie → **zdravia**."
+  },
+  "b1-u1-l21.choice-moja-asistentka-je.question": {
+    "en": "Why is Mr Hudák looking for an assistant?",
+    "t": "რატომ ეძებს ბატონი ჰუდაკი ასისტენტს?"
+  },
+  "b1-u1-l21.choice-moja-asistentka-je.options": {
+    "en": [
+      "His assistant is on parental leave.",
+      "His assistant has left the firm.",
+      "His assistant is ill."
+    ],
+    "t": [
+      "მისი ასისტენტი დეკრეტულ შვებულებაშია.",
+      "მისმა ასისტენტმა ფირმა დატოვა.",
+      "მისი ასისტენტი ავადაა."
+    ]
+  },
+  "b1-u1-l21.fill-tento-rok-promovalo-o.en": {
+    "en": "There were two fewer graduates from abroad this year.",
+    "t": "წელს უცხოელი კურსდამთავრებულები ორით ნაკლები იყო."
+  },
+  "b1-u1-l21.fill-tento-rok-promovalo-o.why": {
+    "en": "By how many people: **o** + the object form, and two men or a mixed group is **dvoch**.",
+    "t": "რამდენი ადამიანით: **o** + ობიექტის ფორმა, ორი კაცი ან შერეული ჯგუფი კი არის **dvoch**."
+  },
+  "b1-u1-l21.build-nemam-vobec-ziadnu.prompt": {
+    "en": "I've got no experience at all.",
+    "t": "საერთოდ არანაირი გამოცდილება არ მაქვს."
+  },
+  "b1-u1-l21.build-nemam-vobec-ziadnu.traps": {
+    "en": [
+      "**Vôbec** and žiadny need a negative verb: **nemám**.",
+      "Not at all is **vôbec**; aspoň means “at least”."
+    ],
+    "t": [
+      "**Vôbec**-სა და žiadny-ს უარყოფითი ზმნა სჭირდება: **nemám**.",
+      "„საერთოდ (არ)“ არის **vôbec**; aspoň ნიშნავს „სულ მცირე“."
+    ]
+  },
+  "b1-u1-l21.fill-uchadzac-je-ten.en": {
+    "en": "An applicant is someone who is applying for a job.",
+    "t": "კანდიდატი ის არის, ვინც სამუშაოზე განაცხადს აკეთებს."
+  },
+  "b1-u1-l21.fill-uchadzac-je-ten.why": {
+    "en": "A person: **ten, kto**. Čo is for things, kde for places.",
+    "t": "ადამიანი: **ten, kto**. Čo ნივთებისთვისაა, kde ადგილებისთვის."
+  },
+  "b1-u1-l21.choice-brigady-som-si-predtym.question": {
+    "en": "How did Emma find student jobs before?",
+    "t": "ადრე როგორ პოულობდა ემა დროებით სამუშაოებს?"
+  },
+  "b1-u1-l21.choice-brigady-som-si-predtym.options": {
+    "en": [
+      "Through a temp agency for students.",
+      "Through the job centre.",
+      "Through her university."
+    ],
+    "t": [
+      "სტუდენტების დროებითი დასაქმების სააგენტოს მეშვეობით.",
+      "დასაქმების სამსახურის მეშვეობით.",
+      "თავისი უნივერსიტეტის მეშვეობით."
+    ]
+  },
+  "b1-u1-l21.fill-lucia-pise-bakalarsku-a-emma.en": {
+    "en": "Lucia is writing her bachelor's thesis, and so is Emma.",
+    "t": "ლუცია საბაკალავრო ნაშრომს წერს, ემაც."
+  },
+  "b1-u1-l21.fill-lucia-pise-bakalarsku-a-emma.why": {
+    "en": "At the end it's **tiež**. Aj stands before the word it adds.",
+    "t": "ბოლოს **tiež** დგება. Aj იმ სიტყვის წინ დგება, რომელსაც ამატებს."
+  },
+  "b1-u1-l21.fill-chodte-na-dvadsatpatku.en": {
+    "en": "Please go to room 25, on the second floor.",
+    "t": "მიდით, თუ შეიძლება, ოცდამეხუთე ოთახში, მესამე სართულზე."
+  },
+  "b1-u1-l21.fill-chodte-na-dvadsatpatku.why": {
+    "en": "**Na** for where to takes the object form: na **dvadsaťpäťku**.",
+    "t": "**Na** „საით?“-ის მნიშვნელობით ობიექტის ფორმას მოითხოვს: na **dvadsaťpäťku**."
+  },
+  "b1-u1-l21.build-pan-hudak-pozval-dvoch.prompt": {
+    "en": "Mr Hudák invited two candidates.",
+    "t": "ბატონმა ჰუდაკმა ორი კანდიდატი მოიწვია."
+  },
+  "b1-u1-l21.build-pan-hudak-pozval-dvoch.traps": {
+    "en": [
+      "As the object, two men is **dvoch**.",
+      "Men as the object take **-ov**: **uchádzačov**."
+    ],
+    "t": [
+      "ობიექტად ორი კაცი არის **dvoch**.",
+      "კაცები ობიექტად **-ov**-ს იღებენ: **uchádzačov**."
+    ]
+  },
+  "b1-u1-l21.fill-martina-v-oktobri.en": {
+    "en": "Martina graduated in October.",
+    "t": "მარტინამ დიპლომი ოქტომბერში აიღო."
+  },
+  "b1-u1-l21.fill-martina-v-oktobri.why": {
+    "en": "October has passed, and promovať has one form for both aspects: the past **promovala**.",
+    "t": "ოქტომბერი უკვე გავიდა, promovať-ს კი ორივე ასპექტისთვის ერთი ფორმა აქვს: წარსული **promovala**."
+  },
+  "b1-u1-l21.choice-martina-hovori-nielen.question": {
+    "en": "What does Martina speak?",
+    "t": "რა ენებზე ლაპარაკობს მარტინა?"
+  },
+  "b1-u1-l21.choice-martina-hovori-nielen.options": {
+    "en": [
+      "English and German.",
+      "Only English.",
+      "Neither English nor German."
+    ],
+    "t": [
+      "ინგლისურად და გერმანულად.",
+      "მხოლოდ ინგლისურად.",
+      "არც ინგლისურად, არც გერმანულად."
+    ]
+  },
+  "b1-u1-l21.choice-martina-hovori-nielen.why": {
+    "en": "**Nielen …, ale aj** = not only …, but also: both languages.",
+    "t": "**Nielen …, ale aj** = არა მარტო …, არამედ: ორივე ენაზე."
+  },
+  "b1-u1-l21.fill-na-urade-prace-cakali-traja.en": {
+    "en": "Three job seekers were waiting at the job centre.",
+    "t": "დასაქმების სამსახურში სამი სამუშაოს მაძიებელი ელოდებოდა."
+  },
+  "b1-u1-l21.fill-na-urade-prace-cakali-traja.why": {
+    "en": "They're the subject, so men take -i: traja **uchádzači**.",
+    "t": "ისინი ქვემდებარეა, ამიტომ კაცები -i-ს იღებენ: traja **uchádzači**."
+  },
+  "b1-u1-l21.speak-ty-to-zvladnes.en": {
+    "en": "You can do it!",
+    "t": "შენ ამას შეძლებ!"
+  },
+  "b1-u1-l21.build-emma-podpisala-zmluvu.answers": {
+    "en": [
+      "Emma signed a contract for twenty hours a week."
+    ],
+    "t": [
+      "ემამ კვირაში ოც საათზე ხელშეკრულებას მოაწერა ხელი.",
+      "ემამ ხელშეკრულებას მოაწერა ხელი კვირაში ოც საათზე.",
+      "ემამ კვირაში ოც საათზე ხელშეკრულება გააფორმა.",
+      "ემამ ხელშეკრულება გააფორმა კვირაში ოც საათზე."
+    ]
+  },
+  "b1-u1-l21.build-emma-podpisala-zmluvu.distractors": {
+    "en": [
+      "read",
+      "month"
+    ],
+    "t": [
+      "წაიკითხა",
+      "თვეში"
+    ]
+  },
+  "b1-u1-l21.choice-tak-vela-stastia-na.question": {
+    "en": "What does Emma ask Martina to do?",
+    "t": "რას სთხოვს ემა მარტინას?"
+  },
+  "b1-u1-l21.choice-tak-vela-stastia-na.options": {
+    "en": [
+      "Keep in touch.",
+      "Phone the radio station.",
+      "Come to the office."
+    ],
+    "t": [
+      "რომ კავშირზე იყოს.",
+      "რომ რადიოში დარეკოს.",
+      "რომ ოფისში მოვიდეს."
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.titleEn": {
+    "en": "What comes after graduation?",
+    "t": "დიპლომის აღების შემდეგ რა?"
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
+    "en": [
+      "Did Martina get the job after her first interview?",
+      "How long did Martina wait at the job centre on Monday?",
+      "Why couldn't Martina register on Monday?",
+      "Is Martina confident that she'll find a job?",
+      "According to Martina, what does a student job give you?"
+    ],
+    "t": [
+      "მარტინამ პირველი გასაუბრების შემდეგ სამსახური მიიღო?",
+      "ორშაბათს რამდენ ხანს ელოდა მარტინა დასაქმების სამსახურში?",
+      "რატომ ვერ დადგა მარტინა ორშაბათს აღრიცხვაზე?",
+      "დარწმუნებულია მარტინა, რომ სამსახურს იპოვის?",
+      "მარტინას აზრით, რას აძლევს სტუდენტს დროებითი სამუშაო?"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
+    "en": [
+      "almost two hours",
+      "about ten minutes",
+      "the whole day"
+    ],
+    "t": [
+      "თითქმის ორი საათი",
+      "დაახლოებით ათი წუთი",
+      "მთელი დღე"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
+    "en": [
+      "She didn't have her school-leaving certificate with her.",
+      "She didn't have her ID card with her.",
+      "The job centre was closed."
+    ],
+    "t": [
+      "ატესტატი თან არ ჰქონდა.",
+      "პირადობის მოწმობა თან არ ჰქონდა.",
+      "დასაქმების სამსახური დაკეტილი იყო."
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+    "en": [
+      "money and experience",
+      "money, but no experience",
+      "neither money nor experience"
+    ],
+    "t": [
+      "ფულსაც და გამოცდილებასაც",
+      "ფულს, მაგრამ არა გამოცდილებას",
+      "არც ფულს, არც გამოცდილებას"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
+    "en": [
+      "would advise (poradiť = to give advice)",
+      "a few",
+      "experience: what you learn by doing something yourself"
+    ],
+    "t": [
+      "ურჩევდი (poradiť = რჩევის მიცემა)",
+      "რამდენიმე",
+      "გამოცდილება: ის, რასაც რამის თვითონ კეთებით სწავლობთ"
+    ]
+  },
+  "b1-u1-citanie-email-martine.titleEn": {
+    "en": "An e-mail to Martina",
+    "t": "მეილი მარტინას"
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions": {
+    "en": [
+      "How much did Emma change in Martina's cover letter?",
+      "Was Emma the only woman Mr Hudák invited for an interview?",
+      "Was Emma nervous before her interview?",
+      "How long did Emma wait for Mr Hudák's answer after her interview?",
+      "Who waited longer at an office?",
+      "Does Emma already know when Martina's interview is?"
+    ],
+    "t": [
+      "რამდენი რამ შეცვალა ემამ მარტინას სამოტივაციო წერილში?",
+      "ემა ერთადერთი ქალი იყო, ვინც ბატონმა ჰუდაკმა გასაუბრებაზე დაიბარა?",
+      "ღელავდა ემა გასაუბრების წინ?",
+      "გასაუბრების შემდეგ რამდენ ხანს ელოდა ემა ბატონ ჰუდაკის პასუხს?",
+      "ვინ ელოდა უფრო დიდხანს დაწესებულებაში?",
+      "ემამ უკვე იცის, როდის აქვს მარტინას გასაუბრება?"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
+    "en": [
+      "only two words",
+      "almost all of it",
+      "nothing at all"
+    ],
+    "t": [
+      "მხოლოდ ორი სიტყვა",
+      "თითქმის ყველაფერი",
+      "საერთოდ არაფერი"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
+    "en": [
+      "about a day",
+      "until Friday",
+      "a whole week"
+    ],
+    "t": [
+      "დაახლოებით ერთი დღე",
+      "პარასკევამდე",
+      "მთელი კვირა"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
+    "en": [
+      "Martina, at the job centre",
+      "Emma, at the foreign police",
+      "Neither: they waited just as long"
+    ],
+    "t": [
+      "მარტინა, დასაქმების სამსახურში",
+      "ემა, უცხოელთა პოლიციაში",
+      "არც ერთი: ორივე ერთნაირ ხანს ელოდა"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.glosses": {
+    "en": [
+      "parental (na rodičovskej dovolenke = on parental leave)"
+    ],
+    "t": [
+      "მშობლის (na rodičovskej dovolenke = დეკრეტულ შვებულებაში)"
+    ]
+  }
+}

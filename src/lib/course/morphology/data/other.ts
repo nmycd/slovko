@@ -120,6 +120,7 @@ hocikde adverb
 hocikedy adverb
 inak adverb
 inokedy adverb
+jednoduchšie adverb <jednoduchý
 kadiaľ adverb
 kamkoľvek adverb
 karaoke noun
@@ -205,6 +206,7 @@ pol numeral
 polooblačno adverb
 pomaly adverb <pomalý
 poobede adverb
+potichu adverb
 potom adverb
 pozajtra adverb
 počas preposition
@@ -212,6 +214,8 @@ predtým adverb
 prekrásne adverb
 pozor interjection
 personálne adverb <personálny
+profesionálne adverb <profesionálny
+pár numeral
 odkedy adverb
 odvtedy adverb
 omnoho adverb
@@ -258,6 +262,7 @@ sucho adverb <suchý
 super interjection
 síce particle
 tak adverb
+takto adverb
 tam adverb
 teraz adverb
 teplo adverb <teplý

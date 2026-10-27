@@ -212,9 +212,27 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   around you, shop words that sit only in an English note, clothes, the
   neighbouring countries). The owner should first confirm or reject the 49
   skips the review proposed, in `research/comparison/kk1/decisions.tsv` (local).
-- **B1** has its slot (October 2026) but no units yet, and is kept to staff
-  (`earlyAccess: "staff"` in `src/lib/course/courses.ts`): testers see its tab
-  say "coming soon", as before, and can't open it. **The driving-exam course** is a "coming soon" page.
+- **B1 is written, not launched (October 2026).** Ten units, 270 lessons (20 of
+  them reading) and about 3,900 exercises, written, reviewed, edited and
+  translated by AI through the one-pass pipeline (CONTENT-PIPELINE.md). It is kept
+  to staff (`earlyAccess: "staff"` in `src/lib/course/courses.ts`): testers see
+  its tab say "coming soon" and can't open it. What's open:
+  - **The 20 reading texts are drafts,** two a unit, waiting for the owner's
+    approval.
+  - **No pictures or audio yet.** Both are paid stages and wait for the owner's
+    yes on a cost estimate.
+  - **Questions for the owner** in `research/b1-plan/owner-questions.md`
+    (local): Emma's surname, Walsh; Emma and Lucia both graduating in July;
+    Jánošík in unit 8, a national legend where the book's lesson uses real
+    criminals (keep him, or an invented outlaw?).
+  - **No native speaker has checked** its Slovak or its four translations.
+    Questions per language in `research/b1-plan/translation-notes-<lang>.md`
+    (local).
+  - **Word-table generator bugs** found on the way (genitive plurals that ignore
+    the rhythmic law, -stk stems, plural-only nouns, -mmi in the instrumental,
+    a participle rule): `research/b1-plan/followups.md` (local). B1's words were
+    given outright; the rules in `src/lib/course/morphology/` are unchanged.
+- **The driving-exam course** is a "coming soon" page.
 - **A2 launched as-is (October 2026).** Ten units, 181 lessons, written and
   reviewed by AI through the one-pass pipeline (CONTENT-PIPELINE.md): coverage
   gate and review per unit, an editorial pass, and per-language terms and

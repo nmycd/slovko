@@ -219,7 +219,7 @@ dohoda       žena
 dojem        dub          dojmu
 doklad       dub          dokladu
 dolina       žena
-dom          dub          domu
+dom          dub          domu       ·          Ipl=domami
 doktor       chlap
 doktorka     žena         ·          ·          p
 domácnosť    kosť
@@ -677,6 +677,7 @@ nos          dub          nosa
 notebook     dub          notebooku
 novinár      chlap
 novinárka    žena         ·          ·          p
+novinka      žena         ·          ·          Gpl=noviniek
 novostavba   žena
 nuda         žena
 nula         žena
@@ -1159,6 +1160,7 @@ semester     stroj        semestra
 seminár      stroj        seminára
 sen          dub          snu
 servis       dub          servisu
+segra        žena         ·          ·          p
 sesternica   ulica        ·          ·          p
 sestrička    žena         ·          ·          p
 sever        dub          severu
@@ -1247,7 +1249,7 @@ striebro     mesto
 strih        dub          strihu
 strihač      chlap
 strihačka    žena         ·          ·          p
-strom        dub          stromu
+strom        dub          stromu     ·          Ipl=stromami
 stromček     dub          stromčeka
 stránka      žena
 strýko       chlap        strýka     strýkovia
@@ -1350,6 +1352,7 @@ tréning      dub          tréningu
 tuk          dub          tuku
 turista      hrdina       ·          turisti
 turistika    žena
+turistka     žena         ·          ·          Gpl=turistiek p
 turizmus     dub          turizmu
 tvar         dub          tvaru
 tvaroh       dub          tvarohu
@@ -1500,6 +1503,7 @@ znamienko    mesto
 známka       žena
 zodpovednosť kosť
 zostatok     dub          zostatku
+zošit        dub          zošita
 zoznam       dub          zoznamu
 zručnosť     kosť
 zrúcanina    žena
@@ -1510,7 +1514,7 @@ zvuk         dub          zvuku
 zvyk         dub          zvyku
 zábava       žena
 záchod       dub          záchoda
-záhrada      žena
+záhrada      žena         ·          ·          Gpl=záhrad
 záhradka     žena
 zájazd       dub          zájazdu
 zákaz        dub          zákazu

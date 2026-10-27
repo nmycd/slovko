@@ -81,6 +81,12 @@ newgrange    G.sg=newgrange L.sg=newgrange
 verdi        G.sg=verdiho D.sg=verdimu I.sg=verdim
 rasťo        G.sg=rasťa D.sg=rasťovi N.pl=rasťovia
 šimkovci     N.pl=šimkovci G.pl=šimkovcov L.pl=šimkovcoch I.pl=šimkovcami
+strom        I.pl=stromami
+dom          I.pl=domami
+záhrada      G.pl=záhrad
+novinka      G.pl=noviniek
+turistka     G.pl=turistiek
+dublin       G.sg=dublinu/dublina L.sg=dubline
 ? štefánikovej štefánik
 ? karlova karol
 ? bariným bara
@@ -94,6 +100,7 @@ otcov        m.N.sg=otcov m.G.sg=otcovho m.D.sg=otcovmu f.N.sg=otcova f.A.sg=otc
 mamin        m.N.sg=mamin m.G.sg=maminho f.N.sg=mamina f.A.sg=maminu N.pl=mamine G.pl=maminých
 bohatý       cmp.m.N.sg=bohatší cmp.f.N.sg=bohatšia
 vriaci       m.G.sg=vriaceho f.N.sg=vriaca f.G.sg=vriacej
+jednoduchý   cmp.m.N.sg=jednoduchší cmp.n.N.sg=jednoduchšie
 
 # Verbs.
 volať        inf=volať pres.1sg=volám pres.2sg=voláš pres.3sg=volá pres.1pl=voláme pres.2pl=voláte pres.3pl=volajú past.m=volal past.f=volala past.n=volalo past.pl=volali imp.2sg=volaj imp.1pl=volajme imp.2pl=volajte

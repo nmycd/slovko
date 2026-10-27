@@ -121,6 +121,24 @@ know Russian, but never rely on it: every explanation must make sense without it
 | Bratislava, Košice | Братислава, Кошиці | Братислава, Кошице | Bratislava, Koshitse | ბრატისლავა, კოშიცე |
 | Slovensko / slovenčina | Словаччина / словацька | Словакия / словацкий | Slovakiya / slovak tili | სლოვაკეთი / სლოვაკური |
 | Írsko | Ірландія | Ирландия | Irlandiya | ირლანდია |
+| Bara (Barbora) | Бара (Барбора) | Бара (Барбора) | Bara (Barbora) | ბარა (ბარბორა) |
+| pani Bednárová, pán Bednár, Bednárovci | пані Беднарова, пан Беднар, Беднари | госпожа Беднарова, пан Беднар, Беднары | Bednarova xonim, janob Bednar, Bednarlar | ქალბატონი ბედნაროვა, ბატონი ბედნარი, ბედნარები |
+| Rasťo | Растьо | Растё | Rastyo | რასტიო |
+| pán Mráz, pán Mikula | пан Мраз, пан Мікула | пан Мраз, пан Микула | janob Mraz, janob Mikula | ბატონი მრაზი, ბატონი მიკულა |
+| Emma Walsh, pani Walshová, Walshovci (the Walshes) | Емма Волш, пані Волш, Волші | Эмма Уолш, госпожа Уолш, Уолши | Emma Uolsh, Uolsh xonim, Uolshlar | ემა უოლში, ქალბატონი უოლში, უოლშები |
+| Ing. Ľubomír Hudák, Ľubo | інженер Любомір Гудак, Любо | инженер Любомир Гудак, Любо | muhandis Lyubomir Hudak, Lyubo | ინჟინერი ლიუბომირ ჰუდაკი, ლიუბო |
+| Bistro Helena | бістро «Гелена» | бистро «Гелена» | «Helena» bistrosi | ბისტრო „ჰელენა“ |
+| Bodka (the student magazine) | журнал «Бодка» | журнал «Бодка» | «Bodka» jurnali | ჟურნალი „ბოდკა“ |
+| Karlova Ves, Rača, Dúbravka, Petržalka | Карлова Вес, Рача, Дубравка, Петржалка | Карлова-Вес, Рача, Дубравка, Петржалка | Karlova Ves, Racha, Dubravka, Petrjalka | კარლოვა ვესი, რაჩა, დუბრავკა, პეტრჟალკა |
+| Levoča, Spiš, Bojnice | Левоча, Спиш, Бойниці | Левоча, Спиш, Бойнице | Levocha, Spish, Boynitse | ლევოჩა, სპიში, ბოინიცე |
+| Malá Fatra, Chleb, Vrátna dolina | Мала Фатра, гора Хлеб, долина Вратна | Малая Фатра, гора Хлеб, долина Вратна | Kichik Fatra, Xleb choʻqqisi, Vratna vodiysi | მცირე ფატრა, მთა ხლები, ვრატნას ხეობა |
+| Liptov, Vlkolínec, Slovenský raj | Ліптов, Влколінець, Словацький рай | Липтов, Влколинец, Словацкий рай | Liptov, Vlkolinets, Slovak jannati | ლიპტოვი, ვლკოლინეცი, სლოვაკური სამოთხე |
+
+The rows from Bara down are B1's (October 2026), from its terms lists
+(`research/b1-plan/translation-terms-<lang>.md`, local), which also give their case
+forms. Bara's is Бари / Бары, never «Барин». Chleb and Bodka are names: not хліб,
+хлеб or «Крапка». None of the four languages adds -ová to Walsh; Walshová stays in
+Latin only on a card about the form. Georgian Rača is რაჩა, not the region რაჭა.
 
 ## Terminology
 

@@ -52,6 +52,35 @@ export const properNames = new Set([
   "bratislava",
   "slovensku",
   // (end of A2 unit 10)
+  // B1 unit 1
+  "martina",
+  // (end of B1 unit 1)
+  // B1 unit 2
+  "marekovi",
+  // (end of B1 unit 2)
+  // B1 unit 3
+  "bednárová",
+  "samko",
+  // (end of B1 unit 3)
+  // B1 unit 4
+  // (end of B1 unit 4)
+  // B1 unit 5
+  "bara",
+  // (end of B1 unit 5)
+  // B1 unit 6
+  // (end of B1 unit 6)
+  // B1 unit 7
+  "bednárová",
+  "samko",
+  // (end of B1 unit 7)
+  // B1 unit 8
+  "bednárová",
+  // (end of B1 unit 8)
+  // B1 unit 9
+  // (end of B1 unit 9)
+  // B1 unit 10
+  "žiline",
+  // (end of B1 unit 10)
 ]);
 
 /** Capitalised words that aren't names (holidays and the like): graded like any other word. */

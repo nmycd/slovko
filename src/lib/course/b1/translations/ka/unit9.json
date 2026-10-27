@@ -1,0 +1,4474 @@
+{
+  "b1-u9.titleEn": {
+    "en": "Slovakia today",
+    "t": "სლოვაკეთი დღეს"
+  },
+  "b1-u9.topics": {
+    "en": [
+      "A by-election in ujo Pavol's village",
+      "Kings, presidents and political systems",
+      "Parliament, the government and the ministries",
+      "Slovakia: the key facts",
+      "State symbols",
+      "Famous figures: life stories",
+      "Caring about politics, or not",
+      "An election campaign and a programme",
+      "A radio interview",
+      "Polling day and the result",
+      "Comparing Slovakia and Ireland"
+    ],
+    "t": [
+      "რიგგარეშე არჩევნები ბიძა პავოლის სოფელში",
+      "მეფეები, პრეზიდენტები და პოლიტიკური სისტემები",
+      "პარლამენტი, მთავრობა და სამინისტროები",
+      "სლოვაკეთი: მთავარი ფაქტები",
+      "სახელმწიფო სიმბოლოები",
+      "ცნობილი ადამიანები: ბიოგრაფიები",
+      "პოლიტიკით დაინტერესება და გულგრილობა",
+      "წინასაარჩევნო კამპანია და პროგრამა",
+      "ინტერვიუ რადიოში",
+      "არჩევნების დღე და შედეგი",
+      "სლოვაკეთისა და ირლანდიის შედარება"
+    ]
+  },
+  "b1-u9.grammar": {
+    "en": [
+      "Institutions named with the genitive: ministerstvo školstva, ministerstvo financií",
+      "How often: každý druhý rok, každé štyri roky, každých päť rokov",
+      "Aspect pairs by prefix and by suffix; verbs with both aspects or no perfective",
+      "Záleží mi na…; aby after je dôležité, treba, záleží mi na tom; namiesto toho, aby",
+      "Verbs and their cases: kandidovať za, hlasovať za / proti, zodpovedný za, mať spoločné s",
+      "Ktorý in every case, singular and plural",
+      "Conditions: pokiaľ, v prípade, že; keby som bol vedel"
+    ],
+    "t": [
+      "დაწესებულებების სახელები genitív-ით: ministerstvo školstva, ministerstvo financií",
+      "რამდენად ხშირად: každý druhý rok, každé štyri roky, každých päť rokov",
+      "ასპექტური წყვილები პრეფიქსით და სუფიქსით; ორასპექტიანი ზმნები და ზმნები სრული ასპექტის გარეშე",
+      "Záleží mi na…; aby — je dôležité, treba, záleží mi na tom-ის შემდეგ; namiesto toho, aby",
+      "ზმნები და მათი ბრუნვები: kandidovať za, hlasovať za / proti, zodpovedný za, mať spoločné s",
+      "Ktorý ყველა ბრუნვაში, მხოლობით და მრავლობით რიცხვში",
+      "პირობა: pokiaľ, v prípade, že; keby som bol vedel"
+    ]
+  },
+  "b1-u9-l1.titleEn": {
+    "en": "What's going on?",
+    "t": "რა ხდება?"
+  },
+  "b1-u9-l1.co-sa-deje.en": {
+    "en": "What's going on?",
+    "t": "რა ხდება?"
+  },
+  "b1-u9-l1.co-sa-deje.note": {
+    "en": "You know it from unit 3 (darí sa, deje sa). It asks about now; for something already over, ask **Čo sa stalo?** (What's happened?)",
+    "t": "მე-3 თავიდან იცით (darí sa, deje sa). ის ახლანდელზე კითხულობს; უკვე მომხდარზე იკითხეთ **Čo sa stalo?** (რა მოხდა?)"
+  },
+  "b1-u9-l1.choice-co-sa-deje-lucia.question": {
+    "en": "Emma comes home and finds Lucia laughing on the phone. What does she ask?",
+    "t": "ემა სახლში მოდის და ხედავს, რომ ლუცია ტელეფონზე ლაპარაკობს და იცინის. რას ეკითხება?"
+  },
+  "b1-u9-l1.choice-co-sa-deje-lucia.why": {
+    "en": "**Čo sa deje?** asks what's going on right now. Čo sa ti páči? asks what someone likes.",
+    "t": "**Čo sa deje?** იმას კითხულობს, რა ხდება ახლა. Čo sa ti páči? ნიშნავს „რა მოგწონს?“."
+  },
+  "b1-u9-l1.starosta.en": {
+    "en": "mayor (of a village or small town)",
+    "t": "მერი (სოფლის ან პატარა ქალაქის)"
+  },
+  "b1-u9-l1.starosta.note": {
+    "en": "A bigger town or a city has a **primátor**: primátor Bratislavy. Starosta ends in -a, but it's a man's word, like kolega.",
+    "t": "დიდ ქალაქს ჰყავს **primátor**: primátor Bratislavy (ბრატისლავის მერი). Starosta -a-ზე ბოლოვდება, მაგრამ მამრობითი სქესის სიტყვაა, როგორც kolega."
+  },
+  "b1-u9-l1.kandidovat-za-starostu.en": {
+    "en": "to stand for mayor",
+    "t": "მერობაზე კენჭის ყრა"
+  },
+  "b1-u9-l1.kandidovat-za-starostu.note": {
+    "en": "**kandidovať**: kandidujem, kandiduješ, kandiduje. **Za** takes the object form, so starosta becomes starost**u**. Someone who stands is a **kandidát** (kandidátka).",
+    "t": "**kandidovať**: kandidujem, kandiduješ, kandiduje. **Za** ობიექტის ფორმას მოითხოვს, ამიტომ starosta ხდება starost**u**. ვინც კენჭს იყრის, არის **kandidát** (ქალი: kandidátka), კანდიდატი."
+  },
+  "b1-u9-l1.choice-ujo-pavol-bude-kandidovat.question": {
+    "en": "Lucia has news from home. What is it?",
+    "t": "ლუციას სახლიდან ახალი ამბავი აქვს. რა ამბავია?"
+  },
+  "b1-u9-l1.choice-ujo-pavol-bude-kandidovat.options": {
+    "en": [
+      "Ujo Pavol is going to stand for mayor.",
+      "Ujo Pavol is the new mayor.",
+      "Ujo Pavol is going to vote for the mayor."
+    ],
+    "t": [
+      "ბიძა პავოლი მერობის კანდიდატი იქნება.",
+      "ბიძა პავოლი ახალი მერია.",
+      "ბიძა პავოლი მერის არჩევნებში ხმას მისცემს."
+    ]
+  },
+  "b1-u9-l1.fill-ujo-pavol-kandiduje-za.en": {
+    "en": "Ujo Pavol is standing for mayor.",
+    "t": "ბიძა პავოლი მერობაზე იყრის კენჭს."
+  },
+  "b1-u9-l1.fill-ujo-pavol-kandiduje-za.why": {
+    "en": "**Kandidovať za** takes the object form, and starosta changes -a to **-u**, as feminine words do: za **starostu**.",
+    "t": "**Kandidovať za** ობიექტის ფორმას მოითხოვს, starosta კი -a-ს **-u**-თი ცვლის, როგორც მდედრობითი სქესის სიტყვები: za **starostu**."
+  },
+  "b1-u9-l1.robis-si-zo-mna-srandu.en": {
+    "en": "Are you kidding me?",
+    "t": "მეხუმრები?"
+  },
+  "b1-u9-l1.robis-si-zo-mna-srandu.note": {
+    "en": "Informal: **robiť si srandu z** + the genitive = to make fun of, to joke about. A serious answer: **Nie, myslím to vážne.** (No, I mean it.)",
+    "t": "სასაუბრო: **robiť si srandu z** + genitív (ნათესაობითი ბრუნვა) = ვინმეზე ხუმრობა, დაცინვა. სერიოზული პასუხი: **Nie, myslím to vážne.** (არა, სერიოზულად ვამბობ.)"
+  },
+  "b1-u9-l1.choice-robis-si-srandu.question": {
+    "en": "Lucia says ujo Pavol is standing for mayor. Emma can't believe it. What does she say?",
+    "t": "ლუცია ამბობს, რომ ბიძა პავოლი მერობაზე იყრის კენჭს. ემას არ სჯერა. რას ამბობს?"
+  },
+  "b1-u9-l1.choice-robis-si-srandu.why": {
+    "en": "Surprise among friends: **Robíš si zo mňa srandu?** Nič sa nestalo answers an apology, and Teší ma is for meeting someone.",
+    "t": "გაკვირვება მეგობრებში: **Robíš si zo mňa srandu?** Nič sa nestalo ბოდიშზე პასუხია, Teší ma კი გაცნობისას ითქმის."
+  },
+  "b1-u9-l1.odstupit.en": {
+    "en": "to resign, to step down",
+    "t": "გადადგომა (თანამდებობიდან)"
+  },
+  "b1-u9-l1.odstupit.note": {
+    "en": "Starosta **odstúpil**, lebo je chorý. = The mayor has resigned because he's ill. It's done once, so it's perfective; the imperfective is odstupovať.",
+    "t": "Starosta **odstúpil**, lebo je chorý. = მერი გადადგა, რადგან ავადაა. ეს ერთხელ ხდება, ამიტომ სრული ასპექტია; უსრული ასპექტი: odstupovať."
+  },
+  "b1-u9-l1.volby.en": {
+    "en": "election, elections",
+    "t": "არჩევნები"
+  },
+  "b1-u9-l1.volby.note": {
+    "en": "Always plural: voľby **sú** v sobotu; of: do **volieb**. An early election like the one in ujo Pavol's village is **nové voľby**. Local ones are **komunálne voľby**, and there are **parlamentné** and **prezidentské** voľby too.",
+    "t": "ყოველთვის მრავლობითშია, ქართული „არჩევნების“ მსგავსად: voľby **sú** v sobotu (არჩევნები შაბათს არის); genitív: do **volieb** (არჩევნებამდე). რიგგარეშე არჩევნები, როგორიც ბიძა პავოლის სოფელშია, არის **nové voľby**. ადგილობრივი არჩევნებია **komunálne voľby**; არის **parlamentné** და **prezidentské** voľby-ც (საპარლამენტო და საპრეზიდენტო)."
+  },
+  "b1-u9-l1.build-starosta-odstupil-a.prompt": {
+    "en": "The mayor has resigned, and there'll be a new election in June.",
+    "t": "მერი გადადგა და ივნისში რიგგარეშე არჩევნები იქნება."
+  },
+  "b1-u9-l1.build-starosta-odstupil-a.traps": {
+    "en": [
+      "**Voľby** is always plural, so its verb is plural too: voľby **budú**.",
+      "He resigned once, and it's done: the perfective **odstúpil**. Odstupoval would describe a process."
+    ],
+    "t": [
+      "**Voľby** ყოველთვის მრავლობითშია, ამიტომ ზმნაც მრავლობითშია: voľby **budú**.",
+      "ერთხელ გადადგა და ეს დასრულებულია: სრული ასპექტი, **odstúpil**. Odstupoval პროცესს აღწერდა."
+    ]
+  },
+  "b1-u9-l1.volit.en": {
+    "en": "to vote, to elect",
+    "t": "არჩევა, ხმის მიცემა"
+  },
+  "b1-u9-l1.volit.note": {
+    "en": "volím, volíš, volí… **Kto môže voliť starostu?** Only the people who live in the village.",
+    "t": "volím, volíš, volí… **Kto môže voliť starostu?** (ვის შეუძლია მერის არჩევა?) მხოლოდ მათ, ვინც სოფელში ცხოვრობს."
+  },
+  "b1-u9-l1.choice-emma-nemoze-volit-tam.question": {
+    "en": "Can Emma vote in ujo Pavol's village?",
+    "t": "შეუძლია ემას ხმის მიცემა ბიძა პავოლის სოფელში?"
+  },
+  "b1-u9-l1.choice-emma-nemoze-volit-tam.options": {
+    "en": [
+      "No, because she doesn't live there.",
+      "Yes, because she's a student.",
+      "No, because she's working on Saturday."
+    ],
+    "t": [
+      "არა, რადგან იქ არ ცხოვრობს.",
+      "კი, რადგან სტუდენტია.",
+      "არა, რადგან შაბათს მუშაობს."
+    ]
+  },
+  "b1-u9-l1.nezavisly-kandidat.en": {
+    "en": "an independent candidate",
+    "t": "დამოუკიდებელი კანდიდატი"
+  },
+  "b1-u9-l1.nezavisly-kandidat.note": {
+    "en": "**nezávislý** = independent: ujo Pavol doesn't belong to any political party.",
+    "t": "**nezávislý** = დამოუკიდებელი: ბიძა პავოლი არც ერთ პოლიტიკურ პარტიას არ ეკუთვნის."
+  },
+  "b1-u9-l1.build-ujo-pavol-je-nezavisly.prompt": {
+    "en": "Ujo Pavol is an independent candidate.",
+    "t": "ბიძა პავოლი დამოუკიდებელი კანდიდატია."
+  },
+  "b1-u9-l1.build-ujo-pavol-je-nezavisly.traps": {
+    "en": [
+      "Ujo Pavol is a man, so the adjective takes **-ý**: nezávisl**ý**.",
+      "After **je**, the noun keeps its basic form: je **kandidát**. Kandidáta is the object form."
+    ],
+    "t": [
+      "ბიძა პავოლი კაცია, ამიტომ ზედსართავი **-ý**-ს იღებს: nezávisl**ý**.",
+      "**je**-ს შემდეგ არსებითი სახელი ძირითად ფორმაში რჩება: je **kandidát**. Kandidáta ობიექტის ფორმაა."
+    ]
+  },
+  "b1-u9-l1.match-starosta.pairs": {
+    "en": [
+      "mayor",
+      "election",
+      "to resign",
+      "to vote",
+      "independent candidate"
+    ],
+    "t": [
+      "მერი",
+      "არჩევნები",
+      "გადადგომა",
+      "არჩევა",
+      "დამოუკიდებელი კანდიდატი"
+    ]
+  },
+  "b1-u9-l1.listen-ujo-pavol-kandiduje.en": {
+    "en": "Ujo Pavol is standing for mayor.",
+    "t": "ბიძა პავოლი მერობაზე იყრის კენჭს."
+  },
+  "b1-u9-l1.speak-co-sa-deje-robis.en": {
+    "en": "What's going on? Are you joking?",
+    "t": "რა ხდება? ხუმრობ?"
+  },
+  "b1-u9-l2.titleEn": {
+    "en": "A king or a president?",
+    "t": "მეფე თუ პრეზიდენტი?"
+  },
+  "b1-u9-l2.prezident.en": {
+    "en": "president",
+    "t": "პრეზიდენტი"
+  },
+  "b1-u9-l2.prezident.note": {
+    "en": "Slovakia and Ireland both have one. The adjective is **prezidentský**, as in prezidentské voľby.",
+    "t": "სლოვაკეთსაც და ირლანდიასაც ჰყავს. ზედსართავი: **prezidentský**, როგორც prezidentské voľby (საპრეზიდენტო არჩევნები)."
+  },
+  "b1-u9-l2.kral.en": {
+    "en": "king",
+    "t": "მეფე"
+  },
+  "b1-u9-l2.kral.note": {
+    "en": "Ireland has no king: Írsko je **republika**, ako Slovensko. Britain has a king or a queen.",
+    "t": "ირლანდიას მეფე არ ჰყავს: Írsko je **republika**, ako Slovensko (ირლანდია რესპუბლიკაა, როგორც სლოვაკეთი). ბრიტანეთს მეფე ან დედოფალი ჰყავს."
+  },
+  "b1-u9-l2.choice-v-irsku-mate-krala.question": {
+    "en": "Does Ireland have a king?",
+    "t": "ჰყავს ირლანდიას მეფე?"
+  },
+  "b1-u9-l2.choice-v-irsku-mate-krala.options": {
+    "en": [
+      "No, Ireland is a republic.",
+      "Yes, Ireland has a king.",
+      "No, Ireland has a queen."
+    ],
+    "t": [
+      "არა, ირლანდია რესპუბლიკაა.",
+      "კი, ირლანდიას მეფე ჰყავს.",
+      "არა, ირლანდიას დედოფალი ჰყავს."
+    ]
+  },
+  "b1-u9-l2.hlava-statu.en": {
+    "en": "head of state",
+    "t": "სახელმწიფოს მეთაური"
+  },
+  "b1-u9-l2.hlava-statu.note": {
+    "en": "**štát** = state. With byť, a role often takes the instrumental: Prezident je **hlavou** štátu.",
+    "t": "**štát** = სახელმწიფო. byť-თან როლი ხშირად inštrumentál-შია (მოქმედებით ბრუნვაში): Prezident je **hlavou** štátu."
+  },
+  "b1-u9-l2.fill-prezident-je-hlavou.en": {
+    "en": "The president is the head of state.",
+    "t": "პრეზიდენტი სახელმწიფოს მეთაურია."
+  },
+  "b1-u9-l2.fill-prezident-je-hlavou.why": {
+    "en": "The head **of** the state: the genitive. Štát is a masculine thing that takes **-u**: hlava **štátu**.",
+    "t": "„სახელმწიფოს“ მეთაური: genitív (ნათესაობითი ბრუნვა). Štát მამრობითი სქესის უსულო სახელია, რომელიც **-u**-ს იღებს: hlava **štátu**."
+  },
+  "b1-u9-l2.obcan.en": {
+    "en": "citizen",
+    "t": "მოქალაქე"
+  },
+  "b1-u9-l2.obcan.note": {
+    "en": "Plural **občania**. Emma je írska **občianka**.",
+    "t": "მრავლობითი: **občania**. ქალი: Emma je írska **občianka**. (ემა ირლანდიის მოქალაქეა.)"
+  },
+  "b1-u9-l2.build-prezidenta-volia-obcania.prompt": {
+    "en": "The citizens elect the president.",
+    "t": "პრეზიდენტს მოქალაქეები ირჩევენ."
+  },
+  "b1-u9-l2.build-prezidenta-volia-obcania.traps": {
+    "en": [
+      "The president is the object here, and men take **-a**: volia **prezidenta**.",
+      "The citizens, **občania**, are more than one, so the verb is plural: **volia**."
+    ],
+    "t": [
+      "პრეზიდენტი აქ ობიექტია, მამრობითი სქესის სულიერი სახელები კი **-a**-ს იღებენ: volia **prezidenta**.",
+      "მოქალაქეები, **občania**, ბევრნი არიან, ამიტომ ზმნა მრავლობითშია: **volia**."
+    ]
+  },
+  "b1-u9-l2.aky-je-v-tom-rozdiel.en": {
+    "en": "What's the difference?",
+    "t": "რა განსხვავებაა?"
+  },
+  "b1-u9-l2.aky-je-v-tom-rozdiel.note": {
+    "en": "Or name the two: Aký je **rozdiel medzi** prezidentom **a** kráľom? After medzi, both take the instrumental.",
+    "t": "ან დაასახელეთ ორივე: Aký je **rozdiel medzi** prezidentom **a** kráľom? (რა განსხვავებაა პრეზიდენტსა და მეფეს შორის?) medzi-ს შემდეგ ორივე inštrumentál-შია (მოქმედებით ბრუნვაში)."
+  },
+  "b1-u9-l2.fill-rozdiel-medzi-prezidentom.en": {
+    "en": "What's the difference between a president and a king?",
+    "t": "რა განსხვავებაა პრეზიდენტსა და მეფეს შორის?"
+  },
+  "b1-u9-l2.fill-rozdiel-medzi-prezidentom.why": {
+    "en": "**Medzi** takes the instrumental, so both nouns end in **-om**: medzi prezident**om** a kráľ**om**.",
+    "t": "**Medzi** inštrumentál-ს (მოქმედებით ბრუნვას) მოითხოვს, ამიტომ ორივე სახელი **-om**-ზე ბოლოვდება: medzi prezident**om** a kráľ**om**."
+  },
+  "b1-u9-l2.vladnut.en": {
+    "en": "to rule, to reign",
+    "t": "მართვა, მეფობა"
+  },
+  "b1-u9-l2.vladnut.note": {
+    "en": "vládne, vládnu; past **vládol**, vládla. Kráľ vládne celý život. It has no perfective partner: ruling goes on.",
+    "t": "vládne, vládnu; წარსული: **vládol**, vládla. Kráľ vládne celý život. (მეფე მთელი ცხოვრება მეფობს.) სრული ასპექტის წყვილი არ აქვს: მართვა გრძელდება."
+  },
+  "b1-u9-l2.choice-kral-vladne-cely-zivot.question": {
+    "en": "What's the difference, according to Emma?",
+    "t": "ემას აზრით, რა განსხვავებაა?"
+  },
+  "b1-u9-l2.choice-kral-vladne-cely-zivot.options": {
+    "en": [
+      "A king rules all his life; the citizens elect a president.",
+      "A king is elected; a president rules all his life.",
+      "There's no difference."
+    ],
+    "t": [
+      "მეფე მთელი ცხოვრება მეფობს, პრეზიდენტს კი მოქალაქეები ირჩევენ.",
+      "მეფეს ირჩევენ, პრეზიდენტი კი მთელი ცხოვრება მართავს.",
+      "განსხვავება არ არის."
+    ]
+  },
+  "b1-u9-l2.monarchia.en": {
+    "en": "monarchy",
+    "t": "მონარქია"
+  },
+  "b1-u9-l2.monarchia.note": {
+    "en": "In a **parlamentná monarchia** the king or queen only represents the country; the power, **moc**, is with parliament and the government. Britain is one.",
+    "t": "**parlamentná monarchia**-ში (საპარლამენტო მონარქიაში) მეფე ან დედოფალი მხოლოდ წარმოადგენს ქვეყანას; ძალაუფლება, **moc**, პარლამენტსა და მთავრობას აქვს. ბრიტანეთი ასეთი ქვეყანაა."
+  },
+  "b1-u9-l2.demokracia.en": {
+    "en": "democracy",
+    "t": "დემოკრატია"
+  },
+  "b1-u9-l2.demokracia.note": {
+    "en": "The power belongs to the citizens, who choose in elections who governs. Slovakia and Ireland are **parlamentné demokracie**. The opposite is a **diktatúra**.",
+    "t": "ძალაუფლება მოქალაქეებს ეკუთვნის, რომლებიც არჩევნებში წყვეტენ, ვინ მართავს. სლოვაკეთიც და ირლანდიაც საპარლამენტო დემოკრატიებია: **parlamentné demokracie**. საპირისპიროა **diktatúra** (დიქტატურა)."
+  },
+  "b1-u9-l2.fill-irsko-je-parlamentna.en": {
+    "en": "Ireland has no king; power belongs to the citizens. It's a parliamentary democracy.",
+    "t": "ირლანდიას მეფე არ ჰყავს, ძალაუფლება მოქალაქეებს ეკუთვნის. ეს საპარლამენტო დემოკრატიაა."
+  },
+  "b1-u9-l2.fill-irsko-je-parlamentna.why": {
+    "en": "No king, and the citizens choose who governs: a **demokracia**. A monarchia has a king or a queen, a diktatúra a ruler nobody chose.",
+    "t": "მეფე არ არის და მოქალაქეები წყვეტენ, ვინ მართავს: **demokracia**. Monarchia-ს მეფე ან დედოფალი ჰყავს, diktatúra-ს — მმართველი, რომელიც არავის აურჩევია."
+  },
+  "b1-u9-l2.fill-keby-sme-mali-kralovnu.en": {
+    "en": "I'd like it if we had a queen.",
+    "t": "მე მომეწონებოდა, დედოფალი რომ გვყოლოდა."
+  },
+  "b1-u9-l2.fill-keby-sme-mali-kralovnu.why": {
+    "en": "Something imagined: **keby** + the past form, keby sme **mali**.",
+    "t": "წარმოსახვითი რამ: **keby** + წარსულის ფორმა, keby sme **mali**."
+  },
+  "b1-u9-l2.match-prezident.pairs": {
+    "en": [
+      "president",
+      "king",
+      "citizen",
+      "to rule",
+      "head of state"
+    ],
+    "t": [
+      "პრეზიდენტი",
+      "მეფე",
+      "მოქალაქე",
+      "მართვა",
+      "სახელმწიფოს მეთაური"
+    ]
+  },
+  "b1-u9-l2.speak-aky-je-v-tom-rozdiel.en": {
+    "en": "What's the difference?",
+    "t": "რა განსხვავებაა?"
+  },
+  "b1-u9-l2.build-emma-je-irska-obcianka.prompt": {
+    "en": "Emma is an Irish citizen.",
+    "t": "ემა ირლანდიის მოქალაქეა."
+  },
+  "b1-u9-l2.build-emma-je-irska-obcianka.traps": {
+    "en": [
+      "Emma is a woman: **občianka**. Občan is a man.",
+      "Občianka is feminine, so the adjective ends in **-a**: írsk**a**."
+    ],
+    "t": [
+      "ემა ქალია: **občianka**. Občan კაცზე ითქმის.",
+      "Občianka მდედრობითი სქესისაა, ამიტომ ზედსართავი **-a**-ზე ბოლოვდება: írsk**a**."
+    ]
+  },
+  "b1-u9-l3.titleEn": {
+    "en": "Parliament and the government",
+    "t": "პარლამენტი და მთავრობა"
+  },
+  "b1-u9-l3.parlament.en": {
+    "en": "parliament",
+    "t": "პარლამენტი"
+  },
+  "b1-u9-l3.parlament.note": {
+    "en": "Slovakia's parliament is the **Národná rada**: 150 members, elected every four years.",
+    "t": "სლოვაკეთის პარლამენტია **Národná rada** (ეროვნული საბჭო): 150 დეპუტატი, რომლებსაც ყოველ ოთხ წელიწადში ირჩევენ."
+  },
+  "b1-u9-l3.poslanec.en": {
+    "en": "member of parliament, MP",
+    "t": "დეპუტატი, პარლამენტის წევრი"
+  },
+  "b1-u9-l3.poslanec.note": {
+    "en": "Plural **poslanci**; of MPs: **poslancov**. Národná rada má stopäťdesiat poslancov.",
+    "t": "მრავლობითი: **poslanci**; genitív: **poslancov**. Národná rada má stopäťdesiat poslancov. (ეროვნულ საბჭოს ას ორმოცდაათი დეპუტატი ჰყავს.)"
+  },
+  "b1-u9-l3.fill-poslancov-volia-kazde.en": {
+    "en": "Citizens elect MPs every four years.",
+    "t": "დეპუტატებს მოქალაქეები ყოველ ოთხ წელიწადში ირჩევენ."
+  },
+  "b1-u9-l3.fill-poslancov-volia-kazde.why": {
+    "en": "After 2, 3 and 4 the noun is plural: štyri **roky**. From five up it would be rokov.",
+    "t": "2-ის, 3-ისა და 4-ის შემდეგ სახელი მრავლობითშია: štyri **roky**. ხუთიდან ზემოთ იქნებოდა rokov. (ქართულში რიცხვის შემდეგ მხოლობითია: ოთხი წელი.)"
+  },
+  "b1-u9-l3.vlada.en": {
+    "en": "government",
+    "t": "მთავრობა"
+  },
+  "b1-u9-l3.vlada.note": {
+    "en": "It shares a root with **vládnuť**. The government is the prime minister and the ministers.",
+    "t": "**vládnuť**-თან საერთო ფუძე აქვს. მთავრობა არის პრემიერ-მინისტრი და მინისტრები."
+  },
+  "b1-u9-l3.predseda-vlady.en": {
+    "en": "prime minister",
+    "t": "პრემიერ-მინისტრი"
+  },
+  "b1-u9-l3.predseda-vlady.note": {
+    "en": "Literally the chairman of the government; also **premiér** (premiérka). He leads it: **vedie** vládu (viesť: vediem, vedieš, vedie).",
+    "t": "სიტყვასიტყვით „მთავრობის თავმჯდომარე“; ასევე **premiér** (ქალი: premiérka). ის მთავრობას ხელმძღვანელობს: **vedie** vládu (viesť: vediem, vedieš, vedie)."
+  },
+  "b1-u9-l3.build-predseda-vlady-vedie.prompt": {
+    "en": "The prime minister leads the government.",
+    "t": "პრემიერ-მინისტრი მთავრობას ხელმძღვანელობს."
+  },
+  "b1-u9-l3.build-predseda-vlady-vedie.traps": {
+    "en": [
+      "The government is the object of vedie, so vláda changes -a to **-u**: vedie **vládu**.",
+      "One person leads, so it's the on form: **vedie**. Vedú is for oni."
+    ],
+    "t": [
+      "მთავრობა vedie-ს ობიექტია, ამიტომ vláda -a-ს **-u**-თი ცვლის: vedie **vládu**.",
+      "ხელმძღვანელობს ერთი ადამიანი, ამიტომ on-ის ფორმაა: **vedie**. Vedú oni-სთვისაა."
+    ]
+  },
+  "b1-u9-l3.minister.en": {
+    "en": "minister",
+    "t": "მინისტრი"
+  },
+  "b1-u9-l3.minister.note": {
+    "en": "Plural **ministri**. Every minister is a **člen** (member) of the government: je **členom** vlády.",
+    "t": "მრავლობითი: **ministri**. ყოველი მინისტრი მთავრობის **člen**-ია (წევრია): je **členom** vlády."
+  },
+  "b1-u9-l3.politicka-strana.en": {
+    "en": "political party",
+    "t": "პოლიტიკური პარტია"
+  },
+  "b1-u9-l3.politicka-strana.note": {
+    "en": "You know **strana** as a side or a page. Ujo Pavol isn't in any party: **nie je v žiadnej strane**.",
+    "t": "**strana** იცით, როგორც მხარე ან გვერდი. ბიძა პავოლი არც ერთ პარტიაში არ არის: **nie je v žiadnej strane**."
+  },
+  "b1-u9-l3.fill-ujo-pavol-nie-je-clenom.en": {
+    "en": "Ujo Pavol isn't a member of any political party.",
+    "t": "ბიძა პავოლი არც ერთი პოლიტიკური პარტიის წევრი არ არის."
+  },
+  "b1-u9-l3.fill-ujo-pavol-nie-je-clenom.why": {
+    "en": "After byť, a role can take the instrumental, as in je hlavou štátu: nie je **členom**.",
+    "t": "byť-ის შემდეგ როლი შეიძლება inštrumentál-ში (მოქმედებით ბრუნვაში) იყოს, როგორც je hlavou štátu-ში: nie je **členom**."
+  },
+  "b1-u9-l3.koalicia-a-opozicia.en": {
+    "en": "coalition and opposition",
+    "t": "კოალიცია და ოპოზიცია"
+  },
+  "b1-u9-l3.koalicia-a-opozicia.note": {
+    "en": "The parties in the government make up the **koalícia**, which has **viac ako polovicu** (more than half) of the MPs. The other parties are the **opozícia**.",
+    "t": "მთავრობაში შემავალი პარტიები **koalícia**-ს (კოალიციას) ქმნიან, რომელსაც დეპუტატების **viac ako polovicu** (ნახევარზე მეტი) ჰყავს. დანარჩენი პარტიები **opozícia**-ა (ოპოზიციაა)."
+  },
+  "b1-u9-l3.fill-koalicia-ma-viac.en": {
+    "en": "The coalition has more than half of the MPs in parliament.",
+    "t": "კოალიციას პარლამენტში დეპუტატების ნახევარზე მეტი ჰყავს."
+  },
+  "b1-u9-l3.fill-koalicia-ma-viac.why": {
+    "en": "Half **of** the MPs: the genitive plural, masculine **-ov**: polovicu **poslancov**.",
+    "t": "„დეპუტატების“ ნახევარი: genitív (ნათესაობითი ბრუნვა) მრავლობითში, მამრობით სქესში **-ov**: polovicu **poslancov**."
+  },
+  "b1-u9-l3.choice-opozicia-to-su-strany.question": {
+    "en": "What's the opposition?",
+    "t": "რა არის ოპოზიცია?"
+  },
+  "b1-u9-l3.choice-opozicia-to-su-strany.options": {
+    "en": [
+      "the parties that aren't in the government",
+      "the parties in the government",
+      "the ministers and the prime minister"
+    ],
+    "t": [
+      "პარტიები, რომლებიც მთავრობაში არ არიან",
+      "მთავრობაში შემავალი პარტიები",
+      "მინისტრები და პრემიერ-მინისტრი"
+    ]
+  },
+  "b1-u9-l3.zakon.en": {
+    "en": "law",
+    "t": "კანონი"
+  },
+  "b1-u9-l3.zakon.note": {
+    "en": "**Parlament schvaľuje zákony.** = Parliament passes laws. schvaľovať; the perfective is **schváliť**.",
+    "t": "**Parlament schvaľuje zákony.** = პარლამენტი კანონებს იღებს. schvaľovať; სრული ასპექტი: **schváliť**."
+  },
+  "b1-u9-l3.fill-parlament-schvaluje.en": {
+    "en": "Parliament passes laws.",
+    "t": "პარლამენტი კანონებს იღებს."
+  },
+  "b1-u9-l3.fill-parlament-schvaluje.why": {
+    "en": "The laws are the object. For things, the plural object form is the same as the plural: **zákony**.",
+    "t": "კანონები ობიექტია. უსულო საგნების მრავლობითში ობიექტის ფორმა ძირითადი ფორმის მსგავსია: **zákony**."
+  },
+  "b1-u9-l3.fill-zakon-bol-schvaleny.en": {
+    "en": "The election law was passed last week.",
+    "t": "არჩევნების შესახებ კანონი გასულ კვირას მიიღეს."
+  },
+  "b1-u9-l3.fill-zakon-bol-schvaleny.why": {
+    "en": "The law didn't pass anything; it was passed: bol + the participle, **schválený**. Schválil needs someone who did it: Parlament schválil zákon.",
+    "t": "კანონს არაფერი მიუღია; ის მიიღეს: bol + მიმღეობა, **schválený**. Schválil-ს სჭირდება ის, ვინც მიიღო: Parlament schválil zákon."
+  },
+  "b1-u9-l3.match-parlament.pairs": {
+    "en": [
+      "parliament",
+      "MP",
+      "government",
+      "minister",
+      "law"
+    ],
+    "t": [
+      "პარლამენტი",
+      "დეპუტატი",
+      "მთავრობა",
+      "მინისტრი",
+      "კანონი"
+    ]
+  },
+  "b1-u9-l3.speak-parlament-schvaluje-zakony.en": {
+    "en": "Parliament passes laws.",
+    "t": "პარლამენტი კანონებს იღებს."
+  },
+  "b1-u9-l3.build-novy-zakon-bol-schvaleny.prompt": {
+    "en": "The new law has been passed in parliament.",
+    "t": "ახალი კანონი პარლამენტში მიღებულ იქნა."
+  },
+  "b1-u9-l3.build-novy-zakon-bol-schvaleny.traps": {
+    "en": [
+      "The law didn't pass anything; it was passed: bol + the participle, **schválený**.",
+      "**V** for where takes the locative: v **parlamente**."
+    ],
+    "t": [
+      "კანონს არაფერი მიუღია; ის მიიღეს: bol + მიმღეობა, **schválený**.",
+      "**V** „სად?“-ზე lokál-ს (ადგილობით ბრუნვას) მოითხოვს: v **parlamente**."
+    ]
+  },
+  "b1-u9-l4.titleEn": {
+    "en": "Ministries: names with the genitive",
+    "t": "სამინისტროები: სახელები genitív-ით"
+  },
+  "b1-u9-l4.grammar-ministry-names.title": {
+    "en": "Ministerstvo čoho? Names with the genitive",
+    "t": "Ministerstvo čoho? სახელები genitív-ით"
+  },
+  "b1-u9-l4.grammar-ministry-names.body": {
+    "en": [
+      "An institution is named after what it looks after, in the genitive (the “of” case), just like hlava štátu or predseda vlády: ministerstvo kultúr**y**, ministerstvo školstv**a**. The endings are the ones you know from A2.",
+      "Two of them are plural, so they take the genitive plural: financie → ministerstvo financi**í**, zahraničné veci (foreign affairs) → ministerstvo zahraničn**ých** vec**í**."
+    ],
+    "t": [
+      "დაწესებულებას იმის მიხედვით არქმევენ, რაზეც ზრუნავს, genitív-ში (ნათესაობით ბრუნვაში, „რისი?“), ისევე როგორც hlava štátu ან predseda vlády: ministerstvo kultúr**y**, ministerstvo školstv**a**. დაბოლოებები A2-დან იცით. ქართულიც ნათესაობითს იყენებს (კულტურის სამინისტრო), ოღონდ სლოვაკურში ის სახელის შემდეგ დგას.",
+      "ორი მათგანი მრავლობითშია, ამიტომ genitív-ის მრავლობითს იღებს: financie → ministerstvo financi**í**, zahraničné veci (საგარეო საქმეები) → ministerstvo zahraničn**ých** vec**í**."
+    ]
+  },
+  "b1-u9-l4.grammar-ministry-names.table.head": {
+    "en": [
+      "it looks after",
+      "the ministry of…"
+    ],
+    "t": [
+      "რაზე ზრუნავს",
+      "სამინისტრო"
+    ]
+  },
+  "b1-u9-l4.grammar-ministry-names.table.rows": {
+    "en": [
+      [
+        "školstvo (education)",
+        "ministerstvo školstv**a**"
+      ],
+      [
+        "zdravotníctvo (health care)",
+        "ministerstvo zdravotníctv**a**"
+      ],
+      [
+        "kultúra",
+        "ministerstvo kultúr**y**"
+      ],
+      [
+        "obrana (defence)",
+        "ministerstvo obran**y**"
+      ],
+      [
+        "spravodlivosť (justice: súdy, the courts)",
+        "ministerstvo spravodlivost**i**"
+      ],
+      [
+        "životné prostredie (the environment)",
+        "ministerstvo životn**ého** prostredi**a**"
+      ],
+      [
+        "financie (finance)",
+        "ministerstvo financi**í**"
+      ],
+      [
+        "zahraničné veci (foreign affairs)",
+        "ministerstvo zahraničn**ých** vec**í**"
+      ]
+    ],
+    "t": [
+      [
+        "školstvo (განათლება)",
+        "ministerstvo školstv**a**"
+      ],
+      [
+        "zdravotníctvo (ჯანდაცვა)",
+        "ministerstvo zdravotníctv**a**"
+      ],
+      [
+        "kultúra",
+        "ministerstvo kultúr**y**"
+      ],
+      [
+        "obrana (თავდაცვა)",
+        "ministerstvo obran**y**"
+      ],
+      [
+        "spravodlivosť (მართლმსაჯულება: súdy, სასამართლოები)",
+        "ministerstvo spravodlivost**i**"
+      ],
+      [
+        "životné prostredie (გარემო)",
+        "ministerstvo životn**ého** prostredi**a**"
+      ],
+      [
+        "financie (ფინანსები)",
+        "ministerstvo financi**í**"
+      ],
+      [
+        "zahraničné veci (საგარეო საქმეები)",
+        "ministerstvo zahraničn**ých** vec**í**"
+      ]
+    ]
+  },
+  "b1-u9-l4.grammar-ministry-names.examples": {
+    "en": [
+      "The ministry of finance prepares the budget.",
+      "She works at the ministry of culture."
+    ],
+    "t": [
+      "ფინანსთა სამინისტრო ბიუჯეტს ამზადებს.",
+      "ის კულტურის სამინისტროში მუშაობს."
+    ]
+  },
+  "b1-u9-l4.fill-ministerstvo-skolstva.en": {
+    "en": "The ministry of education looks after universities too.",
+    "t": "განათლების სამინისტრო უნივერსიტეტებზეც ზრუნავს."
+  },
+  "b1-u9-l4.fill-ministerstvo-skolstva.why": {
+    "en": "The ministry **of** education: the genitive, so neuter -o becomes **-a**: školstv**a**.",
+    "t": "„განათლების“ სამინისტრო: genitív, ამიტომ საშუალო სქესის -o ხდება **-a**: školstv**a**."
+  },
+  "b1-u9-l4.fill-stara-sa-o-nemocnice.en": {
+    "en": "The ministry of health looks after hospitals.",
+    "t": "ჯანდაცვის სამინისტრო საავადმყოფოებზე ზრუნავს."
+  },
+  "b1-u9-l4.fill-stara-sa-o-nemocnice.why": {
+    "en": "**Starať sa o** takes the object form, and feminine plurals look like the basic plural: o **nemocnice**.",
+    "t": "**Starať sa o** ობიექტის ფორმას მოითხოვს, მდედრობითი სქესის მრავლობითში კი ის ძირითადი ფორმის მსგავსია: o **nemocnice**."
+  },
+  "b1-u9-l4.choice-ministerstvo-obrany.question": {
+    "en": "Which ministry looks after the army?",
+    "t": "რომელი სამინისტრო ზრუნავს არმიაზე?"
+  },
+  "b1-u9-l4.choice-ministerstvo-obrany.why": {
+    "en": "**Obrana** means defence, and the army defends the state: ministerstvo **obrany**.",
+    "t": "**Obrana** თავდაცვას ნიშნავს, არმია კი სახელმწიფოს იცავს: ministerstvo **obrany**."
+  },
+  "b1-u9-l4.fill-ministerstvo-financii.en": {
+    "en": "The ministry of finance prepares the state budget.",
+    "t": "სახელმწიფო ბიუჯეტს ფინანსთა სამინისტრო ამზადებს."
+  },
+  "b1-u9-l4.fill-ministerstvo-financii.why": {
+    "en": "Financie is always plural, so “of finance” is the genitive plural: **financií**.",
+    "t": "Financie ყოველთვის მრავლობითშია, ამიტომ „ფინანსთა“ genitív-ის მრავლობითია: **financií**."
+  },
+  "b1-u9-l4.build-ministerstvo-kultury.prompt": {
+    "en": "The ministry of culture looks after theatres and museums.",
+    "t": "კულტურის სამინისტრო თეატრებსა და მუზეუმებზე ზრუნავს."
+  },
+  "b1-u9-l4.build-ministerstvo-kultury.traps": {
+    "en": [
+      "The ministry **of** culture: the genitive, kultúra → **kultúry**.",
+      "**Starať sa o** takes the object form, and neuter plurals keep their basic form: o **divadlá**."
+    ],
+    "t": [
+      "„კულტურის“ სამინისტრო: genitív, kultúra → **kultúry**.",
+      "**Starať sa o** ობიექტის ფორმას მოითხოვს, საშუალო სქესის მრავლობითი კი ძირითად ფორმას ინარჩუნებს: o **divadlá**."
+    ]
+  },
+  "b1-u9-l4.fill-minister-zahranicnych.en": {
+    "en": "The foreign minister travels a lot.",
+    "t": "საგარეო საქმეთა მინისტრი ბევრს მოგზაურობს."
+  },
+  "b1-u9-l4.fill-minister-zahranicnych.why": {
+    "en": "Of foreign affairs: the genitive plural, and adjectives end in **-ých**: zahraničn**ých** vecí.",
+    "t": "„საგარეო საქმეთა“: genitív-ის მრავლობითი, ზედსართავები კი **-ých**-ზე ბოლოვდება: zahraničn**ých** vecí."
+  },
+  "b1-u9-l4.choice-zivotneho-prostredia.question": {
+    "en": "Which one is right?",
+    "t": "რომელია სწორი?"
+  },
+  "b1-u9-l4.choice-zivotneho-prostredia.why": {
+    "en": "Both words go into the genitive: the adjective takes **-ého**, and -ie becomes **-ia**: životn**ého** prostredi**a**.",
+    "t": "ორივე სიტყვა genitív-ში დგას: ზედსართავი **-ého**-ს იღებს, -ie კი ხდება **-ia**: životn**ého** prostredi**a**."
+  },
+  "b1-u9-l4.fill-spravodlivosti.en": {
+    "en": "The ministry of justice looks after the courts.",
+    "t": "იუსტიციის სამინისტრო სასამართლოებზე ზრუნავს."
+  },
+  "b1-u9-l4.fill-spravodlivosti.why": {
+    "en": "Feminine nouns in **-osť** take **-i** in the genitive: spravodlivost**i**.",
+    "t": "**-osť**-ზე დაბოლოებული მდედრობითი სქესის სახელები genitív-ში **-i**-ს იღებენ: spravodlivost**i**."
+  },
+  "b1-u9-l4.match-ministerstva.pairs": {
+    "en": [
+      "ministry of education",
+      "ministry of health",
+      "ministry of justice",
+      "ministry of defence",
+      "ministry of finance"
+    ],
+    "t": [
+      "განათლების სამინისტრო",
+      "ჯანდაცვის სამინისტრო",
+      "იუსტიციის სამინისტრო",
+      "თავდაცვის სამინისტრო",
+      "ფინანსთა სამინისტრო"
+    ]
+  },
+  "b1-u9-l4.build-lucia-sa-stara-o-babku.prompt": {
+    "en": "Lucia is looking after her grandma this weekend.",
+    "t": "შაბათ-კვირას ლუცია ბებიას უვლის."
+  },
+  "b1-u9-l4.build-lucia-sa-stara-o-babku.traps": {
+    "en": [
+      "**Starať sa o** takes the object form: babka → o **babku**.",
+      "The verb is **starať sa**, always with sa."
+    ],
+    "t": [
+      "**Starať sa o** ობიექტის ფორმას მოითხოვს: babka → o **babku**.",
+      "ზმნაა **starať sa**, ყოველთვის sa-თი."
+    ]
+  },
+  "b1-u9-l4.build-starosta-sa-stara.prompt": {
+    "en": "The mayor looks after the whole village.",
+    "t": "მერი მთელ სოფელზე ზრუნავს."
+  },
+  "b1-u9-l4.build-starosta-sa-stara.traps": {
+    "en": [
+      "After starať sa, **o** takes the object form: dedina → o **dedinu**.",
+      "Celý changes like an adjective, and here it's the object form: **celú** dedinu."
+    ],
+    "t": [
+      "starať sa-ს შემდეგ **o** ობიექტის ფორმას მოითხოვს: dedina → o **dedinu**.",
+      "Celý ზედსართავივით იცვლება და აქ ობიექტის ფორმაშია: **celú** dedinu."
+    ]
+  },
+  "b1-u9-l4.speak-ministerstvo-zahranicnych-veci.en": {
+    "en": "The ministry of foreign affairs.",
+    "t": "საგარეო საქმეთა სამინისტრო."
+  },
+  "b1-u9-l5.titleEn": {
+    "en": "Slovakia today",
+    "t": "სლოვაკეთი დღეს"
+  },
+  "b1-u9-l5.vzniknut.en": {
+    "en": "to come into being, to be founded",
+    "t": "შექმნა, წარმოქმნა"
+  },
+  "b1-u9-l5.vzniknut.note": {
+    "en": "Slovenská republika **vznikla** 1. januára 1993. The noun: **vznik**. The imperfective: vznikať.",
+    "t": "Slovenská republika **vznikla** 1. januára 1993. (სლოვაკეთის რესპუბლიკა 1993 წლის 1 იანვარს შეიქმნა.) არსებითი სახელი: **vznik** (შექმნა). უსრული ასპექტი: vznikať."
+  },
+  "b1-u9-l5.choice-kedy-vznikla.question": {
+    "en": "When was the Slovak Republic founded?",
+    "t": "როდის შეიქმნა სლოვაკეთის რესპუბლიკა?"
+  },
+  "b1-u9-l5.choice-kedy-vznikla.options": {
+    "en": [
+      "on 1 January 1993",
+      "on 1 May 2004",
+      "on 1 January 2009"
+    ],
+    "t": [
+      "1993 წლის 1 იანვარს",
+      "2004 წლის 1 მაისს",
+      "2009 წლის 1 იანვარს"
+    ]
+  },
+  "b1-u9-l5.rozdelit-sa.en": {
+    "en": "to split, to divide",
+    "t": "გაყოფა, დაშლა"
+  },
+  "b1-u9-l5.rozdelit-sa.note": {
+    "en": "Československo (Czechoslovakia) **sa rozdelilo** na konci roku 1992 na dva štáty. Without sa it's dividing something: rozdeliť koláč.",
+    "t": "Československo (ჩეხოსლოვაკია) **sa rozdelilo** na konci roku 1992 na dva štáty. = ჩეხოსლოვაკია 1992 წლის ბოლოს ორ სახელმწიფოდ გაიყო. sa-ს გარეშე რაღაცის გაყოფაა: rozdeliť koláč (ნამცხვრის გაყოფა), როგორც ქართულში გაიყო და გაყო."
+  },
+  "b1-u9-l5.to-nie-je-pravda.en": {
+    "en": "That's not true.",
+    "t": "ეს სიმართლე არ არის."
+  },
+  "b1-u9-l5.to-nie-je-pravda.note": {
+    "en": "To correct a fact, say what it wasn't and what it was: Kedy vznikla Slovenská republika? **Nebolo to** v roku 1989, **ale** v roku 1993.",
+    "t": "ფაქტის გასასწორებლად თქვით, რა არ იყო და რა იყო: Kedy vznikla Slovenská republika? **Nebolo to** v roku 1989, **ale** v roku 1993. (1989 წელს კი არა, 1993 წელს.)"
+  },
+  "b1-u9-l5.choice-rozdelilo-sa-1989.question": {
+    "en": "Emma says Czechoslovakia split up in 1989. What does Lucia say?",
+    "t": "ემა ამბობს, რომ ჩეხოსლოვაკია 1989 წელს დაიშალა. რას ამბობს ლუცია?"
+  },
+  "b1-u9-l5.choice-rozdelilo-sa-1989.why": {
+    "en": "Czechoslovakia split at the end of 1992, so Lucia corrects her: **To nie je pravda.**",
+    "t": "ჩეხოსლოვაკია 1992 წლის ბოლოს დაიშალა, ამიტომ ლუცია ასწორებს: **To nie je pravda.**"
+  },
+  "b1-u9-l5.build-nebolo-to-v-roku.prompt": {
+    "en": "(When was the Slovak Republic founded?) It wasn't in 1989, but in 1993.",
+    "t": "(როდის შეიქმნა სლოვაკეთის რესპუბლიკა?) 1989 წელს კი არა, 1993 წელს."
+  },
+  "b1-u9-l5.build-nebolo-to-v-roku.traps": {
+    "en": [
+      "**To** (it) is neuter, so the past ends in **-lo**: nebol**o** to.",
+      "After **v**, rok takes the locative: v **roku** 1993."
+    ],
+    "t": [
+      "**To** (ეს) საშუალო სქესისაა, ამიტომ წარსული **-lo**-ზე ბოლოვდება: nebol**o** to.",
+      "**v**-ს შემდეგ rok lokál-შია (ადგილობით ბრუნვაში): v **roku** 1993."
+    ]
+  },
+  "b1-u9-l5.europska-unia.en": {
+    "en": "the European Union",
+    "t": "ევროკავშირი"
+  },
+  "b1-u9-l5.europska-unia.note": {
+    "en": "Short: **EÚ**. Slovakia has had the euro since 2009 and has been in the Schengen area since 2007.",
+    "t": "მოკლედ: **EÚ**. სლოვაკეთს 2009 წლიდან ევრო აქვს, 2007 წლიდან კი შენგენის ზონაშია."
+  },
+  "b1-u9-l5.vstupit-do.en": {
+    "en": "to join, to enter",
+    "t": "გაწევრიანება, შესვლა"
+  },
+  "b1-u9-l5.vstupit-do.note": {
+    "en": "+ the genitive: Slovensko **vstúpilo do** Európskej únie v roku 2004. The noun: **vstup**, joining; also an entrance.",
+    "t": "+ genitív: Slovensko **vstúpilo do** Európskej únie v roku 2004. (სლოვაკეთი ევროკავშირში 2004 წელს გაწევრიანდა.) არსებითი სახელი: **vstup**, გაწევრიანება; ასევე შესასვლელი."
+  },
+  "b1-u9-l5.fill-vstupilo-do-unie.en": {
+    "en": "Slovakia joined the European Union in 2004.",
+    "t": "სლოვაკეთი ევროკავშირში 2004 წელს გაწევრიანდა."
+  },
+  "b1-u9-l5.fill-vstupilo-do-unie.why": {
+    "en": "**Do** takes the genitive, and -ia becomes **-ie**, as in kancelária → kancelárie: do **únie**.",
+    "t": "**Do** genitív-ს მოითხოვს, -ia კი ხდება **-ie**, როგორც kancelária → kancelárie: do **únie**."
+  },
+  "b1-u9-l5.fill-euro-od-roku.en": {
+    "en": "Slovakia has had the euro since 2009.",
+    "t": "სლოვაკეთს 2009 წლიდან ევრო აქვს."
+  },
+  "b1-u9-l5.fill-euro-od-roku.why": {
+    "en": "**Od** (since) takes the genitive: rok → od **roku**.",
+    "t": "**Od** (-დან) genitív-ს მოითხოვს: rok → od **roku**."
+  },
+  "b1-u9-l5.cudzinec.en": {
+    "en": "foreigner",
+    "t": "უცხოელი"
+  },
+  "b1-u9-l5.cudzinec.note": {
+    "en": "Emma je **cudzinka**: she isn't a Slovak citizen. Cudzinci nemôžu voliť prezidenta ani parlament.",
+    "t": "Emma je **cudzinka**: ის სლოვაკეთის მოქალაქე არ არის. Cudzinci nemôžu voliť prezidenta ani parlament. (უცხოელებს არც პრეზიდენტის არჩევა შეუძლიათ, არც პარლამენტის.)"
+  },
+  "b1-u9-l5.fill-emma-je-cudzinka.en": {
+    "en": "Emma is a foreigner; she can't vote for the president.",
+    "t": "ემა უცხოელია, პრეზიდენტის არჩევნებში ხმას ვერ მისცემს."
+  },
+  "b1-u9-l5.fill-emma-je-cudzinka.why": {
+    "en": "Emma is a woman: **cudzinka**. Cudzinec is a man, cudzinci more than one.",
+    "t": "ემა ქალია: **cudzinka**. Cudzinec კაცზე ითქმის, cudzinci — რამდენიმე ადამიანზე."
+  },
+  "b1-u9-l5.cast.en": {
+    "en": "part",
+    "t": "ნაწილი"
+  },
+  "b1-u9-l5.cast.note": {
+    "en": "It's feminine: v južnej **časti** Slovenska = in the southern part of Slovakia. From juh (south) comes **južný**, from sever (north) **severný**.",
+    "t": "მდედრობითი სქესისაა: v južnej **časti** Slovenska = სლოვაკეთის სამხრეთ ნაწილში. juh-იდან (სამხრეთი) მოდის **južný**, sever-იდან (ჩრდილოეთი) **severný**."
+  },
+  "b1-u9-l5.fill-na-juhu-zije.en": {
+    "en": "A Hungarian minority lives in the southern part of Slovakia.",
+    "t": "სლოვაკეთის სამხრეთ ნაწილში უნგრული უმცირესობა ცხოვრობს."
+  },
+  "b1-u9-l5.fill-na-juhu-zije.why": {
+    "en": "The minority is who lives there, the subject, so it keeps its basic form: **menšina**. Menšinu would be an object.",
+    "t": "უმცირესობა ის არის, ვინც იქ ცხოვრობს, ანუ ქვემდებარე, ამიტომ ძირითად ფორმას ინარჩუნებს: **menšina**. Menšinu ობიექტი იქნებოდა."
+  },
+  "b1-u9-l5.vyrocie.en": {
+    "en": "anniversary",
+    "t": "წლისთავი"
+  },
+  "b1-u9-l5.vyrocie.note": {
+    "en": "Prvého januára má Slovensko **výročie vzniku** republiky. Výročie svadby = a wedding anniversary.",
+    "t": "Prvého januára má Slovensko **výročie vzniku** republiky. (1 იანვარს სლოვაკეთი რესპუბლიკის შექმნის წლისთავს აღნიშნავს.) Výročie svadby = ქორწილის წლისთავი."
+  },
+  "b1-u9-l5.match-vzniknut.pairs": {
+    "en": [
+      "to be founded",
+      "part",
+      "to join",
+      "minority",
+      "anniversary"
+    ],
+    "t": [
+      "შექმნა",
+      "ნაწილი",
+      "გაწევრიანება",
+      "უმცირესობა",
+      "წლისთავი"
+    ]
+  },
+  "b1-u9-l5.speak-slovensko-je-v-unii.en": {
+    "en": "Slovakia is in the European Union.",
+    "t": "სლოვაკეთი ევროკავშირის წევრია."
+  },
+  "b1-u9-l5.build-emma-preto-nemoze-volit.prompt": {
+    "en": "Emma isn't a Slovak citizen, so she can't vote in a general election.",
+    "t": "ემა სლოვაკეთის მოქალაქე არ არის, ამიტომ საპარლამენტო არჩევნებში ხმას ვერ მისცემს."
+  },
+  "b1-u9-l5.build-emma-preto-nemoze-volit.traps": {
+    "en": [
+      "The cause comes first, then the result, so it's **preto** (so). Lebo would bring the cause.",
+      "**Do** takes the genitive: do **parlamentu**."
+    ],
+    "t": [
+      "ჯერ მიზეზია, მერე შედეგი, ამიტომ **preto** (ამიტომ). Lebo მიზეზს შემოიტანდა.",
+      "**Do** genitív-ს მოითხოვს: do **parlamentu**."
+    ]
+  },
+  "b1-u9-l6.titleEn": {
+    "en": "Every four years",
+    "t": "ყოველ ოთხ წელიწადში"
+  },
+  "b1-u9-l6.grammar-every-two-years.title": {
+    "en": "Every second year, every two years",
+    "t": "ყოველ მეორე წელს, ყოველ ორ წელიწადში"
+  },
+  "b1-u9-l6.grammar-every-two-years.body": {
+    "en": [
+      "You know **každý rok** and **každý deň**. For a longer gap there are two ways. **Každý** + an ordinal (druhý, tretí…) + the singular: každý druhý rok, every second year. Or **každé** + a number + the plural, as after 2, 3 and 4: každé dva roky.",
+      "From five up the noun takes the genitive plural, as in päť rokov, and každé becomes **každých**: každých päť rokov = every five years."
+    ],
+    "t": [
+      "**každý rok** და **každý deň** იცით. უფრო დიდი ინტერვალისთვის ორი გზაა. **Každý** + რიგობითი რიცხვითი სახელი (druhý, tretí…) + მხოლობითი: každý druhý rok, ყოველ მეორე წელს. ან **každé** + რიცხვი + მრავლობითი, როგორც 2-ის, 3-ისა და 4-ის შემდეგ: každé dva roky, ყოველ ორ წელიწადში.",
+      "ხუთიდან ზემოთ სახელი genitív-ის (ნათესაობითი ბრუნვის) მრავლობითს იღებს, როგორც päť rokov-ში, každé კი ხდება **každých**: každých päť rokov = ყოველ ხუთ წელიწადში."
+    ]
+  },
+  "b1-u9-l6.grammar-every-two-years.table.head": {
+    "en": [
+      "každý + ordinal",
+      "každé + number",
+      "English"
+    ],
+    "t": [
+      "každý + რიგობითი",
+      "každé + რიცხვი",
+      "ქართულად"
+    ]
+  },
+  "b1-u9-l6.grammar-every-two-years.table.rows": {
+    "en": [
+      [
+        "každý druhý rok",
+        "každ**é** dva rok**y**",
+        "every two years"
+      ],
+      [
+        "každý tretí rok",
+        "každ**é** tri rok**y**",
+        "every three years"
+      ],
+      [
+        "každý štvrtý rok",
+        "každ**é** štyri rok**y**",
+        "every four years"
+      ],
+      [
+        "každý piaty rok",
+        "každ**ých** päť rok**ov**",
+        "every five years"
+      ],
+      [
+        "každý siedmy rok",
+        "každ**ých** sedem rok**ov**",
+        "every seven years"
+      ]
+    ],
+    "t": [
+      [
+        "každý druhý rok",
+        "každ**é** dva rok**y**",
+        "ყოველ ორ წელიწადში"
+      ],
+      [
+        "každý tretí rok",
+        "každ**é** tri rok**y**",
+        "ყოველ სამ წელიწადში"
+      ],
+      [
+        "každý štvrtý rok",
+        "každ**é** štyri rok**y**",
+        "ყოველ ოთხ წელიწადში"
+      ],
+      [
+        "každý piaty rok",
+        "každ**ých** päť rok**ov**",
+        "ყოველ ხუთ წელიწადში"
+      ],
+      [
+        "každý siedmy rok",
+        "každ**ých** sedem rok**ov**",
+        "ყოველ შვიდ წელიწადში"
+      ]
+    ]
+  },
+  "b1-u9-l6.grammar-every-two-years.examples": {
+    "en": [
+      "There's a general election every four years.",
+      "We elect the president every five years."
+    ],
+    "t": [
+      "საპარლამენტო არჩევნები ყოველ ოთხ წელიწადში ტარდება.",
+      "პრეზიდენტს ყოველ ხუთ წელიწადში ვირჩევთ."
+    ]
+  },
+  "b1-u9-l6.grammar-raz-za.title": {
+    "en": "Once every…: raz za, každú druhú sobotu",
+    "t": "ერთხელ ყოველ…: raz za, každú druhú sobotu"
+  },
+  "b1-u9-l6.grammar-raz-za.body": {
+    "en": [
+      "**Raz za** + the object form says the same as každý: raz za štyri roky = once every four years, raz za týždeň = once a week. A **trh** (market) can be raz za týždeň.",
+      "Other nouns work the same way, in the object form for time: **každú druhú** sobotu (every other Saturday), **každé dva** týždne, **každé tri** mesiace."
+    ],
+    "t": [
+      "**Raz za** + ობიექტის ფორმა იგივეს ამბობს, რასაც každý: raz za štyri roky = ოთხ წელიწადში ერთხელ, raz za týždeň = კვირაში ერთხელ. **trh** (ბაზრობა) შეიძლება იყოს raz za týždeň.",
+      "სხვა სახელებიც ასე იქცევიან, დროის აღსანიშნავად ობიექტის ფორმაში: **každú druhú** sobotu (ყოველ მეორე შაბათს), **každé dva** týždne (ყოველ ორ კვირაში), **každé tri** mesiace (ყოველ სამ თვეში)."
+    ]
+  },
+  "b1-u9-l6.grammar-raz-za.examples": {
+    "en": [
+      "There'll be a market once a week, on Saturday.",
+      "Lucia goes home every other weekend."
+    ],
+    "t": [
+      "ბაზრობა კვირაში ერთხელ იქნება, შაბათს.",
+      "ლუცია სახლში ყოველ მეორე შაბათ-კვირას ჩადის."
+    ]
+  },
+  "b1-u9-l6.fill-volby-su-kazde-styri.en": {
+    "en": "There are local elections every four years.",
+    "t": "ადგილობრივი არჩევნები ყოველ ოთხ წელიწადში ტარდება."
+  },
+  "b1-u9-l6.fill-volby-su-kazde-styri.why": {
+    "en": "After **každé** + 2, 3 or 4 the noun is plural: každé štyri **roky**.",
+    "t": "**každé** + 2, 3 ან 4-ის შემდეგ სახელი მრავლობითშია: každé štyri **roky**."
+  },
+  "b1-u9-l6.fill-kazdych-pat-rokov.en": {
+    "en": "In Slovakia there's a presidential election every five years.",
+    "t": "სლოვაკეთში საპრეზიდენტო არჩევნები ყოველ ხუთ წელიწადში ტარდება."
+  },
+  "b1-u9-l6.fill-kazdych-pat-rokov.why": {
+    "en": "From five up, the genitive plural: každých päť **rokov**.",
+    "t": "ხუთიდან ზემოთ genitív-ის მრავლობითია: každých päť **rokov**."
+  },
+  "b1-u9-l6.choice-kazdy-druhy-rok.question": {
+    "en": "Which one means “every two years”?",
+    "t": "რომელი ნიშნავს „ყოველ ორ წელიწადში“?"
+  },
+  "b1-u9-l6.choice-kazdy-druhy-rok.why": {
+    "en": "**Každý** goes with an ordinal and the singular: každý **druhý** rok. With the number dva it would be každé dva roky.",
+    "t": "**Každý** რიგობით რიცხვით სახელთან და მხოლობითთან ერთად დგას: každý **druhý** rok. dva-სთან იქნებოდა každé dva roky."
+  },
+  "b1-u9-l6.fill-v-irsku-sedem.en": {
+    "en": "In Ireland they elect the president every seven years.",
+    "t": "ირლანდიაში პრეზიდენტს ყოველ შვიდ წელიწადში ირჩევენ."
+  },
+  "b1-u9-l6.fill-v-irsku-sedem.why": {
+    "en": "**Každých** + a number from five up + rokov: každých **sedem** rokov. Siedmy is an ordinal: každý siedmy rok.",
+    "t": "**Každých** + ხუთიდან ზემოთ რიცხვი + rokov: každých **sedem** rokov. Siedmy რიგობითია: každý siedmy rok."
+  },
+  "b1-u9-l6.build-komunalne-volby.prompt": {
+    "en": "We elect MPs every four years.",
+    "t": "დეპუტატებს ყოველ ოთხ წელიწადში ვირჩევთ."
+  },
+  "b1-u9-l6.build-komunalne-volby.traps": {
+    "en": [
+      "With a number (štyri) it's **každé** + the plural: každé štyri roky. Každý goes with an ordinal: každý štvrtý rok.",
+      "After štyri the noun is the plain plural: **roky**. Rokov comes from five up."
+    ],
+    "t": [
+      "რიცხვთან (štyri) არის **každé** + მრავლობითი: každé štyri roky. Každý რიგობითთან დგას: každý štvrtý rok.",
+      "štyri-ს შემდეგ სახელი უბრალო მრავლობითშია: **roky**. Rokov ხუთიდან იწყება."
+    ]
+  },
+  "b1-u9-l6.fill-lucia-kazdy-druhy-vikend.en": {
+    "en": "Tomáš goes to Košice every other month.",
+    "t": "ტომაში კოშიცეში ყოველ მეორე თვეს მიდის."
+  },
+  "b1-u9-l6.fill-lucia-kazdy-druhy-vikend.why": {
+    "en": "**Každý druhý** takes the singular: každý druhý **mesiac**.",
+    "t": "**Každý druhý** მხოლობითს მოითხოვს: každý druhý **mesiac**."
+  },
+  "b1-u9-l6.fill-trh-raz-za.en": {
+    "en": "Ujo Pavol wants the market to be once a week.",
+    "t": "ბიძა პავოლს უნდა, რომ ბაზრობა კვირაში ერთხელ იყოს."
+  },
+  "b1-u9-l6.fill-trh-raz-za.why": {
+    "en": "**Raz za** takes the object form, and týždeň stays the same: raz za **týždeň**.",
+    "t": "**Raz za** ობიექტის ფორმას მოითხოვს, týždeň კი არ იცვლება: raz za **týždeň**."
+  },
+  "b1-u9-l6.choice-kazdu-druhu-sobotu.question": {
+    "en": "Which one is right?",
+    "t": "რომელია სწორი?"
+  },
+  "b1-u9-l6.choice-kazdu-druhu-sobotu.why": {
+    "en": "Sobota is feminine, and a time phrase like this takes the object form: **každú druhú** sobotu.",
+    "t": "Sobota მდედრობითი სქესისაა, დროის ასეთი გამოთქმა კი ობიექტის ფორმას იღებს: **každú druhú** sobotu."
+  },
+  "b1-u9-l6.build-babka-k-lekarovi.prompt": {
+    "en": "Grandma goes to the doctor every three months.",
+    "t": "ბებია ექიმთან ყოველ სამ თვეში დადის."
+  },
+  "b1-u9-l6.build-babka-k-lekarovi.traps": {
+    "en": [
+      "After tri the noun is the plain plural: tri **mesiace**. Mesiacov comes from five up.",
+      "With a number it's **každé**: každé tri mesiace."
+    ],
+    "t": [
+      "tri-ს შემდეგ სახელი უბრალო მრავლობითშია: tri **mesiace**. Mesiacov ხუთიდან იწყება.",
+      "რიცხვთან არის **každé**: každé tri mesiace."
+    ]
+  },
+  "b1-u9-l6.match-ako-casto.pairs": {
+    "en": [
+      "every two years",
+      "every five years",
+      "once a week",
+      "every other Saturday",
+      "every day"
+    ],
+    "t": [
+      "ყოველ ორ წელიწადში",
+      "ყოველ ხუთ წელიწადში",
+      "კვირაში ერთხელ",
+      "ყოველ მეორე შაბათს",
+      "ყოველდღე"
+    ]
+  },
+  "b1-u9-l6.speak-volby-su-raz-za.en": {
+    "en": "There's an election once every four years.",
+    "t": "არჩევნები ოთხ წელიწადში ერთხელ ტარდება."
+  },
+  "b1-u9-l6.choice-ako-casto-su-volby.question": {
+    "en": "How would you answer?",
+    "t": "როგორ უპასუხებდით?"
+  },
+  "b1-u9-l6.choice-ako-casto-su-volby.why": {
+    "en": "Štyri takes **každé** and the plain plural: každé štyri **roky**. Každých + rokov is for five and up.",
+    "t": "Štyri **každé**-ს და უბრალო მრავლობითს მოითხოვს: každé štyri **roky**. Každých + rokov ხუთიდან ზემოთაა."
+  },
+  "b1-u9-l7.titleEn": {
+    "en": "State symbols",
+    "t": "სახელმწიფო სიმბოლოები"
+  },
+  "b1-u9-l7.statny-znak.en": {
+    "en": "coat of arms (of a state)",
+    "t": "სახელმწიფო გერბი"
+  },
+  "b1-u9-l7.statny-znak.note": {
+    "en": "Slovakia has four **štátne symboly**: the štátny znak, the štátna **vlajka**, the štátna **pečať** (seal) and the štátna **hymna**.",
+    "t": "სლოვაკეთს ოთხი **štátne symboly** (სახელმწიფო სიმბოლო) აქვს: štátny znak (გერბი), štátna **vlajka** (დროშა), štátna **pečať** (ბეჭედი) და štátna **hymna** (ჰიმნი)."
+  },
+  "b1-u9-l7.dvojkriz.en": {
+    "en": "double cross",
+    "t": "ორმაგი ჯვარი"
+  },
+  "b1-u9-l7.dvojkriz.note": {
+    "en": "Na slovenskom znaku je biely **dvojkríž** na troch modrých **vrchoch** (hills), všetko v červenom štíte.",
+    "t": "Na slovenskom znaku je biely **dvojkríž** na troch modrých **vrchoch** (მთებზე), všetko v červenom štíte. = სლოვაკეთის გერბზე თეთრი ორმაგი ჯვარია სამ ლურჯ მთაზე, ყველაფერი წითელ ფარზე."
+  },
+  "b1-u9-l7.choice-co-je-na-znaku.question": {
+    "en": "What's on the Slovak coat of arms?",
+    "t": "რა არის სლოვაკეთის გერბზე?"
+  },
+  "b1-u9-l7.choice-co-je-na-znaku.options": {
+    "en": [
+      "a white double cross on three blue hills",
+      "a blue cross on three white hills",
+      "three white crosses on a blue hill"
+    ],
+    "t": [
+      "თეთრი ორმაგი ჯვარი სამ ლურჯ მთაზე",
+      "ლურჯი ჯვარი სამ თეთრ მთაზე",
+      "სამი თეთრი ჯვარი ლურჯ მთაზე"
+    ]
+  },
+  "b1-u9-l7.symbolizovat.en": {
+    "en": "to symbolise, to stand for",
+    "t": "განსახიერება, სიმბოლოდ ყოფნა"
+  },
+  "b1-u9-l7.symbolizovat.note": {
+    "en": "Tri vrchy **symbolizujú** tri pohoria: Tatru, Fatru a Matru. One form serves both aspects.",
+    "t": "Tri vrchy **symbolizujú** tri pohoria: Tatru, Fatru a Matru. (სამი მთა სამ მთაგრეხილს განასახიერებს: ტატრას, ფატრასა და მატრას.) ერთი ფორმა ორივე ასპექტს ემსახურება."
+  },
+  "b1-u9-l7.fill-tri-vrchy-symbolizuju.en": {
+    "en": "The three hills stand for three mountain ranges.",
+    "t": "სამი მთა სამ მთაგრეხილს განასახიერებს."
+  },
+  "b1-u9-l7.fill-tri-vrchy-symbolizuju.why": {
+    "en": "The subject, **tri vrchy**, is plural, so the verb takes the oni form: symbolizuj**ú**.",
+    "t": "ქვემდებარე, **tri vrchy**, მრავლობითშია, ამიტომ ზმნა oni-ს ფორმას იღებს: symbolizuj**ú**. (ქართულში აქ მხოლობითია: სამი მთა განასახიერებს.)"
+  },
+  "b1-u9-l7.vlajka.en": {
+    "en": "flag",
+    "t": "დროშა"
+  },
+  "b1-u9-l7.vlajka.note": {
+    "en": "Slovenská vlajka je **bielo-modro-červená**, so znakom. The Irish one is **zeleno-bielo-oranžová**. Another word for a flag: **zástava**.",
+    "t": "Slovenská vlajka je **bielo-modro-červená**, so znakom. (სლოვაკეთის დროშა თეთრ-ლურჯ-წითელია, გერბით.) ირლანდიისა არის **zeleno-bielo-oranžová** (მწვანე-თეთრ-ნარინჯისფერი). დროშის მეორე სიტყვა: **zástava**."
+  },
+  "b1-u9-l7.build-irska-vlajka.prompt": {
+    "en": "The Irish flag is green, white and orange.",
+    "t": "ირლანდიის დროშა მწვანე, თეთრი და ნარინჯისფერია."
+  },
+  "b1-u9-l7.build-irska-vlajka.traps": {
+    "en": [
+      "Vlajka is feminine, so its adjective ends in **-a**: írsk**a** vlajka.",
+      "The colours describe vlajka, a feminine word: zelen**á**, biela, oranžová."
+    ],
+    "t": [
+      "Vlajka მდედრობითი სქესისაა, ამიტომ მისი ზედსართავი **-a**-ზე ბოლოვდება: írsk**a** vlajka.",
+      "ფერები vlajka-ს აღწერს, მდედრობითი სქესის სიტყვას: zelen**á**, biela, oranžová."
+    ]
+  },
+  "b1-u9-l7.mier.en": {
+    "en": "peace",
+    "t": "მშვიდობა"
+  },
+  "b1-u9-l7.mier.note": {
+    "en": "Biela na írskej vlajke symbolizuje **mier** medzi zelenou a oranžovou.",
+    "t": "Biela na írskej vlajke symbolizuje **mier** medzi zelenou a oranžovou. (ირლანდიის დროშაზე თეთრი მწვანესა და ნარინჯისფერს შორის მშვიდობას განასახიერებს.)"
+  },
+  "b1-u9-l7.build-biela-symbolizuje-mier.prompt": {
+    "en": "The white stands for peace.",
+    "t": "თეთრი ფერი მშვიდობას განასახიერებს."
+  },
+  "b1-u9-l7.build-biela-symbolizuje-mier.traps": {
+    "en": [
+      "Peace is the object of symbolizuje, and a masculine thing doesn't change: **mier**.",
+      "One colour, so the ona form: symbolizuj**e**."
+    ],
+    "t": [
+      "მშვიდობა symbolizuje-ს ობიექტია, მამრობითი სქესის უსულო სახელი კი ამ ფორმაში არ იცვლება: **mier**.",
+      "ერთი ფერია, ამიტომ ona-ს ფორმაა: symbolizuj**e**."
+    ]
+  },
+  "b1-u9-l7.hymna.en": {
+    "en": "national anthem",
+    "t": "სახელმწიფო ჰიმნი"
+  },
+  "b1-u9-l7.hymna.note": {
+    "en": "Slovenská hymna sa volá Nad Tatrou sa blýska. **Kedy spievate hymnu?** Napríklad pred futbalovým **zápasom** (match).",
+    "t": "Slovenská hymna sa volá Nad Tatrou sa blýska. (სლოვაკეთის ჰიმნს ჰქვია „ტატრების თავზე ელავს“.) **Kedy spievate hymnu?** (როდის მღერით ჰიმნს?) Napríklad pred futbalovým **zápasom** (მაგალითად, ფეხბურთის მატჩის წინ)."
+  },
+  "b1-u9-l7.fill-hymnu-spievame.en": {
+    "en": "We sing the anthem before the match.",
+    "t": "მატჩის წინ ჰიმნს ვმღერით."
+  },
+  "b1-u9-l7.fill-hymnu-spievame.why": {
+    "en": "The anthem is what we sing, the object, so hymna changes -a to **-u**: **hymnu**.",
+    "t": "ჰიმნი ის არის, რასაც ვმღერით, ანუ ობიექტი, ამიტომ hymna -a-ს **-u**-თი ცვლის: **hymnu**."
+  },
+  "b1-u9-l7.choice-vlajka-eu.question": {
+    "en": "How many stars are there on the EU flag?",
+    "t": "რამდენი ვარსკვლავია ევროკავშირის დროშაზე?"
+  },
+  "b1-u9-l7.choice-vlajka-eu.options": {
+    "en": [
+      "twelve",
+      "ten",
+      "twenty"
+    ],
+    "t": [
+      "თორმეტი",
+      "ათი",
+      "ოცი"
+    ]
+  },
+  "b1-u9-l7.oficialny.en": {
+    "en": "official",
+    "t": "ოფიციალური"
+  },
+  "b1-u9-l7.oficialny.note": {
+    "en": "**Oficiálny názov** štátu je Slovenská republika; Slovensko is the short name.",
+    "t": "**Oficiálny názov** štátu je Slovenská republika (სახელმწიფოს ოფიციალური სახელწოდებაა სლოვაკეთის რესპუბლიკა); Slovensko მოკლე სახელია."
+  },
+  "b1-u9-l7.choice-oficialny-nazov.question": {
+    "en": "What's Slovakia's official name?",
+    "t": "რა არის სლოვაკეთის ოფიციალური სახელწოდება?"
+  },
+  "b1-u9-l7.choice-oficialny-nazov.why": {
+    "en": "**Oficiálny názov** is the full name: Slovenská republika. Slovensko is the short one.",
+    "t": "**Oficiálny názov** სრული სახელწოდებაა: Slovenská republika. Slovensko მოკლე სახელია."
+  },
+  "b1-u9-l7.match-symboly.pairs": {
+    "en": [
+      "coat of arms",
+      "flag",
+      "national anthem",
+      "double cross",
+      "peace"
+    ],
+    "t": [
+      "გერბი",
+      "დროშა",
+      "სახელმწიფო ჰიმნი",
+      "ორმაგი ჯვარი",
+      "მშვიდობა"
+    ]
+  },
+  "b1-u9-l7.speak-kedy-spievate-hymnu.en": {
+    "en": "When do you sing the national anthem?",
+    "t": "როდის მღერით ჰიმნს?"
+  },
+  "b1-u9-l7.build-co-symbolizuju-farby.answers": {
+    "en": [
+      "What do the colours on the Irish flag stand for?",
+      "What do the colours of the Irish flag stand for?",
+      "What do the colours on the Irish flag symbolise?",
+      "What do the colours of the Irish flag symbolise?"
+    ],
+    "t": [
+      "რას განასახიერებს ფერები ირლანდიის დროშაზე?",
+      "რას განასახიერებს ირლანდიის დროშის ფერები?",
+      "რას ნიშნავს ფერები ირლანდიის დროშაზე?",
+      "რას ნიშნავს ირლანდიის დროშის ფერები?",
+      "ირლანდიის დროშაზე ფერები რას განასახიერებს?"
+    ]
+  },
+  "b1-u9-l7.build-co-symbolizuju-farby.distractors": {
+    "en": [
+      "sing",
+      "Slovak"
+    ],
+    "t": [
+      "სლოვაკეთის",
+      "მღერიან"
+    ]
+  },
+  "b1-u9-l8.titleEn": {
+    "en": "Aspect pairs",
+    "t": "ასპექტური წყვილები"
+  },
+  "b1-u9-l8.grammar-pairs-prefix-suffix.title": {
+    "en": "This unit's pairs: voliť, zvoliť",
+    "t": "ამ თავის წყვილები: voliť, zvoliť"
+  },
+  "b1-u9-l8.grammar-pairs-prefix-suffix.body": {
+    "en": [
+      "You know the two ways to make a pair from unit 2: a prefix, here often **z-** (voliť → **z**voliť, to elect; rušiť → **z**rušiť, to cancel), or a longer imperfective (vstup**ova**ť → vstúpiť). The table has this unit's pairs; new ones are vydávať → vydať (to publish), vytvárať → vytvoriť (to create) and zháňať → zohnať (to get hold of: zoženiem, zoženieš)."
+    ],
+    "t": [
+      "წყვილის შექმნის ორი გზა მე-2 თავიდან იცით: პრეფიქსი, აქ ხშირად **z-** (voliť → **z**voliť, არჩევა; rušiť → **z**rušiť, გაუქმება), როგორც ქართული ზმნისწინი (ირჩევს → აირჩევს), ან უფრო გრძელი უსრული ფორმა (vstup**ova**ť → vstúpiť). ცხრილში ამ თავის წყვილებია; ახალია vydávať → vydať (გამოცემა), vytvárať → vytvoriť (შექმნა) და zháňať → zohnať (შოვნა: zoženiem, zoženieš)."
+    ]
+  },
+  "b1-u9-l8.grammar-pairs-prefix-suffix.table.head": {
+    "en": [
+      "imperfective",
+      "perfective"
+    ],
+    "t": [
+      "უსრული ასპექტი",
+      "სრული ასპექტი"
+    ]
+  },
+  "b1-u9-l8.grammar-pairs-prefix-suffix.table.rows": {
+    "en": [
+      [
+        "voliť",
+        "**z**voliť"
+      ],
+      [
+        "rušiť",
+        "**z**rušiť"
+      ],
+      [
+        "vstup**ova**ť",
+        "vstúpiť"
+      ],
+      [
+        "odstup**ova**ť",
+        "odstúpiť"
+      ],
+      [
+        "rozdeľ**ova**ť",
+        "rozdeliť"
+      ],
+      [
+        "vydá**va**ť",
+        "vydať"
+      ],
+      [
+        "vytvár**a**ť",
+        "vytvoriť"
+      ],
+      [
+        "zháň**a**ť",
+        "zohnať"
+      ]
+    ],
+    "t": [
+      [
+        "voliť",
+        "**z**voliť"
+      ],
+      [
+        "rušiť",
+        "**z**rušiť"
+      ],
+      [
+        "vstup**ova**ť",
+        "vstúpiť"
+      ],
+      [
+        "odstup**ova**ť",
+        "odstúpiť"
+      ],
+      [
+        "rozdeľ**ova**ť",
+        "rozdeliť"
+      ],
+      [
+        "vydá**va**ť",
+        "vydať"
+      ],
+      [
+        "vytvár**a**ť",
+        "vytvoriť"
+      ],
+      [
+        "zháň**a**ť",
+        "zohnať"
+      ]
+    ]
+  },
+  "b1-u9-l8.grammar-pairs-prefix-suffix.examples": {
+    "en": [
+      "We elect the president every five years.",
+      "Slovakia joined the EU in 2004."
+    ],
+    "t": [
+      "პრეზიდენტს ყოველ ხუთ წელიწადში ვირჩევთ.",
+      "სლოვაკეთი ევროკავშირში 2004 წელს გაწევრიანდა."
+    ]
+  },
+  "b1-u9-l8.grammar-both-aspects-or-one.title": {
+    "en": "Both aspects in one, or no perfective",
+    "t": "ორივე ასპექტი ერთ ფორმაში, ან სრული ასპექტის გარეშე"
+  },
+  "b1-u9-l8.grammar-both-aspects-or-one.body": {
+    "en": [
+      "You know verbs with one form for **both aspects** from units 1 and 2 (absolvovať, investovať). Two more: emigrovať (to emigrate) and symbolizovať.",
+      "And like považovať (unit 2), some have **no perfective** partner. They describe a role or a state that goes on: vládnuť (to rule), reprezentovať (to represent), riadiť (to run, to manage; also to drive), závisieť (to depend)."
+    ],
+    "t": [
+      "ზმნები, რომლებსაც **ორივე ასპექტისთვის** ერთი ფორმა აქვთ, პირველი და მე-2 თავიდან იცით (absolvovať, investovať). კიდევ ორი: emigrovať (ემიგრაციაში წასვლა) და symbolizovať.",
+      "ზოგს კი, როგორც považovať-ს (მე-2 თავი), სრული ასპექტის წყვილი **საერთოდ არ აქვს**. ისინი გრძელვად როლს ან მდგომარეობას აღწერენ: vládnuť (მართვა, მეფობა), reprezentovať (წარმოდგენა, წარმომადგენლობა), riadiť (ხელმძღვანელობა, მართვა; ასევე მანქანის ტარება), závisieť (დამოკიდებულება)."
+    ]
+  },
+  "b1-u9-l8.grammar-both-aspects-or-one.table.head": {
+    "en": [
+      "both aspects",
+      "no perfective"
+    ],
+    "t": [
+      "ორივე ასპექტი",
+      "სრული ასპექტის გარეშე"
+    ]
+  },
+  "b1-u9-l8.grammar-both-aspects-or-one.table.rows": {
+    "en": [
+      [
+        "emigrovať",
+        "vládnuť, reprezentovať"
+      ],
+      [
+        "symbolizovať",
+        "riadiť, závisieť"
+      ]
+    ],
+    "t": [
+      [
+        "emigrovať",
+        "vládnuť, reprezentovať"
+      ],
+      [
+        "symbolizovať",
+        "riadiť, závisieť"
+      ]
+    ]
+  },
+  "b1-u9-l8.grammar-both-aspects-or-one.examples": {
+    "en": [
+      "Today the king only represents the country.",
+      "Mr Hudák runs the Bratislava office."
+    ],
+    "t": [
+      "დღეს მეფე მხოლოდ წარმოადგენს ქვეყანას.",
+      "ბატონი ჰუდაკი ბრატისლავის ოფისს ხელმძღვანელობს."
+    ]
+  },
+  "b1-u9-l8.fill-v-dedine-volia.en": {
+    "en": "People in the village elect a mayor every four years.",
+    "t": "სოფელში ხალხი მერს ყოველ ოთხ წელიწადში ირჩევს."
+  },
+  "b1-u9-l8.fill-v-dedine-volia.why": {
+    "en": "It happens again and again, every four years: the imperfective **volia**. Zvolia is one election and its result.",
+    "t": "ეს ისევ და ისევ ხდება, ყოველ ოთხ წელიწადში: უსრული ასპექტი, **volia**. Zvolia ერთი არჩევნებია და მისი შედეგი."
+  },
+  "b1-u9-l8.fill-v-sobotu-zvolili.en": {
+    "en": "On Saturday the village elected a new mayor.",
+    "t": "შაბათს სოფელში ახალი მერი აირჩიეს."
+  },
+  "b1-u9-l8.fill-v-sobotu-zvolili.why": {
+    "en": "One election, finished, with a result: the perfective **zvolili**. Volili would only say they were voting.",
+    "t": "ერთი დასრულებული არჩევნები, შედეგით: სრული ასპექტი, **zvolili**. Volili მხოლოდ იმას იტყოდა, რომ ხმას აძლევდნენ (ქართულშიც: ირჩევდნენ — აირჩიეს)."
+  },
+  "b1-u9-l8.fill-polsko-vstupilo.en": {
+    "en": "Poland joined the European Union in 2004.",
+    "t": "პოლონეთი ევროკავშირში 2004 წელს გაწევრიანდა."
+  },
+  "b1-u9-l8.fill-polsko-vstupilo.why": {
+    "en": "One event on one date: the perfective **vstúpilo**. The imperfective vstupovalo would describe a process.",
+    "t": "ერთი მოვლენა ერთ თარიღზე: სრული ასპექტი, **vstúpilo**. უსრული vstupovalo პროცესს აღწერდა."
+  },
+  "b1-u9-l8.fill-nove-strany-vznikaju.en": {
+    "en": "New political parties keep appearing.",
+    "t": "ახალი პოლიტიკური პარტიები გამუდმებით იქმნება."
+  },
+  "b1-u9-l8.fill-nove-strany-vznikaju.why": {
+    "en": "**Stále** (all the time) means again and again: the imperfective **vznikajú**.",
+    "t": "**Stále** (გამუდმებით, სულ) ნიშნავს ისევ და ისევ: უსრული ასპექტი, **vznikajú**."
+  },
+  "b1-u9-l8.choice-no-perfective.question": {
+    "en": "Which verb has no perfective partner?",
+    "t": "რომელ ზმნას არ აქვს სრული ასპექტის წყვილი?"
+  },
+  "b1-u9-l8.choice-no-perfective.why": {
+    "en": "**Vládnuť** (to rule) describes a role that goes on, so it has no perfective. Voliť has zvoliť, vstupovať has vstúpiť.",
+    "t": "**Vládnuť** (მართვა) გრძელვად როლს აღწერს, ამიტომ სრული ასპექტი არ აქვს. Voliť-ს აქვს zvoliť, vstupovať-ს — vstúpiť."
+  },
+  "b1-u9-l8.fill-vela-slovakov-emigrovalo.en": {
+    "en": "More than a hundred years ago, many Slovaks emigrated to America.",
+    "t": "ასზე მეტი წლის წინ ბევრი სლოვაკი ამერიკაში ემიგრაციაში წავიდა."
+  },
+  "b1-u9-l8.fill-vela-slovakov-emigrovalo.why": {
+    "en": "After **veľa** the verb is singular, and in the past it ends in **-lo**: veľa Slovákov emigrovalo. Emigrovať itself serves both aspects.",
+    "t": "**veľa**-ს შემდეგ ზმნა მხოლობითშია, წარსულში კი **-lo**-ზე ბოლოვდება: veľa Slovákov emigrovalo (ქართულშიც: ბევრი სლოვაკი წავიდა). Emigrovať თავად ორივე ასპექტს ემსახურება."
+  },
+  "b1-u9-l8.choice-zozenies-mi-listky.question": {
+    "en": "What is Lucia asking?",
+    "t": "რას სთხოვს ლუცია?"
+  },
+  "b1-u9-l8.choice-zozenies-mi-listky.options": {
+    "en": [
+      "Can you get hold of concert tickets for me?",
+      "Have you bought the concert tickets?",
+      "Are you going to the concert?"
+    ],
+    "t": [
+      "შეგიძლია კონცერტის ბილეთები მიშოვო?",
+      "კონცერტის ბილეთები იყიდე?",
+      "კონცერტზე მიდიხარ?"
+    ]
+  },
+  "b1-u9-l8.build-emma-zhana-knihu.prompt": {
+    "en": "Emma is trying to get hold of a book on Slovak history.",
+    "t": "ემა სლოვაკეთის ისტორიაზე წიგნის შოვნას ცდილობს."
+  },
+  "b1-u9-l8.build-emma-zhana-knihu.traps": {
+    "en": [
+      "She's still looking, a process: the imperfective **zháňa**. Zoženie would be the result, in the future.",
+      "**O** (about) takes the locative: história → o **histórii**."
+    ],
+    "t": [
+      "ჯერ კიდევ ეძებს, ეს პროცესია: უსრული ასპექტი, **zháňa**. Zoženie შედეგი იქნებოდა, მომავალში.",
+      "**O** (შესახებ) lokál-ს მოითხოვს: história → o **histórii**."
+    ]
+  },
+  "b1-u9-l8.grammar-promised-kept.title": {
+    "en": "He kept promising: sľuboval or sľúbil",
+    "t": "სულ ჰპირდებოდა: sľuboval თუ sľúbil"
+  },
+  "b1-u9-l8.grammar-promised-kept.body": {
+    "en": [
+      "Telling what someone promised, the aspect matters. **Sľuboval** (imperfective) = he kept promising, again and again. **Sľúbil** (perfective) = he made a promise, once. A promise is a **sľub**.",
+      "Keeping it is **dodržať sľub** (perfective); not keeping it, **nedodržať**: Sľúbil chodník, ale sľub nedodržal."
+    ],
+    "t": [
+      "როცა ჰყვებით, ვინ რას დაჰპირდა, ასპექტს მნიშვნელობა აქვს. **Sľuboval** (უსრული) = სულ ჰპირდებოდა, ისევ და ისევ. **Sľúbil** (სრული) = დაჰპირდა, ერთხელ. ქართულიც ასე განასხვავებს: ჰპირდებოდა — დაჰპირდა. დაპირება არის **sľub**.",
+      "დანაპირების შესრულება არის **dodržať sľub** (სრული ასპექტი); შეუსრულებლობა — **nedodržať**: Sľúbil chodník, ale sľub nedodržal. (ტროტუარს დაჰპირდა, მაგრამ დანაპირები არ შეასრულა.)"
+    ]
+  },
+  "b1-u9-l8.grammar-promised-kept.examples": {
+    "en": [
+      "The old mayor kept promising a pavement for five years.",
+      "He promised it, but he didn't keep his promise."
+    ],
+    "t": [
+      "ძველი მერი ხუთი წლის განმავლობაში ტროტუარს ჰპირდებოდა.",
+      "დაჰპირდა, მაგრამ დანაპირები არ შეასრულა."
+    ]
+  },
+  "b1-u9-l8.build-starosta-sluboval-chodnik.prompt": {
+    "en": "The old mayor kept promising a pavement, but he never built it.",
+    "t": "ძველი მერი ტროტუარს სულ ჰპირდებოდა, მაგრამ არასდროს ააშენა."
+  },
+  "b1-u9-l8.build-starosta-sluboval-chodnik.traps": {
+    "en": [
+      "He promised it again and again: the imperfective **sľuboval**.",
+      "**Nikdy** needs a verb with ne-: nikdy ho **nepostavil**."
+    ],
+    "t": [
+      "ისევ და ისევ ჰპირდებოდა: უსრული ასპექტი, **sľuboval**.",
+      "**Nikdy**-ს ზმნა ne-თი სჭირდება: nikdy ho **nepostavil**."
+    ]
+  },
+  "b1-u9-l8.fill-ujo-pavol-slubil.en": {
+    "en": "Ujo Pavol has promised that there'll be a market every Saturday.",
+    "t": "ბიძა პავოლი დაჰპირდა, რომ ბაზრობა ყოველ შაბათს იქნება."
+  },
+  "b1-u9-l8.fill-ujo-pavol-slubil.why": {
+    "en": "He made the promise once: the perfective **sľúbil**.",
+    "t": "დაპირება ერთხელ გასცა: სრული ასპექტი, **sľúbil**."
+  },
+  "b1-u9-l8.fill-slub-nedodrzal.en": {
+    "en": "We still haven't got a pavement. The mayor didn't keep his promise.",
+    "t": "ტროტუარი ისევ არ გვაქვს. მერმა დანაპირები არ შეასრულა."
+  },
+  "b1-u9-l8.fill-slub-nedodrzal.why": {
+    "en": "No pavement means the promise wasn't kept: **nedodržal**, with ne-.",
+    "t": "ტროტუარი არ არის, ესე იგი დანაპირები არ შესრულდა: **nedodržal**, ne-თი."
+  },
+  "b1-u9-l8.speak-starosta-slub-nedodrzal.en": {
+    "en": "The mayor didn't keep his promise.",
+    "t": "მერმა დანაპირები არ შეასრულა."
+  },
+  "b1-u9-l9.titleEn": {
+    "en": "Famous figures",
+    "t": "ცნობილი ადამიანები"
+  },
+  "b1-u9-l9.osobnost.en": {
+    "en": "personality; a famous figure",
+    "t": "პიროვნება; ცნობილი ადამიანი"
+  },
+  "b1-u9-l9.osobnost.note": {
+    "en": "**slávna osobnosť** = a famous figure. Emma píše o slávnych slovenských **osobnostiach**.",
+    "t": "**slávna osobnosť** = ცნობილი პიროვნება. Emma píše o slávnych slovenských **osobnostiach**. (ემა ცნობილ სლოვაკ პიროვნებებზე წერს.)"
+  },
+  "b1-u9-l9.zivotopis.en": {
+    "en": "biography; CV",
+    "t": "ბიოგრაფია; რეზიუმე"
+  },
+  "b1-u9-l9.zivotopis.note": {
+    "en": "You know it as a CV from A1. It's also a life story: **životopis** Ľudovíta Štúra.",
+    "t": "A1-დან რეზიუმეს მნიშვნელობით იცით. ის ცხოვრების ამბავიც არის: **životopis** Ľudovíta Štúra (ლიუდოვიტ შტურის ბიოგრაფია)."
+  },
+  "b1-u9-l9.storocie.en": {
+    "en": "century",
+    "t": "საუკუნე"
+  },
+  "b1-u9-l9.storocie.note": {
+    "en": "**v devätnástom storočí** = in the 19th century, written v 19. storočí. From one year to another: **v rokoch** 1815 **až** 1856.",
+    "t": "**v devätnástom storočí** = მეცხრამეტე საუკუნეში, იწერება v 19. storočí. ერთი წლიდან მეორემდე: **v rokoch** 1815 **až** 1856 (1815–1856 წლებში)."
+  },
+  "b1-u9-l9.fill-stur-zil-v-rokoch.en": {
+    "en": "Ľudovít Štúr lived from 1815 to 1856.",
+    "t": "ლიუდოვიტ შტური 1815–1856 წლებში ცხოვრობდა."
+  },
+  "b1-u9-l9.fill-stur-zil-v-rokoch.why": {
+    "en": "From one year to another: **v rokoch** … až …, the locative plural. V roku is for one year: v roku 1815.",
+    "t": "ერთი წლიდან მეორემდე: **v rokoch** … až …, lokál-ის მრავლობითი. V roku ერთი წლისთვისაა: v roku 1815."
+  },
+  "b1-u9-l9.fill-stefanik-zomrel.en": {
+    "en": "Milan Rastislav Štefánik died in 1919.",
+    "t": "მილან რასტისლავ შტეფანიკი 1919 წელს გარდაიცვალა."
+  },
+  "b1-u9-l9.fill-stefanik-zomrel.why": {
+    "en": "Štefánik is one man, so the past ends in **-l**: zomrel. Zomrela is for a woman.",
+    "t": "შტეფანიკი ერთი კაცია, ამიტომ წარსული **-l**-ზე ბოლოვდება: zomrel. Zomrela ქალისთვისაა."
+  },
+  "b1-u9-l9.stat-sa-znamym.en": {
+    "en": "to become well known",
+    "t": "ცნობილი გახდომა"
+  },
+  "b1-u9-l9.stat-sa-znamym.note": {
+    "en": "Like stať sa lekárom, it takes the instrumental. What made you known goes in the instrumental too: Mária Terézia sa stala známou **svojimi reformami**.",
+    "t": "stať sa lekárom-ის მსგავსად, inštrumentál-ს (მოქმედებით ბრუნვას) მოითხოვს. ის, რითაც ცნობილი გახდით, ასევე inštrumentál-შია: Mária Terézia sa stala známou **svojimi reformami**. (მარია-ტერეზია თავისი რეფორმებით გახდა ცნობილი.)"
+  },
+  "b1-u9-l9.fill-stala-sa-znamou-reformami.en": {
+    "en": "Maria Theresa became known for her reforms.",
+    "t": "მარია-ტერეზია თავისი რეფორმებით გახდა ცნობილი."
+  },
+  "b1-u9-l9.fill-stala-sa-znamou-reformami.why": {
+    "en": "What made her known is in the instrumental, plural **-ami**: svojimi **reformami**.",
+    "t": "ის, რამაც ცნობილი გახადა, inštrumentál-შია, მრავლობითში **-ami**: svojimi **reformami**."
+  },
+  "b1-u9-l9.build-stur-sa-stal-znamym.prompt": {
+    "en": "Štúr became known for his books about Slovak.",
+    "t": "შტური სლოვაკური ენის შესახებ თავისი წიგნებით გახდა ცნობილი."
+  },
+  "b1-u9-l9.build-stur-sa-stal-znamym.traps": {
+    "en": [
+      "After **stať sa** the adjective takes the instrumental: stal sa **známym**.",
+      "**O** (about) takes the locative: o **slovenčine**."
+    ],
+    "t": [
+      "**stať sa**-ს შემდეგ ზედსართავი inštrumentál-შია: stal sa **známym**.",
+      "**O** (შესახებ) lokál-ს მოითხოვს: o **slovenčine**."
+    ]
+  },
+  "b1-u9-l9.fill-stur-bol-zvoleny.en": {
+    "en": "In 1847 Štúr was elected a member of parliament.",
+    "t": "1847 წელს შტური დეპუტატად აირჩიეს."
+  },
+  "b1-u9-l9.fill-stur-bol-zvoleny.why": {
+    "en": "The passive: byť + the participle. Zvoliť gives **zvolený**: bol zvolený = he was elected. Zvolil would mean he elected someone.",
+    "t": "ვნებითი გვარი: byť + მიმღეობა. Zvoliť-ისგან არის **zvolený**: bol zvolený = აირჩიეს, არჩეულ იქნა. Zvolil ნიშნავდა, რომ თვითონ აირჩია ვინმე."
+  },
+  "b1-u9-l9.bojovat-za.en": {
+    "en": "to fight for",
+    "t": "ბრძოლა (რაიმესთვის)"
+  },
+  "b1-u9-l9.bojovat-za.note": {
+    "en": "bojujem, bojuješ + **za** + the object form: bojovať za **slobodu** (freedom), za **práva** (rights). Against: **bojovať proti** + the dative.",
+    "t": "bojujem, bojuješ + **za** + ობიექტის ფორმა: bojovať za **slobodu** (თავისუფლებისთვის), za **práva** (უფლებებისთვის). წინააღმდეგ: **bojovať proti** + datív (მიცემითი ბრუნვა)."
+  },
+  "b1-u9-l9.fill-stur-bojoval-za-prava.en": {
+    "en": "Štúr fought for the rights of Slovaks.",
+    "t": "შტური სლოვაკების უფლებებისთვის იბრძოდა."
+  },
+  "b1-u9-l9.fill-stur-bojoval-za-prava.why": {
+    "en": "**Bojovať za** takes the object form, and the neuter plural práva doesn't change: za **práva**.",
+    "t": "**Bojovať za** ობიექტის ფორმას მოითხოვს, საშუალო სქესის მრავლობითი práva კი არ იცვლება: za **práva**."
+  },
+  "b1-u9-l9.nezavislost.en": {
+    "en": "independence",
+    "t": "დამოუკიდებლობა"
+  },
+  "b1-u9-l9.nezavislost.note": {
+    "en": "From **nezávislý** + **-osť**, like samostatný → **samostatnosť**. Some go other ways: slobodný → **sloboda**, populárny → **popularita**. Írsko **získalo** (gained) nezávislosť v roku 1922.",
+    "t": "**nezávislý** + **-osť**, როგორც samostatný → **samostatnosť** (ქართულში -ობა: დამოუკიდებელი → დამოუკიდებლობა). ზოგი სხვაგვარად იწარმოება: slobodný → **sloboda**, populárny → **popularita**. Írsko **získalo** (მოიპოვა) nezávislosť v roku 1922."
+  },
+  "b1-u9-l9.build-irsko-ziskalo-nezavislost.prompt": {
+    "en": "Ireland gained its independence in 1922.",
+    "t": "ირლანდიამ დამოუკიდებლობა 1922 წელს მოიპოვა."
+  },
+  "b1-u9-l9.build-irsko-ziskalo-nezavislost.traps": {
+    "en": [
+      "Írsko is neuter (-o), so the past ends in **-lo**: získal**o**.",
+      "Írsko gained something, a noun: **nezávislosť**. Nezávislý is the adjective."
+    ],
+    "t": [
+      "Írsko საშუალო სქესისაა (-o), ამიტომ წარსული **-lo**-ზე ბოლოვდება: získal**o**.",
+      "ირლანდიამ რაღაც მოიპოვა, ანუ არსებითი სახელი: **nezávislosť**. Nezávislý ზედსართავია."
+    ]
+  },
+  "b1-u9-l9.choice-nebol-prezidentom.question": {
+    "en": "Emma thinks Štúr was a president. How does Lucia correct her?",
+    "t": "ემას ჰგონია, რომ შტური პრეზიდენტი იყო. როგორ ასწორებს ლუცია?"
+  },
+  "b1-u9-l9.choice-nebol-prezidentom.why": {
+    "en": "Štúr was an MP, never a president. To correct: **ne**bol X, **ale** Y, both in the instrumental after byť.",
+    "t": "შტური დეპუტატი იყო და პრეზიდენტი არასდროს ყოფილა. შესწორება: **ne**bol X, **ale** Y, byť-ის შემდეგ ორივე inštrumentál-შია."
+  },
+  "b1-u9-l9.match-osobnosti.pairs": {
+    "en": [
+      "century",
+      "to die",
+      "independence",
+      "biography",
+      "famous figure"
+    ],
+    "t": [
+      "საუკუნე",
+      "გარდაცვალება",
+      "დამოუკიდებლობა",
+      "ბიოგრაფია",
+      "ცნობილი პიროვნება"
+    ]
+  },
+  "b1-u9-l9.speak-narodil-sa-v-devatnastom.en": {
+    "en": "He was born in the 19th century.",
+    "t": "მე-19 საუკუნეში დაიბადა."
+  },
+  "b1-u9-l9.build-narodil-sa-studoval-zomrel.prompt": {
+    "en": "He was born in Slovakia, studied in Prague and died near Bratislava. (Emma's notes on Štefánik)",
+    "t": "სლოვაკეთში დაიბადა, პრაღაში სწავლობდა და ბრატისლავასთან ახლოს გარდაიცვალა. (ემას ჩანაწერები შტეფანიკზე)"
+  },
+  "b1-u9-l9.build-narodil-sa-studoval-zomrel.traps": {
+    "en": [
+      "**V** for where takes the locative: Praha → v **Prahe**."
+    ],
+    "t": [
+      "**V** „სად?“-ზე lokál-ს მოითხოვს: Praha → v **Prahe**."
+    ]
+  },
+  "b1-u9-l10.titleEn": {
+    "en": "I don't care",
+    "t": "ჩემთვის სულ ერთია"
+  },
+  "b1-u9-l10.je-mi-to-jedno.en": {
+    "en": "I don't mind. / I don't care.",
+    "t": "ჩემთვის სულ ერთია."
+  },
+  "b1-u9-l10.je-mi-to-jedno.note": {
+    "en": "Literally “it's all one to me”. **Je mi jedno, kto vyhrá.** = I don't care who wins. About something important it can sound cold.",
+    "t": "სიტყვასიტყვით „ჩემთვის ერთია“. **Je mi jedno, kto vyhrá.** = ჩემთვის სულ ერთია, ვინ მოიგებს. რაიმე მნიშვნელოვანზე ცივად შეიძლება ჟღერდეს."
+  },
+  "b1-u9-l10.politika.en": {
+    "en": "politics",
+    "t": "პოლიტიკა"
+  },
+  "b1-u9-l10.politika.note": {
+    "en": "A **politik** (politička) does it; the adjective is **politický**, as in politická strana.",
+    "t": "ამას აკეთებს **politik** (ქალი: politička), პოლიტიკოსი; ზედსართავია **politický**, როგორც politická strana-ში."
+  },
+  "b1-u9-l10.zaujimat-sa-o.en": {
+    "en": "to be interested in",
+    "t": "დაინტერესება (რაიმით)"
+  },
+  "b1-u9-l10.zaujimat-sa-o.note": {
+    "en": "You know it from unit 2: zaujímam sa o politik**u**. Not interested: **Nezaujímam sa** o politiku, or To ma nezaujíma. The noun: **záujem o** (interest in).",
+    "t": "მე-2 თავიდან იცით: zaujímam sa o politik**u** (პოლიტიკით ვინტერესდები). თუ არ გაინტერესებთ: **Nezaujímam sa** o politiku, ან To ma nezaujíma. არსებითი სახელი: **záujem o** (ინტერესი რაიმესადმი)."
+  },
+  "b1-u9-l10.choice-rasto-je-mi-jedno.question": {
+    "en": "What does Rasťo think?",
+    "t": "რას ფიქრობს რასტიო?"
+  },
+  "b1-u9-l10.choice-rasto-je-mi-jedno.options": {
+    "en": [
+      "He doesn't care who wins.",
+      "He hopes ujo Pavol wins.",
+      "He wants to go and vote."
+    ],
+    "t": [
+      "მისთვის სულ ერთია, ვინ მოიგებს.",
+      "იმედი აქვს, რომ ბიძა პავოლი მოიგებს.",
+      "არჩევნებზე წასვლა უნდა."
+    ]
+  },
+  "b1-u9-l10.fill-emma-sa-zaujima-o.en": {
+    "en": "Emma is very interested in politics.",
+    "t": "ემა პოლიტიკით ძალიან ინტერესდება."
+  },
+  "b1-u9-l10.fill-emma-sa-zaujima-o.why": {
+    "en": "**Zaujímať sa o** takes the object form: politika → o **politiku**.",
+    "t": "**Zaujímať sa o** ობიექტის ფორმას მოითხოვს: politika → o **politiku**."
+  },
+  "b1-u9-l10.fill-ujovi-zalezi-na-dedine.en": {
+    "en": "Ujo Pavol cares a lot about the village.",
+    "t": "ბიძა პავოლს სოფელზე ძალიან შესტკივა გული."
+  },
+  "b1-u9-l10.fill-ujovi-zalezi-na-dedine.why": {
+    "en": "**Na** + the locative: dedina → na **dedine**.",
+    "t": "**Na** + lokál: dedina → na **dedine**."
+  },
+  "b1-u9-l10.fill-na-com-ti-zalezi.en": {
+    "en": "Rasťo, what do you actually care about?",
+    "t": "რასტიო, სინამდვილეში შენთვის რა არის მნიშვნელოვანი?"
+  },
+  "b1-u9-l10.fill-na-com-ti-zalezi.why": {
+    "en": "The verb always stays **záleží**; who cares is in the dative: **ti**.",
+    "t": "ზმნა ყოველთვის **záleží** რჩება; ვისთვისაც მნიშვნელოვანია, ის datív-შია (მიცემით ბრუნვაში): **ti**."
+  },
+  "b1-u9-l10.build-mne-zalezi-na-tom.prompt": {
+    "en": "I care who wins.",
+    "t": "ჩემთვის მნიშვნელოვანია, ვინ მოიგებს."
+  },
+  "b1-u9-l10.build-mne-zalezi-na-tom.traps": {
+    "en": [
+      "Záležať takes the person in the dative: **mne** (stressed, at the start), or mi.",
+      "Caring is **záležať na**: na tom."
+    ],
+    "t": [
+      "Záležať-თან ადამიანი datív-შია: **mne** (მახვილიანი, დასაწყისში) ან mi.",
+      "„მნიშვნელოვანია“ არის **záležať na**: na tom."
+    ]
+  },
+  "b1-u9-l10.vyjadrit-svoj-nazor.en": {
+    "en": "to express your opinion",
+    "t": "საკუთარი აზრის გამოხატვა"
+  },
+  "b1-u9-l10.vyjadrit-svoj-nazor.note": {
+    "en": "vyjadrím, vyjadríš; the imperfective is vyjadrovať. **Voľbami vyjadrujeme svoj názor.** = We express our opinion by voting.",
+    "t": "vyjadrím, vyjadríš; უსრული ასპექტი: vyjadrovať. **Voľbami vyjadrujeme svoj názor.** = არჩევნებში ხმის მიცემით ჩვენს აზრს გამოვხატავთ."
+  },
+  "b1-u9-l10.build-volbami-vyjadrujeme.prompt": {
+    "en": "We express our opinion by voting.",
+    "t": "არჩევნებში ხმის მიცემით ჩვენს აზრს გამოვხატავთ."
+  },
+  "b1-u9-l10.build-volbami-vyjadrujeme.traps": {
+    "en": [
+      "The opinion belongs to the subject, my, so it's **svoj**.",
+      "Voting is the means, so it takes the instrumental: **voľbami**."
+    ],
+    "t": [
+      "აზრი ქვემდებარეს, my-ს, ეკუთვნის, ამიტომ **svoj**.",
+      "არჩევნები საშუალებაა, ამიტომ inštrumentál-შია: **voľbami**."
+    ]
+  },
+  "b1-u9-l10.nechaj-to-tak.en": {
+    "en": "Let it go. / Drop it.",
+    "t": "თავი დაანებე."
+  },
+  "b1-u9-l10.nechaj-to-tak.note": {
+    "en": "To end a subject with a friend. To someone you call vy: **Nechajte to tak.**",
+    "t": "მეგობართან საუბრის თემის დასასრულებლად. ვისაც თქვენობით მიმართავთ: **Nechajte to tak.**"
+  },
+  "b1-u9-l10.choice-nechaj-to-tak.question": {
+    "en": "Rasťo doesn't want to talk about politics any more. What does he say?",
+    "t": "რასტიოს პოლიტიკაზე ლაპარაკი აღარ უნდა. რას ამბობს?"
+  },
+  "b1-u9-l10.choice-nechaj-to-tak.why": {
+    "en": "**Nechaj to tak** asks someone to drop the subject. The other two ask about something.",
+    "t": "**Nechaj to tak** სთხოვს, თემას თავი დაანებოს. დანარჩენი ორი რაღაცას კითხულობს."
+  },
+  "b1-u9-l10.zvlastne.en": {
+    "en": "Strange. / That's odd.",
+    "t": "უცნაურია."
+  },
+  "b1-u9-l10.zvlastne.note": {
+    "en": "**zvláštny** = strange, odd; also special. Another word: **čudný**: To je čudné.",
+    "t": "**zvláštny** = უცნაური; ასევე განსაკუთრებული. სხვა სიტყვა: **čudný**: To je čudné. (ეს უცნაურია.)"
+  },
+  "b1-u9-l10.build-to-je-zvlastne.prompt": {
+    "en": "You're not interested in politics? That's odd, because you can vote.",
+    "t": "პოლიტიკა არ გაინტერესებს? ეს უცნაურია, რადგან შენ ხმის მიცემა შეგიძლია."
+  },
+  "b1-u9-l10.build-to-je-zvlastne.traps": {
+    "en": [
+      "Rasťo can vote, so it's **môžeš**. Emma is the one who can't."
+    ],
+    "t": [
+      "რასტიოს ხმის მიცემა შეუძლია, ამიტომ **môžeš**. ემა ვერ აძლევს ხმას."
+    ]
+  },
+  "b1-u9-l10.choice-emma-nemoze-volit-prezidenta.question": {
+    "en": "Why can't Emma vote for the Slovak president?",
+    "t": "რატომ ვერ აძლევს ემა ხმას სლოვაკეთის პრეზიდენტის არჩევნებში?"
+  },
+  "b1-u9-l10.choice-emma-nemoze-volit-prezidenta.options": {
+    "en": [
+      "She isn't a Slovak citizen.",
+      "She isn't interested.",
+      "She's working that day."
+    ],
+    "t": [
+      "სლოვაკეთის მოქალაქე არ არის.",
+      "არ აინტერესებს.",
+      "იმ დღეს მუშაობს."
+    ]
+  },
+  "b1-u9-l10.match-je-mi-to-jedno.pairs": {
+    "en": [
+      "I don't care.",
+      "to be interested in",
+      "politics",
+      "Drop it.",
+      "That's odd."
+    ],
+    "t": [
+      "ჩემთვის სულ ერთია.",
+      "დაინტერესება",
+      "პოლიტიკა",
+      "თავი დაანებე.",
+      "უცნაურია."
+    ]
+  },
+  "b1-u9-l10.speak-nezaujimam-sa-o-politiku.en": {
+    "en": "I'm not interested in politics.",
+    "t": "პოლიტიკა არ მაინტერესებს."
+  },
+  "b1-u9-l11.titleEn": {
+    "en": "It's important that…",
+    "t": "მნიშვნელოვანია, რომ…"
+  },
+  "b1-u9-l11.grammar-je-dolezite-aby.title": {
+    "en": "Je dôležité, aby…: what should happen",
+    "t": "Je dôležité, aby…: რა უნდა მოხდეს"
+  },
+  "b1-u9-l11.grammar-je-dolezite-aby.body": {
+    "en": [
+      "You know **aby** + the past form from A2: Pán Hudák chce, aby sme prišli. The same aby follows phrases that say something matters or is needed: **Je dôležité, aby** ľudia volili. = It's important that people vote. **Treba, aby**… = It's necessary that…, we need…",
+      "After aby comes the past form, even about the future, and som, si, sme or ste comes right after it: Je dôležité, aby **si** prišla **včas** (on time)."
+    ],
+    "t": [
+      "**aby** + წარსულის ფორმა A2-დან იცით: Pán Hudák chce, aby sme prišli. (ბატონ ჰუდაკს უნდა, რომ მოვიდეთ.) იგივე aby მოსდევს გამოთქმებს, რომლებიც ამბობენ, რომ რაღაც მნიშვნელოვანი ან საჭიროა: **Je dôležité, aby** ľudia volili. = მნიშვნელოვანია, რომ ხალხმა ხმა მისცეს. **Treba, aby**… = საჭიროა, რომ…",
+      "aby-ს შემდეგ წარსულის ფორმაა, მომავალზე ლაპარაკისასაც, som, si, sme ან ste კი უშუალოდ aby-ს მოსდევს: Je dôležité, aby **si** prišla **včas** (დროულად). ქართულშიც ასეთ „რომ“-ს კავშირებითი მოსდევს: მნიშვნელოვანია, რომ მოხვიდე."
+    ]
+  },
+  "b1-u9-l11.grammar-je-dolezite-aby.table.head": {
+    "en": [
+      "it matters…",
+      "aby + the past form"
+    ],
+    "t": [
+      "მნიშვნელოვანია…",
+      "aby + წარსულის ფორმა"
+    ]
+  },
+  "b1-u9-l11.grammar-je-dolezite-aby.table.rows": {
+    "en": [
+      [
+        "Je dôležité,",
+        "aby ľudia vol**ili**."
+      ],
+      [
+        "Je potrebné,",
+        "aby si prišl**a** včas."
+      ],
+      [
+        "Treba,",
+        "aby sme pomoh**li**."
+      ],
+      [
+        "Je lepšie,",
+        "aby ste zostal**i** doma."
+      ]
+    ],
+    "t": [
+      [
+        "Je dôležité,",
+        "aby ľudia vol**ili**."
+      ],
+      [
+        "Je potrebné,",
+        "aby si prišl**a** včas."
+      ],
+      [
+        "Treba,",
+        "aby sme pomoh**li**."
+      ],
+      [
+        "Je lepšie,",
+        "aby ste zostal**i** doma."
+      ]
+    ]
+  },
+  "b1-u9-l11.grammar-je-dolezite-aby.examples": {
+    "en": [
+      "It's important that people go and vote.",
+      "Someone needs to cook for a hundred people."
+    ],
+    "t": [
+      "მნიშვნელოვანია, რომ ხალხი არჩევნებზე დადიოდეს.",
+      "საჭიროა, რომ ვინმემ ასი ადამიანისთვის საჭმელი მოამზადოს."
+    ]
+  },
+  "b1-u9-l11.grammar-zalezi-mi-na-tom-aby.title": {
+    "en": "Záleží mi na tom, aby… · Chceli by, aby…",
+    "t": "Záleží mi na tom, aby… · Chceli by, aby…"
+  },
+  "b1-u9-l11.grammar-zalezi-mi-na-tom-aby.body": {
+    "en": [
+      "**Záleží mi na tom, aby**… = it matters to me that…: tom points ahead to the aby part. A wish in the conditional takes aby too: Ľudia **by chceli, aby** starosta opravil cesty.",
+      "Že or aby? Že says what is: Je pravda, že starosta odstúpil. Aby says what should be: Je dôležité, aby starosta počúval ľudí."
+    ],
+    "t": [
+      "**Záleží mi na tom, aby**… = ჩემთვის მნიშვნელოვანია, რომ…: tom წინასწარ მიუთითებს aby-ს ნაწილზე. პირობით ფორმაში გამოთქმული სურვილიც aby-ს მოითხოვს: Ľudia **by chceli, aby** starosta opravil cesty. (ხალხს სურს, რომ მერმა გზები შეაკეთოს.)",
+      "Že თუ aby? Že ამბობს, რა არის: Je pravda, že starosta odstúpil. (მართალია, რომ მერი გადადგა.) Aby ამბობს, რა უნდა იყოს: Je dôležité, aby starosta počúval ľudí. (მნიშვნელოვანია, რომ მერი ხალხს უსმენდეს.) ქართულში ორივე „რომ“-ია, მაგრამ მეორე შემთხვევაში ქართულიც კავშირებითს იყენებს."
+    ]
+  },
+  "b1-u9-l11.grammar-zalezi-mi-na-tom-aby.examples": {
+    "en": [
+      "It matters to me that my family is happy.",
+      "People would like the mayor to repair the roads."
+    ],
+    "t": [
+      "ჩემთვის მნიშვნელოვანია, რომ ჩემი ოჯახი ბედნიერი იყოს.",
+      "ხალხს სურს, რომ მერმა გზები შეაკეთოს."
+    ]
+  },
+  "b1-u9-l11.fill-je-dolezite-aby-tomas.en": {
+    "en": "It's important that Tomáš arrives on time.",
+    "t": "მნიშვნელოვანია, რომ ტომაში დროულად მოვიდეს."
+  },
+  "b1-u9-l11.fill-je-dolezite-aby-tomas.why": {
+    "en": "It says what should happen, not what is: **aby** + the past form (prišiel). Že would state a fact.",
+    "t": "ის ამბობს, რა უნდა მოხდეს და არა რა არის: **aby** + წარსულის ფორმა (prišiel). Že ფაქტს იტყოდა."
+  },
+  "b1-u9-l11.fill-aby-si-prisla-vcas.en": {
+    "en": "It's important that you come to the meeting, Lucia.",
+    "t": "მნიშვნელოვანია, რომ შეხვედრაზე მოხვიდე, ლუცია."
+  },
+  "b1-u9-l11.fill-aby-si-prisla-vcas.why": {
+    "en": "After **aby** comes the past form, even about later, and Lucia is a woman: aby si **prišla**.",
+    "t": "**aby**-ს შემდეგ წარსულის ფორმაა, მომავალზე ლაპარაკისასაც, ლუცია კი ქალია: aby si **prišla**."
+  },
+  "b1-u9-l11.build-treba-aby-sme-prisli.prompt": {
+    "en": "We need to arrive at seven.",
+    "t": "შვიდზე უნდა მივიდეთ."
+  },
+  "b1-u9-l11.build-treba-aby-sme-prisli.traps": {
+    "en": [
+      "After **aby** comes the past form: aby sme **prišli**.",
+      "For my, aby takes **sme**: aby sme prišli."
+    ],
+    "t": [
+      "**aby**-ს შემდეგ წარსულის ფორმაა: aby sme **prišli**.",
+      "my-სთვის aby **sme**-ს იღებს: aby sme prišli."
+    ]
+  },
+  "b1-u9-l11.fill-zalezi-mi-na-tom-aby.en": {
+    "en": "It matters to me that my family is healthy.",
+    "t": "ჩემთვის მნიშვნელოვანია, რომ ჩემი ოჯახი ჯანმრთელი იყოს."
+  },
+  "b1-u9-l11.fill-zalezi-mi-na-tom-aby.why": {
+    "en": "**Aby** takes the past form: aby rodina **bola** zdravá.",
+    "t": "**Aby** წარსულის ფორმას მოითხოვს: aby rodina **bola** zdravá."
+  },
+  "b1-u9-l11.fill-ludia-by-chceli-aby.en": {
+    "en": "People in the village would like the mayor to repair the road to the school.",
+    "t": "სოფლის მცხოვრებლებს სურთ, რომ მერმა სკოლისკენ მიმავალი გზა შეაკეთოს."
+  },
+  "b1-u9-l11.fill-ludia-by-chceli-aby.why": {
+    "en": "A wish with **aby** takes the past form: aby starosta **opravil** cestu.",
+    "t": "სურვილი **aby**-თი წარსულის ფორმას მოითხოვს: aby starosta **opravil** cestu."
+  },
+  "b1-u9-l11.choice-je-pravda-ze.question": {
+    "en": "Which one is right?",
+    "t": "რომელია სწორი?"
+  },
+  "b1-u9-l11.choice-je-pravda-ze.why": {
+    "en": "**Je pravda** states a fact, so it takes **že**. Aby is for what should happen.",
+    "t": "**Je pravda** ფაქტს ამბობს, ამიტომ **že**-ს მოითხოვს. Aby იმისთვისაა, რაც უნდა მოხდეს."
+  },
+  "b1-u9-l11.fill-aby-sa-mladi-zaujimali.en": {
+    "en": "It's important that young people take an interest in their village.",
+    "t": "მნიშვნელოვანია, რომ ახალგაზრდები თავიანთი სოფლით ინტერესდებოდნენ."
+  },
+  "b1-u9-l11.fill-aby-sa-mladi-zaujimali.why": {
+    "en": "After **aby**, the past form, plural for ľudia: **zaujímali**.",
+    "t": "**aby**-ს შემდეგ წარსულის ფორმაა, ľudia-სთვის მრავლობითში: **zaujímali**."
+  },
+  "b1-u9-l11.grammar-namiesto-toho-aby.title": {
+    "en": "Namiesto toho, aby…: instead of doing",
+    "t": "Namiesto toho, aby…: ნაცვლად იმისა, რომ…"
+  },
+  "b1-u9-l11.grammar-namiesto-toho-aby.body": {
+    "en": [
+      "You know **namiesto** + the genitive from A2: čaj namiesto kávy. Before a verb it becomes **namiesto toho, aby** + the past form: Rasťo pozerá televíziu namiesto toho, aby išiel voliť. = Rasťo watches TV instead of going to vote."
+    ],
+    "t": [
+      "**namiesto** + genitív (ნათესაობითი ბრუნვა) A2-დან იცით: čaj namiesto kávy (ყავის ნაცვლად ჩაი). ზმნის წინ ის ხდება **namiesto toho, aby** + წარსულის ფორმა: Rasťo pozerá televíziu namiesto toho, aby išiel voliť. = რასტიო ტელევიზორს უყურებს, ნაცვლად იმისა, რომ არჩევნებზე წავიდეს. ქართულიც ზუსტად ასე ამბობს: ნაცვლად იმისა, რომ…"
+    ]
+  },
+  "b1-u9-l11.grammar-namiesto-toho-aby.examples": {
+    "en": [
+      "Rasťo watches TV instead of going to vote.",
+      "Instead of waiting, let's go for a coffee."
+    ],
+    "t": [
+      "რასტიო ტელევიზორს უყურებს, ნაცვლად იმისა, რომ არჩევნებზე წავიდეს.",
+      "ლოდინის ნაცვლად, მოდი, ყავაზე წავიდეთ."
+    ]
+  },
+  "b1-u9-l11.build-rasto-hra-hry.prompt": {
+    "en": "Rasťo plays computer games instead of going to vote.",
+    "t": "რასტიო კომპიუტერულ თამაშებს თამაშობს, ნაცვლად იმისა, რომ არჩევნებზე წავიდეს."
+  },
+  "b1-u9-l11.build-rasto-hra-hry.traps": {
+    "en": [
+      "After **aby** comes the past form: aby **išiel**.",
+      "**Namiesto** takes the genitive: namiesto **toho**."
+    ],
+    "t": [
+      "**aby**-ს შემდეგ წარსულის ფორმაა: aby **išiel**.",
+      "**Namiesto** genitív-ს მოითხოვს: namiesto **toho**."
+    ]
+  },
+  "b1-u9-l11.fill-namiesto-toho-aby-urobil.en": {
+    "en": "The mayor just made promises instead of actually doing something.",
+    "t": "მერი მხოლოდ ჰპირდებოდა, ნაცვლად იმისა, რომ რამე გაეკეთებინა."
+  },
+  "b1-u9-l11.fill-namiesto-toho-aby-urobil.why": {
+    "en": "**Namiesto toho, aby** + the past form: aby niečo **urobil**.",
+    "t": "**Namiesto toho, aby** + წარსულის ფორმა: aby niečo **urobil**."
+  },
+  "b1-u9-l11.choice-treba-uvarit.question": {
+    "en": "What's needed for the village meeting?",
+    "t": "რა არის საჭირო სოფლის შეხვედრისთვის?"
+  },
+  "b1-u9-l11.choice-treba-uvarit.options": {
+    "en": [
+      "Someone needs to cook for the whole village.",
+      "The whole village needs to cook.",
+      "Someone has cooked for the whole village."
+    ],
+    "t": [
+      "ვინმემ მთელი სოფლისთვის უნდა მოამზადოს საჭმელი.",
+      "მთელმა სოფელმა უნდა მოამზადოს საჭმელი.",
+      "ვინმემ მთელი სოფლისთვის მოამზადა საჭმელი."
+    ]
+  },
+  "b1-u9-l11.speak-je-dolezite-aby-si-prisla.en": {
+    "en": "It's important that you come.",
+    "t": "მნიშვნელოვანია, რომ მოხვიდე."
+  },
+  "b1-u9-l11.build-vazeny-pan-starosta.prompt": {
+    "en": "Dear Mayor, we ask you to repair the road to the school. (a letter from parents)",
+    "t": "პატივცემულო ბატონო მერო, გთხოვთ, სკოლისკენ მიმავალი გზა შეაკეთოთ. (მშობლების წერილი)"
+  },
+  "b1-u9-l11.build-vazeny-pan-starosta.traps": {
+    "en": [
+      "After **aby** comes the past form, with ste for vy: aby ste **opravili**."
+    ],
+    "t": [
+      "**aby**-ს შემდეგ წარსულის ფორმაა, vy-სთვის ste-თი: aby ste **opravili**."
+    ]
+  },
+  "b1-u9-l12.titleEn": {
+    "en": "The election campaign",
+    "t": "წინასაარჩევნო კამპანია"
+  },
+  "b1-u9-l12.predvolebna-kampan.en": {
+    "en": "election campaign",
+    "t": "წინასაარჩევნო კამპანია"
+  },
+  "b1-u9-l12.predvolebna-kampan.note": {
+    "en": "**kampaň** is feminine: počas kampane (during the campaign). Pred + voľby gives **predvolebný**, before the election.",
+    "t": "**kampaň** მდედრობითი სქესისაა: počas kampane (კამპანიის დროს). Pred + voľby იძლევა **predvolebný**, არჩევნების წინა, ისევე როგორც ქართულში წინა + საარჩევნო."
+  },
+  "b1-u9-l12.obec.en": {
+    "en": "municipality, village",
+    "t": "თემი, სოფელი"
+  },
+  "b1-u9-l12.obec.note": {
+    "en": "The official word for a village or a town with its own mayor; dedina is the everyday one. It's feminine: v **obci**, do **obce**.",
+    "t": "ოფიციალური სიტყვა სოფლისა ან ქალაქისთვის, რომელსაც საკუთარი მერი ჰყავს; dedina ყოველდღიური სიტყვაა. მდედრობითი სქესისაა: v **obci**, do **obce**."
+  },
+  "b1-u9-l12.fill-v-obci-zije.en": {
+    "en": "About eight hundred people live in the village.",
+    "t": "თემში დაახლოებით რვაასი ადამიანი ცხოვრობს."
+  },
+  "b1-u9-l12.fill-v-obci-zije.why": {
+    "en": "**V** for where takes the locative: obec → v **obci**.",
+    "t": "**V** „სად?“-ზე lokál-ს მოითხოვს: obec → v **obci**."
+  },
+  "b1-u9-l12.letak.en": {
+    "en": "leaflet",
+    "t": "ფლაერი (სარეკლამო ფურცელი)"
+  },
+  "b1-u9-l12.letak.note": {
+    "en": "Lucia urobila fotky na **leták**: on it are ujo Pavol, the village and his programme.",
+    "t": "Lucia urobila fotky na **leták**: ლუციამ ფლაერისთვის ფოტოები გადაიღო; მასზე ბიძა პავოლი, სოფელი და მისი პროგრამაა."
+  },
+  "b1-u9-l12.fill-pocas-kampane.en": {
+    "en": "During the campaign, Lucia photographed ujo Pavol by the school.",
+    "t": "კამპანიის დროს ლუციამ ბიძა პავოლი სკოლასთან გადაიღო."
+  },
+  "b1-u9-l12.fill-pocas-kampane.why": {
+    "en": "**Počas** takes the genitive; kampaň is feminine with a soft ending, so it takes **-e**: počas **kampane**.",
+    "t": "**Počas** genitív-ს მოითხოვს; kampaň რბილდაბოლოებიანი მდედრობითი სქესის სიტყვაა, ამიტომ **-e**-ს იღებს: počas **kampane**."
+  },
+  "b1-u9-l12.volic.en": {
+    "en": "voter",
+    "t": "ამომრჩეველი"
+  },
+  "b1-u9-l12.volic.note": {
+    "en": "From voliť. Plural **voliči**; with voters: **s voličmi**.",
+    "t": "voliť-იდან. მრავლობითი: **voliči**; ამომრჩევლებთან: **s voličmi**."
+  },
+  "b1-u9-l12.kulturny-dom.en": {
+    "en": "village hall",
+    "t": "კულტურის სახლი"
+  },
+  "b1-u9-l12.kulturny-dom.note": {
+    "en": "Most Slovak villages have one, for weddings, dances and meetings: stretnutie s voličmi v **kultúrnom dome**.",
+    "t": "სლოვაკეთის სოფლების უმეტესობას აქვს, ქორწილებისთვის, ცეკვებისა და შეხვედრებისთვის: stretnutie s voličmi v **kultúrnom dome** (ამომრჩევლებთან შეხვედრა კულტურის სახლში)."
+  },
+  "b1-u9-l12.build-stretnutie-s-volicmi.prompt": {
+    "en": "The meeting with the voters will be in the village hall.",
+    "t": "ამომრჩევლებთან შეხვედრა კულტურის სახლში იქნება."
+  },
+  "b1-u9-l12.build-stretnutie-s-volicmi.traps": {
+    "en": [
+      "**S** (with) takes the instrumental, plural **-mi**: s **voličmi**.",
+      "**V** for where takes the locative: v kultúrnom **dome**."
+    ],
+    "t": [
+      "**S** (-თან) inštrumentál-ს მოითხოვს, მრავლობითში **-mi**: s **voličmi**.",
+      "**V** „სად?“-ზე lokál-ს მოითხოვს: v kultúrnom **dome**."
+    ]
+  },
+  "b1-u9-l12.prisiel-si-ako-na-zavolanie.en": {
+    "en": "You've come just at the right moment! (to a man)",
+    "t": "ზუსტად დროზე მოხვედი! (კაცს, შენ)"
+  },
+  "b1-u9-l12.prisiel-si-ako-na-zavolanie.note": {
+    "en": "Literally “as if called”. Marek turns up just when the village needs someone to cook **guláš** for the meeting.",
+    "t": "სიტყვასიტყვით „თითქოს დაგიძახეს“. მარეკი ზუსტად მაშინ ჩნდება, როცა სოფელს სჭირდება ვინმე, ვინც შეხვედრისთვის **guláš**-ს (გულაშს) მოამზადებს."
+  },
+  "b1-u9-l12.choice-marek-prisiel.question": {
+    "en": "Why does teta Mirka say this to Marek?",
+    "t": "რატომ ეუბნება ამას ბიცოლა მირკა მარეკს?"
+  },
+  "b1-u9-l12.choice-marek-prisiel.options": {
+    "en": [
+      "Someone has to cook for a hundred people.",
+      "Marek is late.",
+      "Marek is hungry."
+    ],
+    "t": [
+      "ვინმემ ასი ადამიანისთვის უნდა მოამზადოს საჭმელი.",
+      "მარეკი აგვიანებს.",
+      "მარეკს შია."
+    ]
+  },
+  "b1-u9-l12.super.en": {
+    "en": "rival, opponent",
+    "t": "მეტოქე, კონკურენტი"
+  },
+  "b1-u9-l12.super.note": {
+    "en": "In sport and in elections: ujo Pavol má jedného **súpera**, pána Mikulu.",
+    "t": "სპორტშიც და არჩევნებშიც: ujo Pavol má jedného **súpera**, pána Mikulu. (ბიძა პავოლს ერთი მეტოქე ჰყავს, ბატონი მიკულა.)"
+  },
+  "b1-u9-l12.fill-ujo-pavol-ma-supera.en": {
+    "en": "Ujo Pavol has one rival in the campaign: Mr Mikula.",
+    "t": "კამპანიაში ბიძა პავოლს ერთი მეტოქე ჰყავს: ბატონი მიკულა."
+  },
+  "b1-u9-l12.fill-ujo-pavol-ma-supera.why": {
+    "en": "The rival is the object of **má**, and men take **-a**: jedného **súpera**.",
+    "t": "მეტოქე **má**-ს ობიექტია, მამრობითი სქესის სულიერი სახელები კი **-a**-ს იღებენ: jedného **súpera**."
+  },
+  "b1-u9-l12.build-kazdy-volic-dostal.prompt": {
+    "en": "Every voter got a leaflet.",
+    "t": "ყოველმა ამომრჩეველმა ფლაერი მიიღო."
+  },
+  "b1-u9-l12.build-kazdy-volic-dostal.traps": {
+    "en": [
+      "**Každý** (every) goes with the singular: každý **volič**.",
+      "The leaflet is the object, and a masculine thing doesn't change: dostal **leták**."
+    ],
+    "t": [
+      "**Každý** (ყოველი) მხოლობითთან დგას: každý **volič**.",
+      "ფლაერი ობიექტია, მამრობითი სქესის უსულო სახელი კი ამ ფორმაში არ იცვლება: dostal **leták**."
+    ]
+  },
+  "b1-u9-l12.build-mohli-by-sme-pomoct.prompt": {
+    "en": "Could we help ujo Pavol with the leaflets? What do you think? (Lucia to Emma)",
+    "t": "ბიძა პავოლს ფლაერებში ხომ არ დავეხმაროთ? რას ფიქრობ? (ლუცია ემას)"
+  },
+  "b1-u9-l12.build-mohli-by-sme-pomoct.traps": {
+    "en": [
+      "**Pomôcť** takes the dative, the to-whom form: pomôcť **ujovi** Pavlovi.",
+      "**S** (with) takes the instrumental, plural **-mi**: s **letákmi**."
+    ],
+    "t": [
+      "**Pomôcť** datív-ს, „ვის?“ ფორმას მოითხოვს: pomôcť **ujovi** Pavlovi.",
+      "**S** inštrumentál-ს მოითხოვს, მრავლობითში **-mi**: s **letákmi**."
+    ]
+  },
+  "b1-u9-l12.speak-prisiel-si-ako-na-zavolanie.en": {
+    "en": "You've come just at the right moment!",
+    "t": "ზუსტად დროზე მოხვედი!"
+  },
+  "b1-u9-l12.ocakavat.en": {
+    "en": "to expect",
+    "t": "მოლოდინი (რაიმესი)"
+  },
+  "b1-u9-l12.ocakavat.note": {
+    "en": "Voliči **očakávajú** zmenu. = The voters expect a change. **Počítať s tým, že**… = to count on…: Ujo Pavol počíta s tým, že prídu aj mladí voliči.",
+    "t": "Voliči **očakávajú** zmenu. = ამომრჩევლები ცვლილებას ელიან. **Počítať s tým, že**… = იმის ვარაუდი, იმაზე იმედის დამყარება, რომ…: Ujo Pavol počíta s tým, že prídu aj mladí voliči. (ბიძა პავოლი ვარაუდობს, რომ ახალგაზრდა ამომრჩევლებიც მოვლენ.)"
+  },
+  "b1-u9-l12.build-volici-ocakavaju.prompt": {
+    "en": "The voters expect the new mayor to repair the road.",
+    "t": "ამომრჩევლები ელიან, რომ ახალი მერი გზას შეაკეთებს."
+  },
+  "b1-u9-l12.build-volici-ocakavaju.traps": {
+    "en": [
+      "The voters, **voliči**, are more than one: **očakávajú**.",
+      "After **že** the verb keeps its own tense; perfective **opraví** is the future. The past form would follow aby."
+    ],
+    "t": [
+      "ამომრჩევლები, **voliči**, ბევრნი არიან: **očakávajú**.",
+      "**že**-ს შემდეგ ზმნა თავის დროს ინარჩუნებს; სრული ასპექტის **opraví** მომავალი დროა. წარსულის ფორმა aby-ს მოსდევდა."
+    ]
+  },
+  "b1-u9-l12.build-vazeni-volici-pozyvam.prompt": {
+    "en": "Dear voters, I invite you to a meeting in the village hall. (ujo Pavol's leaflet)",
+    "t": "პატივცემულო ამომრჩევლებო, გიწვევთ შეხვედრაზე კულტურის სახლში. (ბიძა პავოლის ფლაერი)"
+  },
+  "b1-u9-l12.build-vazeni-volici-pozyvam.traps": {
+    "en": [
+      "Addressing people takes the basic plural: Vážení **voliči**.",
+      "**V** for where takes the locative: v kultúrnom **dome**."
+    ],
+    "t": [
+      "მიმართვისას ძირითადი მრავლობითია: Vážení **voliči**.",
+      "**V** „სად?“-ზე lokál-ს მოითხოვს: v kultúrnom **dome**."
+    ]
+  },
+  "b1-u9-l13.titleEn": {
+    "en": "The election programme",
+    "t": "წინასაარჩევნო პროგრამა"
+  },
+  "b1-u9-l13.volebny-program.en": {
+    "en": "election programme",
+    "t": "წინასაარჩევნო პროგრამა"
+  },
+  "b1-u9-l13.volebny-program.note": {
+    "en": "What a candidate promises to do. Ujo Pavol's has a **chodník** ku škole (a pavement to the school), rýchly **internet** and a **trh** každú sobotu.",
+    "t": "ის, რის გაკეთებასაც კანდიდატი გპირდებათ. ბიძა პავოლის პროგრამაში არის **chodník** ku škole (ტროტუარი სკოლამდე), rýchly **internet** (სწრაფი ინტერნეტი) და **trh** každú sobotu (ბაზრობა ყოველ შაბათს)."
+  },
+  "b1-u9-l13.choice-co-nie-je-v-programe.question": {
+    "en": "What isn't in ujo Pavol's programme?",
+    "t": "რა არ არის ბიძა პავოლის პროგრამაში?"
+  },
+  "b1-u9-l13.choice-co-nie-je-v-programe.options": {
+    "en": [
+      "a new swimming pool",
+      "a pavement to the school",
+      "fast internet"
+    ],
+    "t": [
+      "ახალი საცურაო აუზი",
+      "ტროტუარი სკოლამდე",
+      "სწრაფი ინტერნეტი"
+    ]
+  },
+  "b1-u9-l13.podporovat.en": {
+    "en": "to support",
+    "t": "მხარდაჭერა"
+  },
+  "b1-u9-l13.podporovat.note": {
+    "en": "podporujem, podporuješ; the perfective is **podporiť**. The noun: **podpora** (support): podpora mladých rodín.",
+    "t": "podporujem, podporuješ; სრული ასპექტი: **podporiť**. არსებითი სახელი: **podpora** (მხარდაჭერა): podpora mladých rodín (ახალგაზრდა ოჯახების მხარდაჭერა)."
+  },
+  "b1-u9-l13.chranit.en": {
+    "en": "to protect",
+    "t": "დაცვა"
+  },
+  "b1-u9-l13.chranit.note": {
+    "en": "You know **chrániť prírodu** from unit 5. **chrániť pred** + the instrumental = to protect from: Chodník bude chrániť deti pred autami. The noun: **ochrana** (protection).",
+    "t": "**chrániť prírodu** (ბუნების დაცვა) მე-5 თავიდან იცით. **chrániť pred** + inštrumentál = რაიმესგან დაცვა: Chodník bude chrániť deti pred autami. (ტროტუარი ბავშვებს მანქანებისგან დაიცავს.) არსებითი სახელი: **ochrana** (დაცვა)."
+  },
+  "b1-u9-l13.dan.en": {
+    "en": "tax",
+    "t": "გადასახადი"
+  },
+  "b1-u9-l13.dan.note": {
+    "en": "Plural **dane**; of taxes: daní. **zvýšiť** (imperfective zvyšovať) dane = to raise taxes, **znížiť** dane = to lower them.",
+    "t": "მრავლობითი: **dane**; genitív: daní. **zvýšiť** (უსრული: zvyšovať) dane = გადასახადების გაზრდა, **znížiť** dane = მათი შემცირება."
+  },
+  "b1-u9-l13.grammar-podpora-mladych-rodin.title": {
+    "en": "Programme words: a noun + the genitive",
+    "t": "პროგრამის სიტყვები: არსებითი სახელი + genitív"
+  },
+  "b1-u9-l13.grammar-podpora-mladych-rodin.body": {
+    "en": [
+      "You know from unit 6 that after a noun made from a verb, its object goes into the genitive (porovnávanie cien). Programmes are full of these: podporovať rodiny → **podpora** mlad**ých** rod**ín**; chrániť prírodu → **ochrana** prírod**y**.",
+      "The genitive plural is the one you know from A2: -ov for masculine words, often no ending for feminine ones, and -ých for adjectives."
+    ],
+    "t": [
+      "მე-6 თავიდან იცით, რომ ზმნისგან ნაწარმოები არსებითი სახელის შემდეგ ზმნის ობიექტი genitív-ში გადადის (porovnávanie cien). პროგრამები ასეთებით არის სავსე: podporovať rodiny → **podpora** mlad**ých** rod**ín**; chrániť prírodu → **ochrana** prírod**y**. ქართულიც ნათესაობითს იყენებს, ოღონდ წინ სვამს: ოჯახების მხარდაჭერა, ბუნების დაცვა.",
+      "genitív-ის მრავლობითი A2-დან იცით: მამრობითი სქესის სიტყვებისთვის -ov, მდედრობითისთვის ხშირად დაბოლოების გარეშე, ზედსართავებისთვის -ých."
+    ]
+  },
+  "b1-u9-l13.grammar-podpora-mladych-rodin.table.head": {
+    "en": [
+      "verb + object",
+      "noun + genitive"
+    ],
+    "t": [
+      "ზმნა + ობიექტი",
+      "არსებითი სახელი + genitív"
+    ]
+  },
+  "b1-u9-l13.grammar-podpora-mladych-rodin.table.rows": {
+    "en": [
+      [
+        "podporovať mladé rodiny",
+        "podpora mlad**ých** rod**ín**"
+      ],
+      [
+        "chrániť prírodu",
+        "ochrana prírod**y**"
+      ],
+      [
+        "opraviť cesty",
+        "oprava **ciest**"
+      ],
+      [
+        "zlepšiť internet",
+        "zlepšenie internet**u**"
+      ],
+      [
+        "znížiť dane",
+        "zníženie dan**í**"
+      ],
+      [
+        "zvýšiť životnú úroveň (living standard)",
+        "zvýšenie životn**ej** úrovn**e**"
+      ]
+    ],
+    "t": [
+      [
+        "podporovať mladé rodiny",
+        "podpora mlad**ých** rod**ín**"
+      ],
+      [
+        "chrániť prírodu",
+        "ochrana prírod**y**"
+      ],
+      [
+        "opraviť cesty",
+        "oprava **ciest**"
+      ],
+      [
+        "zlepšiť internet",
+        "zlepšenie internet**u**"
+      ],
+      [
+        "znížiť dane",
+        "zníženie dan**í**"
+      ],
+      [
+        "zvýšiť životnú úroveň (ცხოვრების დონე)",
+        "zvýšenie životn**ej** úrovn**e**"
+      ]
+    ]
+  },
+  "b1-u9-l13.grammar-podpora-mladych-rodin.examples": {
+    "en": [
+      "Support for young families is in the programme.",
+      "Protecting nature matters to him."
+    ],
+    "t": [
+      "პროგრამაში ახალგაზრდა ოჯახების მხარდაჭერაა.",
+      "ბუნების დაცვა მისთვის მნიშვნელოვანია."
+    ]
+  },
+  "b1-u9-l13.fill-podpora-mladych-rodin.en": {
+    "en": "Support for young families comes first for ujo Pavol.",
+    "t": "ბიძა პავოლისთვის პირველ ადგილზე ახალგაზრდა ოჯახების მხარდაჭერაა."
+  },
+  "b1-u9-l13.fill-podpora-mladych-rodin.why": {
+    "en": "Support **of** families: the genitive plural, where rodina loses its -a: **rodín**.",
+    "t": "„ოჯახების“ მხარდაჭერა: genitív-ის მრავლობითი, სადაც rodina კარგავს -a-ს: **rodín**."
+  },
+  "b1-u9-l13.build-bude-podporovat-rodiny.prompt": {
+    "en": "Ujo Pavol will support young families.",
+    "t": "ბიძა პავოლი ახალგაზრდა ოჯახებს მხარს დაუჭერს."
+  },
+  "b1-u9-l13.build-bude-podporovat-rodiny.traps": {
+    "en": [
+      "**Bude** takes only an imperfective verb: bude **podporovať**. Podporiť is perfective.",
+      "The verb podporovať takes the object form: **mladé** rodiny. The genitive, podpora mladých rodín, follows the noun."
+    ],
+    "t": [
+      "**Bude** მხოლოდ უსრული ასპექტის ზმნასთან დგას: bude **podporovať**. Podporiť სრული ასპექტისაა.",
+      "ზმნა podporovať ობიექტის ფორმას მოითხოვს: **mladé** rodiny. genitív (podpora mladých rodín) არსებით სახელს მოსდევს."
+    ]
+  },
+  "b1-u9-l13.fill-chranit-deti-pred-autami.en": {
+    "en": "The new pavement will protect children from cars.",
+    "t": "ახალი ტროტუარი ბავშვებს მანქანებისგან დაიცავს."
+  },
+  "b1-u9-l13.fill-chranit-deti-pred-autami.why": {
+    "en": "**Chrániť pred** takes the instrumental: autá → pred **autami**.",
+    "t": "**Chrániť pred** inštrumentál-ს მოითხოვს: autá → pred **autami**."
+  },
+  "b1-u9-l13.build-nebudem-zvysovat-dane.prompt": {
+    "en": "I won't raise taxes.",
+    "t": "გადასახადებს არ გავზრდი."
+  },
+  "b1-u9-l13.build-nebudem-zvysovat-dane.traps": {
+    "en": [
+      "**Budem** takes only an imperfective verb: nebudem **zvyšovať**. Zvýšiť is perfective.",
+      "Taxes, more than one: **dane**."
+    ],
+    "t": [
+      "**Budem** მხოლოდ უსრული ასპექტის ზმნასთან დგას: nebudem **zvyšovať**. Zvýšiť სრული ასპექტისაა.",
+      "გადასახადები, ერთზე მეტი: **dane**."
+    ]
+  },
+  "b1-u9-l13.rozpocet.en": {
+    "en": "budget",
+    "t": "ბიუჯეტი"
+  },
+  "b1-u9-l13.rozpocet.note": {
+    "en": "**rozpočet obce** = the village's budget. Of the budget: rozpočt**u** (the e drops).",
+    "t": "**rozpočet obce** = თემის ბიუჯეტი. genitív: rozpočt**u** (e იკარგება)."
+  },
+  "b1-u9-l13.fill-rozpocet-obce.en": {
+    "en": "The mayor prepares the village's budget.",
+    "t": "მერი თემის ბიუჯეტს ამზადებს."
+  },
+  "b1-u9-l13.fill-rozpocet-obce.why": {
+    "en": "The budget **of** the municipality: the genitive. Obec ends in a consonant, so it takes **-e**: **obce**.",
+    "t": "„თემის“ ბიუჯეტი: genitív. Obec თანხმოვანზე ბოლოვდება, ამიტომ **-e**-ს იღებს: **obce**."
+  },
+  "b1-u9-l13.build-uprednostnujem-vlak.prompt": {
+    "en": "I prefer the train to the car.",
+    "t": "მანქანას მატარებელი მირჩევნია."
+  },
+  "b1-u9-l13.build-uprednostnujem-vlak.traps": {
+    "en": [
+      "**Pred** takes the instrumental here: auto → pred **autom**.",
+      "Preferring one thing to another is uprednostňovať X **pred** Y."
+    ],
+    "t": [
+      "**Pred** აქ inštrumentál-ს მოითხოვს: auto → pred **autom**.",
+      "ერთის მეორეზე უპირატესობის მინიჭება არის uprednostňovať X **pred** Y."
+    ]
+  },
+  "b1-u9-l13.fill-ochrana-zivotneho-prostredia.en": {
+    "en": "Protecting the environment is in the programme too.",
+    "t": "პროგრამაში გარემოს დაცვაც არის."
+  },
+  "b1-u9-l13.fill-ochrana-zivotneho-prostredia.why": {
+    "en": "Protection **of** the environment: the genitive, so -ie becomes **-ia**: životného **prostredia**.",
+    "t": "„გარემოს“ დაცვა: genitív, ამიტომ -ie ხდება **-ia**: životného **prostredia**."
+  },
+  "b1-u9-l13.sukromny.en": {
+    "en": "private",
+    "t": "კერძო"
+  },
+  "b1-u9-l13.sukromny.note": {
+    "en": "**súkromná firma** = a private company. Pán Mikula has one in Žilina.",
+    "t": "**súkromná firma** = კერძო ფირმა. ბატონ მიკულას ასეთი ჟილინაში აქვს."
+  },
+  "b1-u9-l13.fill-mikula-ma-sukromnu-firmu.en": {
+    "en": "Mr Mikula has a private company in Žilina.",
+    "t": "ბატონ მიკულას ჟილინაში კერძო ფირმა აქვს."
+  },
+  "b1-u9-l13.fill-mikula-ma-sukromnu-firmu.why": {
+    "en": "Firma is the object of má, so the feminine adjective takes **-ú**: súkromn**ú** firmu.",
+    "t": "Firma má-ს ობიექტია, ამიტომ მდედრობითი სქესის ზედსართავი **-ú**-ს იღებს: súkromn**ú** firmu."
+  },
+  "b1-u9-l13.speak-nebudem-zvysovat-dane.en": {
+    "en": "I won't raise taxes.",
+    "t": "გადასახადებს არ გავზრდი."
+  },
+  "b1-u9-l14.titleEn": {
+    "en": "Verbs and their cases",
+    "t": "ზმნები და მათი ბრუნვები"
+  },
+  "b1-u9-l14.grammar-verbs-and-their-cases.title": {
+    "en": "Political phrases and their cases",
+    "t": "პოლიტიკური გამოთქმები და მათი ბრუნვები"
+  },
+  "b1-u9-l14.grammar-verbs-and-their-cases.body": {
+    "en": [
+      "Many verbs come with a fixed preposition and case: learn them as phrases. You already know zaujímať sa o politiku and bojovať za práva.",
+      "**Mať spoločné s** (to have in common with) says how much with nič or veľa: nemať **nič spoločné** s…, mať **veľa spoločného** s… (after veľa comes the genitive)."
+    ],
+    "t": [
+      "ბევრ ზმნას მყარი წინდებული და ბრუნვა ახლავს: ისწავლეთ ისინი მთლიან გამოთქმებად. უკვე იცით zaujímať sa o politiku და bojovať za práva.",
+      "**Mať spoločné s** (რაიმესთან საერთოს ქონა) nič-ით ან veľa-თი ამბობს, რამდენი: nemať **nič spoločné** s… (არაფერი აქვს საერთო), mať **veľa spoločného** s… (ბევრი რამ აქვს საერთო; veľa-ს შემდეგ genitív-ია)."
+    ]
+  },
+  "b1-u9-l14.grammar-verbs-and-their-cases.table.head": {
+    "en": [
+      "phrase",
+      "case",
+      "example"
+    ],
+    "t": [
+      "გამოთქმა",
+      "ბრუნვა",
+      "მაგალითი"
+    ]
+  },
+  "b1-u9-l14.grammar-verbs-and-their-cases.table.rows": {
+    "en": [
+      [
+        "kandidovať za",
+        "object",
+        "kandidovať za starost**u**"
+      ],
+      [
+        "kandidovať na",
+        "object",
+        "kandidovať na funkci**u** starostu"
+      ],
+      [
+        "kandidovať do",
+        "genitive",
+        "kandidovať do parlament**u**"
+      ],
+      [
+        "hlasovať za",
+        "object",
+        "hlasovať za kandidát**a**"
+      ],
+      [
+        "hlasovať proti",
+        "dative",
+        "hlasovať proti zákon**u**"
+      ],
+      [
+        "zodpovedný za",
+        "object",
+        "zodpovedný za obec"
+      ],
+      [
+        "mať spoločné s",
+        "instrumental",
+        "mať veľa spoločného s Írsk**om**"
+      ],
+      [
+        "zaujímať sa o",
+        "object",
+        "zaujímať sa o politik**u**"
+      ]
+    ],
+    "t": [
+      [
+        "kandidovať za",
+        "ობიექტის ფორმა",
+        "kandidovať za starost**u**"
+      ],
+      [
+        "kandidovať na",
+        "ობიექტის ფორმა",
+        "kandidovať na funkci**u** starostu"
+      ],
+      [
+        "kandidovať do",
+        "genitív (ნათესაობითი)",
+        "kandidovať do parlament**u**"
+      ],
+      [
+        "hlasovať za",
+        "ობიექტის ფორმა",
+        "hlasovať za kandidát**a**"
+      ],
+      [
+        "hlasovať proti",
+        "datív (მიცემითი)",
+        "hlasovať proti zákon**u**"
+      ],
+      [
+        "zodpovedný za",
+        "ობიექტის ფორმა",
+        "zodpovedný za obec"
+      ],
+      [
+        "mať spoločné s",
+        "inštrumentál (მოქმედებითი)",
+        "mať veľa spoločného s Írsk**om**"
+      ],
+      [
+        "zaujímať sa o",
+        "ობიექტის ფორმა",
+        "zaujímať sa o politik**u**"
+      ]
+    ]
+  },
+  "b1-u9-l14.grammar-verbs-and-their-cases.examples": {
+    "en": [
+      "Who are you going to vote for?",
+      "The mayor is responsible for the whole municipality."
+    ],
+    "t": [
+      "ვის მისცემ ხმას?",
+      "მერი მთელ თემზეა პასუხისმგებელი."
+    ]
+  },
+  "b1-u9-l14.grammar-the-same-in-the-plural.title": {
+    "en": "The same phrases with plurals",
+    "t": "იგივე გამოთქმები მრავლობითში"
+  },
+  "b1-u9-l14.grammar-the-same-in-the-plural.body": {
+    "en": [
+      "In the plural the endings are the ones you know: men as objects in **-ov**, the dative in **-om**, **-ám** or **-iam**, the instrumental in **-mi** or **-ami**, the locative in **-och** or **-ách**. Adjectives take **-ých**, **-ým** or **-ými**."
+    ],
+    "t": [
+      "მრავლობითში დაბოლოებები ნაცნობია: კაცები ობიექტად **-ov**-ით, datív (მიცემითი) **-om**, **-ám** ან **-iam**, inštrumentál (მოქმედებითი) **-mi** ან **-ami**, lokál (ადგილობითი) **-och** ან **-ách**. ზედსართავები იღებენ **-ých**, **-ým** ან **-ými**-ს."
+    ]
+  },
+  "b1-u9-l14.grammar-the-same-in-the-plural.table.head": {
+    "en": [
+      "case",
+      "plural example"
+    ],
+    "t": [
+      "ბრუნვა",
+      "მაგალითი მრავლობითში"
+    ]
+  },
+  "b1-u9-l14.grammar-the-same-in-the-plural.table.rows": {
+    "en": [
+      [
+        "object (za, o)",
+        "hlasovať za nezávisl**ých** kandidát**ov**"
+      ],
+      [
+        "dative (proti)",
+        "bojovať proti vysok**ým** dan**iam**"
+      ],
+      [
+        "instrumental (s)",
+        "nemať nič spoločné s politick**ými** stran**ami**"
+      ],
+      [
+        "locative (na)",
+        "záleží mu na mlad**ých** rodin**ách**"
+      ]
+    ],
+    "t": [
+      [
+        "ობიექტის ფორმა (za, o)",
+        "hlasovať za nezávisl**ých** kandidát**ov**"
+      ],
+      [
+        "datív (proti)",
+        "bojovať proti vysok**ým** dan**iam**"
+      ],
+      [
+        "inštrumentál (s)",
+        "nemať nič spoločné s politick**ými** stran**ami**"
+      ],
+      [
+        "lokál (na)",
+        "záleží mu na mlad**ých** rodin**ách**"
+      ]
+    ]
+  },
+  "b1-u9-l14.grammar-the-same-in-the-plural.examples": {
+    "en": [
+      "The MPs voted against the new taxes.",
+      "Young people care about fast internet."
+    ],
+    "t": [
+      "დეპუტატებმა ახალი გადასახადების წინააღმდეგ მისცეს ხმა.",
+      "ახალგაზრდებისთვის სწრაფი ინტერნეტი მნიშვნელოვანია."
+    ]
+  },
+  "b1-u9-l14.fill-za-koho-budes.en": {
+    "en": "Who are you going to vote for, auntie?",
+    "t": "ვის მისცემ ხმას, ბიცოლა?"
+  },
+  "b1-u9-l14.fill-za-koho-budes.why": {
+    "en": "**Hlasovať za** + the object form: **Za** koho?",
+    "t": "**Hlasovať za** + ობიექტის ფორმა: **Za** koho?"
+  },
+  "b1-u9-l14.fill-hlasovali-proti-novemu.en": {
+    "en": "The MPs voted against the new law.",
+    "t": "დეპუტატებმა ახალი კანონის წინააღმდეგ მისცეს ხმა."
+  },
+  "b1-u9-l14.fill-hlasovali-proti-novemu.why": {
+    "en": "**Proti** takes the dative, so the adjective ends in **-ému**: proti **novému** zákonu.",
+    "t": "**Proti** datív-ს მოითხოვს, ამიტომ ზედსართავი **-ému**-ზე ბოლოვდება: proti **novému** zákonu."
+  },
+  "b1-u9-l14.fill-kandidoval-do-parlamentu.en": {
+    "en": "Mr Mikula once stood for parliament.",
+    "t": "ბატონი მიკულა ოდესღაც პარლამენტში იყრიდა კენჭს."
+  },
+  "b1-u9-l14.fill-kandidoval-do-parlamentu.why": {
+    "en": "**Kandidovať do** takes the genitive: do **parlamentu**.",
+    "t": "**Kandidovať do** genitív-ს მოითხოვს: do **parlamentu**."
+  },
+  "b1-u9-l14.fill-zodpovedna-za-samka.en": {
+    "en": "Teta Mirka feels responsible for Samko.",
+    "t": "ბიცოლა მირკა თავს სამკოზე პასუხისმგებლად გრძნობს."
+  },
+  "b1-u9-l14.fill-zodpovedna-za-samka.why": {
+    "en": "**Zodpovedný za** takes the object form, and men take **-a**: za **Samka**.",
+    "t": "**Zodpovedný za** ობიექტის ფორმას მოითხოვს, მამრობითი სქესის სულიერი სახელები კი **-a**-ს იღებენ: za **Samka**."
+  },
+  "b1-u9-l14.build-nema-nic-spolocne.prompt": {
+    "en": "Ujo Pavol has nothing to do with political parties.",
+    "t": "ბიძა პავოლს პოლიტიკურ პარტიებთან არაფერი აქვს საერთო."
+  },
+  "b1-u9-l14.build-nema-nic-spolocne.traps": {
+    "en": [
+      "**S** takes the instrumental, plural **-ami**: **stranami**.",
+      "In the instrumental plural the adjective ends in **-ými**: s **politickými** stranami."
+    ],
+    "t": [
+      "**S** inštrumentál-ს მოითხოვს, მრავლობითში **-ami**: **stranami**.",
+      "inštrumentál-ის მრავლობითში ზედსართავი **-ými**-ზე ბოლოვდება: s **politickými** stranami."
+    ]
+  },
+  "b1-u9-l14.fill-vela-spolocneho.en": {
+    "en": "Ireland and Slovakia have a lot in common.",
+    "t": "ირლანდიას და სლოვაკეთს ბევრი რამ აქვთ საერთო."
+  },
+  "b1-u9-l14.fill-vela-spolocneho.why": {
+    "en": "After **veľa** comes the genitive: veľa **spoločného**. With nič it stays spoločné.",
+    "t": "**veľa**-ს შემდეგ genitív-ია: veľa **spoločného**. nič-თან რჩება spoločné."
+  },
+  "b1-u9-l14.fill-zaujima-sa-o-volby.en": {
+    "en": "Teta Mirka is very interested in the election.",
+    "t": "ბიცოლა მირკა არჩევნებით ძალიან ინტერესდება."
+  },
+  "b1-u9-l14.fill-zaujima-sa-o-volby.why": {
+    "en": "**Zaujímať sa o** takes the object form, and voľby keeps its form: o **voľby**.",
+    "t": "**Zaujímať sa o** ობიექტის ფორმას მოითხოვს, voľby კი ფორმას ინარჩუნებს: o **voľby**."
+  },
+  "b1-u9-l14.fill-hlasovali-za-nezavislych.en": {
+    "en": "Young people voted for independent candidates.",
+    "t": "ახალგაზრდებმა დამოუკიდებელ კანდიდატებს მისცეს ხმა."
+  },
+  "b1-u9-l14.fill-hlasovali-za-nezavislych.why": {
+    "en": "**Za** takes the object form, and men in the plural end in **-ov**: kandidát**ov**.",
+    "t": "**Za** ობიექტის ფორმას მოითხოვს, კაცები მრავლობითში კი **-ov**-ზე ბოლოვდება: kandidát**ov**."
+  },
+  "b1-u9-l14.fill-bojuje-proti-vysokym.en": {
+    "en": "Ujo Pavol is fighting against high taxes.",
+    "t": "ბიძა პავოლი მაღალი გადასახადების წინააღმდეგ იბრძვის."
+  },
+  "b1-u9-l14.fill-bojuje-proti-vysokym.why": {
+    "en": "**Proti** takes the dative; in the plural daň gives **daniam**.",
+    "t": "**Proti** datív-ს მოითხოვს; მრავლობითში daň იძლევა **daniam**."
+  },
+  "b1-u9-l14.fill-zalezi-mu-na-mladych.en": {
+    "en": "Ujo Pavol cares about young families.",
+    "t": "ბიძა პავოლისთვის ახალგაზრდა ოჯახები მნიშვნელოვანია."
+  },
+  "b1-u9-l14.fill-zalezi-mu-na-mladych.why": {
+    "en": "**Na** + the locative plural: rodiny → na **rodinách**.",
+    "t": "**Na** + lokál-ის მრავლობითი: rodiny → na **rodinách**."
+  },
+  "b1-u9-l14.choice-budem-hlasovat-za.question": {
+    "en": "Which one means “I'll vote for ujo Pavol”?",
+    "t": "რომელი ნიშნავს „ბიძა პავოლს მივცემ ხმას“?"
+  },
+  "b1-u9-l14.choice-budem-hlasovat-za.why": {
+    "en": "**Hlasovať za** + the object form: za **uja Pavla**.",
+    "t": "**Hlasovať za** + ობიექტის ფორმა: za **uja Pavla**."
+  },
+  "b1-u9-l14.build-budem-hlasovat-pretoze.prompt": {
+    "en": "I'll vote for ujo Pavol because he cares about the village.",
+    "t": "ბიძა პავოლს მივცემ ხმას, რადგან სოფელზე გული შესტკივა."
+  },
+  "b1-u9-l14.build-budem-hlasovat-pretoze.traps": {
+    "en": [
+      "**Záležať** takes the person in the dative: **mu** záleží.",
+      "**Záleží na** + the locative: obec → na **obci**."
+    ],
+    "t": [
+      "**Záležať**-თან ადამიანი datív-შია: **mu** záleží.",
+      "**Záleží na** + lokál: obec → na **obci**."
+    ]
+  },
+  "b1-u9-l14.choice-za-koho-odpoved.question": {
+    "en": "Lucia asks teta Mirka. Which reply tells her whom and why?",
+    "t": "ლუცია ბიცოლა მირკას ეკითხება. რომელი პასუხი ეუბნება, ვის და რატომ?"
+  },
+  "b1-u9-l14.choice-za-koho-odpoved.why": {
+    "en": "**Za koho** asks whom for: this reply names ujo Pavol and gives the reason with **lebo**. The others refuse or say when.",
+    "t": "**Za koho** კითხულობს, ვის: ეს პასუხი ასახელებს ბიძა პავოლს და მიზეზს **lebo**-თი ამბობს. დანარჩენები უარს ამბობენ ან ამბობენ, როდის."
+  },
+  "b1-u9-l14.build-teta-sa-citi-zodpovedna.prompt": {
+    "en": "Teta Mirka feels responsible for the whole village.",
+    "t": "ბიცოლა მირკა თავს მთელ სოფელზე პასუხისმგებლად გრძნობს."
+  },
+  "b1-u9-l14.build-teta-sa-citi-zodpovedna.traps": {
+    "en": [
+      "Teta Mirka is a woman, so the adjective ends in **-á**: zodpovedn**á**.",
+      "**Zodpovedný za** takes the object form: za celú **dedinu**."
+    ],
+    "t": [
+      "ბიცოლა მირკა ქალია, ამიტომ ზედსართავი **-á**-ზე ბოლოვდება: zodpovedn**á**.",
+      "**Zodpovedný za** ობიექტის ფორმას მოითხოვს: za celú **dedinu**."
+    ]
+  },
+  "b1-u9-l14.speak-za-koho-budes-hlasovat.en": {
+    "en": "Who are you going to vote for?",
+    "t": "ვის მისცემ ხმას?"
+  },
+  "b1-u9-l15.titleEn": {
+    "en": "Ktorý in every case",
+    "t": "Ktorý ყველა ბრუნვაში"
+  },
+  "b1-u9-l15.grammar-ktory-every-case.title": {
+    "en": "Ktorý in every case",
+    "t": "Ktorý ყველა ბრუნვაში"
+  },
+  "b1-u9-l15.grammar-ktory-every-case.body": {
+    "en": [
+      "You know ktorý, ktorého, ktorú, v ktorom and ktorým from A2. Ktorý changes like an adjective, so it has every case, and a preposition goes in front of it: kandidát, **za ktorého** hlasujem; strana, **do ktorej** vstúpil.",
+      "Its gender and number come from the noun before it; its case from its own part of the sentence."
+    ],
+    "t": [
+      "ktorý, ktorého, ktorú, v ktorom და ktorým A2-დან იცით. Ktorý ზედსართავივით იცვლება, ამიტომ ყველა ბრუნვა აქვს, წინდებული კი მის წინ დგას: kandidát, **za ktorého** hlasujem (კანდიდატი, რომელსაც ხმას ვაძლევ); strana, **do ktorej** vstúpil (პარტია, რომელშიც გაწევრიანდა).",
+      "სქესსა და რიცხვს მის წინ მდგარი არსებითი სახელისგან იღებს, ბრუნვას კი — წინადადებაში თავისი როლისგან. ქართული „რომელიც“ ასევე იცვლება: რომელსაც, რომელშიც."
+    ]
+  },
+  "b1-u9-l15.grammar-ktory-every-case.table.head": {
+    "en": [
+      "case",
+      "masculine (neuter the same, but object ktoré)",
+      "feminine"
+    ],
+    "t": [
+      "ბრუნვა",
+      "მამრობითი (საშუალო იგივეა, მაგრამ ობიექტი: ktoré)",
+      "მდედრობითი"
+    ]
+  },
+  "b1-u9-l15.grammar-ktory-every-case.table.rows": {
+    "en": [
+      [
+        "genitive (do, od, bez)",
+        "ktor**ého**",
+        "ktor**ej**"
+      ],
+      [
+        "dative (k, proti; veriť)",
+        "ktor**ému**",
+        "ktor**ej**"
+      ],
+      [
+        "object (za, o, na)",
+        "ktorý · ktor**ého** (men) · ktor**é** (neuter)",
+        "ktor**ú**"
+      ],
+      [
+        "locative (v, o, na)",
+        "ktor**om**",
+        "ktor**ej**"
+      ],
+      [
+        "instrumental (s, pred)",
+        "ktor**ým**",
+        "ktor**ou**"
+      ]
+    ],
+    "t": [
+      [
+        "genitív (do, od, bez)",
+        "ktor**ého**",
+        "ktor**ej**"
+      ],
+      [
+        "datív (k, proti; veriť)",
+        "ktor**ému**",
+        "ktor**ej**"
+      ],
+      [
+        "ობიექტის ფორმა (za, o, na)",
+        "ktorý · ktor**ého** (კაცზე) · ktor**é** (საშუალო)",
+        "ktor**ú**"
+      ],
+      [
+        "lokál (v, o, na)",
+        "ktor**om**",
+        "ktor**ej**"
+      ],
+      [
+        "inštrumentál (s, pred)",
+        "ktor**ým**",
+        "ktor**ou**"
+      ]
+    ]
+  },
+  "b1-u9-l15.grammar-ktory-every-case.examples": {
+    "en": [
+      "Ujo Pavol is someone you learn a lot from.",
+      "The village where ujo Pavol lives is near Žilina."
+    ],
+    "t": [
+      "ბიძა პავოლი ისეთი ადამიანია, ვისგანაც ბევრს ისწავლი.",
+      "სოფელი, სადაც ბიძა პავოლი ცხოვრობს, ჟილინასთან ახლოსაა."
+    ]
+  },
+  "b1-u9-l15.grammar-ktory-plural.title": {
+    "en": "Ktorí, ktorých, ktorým, ktorými",
+    "t": "Ktorí, ktorých, ktorým, ktorými"
+  },
+  "b1-u9-l15.grammar-ktory-plural.body": {
+    "en": [
+      "In the plural ktorý ends like nových: **ktorých** for the genitive and the locative, and for men as objects; **ktorým** for the dative; **ktorými** for the instrumental. As the subject it's ktorí for men, ktoré for everything else."
+    ],
+    "t": [
+      "მრავლობითში ktorý ისე ბოლოვდება, როგორც nových: **ktorých** genitív-სა და lokál-ში, ასევე კაცებზე ობიექტად; **ktorým** datív-ში; **ktorými** inštrumentál-ში. ქვემდებარედ კაცებზე ktorí-ა, ყველა დანარჩენზე ktoré."
+    ]
+  },
+  "b1-u9-l15.grammar-ktory-plural.table.head": {
+    "en": [
+      "case",
+      "plural"
+    ],
+    "t": [
+      "ბრუნვა",
+      "მრავლობითი"
+    ]
+  },
+  "b1-u9-l15.grammar-ktory-plural.table.rows": {
+    "en": [
+      [
+        "who? what?",
+        "ktor**í** (men), ktor**é**"
+      ],
+      [
+        "genitive, locative",
+        "ktor**ých**"
+      ],
+      [
+        "object",
+        "ktor**ých** (men), ktor**é**"
+      ],
+      [
+        "dative",
+        "ktor**ým**"
+      ],
+      [
+        "instrumental",
+        "ktor**ými**"
+      ]
+    ],
+    "t": [
+      [
+        "ვინ? რა?",
+        "ktor**í** (კაცებზე), ktor**é**"
+      ],
+      [
+        "genitív, lokál (ნათესაობითი, ადგილობითი)",
+        "ktor**ých**"
+      ],
+      [
+        "ობიექტის ფორმა",
+        "ktor**ých** (კაცებზე), ktor**é**"
+      ],
+      [
+        "datív (მიცემითი)",
+        "ktor**ým**"
+      ],
+      [
+        "inštrumentál (მოქმედებითი)",
+        "ktor**ými**"
+      ]
+    ]
+  },
+  "b1-u9-l15.grammar-ktory-plural.examples": {
+    "en": [
+      "These are problems everyone talks about.",
+      "The voters who care about the village came to the meeting."
+    ],
+    "t": [
+      "ეს ის პრობლემებია, რომლებზეც ყველა ლაპარაკობს.",
+      "ამომრჩევლები, რომლებისთვისაც სოფელი მნიშვნელოვანია, შეხვედრაზე მოვიდნენ."
+    ]
+  },
+  "b1-u9-l15.fill-kandidat-za-ktoreho.en": {
+    "en": "That's the candidate I'll vote for.",
+    "t": "ეს ის კანდიდატია, რომელსაც ხმას მივცემ."
+  },
+  "b1-u9-l15.fill-kandidat-za-ktoreho.why": {
+    "en": "**Za** takes the object form, and a man as an object is **ktorého**.",
+    "t": "**Za** ობიექტის ფორმას მოითხოვს, კაცი ობიექტად კი **ktorého**-ა."
+  },
+  "b1-u9-l15.fill-dedina-v-ktorej.en": {
+    "en": "The village where teta Mirka lives is small.",
+    "t": "სოფელი, სადაც ბიცოლა მირკა ცხოვრობს, პატარაა."
+  },
+  "b1-u9-l15.fill-dedina-v-ktorej.why": {
+    "en": "Dedina is feminine, and **v** for where takes the locative: v **ktorej**.",
+    "t": "Dedina მდედრობითი სქესისაა, **v** კი „სად?“-ზე lokál-ს მოითხოვს: v **ktorej**."
+  },
+  "b1-u9-l15.fill-strana-do-ktorej.en": {
+    "en": "The party Mr Mikula has joined is new.",
+    "t": "პარტია, რომელშიც ბატონი მიკულა გაწევრიანდა, ახალია."
+  },
+  "b1-u9-l15.fill-strana-do-ktorej.why": {
+    "en": "**Do** takes the genitive, and strana is feminine: do **ktorej**.",
+    "t": "**Do** genitív-ს მოითხოვს, strana კი მდედრობითი სქესისაა: do **ktorej**."
+  },
+  "b1-u9-l15.fill-ludia-s-ktorymi.en": {
+    "en": "The people ujo Pavol works with are helping him.",
+    "t": "ადამიანები, რომლებთანაც ბიძა პავოლი მუშაობს, მას ეხმარებიან."
+  },
+  "b1-u9-l15.fill-ludia-s-ktorymi.why": {
+    "en": "**S** takes the instrumental; in the plural it's **ktorými**.",
+    "t": "**S** inštrumentál-ს მოითხოვს; მრავლობითში ეს არის **ktorými**."
+  },
+  "b1-u9-l15.fill-volici-ktorych-sme-stretli.en": {
+    "en": "The voters we met in the village hall were nice.",
+    "t": "ამომრჩევლები, რომლებსაც კულტურის სახლში შევხვდით, სასიამოვნო ხალხი იყო."
+  },
+  "b1-u9-l15.fill-volici-ktorych-sme-stretli.why": {
+    "en": "They're the object of stretli, and men as objects take **ktorých**.",
+    "t": "ისინი stretli-ს ობიექტია, კაცები ობიექტად კი **ktorých**-ს იღებენ."
+  },
+  "b1-u9-l15.fill-rodiny-ktorym.en": {
+    "en": "The young families ujo Pavol wants to help have no flats in the village.",
+    "t": "ახალგაზრდა ოჯახებს, რომელთა დახმარებაც ბიძა პავოლს სურს, თემში ბინები არ აქვთ."
+  },
+  "b1-u9-l15.fill-rodiny-ktorym.why": {
+    "en": "**Pomôcť** takes the dative: in the plural, **ktorým**.",
+    "t": "**Pomôcť** datív-ს მოითხოვს: მრავლობითში **ktorým**."
+  },
+  "b1-u9-l15.fill-problemy-o-ktorych.en": {
+    "en": "Those are the problems ujo Pavol talked about.",
+    "t": "ეს ის პრობლემებია, რომლებზეც ბიძა პავოლი ლაპარაკობდა."
+  },
+  "b1-u9-l15.fill-problemy-o-ktorych.why": {
+    "en": "**O** (about) takes the locative; in the plural it's **ktorých**.",
+    "t": "**O** (შესახებ) lokál-ს მოითხოვს; მრავლობითში ეს არის **ktorých**."
+  },
+  "b1-u9-l15.build-dedina-v-ktorej-vyrastala.prompt": {
+    "en": "This is the village where Lucia's mum grew up.",
+    "t": "ეს ის სოფელია, სადაც ლუციას დედა გაიზარდა."
+  },
+  "b1-u9-l15.build-dedina-v-ktorej-vyrastala.traps": {
+    "en": [
+      "**V** for where takes the locative: v **ktorej**. Ktorú is the object form.",
+      "Mama is a woman, so the past ends in **-la**: vyrastal**a**."
+    ],
+    "t": [
+      "**V** „სად?“-ზე lokál-ს მოითხოვს: v **ktorej**. Ktorú ობიექტის ფორმაა.",
+      "დედა ქალია, ამიტომ წარსული **-la**-ზე ბოლოვდება: vyrastal**a**."
+    ]
+  },
+  "b1-u9-l15.build-mikula-je-kandidat.prompt": {
+    "en": "Mr Mikula is a candidate I won't vote for.",
+    "t": "ბატონი მიკულა ისეთი კანდიდატია, რომელსაც ხმას არ მივცემ."
+  },
+  "b1-u9-l15.build-mikula-je-kandidat.traps": {
+    "en": [
+      "**Za** + a man as the object: za **ktorého**.",
+      "Voting for someone is **hlasovať za**."
+    ],
+    "t": [
+      "**Za** + კაცი ობიექტად: za **ktorého**.",
+      "ვინმესთვის ხმის მიცემა არის **hlasovať za**."
+    ]
+  },
+  "b1-u9-l15.choice-strany-ktore.question": {
+    "en": "Which one is right?",
+    "t": "რომელია სწორი?"
+  },
+  "b1-u9-l15.choice-strany-ktore.why": {
+    "en": "Strany are things, not men, and here they're the subject: **ktoré**. Ktorí is only for men.",
+    "t": "Strany საგნებია და არა კაცები, აქ კი ქვემდებარეა: **ktoré**. Ktorí მხოლოდ კაცებზე ითქმის."
+  },
+  "b1-u9-l15.fill-starostu-ktoremu.en": {
+    "en": "We need a mayor people trust.",
+    "t": "ისეთი მერი გვჭირდება, რომელსაც ხალხი ენდობა."
+  },
+  "b1-u9-l15.fill-starostu-ktoremu.why": {
+    "en": "**Veriť** takes the dative: **ktorému**.",
+    "t": "**Veriť** datív-ს მოითხოვს: **ktorému**."
+  },
+  "b1-u9-l15.speak-kandidat-za-ktoreho.en": {
+    "en": "The candidate I'm voting for.",
+    "t": "კანდიდატი, რომელსაც ხმას ვაძლევ."
+  },
+  "b1-u9-l16.titleEn": {
+    "en": "On the radio",
+    "t": "რადიოში"
+  },
+  "b1-u9-l16.vysielat.en": {
+    "en": "to broadcast",
+    "t": "ეთერში გადაცემა"
+  },
+  "b1-u9-l16.vysielat.note": {
+    "en": "Rozhovor **vysielajú** o piatej. Live: **naživo**.",
+    "t": "Rozhovor **vysielajú** o piatej. (ინტერვიუს ხუთ საათზე გადასცემენ.) პირდაპირ ეთერში: **naživo**."
+  },
+  "b1-u9-l16.pri-mikrofone.en": {
+    "en": "at the microphone",
+    "t": "მიკროფონთან"
+  },
+  "b1-u9-l16.pri-mikrofone.note": {
+    "en": "How the radio introduces a guest: **Pri mikrofóne** je kandidát na starostu. A reporter's question: **Čo je základom vášho programu?** (What is your programme based on?)",
+    "t": "ასე წარადგენს რადიო სტუმარს: **Pri mikrofóne** je kandidát na starostu. (მიკროფონთან მერობის კანდიდატია.) ჟურნალისტის კითხვა: **Čo je základom vášho programu?** (რას ეფუძნება თქვენი პროგრამა?)"
+  },
+  "b1-u9-l16.build-rozhovor-vysielaju.prompt": {
+    "en": "They're broadcasting the interview at five.",
+    "t": "ინტერვიუს ხუთ საათზე გადასცემენ."
+  },
+  "b1-u9-l16.build-rozhovor-vysielaju.traps": {
+    "en": [
+      "No one is named, so it's oni, they: **vysielajú**.",
+      "Telling the time: **o** + **piatej**."
+    ],
+    "t": [
+      "არავინ არის დასახელებული, ამიტომ oni-ს ფორმაა, „ისინი“: **vysielajú**, როგორც ქართულ „გადასცემენ“-ში.",
+      "დროის თქმა: **o** + **piatej**."
+    ]
+  },
+  "b1-u9-l16.choice-zakladom-programu.question": {
+    "en": "On the radio, the reporter asks ujo Pavol this. Which answer fits?",
+    "t": "რადიოში ჟურნალისტი ბიძა პავოლს ამას ეკითხება. რომელი პასუხი ერგება?"
+  },
+  "b1-u9-l16.choice-zakladom-programu.why": {
+    "en": "The reporter asks what the programme is **based on**, so the answer names its main point: podpora mladých rodín. The others don't answer the question.",
+    "t": "ჟურნალისტი კითხულობს, **რას ეფუძნება** პროგრამა, ამიტომ პასუხი მის მთავარ პუნქტს ასახელებს: podpora mladých rodín. დანარჩენები კითხვას არ პასუხობენ."
+  },
+  "b1-u9-l16.build-preco-kandidujete.prompt": {
+    "en": "Mr Mikula, why are you standing for mayor? (the reporter, on the radio)",
+    "t": "ბატონო მიკულა, რატომ იყრით კენჭს მერობაზე? (ჟურნალისტი, რადიოში)"
+  },
+  "b1-u9-l16.build-preco-kandidujete.traps": {
+    "en": [
+      "On the radio the reporter speaks to a candidate formally, with **vy**: **kandidujete**.",
+      "**Kandidovať za** takes the object form: za **starostu**."
+    ],
+    "t": [
+      "რადიოში ჟურნალისტი კანდიდატს ოფიციალურად, **vy**-თი მიმართავს: **kandidujete**.",
+      "**Kandidovať za** ობიექტის ფორმას მოითხოვს: za **starostu**."
+    ]
+  },
+  "b1-u9-l16.choice-v-spravach-hovorili.question": {
+    "en": "What did they say on the news?",
+    "t": "რა თქვეს ახალ ამბებში?"
+  },
+  "b1-u9-l16.choice-v-spravach-hovorili.options": {
+    "en": [
+      "There'll be a new election in the village on Saturday.",
+      "The mayor has been elected.",
+      "The election has been cancelled."
+    ],
+    "t": [
+      "შაბათს სოფელში რიგგარეშე არჩევნები იქნება.",
+      "მერი უკვე აირჩიეს.",
+      "არჩევნები გაუქმდა."
+    ]
+  },
+  "b1-u9-l16.posluchac.en": {
+    "en": "listener",
+    "t": "მსმენელი"
+  },
+  "b1-u9-l16.posluchac.note": {
+    "en": "**Vážení poslucháči**… = Dear listeners… Television has **diváci** (viewers), and a newspaper **čitatelia**.",
+    "t": "**Vážení poslucháči**… = პატივცემულო მსმენელებო… ტელევიზიას ჰყავს **diváci** (მაყურებლები), გაზეთს — **čitatelia** (მკითხველები)."
+  },
+  "b1-u9-l16.build-televizia-ma-divakov.prompt": {
+    "en": "Television has viewers, radio has listeners.",
+    "t": "ტელევიზიას მაყურებლები ჰყავს, რადიოს — მსმენელები."
+  },
+  "b1-u9-l16.build-televizia-ma-divakov.traps": {
+    "en": [
+      "The viewers are the object of **má**, and men in the plural take **-ov**: divák**ov**.",
+      "Also the object of má: poslucháč**ov**."
+    ],
+    "t": [
+      "მაყურებლები **má**-ს ობიექტია, კაცები მრავლობითში კი **-ov**-ს იღებენ: divák**ov**.",
+      "ესეც má-ს ობიექტია: poslucháč**ov**."
+    ]
+  },
+  "b1-u9-l16.privrzenec.en": {
+    "en": "supporter, follower",
+    "t": "მომხრე, მიმდევარი"
+  },
+  "b1-u9-l16.privrzenec.note": {
+    "en": "**Som prívržencom** + the genitive = I'm a supporter of: Som prívržencom malých obchodov. The opposite is an **odporca** (odporkyňa), an opponent.",
+    "t": "**Som prívržencom** + genitív = რაიმეს მომხრე ვარ: Som prívržencom malých obchodov. (პატარა მაღაზიების მომხრე ვარ.) საპირისპიროა **odporca** (ქალი: odporkyňa), მოწინააღმდეგე."
+  },
+  "b1-u9-l16.fill-som-privrzencom.en": {
+    "en": "I'm a supporter of small shops in the village.",
+    "t": "სოფელში პატარა მაღაზიების მომხრე ვარ."
+  },
+  "b1-u9-l16.fill-som-privrzencom.why": {
+    "en": "After **byť**, a role takes the instrumental: som **prívržencom**.",
+    "t": "**byť**-ის შემდეგ როლი inštrumentál-შია: som **prívržencom**."
+  },
+  "b1-u9-l16.nesuhlasim-s-tym.en": {
+    "en": "I don't agree with that.",
+    "t": "ამას არ ვეთანხმები."
+  },
+  "b1-u9-l16.nesuhlasim-s-tym.note": {
+    "en": "**súhlasiť s** + the instrumental = to agree with: Súhlasím s tebou. Disagreeing that something should happen: **Nesúhlasím s tým, aby**… + the past form.",
+    "t": "**súhlasiť s** + inštrumentál = დათანხმება: Súhlasím s tebou. (გეთანხმები.) თუ არ ეთანხმებით, რომ რაღაც მოხდეს: **Nesúhlasím s tým, aby**… + წარსულის ფორმა."
+  },
+  "b1-u9-l16.build-nesuhlasim-aby-obec-zvysila.prompt": {
+    "en": "I don't agree that the village should raise taxes, because people haven't got the money.",
+    "t": "არ ვეთანხმები, რომ თემმა გადასახადები გაზარდოს, რადგან ხალხს ფული არ აქვს."
+  },
+  "b1-u9-l16.build-nesuhlasim-aby-obec-zvysila.traps": {
+    "en": [
+      "**Nesúhlasím s tým, aby** + the past form: aby obec **zvýšila** dane."
+    ],
+    "t": [
+      "**Nesúhlasím s tým, aby** + წარსულის ფორმა: aby obec **zvýšila** dane."
+    ]
+  },
+  "b1-u9-l16.media.en": {
+    "en": "the media",
+    "t": "მედია"
+  },
+  "b1-u9-l16.media.note": {
+    "en": "One of them is a **médium**. Noviny, rozhlas, televízia a internet sú médiá.",
+    "t": "ერთი მათგანი არის **médium** (მედიასაშუალება). Noviny, rozhlas, televízia a internet sú médiá. (გაზეთები, რადიო, ტელევიზია და ინტერნეტი მედიაა.)"
+  },
+  "b1-u9-l16.fill-internet-je-medium.en": {
+    "en": "Today the internet is the most important medium.",
+    "t": "დღეს ინტერნეტი ყველაზე მნიშვნელოვანი მედიასაშუალებაა."
+  },
+  "b1-u9-l16.fill-internet-je-medium.why": {
+    "en": "One thing, the internet, so the singular: **médium**. Médiá is the plural.",
+    "t": "ერთი რამ, ინტერნეტი, ამიტომ მხოლობითი: **médium**. Médiá მრავლობითია."
+  },
+  "b1-u9-l16.choice-otazka-pre-kandidata.question": {
+    "en": "Emma prepares a question for a candidate she doesn't know. Which one is right?",
+    "t": "ემა უცნობი კანდიდატისთვის კითხვას ამზადებს. რომელია სწორი?"
+  },
+  "b1-u9-l16.choice-otazka-pre-kandidata.why": {
+    "en": "A candidate you don't know is **vy**: Čo **chcete**…? After chcieť comes the infinitive, zmeniť.",
+    "t": "უცნობ კანდიდატს **vy**-თი მიმართავენ: Čo **chcete**…? chcieť-ის შემდეგ ინფინიტივია: zmeniť."
+  },
+  "b1-u9-l16.match-rozhlas.pairs": {
+    "en": [
+      "public radio",
+      "news service",
+      "listener",
+      "to broadcast",
+      "the media"
+    ],
+    "t": [
+      "საზოგადოებრივი რადიო",
+      "ახალი ამბების სამსახური",
+      "მსმენელი",
+      "ეთერში გადაცემა",
+      "მედია"
+    ]
+  },
+  "b1-u9-l16.speak-nesuhlasim-s-tym.en": {
+    "en": "I don't agree with that.",
+    "t": "ამას არ ვეთანხმები."
+  },
+  "b1-u9-l17.titleEn": {
+    "en": "If you elect me…",
+    "t": "თუ ამირჩევთ…"
+  },
+  "b1-u9-l17.grammar-pokial-v-pripade-ze.title": {
+    "en": "Pokiaľ, v prípade, že: more ways to say if",
+    "t": "Pokiaľ, v prípade, že: „თუ“-ს თქმის სხვა გზები"
+  },
+  "b1-u9-l17.grammar-pokial-v-pripade-ze.body": {
+    "en": [
+      "You know **ak** for a real condition: Ak bude pršať, zostaneme doma. **Pokiaľ** means the same and sounds a little more formal; **v prípade, že** (in case, if) belongs to rules, notices and programmes.",
+      "All three take the ordinary verb, and a perfective one already points to the future: Pokiaľ ma zvolíte, opravím cestu. For something only imagined, keep keby."
+    ],
+    "t": [
+      "რეალური პირობისთვის **ak** იცით: Ak bude pršať, zostaneme doma. (თუ იწვიმებს, სახლში დავრჩებით.) **Pokiaľ** იგივეს ნიშნავს და ცოტა უფრო ოფიციალურად ჟღერს; **v prípade, že** (იმ შემთხვევაში, თუ) წესების, განცხადებებისა და პროგრამების ენაა.",
+      "სამივეს ჩვეულებრივი ზმნა მოსდევს, სრული ასპექტის ზმნა კი უკვე მომავალზე მიუთითებს: Pokiaľ ma zvolíte, opravím cestu. (თუ ამირჩევთ, გზას შევაკეთებ.) მხოლოდ წარმოსახვითისთვის დატოვეთ keby."
+    ]
+  },
+  "b1-u9-l17.grammar-pokial-v-pripade-ze.table.head": {
+    "en": [
+      "if…",
+      "then…"
+    ],
+    "t": [
+      "თუ…",
+      "მაშინ…"
+    ]
+  },
+  "b1-u9-l17.grammar-pokial-v-pripade-ze.table.rows": {
+    "en": [
+      [
+        "Ak ma zvolíte,",
+        "opravím cestu."
+      ],
+      [
+        "Pokiaľ ma zvolíte,",
+        "postavíme chodník."
+      ],
+      [
+        "V prípade, že vyhrám,",
+        "trh bude každú sobotu."
+      ],
+      [
+        "V prípade, že prší,",
+        "trh bude v kultúrnom dome."
+      ]
+    ],
+    "t": [
+      [
+        "Ak ma zvolíte,",
+        "opravím cestu."
+      ],
+      [
+        "Pokiaľ ma zvolíte,",
+        "postavíme chodník."
+      ],
+      [
+        "V prípade, že vyhrám,",
+        "trh bude každú sobotu."
+      ],
+      [
+        "V prípade, že prší,",
+        "trh bude v kultúrnom dome."
+      ]
+    ]
+  },
+  "b1-u9-l17.grammar-pokial-v-pripade-ze.examples": {
+    "en": [
+      "If you elect me, we'll build a pavement to the school.",
+      "If it rains, the market will be in the village hall."
+    ],
+    "t": [
+      "თუ ამირჩევთ, სკოლამდე ტროტუარს ავაშენებთ.",
+      "თუ წვიმს, ბაზრობა კულტურის სახლში იქნება."
+    ]
+  },
+  "b1-u9-l17.grammar-keby-som-bol-vedel.title": {
+    "en": "Keby som bol vedel: if only I'd known",
+    "t": "Keby som bol vedel: რომ მცოდნოდა"
+  },
+  "b1-u9-l17.grammar-keby-som-bol-vedel.body": {
+    "en": [
+      "You know **keby som bol vedel** from unit 3: keby + bol, bola, boli + the -l form, for a past that didn't happen. In the other half, speech usually keeps the plain conditional: Keby som bol vedel, že kandiduješ, **prišiel by som**."
+    ],
+    "t": [
+      "**keby som bol vedel** მე-3 თავიდან იცით: keby + bol, bola, boli + წარსულის ფორმა, წარსულისთვის, რომელიც არ მომხდარა. მეორე ნაწილში მეტყველება ჩვეულებრივ უბრალო პირობით ფორმას ინარჩუნებს: Keby som bol vedel, že kandiduješ, **prišiel by som**. ქართულიც ასე ამბობს: რომ მცოდნოდა, მოვიდოდი."
+    ]
+  },
+  "b1-u9-l17.grammar-keby-som-bol-vedel.examples": {
+    "en": [
+      "If I'd known you were standing, I'd have come.",
+      "If we'd known he wouldn't keep his promises, we wouldn't have voted for him."
+    ],
+    "t": [
+      "რომ მცოდნოდა, კენჭს რომ იყრიდი, მოვიდოდი.",
+      "რომ გვცოდნოდა, დანაპირებს რომ არ შეასრულებდა, ხმას არ მივცემდით."
+    ]
+  },
+  "b1-u9-l17.fill-pokial-ma-zvolite.en": {
+    "en": "If you elect me, we'll repair the village hall.",
+    "t": "თუ ამირჩევთ, კულტურის სახლს შევაკეთებთ."
+  },
+  "b1-u9-l17.fill-pokial-ma-zvolite.why": {
+    "en": "A real condition about the future: **pokiaľ** (= ak) + the ordinary verb. Keby is for something imagined, aby for a wish.",
+    "t": "რეალური პირობა მომავალზე: **pokiaľ** (= ak) + ჩვეულებრივი ზმნა. Keby წარმოსახვითისთვისაა, aby — სურვილისთვის."
+  },
+  "b1-u9-l17.fill-v-pripade-ze.en": {
+    "en": "If you have any questions, call me.",
+    "t": "თუ კითხვები გაგიჩნდებათ, დამირეკეთ."
+  },
+  "b1-u9-l17.fill-v-pripade-ze.why": {
+    "en": "The phrase is always **v prípade, že**.",
+    "t": "გამოთქმა ყოველთვის ასეა: **v prípade, že**."
+  },
+  "b1-u9-l17.build-v-pripade-ze-starosta.prompt": {
+    "en": "If the mayor resigns, there'll be a new election.",
+    "t": "იმ შემთხვევაში, თუ მერი გადადგება, რიგგარეშე არჩევნები იქნება."
+  },
+  "b1-u9-l17.build-v-pripade-ze-starosta.traps": {
+    "en": [
+      "The phrase is always v prípade, **že**.",
+      "A real condition takes the ordinary verb, and perfective **odstúpi** already points to the future."
+    ],
+    "t": [
+      "გამოთქმა ყოველთვის ასეა: v prípade, **že**.",
+      "რეალურ პირობას ჩვეულებრივი ზმნა მოსდევს, სრული ასპექტის **odstúpi** კი უკვე მომავალზე მიუთითებს."
+    ]
+  },
+  "b1-u9-l17.fill-pokial-vyhram.en": {
+    "en": "If I win, there'll be a market every Saturday.",
+    "t": "თუ მოვიგებ, ბაზრობა ყოველ შაბათს იქნება."
+  },
+  "b1-u9-l17.fill-pokial-vyhram.why": {
+    "en": "After pokiaľ comes the ordinary verb, and the perfective **vyhrám** already means the future.",
+    "t": "pokiaľ-ის შემდეგ ჩვეულებრივი ზმნაა, სრული ასპექტის **vyhrám** კი უკვე მომავალს ნიშნავს."
+  },
+  "b1-u9-l17.choice-real-possibility.question": {
+    "en": "Which one is about a real possibility?",
+    "t": "რომელი ეხება რეალურ შესაძლებლობას?"
+  },
+  "b1-u9-l17.choice-real-possibility.why": {
+    "en": "**Pokiaľ** + the ordinary verb is a real condition. The keby sentences only imagine it.",
+    "t": "**Pokiaľ** + ჩვეულებრივი ზმნა რეალური პირობაა. keby-იანი წინადადებები მას მხოლოდ წარმოიდგენენ."
+  },
+  "b1-u9-l17.build-pokial-mas-cas.prompt": {
+    "en": "If you have time, come with us.",
+    "t": "თუ დრო გაქვს, ჩვენთან ერთად წამოდი."
+  },
+  "b1-u9-l17.build-pokial-mas-cas.traps": {
+    "en": [
+      "A real condition takes the ordinary present: pokiaľ **máš** čas.",
+      "**S** takes the instrumental: s **nami**."
+    ],
+    "t": [
+      "რეალურ პირობას ჩვეულებრივი აწმყო მოსდევს: pokiaľ **máš** čas.",
+      "**S** inštrumentál-ს მოითხოვს: s **nami**."
+    ]
+  },
+  "b1-u9-l17.fill-keby-som-bol-vedel.en": {
+    "en": "If I'd known, I'd have come earlier.",
+    "t": "რომ მცოდნოდა, უფრო ადრე მოვიდოდი."
+  },
+  "b1-u9-l17.fill-keby-som-bol-vedel.why": {
+    "en": "Keby + **bol** + the past form: keby som bol **vedel**.",
+    "t": "Keby + **bol** + წარსულის ფორმა: keby som bol **vedel**."
+  },
+  "b1-u9-l17.fill-keby-sme-boli-vedeli.en": {
+    "en": "If we'd known about the market, we'd have come.",
+    "t": "ბაზრობის შესახებ რომ გვცოდნოდა, მოვიდოდით."
+  },
+  "b1-u9-l17.fill-keby-sme-boli-vedeli.why": {
+    "en": "With **my**, the past of byť is **boli**: keby sme boli vedeli.",
+    "t": "**my**-სთან byť-ის წარსული არის **boli**: keby sme boli vedeli."
+  },
+  "b1-u9-l17.build-keby-som-bola-vedela.prompt": {
+    "en": "If I'd known you were cooking, I'd have come earlier. (Veronika to Marek)",
+    "t": "რომ მცოდნოდა, საჭმელს რომ ამზადებდი, უფრო ადრე მოვიდოდი. (ვერონიკა მარეკს)"
+  },
+  "b1-u9-l17.build-keby-som-bola-vedela.traps": {
+    "en": [
+      "Veronika is a woman, so the past ends in **-la**: bola **vedela**.",
+      "A woman speaking: **prišla** by som."
+    ],
+    "t": [
+      "ვერონიკა ქალია, ამიტომ წარსული **-la**-ზე ბოლოვდება: bola **vedela**.",
+      "ლაპარაკობს ქალი: **prišla** by som."
+    ]
+  },
+  "b1-u9-l17.speak-pokial-ma-zvolite.en": {
+    "en": "If you elect me, I'll repair the road.",
+    "t": "თუ ამირჩევთ, გზას შევაკეთებ."
+  },
+  "b1-u9-l17.build-pokial-prsi.answers": {
+    "en": [
+      "If it rains, the market will be in the village hall.",
+      "If it's raining, the market will be in the village hall.",
+      "If it rains, the market is in the village hall."
+    ],
+    "t": [
+      "თუ წვიმს, ბაზრობა კულტურის სახლში იქნება.",
+      "თუ იწვიმებს, ბაზრობა კულტურის სახლში იქნება.",
+      "თუ წვიმა იქნება, ბაზრობა კულტურის სახლში იქნება.",
+      "წვიმის შემთხვევაში ბაზრობა კულტურის სახლში იქნება."
+    ]
+  },
+  "b1-u9-l17.build-pokial-prsi.distractors": {
+    "en": [
+      "snows"
+    ],
+    "t": [
+      "თოვს"
+    ]
+  },
+  "b1-u9-l18.titleEn": {
+    "en": "Polling day",
+    "t": "არჩევნების დღე"
+  },
+  "b1-u9-l18.sprevadzat.en": {
+    "en": "to accompany",
+    "t": "გაცილება, თან ხლება"
+  },
+  "b1-u9-l18.sprevadzat.note": {
+    "en": "Emma **sprevádza** tetu Mirku do školy, kde sa volí. The perfective is **sprevadiť**. Emma can't vote there, so she waits outside: čaká vonku.",
+    "t": "Emma **sprevádza** tetu Mirku do školy, kde sa volí. (ემა ბიცოლა მირკას სკოლამდე აცილებს, სადაც ხმას აძლევენ.) სრული ასპექტი: **sprevadiť**. ემას იქ ხმის მიცემა არ შეუძლია, ამიტომ გარეთ ელოდება: čaká vonku."
+  },
+  "b1-u9-l18.volebna-miestnost.en": {
+    "en": "polling station",
+    "t": "საარჩევნო უბანი"
+  },
+  "b1-u9-l18.volebna-miestnost.note": {
+    "en": "In the village it's in the school. Voters bring their **občiansky preukaz** (identity card).",
+    "t": "სოფელში ის სკოლაშია. ამომრჩევლებს თან მოაქვთ **občiansky preukaz** (პირადობის მოწმობა)."
+  },
+  "b1-u9-l18.fill-do-volebnej-miestnosti.en": {
+    "en": "Teta Mirka is going into the polling station.",
+    "t": "ბიცოლა მირკა საარჩევნო უბანში შედის."
+  },
+  "b1-u9-l18.fill-do-volebnej-miestnosti.why": {
+    "en": "**Do** takes the genitive, and feminine nouns in -osť take **-i**: miestnost**i**.",
+    "t": "**Do** genitív-ს მოითხოვს, -osť-ზე დაბოლოებული მდედრობითი სქესის სახელები კი **-i**-ს იღებენ: miestnost**i**."
+  },
+  "b1-u9-l18.hlasovaci-listok.en": {
+    "en": "ballot paper",
+    "t": "საარჩევნო ბიულეტენი"
+  },
+  "b1-u9-l18.hlasovaci-listok.note": {
+    "en": "Na **hlasovacom lístku** sú mená kandidátov. You mark one name and put the paper in an envelope, an **obálka**.",
+    "t": "Na **hlasovacom lístku** sú mená kandidátov. (ბიულეტენზე კანდიდატების სახელებია.) ერთ სახელს მონიშნავთ და ბიულეტენს კონვერტში დებთ: **obálka**."
+  },
+  "b1-u9-l18.volebna-schranka.en": {
+    "en": "ballot box",
+    "t": "საარჩევნო ყუთი"
+  },
+  "b1-u9-l18.volebna-schranka.note": {
+    "en": "The envelope goes into the **volebná schránka**: hodiť obálku do schránky.",
+    "t": "კონვერტი **volebná schránka**-ში (საარჩევნო ყუთში) ვარდება: hodiť obálku do schránky (კონვერტის ყუთში ჩაგდება)."
+  },
+  "b1-u9-l18.build-hodila-obalku.prompt": {
+    "en": "Teta Mirka put the envelope in the ballot box.",
+    "t": "ბიცოლა მირკამ კონვერტი საარჩევნო ყუთში ჩააგდო."
+  },
+  "b1-u9-l18.build-hodila-obalku.traps": {
+    "en": [
+      "**Do** takes the genitive: schránka → do **schránky**.",
+      "The envelope is the object, so -a changes to **-u**: **obálku**."
+    ],
+    "t": [
+      "**Do** genitív-ს მოითხოვს: schránka → do **schránky**.",
+      "კონვერტი ობიექტია, ამიტომ -a ხდება **-u**: **obálku**."
+    ]
+  },
+  "b1-u9-l18.hlas.en": {
+    "en": "vote; voice",
+    "t": "ხმა"
+  },
+  "b1-u9-l18.hlas.note": {
+    "en": "It means a voice, and in an election a vote: vyhral **o sedem hlasov** = he won by seven votes. **dať niekomu hlas** = to give someone your vote.",
+    "t": "ნიშნავს ადამიანის ხმას, არჩევნებში კი — ხმას, როგორც ქართულში: vyhral **o sedem hlasov** = შვიდი ხმით მოიგო. **dať niekomu hlas** = ვინმესთვის ხმის მიცემა."
+  },
+  "b1-u9-l18.fill-vyhral-o-sedem-hlasov.en": {
+    "en": "Ujo Pavol has won by seven votes!",
+    "t": "ბიძა პავოლმა შვიდი ხმით მოიგო!"
+  },
+  "b1-u9-l18.fill-vyhral-o-sedem-hlasov.why": {
+    "en": "From five up, the genitive plural: sedem **hlasov**.",
+    "t": "ხუთიდან ზემოთ genitív-ის მრავლობითია: sedem **hlasov**."
+  },
+  "b1-u9-l18.fill-bol-zvoleny-za-starostu.en": {
+    "en": "Ujo Pavol has been elected mayor.",
+    "t": "ბიძა პავოლი მერად აირჩიეს."
+  },
+  "b1-u9-l18.fill-bol-zvoleny-za-starostu.why": {
+    "en": "The passive: bol + the participle, masculine for ujo Pavol: **zvolený**. Zvolil would mean he elected someone.",
+    "t": "ვნებითი გვარი: bol + მიმღეობა, ბიძა პავოლისთვის მამრობით ფორმაში: **zvolený**. Zvolil ნიშნავდა, რომ თვითონ აირჩია ვინმე."
+  },
+  "b1-u9-l18.sklamany.en": {
+    "en": "disappointed",
+    "t": "იმედგაცრუებული"
+  },
+  "b1-u9-l18.sklamany.note": {
+    "en": "Pán Mikula je **sklamaný**. Disappointment: **sklamanie**.",
+    "t": "Pán Mikula je **sklamaný**. (ბატონი მიკულა იმედგაცრუებულია.) იმედგაცრუება: **sklamanie**."
+  },
+  "b1-u9-l18.fill-pan-mikula-sklamany.en": {
+    "en": "Mr Mikula is disappointed.",
+    "t": "ბატონი მიკულა იმედგაცრუებულია."
+  },
+  "b1-u9-l18.fill-pan-mikula-sklamany.why": {
+    "en": "Pán Mikula is one man, so the adjective ends in **-ý**: sklaman**ý**.",
+    "t": "ბატონი მიკულა ერთი კაცია, ამიტომ ზედსართავი **-ý**-ზე ბოლოვდება: sklaman**ý**."
+  },
+  "b1-u9-l18.ulavilo-sa-mi.en": {
+    "en": "What a relief! / I'm relieved.",
+    "t": "შვებით ამოვისუნთქე!"
+  },
+  "b1-u9-l18.ulavilo-sa-mi.note": {
+    "en": "The person is in the dative, as in Je mi zima: uľavilo sa **mi**. To someone else: Uľavilo sa ti?",
+    "t": "ადამიანი datív-შია, როგორც Je mi zima-ში: uľavilo sa **mi**. სხვას: Uľavilo sa ti? (შვებით ამოისუნთქე?)"
+  },
+  "b1-u9-l18.build-ulavilo-sa-mi.prompt": {
+    "en": "What a relief, ujo Pavol has won!",
+    "t": "შვებით ამოვისუნთქე, ბიძა პავოლმა მოიგო!"
+  },
+  "b1-u9-l18.build-ulavilo-sa-mi.traps": {
+    "en": [
+      "**Uľaviť sa** takes the person in the dative: uľavilo sa **mi**.",
+      "Ujo Pavol is a man: **vyhral**."
+    ],
+    "t": [
+      "**Uľaviť sa**-სთან ადამიანი datív-შია: uľavilo sa **mi**.",
+      "ბიძა პავოლი კაცია: **vyhral**."
+    ]
+  },
+  "b1-u9-l18.choice-komu-si-dala-hlas.question": {
+    "en": "What is Lucia asking?",
+    "t": "რას ეკითხება ლუცია?"
+  },
+  "b1-u9-l18.choice-komu-si-dala-hlas.options": {
+    "en": [
+      "Who did you vote for, auntie?",
+      "Who did you speak to, auntie?",
+      "Have you lost your voice, auntie?"
+    ],
+    "t": [
+      "ვის მიეცი ხმა, ბიცოლა?",
+      "ვის ელაპარაკე, ბიცოლა?",
+      "ხმა ჩაგიწყდა, ბიცოლა?"
+    ]
+  },
+  "b1-u9-l18.choice-gratulujem-ujo.question": {
+    "en": "Late at night the result comes: ujo Pavol has won, and teta Mirka is thrilled. What does Lucia say to him?",
+    "t": "გვიან ღამით შედეგი ცნობილი ხდება: ბიძა პავოლმა მოიგო, ბიცოლა მირკა კი აღფრთოვანებულია. რას ეუბნება მას ლუცია?"
+  },
+  "b1-u9-l18.choice-gratulujem-ujo.why": {
+    "en": "Good news calls for **Gratulujem!** To ma mrzí is for bad news, and Je mi to jedno says you don't care.",
+    "t": "კარგ ამბავზე ამბობენ **Gratulujem!** (გილოცავ!) To ma mrzí ცუდი ამბისთვისაა, Je mi to jedno კი ნიშნავს, რომ არ გაინტერესებთ."
+  },
+  "b1-u9-l18.speak-zvolili-ho-za-starostu.en": {
+    "en": "They've elected him mayor!",
+    "t": "მერად აირჩიეს!"
+  },
+  "b1-u9-l18.choice-to-ma-mrzi-mikula.question": {
+    "en": "The next day you meet pán Mikula. He lost by seven votes and he's disappointed. What do you say?",
+    "t": "მეორე დღეს ბატონ მიკულას ხვდებით. მან შვიდი ხმით წააგო და იმედგაცრუებულია. რას ეუბნებით?"
+  },
+  "b1-u9-l18.choice-to-ma-mrzi-mikula.why": {
+    "en": "He has lost, so you say you're sorry: **To ma mrzí.** Gratulujem is for the winner, and Je mi to jedno would sound cold.",
+    "t": "წააგო, ამიტომ ეუბნებით, რომ წუხხართ: **To ma mrzí.** Gratulujem გამარჯვებულისთვისაა, Je mi to jedno კი ცივად ჟღერდა."
+  },
+  "b1-u9-l18.build-mne-je-jedno-kto-vyhral.prompt": {
+    "en": "I don't care who won. (Rasťo, on Monday at the office)",
+    "t": "ჩემთვის სულ ერთია, ვინ მოიგო. (რასტიო, ორშაბათს ოფისში)"
+  },
+  "b1-u9-l18.build-mne-je-jedno-kto-vyhral.traps": {
+    "en": [
+      "It's all the same **to** someone: the dative. At the start of a sentence, the stressed form: **Mne** je jedno.",
+      "**Kto** (who) takes the masculine form: kto **vyhral**."
+    ],
+    "t": [
+      "„ვისთვის“ ერთია: datív. წინადადების დასაწყისში მახვილიანი ფორმაა: **Mne** je jedno.",
+      "**Kto** (ვინ) მამრობით ფორმას მოითხოვს: kto **vyhral**."
+    ]
+  },
+  "b1-u9-l19.titleEn": {
+    "en": "At the seminar",
+    "t": "სემინარზე"
+  },
+  "b1-u9-l19.podobny.en": {
+    "en": "similar",
+    "t": "მსგავსი"
+  },
+  "b1-u9-l19.podobny.note": {
+    "en": "Similar to: **podobný** + the dative: Írsko je podobné Slovensku. Both are small countries in the EU, with the euro.",
+    "t": "რაიმეს მსგავსი: **podobný** + datív: Írsko je podobné Slovensku. (ირლანდია სლოვაკეთს ჰგავს.) ორივე ევროკავშირის პატარა ქვეყანაა, ევროთი."
+  },
+  "b1-u9-l19.build-irsko-je-podobne.prompt": {
+    "en": "Ireland is similar to Slovakia, but there they elect the president every seven years.",
+    "t": "ირლანდია სლოვაკეთს ჰგავს, მაგრამ იქ პრეზიდენტს ყოველ შვიდ წელიწადში ირჩევენ."
+  },
+  "b1-u9-l19.build-irsko-je-podobne.traps": {
+    "en": [
+      "Írsko is neuter (-o), so the adjective takes **-é**: podobn**é**."
+    ],
+    "t": [
+      "Írsko საშუალო სქესისაა (-o), ამიტომ ზედსართავი **-é**-ს იღებს: podobn**é**."
+    ]
+  },
+  "b1-u9-l19.rozdielny.en": {
+    "en": "different",
+    "t": "განსხვავებული"
+  },
+  "b1-u9-l19.rozdielny.note": {
+    "en": "Different from each other: Máme **rozdielne** názory. **Iný**, which you know, is another, a different one: iný kandidát.",
+    "t": "ერთმანეთისგან განსხვავებული: Máme **rozdielne** názory. (განსხვავებული შეხედულებები გვაქვს.) **Iný**, რომელიც იცით, არის „სხვა“: iný kandidát (სხვა კანდიდატი)."
+  },
+  "b1-u9-l19.jediny.en": {
+    "en": "the only (one)",
+    "t": "ერთადერთი"
+  },
+  "b1-u9-l19.jediny.note": {
+    "en": "Emma je v skupine **jediná** Írka. = Emma is the only Irish student in the group.",
+    "t": "Emma je v skupine **jediná** Írka. = ემა ჯგუფში ერთადერთი ირლანდიელია."
+  },
+  "b1-u9-l19.grammar-same-or-different.title": {
+    "en": "Same, similar, different",
+    "t": "ერთნაირი, მსგავსი, განსხვავებული"
+  },
+  "b1-u9-l19.grammar-same-or-different.body": {
+    "en": [
+      "Eight words to compare. **Jediný**, **jedinečný** and **jednotný** are about one: the only one, one of a kind, one for all. The rest compare two or more. A currency is a **mena**."
+    ],
+    "t": [
+      "რვა სიტყვა შესადარებლად. **Jediný**, **jedinečný** და **jednotný** „ერთს“ ეხება: ერთადერთი, განუმეორებელი, ყველასთვის ერთი. დანარჩენები ორ ან მეტ რამეს ადარებს. ვალუტა არის **mena**."
+    ]
+  },
+  "b1-u9-l19.grammar-same-or-different.table.head": {
+    "en": [
+      "word",
+      "meaning"
+    ],
+    "t": [
+      "სიტყვა",
+      "მნიშვნელობა"
+    ]
+  },
+  "b1-u9-l19.grammar-same-or-different.table.rows": {
+    "en": [
+      [
+        "rovnaký",
+        "the same"
+      ],
+      [
+        "podobný",
+        "similar"
+      ],
+      [
+        "rozdielny",
+        "different (from each other)"
+      ],
+      [
+        "iný",
+        "other, a different one"
+      ],
+      [
+        "rôzny",
+        "various, all sorts of"
+      ],
+      [
+        "jediný",
+        "the only one"
+      ],
+      [
+        "jedinečný",
+        "unique"
+      ],
+      [
+        "jednotný",
+        "unified, one for all"
+      ]
+    ],
+    "t": [
+      [
+        "rovnaký",
+        "ერთნაირი, იგივე"
+      ],
+      [
+        "podobný",
+        "მსგავსი"
+      ],
+      [
+        "rozdielny",
+        "განსხვავებული (ერთმანეთისგან)"
+      ],
+      [
+        "iný",
+        "სხვა"
+      ],
+      [
+        "rôzny",
+        "სხვადასხვა, ნაირნაირი"
+      ],
+      [
+        "jediný",
+        "ერთადერთი"
+      ],
+      [
+        "jedinečný",
+        "განუმეორებელი, უნიკალური"
+      ],
+      [
+        "jednotný",
+        "ერთიანი, ყველასთვის ერთი"
+      ]
+    ]
+  },
+  "b1-u9-l19.grammar-same-or-different.examples": {
+    "en": [
+      "Ireland and Slovakia have the same currency, the euro.",
+      "All sorts of people live in the village."
+    ],
+    "t": [
+      "ირლანდიას და სლოვაკეთს ერთი და იგივე ვალუტა აქვთ, ევრო.",
+      "სოფელში სხვადასხვანაირი ადამიანები ცხოვრობენ."
+    ]
+  },
+  "b1-u9-l19.choice-jedina-or-jedinecna.question": {
+    "en": "Emma is the only Irish student in the group. Which word fits?",
+    "t": "ემა ჯგუფში ერთადერთი ირლანდიელია. რომელი სიტყვა ერგება?"
+  },
+  "b1-u9-l19.choice-jedina-or-jedinecna.why": {
+    "en": "The only one is **jediný**, here jediná for Emma. Jedinečný means unique, one of a kind.",
+    "t": "ერთადერთი არის **jediný**, აქ ემასთვის jediná. Jedinečný ნიშნავს განუმეორებელს, უნიკალურს."
+  },
+  "b1-u9-l19.fill-bratislava-jedinecne-mesto.en": {
+    "en": "Bratislava is a unique capital: it borders two countries.",
+    "t": "ბრატისლავა განუმეორებელი დედაქალაქია: ის ორ სახელმწიფოს ესაზღვრება."
+  },
+  "b1-u9-l19.fill-bratislava-jedinecne-mesto.why": {
+    "en": "One of a kind is **jedinečné**. Jednotné means unified, rovnaké the same.",
+    "t": "განუმეორებელი არის **jedinečné**. Jednotné ნიშნავს ერთიანს, rovnaké — ერთნაირს."
+  },
+  "b1-u9-l19.fill-rozdielne-nazory.en": {
+    "en": "Rasťo doesn't vote; Emma would love to. Their views are different.",
+    "t": "რასტიო ხმას არ აძლევს, ემა კი სიამოვნებით მისცემდა. მათ განსხვავებული შეხედულებები აქვთ."
+  },
+  "b1-u9-l19.fill-rozdielne-nazory.why": {
+    "en": "Their views differ: **rozdielne**. Rovnaké would mean the same.",
+    "t": "მათი შეხედულებები განსხვავდება: **rozdielne**. Rovnaké ერთნაირს ნიშნავდა."
+  },
+  "b1-u9-l19.volebne-pravo.en": {
+    "en": "the right to vote",
+    "t": "ხმის მიცემის უფლება"
+  },
+  "b1-u9-l19.volebne-pravo.note": {
+    "en": "**právo** = a right. V Írsku majú ženy rovnaké volebné právo ako muži od roku 1922; na Slovensku už viac ako sto rokov. Voliť je právo, nie **povinnosť** (a duty).",
+    "t": "**právo** = უფლება. V Írsku majú ženy rovnaké volebné právo ako muži od roku 1922; na Slovensku už viac ako sto rokov. (ირლანდიაში ქალებს 1922 წლიდან აქვთ ხმის მიცემის ისეთივე უფლება, როგორც კაცებს; სლოვაკეთში უკვე ასზე მეტი წელია.) ხმის მიცემა უფლებაა და არა **povinnosť** (ვალდებულება)."
+  },
+  "b1-u9-l19.fill-volebne-pravo.en": {
+    "en": "Women in Slovakia have had the right to vote for more than a hundred years.",
+    "t": "სლოვაკეთში ქალებს ხმის მიცემის უფლება უკვე ასზე მეტი წელია აქვთ."
+  },
+  "b1-u9-l19.fill-volebne-pravo.why": {
+    "en": "The right is what they have, the object, and neuter právo doesn't change: volebné **právo**.",
+    "t": "უფლება ის არის, რაც აქვთ, ანუ ობიექტი, საშუალო სქესის právo კი არ იცვლება: volebné **právo**."
+  },
+  "b1-u9-l19.aky-mate-nazor.en": {
+    "en": "What's your opinion?",
+    "t": "რა აზრის ხართ?"
+  },
+  "b1-u9-l19.aky-mate-nazor.note": {
+    "en": "**názor na** + the object form: Aký máte názor na voľby? Answers: **Podľa mňa**… or **Súhlasím s** Emmou, pretože…",
+    "t": "**názor na** + ობიექტის ფორმა: Aký máte názor na voľby? (რა აზრის ხართ არჩევნებზე?) პასუხები: **Podľa mňa**… (ჩემი აზრით…) ან **Súhlasím s** Emmou, pretože… (ემას ვეთანხმები, რადგან…)"
+  },
+  "b1-u9-l19.fill-aky-mate-nazor.en": {
+    "en": "What's your opinion on elections in Ireland, Emma?",
+    "t": "რა აზრის ხართ ირლანდიის არჩევნებზე, ემა?"
+  },
+  "b1-u9-l19.fill-aky-mate-nazor.why": {
+    "en": "Pani Horváthová and Emma say **vy** to each other: Aký **máte** názor?",
+    "t": "ქალბატონი ჰორვატოვა და ემა ერთმანეთს **vy**-თი მიმართავენ: Aký **máte** názor?"
+  },
+  "b1-u9-l19.build-suhlasim-s-emmou.prompt": {
+    "en": "I agree with Emma, because voting is a right, not a duty.",
+    "t": "ემას ვეთანხმები, რადგან ხმის მიცემა უფლებაა და არა ვალდებულება."
+  },
+  "b1-u9-l19.build-suhlasim-s-emmou.traps": {
+    "en": [
+      "**Súhlasiť s** takes the instrumental: s **Emmou**.",
+      "You agree **with** someone: súhlasiť **s**."
+    ],
+    "t": [
+      "**Súhlasiť s** inštrumentál-ს მოითხოვს: s **Emmou**.",
+      "ვინმეს ეთანხმებით **s**-ით: súhlasiť **s**."
+    ]
+  },
+  "b1-u9-l19.build-dobry-politik-musi.prompt": {
+    "en": "A good politician must be able to listen to people.",
+    "t": "კარგ პოლიტიკოსს ხალხის მოსმენა უნდა შეეძლოს."
+  },
+  "b1-u9-l19.build-dobry-politik-musi.traps": {
+    "en": [
+      "People are the object of počúvať: **ľudí**.",
+      "After **musí** comes the infinitive: musí **vedieť**."
+    ],
+    "t": [
+      "ხალხი počúvať-ის ობიექტია: **ľudí**.",
+      "**musí**-ს შემდეგ ინფინიტივია: musí **vedieť**."
+    ]
+  },
+  "b1-u9-l19.match-porovnanie.pairs": {
+    "en": [
+      "similar",
+      "different",
+      "the only one",
+      "unique",
+      "mostly"
+    ],
+    "t": [
+      "მსგავსი",
+      "განსხვავებული",
+      "ერთადერთი",
+      "განუმეორებელი",
+      "უმეტესად"
+    ]
+  },
+  "b1-u9-l19.speak-podla-mna-mate-pravdu.en": {
+    "en": "In my opinion, you're right.",
+    "t": "ჩემი აზრით, მართალი ხართ."
+  },
+  "b1-u9-pisanie.titleEn": {
+    "en": "Written practice",
+    "t": "წერითი ვარჯიში"
+  },
+  "b1-u9-pisanie.listen-prezident-je-hlavou-statu.en": {
+    "en": "The president is the head of state.",
+    "t": "პრეზიდენტი სახელმწიფოს მეთაურია."
+  },
+  "b1-u9-pisanie.listen-starosta-odstupil.en": {
+    "en": "The mayor has resigned, and there'll be a new election.",
+    "t": "მერი გადადგა და რიგგარეშე არჩევნები იქნება."
+  },
+  "b1-u9-pisanie.listen-volby-su-kazde-styri.en": {
+    "en": "There's a general election every four years.",
+    "t": "საპარლამენტო არჩევნები ყოველ ოთხ წელიწადში ტარდება."
+  },
+  "b1-u9-pisanie.listen-zalezi-mi-na-tom.en": {
+    "en": "I care who wins.",
+    "t": "ჩემთვის მნიშვნელოვანია, ვინ მოიგებს."
+  },
+  "b1-u9-pisanie.listen-je-dolezite-aby.en": {
+    "en": "It's important that people go and vote.",
+    "t": "მნიშვნელოვანია, რომ ხალხი არჩევნებზე დადიოდეს."
+  },
+  "b1-u9-pisanie.listen-ujo-pavol-vyhral.en": {
+    "en": "Ujo Pavol won by seven votes.",
+    "t": "ბიძა პავოლმა შვიდი ხმით მოიგო."
+  },
+  "b1-u9-pisanie.listen-suhlasim-s-tebou.en": {
+    "en": "I agree with you, Lucia.",
+    "t": "გეთანხმები, ლუცია."
+  },
+  "b1-u9-l20.titleEn": {
+    "en": "Review",
+    "t": "გამეორება"
+  },
+  "b1-u9-l20.match-volby-starosta.pairs": {
+    "en": [
+      "election",
+      "mayor",
+      "government",
+      "national anthem",
+      "tax"
+    ],
+    "t": [
+      "არჩევნები",
+      "მერი",
+      "მთავრობა",
+      "სახელმწიფო ჰიმნი",
+      "გადასახადი"
+    ]
+  },
+  "b1-u9-l20.fill-ministerstvo-zdravotnictva.en": {
+    "en": "The ministry of health looks after hospitals.",
+    "t": "ჯანდაცვის სამინისტრო საავადმყოფოებზე ზრუნავს."
+  },
+  "b1-u9-l20.fill-ministerstvo-zdravotnictva.why": {
+    "en": "The ministry **of** health care: the genitive, so -o becomes **-a**: zdravotníctv**a**.",
+    "t": "„ჯანდაცვის“ სამინისტრო: genitív, ამიტომ -o ხდება **-a**: zdravotníctv**a**."
+  },
+  "b1-u9-l20.choice-v-spravach-audio.question": {
+    "en": "Listen to the news. What happened?",
+    "t": "მოუსმინეთ ახალ ამბებს. რა მოხდა?"
+  },
+  "b1-u9-l20.choice-v-spravach-audio.options": {
+    "en": [
+      "The voters elected an independent candidate as mayor.",
+      "The mayor of the village resigned.",
+      "The election in the village was cancelled."
+    ],
+    "t": [
+      "ამომრჩევლებმა მერად დამოუკიდებელი კანდიდატი აირჩიეს.",
+      "სოფლის მერი გადადგა.",
+      "სოფელში არჩევნები გაუქმდა."
+    ]
+  },
+  "b1-u9-l20.fill-starostu-volia-kazde.en": {
+    "en": "The mayor is elected every four years.",
+    "t": "მერს ყოველ ოთხ წელიწადში ირჩევენ."
+  },
+  "b1-u9-l20.fill-starostu-volia-kazde.why": {
+    "en": "**Každé** + štyri + the plain plural: každé štyri **roky**.",
+    "t": "**Každé** + štyri + უბრალო მრავლობითი: každé štyri **roky**."
+  },
+  "b1-u9-l20.build-starosta-sluboval-trh.prompt": {
+    "en": "The mayor kept promising a market, but he didn't keep his promise.",
+    "t": "მერი სულ ბაზრობას ჰპირდებოდა, მაგრამ დანაპირები არ შეასრულა."
+  },
+  "b1-u9-l20.build-starosta-sluboval-trh.traps": {
+    "en": [
+      "Again and again: the imperfective **sľuboval**.",
+      "He didn't keep it, so the verb takes ne-: **nedodržal**."
+    ],
+    "t": [
+      "ისევ და ისევ: უსრული ასპექტი, **sľuboval**.",
+      "არ შეასრულა, ამიტომ ზმნას ne- ერთვის: **nedodržal**."
+    ]
+  },
+  "b1-u9-l20.choice-rozhovor-audio.question": {
+    "en": "On the radio, the reporter asks ujo Pavol what his programme is based on. Listen to his answer. What's his main point?",
+    "t": "რადიოში ჟურნალისტი ბიძა პავოლს ეკითხება, რას ეფუძნება მისი პროგრამა. მოუსმინეთ პასუხს. რა არის მთავარი?"
+  },
+  "b1-u9-l20.choice-rozhovor-audio.options": {
+    "en": [
+      "Help for young families: a pavement to the school, and no higher taxes.",
+      "Lower taxes for private firms and a new road to Žilina.",
+      "A new village hall, paid for with higher taxes."
+    ],
+    "t": [
+      "ახალგაზრდა ოჯახების დახმარება: ტროტუარი სკოლამდე და გადასახადების გაზრდის გარეშე.",
+      "კერძო ფირმებისთვის დაბალი გადასახადები და ახალი გზა ჟილინამდე.",
+      "ახალი კულტურის სახლი, რომელიც გაზრდილი გადასახადებით დაფინანსდება."
+    ]
+  },
+  "b1-u9-l20.fill-je-dolezite-aby-si-isiel.en": {
+    "en": "It's important that you go and vote, Tomáš.",
+    "t": "მნიშვნელოვანია, რომ არჩევნებზე წახვიდე, ტომაშ."
+  },
+  "b1-u9-l20.fill-je-dolezite-aby-si-isiel.why": {
+    "en": "After **aby**, the past form: aby si **išiel**.",
+    "t": "**aby**-ს შემდეგ წარსულის ფორმაა: aby si **išiel**."
+  },
+  "b1-u9-l20.fill-kandidatka-za-ktoru.en": {
+    "en": "That's the candidate I'll vote for.",
+    "t": "ეს ის კანდიდატი ქალია, რომელსაც ხმას მივცემ."
+  },
+  "b1-u9-l20.fill-kandidatka-za-ktoru.why": {
+    "en": "**Za** takes the object form, and for a woman it's **ktorú**.",
+    "t": "**Za** ობიექტის ფორმას მოითხოვს, ქალზე კი ეს არის **ktorú**."
+  },
+  "b1-u9-l20.choice-co-sa-deje-kamarat.question": {
+    "en": "Your friend looks worried. What do you ask?",
+    "t": "მეგობარი შეშფოთებული ჩანს. რას ეკითხებით?"
+  },
+  "b1-u9-l20.choice-co-sa-deje-kamarat.why": {
+    "en": "**Čo sa deje?** asks what's going on. The other two close a conversation.",
+    "t": "**Čo sa deje?** კითხულობს, რა ხდება. დანარჩენი ორი საუბარს ამთავრებს."
+  },
+  "b1-u9-l20.build-nezaujimam-sa-o-politiku.prompt": {
+    "en": "I'm not interested in politics.",
+    "t": "პოლიტიკა არ მაინტერესებს."
+  },
+  "b1-u9-l20.build-nezaujimam-sa-o-politiku.traps": {
+    "en": [
+      "**Zaujímať sa o** takes the object form: o **politiku**.",
+      "The phrase is zaujímať sa **o**."
+    ],
+    "t": [
+      "**Zaujímať sa o** ობიექტის ფორმას მოითხოვს: o **politiku**.",
+      "გამოთქმაა zaujímať sa **o**."
+    ]
+  },
+  "b1-u9-l20.fill-pokial-ma-zvolite.en": {
+    "en": "If you elect me, we'll build a pavement.",
+    "t": "თუ ამირჩევთ, ტროტუარს ავაშენებთ."
+  },
+  "b1-u9-l20.fill-pokial-ma-zvolite.why": {
+    "en": "A real condition: **pokiaľ** + the ordinary verb.",
+    "t": "რეალური პირობა: **pokiaľ** + ჩვეულებრივი ზმნა."
+  },
+  "b1-u9-l20.fill-hlasovali-proti-zakonu.en": {
+    "en": "The MPs voted against the law.",
+    "t": "დეპუტატებმა კანონის წინააღმდეგ მისცეს ხმა."
+  },
+  "b1-u9-l20.fill-hlasovali-proti-zakonu.why": {
+    "en": "**Proti** takes the dative: zákon → proti **zákonu**.",
+    "t": "**Proti** datív-ს მოითხოვს: zákon → proti **zákonu**."
+  },
+  "b1-u9-l20.speak-zalezi-mi-na-tom.en": {
+    "en": "It matters to me.",
+    "t": "ჩემთვის ეს მნიშვნელოვანია."
+  },
+  "b1-u9-l20.fill-slovensko-vstupilo.en": {
+    "en": "Slovakia joined the European Union in 2004.",
+    "t": "სლოვაკეთი ევროკავშირში 2004 წელს გაწევრიანდა."
+  },
+  "b1-u9-l20.fill-slovensko-vstupilo.why": {
+    "en": "One event on one date: the perfective **vstúpilo**.",
+    "t": "ერთი მოვლენა ერთ თარიღზე: სრული ასპექტი, **vstúpilo**."
+  },
+  "b1-u9-l20.choice-spravy-vysledok-audio.question": {
+    "en": "Listen to the news on Sunday morning. What's the main point?",
+    "t": "კვირა დილით ახალ ამბებს უსმენთ. რა არის მთავარი?"
+  },
+  "b1-u9-l20.choice-spravy-vysledok-audio.options": {
+    "en": [
+      "An independent has won by seven votes; he's promised a pavement and fast internet.",
+      "An independent has lost by seven votes; he wants to stand again.",
+      "The village elects a new mayor next Saturday; the candidates promise fast internet."
+    ],
+    "t": [
+      "დამოუკიდებელმა კანდიდატმა შვიდი ხმით მოიგო; ტროტუარი და სწრაფი ინტერნეტი დაჰპირდა.",
+      "დამოუკიდებელმა კანდიდატმა შვიდი ხმით წააგო; კენჭს ისევ იყრის.",
+      "მომავალ შაბათს სოფელი ახალ მერს აირჩევს; კანდიდატები სწრაფ ინტერნეტს ჰპირდებიან."
+    ]
+  },
+  "b1-u9-l20.build-uprednostnujem-malu-obec.prompt": {
+    "en": "I prefer a small village to a big city, because it's quiet there.",
+    "t": "დიდ ქალაქს პატარა სოფელი მირჩევნია, რადგან იქ სიწყნარეა."
+  },
+  "b1-u9-l20.build-uprednostnujem-malu-obec.traps": {
+    "en": [
+      "**Pred** takes the instrumental, so the adjective ends in **-ým**: pred **veľkým** mestom.",
+      "**Pred** takes the instrumental: pred veľkým **mestom**."
+    ],
+    "t": [
+      "**Pred** inštrumentál-ს მოითხოვს, ამიტომ ზედსართავი **-ým**-ზე ბოლოვდება: pred **veľkým** mestom.",
+      "**Pred** inštrumentál-ს მოითხოვს: pred veľkým **mestom**."
+    ]
+  },
+  "b1-u9-l20.choice-hlava-statu-v-irsku.question": {
+    "en": "Who is the head of state in Ireland?",
+    "t": "ვინ არის ირლანდიაში სახელმწიფოს მეთაური?"
+  },
+  "b1-u9-l20.choice-hlava-statu-v-irsku.why": {
+    "en": "Ireland is a republic, so its **hlava štátu** is a **prezident**, elected every seven years.",
+    "t": "ირლანდია რესპუბლიკაა, ამიტომ მისი **hlava štátu** არის **prezident**, რომელსაც ყოველ შვიდ წელიწადში ირჩევენ."
+  },
+  "b1-u9-citanie-vazeni-volici.titleEn": {
+    "en": "Dear voters",
+    "t": "პატივცემულო ამომრჩევლებო"
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions": {
+    "en": [
+      "How do the children get to school now?",
+      "Why do young families need fast internet, according to ujo Pavol?",
+      "Will people from the village have to pay for a place at the market?",
+      "What will the market change for the village?",
+      "What does ujo Pavol say about promises?",
+      "Does ujo Pavol want the voters to come to the meeting with questions?"
+    ],
+    "t": [
+      "როგორ დადიან ბავშვები ახლა სკოლაში?",
+      "ბიძა პავოლის აზრით, რატომ სჭირდებათ ახალგაზრდა ოჯახებს სწრაფი ინტერნეტი?",
+      "მოუწევთ სოფლის მცხოვრებლებს ბაზრობაზე ადგილისთვის გადახდა?",
+      "რას შეცვლის ბაზრობა სოფლისთვის?",
+      "რას ამბობს ბიძა პავოლი დაპირებებზე?",
+      "უნდა ბიძა პავოლს, რომ ამომრჩევლები შეხვედრაზე კითხვებით მოვიდნენ?"
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.0.options": {
+    "en": [
+      "On foot, along a road with a lot of cars",
+      "On foot, along an old pavement",
+      "By car: their parents drive them"
+    ],
+    "t": [
+      "ფეხით, გზაზე, სადაც ბევრი მანქანა მოძრაობს",
+      "ფეხით, ძველი ტროტუარით",
+      "მანქანით: მშობლებს მიჰყავთ"
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.1.options": {
+    "en": [
+      "Many parents now work from home.",
+      "Their children walk to school.",
+      "They sell vegetables at the market."
+    ],
+    "t": [
+      "ბევრი მშობელი ახლა სახლიდან მუშაობს.",
+      "მათი ბავშვები სკოლაში ფეხით დადიან.",
+      "ბაზრობაზე ბოსტნეულს ყიდიან."
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.3.options": {
+    "en": [
+      "People won't have to go to Žilina for all their shopping.",
+      "The village will earn money for its budget from the stalls.",
+      "Farmers from Žilina will come to sell their vegetables."
+    ],
+    "t": [
+      "ხალხს ყოველი საყიდლისთვის ჟილინაში წასვლა აღარ მოუწევს.",
+      "სოფელი დახლებიდან ბიუჯეტისთვის ფულს გამოიმუშავებს.",
+      "ჟილინიდან ფერმერები ჩამოვლენ ბოსტნეულის გასაყიდად."
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.4.options": {
+    "en": [
+      "He doesn't want to promise things he can't keep.",
+      "He'll promise whatever the voters ask for at the meeting.",
+      "He promises to lower taxes."
+    ],
+    "t": [
+      "არ უნდა ისეთი რამის დაპირება, რასაც ვერ შეასრულებს.",
+      "შეხვედრაზე ყველაფერს დაჰპირდება, რასაც ამომრჩევლები სთხოვენ.",
+      "გადასახადების შემცირებას ჰპირდება."
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.glosses": {
+    "en": [
+      "goulash: a thick meat stew with paprika, often cooked in a big pot"
+    ],
+    "t": [
+      "გულაში: ხორცის სქელი კერძი წითელი წიწაკით (პაპრიკით), ხშირად დიდ ქვაბში მზადდება"
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.titleEn": {
+    "en": "Seven votes",
+    "t": "შვიდი ხმა"
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions": {
+    "en": [
+      "Why did Emma and teta Mirka have to go back home on Saturday morning?",
+      "How did ujo Pavol take his win?",
+      "Did pán Mikula congratulate ujo Pavol?",
+      "If eight of the people who voted for ujo Pavol had stayed at home, would he still have won?",
+      "What does Emma find strange?",
+      "Why did Emma talk about the village election at the seminar?"
+    ],
+    "t": [
+      "რატომ მოუწიათ ემას და ბიცოლა მირკას შაბათს დილით სახლში დაბრუნება?",
+      "როგორ მიიღო ბიძა პავოლმა თავისი გამარჯვება?",
+      "მიულოცა ბატონმა მიკულამ ბიძა პავოლს?",
+      "ბიძა პავოლის ამომრჩევლებიდან რვა ადამიანი სახლში რომ დარჩენილიყო, ბიძა პავოლი მაინც მოიგებდა?",
+      "რა მიაჩნია ემას უცნაურად?",
+      "რატომ ილაპარაკა ემამ სემინარზე სოფლის არჩევნებზე?"
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.0.options": {
+    "en": [
+      "Teta Mirka had left her identity card at home.",
+      "Emma had forgotten her identity card.",
+      "Emma wanted to vote too and needed her card."
+    ],
+    "t": [
+      "ბიცოლა მირკას პირადობის მოწმობა სახლში დარჩა.",
+      "ემას პირადობის მოწმობა დაავიწყდა.",
+      "ემასაც უნდოდა ხმის მიცემა და მოწმობა სჭირდებოდა."
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.1.options": {
+    "en": [
+      "Calmly: he was already thinking about the pavement.",
+      "He cried with joy.",
+      "He couldn't believe it and didn't say a word."
+    ],
+    "t": [
+      "მშვიდად: უკვე ტროტუარზე ფიქრობდა.",
+      "სიხარულისგან ატირდა.",
+      "ვერ დაიჯერა და ხმა ვერ ამოიღო."
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.4.options": {
+    "en": [
+      "Rasťo can vote but doesn't, and she'd like to vote but can't.",
+      "Rasťo wanted to know who had won.",
+      "Rasťo would like to vote but isn't allowed to."
+    ],
+    "t": [
+      "რასტიოს ხმის მიცემა შეუძლია, მაგრამ არ აძლევს, ემას კი უნდა, მაგრამ არ შეუძლია.",
+      "რასტიოს უნდოდა გაეგო, ვინ მოიგო.",
+      "რასტიოს ხმის მიცემა უნდა, მაგრამ უფლება არ აქვს."
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.5.options": {
+    "en": [
+      "A student asked why she's interested in elections she can't vote in.",
+      "Pani Horváthová asked her how her weekend had been.",
+      "Her talk was about elections in Slovak villages."
+    ],
+    "t": [
+      "ერთმა სტუდენტმა ჰკითხა, რატომ აინტერესებს არჩევნები, რომლებშიც ხმას ვერ აძლევს.",
+      "ქალბატონმა ჰორვატოვამ ჰკითხა, როგორ გაატარა შაბათ-კვირა.",
+      "მისი მოხსენება სლოვაკეთის სოფლების არჩევნებს ეხებოდა."
+    ]
+  }
+}

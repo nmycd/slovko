@@ -116,7 +116,7 @@ istý
 jahodový
 jasný
 javorový
-jednoduchý
+jednoduchý   cmp=jednoduchší
 jednoposteľový
 jednosmerný
 jedálny
@@ -265,10 +265,12 @@ praktický
 prestretý
 personálny
 obchodný
+obyčajný
 obecný
 obľúbený
 ochotný
 odlišný
+odvážny
 oficiálny
 ohľaduplný
 októbrový
@@ -323,6 +325,7 @@ priateľský
 prvý
 práceneschopný
 prázdny
+profesionálny
 práškový
 príletový
 príručný
@@ -403,6 +406,7 @@ slušný
 spokojný
 spoločný
 spoľahlivý
+spontánny
 sprievodný
 srdečný
 staromódny
@@ -539,6 +543,7 @@ zbytočný
 zdvorilý
 zemepisný
 zlatý
+zmätený
 známy
 zodpovedný
 zúfalý

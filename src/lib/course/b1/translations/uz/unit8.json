@@ -1,0 +1,4695 @@
+{
+  "b1-u8.titleEn": {
+    "en": "At the police station",
+    "t": "Politsiyada"
+  },
+  "b1-u8.topics": {
+    "en": [
+      "A stolen bike: “I told you so”",
+      "Reporting a theft: documents, a statement, insurance",
+      "Describing a suspect; a police appeal",
+      "An online scam and a blocked card",
+      "Crime in the news: tabloid and serious",
+      "Crimes, criminals and the court",
+      "Outlaws in legend and film",
+      "Pickpockets and a trip that goes wrong"
+    ],
+    "t": [
+      "Oʻgʻirlangan velosiped: «Men senga aytgandim-ku»",
+      "Oʻgʻirlik haqida xabar berish: hujjatlar, koʻrsatma, sugʻurta",
+      "Gumondorni tasvirlash; politsiyaning murojaati",
+      "Internetdagi firibgarlik va bloklangan karta",
+      "Yangiliklardagi jinoyatlar: sariq matbuot va jiddiy nashrlar",
+      "Jinoyatlar, jinoyatchilar va sud",
+      "Afsona va kinodagi qaroqchilar",
+      "Kissavurlar va barbod boʻlgan sayohat"
+    ]
+  },
+  "b1-u8.grammar": {
+    "en": [
+      "-koľvek: ktokoľvek, akýkoľvek, kdekoľvek, and their cases",
+      "Reporting verbs: tvrdiť, oznámiť, priznať, že; požiadať, poprosiť, aby",
+      "Passive participles from any verb, before the noun; vyšetrovaný or vyšetrený",
+      "The passive of events: bol chytený políciou",
+      "Prefixes u-, vy-, o-: ukradnúť, vykradnúť, okradnúť; vypočúvať",
+      "Prefixes do-, pre-, roz-, od-: dopísať, prepísať, rozbaliť, odložiť",
+      "Crime verbs in aspect pairs; ešte stále or už"
+    ],
+    "t": [
+      "-koľvek: ktokoľvek, akýkoľvek, kdekoľvek va ularning kelishiklari",
+      "Gapni yetkazuvchi feʼllar: tvrdiť, oznámiť, priznať, že; požiadať, poprosiť, aby",
+      "Har qanday feʼldan majhul sifatdosh, ot oldida; vyšetrovaný yoki vyšetrený",
+      "Voqealar haqidagi majhul gap: bol chytený políciou",
+      "Old qoʻshimchalar u-, vy-, o-: ukradnúť, vykradnúť, okradnúť; vypočúvať",
+      "Old qoʻshimchalar do-, pre-, roz-, od-: dopísať, prepísať, rozbaliť, odložiť",
+      "Jinoyat feʼllari tur juftliklarida; ešte stále yoki už"
+    ]
+  },
+  "b1-u8-l1.titleEn": {
+    "en": "The bike's gone",
+    "t": "Velosiped gʻoyib boʻldi"
+  },
+  "b1-u8-l1.bicykel-je-prec.en": {
+    "en": "The bike's gone!",
+    "t": "Velosiped gʻoyib boʻlibdi!"
+  },
+  "b1-u8-l1.bicykel-je-prec.note": {
+    "en": "**preč** = gone, away. Emma's **bicykel** (bike) stood in front of the block last night. Choď preč! = Go away!",
+    "t": "**preč** = yoʻq, ketgan (joyida emas). Emmaning velosipedi (**bicykel**) kecha kechqurun uy oldida turgan edi. Choď preč! = Ket bu yerdan!"
+  },
+  "b1-u8-l1.ukradnut.en": {
+    "en": "to steal",
+    "t": "oʻgʻirlamoq"
+  },
+  "b1-u8-l1.ukradnut.note": {
+    "en": "Niekto mi **ukradol** bicykel! = Someone has stolen my bike! The person who loses it goes in the to-whom form: **mi**. Past: ukradol, ukradla, ukradli.",
+    "t": "Niekto mi **ukradol** bicykel! = Kimdir velosipedimni oʻgʻirlab ketdi! Oʻzbekchada «velosipedim» deymiz, slovakchada esa narsasini yoʻqotgan odam «kimga?» shaklida keladi: **mi** (menga). Oʻtgan zamon: ukradol, ukradla, ukradli."
+  },
+  "b1-u8-l1.choice-emma-vyjde-rano.question": {
+    "en": "Emma comes out of the block in the morning, and her bike isn't there. What does she say?",
+    "t": "Emma ertalab uydan chiqsa, velosipedi joyida yoʻq. U nima deydi?"
+  },
+  "b1-u8-l1.fill-niekto-mi-ukradol.en": {
+    "en": "Someone has stolen my bike!",
+    "t": "Kimdir velosipedimni oʻgʻirlab ketdi!"
+  },
+  "b1-u8-l1.fill-niekto-mi-ukradol.why": {
+    "en": "**Niekto** (someone) takes the masculine past form, whoever it was: niekto **ukradol**.",
+    "t": "**Niekto** (kimdir) bilan oʻtgan zamon erkak shaklida keladi, u kim boʻlganidan qatʼi nazar: niekto **ukradol**."
+  },
+  "b1-u8-l1.zamok-na-bicykel.en": {
+    "en": "bike lock",
+    "t": "velosiped qulfi"
+  },
+  "b1-u8-l1.zamok-na-bicykel.note": {
+    "en": "You know **zámok** as a chateau; it's also a lock. The lock is lying by the stand, broken.",
+    "t": "**zámok** ni qasr maʼnosida bilasiz; u qulf degani ham. Qulf velosiped turargohi yonida buzilgan holda yotibdi."
+  },
+  "b1-u8-l1.poskodeny.en": {
+    "en": "damaged",
+    "t": "shikastlangan, buzilgan"
+  },
+  "b1-u8-l1.poskodeny.note": {
+    "en": "From **poškodiť** (to damage): a participle, like zlomený or pokazený from A2. Zámok je poškodený.",
+    "t": "**poškodiť** (shikastlamoq) feʼlidan yasalgan sifatdosh, A2 dagi zlomený yoki pokazený kabi. Zámok je poškodený. = Qulf buzilgan."
+  },
+  "b1-u8-l1.fill-zamok-je-poskodeny.en": {
+    "en": "The bike lock is damaged.",
+    "t": "Velosiped qulfi buzilgan."
+  },
+  "b1-u8-l1.fill-zamok-je-poskodeny.why": {
+    "en": "**Zámok** is masculine, so the participle takes **-ý**, like an adjective: zámok je **poškodený**.",
+    "t": "**Zámok** erkak jinsida, shuning uchun sifatdosh sifat kabi **-ý** oladi: zámok je **poškodený**."
+  },
+  "b1-u8-l1.build-niekto-mi-ukradol.prompt": {
+    "en": "Someone has stolen my bike!",
+    "t": "Kimdir velosipedimni oʻgʻirlab ketdi!"
+  },
+  "b1-u8-l1.build-niekto-mi-ukradol.traps": {
+    "en": [
+      "**Niekto** takes the masculine past form: niekto **ukradol**.",
+      "The person who loses something goes in the to-whom form: ukradol **mi** bicykel. Ma is the object form."
+    ],
+    "t": [
+      "**Niekto** bilan oʻtgan zamon erkak shaklida keladi: niekto **ukradol**.",
+      "Narsasini yoʻqotgan odam «kimga?» shaklida keladi: ukradol **mi** bicykel. Ma — toʻldiruvchi shakli."
+    ]
+  },
+  "b1-u8-l1.podozrivy.en": {
+    "en": "suspicious",
+    "t": "shubhali"
+  },
+  "b1-u8-l1.podozrivy.note": {
+    "en": "Pani Bednárová, the landlady: Včera večer tu stál nejaký **podozrivý** muž. **To je podozrivé!** = That's suspicious!",
+    "t": "Uy egasi Bednarova xonim: Včera večer tu stál nejaký **podozrivý** muž. = Kecha kechqurun bu yerda allaqanday shubhali erkak turgan edi. **To je podozrivé!** = Bu shubhali!"
+  },
+  "b1-u8-l1.choice-vcera-vecer-tu-stal.question": {
+    "en": "What did pani Bednárová see last night?",
+    "t": "Kecha kechqurun Bednarova xonim nimani koʻrgan?"
+  },
+  "b1-u8-l1.choice-vcera-vecer-tu-stal.options": {
+    "en": [
+      "A suspicious man looking at the bikes",
+      "A police officer looking at the bikes",
+      "A man selling bikes"
+    ],
+    "t": [
+      "Velosipedlarga qarab turgan shubhali erkakni",
+      "Velosipedlarga qarab turgan politsiya xodimini",
+      "Velosiped sotayotgan erkakni"
+    ]
+  },
+  "b1-u8-l1.fill-to-je-podozrive.en": {
+    "en": "A man was looking at the bikes at night? That's suspicious!",
+    "t": "Kechasi bir erkak velosipedlarga qarab turgan ekanmi? Bu shubhali!"
+  },
+  "b1-u8-l1.fill-to-je-podozrive.why": {
+    "en": "**To** (that) goes with the neuter form, -é: to je **podozrivé**.",
+    "t": "**To** (bu) oʻrta jins shakli bilan keladi, -é: to je **podozrivé**."
+  },
+  "b1-u8-l1.do-kelu.en": {
+    "en": "Damn it!",
+    "t": "Jin ursin!"
+  },
+  "b1-u8-l1.do-kelu.note": {
+    "en": "A mild swear word, fine among friends: Do kelu, kde mám kľúče?",
+    "t": "Yengil soʻkinish, doʻstlar orasida bemalol aytiladi: Do kelu, kde mám kľúče? = Jin ursin, kalitlarim qayerda?"
+  },
+  "b1-u8-l1.match-prec.pairs": {
+    "en": [
+      "gone",
+      "to steal",
+      "bike lock",
+      "damaged",
+      "suspicious"
+    ],
+    "t": [
+      "yoʻq, ketgan",
+      "oʻgʻirlamoq",
+      "velosiped qulfi",
+      "shikastlangan",
+      "shubhali"
+    ]
+  },
+  "b1-u8-l1.speak-do-kelu-bicykel.en": {
+    "en": "Damn it, the bike's gone!",
+    "t": "Jin ursin, velosiped gʻoyib boʻlibdi!"
+  },
+  "b1-u8-l1.build-zamok-bol-poskodeny.answers": {
+    "en": [
+      "The lock was damaged and the bike was gone.",
+      "The lock had been damaged and the bike was gone."
+    ],
+    "t": [
+      "Qulf buzilgan edi, velosiped esa yoʻq edi.",
+      "Qulf buzilgan, velosiped esa yoʻq edi.",
+      "Qulf shikastlangan edi, velosiped esa yoʻq edi.",
+      "Qulf buzilgan edi va velosiped yoʻq edi."
+    ]
+  },
+  "b1-u8-l1.build-zamok-bol-poskodeny.distractors": {
+    "en": [
+      "locked",
+      "found"
+    ],
+    "t": [
+      "qulflangan",
+      "topilgan"
+    ]
+  },
+  "b1-u8-l2.titleEn": {
+    "en": "I told you so",
+    "t": "Men senga aytgandim-ku"
+  },
+  "b1-u8-l2.nemohla-som-sa-ti-dovolat.en": {
+    "en": "I couldn't get through to you. (a woman speaking)",
+    "t": "Senga telefon qilib, bogʻlana olmadim. (ayol gapiryapti)"
+  },
+  "b1-u8-l2.nemohla-som-sa-ti-dovolat.note": {
+    "en": "**dovolať sa** = to get through on the phone: the person in the to-whom form (dovolať sa **Lucii**), a place with na or do (dovolať sa **do banky**).",
+    "t": "**dovolať sa** = telefon orqali bogʻlanmoq: odam «kimga?» shaklida keladi (dovolať sa **Lucii**, Lusiyaga), joy esa na yoki do bilan (dovolať sa **do banky**, bankka)."
+  },
+  "b1-u8-l2.tichy-rezim.en": {
+    "en": "silent mode",
+    "t": "ovozsiz rejim"
+  },
+  "b1-u8-l2.tichy-rezim.note": {
+    "en": "Lucia had her state exam: **Prepla som mobil na tichý režim.** = I switched my phone to silent. (**prepnúť** = to switch)",
+    "t": "Lusiyaning davlat imtihoni bor edi: **Prepla som mobil na tichý režim.** = Telefonimni ovozsiz rejimga oʻtkazib qoʻygandim. (**prepnúť** = oʻtkazmoq, almashtirmoq)"
+  },
+  "b1-u8-l2.choice-preco-lucia-nezdvihla.question": {
+    "en": "Why didn't Lucia answer the phone?",
+    "t": "Nega Lusiya telefonga javob bermadi?"
+  },
+  "b1-u8-l2.choice-preco-lucia-nezdvihla.options": {
+    "en": [
+      "Her phone was on silent during her exam.",
+      "Her phone had been stolen.",
+      "She was on the tram."
+    ],
+    "t": [
+      "Imtihon paytida telefoni ovozsiz rejimda edi.",
+      "Telefonini oʻgʻirlab ketishgan edi.",
+      "U tramvayda edi."
+    ]
+  },
+  "b1-u8-l2.fill-cele-rano-som-sa.en": {
+    "en": "I couldn't get through to you all morning.",
+    "t": "Butun ertalab senga telefon qilib, bogʻlana olmadim."
+  },
+  "b1-u8-l2.fill-cele-rano-som-sa.why": {
+    "en": "Getting through is **dovolať sa**, with sa: som **sa** ti nemohla **dovolať**. Zavolať has no sa: zavolala som ti (I called you).",
+    "t": "Telefon orqali bogʻlanmoq — **dovolať sa**, sa bilan: som **sa** ti nemohla **dovolať**. Zavolať sa siz keladi: zavolala som ti (senga qoʻngʻiroq qildim)."
+  },
+  "b1-u8-l2.ja-som-ti-to-hovorila.en": {
+    "en": "I told you so!",
+    "t": "Men senga aytgandim-ku!"
+  },
+  "b1-u8-l2.ja-som-ti-to-hovorila.note": {
+    "en": "The stress is on **ja**. Without it, it's just a fact: Hovorila som ti to. = I told you. Emma objects: Nie je to moja **vina**! (vina = fault, guilt)",
+    "t": "Urgʻu **ja** (men) ga tushadi. Usiz bu shunchaki fakt: Hovorila som ti to. = Senga aytgan edim. Emma eʼtiroz bildiradi: Nie je to moja **vina**! = Bu mening aybim emas! (vina = ayb)"
+  },
+  "b1-u8-l2.choice-co-povie-lucia.question": {
+    "en": "Lucia had warned Emma not to leave her bike outside. What does she say now?",
+    "t": "Lusiya Emmani velosipedni tashqarida qoldirmaslik haqida ogohlantirgan edi. Endi u nima deydi?"
+  },
+  "b1-u8-l2.pivnica.en": {
+    "en": "cellar",
+    "t": "yertoʻladagi omborxona"
+  },
+  "b1-u8-l2.pivnica.note": {
+    "en": "You met **pivnica** in unit 2: every flat in a block has one, for bikes and old things. **v pivnici** (where), **do pivnice** (where to).",
+    "t": "**pivnica** ni 2-boʻlimda uchratgansiz: koʻp qavatli uyda har bir kvartiraning shunday omborxonasi bor, velosiped va eski narsalar uchun. **v pivnici** (qayerda), **do pivnice** (qayerga)."
+  },
+  "b1-u8-l2.build-hovorila-som-ti-aby.prompt": {
+    "en": "I told you to put it in the cellar. (a woman speaking)",
+    "t": "Senga uni yertoʻladagi omborxonaga qoʻyishingni aytgandim. (ayol gapiryapti)"
+  },
+  "b1-u8-l2.build-hovorila-som-ti-aby.traps": {
+    "en": [
+      "**Do** takes the genitive: pivnica → do **pivnice**.",
+      "This passes on advice, not a fact, so it takes **aby** + the past form: aby si ho dávala."
+    ],
+    "t": [
+      "**Do** genitív bilan keladi: pivnica → do **pivnice**.",
+      "Bu faktni emas, maslahatni yetkazadi, shuning uchun **aby** + oʻtgan zamon shakli keladi: aby si ho dávala."
+    ]
+  },
+  "b1-u8-l2.zamknut.en": {
+    "en": "to lock",
+    "t": "qulflamoq"
+  },
+  "b1-u8-l2.zamknut.note": {
+    "en": "Večer som bicykel **zamkla** pred domom. = I locked the bike in front of the block in the evening. Locked: **zamknutý**.",
+    "t": "Večer som bicykel **zamkla** pred domom. = Kechqurun velosipedni uy oldida qulflab qoʻygandim. Qulflangan: **zamknutý**."
+  },
+  "b1-u8-l2.fill-bicykel-bol-zamknuty.en": {
+    "en": "The bike was locked in front of the block, but they stole it anyway.",
+    "t": "Velosiped uy oldida qulflangan edi, lekin baribir uni oʻgʻirlab ketishdi."
+  },
+  "b1-u8-l2.fill-bicykel-bol-zamknuty.why": {
+    "en": "Bicykel is masculine, so the participle after **bol** ends in **-ý**: bol **zamknutý**. Zamknúť is the verb itself.",
+    "t": "Bicykel erkak jinsida, shuning uchun **bol** dan keyingi sifatdosh **-ý** bilan tugaydi: bol **zamknutý**. Zamknúť — feʼlning oʻzi."
+  },
+  "b1-u8-l2.policia.en": {
+    "en": "the police",
+    "t": "politsiya"
+  },
+  "b1-u8-l2.policia.note": {
+    "en": "**na polícii** = at the police (station). Lucia: Musíš to **nahlásiť** na polícii. = You have to report it to the police.",
+    "t": "**na polícii** = politsiyada (politsiya boʻlimida). Lusiya: Musíš to **nahlásiť** na polícii. = Buni politsiyaga xabar qilishing kerak. Oʻzbekchada «politsiyaga» deymiz, slovakchada esa «politsiyada»: na polícii."
+  },
+  "b1-u8-l2.build-musis-to-nahlasit.prompt": {
+    "en": "You have to report it to the police.",
+    "t": "Buni politsiyaga xabar qilishing kerak."
+  },
+  "b1-u8-l2.build-musis-to-nahlasit.traps": {
+    "en": [
+      "Reporting it **at** the police station is where: na **polícii**, the locative. Na políciu is where to.",
+      "After **musíš**, the verb stays in the infinitive: musíš **nahlásiť**."
+    ],
+    "t": [
+      "Xabar politsiya boʻlimi**da** beriladi, shuning uchun «qayerda?»: na **polícii**, lokál. Na políciu esa «qayerga?» degani.",
+      "**musíš** dan keyin feʼl infinitívda qoladi: musíš **nahlásiť**."
+    ]
+  },
+  "b1-u8-l2.build-ale-ja-som-ho-zamkla.prompt": {
+    "en": "But I did lock it, it's not my fault! (a woman speaking)",
+    "t": "Axir men uni qulflagandim, bu mening aybim emas! (ayol gapiryapti)"
+  },
+  "b1-u8-l2.build-ale-ja-som-ho-zamkla.traps": {
+    "en": [
+      "Emma is a woman, so the past form ends in **-la**: som ho **zamkla**.",
+      "**Vina** is feminine, so it's **moja** vina."
+    ],
+    "t": [
+      "Emma — ayol, shuning uchun oʻtgan zamon shakli **-la** bilan tugaydi: som ho **zamkla**.",
+      "**Vina** ayol jinsida, shuning uchun **moja** vina."
+    ]
+  },
+  "b1-u8-l2.match-dovolat-sa.pairs": {
+    "en": [
+      "to get through (on the phone)",
+      "silent mode",
+      "cellar",
+      "to lock",
+      "the police"
+    ],
+    "t": [
+      "(telefonda) bogʻlanmoq",
+      "ovozsiz rejim",
+      "yertoʻladagi omborxona",
+      "qulflamoq",
+      "politsiya"
+    ]
+  },
+  "b1-u8-l2.speak-ja-som-ti-to.en": {
+    "en": "I told you so!",
+    "t": "Men senga aytgandim-ku!"
+  },
+  "b1-u8-l2.build-na-skuske-som-mala.answers": {
+    "en": [
+      "I had my phone on silent in the exam.",
+      "I had my phone on silent during the exam.",
+      "My phone was on silent in the exam.",
+      "My phone was on silent during the exam."
+    ],
+    "t": [
+      "Imtihonda telefonim ovozsiz rejimda edi.",
+      "Imtihon paytida telefonim ovozsiz rejimda edi.",
+      "Imtihonda telefonimni ovozsiz rejimga oʻtkazib qoʻygandim.",
+      "Imtihon paytida telefonimni ovozsiz rejimga oʻtkazib qoʻygandim."
+    ]
+  },
+  "b1-u8-l2.build-na-skuske-som-mala.distractors": {
+    "en": [
+      "off",
+      "broken"
+    ],
+    "t": [
+      "oʻchiq",
+      "buzuq"
+    ]
+  },
+  "b1-u8-l3.titleEn": {
+    "en": "At the police station",
+    "t": "Politsiyada"
+  },
+  "b1-u8-l3.co-sa-vam-stalo.en": {
+    "en": "What's happened (to you)?",
+    "t": "Sizga nima boʻldi?"
+  },
+  "b1-u8-l3.co-sa-vam-stalo.note": {
+    "en": "The officer's first question. To a friend: **Čo sa ti stalo?**",
+    "t": "Politsiya xodimining birinchi savoli. Doʻstga: **Čo sa ti stalo?** (Senga nima boʻldi?)"
+  },
+  "b1-u8-l3.nahlasit-kradez.en": {
+    "en": "to report a theft",
+    "t": "oʻgʻirlik haqida xabar bermoq"
+  },
+  "b1-u8-l3.nahlasit-kradez.note": {
+    "en": "You know **nahlásiť krádež** from unit 1. **Krádež** is feminine. Prišla som nahlásiť krádež. = I've come to report a theft.",
+    "t": "**nahlásiť krádež** ni 1-boʻlimdan bilasiz. **Krádež** (oʻgʻirlik) ayol jinsida. Prišla som nahlásiť krádež. = Oʻgʻirlik haqida xabar bergani keldim."
+  },
+  "b1-u8-l3.choice-co-povie-emma.question": {
+    "en": "The officer asks Emma what has happened. What does she say?",
+    "t": "Politsiya xodimi Emmadan nima boʻlganini soʻrayapti. Emma nima deydi?"
+  },
+  "b1-u8-l3.policajt.en": {
+    "en": "police officer",
+    "t": "politsiyachi, politsiya xodimi"
+  },
+  "b1-u8-l3.policajt.note": {
+    "en": "At the desk sits a **policajtka**. The police station is the **policajné oddelenie** (or **policajná stanica**).",
+    "t": "Peshtaxta ortida **policajtka** (politsiya xodimi, ayol) oʻtiribdi. Politsiya boʻlimi — **policajné oddelenie** (yoki **policajná stanica**)."
+  },
+  "b1-u8-l3.fill-emma-co-sa-ti.en": {
+    "en": "Emma, what's happened? You look awful.",
+    "t": "Emma, senga nima boʻldi? Ahvoling yomon koʻrinadi."
+  },
+  "b1-u8-l3.fill-emma-co-sa-ti.why": {
+    "en": "A friend is ty, in the to-whom form: čo sa **ti** stalo? Vám is for someone you call vy.",
+    "t": "Doʻst — ty, «kimga?» shaklida: čo sa **ti** stalo? Vám — vy deb murojaat qilinadigan odam uchun."
+  },
+  "b1-u8-l3.doklad.en": {
+    "en": "document, ID",
+    "t": "hujjat"
+  },
+  "b1-u8-l3.doklad.note": {
+    "en": "You know **doklad** from the foreign police in unit 1. Vaše doklady, prosím! Emma shows her pas.",
+    "t": "**doklad** ni 1-boʻlimdagi chet elliklar politsiyasidan bilasiz. Vaše doklady, prosím! = Hujjatlaringiz, iltimos! Emma pasportini (pas) koʻrsatadi."
+  },
+  "b1-u8-l3.match-doklady.pairs": {
+    "en": [
+      "ID card",
+      "driving licence",
+      "passport",
+      "document",
+      "police officer"
+    ],
+    "t": [
+      "ID-karta",
+      "haydovchilik guvohnomasi",
+      "pasport",
+      "hujjat",
+      "politsiya xodimi"
+    ]
+  },
+  "b1-u8-l3.kde-a-kedy-sa-to-stalo.en": {
+    "en": "Where and when did it happen?",
+    "t": "Bu qayerda va qachon sodir boʻldi?"
+  },
+  "b1-u8-l3.kde-a-kedy-sa-to-stalo.note": {
+    "en": "**stať sa** = to happen. A time span takes **medzi** (between): medzi desiatou večer a šiestou ráno.",
+    "t": "**stať sa** = sodir boʻlmoq, yuz bermoq. Vaqt oraligʻi **medzi** (orasida) bilan aytiladi: medzi desiatou večer a šiestou ráno = kechki oʻn bilan ertalabki olti orasida."
+  },
+  "b1-u8-l3.build-stalo-sa-to-medzi.prompt": {
+    "en": "It happened between ten in the evening and six in the morning.",
+    "t": "Bu kechqurun soat oʻn bilan ertalab soat olti orasida sodir boʻldi."
+  },
+  "b1-u8-l3.build-stalo-sa-to-medzi.traps": {
+    "en": [
+      "After **medzi**, the hour takes the with form: medzi **desiatou**…",
+      "Both hours follow medzi, so both take the with form: a **šiestou** ráno."
+    ],
+    "t": [
+      "**medzi** dan keyin soat «bilan» shaklida keladi: medzi **desiatou**…",
+      "Ikkala soat ham medzi ga bogʻliq, shuning uchun ikkalasi ham «bilan» shaklida: a **šiestou** ráno."
+    ]
+  },
+  "b1-u8-l3.choice-kde-bol-bicykel.question": {
+    "en": "Where was the bike?",
+    "t": "Velosiped qayerda edi?"
+  },
+  "b1-u8-l3.choice-kde-bol-bicykel.options": {
+    "en": [
+      "Locked in front of the building on Lipová Street",
+      "In the cellar on Lipová Street",
+      "At the station"
+    ],
+    "t": [
+      "Lipova koʻchasidagi uy oldida, qulflangan holda",
+      "Lipova koʻchasidagi uyning yertoʻla omborxonasida",
+      "Vokzalda"
+    ]
+  },
+  "b1-u8-l3.odcudzit.en": {
+    "en": "to steal (official)",
+    "t": "oʻgʻirlamoq (rasmiy)"
+  },
+  "b1-u8-l3.odcudzit.note": {
+    "en": "The police's word for **ukradnúť**, in reports and on forms. The officer asks: **Čo vám bolo odcudzené?** = What was stolen from you?",
+    "t": "**ukradnúť** ning politsiya tilidagi sinonimi, bayonnoma va blankalarda ishlatiladi. Politsiya xodimi soʻraydi: **Čo vám bolo odcudzené?** = Sizdan nima oʻgʻirlangan?"
+  },
+  "b1-u8-l3.choice-co-vam-bolo-odcudzene.question": {
+    "en": "The officer asks Emma this. What does she answer?",
+    "t": "Politsiya xodimi Emmaga shu savolni beryapti. Emma nima deb javob beradi?"
+  },
+  "b1-u8-l3.choice-co-vam-bolo-odcudzene.why": {
+    "en": "**Odcudzené** is the police's ukradnuté: the officer asks what was stolen, so Emma names the thing. The other answers say where and when.",
+    "t": "**Odcudzené** — politsiya tilidagi ukradnuté: xodim nima oʻgʻirlanganini soʻrayapti, shuning uchun Emma narsaning nomini aytadi. Qolgan javoblar qayerda va qachonligini aytadi."
+  },
+  "b1-u8-l3.je-nejaka-sanca.en": {
+    "en": "Is there any chance I'll see it again?",
+    "t": "Uni yana koʻrish imkoniyati bormi?"
+  },
+  "b1-u8-l3.je-nejaka-sanca.note": {
+    "en": "**šanca** = chance. The officer's answer: **Urobíme, čo sa bude dať.** = We'll do what we can.",
+    "t": "**šanca** = imkoniyat, ehtimol. Politsiya xodimining javobi: **Urobíme, čo sa bude dať.** = Qoʻlimizdan kelganini qilamiz."
+  },
+  "b1-u8-l3.fill-urobime-co-sa-bude.en": {
+    "en": "We'll do what we can.",
+    "t": "Qoʻlimizdan kelganini qilamiz."
+  },
+  "b1-u8-l3.fill-urobime-co-sa-bude.why": {
+    "en": "**Bude** takes an infinitive, as in budem písať: čo sa bude **dať**, what will be possible. A set phrase.",
+    "t": "**Bude** infinitív bilan keladi, budem písať dagi kabi: čo sa bude **dať**, nima imkoni boʻlsa. Turgʻun ibora."
+  },
+  "b1-u8-l3.build-je-nejaka-sanca.prompt": {
+    "en": "Is there any chance I'll see it (the bike) again?",
+    "t": "Uni (velosipedni) yana koʻrish imkoniyati bormi?"
+  },
+  "b1-u8-l3.build-je-nejaka-sanca.traps": {
+    "en": [
+      "Bicykel is masculine, so the object pronoun is **ho**. Ju is for a feminine noun.",
+      "Šanca is the subject of **je** (there is), so it keeps the basic form: nejaká **šanca**."
+    ],
+    "t": [
+      "Bicykel erkak jinsida, shuning uchun toʻldiruvchi olmosh — **ho**. Ju — ayol jinsidagi ot uchun.",
+      "Šanca — **je** (bor) ning egasi, shuning uchun asosiy shaklida qoladi: nejaká **šanca**."
+    ]
+  },
+  "b1-u8-l3.speak-prisla-som-nahlasit.en": {
+    "en": "I've come to report a theft.",
+    "t": "Oʻgʻirlik haqida xabar bergani keldim."
+  },
+  "b1-u8-l3.listen-vcera-v-noci-mi.en": {
+    "en": "My bike was stolen last night.",
+    "t": "Kecha tunda velosipedimni oʻgʻirlab ketishdi."
+  },
+  "b1-u8-l3.build-v-karlovej-vsi-mame.answers": {
+    "en": [
+      "We have many bike thefts in Karlova Ves now.",
+      "We have a lot of bike thefts in Karlova Ves now.",
+      "There are many bike thefts in Karlova Ves now.",
+      "We have a lot of bike thefts in Karlova Ves at the moment."
+    ],
+    "t": [
+      "Hozir Karlova Vesda velosiped oʻgʻirliklari koʻp.",
+      "Karlova Vesda hozir velosiped oʻgʻirliklari koʻp.",
+      "Hozir Karlova Vesda velosipedlar koʻp oʻgʻirlanyapti.",
+      "Karlova Vesda hozir velosipedlar koʻp oʻgʻirlanyapti."
+    ]
+  },
+  "b1-u8-l3.build-v-karlovej-vsi-mame.distractors": {
+    "en": [
+      "cars",
+      "few"
+    ],
+    "t": [
+      "mashina",
+      "kam"
+    ]
+  },
+  "b1-u8-l4.titleEn": {
+    "en": "The statement and the confirmation",
+    "t": "Koʻrsatma va maʼlumotnoma"
+  },
+  "b1-u8-l4.vypoved.en": {
+    "en": "statement to the police",
+    "t": "politsiyaga berilgan koʻrsatma"
+  },
+  "b1-u8-l4.vypoved.note": {
+    "en": "The officer writes down Emma's **výpoveď** and Emma signs it. A witness's statement: **výpoveď svedka**. At work, výpoveď is notice: dať výpoveď = to hand in your notice.",
+    "t": "Politsiya xodimi Emmaning koʻrsatmasini (**výpoveď**) yozib oladi, Emma esa unga imzo qoʻyadi. Guvohning koʻrsatmasi — **výpoveď svedka**. Ishda esa výpoveď — ishdan boʻshash haqidagi ariza: dať výpoveď = ishdan boʻshash haqida ariza bermoq."
+  },
+  "b1-u8-l4.choice-ste-majitelkou.question": {
+    "en": "The officer asks: „Ste majiteľkou bicykla?“ What does she want to know?",
+    "t": "Politsiya xodimi soʻrayapti: «Ste majiteľkou bicykla?» U nimani bilmoqchi?"
+  },
+  "b1-u8-l4.choice-ste-majitelkou.options": {
+    "en": [
+      "Whether the bike is Emma's",
+      "Where Emma bought the bike",
+      "How much the bike cost"
+    ],
+    "t": [
+      "Velosiped Emmanikimi yoki yoʻqmi",
+      "Emma velosipedni qayerdan sotib olganini",
+      "Velosiped necha pul turganini"
+    ]
+  },
+  "b1-u8-l4.choice-precitajte-si.question": {
+    "en": "What does the officer ask Emma to do?",
+    "t": "Politsiya xodimi Emmadan nima qilishni soʻrayapti?"
+  },
+  "b1-u8-l4.choice-precitajte-si.options": {
+    "en": [
+      "Read the statement and sign it.",
+      "Write the statement again.",
+      "Bring the statement tomorrow."
+    ],
+    "t": [
+      "Koʻrsatmani oʻqib chiqib, imzolashni.",
+      "Koʻrsatmani qaytadan yozishni.",
+      "Koʻrsatmani ertaga olib kelishni."
+    ]
+  },
+  "b1-u8-l4.fill-emma-si-precitala.en": {
+    "en": "Emma read the statement and signed it.",
+    "t": "Emma koʻrsatmani oʻqib chiqdi va imzoladi."
+  },
+  "b1-u8-l4.fill-emma-si-precitala.why": {
+    "en": "Emma is a woman, and it's the past, like prečítala: **podpísala**.",
+    "t": "Emma — ayol, va bu oʻtgan zamon, prečítala kabi: **podpísala**."
+  },
+  "b1-u8-l4.poistenie.en": {
+    "en": "insurance",
+    "t": "sugʻurta"
+  },
+  "b1-u8-l4.poistenie.note": {
+    "en": "You know **poistenie** and the poisťovňa from unit 6, where Emma took out a poistka for her bike. **Mám bicykel poistený.** = My bike is insured (**poistiť** = to insure). With mať, the participle says how you keep something.",
+    "t": "**poistenie** va poisťovňa ni 6-boʻlimdan bilasiz, u yerda Emma velosipedi uchun poistka (sugʻurta polisi) rasmiylashtirgan edi. **Mám bicykel poistený.** = Velosipedim sugʻurtalangan (**poistiť** = sugʻurtalamoq). Mať bilan kelgan sifatdosh narsani qanday holatda tutishingizni bildiradi."
+  },
+  "b1-u8-l4.fill-mam-bicykel-poisteny.en": {
+    "en": "My bike is insured.",
+    "t": "Velosipedim sugʻurtalangan."
+  },
+  "b1-u8-l4.fill-mam-bicykel-poisteny.why": {
+    "en": "The participle agrees with **bicykel**, a masculine noun: mám bicykel **poistený**. Poistenie is the insurance itself.",
+    "t": "Sifatdosh erkak jinsidagi **bicykel** ga moslashadi: mám bicykel **poistený**. Poistenie — sugʻurtaning oʻzi."
+  },
+  "b1-u8-l4.potvrdenie-o-kradezi.en": {
+    "en": "confirmation of the theft",
+    "t": "oʻgʻirlik haqida maʼlumotnoma"
+  },
+  "b1-u8-l4.potvrdenie-o-kradezi.note": {
+    "en": "**potvrdenie** = a confirmation (a paper), from **potvrdiť**, to confirm. Emma needs one **pre poisťovňu**, for the insurance company.",
+    "t": "**potvrdenie** = maʼlumotnoma (qogʻoz), **potvrdiť** (tasdiqlamoq) feʼlidan. Emmaga u **pre poisťovňu**, sugʻurta kompaniyasi uchun kerak."
+  },
+  "b1-u8-l4.build-potrebujem-potvrdenie.prompt": {
+    "en": "I need a confirmation of the theft for the insurance company.",
+    "t": "Sugʻurta kompaniyasi uchun oʻgʻirlik haqida maʼlumotnoma kerak."
+  },
+  "b1-u8-l4.build-potrebujem-potvrdenie.traps": {
+    "en": [
+      "**Pre** (for) takes the object form: poisťovňa → pre **poisťovňu**.",
+      "**O** (about) takes the locative: krádež → o **krádeži**."
+    ],
+    "t": [
+      "**Pre** (uchun) toʻldiruvchi shakli bilan keladi: poisťovňa → pre **poisťovňu**.",
+      "**O** (haqida) lokál bilan keladi: krádež → o **krádeži**."
+    ]
+  },
+  "b1-u8-l4.build-mohli-by-ste-mi.prompt": {
+    "en": "Could you give me a confirmation for the insurance company, please?",
+    "t": "Iltimos, sugʻurta kompaniyasi uchun menga maʼlumotnoma bera olasizmi?"
+  },
+  "b1-u8-l4.build-mohli-by-ste-mi.traps": {
+    "en": [
+      "To someone you call vy, the conditional is always **mohli** by ste, even for one person.",
+      "**Pre** (for) takes the object form: **poisťovňu**."
+    ],
+    "t": [
+      "vy deb murojaat qilinadigan odamga shart mayli doim **mohli** by ste boʻladi, hatto bitta odamga ham.",
+      "**Pre** (uchun) toʻldiruvchi shakli bilan keladi: **poisťovňu**."
+    ]
+  },
+  "b1-u8-l4.oblast.en": {
+    "en": "area",
+    "t": "hudud"
+  },
+  "b1-u8-l4.oblast.note": {
+    "en": "The officer: V tejto oblasti máme **zvýšený počet** krádeží. = We've had an increased number of thefts in this area. (**počet** = number, how many)",
+    "t": "Politsiya xodimi: V tejto oblasti máme **zvýšený počet** krádeží. = Bu hududda oʻgʻirliklar soni koʻpaygan. (**počet** = son, miqdor)"
+  },
+  "b1-u8-l4.fill-v-tejto-oblasti.en": {
+    "en": "We've had an increased number of thefts in this area.",
+    "t": "Bu hududda oʻgʻirliklar soni koʻpaygan."
+  },
+  "b1-u8-l4.fill-v-tejto-oblasti.why": {
+    "en": "**V** answering where takes the locative. Oblasť ends in a consonant and takes **-i**, like noc: v tejto **oblasti**, v noci.",
+    "t": "«Qayerda?» ga javob boʻlgan **V** lokál bilan keladi. Oblasť undosh bilan tugaydi va noc kabi **-i** oladi: v tejto **oblasti**, v noci."
+  },
+  "b1-u8-l4.cenne-veci.en": {
+    "en": "valuables",
+    "t": "qimmatbaho buyumlar"
+  },
+  "b1-u8-l4.cenne-veci.note": {
+    "en": "**cenný** = valuable. The officer's advice: **Nenechávajte** v aute cenné veci. (**nechávať**, nechať = to leave something somewhere)",
+    "t": "**cenný** = qimmatbaho, qimmatli. Politsiya xodimining maslahati: **Nenechávajte** v aute cenné veci. = Mashinada qimmatbaho buyumlarni qoldirmang. (**nechávať**, nechať = biror narsani biror joyda qoldirmoq)"
+  },
+  "b1-u8-l4.build-nenechavajte-v-aute.prompt": {
+    "en": "Don't leave valuables in the car.",
+    "t": "Mashinada qimmatbaho buyumlarni qoldirmang."
+  },
+  "b1-u8-l4.build-nenechavajte-v-aute.traps": {
+    "en": [
+      "**V** answering where takes the locative: auto → v **aute**.",
+      "Veci is plural (feminine), so the adjective ends in **-é**: **cenné** veci."
+    ],
+    "t": [
+      "«Qayerda?» ga javob boʻlgan **V** lokál bilan keladi: auto → v **aute**.",
+      "Veci koʻplikda (ayol jinsi), shuning uchun sifat **-é** bilan tugaydi: **cenné** veci."
+    ]
+  },
+  "b1-u8-l4.match-vypoved.pairs": {
+    "en": [
+      "statement",
+      "confirmation",
+      "insurance",
+      "area",
+      "valuables"
+    ],
+    "t": [
+      "koʻrsatma",
+      "maʼlumotnoma",
+      "sugʻurta",
+      "hudud",
+      "qimmatbaho buyumlar"
+    ]
+  },
+  "b1-u8-l4.speak-mam-bicykel-poisteny.en": {
+    "en": "My bike is insured.",
+    "t": "Velosipedim sugʻurtalangan."
+  },
+  "b1-u8-l4.build-policajtka-mi-dala.answers": {
+    "en": [
+      "The officer gave me a theft confirmation for the insurer.",
+      "The officer gave me a confirmation of the theft for the insurance company.",
+      "The police officer gave me a confirmation of the theft for the insurance company.",
+      "The officer gave me a confirmation of the theft for the insurer."
+    ],
+    "t": [
+      "Politsiya xodimi menga sugʻurta kompaniyasi uchun oʻgʻirlik haqida maʼlumotnoma berdi.",
+      "Politsiya xodimi sugʻurta kompaniyasi uchun menga oʻgʻirlik haqida maʼlumotnoma berdi.",
+      "Politsiyachi menga sugʻurta kompaniyasi uchun oʻgʻirlik haqida maʼlumotnoma berdi.",
+      "Politsiya xodimi menga sugʻurta uchun oʻgʻirlik haqida maʼlumotnoma berdi."
+    ]
+  },
+  "b1-u8-l4.build-policajtka-mi-dala.distractors": {
+    "en": [
+      "bank",
+      "receipt"
+    ],
+    "t": [
+      "bank",
+      "chek"
+    ]
+  },
+  "b1-u8-l5.titleEn": {
+    "en": "What did he look like?",
+    "t": "U qanday koʻrinishda edi?"
+  },
+  "b1-u8-l5.pachatel.en": {
+    "en": "offender, perpetrator",
+    "t": "jinoyatchi (jinoyat sodir etgan shaxs)"
+  },
+  "b1-u8-l5.pachatel.note": {
+    "en": "The police's word for the person who did it; in everyday speech, zlodej (thief). Pani Bednárová, the **svedkyňa**, gives a **popis páchateľa**, a description of the offender.",
+    "t": "Ishni qilgan odamning politsiya tilidagi nomi; kundalik nutqda — zlodej (oʻgʻri). Guvoh (**svedkyňa**) Bednarova xonim jinoyatchining tavsifini, **popis páchateľa** ni beradi."
+  },
+  "b1-u8-l5.vo-veku.en": {
+    "en": "aged",
+    "t": "… yoshdagi"
+  },
+  "b1-u8-l5.vo-veku.note": {
+    "en": "How the police give an age: muž **vo veku** 25 až 30 rokov = a man aged 25 to 30. In everyday speech: Mal asi dvadsaťpäť rokov.",
+    "t": "Politsiya yoshni shunday aytadi: muž **vo veku** 25 až 30 rokov = 25–30 yoshlardagi erkak. Kundalik nutqda: Mal asi dvadsaťpäť rokov. = Taxminan yigirma besh yoshda edi."
+  },
+  "b1-u8-l5.stihlej-postavy.en": {
+    "en": "of slim build",
+    "t": "ozgʻin qomatli"
+  },
+  "b1-u8-l5.stihlej-postavy.note": {
+    "en": "You know **postava** (build) from A2: Má štíhlu postavu. A police description puts it in the genitive: **štíhlej postavy**, **silnej postavy** (heavily built). In everyday speech: Bol štíhly.",
+    "t": "**postava** (qomat) ni A2 dan bilasiz: Má štíhlu postavu. = Qomati ozgʻin. Politsiya tavsifida u genitívda keladi, oʻzbekchadagi «-li» kabi: **štíhlej postavy** (ozgʻin qomatli), **silnej postavy** (baquvvat gavdali). Kundalik nutqda: Bol štíhly. = U ozgʻin edi."
+  },
+  "b1-u8-l5.choice-svedkyna-hovori.question": {
+    "en": "How does pani Bednárová describe the man?",
+    "t": "Bednarova xonim u erkakni qanday tasvirlaydi?"
+  },
+  "b1-u8-l5.choice-svedkyna-hovori.options": {
+    "en": [
+      "Tall, slim, with short dark hair",
+      "Short, heavily built, with long fair hair",
+      "Tall, heavily built and bald"
+    ],
+    "t": [
+      "Baland boʻyli, ozgʻin, kalta qora sochli",
+      "Past boʻyli, baquvvat, uzun sariq sochli",
+      "Baland boʻyli, baquvvat va kal"
+    ]
+  },
+  "b1-u8-l5.fill-pachatel-je-vo-veku.en": {
+    "en": "The offender is aged 25 to 30, of slim build.",
+    "t": "Jinoyatchi 25–30 yoshlarda, ozgʻin qomatli."
+  },
+  "b1-u8-l5.fill-pachatel-je-vo-veku.why": {
+    "en": "Build in a police description goes in the genitive, the of form: **štíhlej** postavy, like tej novej študentky.",
+    "t": "Politsiya tavsifida qomat genitívda, «nimaning?» shaklida keladi: **štíhlej** postavy, tej novej študentky kabi."
+  },
+  "b1-u8-l5.build-bol-vysoky-asi.prompt": {
+    "en": "He was about 180 centimetres tall.",
+    "t": "Uning boʻyi taxminan 180 santimetr edi."
+  },
+  "b1-u8-l5.build-bol-vysoky-asi.traps": {
+    "en": [
+      "From five up the noun takes the genitive plural: 180 **centimetrov**, like päť rokov.",
+      "It's a man, so the masculine form: **vysoký**."
+    ],
+    "t": [
+      "Beshdan boshlab ot genitív koʻplikda keladi: 180 **centimetrov**, päť rokov kabi. Oʻzbekchada esa sondan keyin birlik: 180 santimetr.",
+      "Bu erkak, shuning uchun erkak jinsi shakli: **vysoký**."
+    ]
+  },
+  "b1-u8-l5.plesaty.en": {
+    "en": "bald",
+    "t": "kal"
+  },
+  "b1-u8-l5.plesaty.note": {
+    "en": "The opposite of a man with long hair. Bol plešatý a mal bradu. = He was bald and had a beard.",
+    "t": "Uzun sochli erkakning aksi. Bol plešatý a mal bradu. = U kal edi va soqoli bor edi."
+  },
+  "b1-u8-l5.jazva.en": {
+    "en": "scar",
+    "t": "chandiq"
+  },
+  "b1-u8-l5.jazva.note": {
+    "en": "Na tvári mal **jazvu**. = He had a scar on his face. A mole or a birthmark is a **materské znamienko**.",
+    "t": "Na tvári mal **jazvu**. = Yuzida chandiq bor edi. Xol esa — **materské znamienko**."
+  },
+  "b1-u8-l5.fill-na-tvari-mal.en": {
+    "en": "He had a scar on his face.",
+    "t": "Yuzida chandiq bor edi."
+  },
+  "b1-u8-l5.fill-na-tvari-mal.why": {
+    "en": "The scar is what he had, the object, so jazva changes -a to **-u**: mal **jazvu**.",
+    "t": "Oʻzbekchada «bor edi» deymiz, slovakchada esa mal (unda … bor edi) toʻldiruvchi oladi: chandiq toʻldiruvchi boʻlgani uchun jazva -a ni **-u** ga almashtiradi: mal **jazvu**."
+  },
+  "b1-u8-l5.choice-policajny-popis.question": {
+    "en": "Which one sounds like a police description?",
+    "t": "Qaysi biri politsiya tavsifiga oʻxshaydi?"
+  },
+  "b1-u8-l5.choice-policajny-popis.why": {
+    "en": "The police say **páchateľ**, give an age with **vo veku** and the build in the genitive: **štíhlej postavy**.",
+    "t": "Politsiya **páchateľ** deydi, yoshni **vo veku** bilan, qomatni esa genitívda beradi: **štíhlej postavy**."
+  },
+  "b1-u8-l5.mikina-s-kapucnou.en": {
+    "en": "hoodie",
+    "t": "kapyushonli kofta"
+  },
+  "b1-u8-l5.mikina-s-kapucnou.note": {
+    "en": "**mikina** = sweatshirt, **kapucňa** = hood. Mal na sebe tmavú mikinu s kapucňou. = He was wearing a dark hoodie.",
+    "t": "**mikina** = sport kofta, **kapucňa** = kapyushon. Mal na sebe tmavú mikinu s kapucňou. = Ustida toʻq rangli kapyushonli kofta bor edi."
+  },
+  "b1-u8-l5.build-mal-na-sebe.prompt": {
+    "en": "He was wearing a dark hoodie and black trousers.",
+    "t": "Ustida toʻq rangli kapyushonli kofta va qora shim bor edi."
+  },
+  "b1-u8-l5.build-mal-na-sebe.traps": {
+    "en": [
+      "What he was wearing is the object, so mikina changes -a to **-u**: **mikinu**.",
+      "The adjective follows mikinu into the object form: **tmavú** mikinu."
+    ],
+    "t": [
+      "Kiyib olgan narsasi — toʻldiruvchi, shuning uchun mikina -a ni **-u** ga almashtiradi: **mikinu**.",
+      "Sifat ham mikinu ga ergashib, toʻldiruvchi shakliga oʻtadi: **tmavú** mikinu."
+    ]
+  },
+  "b1-u8-l5.match-plesaty.pairs": {
+    "en": [
+      "bald",
+      "scar",
+      "of slim build",
+      "hoodie",
+      "offender"
+    ],
+    "t": [
+      "kal",
+      "chandiq",
+      "ozgʻin qomatli",
+      "kapyushonli kofta",
+      "jinoyatchi"
+    ]
+  },
+  "b1-u8-l5.speak-mal-kratke-tmave.en": {
+    "en": "He had short dark hair and a moustache.",
+    "t": "Uning kalta qora sochlari va moʻylovi bor edi."
+  },
+  "b1-u8-l5.build-svedkyna-povedala.answers": {
+    "en": [
+      "The witness said the offender had a scar on his face.",
+      "The witness said that the offender had a scar on his face."
+    ],
+    "t": [
+      "Guvoh jinoyatchining yuzida chandiq borligini aytdi.",
+      "Guvoh ayol jinoyatchining yuzida chandiq borligini aytdi.",
+      "Guvohning aytishicha, jinoyatchining yuzida chandiq bor edi.",
+      "Guvoh jinoyatchining yuzida chandiq bor edi, dedi."
+    ]
+  },
+  "b1-u8-l5.build-svedkyna-povedala.distractors": {
+    "en": [
+      "moustache"
+    ],
+    "t": [
+      "moʻylov",
+      "chandiqni"
+    ]
+  },
+  "b1-u8-l6.titleEn": {
+    "en": "Any information at all",
+    "t": "Har qanday maʼlumot"
+  },
+  "b1-u8-l6.policia-ziada-verejnost.en": {
+    "en": "The police are asking the public for help.",
+    "t": "Politsiya jamoatchilikdan yordam soʻramoqda."
+  },
+  "b1-u8-l6.policia-ziada-verejnost.note": {
+    "en": "**verejnosť** = the public, **pomoc** = help (from pomôcť), **žiadať o** + the object form = to ask for. Police appeals ask for any **informácie** (information) at all.",
+    "t": "**verejnosť** = jamoatchilik, **pomoc** = yordam (pomôcť dan), **žiadať o** + toʻldiruvchi shakli = …ni soʻramoq. Politsiya murojaatlarida har qanday **informácie** (maʼlumot) soʻraladi."
+  },
+  "b1-u8-l6.grammar-kolvek-any.title": {
+    "en": "-koľvek: any … at all",
+    "t": "-koľvek: har qanday …"
+  },
+  "b1-u8-l6.grammar-kolvek-any.body": {
+    "en": [
+      "You know **-koľvek** from unit 3: ktokoľvek, čokoľvek, kdekoľvek, kedykoľvek. Police appeals add two more, made from aký and ktorý: **akýkoľvek** (any kind of) and **ktorýkoľvek** (any one of them). It's always one word."
+    ],
+    "t": [
+      "**-koľvek** ni 3-boʻlimdan bilasiz: ktokoľvek, čokoľvek, kdekoľvek, kedykoľvek. Politsiya murojaatlarida yana ikkitasi uchraydi, aký va ktorý dan yasalgan: **akýkoľvek** (har qanday) va **ktorýkoľvek** (istalgan, qaysi biri boʻlsa ham). Ular doim bitta soʻz qilib yoziladi."
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-any.table.head": {
+    "en": [
+      "question word",
+      "+ -koľvek",
+      "meaning"
+    ],
+    "t": [
+      "soʻroq soʻzi",
+      "+ -koľvek",
+      "maʼnosi"
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-any.table.rows": {
+    "en": [
+      [
+        "aký",
+        "aký**koľvek**",
+        "any (kind of)"
+      ],
+      [
+        "ktorý",
+        "ktorý**koľvek**",
+        "any (one)"
+      ]
+    ],
+    "t": [
+      [
+        "aký",
+        "aký**koľvek**",
+        "har qanday"
+      ],
+      [
+        "ktorý",
+        "ktorý**koľvek**",
+        "istalgan (qaysi biri boʻlsa ham)"
+      ]
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-any.examples": {
+    "en": [
+      "If you have any information, call 158.",
+      "You can come any time."
+    ],
+    "t": [
+      "Agar sizda har qanday maʼlumot boʻlsa, 158 raqamiga qoʻngʻiroq qiling.",
+      "Istalgan vaqtda kelishingiz mumkin."
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-cases.title": {
+    "en": "The case ending goes inside",
+    "t": "Kelishik qoʻshimchasi ichkarida keladi"
+  },
+  "b1-u8-l6.grammar-kolvek-cases.body": {
+    "en": [
+      "As with kto and čo in unit 3, -koľvek never changes. Aký and ktorý in front of it take their usual adjective endings: na **ktorom**koľvek oddelení, za **akú**koľvek pomoc.",
+      "In the plural: **aké**koľvek informácie, bez **akých**koľvek dokladov."
+    ],
+    "t": [
+      "3-boʻlimdagi kto va čo dagi kabi, -koľvek hech qachon oʻzgarmaydi. Uning oldidagi aký va ktorý esa odatdagi sifat qoʻshimchalarini oladi: na **ktorom**koľvek oddelení (istalgan boʻlimda), za **akú**koľvek pomoc (har qanday yordam uchun).",
+      "Koʻplikda: **aké**koľvek informácie (har qanday maʼlumot), bez **akých**koľvek dokladov (hech qanday hujjatsiz)."
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-cases.table.head": {
+    "en": [
+      "case",
+      "masculine, neuter",
+      "feminine"
+    ],
+    "t": [
+      "kelishik",
+      "erkak, oʻrta jins",
+      "ayol jinsi"
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-cases.table.rows": {
+    "en": [
+      [
+        "kto? čo?",
+        "ak**ý**koľvek, ak**é**koľvek",
+        "ak**á**koľvek"
+      ],
+      [
+        "koho? čoho?",
+        "ak**ého**koľvek",
+        "ak**ej**koľvek"
+      ],
+      [
+        "komu? čomu?",
+        "ak**ému**koľvek",
+        "ak**ej**koľvek"
+      ],
+      [
+        "koho? čo?",
+        "ak**ý**koľvek, ak**é**koľvek, ak**ého**koľvek (men)",
+        "ak**ú**koľvek"
+      ],
+      [
+        "o kom? o čom?",
+        "o ak**om**koľvek",
+        "o ak**ej**koľvek"
+      ],
+      [
+        "s kým? s čím?",
+        "s ak**ým**koľvek",
+        "s ak**ou**koľvek"
+      ]
+    ],
+    "t": [
+      [
+        "kto? čo?",
+        "ak**ý**koľvek, ak**é**koľvek",
+        "ak**á**koľvek"
+      ],
+      [
+        "koho? čoho?",
+        "ak**ého**koľvek",
+        "ak**ej**koľvek"
+      ],
+      [
+        "komu? čomu?",
+        "ak**ému**koľvek",
+        "ak**ej**koľvek"
+      ],
+      [
+        "koho? čo?",
+        "ak**ý**koľvek, ak**é**koľvek, ak**ého**koľvek (erkak kishi)",
+        "ak**ú**koľvek"
+      ],
+      [
+        "o kom? o čom?",
+        "o ak**om**koľvek",
+        "o ak**ej**koľvek"
+      ],
+      [
+        "s kým? s čím?",
+        "s ak**ým**koľvek",
+        "s ak**ou**koľvek"
+      ]
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-cases.examples": {
+    "en": [
+      "You can report information at any police station.",
+      "The police are grateful for any help."
+    ],
+    "t": [
+      "Maʼlumotni istalgan politsiya boʻlimiga xabar qilishingiz mumkin.",
+      "Politsiya har qanday yordam uchun minnatdor."
+    ]
+  },
+  "b1-u8-l6.choice-zavolajte-nam-kedykolvek.question": {
+    "en": "What does this mean?",
+    "t": "Bu nimani anglatadi?"
+  },
+  "b1-u8-l6.choice-zavolajte-nam-kedykolvek.options": {
+    "en": [
+      "Call us any time.",
+      "Call us sometimes.",
+      "Call us now."
+    ],
+    "t": [
+      "Bizga istalgan vaqtda qoʻngʻiroq qiling.",
+      "Bizga baʼzan qoʻngʻiroq qiling.",
+      "Bizga hozir qoʻngʻiroq qiling."
+    ]
+  },
+  "b1-u8-l6.choice-zavolajte-nam-kedykolvek.why": {
+    "en": "**kedy** (when) + **-koľvek** = at any time at all.",
+    "t": "**kedy** (qachon) + **-koľvek** = istalgan vaqtda."
+  },
+  "b1-u8-l6.fill-ak-mate-akekolvek.en": {
+    "en": "If you have any information, call 158.",
+    "t": "Agar sizda har qanday maʼlumot boʻlsa, 158 raqamiga qoʻngʻiroq qiling."
+  },
+  "b1-u8-l6.fill-ak-mate-akekolvek.why": {
+    "en": "Informácie is a feminine plural, the object: like aké informácie, **akékoľvek** informácie.",
+    "t": "Informácie — ayol jinsidagi koʻplik, toʻldiruvchi: aké informácie kabi, **akékoľvek** informácie."
+  },
+  "b1-u8-l6.fill-na-ktoromkolvek.en": {
+    "en": "You can report information at any police station.",
+    "t": "Maʼlumotni istalgan politsiya boʻlimiga xabar qilishingiz mumkin."
+  },
+  "b1-u8-l6.fill-na-ktoromkolvek.why": {
+    "en": "**Na** answering where takes the locative, and oddelenie is neuter: na ktor**om**, so na **ktoromkoľvek**. -koľvek never changes.",
+    "t": "«Qayerda?» ga javob boʻlgan **Na** lokál bilan keladi, oddelenie esa oʻrta jinsda: na ktor**om**, demak na **ktoromkoľvek**. -koľvek hech qachon oʻzgarmaydi."
+  },
+  "b1-u8-l6.build-mozete-prist-kedykolvek.prompt": {
+    "en": "You can come any time.",
+    "t": "Istalgan vaqtda kelishingiz mumkin."
+  },
+  "b1-u8-l6.build-mozete-prist-kedykolvek.traps": {
+    "en": [
+      "Any time at all is kedy + **-koľvek**, written as one word: **kedykoľvek**.",
+      "Niekedy is sometimes. Any time at all is **kedykoľvek**."
+    ],
+    "t": [
+      "Istalgan vaqtda — kedy + **-koľvek**, bitta soʻz qilib yoziladi: **kedykoľvek**.",
+      "Niekedy — «baʼzan». Istalgan vaqtda — **kedykoľvek**."
+    ]
+  },
+  "b1-u8-l6.fill-inzerat-moze-dat.en": {
+    "en": "Anyone at all can put an ad online.",
+    "t": "Internetga eʼlonni istalgan odam joylashi mumkin."
+  },
+  "b1-u8-l6.fill-inzerat-moze-dat.why": {
+    "en": "The person who puts the ad online is the subject, so kto keeps its basic form: **ktokoľvek**.",
+    "t": "Eʼlonni joylaydigan odam — ega, shuning uchun kto asosiy shaklida qoladi: **ktokoľvek**."
+  },
+  "b1-u8-l6.fill-policia-dakuje-za.en": {
+    "en": "The police are grateful for any help.",
+    "t": "Politsiya har qanday yordam uchun minnatdor."
+  },
+  "b1-u8-l6.fill-policia-dakuje-za.why": {
+    "en": "**Za** (for) takes the object form; pomoc is feminine, so ak**ú**, like akú: **akúkoľvek** pomoc.",
+    "t": "**Za** (uchun) toʻldiruvchi shakli bilan keladi; pomoc ayol jinsida, shuning uchun ak**ú**, akú kabi: **akúkoľvek** pomoc."
+  },
+  "b1-u8-l6.build-ak-ste-cokolvek.prompt": {
+    "en": "If you saw anything, call us.",
+    "t": "Agar biror narsa koʻrgan boʻlsangiz, bizga qoʻngʻiroq qiling."
+  },
+  "b1-u8-l6.build-ak-ste-cokolvek.traps": {
+    "en": [
+      "What you saw is the object, and čo stays as it is: **čokoľvek**.",
+      "The police speak to the public, vy, so the command ends in **-te**: **zavolajte**."
+    ],
+    "t": [
+      "Koʻrgan narsangiz — toʻldiruvchi, čo esa oʻzgarmaydi: **čokoľvek**.",
+      "Politsiya jamoatchilikka vy deb murojaat qiladi, shuning uchun buyruq **-te** bilan tugaydi: **zavolajte**."
+    ]
+  },
+  "b1-u8-l6.fill-lucia-sa-rozprava.en": {
+    "en": "Lucia isn't shy; she'll talk to anyone.",
+    "t": "Lusiya uyatchan emas, u istalgan odam bilan gaplashadi."
+  },
+  "b1-u8-l6.fill-lucia-sa-rozprava.why": {
+    "en": "**S** takes the with form: kto → **kým**, plus -koľvek: s **kýmkoľvek**.",
+    "t": "**S** «bilan» shaklini talab qiladi: kto → **kým**, ustiga -koľvek: s **kýmkoľvek**."
+  },
+  "b1-u8-l6.fill-bez-akychkolvek.en": {
+    "en": "That man was selling bikes without any papers at all.",
+    "t": "U erkak velosipedlarni hech qanday hujjatsiz sotayotgan edi."
+  },
+  "b1-u8-l6.fill-bez-akychkolvek.why": {
+    "en": "**Bez** takes the genitive; in the plural aké becomes ak**ých**: bez **akýchkoľvek** dokladov.",
+    "t": "**Bez** genitív bilan keladi; koʻplikda aké → ak**ých**: bez **akýchkoľvek** dokladov. Oʻzbekchada bu yerda «hech qanday …siz» deymiz."
+  },
+  "b1-u8-l6.build-zlodej-moze-byt.answers": {
+    "en": [
+      "The thief could be anywhere.",
+      "The thief can be anywhere.",
+      "The thief may be anywhere."
+    ],
+    "t": [
+      "Oʻgʻri istalgan joyda boʻlishi mumkin.",
+      "Oʻgʻri har qanday joyda boʻlishi mumkin.",
+      "Oʻgʻri qayerda boʻlsa ham boʻlishi mumkin."
+    ]
+  },
+  "b1-u8-l6.build-zlodej-moze-byt.distractors": {
+    "en": [
+      "nowhere",
+      "anyone"
+    ],
+    "t": [
+      "joyga",
+      "kimdir"
+    ]
+  },
+  "b1-u8-l6.speak-zavolajte-nam-kedykolvek.en": {
+    "en": "Call us any time.",
+    "t": "Bizga istalgan vaqtda qoʻngʻiroq qiling."
+  },
+  "b1-u8-l7.titleEn": {
+    "en": "A cheap coffee machine",
+    "t": "Arzon qahva mashinasi"
+  },
+  "b1-u8-l7.kavovar.en": {
+    "en": "coffee machine",
+    "t": "qahva mashinasi"
+  },
+  "b1-u8-l7.kavovar.note": {
+    "en": "Marek wants a big **kávovar** for his bistro. An **e-shop** (internetový obchod) **predával** (was selling) one **za polovicu ceny**, at half price.",
+    "t": "Marek bistrosi uchun katta qahva mashinasi (**kávovar**) olmoqchi. Bir **e-shop** (internet-doʻkon) uni **za polovicu ceny**, yarim narxda **predával** (sotayotgan edi)."
+  },
+  "b1-u8-l7.podvod.en": {
+    "en": "fraud, scam",
+    "t": "firibgarlik"
+  },
+  "b1-u8-l7.podvod.note": {
+    "en": "Veronika: **To je podvod!** = It's a scam! A person who cheats people: a **podvodník**.",
+    "t": "Veronika: **To je podvod!** = Bu firibgarlik! Odamlarni aldaydigan kishi — **podvodník** (firibgar)."
+  },
+  "b1-u8-l7.choice-co-sa-stalo-marekovi.question": {
+    "en": "What happened to Marek?",
+    "t": "Marekning boshiga nima tushdi?"
+  },
+  "b1-u8-l7.choice-co-sa-stalo-marekovi.options": {
+    "en": [
+      "He paid for a coffee machine, but it never came and the e-shop vanished.",
+      "He bought a coffee machine, but it doesn't work.",
+      "He paid twice for one coffee machine."
+    ],
+    "t": [
+      "Qahva mashinasi uchun pul toʻladi, lekin u kelmadi va internet-doʻkon gʻoyib boʻldi.",
+      "Qahva mashinasi sotib oldi, lekin u ishlamayapti.",
+      "Bitta qahva mashinasi uchun ikki marta pul toʻladi."
+    ]
+  },
+  "b1-u8-l7.oklamat.en": {
+    "en": "to deceive, to take in",
+    "t": "aldamoq"
+  },
+  "b1-u8-l7.oklamat.note": {
+    "en": "**klamať** = to lie (klamať niekomu, to lie to someone); **oklamať niekoho** = to deceive someone: Ten e-shop ma oklamal!",
+    "t": "**klamať** = yolgʻon gapirmoq (klamať niekomu, kimgadir yolgʻon gapirmoq); **oklamať niekoho** = kimnidir aldamoq: Ten e-shop ma oklamal! = Oʻsha internet-doʻkon meni aldadi! Oʻzbekchada ham shunday farq bor: «kimga?» yolgʻon gapiriladi, «kimni?» aldanadi."
+  },
+  "b1-u8-l7.fill-ten-e-shop-ma.en": {
+    "en": "That e-shop has taken me in!",
+    "t": "Oʻsha internet-doʻkon meni aldadi!"
+  },
+  "b1-u8-l7.fill-ten-e-shop-ma.why": {
+    "en": "**Oklamať** takes the object form, short and unstressed: oklamal **ma**. Mi is the to-whom form, as in klamal mi (he lied to me).",
+    "t": "**Oklamať** toʻldiruvchi shaklini oladi, qisqa va urgʻusiz: oklamal **ma** (meni). Mi — «kimga?» shakli, klamal mi (menga yolgʻon gapirdi) dagi kabi."
+  },
+  "b1-u8-l7.zablokovat-kartu.en": {
+    "en": "to block a card",
+    "t": "kartani bloklamoq"
+  },
+  "b1-u8-l7.zablokovat-kartu.note": {
+    "en": "Veronika: **Hneď si daj zablokovať kartu!** = Get your card blocked right away! **dať si** + an infinitive = to have something done.",
+    "t": "Veronika: **Hneď si daj zablokovať kartu!** = Kartangni darhol bloklat! **dať si** + infinitív = biror ishni boshqaga qildirmoq, oʻzbekchadagi -t, -tir kabi: bloklatmoq."
+  },
+  "b1-u8-l7.build-daj-si-zablokovat.prompt": {
+    "en": "Get your card blocked! (to a friend)",
+    "t": "Kartangni bloklat! (sen)"
+  },
+  "b1-u8-l7.build-daj-si-zablokovat.traps": {
+    "en": [
+      "The card is the object, so karta changes -a to **-u**: **kartu**.",
+      "Having something done for yourself is **dať si**: daj **si** zablokovať kartu."
+    ],
+    "t": [
+      "Karta — toʻldiruvchi, shuning uchun karta -a ni **-u** ga almashtiradi: **kartu**.",
+      "Biror ishni oʻzingiz uchun qildirish — **dať si**: daj **si** zablokovať kartu."
+    ]
+  },
+  "b1-u8-l7.choice-marek-vola-do-banky.question": {
+    "en": "Marek calls his bank. What does he say?",
+    "t": "Marek bankka qoʻngʻiroq qilyapti. U nima deydi?"
+  },
+  "b1-u8-l7.trestne-oznamenie.en": {
+    "en": "criminal complaint",
+    "t": "jinoyat haqida ariza"
+  },
+  "b1-u8-l7.trestne-oznamenie.note": {
+    "en": "Marek **podal trestné oznámenie**: he reported the fraud to the police. (**podať** = to hand in, to file)",
+    "t": "Marek **podal trestné oznámenie**: firibgarlik haqida politsiyaga ariza berdi. (**podať** = topshirmoq, bermoq)"
+  },
+  "b1-u8-l7.fill-marek-podal.en": {
+    "en": "Marek filed a criminal complaint with the police.",
+    "t": "Marek politsiyaga jinoyat haqida ariza berdi."
+  },
+  "b1-u8-l7.fill-marek-podal.why": {
+    "en": "After **trestné** you need a noun: **oznámenie**, made from oznámiť like potvrdenie from potvrdiť. Oznámiť is the verb.",
+    "t": "**trestné** dan keyin ot kerak: **oznámenie**, potvrdiť dan potvrdenie yasalgani kabi oznámiť dan yasalgan. Oznámiť — feʼl."
+  },
+  "b1-u8-l7.obet.en": {
+    "en": "victim",
+    "t": "jabrlanuvchi"
+  },
+  "b1-u8-l7.obet.note": {
+    "en": "Feminine, even for a man. The officer tells Marek he isn't the first **obeť**: that e-shop took in many people.",
+    "t": "Ayol jinsida, hatto erkak haqida gapirilsa ham. Politsiya xodimi Marekka u birinchi jabrlanuvchi (**obeť**) emasligini aytadi: oʻsha internet-doʻkon koʻp odamni aldagan."
+  },
+  "b1-u8-l7.build-ja-som-ti-hovorila.prompt": {
+    "en": "I told you it was suspiciously cheap! (a woman speaking)",
+    "t": "Men senga bu shubhali darajada arzon, deb aytgandim-ku! (ayol gapiryapti)"
+  },
+  "b1-u8-l7.build-ja-som-ti-hovorila.traps": {
+    "en": [
+      "Slovak keeps the tense as it was said: že **je** to lacné, though English says was.",
+      "It says how cheap, so it's the adverb: **podozrivo** lacné."
+    ],
+    "t": [
+      "Oʻzbekchadagi «arzon, deb aytgandim» kabi, slovakchada ham zamon aytilgandagidek qoladi: že **je** to lacné.",
+      "Bu qanchalik arzonligini aytadi, shuning uchun ravish keladi: **podozrivo** lacné."
+    ]
+  },
+  "b1-u8-l7.build-kavovar-som-zaplatil.prompt": {
+    "en": "Marek writes to the e-shop: “I paid for the coffee machine back in May, but it still hasn't arrived.”",
+    "t": "Marek internet-doʻkonga yozadi: «Qahva mashinasi uchun pulni may oyidayoq toʻlaganman, lekin u haligacha kelmadi.»"
+  },
+  "b1-u8-l7.build-kavovar-som-zaplatil.traps": {
+    "en": [
+      "Marek writes about himself, a man: som **zaplatil**.",
+      "Kávovar is masculine: **neprišiel**."
+    ],
+    "t": [
+      "Marek oʻzi, erkak haqida yozyapti: som **zaplatil**.",
+      "Kávovar erkak jinsida: **neprišiel**."
+    ]
+  },
+  "b1-u8-l7.build-ziadam-vas-aby.prompt": {
+    "en": "He goes on: “I ask you to return my money.”",
+    "t": "U davom etadi: «Pulimni qaytarishingizni talab qilaman.»"
+  },
+  "b1-u8-l7.build-ziadam-vas-aby.traps": {
+    "en": [
+      "After **aby** comes the past form: aby ste **vrátili**.",
+      "A demand is passed on with **aby**: žiadam vás, **aby**…"
+    ],
+    "t": [
+      "**aby** dan keyin oʻtgan zamon shakli keladi: aby ste **vrátili**.",
+      "Talab **aby** bilan yetkaziladi: žiadam vás, **aby**…"
+    ]
+  },
+  "b1-u8-l7.match-kavovar.pairs": {
+    "en": [
+      "coffee machine",
+      "scam",
+      "to deceive",
+      "victim",
+      "criminal complaint"
+    ],
+    "t": [
+      "qahva mashinasi",
+      "firibgarlik",
+      "aldamoq",
+      "jabrlanuvchi",
+      "jinoyat haqida ariza"
+    ]
+  },
+  "b1-u8-l7.speak-to-je-podvod.en": {
+    "en": "It's a scam!",
+    "t": "Bu firibgarlik!"
+  },
+  "b1-u8-l7.build-banka-mu-zablokovala.answers": {
+    "en": [
+      "The bank blocked his card and may return his money.",
+      "The bank blocked his card and may give him his money back.",
+      "The bank blocked his card and might give him his money back.",
+      "The bank has blocked his card and may give him his money back.",
+      "The bank has blocked his card and might give him his money back."
+    ],
+    "t": [
+      "Bank uning kartasini blokladi va balki pulini qaytarib berar.",
+      "Bank kartasini blokladi va balki unga pulini qaytarib berar.",
+      "Bank uning kartasini blokladi, balki pulini ham qaytarib berar.",
+      "Bank uning kartasini bloklab qoʻydi va balki pulini qaytarib berar.",
+      "Bank uning kartasini blokladi va pulini qaytarib berishi mumkin."
+    ]
+  },
+  "b1-u8-l7.build-banka-mu-zablokovala.distractors": {
+    "en": [
+      "never",
+      "bill"
+    ],
+    "t": [
+      "qaytarmaydi",
+      "hisobni"
+    ]
+  },
+  "b1-u8-l8.titleEn": {
+    "en": "Reporting what people said",
+    "t": "Boshqalarning gapini yetkazish"
+  },
+  "b1-u8-l8.grammar-reporting-verbs.title": {
+    "en": "Beyond povedať: tvrdiť, oznámiť, priznať",
+    "t": "povedať dan tashqari: tvrdiť, oznámiť, priznať"
+  },
+  "b1-u8-l8.grammar-reporting-verbs.body": {
+    "en": [
+      "You know povedal, že… from A2 and unit 5. To say **how** something was said, swap povedať for a more exact verb; the rest stays the same: a comma, **že**, and the tense as it was said.",
+      "**tvrdiť** = to claim (it may not be true), **oznámiť** = to inform, announce, **vysvetliť** = to explain, **priznať** = to admit, **sľúbiť** = to promise. The news also says **uviesť** (uviedol, uviedla) = to state."
+    ],
+    "t": [
+      "povedal, že… ni A2 va 5-boʻlimdan bilasiz. Gap **qanday** aytilganini bildirish uchun povedať oʻrniga aniqroq feʼl qoʻying, qolgani oʻzgarmaydi: vergul, **že** va aytilgandagi zamon. Oʻzbekchada ham «…ni aytdi» oʻrniga «…ni daʼvo qildi», «…ni tan oldi» deyish mumkin.",
+      "**tvrdiť** = daʼvo qilmoq (rost boʻlmasligi ham mumkin), **oznámiť** = maʼlum qilmoq, eʼlon qilmoq, **vysvetliť** = tushuntirmoq, **priznať** = tan olmoq, **sľúbiť** = vaʼda bermoq. Yangiliklarda **uviesť** (uviedol, uviedla) = bildirmoq ham ishlatiladi."
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-verbs.table.head": {
+    "en": [
+      "they say…",
+      "you pass it on"
+    ],
+    "t": [
+      "aytilgan gap",
+      "siz yetkazasiz"
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-verbs.table.rows": {
+    "en": [
+      [
+        "„Ten muž tu bol aj včera.“",
+        "Svedkyňa **tvrdila**, že ten muž tu bol aj včera."
+      ],
+      [
+        "„Karta je zablokovaná.“",
+        "Banka **oznámila**, že karta je zablokovaná."
+      ],
+      [
+        "„Zlodeji chodia v noci.“",
+        "Policajt **vysvetlil**, že zlodeji chodia v noci."
+      ],
+      [
+        "„Cena bola podozrivo nízka.“",
+        "Marek **priznal**, že cena bola podozrivo nízka."
+      ],
+      [
+        "„Zavolám vám.“",
+        "Policajtka **sľúbila**, že mi zavolá."
+      ]
+    ],
+    "t": [
+      [
+        "„Ten muž tu bol aj včera.“",
+        "Svedkyňa **tvrdila**, že ten muž tu bol aj včera."
+      ],
+      [
+        "„Karta je zablokovaná.“",
+        "Banka **oznámila**, že karta je zablokovaná."
+      ],
+      [
+        "„Zlodeji chodia v noci.“",
+        "Policajt **vysvetlil**, že zlodeji chodia v noci."
+      ],
+      [
+        "„Cena bola podozrivo nízka.“",
+        "Marek **priznal**, že cena bola podozrivo nízka."
+      ],
+      [
+        "„Zavolám vám.“",
+        "Policajtka **sľúbila**, že mi zavolá."
+      ]
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-verbs.examples": {
+    "en": [
+      "Pani Bednárová claimed she had seen the man before.",
+      "Marek admitted the price had been suspiciously low."
+    ],
+    "t": [
+      "Bednarova xonim u erkakni avval ham koʻrganini daʼvo qildi.",
+      "Marek narx shubhali darajada past boʻlganini tan oldi."
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-aby.title": {
+    "en": "Asked, advised, ordered: aby + the past form",
+    "t": "Soʻradi, maslahat berdi, buyurdi: aby + oʻtgan zamon shakli"
+  },
+  "b1-u8-l8.grammar-reporting-aby.body": {
+    "en": [
+      "A request is passed on with **aby** + the past form, as in A2. These verbs say how it was asked: **požiadať** (to ask, formally) and **poprosiť** (to ask nicely), both with the person in the object form; **odporučiť** (to advise) and **prikázať** (to order), with the to-whom form; **žiadať** (to demand).",
+      "The person changes, as you saw in unit 5: „Podpíšte to!“ → Požiadala ma, aby som to podpísala."
+    ],
+    "t": [
+      "Iltimos A2 dagi kabi **aby** + oʻtgan zamon shakli bilan yetkaziladi. Quyidagi feʼllar qanday soʻralganini aytadi: **požiadať** (rasmiy soʻramoq) va **poprosiť** (muloyimlik bilan iltimos qilmoq), ikkalasida ham odam toʻldiruvchi shaklida; **odporučiť** (maslahat bermoq, tavsiya qilmoq) va **prikázať** (buyurmoq), odam «kimga?» shaklida; **žiadať** (talab qilmoq). Oʻzbekchada bunday gap «…ishimni soʻradi» shaklida boʻladi: imzolashimni soʻradi.",
+      "5-boʻlimda koʻrganingizdek, shaxs oʻzgaradi: „Podpíšte to!“ → Požiadala ma, aby som to podpísala. (Buni imzolashimni soʻradi.)"
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-aby.table.head": {
+    "en": [
+      "they say…",
+      "you pass it on"
+    ],
+    "t": [
+      "aytilgan gap",
+      "siz yetkazasiz"
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-aby.table.rows": {
+    "en": [
+      [
+        "„Podpíšte výpoveď.“",
+        "Policajtka ma **požiadala**, aby som podpísala výpoveď."
+      ],
+      [
+        "„Pomôž mi, prosím.“",
+        "Marek ma **poprosil**, aby som mu pomohla."
+      ],
+      [
+        "„Nechávajte bicykle v pivnici.“",
+        "Policajt nám **odporučil**, aby sme nechávali bicykle v pivnici."
+      ],
+      [
+        "„Choďte domov!“",
+        "Policajt nám **prikázal**, aby sme išli domov."
+      ]
+    ],
+    "t": [
+      [
+        "„Podpíšte výpoveď.“",
+        "Policajtka ma **požiadala**, aby som podpísala výpoveď."
+      ],
+      [
+        "„Pomôž mi, prosím.“",
+        "Marek ma **poprosil**, aby som mu pomohla."
+      ],
+      [
+        "„Nechávajte bicykle v pivnici.“",
+        "Policajt nám **odporučil**, aby sme nechávali bicykle v pivnici."
+      ],
+      [
+        "„Choďte domov!“",
+        "Policajt nám **prikázal**, aby sme išli domov."
+      ]
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-aby.examples": {
+    "en": [
+      "The officer asked me to sign the statement.",
+      "Lucia asked me to help her with her article."
+    ],
+    "t": [
+      "Politsiya xodimi koʻrsatmani imzolashimni soʻradi.",
+      "Lusiya maqolasida unga yordam berishimni soʻradi."
+    ]
+  },
+  "b1-u8-l8.fill-pani-bednarova-tvrdila.en": {
+    "en": "Pani Bednárová claimed that she had seen the man before.",
+    "t": "Bednarova xonim u erkakni avval ham koʻrganini daʼvo qildi."
+  },
+  "b1-u8-l8.fill-pani-bednarova-tvrdila.why": {
+    "en": "A statement is passed on with **že**, and **tvrdiť** (to claim) takes it. Požiadať takes aby, pýtať sa takes či.",
+    "t": "Fakt **že** bilan yetkaziladi va **tvrdiť** (daʼvo qilmoq) ham shu bilan keladi. Požiadať aby bilan, pýtať sa esa či bilan keladi."
+  },
+  "b1-u8-l8.fill-policajtka-ma-poziadala.en": {
+    "en": "The officer asked me to sign the statement.",
+    "t": "Politsiya xodimi koʻrsatmani imzolashimni soʻradi."
+  },
+  "b1-u8-l8.fill-policajtka-ma-poziadala.why": {
+    "en": "A request is passed on with **aby** + the past form: požiadala ma, **aby** som podpísala.",
+    "t": "Iltimos **aby** + oʻtgan zamon shakli bilan yetkaziladi: požiadala ma, **aby** som podpísala."
+  },
+  "b1-u8-l8.build-marek-priznal.prompt": {
+    "en": "Marek admitted that the price had been suspiciously low.",
+    "t": "Marek narx shubhali darajada past boʻlganini tan oldi."
+  },
+  "b1-u8-l8.build-marek-priznal.traps": {
+    "en": [
+      "Marek admits a fact, so it's **že**. Aby passes on a request.",
+      "Marek is a man, so the past form ends in **-l**: **priznal**."
+    ],
+    "t": [
+      "Marek faktni tan olyapti, shuning uchun **že**. Aby iltimosni yetkazadi.",
+      "Marek — erkak, shuning uchun oʻtgan zamon shakli **-l** bilan tugaydi: **priznal**."
+    ]
+  },
+  "b1-u8-l8.choice-zavolam-vam.question": {
+    "en": "The officer said: „Zavolám vám, keď niečo zistíme.“ How does Emma pass it on?",
+    "t": "Politsiya xodimi aytdi: «Zavolám vám, keď niečo zistíme.» Emma buni qanday yetkazadi?"
+  },
+  "b1-u8-l8.choice-zavolam-vam.why": {
+    "en": "Change the persons, as in unit 5: vám becomes **mi**, zavolám becomes **zavolá**, zistíme becomes **zistia**. A promise is a fact, so **že**.",
+    "t": "5-boʻlimdagi kabi shaxslarni almashtiring: vám → **mi**, zavolám → **zavolá**, zistíme → **zistia**. Vaʼda — fakt, shuning uchun **že**."
+  },
+  "b1-u8-l8.fill-banka-oznamila.en": {
+    "en": "The bank informed Marek that the card was blocked.",
+    "t": "Bank Marekka kartasi bloklanganini maʼlum qildi."
+  },
+  "b1-u8-l8.fill-banka-oznamila.why": {
+    "en": "**Oznámiť** (to inform) passes on a fact with **že**. Poprosiť and prikázať pass on requests, with aby.",
+    "t": "**Oznámiť** (maʼlum qilmoq) faktni **že** bilan yetkazadi. Poprosiť va prikázať iltimosni aby bilan yetkazadi."
+  },
+  "b1-u8-l8.build-lucia-ma-poprosila.prompt": {
+    "en": "Lucia asked me to help her with her article. (a woman speaking)",
+    "t": "Lusiya maqolasida unga yordam berishimni soʻradi. (ayol gapiryapti)"
+  },
+  "b1-u8-l8.build-lucia-ma-poprosila.traps": {
+    "en": [
+      "**Poprosiť** takes the person in the object form: poprosila **ma**.",
+      "After **aby** comes the past form: aby som **pomohla**."
+    ],
+    "t": [
+      "**Poprosiť** odamni toʻldiruvchi shaklida oladi: poprosila **ma**.",
+      "**aby** dan keyin oʻtgan zamon shakli keladi: aby som **pomohla**."
+    ]
+  },
+  "b1-u8-l8.fill-policajt-nam-odporucil.en": {
+    "en": "The officer advised us to keep our bikes in the cellar.",
+    "t": "Politsiya xodimi bizga velosipedlarni yertoʻladagi omborxonada saqlashni maslahat berdi."
+  },
+  "b1-u8-l8.fill-policajt-nam-odporucil.why": {
+    "en": "Advice is passed on like a request, with **aby** + the past form: odporučil, **aby** sme nechávali.",
+    "t": "Maslahat ham iltimos kabi **aby** + oʻtgan zamon shakli bilan yetkaziladi: odporučil, **aby** sme nechávali."
+  },
+  "b1-u8-l8.fill-e-shop-tvrdil.en": {
+    "en": "In an e-mail, the e-shop claimed it had already sent the coffee machine.",
+    "t": "Internet-doʻkon elektron xatda qahva mashinasini allaqachon joʻnatganini daʼvo qildi."
+  },
+  "b1-u8-l8.fill-e-shop-tvrdil.why": {
+    "en": "It wasn't true, so it's **tvrdiť**, to claim. Priznať (to admit) would make it true; prikázať takes aby.",
+    "t": "Bu rost emas edi, shuning uchun **tvrdiť**, daʼvo qilmoq. Priznať (tan olmoq) uni rost qilib qoʻyardi; prikázať esa aby bilan keladi."
+  },
+  "b1-u8-l8.fill-podvodnik-ziadal.en": {
+    "en": "Then, in another e-mail, the e-shop demanded that Marek pay another hundred euros.",
+    "t": "Keyin internet-doʻkon navbatdagi elektron xatda Marekdan yana yuz yevro toʻlashni talab qildi."
+  },
+  "b1-u8-l8.fill-podvodnik-ziadal.why": {
+    "en": "A demand is passed on with **aby**, and **žiadať** (to demand) takes it. Tvrdiť and priznať pass on facts, with že.",
+    "t": "Talab **aby** bilan yetkaziladi va **žiadať** (talab qilmoq) ham shu bilan keladi. Tvrdiť va priznať faktlarni že bilan yetkazadi."
+  },
+  "b1-u8-l8.build-policajt-vysvetlil.answers": {
+    "en": [
+      "The officer explained that thieves come at night.",
+      "The officer explained that the thieves come at night.",
+      "The police officer explained that thieves come at night."
+    ],
+    "t": [
+      "Politsiya xodimi oʻgʻrilar kechasi kelishini tushuntirdi.",
+      "Politsiyachi oʻgʻrilar kechasi kelishini tushuntirdi.",
+      "Politsiya xodimi oʻgʻrilar tunda kelishini tushuntirdi.",
+      "Politsiya xodimi oʻgʻrilar kechalari kelishini tushuntirdi."
+    ]
+  },
+  "b1-u8-l8.build-policajt-vysvetlil.distractors": {
+    "en": [
+      "admitted",
+      "morning"
+    ],
+    "t": [
+      "ertalab",
+      "oʻgʻri"
+    ]
+  },
+  "b1-u8-l8.speak-marek-priznal-ze.en": {
+    "en": "Marek admitted it was a scam.",
+    "t": "Marek bu firibgarlik boʻlganini tan oldi."
+  },
+  "b1-u8-l8.build-banka-ho-poziadala.prompt": {
+    "en": "The bank asked him not to pay by card.",
+    "t": "Bank undan karta bilan toʻlamaslikni soʻradi."
+  },
+  "b1-u8-l8.build-banka-ho-poziadala.traps": {
+    "en": [
+      "**Požiadať** takes the person in the object form: požiadala **ho**.",
+      "After **aby** comes the past form: aby **neplatil**."
+    ],
+    "t": [
+      "**Požiadať** odamni toʻldiruvchi shaklida oladi: požiadala **ho**.",
+      "**aby** dan keyin oʻtgan zamon shakli keladi: aby **neplatil**."
+    ]
+  },
+  "b1-u8-l9.titleEn": {
+    "en": "Tabloid and serious news",
+    "t": "Sariq matbuot va jiddiy yangiliklar"
+  },
+  "b1-u8-l9.bulvar.en": {
+    "en": "the tabloids",
+    "t": "sariq matbuot"
+  },
+  "b1-u8-l9.bulvar.note": {
+    "en": "**bulvárne noviny**, a **bulvárny web** = a tabloid paper, a tabloid site. The opposite: a **seriózny denník**, a serious daily. Lucia: Bulvár **straší** ľudí. (strašiť = to scare)",
+    "t": "**bulvárne noviny**, **bulvárny web** = sariq gazeta, sariq sayt. Uning aksi — **seriózny denník**, jiddiy kundalik gazeta. Lusiya: Bulvár **straší** ľudí. = Sariq matbuot odamlarni qoʻrqitadi. (strašiť = qoʻrqitmoq)"
+  },
+  "b1-u8-l9.lupez.en": {
+    "en": "robbery",
+    "t": "talonchilik"
+  },
+  "b1-u8-l9.lupez.note": {
+    "en": "Taking something by force or threat. The robber is a **lupič**: Lupič **prepadol** banku. = A robber held up a bank. (**prepadnúť**)",
+    "t": "Kuch ishlatib yoki qoʻrqitib biror narsani tortib olish. Talonchi — **lupič**: Lupič **prepadol** banku. = Talonchi bankka hujum qildi. (**prepadnúť**)"
+  },
+  "b1-u8-l9.choice-v-petrzalke-prepadli.question": {
+    "en": "What happened in Petržalka?",
+    "t": "Petrjalkada nima boʻldi?"
+  },
+  "b1-u8-l9.choice-v-petrzalke-prepadli.options": {
+    "en": [
+      "A bank was held up.",
+      "A bank was closed.",
+      "A new bank opened."
+    ],
+    "t": [
+      "Bankka hujum qilishdi.",
+      "Bank yopildi.",
+      "Yangi bank ochildi."
+    ]
+  },
+  "b1-u8-l9.pobocka.en": {
+    "en": "branch",
+    "t": "filial"
+  },
+  "b1-u8-l9.pobocka.note": {
+    "en": "You know **pobočka** from unit 6: pobočka banky = a bank branch. Its staff are **pracovníci**; a woman who works there is a **pracovníčka** banky.",
+    "t": "**pobočka** ni 6-boʻlimdan bilasiz: pobočka banky = bank filiali. Uning xodimlari — **pracovníci**; u yerda ishlaydigan ayol — **pracovníčka** banky (bank xodimi, ayol)."
+  },
+  "b1-u8-l9.fill-lupic-prepadol.en": {
+    "en": "A robber held up a bank branch in Petržalka.",
+    "t": "Talonchi Petrjalkadagi bank filialiga hujum qildi."
+  },
+  "b1-u8-l9.fill-lupic-prepadol.why": {
+    "en": "The branch is the object of **prepadol**, so pobočka changes -a to **-u**: **pobočku**.",
+    "t": "Filial — **prepadol** ning toʻldiruvchisi, shuning uchun pobočka -a ni **-u** ga almashtiradi: **pobočku**. Oʻzbekchada esa «filialga hujum qildi» deymiz."
+  },
+  "b1-u8-l9.strelna-zbran.en": {
+    "en": "firearm",
+    "t": "oʻqotar qurol"
+  },
+  "b1-u8-l9.strelna-zbran.note": {
+    "en": "The news's word for a gun; everyday Slovak says **pištoľ** (zbraň = weapon). **Vyhrážal sa** pracovníčke strelnou zbraňou. = He threatened the clerk with a gun: the person in the to-whom form. **Nikto nebol zranený.** = Nobody was hurt. (**zraniť** = to injure)",
+    "t": "Yangiliklar toʻpponchani shunday ataydi; kundalik slovakchada **pištoľ** deyiladi (zbraň = qurol). **Vyhrážal sa** pracovníčke strelnou zbraňou. = U bank xodimiga oʻqotar qurol bilan tahdid qildi: tahdid qilingan odam oʻzbekchadagi kabi «kimga?» shaklida keladi. **Nikto nebol zranený.** = Hech kim jarohatlanmadi. (**zraniť** = jarohatlamoq)"
+  },
+  "b1-u8-l9.financna-hotovost.en": {
+    "en": "cash (formal)",
+    "t": "naqd pul mablagʻi (rasmiy)"
+  },
+  "b1-u8-l9.financna-hotovost.note": {
+    "en": "The serious press's word for **peniaze** in cash. You know **hotovosť**: platiť v hotovosti.",
+    "t": "Jiddiy matbuot naqd **peniaze** (pul) ni shunday ataydi. **hotovosť** ni bilasiz: platiť v hotovosti = naqd pulda toʻlamoq."
+  },
+  "b1-u8-l9.choice-ktora-veta-je-zo.question": {
+    "en": "Which sentence is from the serious daily?",
+    "t": "Qaysi gap jiddiy gazetadan olingan?"
+  },
+  "b1-u8-l9.choice-ktora-veta-je-zo.why": {
+    "en": "The serious press uses formal words, **páchateľ** for lupič and **strelná zbraň** for pištoľ, and no exclamation marks.",
+    "t": "Jiddiy matbuot rasmiy soʻzlarni ishlatadi: lupič oʻrniga **páchateľ**, pištoľ oʻrniga **strelná zbraň**; undov belgilari ham yoʻq."
+  },
+  "b1-u8-l9.build-pachatel-sa-vyhrazal.prompt": {
+    "en": "A serious daily: “The offender threatened the clerk with a firearm.”",
+    "t": "Jiddiy gazeta: «Jinoyatchi bank xodimiga oʻqotar qurol bilan tahdid qildi.»"
+  },
+  "b1-u8-l9.build-pachatel-sa-vyhrazal.traps": {
+    "en": [
+      "A serious daily calls the person who did it **páchateľ**, the offender. Lupič is the everyday word.",
+      "The news says **strelnou zbraňou**, a firearm. Pištoľ is the everyday word.",
+      "**Vyhrážať sa** takes the person threatened in the to-whom form: **pracovníčke**."
+    ],
+    "t": [
+      "Jiddiy gazeta ishni qilgan odamni **páchateľ** (jinoyatchi) deb ataydi. Lupič — kundalik soʻz.",
+      "Yangiliklarda **strelnou zbraňou** (oʻqotar qurol bilan) deyiladi. Pištoľ — kundalik soʻz.",
+      "**Vyhrážať sa** tahdid qilingan odamni «kimga?» shaklida oladi: **pracovníčke**."
+    ]
+  },
+  "b1-u8-l9.obava.en": {
+    "en": "fear, concern",
+    "t": "xavotir, qoʻrquv"
+  },
+  "b1-u8-l9.obava.note": {
+    "en": "You know **mať obavy** from unit 3. In the news, obava is formal for **strach** (fear): **v obave o svoj život** = in fear for one's life; in everyday speech, mala strach. The verb **obávať sa** gives the polite **Obávam sa, že…** = I'm afraid that…",
+    "t": "**mať obavy** ni 3-boʻlimdan bilasiz. Yangiliklarda obava — **strach** (qoʻrquv) ning rasmiy sinonimi: **v obave o svoj život** = hayotidan xavotirlanib; kundalik nutqda — mala strach (qoʻrqdi). **obávať sa** feʼlidan xushmuomala ibora chiqadi: **Obávam sa, že…** = Qoʻrqamanki, …"
+  },
+  "b1-u8-l9.fill-v-obave-o-svoj.en": {
+    "en": "Fearing for her life, the bank clerk gave him the money.",
+    "t": "Bank xodimi hayotidan xavotirlanib, unga pulni berdi."
+  },
+  "b1-u8-l9.fill-v-obave-o-svoj.why": {
+    "en": "**V** takes the locative: obava → v **obave**, like v Žiline.",
+    "t": "**V** lokál bilan keladi: obava → v **obave**, v Žiline kabi."
+  },
+  "b1-u8-l9.fill-nikto-nebol-zraneny.en": {
+    "en": "Nobody was hurt in the robbery.",
+    "t": "Talonchilik paytida hech kim jarohatlanmadi."
+  },
+  "b1-u8-l9.fill-nikto-nebol-zraneny.why": {
+    "en": "**Nikto** (nobody) goes with the masculine singular: nebol nikto **zranený** (from zraniť, to injure).",
+    "t": "**Nikto** (hech kim) erkak jinsi birlik bilan keladi: nebol nikto **zranený** (zraniť, jarohatlamoq feʼlidan)."
+  },
+  "b1-u8-l9.build-lupic-utiekol.prompt": {
+    "en": "The robber got away with the money.",
+    "t": "Talonchi pul bilan qochib ketdi."
+  },
+  "b1-u8-l9.build-lupic-utiekol.traps": {
+    "en": [
+      "**S** takes the with form: peniaze → s **peniazmi**.",
+      "Lupič is a man: **utiekol**. Utiecť has its own past: utiekol, utiekla."
+    ],
+    "t": [
+      "**S** «bilan» shaklini talab qiladi: peniaze → s **peniazmi**.",
+      "Lupič — erkak: **utiekol**. Utiecť ning oʻtgan zamoni oʻziga xos: utiekol, utiekla."
+    ]
+  },
+  "b1-u8-l9.fill-pachatel-utiekol-s.en": {
+    "en": "The offender got away with the cash.",
+    "t": "Jinoyatchi naqd pul mablagʻi bilan qochib ketdi."
+  },
+  "b1-u8-l9.fill-pachatel-utiekol-s.why": {
+    "en": "A serious daily keeps to formal words: **páchateľ** (the offender) goes with finančná hotovosť. Lupič utiekol s peniazmi is how a tabloid or a friend would put it.",
+    "t": "Jiddiy gazeta rasmiy soʻzlardan chiqmaydi: finančná hotovosť bilan birga **páchateľ** (jinoyatchi) keladi. Lupič utiekol s peniazmi — sariq gazeta yoki doʻst shunday aytadi."
+  },
+  "b1-u8-l9.choice-formal-penazi.question": {
+    "en": "In a serious daily, what's the word for peniaze?",
+    "t": "Jiddiy gazetada peniaze oʻrniga qaysi soʻz ishlatiladi?"
+  },
+  "b1-u8-l9.speak-nikto-nebol-zraneny.en": {
+    "en": "Nobody was hurt.",
+    "t": "Hech kim jarohatlanmadi."
+  },
+  "b1-u8-l9.build-radsej-citam-seriozne.prompt": {
+    "en": "Lucia: “I prefer reading serious news, because the tabloids scare people.”",
+    "t": "Lusiya: «Men jiddiy yangiliklarni oʻqishni afzal koʻraman, chunki sariq matbuot odamlarni qoʻrqitadi.»"
+  },
+  "b1-u8-l9.build-radsej-citam-seriozne.traps": {
+    "en": [
+      "The reason follows **lebo** (because). Preto (so, that's why) brings in a result.",
+      "People are the object of straší, and the object form of ľudia is **ľudí**."
+    ],
+    "t": [
+      "Sabab **lebo** (chunki) dan keyin keladi. Preto (shuning uchun) natijani bildiradi.",
+      "Odamlar — straší ning toʻldiruvchisi, ľudia ning toʻldiruvchi shakli esa **ľudí**."
+    ]
+  },
+  "b1-u8-l9.build-lupic-kricial-na.answers": {
+    "en": [
+      "The robber shouted at the clerk to give him the money.",
+      "The robber was shouting at the clerk to give him the money.",
+      "The robber shouted at the bank clerk to give him the money."
+    ],
+    "t": [
+      "Talonchi xodimga baqirib, pulni berishni talab qildi.",
+      "Talonchi bank xodimiga baqirib, pulni berishni talab qildi.",
+      "Talonchi xodimga pulni ber, deb baqirdi.",
+      "Talonchi bank xodimiga pulni ber, deb baqirdi."
+    ]
+  },
+  "b1-u8-l9.build-lupic-kricial-na.distractors": {
+    "en": [
+      "asked"
+    ],
+    "t": [
+      "soʻradi"
+    ]
+  },
+  "b1-u8-l10.titleEn": {
+    "en": "Crimes and criminals",
+    "t": "Jinoyatlar va jinoyatchilar"
+  },
+  "b1-u8-l10.zlocin.en": {
+    "en": "crime",
+    "t": "jinoyat"
+  },
+  "b1-u8-l10.zlocin.note": {
+    "en": "A criminal is a **zločinec**. The law and the police say **trestný čin** (criminal offence).",
+    "t": "Jinoyatchi — **zločinec**. Qonun va politsiya tilida **trestný čin** (jinoiy qilmish) deyiladi."
+  },
+  "b1-u8-l10.trestny-cin.en": {
+    "en": "criminal offence",
+    "t": "jinoiy qilmish, jinoyat"
+  },
+  "b1-u8-l10.trestny-cin.note": {
+    "en": "**trestný** comes from **trest**, a punishment: a deed the law punishes. **podľa štatistík** = according to the statistics.",
+    "t": "**trestný** soʻzi **trest** (jazo) dan: qonun jazolaydigan qilmish. **podľa štatistík** = statistikaga koʻra."
+  },
+  "b1-u8-l10.kradez-zlodej-lupez-lupic.en": {
+    "en": "theft – thief, robbery – robber",
+    "t": "oʻgʻirlik – oʻgʻri, talonchilik – talonchi"
+  },
+  "b1-u8-l10.kradez-zlodej-lupez-lupic.note": {
+    "en": "The crime and the person who commits it. A **lupič** takes by force or threat; a **zlodej** just takes.",
+    "t": "Jinoyat va uni sodir etgan odam. **lupič** kuch ishlatib yoki qoʻrqitib tortib oladi; **zlodej** esa shunchaki oladi."
+  },
+  "b1-u8-l10.fill-kto-kradne-je.en": {
+    "en": "Someone who steals is a thief.",
+    "t": "Oʻgʻirlik qiladigan odam — oʻgʻri."
+  },
+  "b1-u8-l10.fill-kto-kradne-je.why": {
+    "en": "You need the person: **zlodej**. Krádež is the crime itself, the theft, and lúpež is a robbery.",
+    "t": "Bu yerda odam kerak: **zlodej**. Krádež — jinoyatning oʻzi, oʻgʻirlik; lúpež esa — talonchilik."
+  },
+  "b1-u8-l10.podvodnik.en": {
+    "en": "fraudster",
+    "t": "firibgar"
+  },
+  "b1-u8-l10.podvodnik.note": {
+    "en": "From **podvod**, a scam: the e-shop that took Marek in was run by podvodníci.",
+    "t": "**podvod** (firibgarlik) soʻzidan: Marekni aldagan internet-doʻkonni podvodníci (firibgarlar) yuritgan."
+  },
+  "b1-u8-l10.vrazda-vrah.en": {
+    "en": "murder – murderer",
+    "t": "qotillik – qotil"
+  },
+  "b1-u8-l10.vrazda-vrah.note": {
+    "en": "Lucia's mum's favourite detective novels always start with a **vražda**. A kidnapping is an **únos**, the kidnapper an **únosca**.",
+    "t": "Lusiyaning oyisi yaxshi koʻradigan detektiv romanlar doim qotillik (**vražda**) bilan boshlanadi. Odam oʻgʻirlash — **únos**, odam oʻgʻirlovchi — **únosca**."
+  },
+  "b1-u8-l10.choice-mama-najradsej-cita.question": {
+    "en": "What does Lucia's mum like reading?",
+    "t": "Lusiyaning oyisi nimani oʻqishni yaxshi koʻradi?"
+  },
+  "b1-u8-l10.choice-mama-najradsej-cita.options": {
+    "en": [
+      "Detective novels: she always wants to know who the murderer is.",
+      "The newspaper: she wants to know about every crime.",
+      "Love stories with a happy ending."
+    ],
+    "t": [
+      "Detektiv romanlarni: u doim qotil kimligini bilishni xohlaydi.",
+      "Gazetani: u har bir jinoyat haqida bilishni xohlaydi.",
+      "Baxtli yakunlanadigan sevgi hikoyalarini."
+    ]
+  },
+  "b1-u8-l10.match-zlodej.pairs": {
+    "en": [
+      "thief",
+      "robber",
+      "fraudster",
+      "murderer",
+      "criminal"
+    ],
+    "t": [
+      "oʻgʻri",
+      "talonchi",
+      "firibgar",
+      "qotil",
+      "jinoyatchi"
+    ]
+  },
+  "b1-u8-l10.kradez-bicykla.en": {
+    "en": "bike theft",
+    "t": "velosiped oʻgʻirligi"
+  },
+  "b1-u8-l10.kradez-bicykla.note": {
+    "en": "After **krádež**, the thing stolen goes in the genitive: krádež bicykla, krádež peňazí. After **lúpež**, the place robbed: lúpež banky, or with an adjective, **banková** lúpež.",
+    "t": "**krádež** dan keyin oʻgʻirlangan narsa genitívda keladi: krádež bicykla (velosiped oʻgʻirligi), krádež peňazí (pul oʻgʻirligi). **lúpež** dan keyin — talangan joy: lúpež banky yoki sifat bilan: **banková** lúpež (bank talonchiligi)."
+  },
+  "b1-u8-l10.fill-v-lete-je-v-meste.en": {
+    "en": "In summer there are more bike thefts in town.",
+    "t": "Yozda shaharda velosiped oʻgʻirliklari koʻproq boʻladi."
+  },
+  "b1-u8-l10.fill-v-lete-je-v-meste.why": {
+    "en": "The thing stolen goes in the genitive; in the plural, masculine **-ov**: krádeží **bicyklov**.",
+    "t": "Oʻgʻirlangan narsa genitívda keladi; koʻplikda erkak jinsi **-ov** oladi: krádeží **bicyklov**."
+  },
+  "b1-u8-l10.build-obavam-sa-ze.prompt": {
+    "en": "Emma: “I'm afraid I won't see that bike again.”",
+    "t": "Emma: «Qoʻrqamanki, u velosipedni boshqa koʻrmayman.»"
+  },
+  "b1-u8-l10.build-obavam-sa-ze.traps": {
+    "en": [
+      "**Obávať sa** comes with sa, like bojím sa: obávam **sa**.",
+      "Bicykel is masculine: **ten** bicykel."
+    ],
+    "t": [
+      "**Obávať sa** sa bilan keladi, bojím sa kabi: obávam **sa**.",
+      "Bicykel erkak jinsida: **ten** bicykel."
+    ]
+  },
+  "b1-u8-l10.fill-bankova-lupez.en": {
+    "en": "There was a bank robbery in Petržalka yesterday.",
+    "t": "Kecha Petrjalkada bank talonchiligi sodir boʻldi."
+  },
+  "b1-u8-l10.fill-bankova-lupez.why": {
+    "en": "Before a noun you need an adjective: banka → **banková** lúpež, like zub → zubný lekár.",
+    "t": "Ot oldida sifat kerak: banka → **banková** lúpež, zub → zubný lekár kabi. Oʻzbekchada esa ikki ot yonma-yon keladi: bank talonchiligi."
+  },
+  "b1-u8-l10.build-kradez-je-trestny.prompt": {
+    "en": "Theft is a criminal offence.",
+    "t": "Oʻgʻirlik — jinoiy qilmish."
+  },
+  "b1-u8-l10.build-kradez-je-trestny.traps": {
+    "en": [
+      "Before **čin** you need the adjective: **trestný** čin. Trest is the punishment itself.",
+      "Čin is masculine, so the adjective ends in **-ý**: **trestný** čin."
+    ],
+    "t": [
+      "**čin** oldidan sifat kerak: **trestný** čin. Trest — jazoning oʻzi.",
+      "Čin erkak jinsida, shuning uchun sifat **-ý** bilan tugaydi: **trestný** čin."
+    ]
+  },
+  "b1-u8-l10.choice-policia-hlada.question": {
+    "en": "Lucia writes: „Polícia hľadá ___, ktorý ukradol dvadsať bicyklov.“ Which word fits?",
+    "t": "Lusiya yozyapti: «Polícia hľadá ___, ktorý ukradol dvadsať bicyklov.» Qaysi soʻz mos keladi?"
+  },
+  "b1-u8-l10.choice-policia-hlada.why": {
+    "en": "The police are looking for a person, so **zlodej**, in the object form: hľadá **zlodeja**. Krádež and podvod are crimes, not people.",
+    "t": "Politsiya odamni qidiryapti, shuning uchun **zlodej**, toʻldiruvchi shaklida: hľadá **zlodeja**. Krádež va podvod — jinoyatlar, odamlar emas."
+  },
+  "b1-u8-l10.speak-kto-je-vrah.en": {
+    "en": "Who's the murderer?",
+    "t": "Qotil kim?"
+  },
+  "b1-u8-l10.build-z-galerie-v-nitre.answers": {
+    "en": [
+      "An old painting was stolen from a gallery in Nitra.",
+      "An old painting has been stolen from a gallery in Nitra.",
+      "They stole an old painting from a gallery in Nitra.",
+      "Someone stole an old painting from a gallery in Nitra."
+    ],
+    "t": [
+      "Nitradagi galereyadan eski rasm oʻgʻirlandi.",
+      "Nitradagi galereyadan eski rasmni oʻgʻirlab ketishdi.",
+      "Nitradagi bir galereyadan eski rasm oʻgʻirlangan.",
+      "Kimdir Nitradagi galereyadan eski rasmni oʻgʻirlab ketdi."
+    ]
+  },
+  "b1-u8-l10.build-z-galerie-v-nitre.distractors": {
+    "en": [
+      "new",
+      "bought"
+    ],
+    "t": [
+      "yangi",
+      "sotildi"
+    ]
+  },
+  "b1-u8-l10.build-podla-statistik.answers": {
+    "en": [
+      "According to statistics, the most common crime is theft.",
+      "According to the statistics, the most common crime is theft.",
+      "According to statistics, the most common criminal offence is theft."
+    ],
+    "t": [
+      "Statistikaga koʻra, eng koʻp uchraydigan jinoyat oʻgʻirlikdir.",
+      "Statistikaga koʻra, eng keng tarqalgan jinoyat oʻgʻirlikdir.",
+      "Statistik maʼlumotlarga koʻra, eng koʻp uchraydigan jinoyat oʻgʻirlikdir.",
+      "Statistikaga koʻra, eng koʻp uchraydigan jinoyat — oʻgʻirlik."
+    ]
+  },
+  "b1-u8-l10.build-podla-statistik.distractors": {
+    "en": [
+      "murder",
+      "rarest"
+    ],
+    "t": [
+      "qotillik",
+      "kam"
+    ]
+  },
+  "b1-u8-l11.titleEn": {
+    "en": "In court",
+    "t": "Sudda"
+  },
+  "b1-u8-l11.sud.en": {
+    "en": "court",
+    "t": "sud"
+  },
+  "b1-u8-l11.sud.note": {
+    "en": "**na súde** = in court. Lucia is writing a **článok** about scams, so she went to see a trial.",
+    "t": "**na súde** = sudda. Lusiya firibgarliklar haqida maqola (**článok**) yozyapti, shuning uchun sud majlisini koʻrgani bordi."
+  },
+  "b1-u8-l11.sudca.en": {
+    "en": "judge",
+    "t": "sudya"
+  },
+  "b1-u8-l11.sudca.note": {
+    "en": "Like kolega: sudca, so sudcom, dvaja sudcovia.",
+    "t": "kolega kabi oʻzgaradi: sudca, so sudcom, dvaja sudcovia."
+  },
+  "b1-u8-l11.pravnik.en": {
+    "en": "lawyer",
+    "t": "huquqshunos"
+  },
+  "b1-u8-l11.pravnik.note": {
+    "en": "You know **právnik** from unit 1. In court the accused man's lawyer is his **obhajca**; the **prokurátor** accuses him. The law itself is the **zákon**.",
+    "t": "**právnik** ni 1-boʻlimdan bilasiz. Sudda ayblanuvchining huquqshunosi — uning himoyachisi (**obhajca**); **prokurátor** (prokuror) esa uni ayblaydi. Qonunning oʻzi — **zákon**."
+  },
+  "b1-u8-l11.choice-kto-rozhoduje.question": {
+    "en": "Who decides in court?",
+    "t": "Sudda kim qaror chiqaradi?"
+  },
+  "b1-u8-l11.choice-co-robil-muz.question": {
+    "en": "What did the man in court do?",
+    "t": "Suddagi erkak nima qilgan?"
+  },
+  "b1-u8-l11.choice-co-robil-muz.options": {
+    "en": [
+      "He phoned old people, pretended to be their grandson and asked them for money.",
+      "He stole money from his grandmother.",
+      "He sold old people a phone."
+    ],
+    "t": [
+      "Keksa odamlarga qoʻngʻiroq qilib, oʻzini ularning nevarasi deb tanishtirgan va ulardan pul soʻragan.",
+      "Buvisidan pul oʻgʻirlagan.",
+      "Keksa odamlarga telefon sotgan."
+    ]
+  },
+  "b1-u8-l11.obvineny-z-podvodu.en": {
+    "en": "charged with fraud",
+    "t": "firibgarlikda ayblangan"
+  },
+  "b1-u8-l11.obvineny-z-podvodu.note": {
+    "en": "**obviniť niekoho z niečoho** = to charge someone with something: **z** + the genitive.",
+    "t": "**obviniť niekoho z niečoho** = kimnidir biror narsada ayblamoq: **z** + genitív. Oʻzbekchada «-da» bilan: firibgarlikda ayblamoq."
+  },
+  "b1-u8-l11.fill-muz-bol-obvineny.en": {
+    "en": "The man was charged with fraud.",
+    "t": "Erkak firibgarlikda ayblandi."
+  },
+  "b1-u8-l11.fill-muz-bol-obvineny.why": {
+    "en": "**Obviniť z** takes the genitive, like every z: podvod → z **podvodu**.",
+    "t": "**Obviniť z** genitív bilan keladi, har qanday z kabi: podvod → z **podvodu**."
+  },
+  "b1-u8-l11.svedcit.en": {
+    "en": "to testify",
+    "t": "guvohlik bermoq"
+  },
+  "b1-u8-l11.svedcit.note": {
+    "en": "You know **svedok** (witness) from A2, when pán Kováč questioned every witness about the missing cake. **svedčiť proti niekomu** = to testify against someone, with the to-whom form.",
+    "t": "**svedok** (guvoh) ni A2 dan bilasiz: janob Kovach yoʻqolgan tort haqida har bir guvohni soʻroq qilgan edi. **svedčiť proti niekomu** = kimgadir qarshi guvohlik bermoq, oʻzbekchadagi «…ga qarshi» kabi «kimga?» shakli bilan."
+  },
+  "b1-u8-l11.build-proti-nemu-svedcili.prompt": {
+    "en": "Two witnesses testified against him.",
+    "t": "Unga qarshi ikki guvoh guvohlik berdi."
+  },
+  "b1-u8-l11.build-proti-nemu-svedcili.traps": {
+    "en": [
+      "After a preposition, on becomes **nemu**, with n-: proti **nemu**.",
+      "Counting men: **dvaja** svedkovia. Dva is for things."
+    ],
+    "t": [
+      "Predlogdan keyin on n- bilan **nemu** boʻladi: proti **nemu**.",
+      "Erkaklarni sanaganda: **dvaja** svedkovia. Dva — narsalar uchun."
+    ]
+  },
+  "b1-u8-l11.vinny.en": {
+    "en": "guilty",
+    "t": "aybdor"
+  },
+  "b1-u8-l11.vinny.note": {
+    "en": "Its opposite is **nevinný**, innocent. **uznať za vinného** = to find guilty. The verdict is the **rozsudok**.",
+    "t": "Uning aksi — **nevinný**, aybsiz. **uznať za vinného** = aybdor deb topmoq. Sud qarori — **rozsudok** (hukm)."
+  },
+  "b1-u8-l11.fill-sud-ho-uznal.en": {
+    "en": "The court found him guilty.",
+    "t": "Sud uni aybdor deb topdi."
+  },
+  "b1-u8-l11.fill-sud-ho-uznal.why": {
+    "en": "**Za** here takes the object form, and for a man the adjective ends in **-ého**, like nového kamaráta: za **vinného**.",
+    "t": "Bu yerda **Za** toʻldiruvchi shaklini talab qiladi, erkak uchun sifat esa **-ého** bilan tugaydi, nového kamaráta kabi: za **vinného**."
+  },
+  "b1-u8-l11.odsudit.en": {
+    "en": "to sentence, to convict",
+    "t": "hukm qilmoq"
+  },
+  "b1-u8-l11.odsudit.note": {
+    "en": "**odsúdiť na** + the time: Odsúdili ho na dva roky **väzenia** (prison). That's his **trest**, his sentence; a milder one is a **pokuta**, a fine.",
+    "t": "**odsúdiť na** + muddat: Odsúdili ho na dva roky **väzenia** (qamoq). = Uni ikki yil qamoq jazosiga hukm qilishdi. Bu — uning jazosi (**trest**); yengilrogʻi — jarima (**pokuta**)."
+  },
+  "b1-u8-l11.build-odsudili-ho-na.prompt": {
+    "en": "He was sentenced to two years in prison.",
+    "t": "Uni ikki yil qamoq jazosiga hukm qilishdi."
+  },
+  "b1-u8-l11.build-odsudili-ho-na.traps": {
+    "en": [
+      "Two years **of** prison: the genitive, **väzenia**.",
+      "With dva, tri, štyri the noun is plural: dva **roky**. Rokov is for five and up."
+    ],
+    "t": [
+      "Ikki yillik qamoq: genitív, **väzenia**.",
+      "dva, tri, štyri bilan ot koʻplikda keladi: dva **roky**. Rokov — beshdan boshlab."
+    ]
+  },
+  "b1-u8-l11.choice-nikto-nie-je-nad.question": {
+    "en": "What does this mean?",
+    "t": "Bu nimani anglatadi?"
+  },
+  "b1-u8-l11.choice-nikto-nie-je-nad.options": {
+    "en": [
+      "Nobody is above the law.",
+      "Nobody knows the law.",
+      "Nobody likes the law."
+    ],
+    "t": [
+      "Hech kim qonundan ustun emas.",
+      "Hech kim qonunni bilmaydi.",
+      "Hech kim qonunni yoqtirmaydi."
+    ]
+  },
+  "b1-u8-l11.match-sud.pairs": {
+    "en": [
+      "court",
+      "judge",
+      "lawyer",
+      "guilty",
+      "punishment"
+    ],
+    "t": [
+      "sud",
+      "sudya",
+      "huquqshunos",
+      "aybdor",
+      "jazo"
+    ]
+  },
+  "b1-u8-l11.speak-sud-ho-uznal.en": {
+    "en": "The court found him guilty.",
+    "t": "Sud uni aybdor deb topdi."
+  },
+  "b1-u8-l11.build-podla-mna-je-to.prompt": {
+    "en": "Lucia: “In my opinion it's the right verdict, because he lied to old people.”",
+    "t": "Lusiya: «Menimcha, bu toʻgʻri hukm, chunki u keksa odamlarga yolgʻon gapirgan.»"
+  },
+  "b1-u8-l11.build-podla-mna-je-to.traps": {
+    "en": [
+      "Lying to someone is klamať + the to-whom form: klamal **starým** ľuďom.",
+      "He did it before the trial, so the past: **klamal**."
+    ],
+    "t": [
+      "Kimgadir yolgʻon gapirish — klamať + «kimga?» shakli, oʻzbekchadagi kabi: klamal **starým** ľuďom.",
+      "U buni suddan oldin qilgan, shuning uchun oʻtgan zamon: **klamal**."
+    ]
+  },
+  "b1-u8-l11.build-obhajca-tvrdil.answers": {
+    "en": [
+      "The defence lawyer claimed that the man was innocent.",
+      "The defence lawyer claimed the man was innocent.",
+      "The lawyer claimed that the man was innocent.",
+      "The lawyer claimed the man was innocent."
+    ],
+    "t": [
+      "Himoyachi erkak aybsiz ekanini daʼvo qildi.",
+      "Advokat erkak aybsiz ekanini daʼvo qildi.",
+      "Himoyachi u erkakni aybsiz deb daʼvo qildi.",
+      "Advokat u erkakni aybsiz deb daʼvo qildi."
+    ]
+  },
+  "b1-u8-l11.build-obhajca-tvrdil.distractors": {
+    "en": [
+      "admitted",
+      "guilty"
+    ],
+    "t": [
+      "aybdor",
+      "sudya"
+    ]
+  },
+  "b1-u8-l12.titleEn": {
+    "en": "Passive participles",
+    "t": "Majhul sifatdoshlar"
+  },
+  "b1-u8-l12.grammar-participles-any-verb.title": {
+    "en": "Participles from any verb",
+    "t": "Har qanday feʼldan sifatdosh"
+  },
+  "b1-u8-l12.grammar-participles-any-verb.body": {
+    "en": [
+      "From A2 you know uvarený and umytý: a verb turned into an adjective, for what has been done to something. They can be made from almost any verb that takes an object: **-ať → -aný**, **-iť → -ený**, and short verbs and verbs in **-núť** take **-tý**: ukradnúť → ukradnu**tý**, zatknúť (to arrest) → zatknu**tý**.",
+      "The noun for the action is made from the same stem, with -ie: zatknut**ý** → zatknut**ie** (an arrest), obvinen**ý** → obvinen**ie** (a charge), vlámať sa → vláman**ie** (a break-in)."
+    ],
+    "t": [
+      "A2 dan uvarený va umytý ni bilasiz: biror narsaga nima qilinganini bildiradigan, sifatga aylangan feʼl. Ular toʻldiruvchi oladigan deyarli har qanday feʼldan yasaladi: **-ať → -aný**, **-iť → -ený**, qisqa feʼllar va **-núť** bilan tugaydigan feʼllar esa **-tý** oladi: ukradnúť → ukradnu**tý**, zatknúť (hibsga olmoq) → zatknu**tý**. Oʻzbekchadagi -(i)lgan kabi: oʻgʻirlangan, hibsga olingan.",
+      "Harakatning nomi ham shu oʻzakdan -ie bilan yasaladi: zatknut**ý** → zatknut**ie** (hibsga olish), obvinen**ý** → obvinen**ie** (ayblov), vlámať sa → vláman**ie** (buzib kirish)."
+    ]
+  },
+  "b1-u8-l12.grammar-participles-any-verb.table.head": {
+    "en": [
+      "verb",
+      "participle"
+    ],
+    "t": [
+      "feʼl",
+      "sifatdosh"
+    ]
+  },
+  "b1-u8-l12.grammar-participles-any-verb.table.rows": {
+    "en": [
+      [
+        "spáchať (to commit)",
+        "spách**aný**"
+      ],
+      [
+        "vypátrať (to track down)",
+        "vypátr**aný**"
+      ],
+      [
+        "poškodiť",
+        "poškod**ený**"
+      ],
+      [
+        "chytiť (to catch)",
+        "chyt**ený**"
+      ],
+      [
+        "obviniť",
+        "obvin**ený**"
+      ],
+      [
+        "ukradnúť",
+        "ukradn**utý**"
+      ],
+      [
+        "zatknúť",
+        "zatkn**utý**"
+      ],
+      [
+        "zabiť (to kill)",
+        "zab**itý**"
+      ]
+    ],
+    "t": [
+      [
+        "spáchať (sodir etmoq)",
+        "spách**aný**"
+      ],
+      [
+        "vypátrať (izlab topmoq)",
+        "vypátr**aný**"
+      ],
+      [
+        "poškodiť",
+        "poškod**ený**"
+      ],
+      [
+        "chytiť (qoʻlga olmoq)",
+        "chyt**ený**"
+      ],
+      [
+        "obviniť",
+        "obvin**ený**"
+      ],
+      [
+        "ukradnúť",
+        "ukradn**utý**"
+      ],
+      [
+        "zatknúť",
+        "zatkn**utý**"
+      ],
+      [
+        "zabiť (oʻldirmoq)",
+        "zab**itý**"
+      ]
+    ]
+  },
+  "b1-u8-l12.grammar-participles-any-verb.examples": {
+    "en": [
+      "The lock was damaged.",
+      "The police announced a man's arrest."
+    ],
+    "t": [
+      "Qulf buzilgan edi.",
+      "Politsiya bir erkakning hibsga olinganini maʼlum qildi."
+    ]
+  },
+  "b1-u8-l12.grammar-participle-before-noun.title": {
+    "en": "Before the noun: ukradnutý bicykel",
+    "t": "Ot oldida: ukradnutý bicykel"
+  },
+  "b1-u8-l12.grammar-participle-before-noun.body": {
+    "en": [
+      "A participle before a noun says what a ktorý sentence says, in fewer words: bicykel, ktorý ukradli → **ukradnutý** bicykel. The news and the police like it.",
+      "It agrees like an adjective: ukradnut**á** taška, ukradnut**é** auto, ukradnut**é** bicykle, and **-í** for men: zatknut**í** muži."
+    ],
+    "t": [
+      "Ot oldidagi sifatdosh ktorý bilan tuzilgan gap aytadigan narsani qisqaroq aytadi: bicykel, ktorý ukradli → **ukradnutý** bicykel. Oʻzbekchada ham shunday: oʻgʻirlab ketilgan velosiped. Yangiliklar va politsiya uni yaxshi koʻradi.",
+      "U sifat kabi moslashadi: ukradnut**á** taška, ukradnut**é** auto, ukradnut**é** bicykle, erkaklar uchun esa **-í**: zatknut**í** muži."
+    ]
+  },
+  "b1-u8-l12.grammar-participle-before-noun.table.head": {
+    "en": [
+      "with ktorý",
+      "with a participle"
+    ],
+    "t": [
+      "ktorý bilan",
+      "sifatdosh bilan"
+    ]
+  },
+  "b1-u8-l12.grammar-participle-before-noun.table.rows": {
+    "en": [
+      [
+        "bicykel, ktorý ukradli",
+        "**ukradnutý** bicykel"
+      ],
+      [
+        "dvere, ktoré poškodili",
+        "**poškodené** dvere"
+      ],
+      [
+        "muž, ktorého zatkli",
+        "**zatknutý** muž"
+      ],
+      [
+        "okno, ktoré niekto rozbil",
+        "**rozbité** okno"
+      ]
+    ],
+    "t": [
+      [
+        "bicykel, ktorý ukradli",
+        "**ukradnutý** bicykel"
+      ],
+      [
+        "dvere, ktoré poškodili",
+        "**poškodené** dvere"
+      ],
+      [
+        "muž, ktorého zatkli",
+        "**zatknutý** muž"
+      ],
+      [
+        "okno, ktoré niekto rozbil",
+        "**rozbité** okno"
+      ]
+    ]
+  },
+  "b1-u8-l12.grammar-participle-before-noun.examples": {
+    "en": [
+      "The police have returned stolen bikes to their owners.",
+      "The arrested man was selling bikes online."
+    ],
+    "t": [
+      "Politsiya oʻgʻirlangan velosipedlarni egalariga qaytardi.",
+      "Hibsga olingan erkak velosipedlarni internetda sotayotgan edi."
+    ]
+  },
+  "b1-u8-l12.fill-policia-nasla.en": {
+    "en": "The police have found the stolen bike.",
+    "t": "Politsiya oʻgʻirlangan velosipedni topdi."
+  },
+  "b1-u8-l12.fill-policia-nasla.why": {
+    "en": "Bicykel is masculine, so the participle before it ends in **-ý**: **ukradnutý** bicykel.",
+    "t": "Bicykel erkak jinsida, shuning uchun uning oldidagi sifatdosh **-ý** bilan tugaydi: **ukradnutý** bicykel."
+  },
+  "b1-u8-l12.choice-zatknuty-muz.question": {
+    "en": "Which one means “the arrested man”?",
+    "t": "Qaysi biri «hibsga olingan erkak» degani?"
+  },
+  "b1-u8-l12.choice-zatknuty-muz.why": {
+    "en": "Before a noun, the participle: zatknúť → **zatknutý** muž. Zatknutie is the noun, the arrest.",
+    "t": "Ot oldida sifatdosh keladi: zatknúť → **zatknutý** muž. Zatknutie — ot, hibsga olish."
+  },
+  "b1-u8-l12.fill-v-pivnici-boli.en": {
+    "en": "The cellar door had been damaged.",
+    "t": "Yertoʻladagi omborxonaning eshigi buzilgan edi."
+  },
+  "b1-u8-l12.fill-v-pivnici-boli.why": {
+    "en": "**Dvere** is plural only, so the participle takes the plural **-é**: **poškodené** dvere.",
+    "t": "**Dvere** faqat koʻplikda ishlatiladi, shuning uchun sifatdosh koʻplikdagi **-é** ni oladi: **poškodené** dvere."
+  },
+  "b1-u8-l12.build-ukradnute-bicykle-su.prompt": {
+    "en": "The stolen bikes are at the police station.",
+    "t": "Oʻgʻirlangan velosipedlar politsiyada."
+  },
+  "b1-u8-l12.build-ukradnute-bicykle-su.traps": {
+    "en": [
+      "Bicykle are things, not men, so the plural ends in **-é**: **ukradnuté** bicykle. -í is only for men.",
+      "**Na** answering where takes the locative: na **polícii**."
+    ],
+    "t": [
+      "Bicykle — erkaklar emas, narsalar, shuning uchun koʻplik **-é** bilan tugaydi: **ukradnuté** bicykle. -í faqat erkaklar uchun.",
+      "«Qayerda?» ga javob boʻlgan **Na** lokál bilan keladi: na **polícii**."
+    ]
+  },
+  "b1-u8-l12.grammar-participle-imperfective.title": {
+    "en": "Being done, or done: vyšetrovaný, vyšetrený",
+    "t": "Qilinmoqda yoki qilindi: vyšetrovaný, vyšetrený"
+  },
+  "b1-u8-l12.grammar-participle-imperfective.body": {
+    "en": [
+      "Imperfective verbs make participles too, for something still going on: vyšetrovať (to investigate) → **vyšetrovaný**, hľadať → **hľadaný** (wanted), súdiť → **súdený** (on trial). The perfective one says it's done: vyšetriť → **vyšetrený**, nájsť → **nájdený**, odsúdiť → **odsúdený**.",
+      "**Prípad** (the case) je ešte vyšetrovaný: the police haven't finished. **Hľadaný** muž: they're still looking for him."
+    ],
+    "t": [
+      "Tugallanmagan feʼllar ham sifatdosh yasaydi, hali davom etayotgan ish uchun: vyšetrovať (tergov qilmoq) → **vyšetrovaný**, hľadať → **hľadaný** (qidiruvdagi), súdiť → **súdený** (sud qilinayotgan). Tugallangan feʼldan yasalgani ish bitganini aytadi: vyšetriť → **vyšetrený**, nájsť → **nájdený**, odsúdiť → **odsúdený**. Oʻzbekchada ham shunday farq bor: tergov qilinayotgan va tergov qilingan.",
+      "**Prípad** (ish) je ešte vyšetrovaný: politsiya hali tugatmagan. **Hľadaný** muž: uni hali ham qidirishyapti."
+    ]
+  },
+  "b1-u8-l12.grammar-participle-imperfective.table.head": {
+    "en": [
+      "imperfective: going on",
+      "perfective: done"
+    ],
+    "t": [
+      "tugallanmagan: davom etyapti",
+      "tugallangan: bajarilgan"
+    ]
+  },
+  "b1-u8-l12.grammar-participle-imperfective.table.rows": {
+    "en": [
+      [
+        "vyšetro**vaný**",
+        "vyšetr**ený**"
+      ],
+      [
+        "**súdený**",
+        "**od**súdený"
+      ],
+      [
+        "vypoč**úvaný**",
+        "vypoč**utý**"
+      ],
+      [
+        "hľadaný",
+        "nájdený"
+      ]
+    ],
+    "t": [
+      [
+        "vyšetro**vaný**",
+        "vyšetr**ený**"
+      ],
+      [
+        "**súdený**",
+        "**od**súdený"
+      ],
+      [
+        "vypoč**úvaný**",
+        "vypoč**utý**"
+      ],
+      [
+        "hľadaný",
+        "nájdený"
+      ]
+    ]
+  },
+  "b1-u8-l12.grammar-participle-imperfective.examples": {
+    "en": [
+      "The case is still being investigated.",
+      "The bike that was found is at the police station."
+    ],
+    "t": [
+      "Ish hali ham tergov qilinmoqda.",
+      "Topilgan velosiped politsiyada."
+    ]
+  },
+  "b1-u8-l12.fill-fotka-hladaneho.en": {
+    "en": "The police are still looking for him. There's a photo of the wanted man online.",
+    "t": "Politsiya hali ham uni qidiryapti. Internetda qidiruvdagi erkakning surati bor."
+  },
+  "b1-u8-l12.fill-fotka-hladaneho.why": {
+    "en": "They're still looking for him, so the imperfective participle, in the genitive after fotka: **hľadaného** muža. Nájdený would mean they've found him.",
+    "t": "Uni hali ham qidirishyapti, shuning uchun tugallanmagan sifatdosh, fotka dan keyin genitívda: **hľadaného** muža. Nájdený esa uni topishgan degani boʻlardi."
+  },
+  "b1-u8-l12.fill-pripad-je-este.en": {
+    "en": "The case is still being investigated.",
+    "t": "Ish hali ham tergov qilinmoqda."
+  },
+  "b1-u8-l12.fill-pripad-je-este.why": {
+    "en": "**Ešte stále** (still) means it's going on, so the imperfective participle: **vyšetrovaný**. Vyšetrený would mean the investigation is over.",
+    "t": "**Ešte stále** (hali ham) ish davom etayotganini bildiradi, shuning uchun tugallanmagan sifatdosh: **vyšetrovaný**. Vyšetrený esa tergov tugaganini bildirardi."
+  },
+  "b1-u8-l12.fill-policia-oznamila.en": {
+    "en": "The police announced the arrest of a man who had been stealing bikes.",
+    "t": "Politsiya velosipedlarni oʻgʻirlab yurgan erkakning hibsga olinganini maʼlum qildi."
+  },
+  "b1-u8-l12.fill-policia-oznamila.why": {
+    "en": "After oznámila you need a noun, the object: **zatknutie**, made from zatknutý like vyšetrenie from vyšetrený.",
+    "t": "oznámila dan keyin ot, toʻldiruvchi kerak: **zatknutie**, vyšetrený dan vyšetrenie yasalgani kabi zatknutý dan yasalgan."
+  },
+  "b1-u8-l12.fill-vratila-ukradnutu.en": {
+    "en": "The police gave the owner back her stolen bag.",
+    "t": "Politsiya egasiga oʻgʻirlangan sumkasini qaytardi."
+  },
+  "b1-u8-l12.fill-vratila-ukradnutu.why": {
+    "en": "The bag is the object, so taška and its participle both take **-ú**: **ukradnutú** tašku.",
+    "t": "Sumka — toʻldiruvchi, shuning uchun taška ham, uning sifatdoshi ham **-ú** oladi: **ukradnutú** tašku."
+  },
+  "b1-u8-l12.build-na-policii-je-viac.answers": {
+    "en": [
+      "There are over thirty stolen bikes at the police station.",
+      "There are more than thirty stolen bikes at the police station.",
+      "The police have more than thirty stolen bikes."
+    ],
+    "t": [
+      "Politsiyada oʻttizdan ortiq oʻgʻirlangan velosiped bor.",
+      "Politsiyada oʻttizdan koʻp oʻgʻirlangan velosiped bor.",
+      "Politsiyada oʻttiztadan ortiq oʻgʻirlangan velosiped bor."
+    ]
+  },
+  "b1-u8-l12.build-na-policii-je-viac.distractors": {
+    "en": [
+      "thirteen",
+      "bought"
+    ],
+    "t": [
+      "oʻttizta",
+      "sotilgan"
+    ]
+  },
+  "b1-u8-l12.speak-zamok-bol-poskodeny.en": {
+    "en": "The lock was damaged.",
+    "t": "Qulf buzilgan edi."
+  },
+  "b1-u8-l12.build-zatknuty-muz-predaval.prompt": {
+    "en": "The arrested man was selling stolen bikes online.",
+    "t": "Hibsga olingan erkak oʻgʻirlangan velosipedlarni internetda sotayotgan edi."
+  },
+  "b1-u8-l12.build-zatknuty-muz-predaval.traps": {
+    "en": [
+      "Before a noun you need the participle: **zatknutý** muž.",
+      "The bikes are the object, so the plural keeps **-é**: **ukradnuté** bicykle."
+    ],
+    "t": [
+      "Ot oldida sifatdosh kerak: **zatknutý** muž.",
+      "Velosipedlar — toʻldiruvchi, shuning uchun koʻplik **-é** ni saqlaydi: **ukradnuté** bicykle."
+    ]
+  },
+  "b1-u8-l13.titleEn": {
+    "en": "The passive: what happened, and who did it",
+    "t": "Majhul gap: nima boʻldi va kim qildi"
+  },
+  "b1-u8-l13.grammar-passive-events.title": {
+    "en": "Was caught: the passive of an event",
+    "t": "Qoʻlga olindi: voqealar haqidagi majhul gap"
+  },
+  "b1-u8-l13.grammar-passive-events.body": {
+    "en": [
+      "In A2, byť + the participle said how things are: Obchod je zatvorený. With bol or bude it tells what happened or will happen, without saying who did it: Bicykel **bol ukradnutý** v noci. Muž **bude súdený** v septembri.",
+      "The participle agrees with the subject: bicykel bol ukradnut**ý**, taška bola ukradnut**á**, bicykle boli ukradnut**é**, and for men **-í**: páchatelia boli zatknut**í**."
+    ],
+    "t": [
+      "A2 da byť + sifatdosh narsalar qanday holatda ekanini aytardi: Obchod je zatvorený. (Doʻkon yopiq.) bol yoki bude bilan esa u kim qilganini aytmasdan, nima boʻlganini yoki nima boʻlishini aytadi: Bicykel **bol ukradnutý** v noci. (Velosiped tunda oʻgʻirlandi.) Muž **bude súdený** v septembri. (Erkak sentabrda sud qilinadi.) Bu oʻzbekchadagi majhul nisbat (-il, -in) ga oʻxshaydi.",
+      "Sifatdosh egaga moslashadi: bicykel bol ukradnut**ý**, taška bola ukradnut**á**, bicykle boli ukradnut**é**, erkaklar uchun esa **-í**: páchatelia boli zatknut**í**."
+    ]
+  },
+  "b1-u8-l13.grammar-passive-events.table.head": {
+    "en": [
+      "active: who did it",
+      "passive: what happened"
+    ],
+    "t": [
+      "aniq nisbat: kim qildi",
+      "majhul nisbat: nima boʻldi"
+    ]
+  },
+  "b1-u8-l13.grammar-passive-events.table.rows": {
+    "en": [
+      [
+        "Niekto ukradol bicykel.",
+        "Bicykel **bol ukradnutý**."
+      ],
+      [
+        "Polícia zatkla muža.",
+        "Muž **bol zatknutý**."
+      ],
+      [
+        "Polícia našla bicykle.",
+        "Bicykle **boli nájdené**."
+      ],
+      [
+        "Súd ich odsúdi.",
+        "**Budú odsúdení**."
+      ]
+    ],
+    "t": [
+      [
+        "Niekto ukradol bicykel.",
+        "Bicykel **bol ukradnutý**."
+      ],
+      [
+        "Polícia zatkla muža.",
+        "Muž **bol zatknutý**."
+      ],
+      [
+        "Polícia našla bicykle.",
+        "Bicykle **boli nájdené**."
+      ],
+      [
+        "Súd ich odsúdi.",
+        "**Budú odsúdení**."
+      ]
+    ]
+  },
+  "b1-u8-l13.grammar-passive-events.examples": {
+    "en": [
+      "The bike was stolen last night.",
+      "The offenders were arrested."
+    ],
+    "t": [
+      "Velosiped kecha tunda oʻgʻirlandi.",
+      "Jinoyatchilar hibsga olindi."
+    ]
+  },
+  "b1-u8-l13.grammar-passive-agent.title": {
+    "en": "By whom: the with form",
+    "t": "Kim tomonidan: «bilan» shakli"
+  },
+  "b1-u8-l13.grammar-passive-agent.body": {
+    "en": [
+      "To say who did it, add the doer in the with form (the instrumental), with no s: chytený **políciou**, odsúdený **súdom**, zatknutý **policajtmi**.",
+      "The passive sounds official: it's for the news, police reports and speeches. In everyday speech Slovaks say it in the active, often with no subject at all: **Chytili ho.** = He's been caught."
+    ],
+    "t": [
+      "Ishni kim qilganini aytish uchun bajaruvchini «bilan» shaklida (inštrumentál) qoʻshing, s siz: chytený **políciou**, odsúdený **súdom**, zatknutý **policajtmi**. Oʻzbekchada bu «… tomonidan»: politsiya tomonidan qoʻlga olingan.",
+      "Majhul gap rasmiy eshitiladi: u yangiliklar, politsiya bayonnomalari va nutqlar uchun. Kundalik nutqda slovaklar buni aniq nisbatda, koʻpincha egasiz aytadi: **Chytili ho.** = Uni qoʻlga olishdi."
+    ]
+  },
+  "b1-u8-l13.grammar-passive-agent.table.head": {
+    "en": [
+      "news, reports",
+      "everyday"
+    ],
+    "t": [
+      "yangiliklar, bayonnomalar",
+      "kundalik nutq"
+    ]
+  },
+  "b1-u8-l13.grammar-passive-agent.table.rows": {
+    "en": [
+      [
+        "Zlodej bol chytený políciou.",
+        "Chytili ho."
+      ],
+      [
+        "Bicykel bol vrátený majiteľke.",
+        "Vrátili jej bicykel."
+      ],
+      [
+        "Páchateľ bol vypátraný.",
+        "Našli ho."
+      ]
+    ],
+    "t": [
+      [
+        "Zlodej bol chytený políciou.",
+        "Chytili ho."
+      ],
+      [
+        "Bicykel bol vrátený majiteľke.",
+        "Vrátili jej bicykel."
+      ],
+      [
+        "Páchateľ bol vypátraný.",
+        "Našli ho."
+      ]
+    ]
+  },
+  "b1-u8-l13.grammar-passive-agent.examples": {
+    "en": [
+      "The thief was caught by the police in Petržalka.",
+      "They caught him in Petržalka."
+    ],
+    "t": [
+      "Oʻgʻri Petrjalkada politsiya tomonidan qoʻlga olindi.",
+      "Uni Petrjalkada qoʻlga olishdi."
+    ]
+  },
+  "b1-u8-l13.fill-bicykel-bol-ukradnuty.en": {
+    "en": "The bike was stolen last night.",
+    "t": "Velosiped kecha tunda oʻgʻirlandi."
+  },
+  "b1-u8-l13.fill-bicykel-bol-ukradnuty.why": {
+    "en": "A past event, with when it happened: **bol** + the participle. Je ukradnutý would only say how things are now.",
+    "t": "Oʻtgan voqea va u qachon sodir boʻlgani: **bol** + sifatdosh. Je ukradnutý esa faqat hozirgi holatni bildirardi."
+  },
+  "b1-u8-l13.fill-dvaja-pachatelia-boli.en": {
+    "en": "Two offenders were arrested.",
+    "t": "Ikki jinoyatchi hibsga olindi."
+  },
+  "b1-u8-l13.fill-dvaja-pachatelia-boli.why": {
+    "en": "Páchatelia are men, so the plural participle ends in **-í**: boli **zatknutí**.",
+    "t": "Páchatelia — erkaklar, shuning uchun koʻplikdagi sifatdosh **-í** bilan tugaydi: boli **zatknutí**."
+  },
+  "b1-u8-l13.fill-chyteny-policiou.en": {
+    "en": "The thief was caught by the police in Petržalka.",
+    "t": "Oʻgʻri Petrjalkada politsiya tomonidan qoʻlga olindi."
+  },
+  "b1-u8-l13.fill-chyteny-policiou.why": {
+    "en": "The doer goes in the with form, with no s: polícia → **políciou**.",
+    "t": "Bajaruvchi «bilan» shaklida, s siz keladi: polícia → **políciou**."
+  },
+  "b1-u8-l13.fill-podvodnik-bol-odsudeny.en": {
+    "en": "The fraudster was sentenced by the court to two years in prison.",
+    "t": "Firibgar sud tomonidan ikki yil qamoq jazosiga hukm qilindi."
+  },
+  "b1-u8-l13.fill-podvodnik-bol-odsudeny.why": {
+    "en": "The doer goes in the with form, with no s: súd → **súdom**, like políciou.",
+    "t": "Bajaruvchi «bilan» shaklida, s siz keladi: súd → **súdom**, políciou kabi."
+  },
+  "b1-u8-l13.build-muz-bol-zatknuty.prompt": {
+    "en": "The man was arrested by the police.",
+    "t": "Erkak politsiya tomonidan hibsga olindi."
+  },
+  "b1-u8-l13.build-muz-bol-zatknuty.traps": {
+    "en": [
+      "The doer goes in the with form: **políciou**.",
+      "Muž is masculine: bol **zatknutý**."
+    ],
+    "t": [
+      "Bajaruvchi «bilan» shaklida keladi: **políciou**.",
+      "Muž erkak jinsida: bol **zatknutý**."
+    ]
+  },
+  "b1-u8-l13.choice-ktora-veta-kamaratke.question": {
+    "en": "Which sentence would you use when telling a friend?",
+    "t": "Doʻstingizga aytib berayotganda qaysi gapni ishlatasiz?"
+  },
+  "b1-u8-l13.choice-ktora-veta-kamaratke.why": {
+    "en": "Everyday Slovak prefers the active, often without saying who: **Chytili ho.** The passive with políciou sounds like a police report.",
+    "t": "Kundalik slovakcha aniq nisbatni afzal koʻradi va koʻpincha kim qilganini aytmaydi: **Chytili ho.** políciou bilan majhul gap politsiya bayonnomasiga oʻxshaydi."
+  },
+  "b1-u8-l13.choice-to-iste-ako.question": {
+    "en": "Which sentence says the same as „Polícia zatkla zlodeja.“?",
+    "t": "Qaysi gap «Polícia zatkla zlodeja.» bilan bir xil maʼnoni bildiradi?"
+  },
+  "b1-u8-l13.choice-to-iste-ako.why": {
+    "en": "The object (zlodeja) becomes the subject, **zlodej**; byť + the participle follows, and the doer goes in the with form: **políciou**.",
+    "t": "Toʻldiruvchi (zlodeja) egaga aylanadi: **zlodej**; keyin byť + sifatdosh keladi, bajaruvchi esa «bilan» shaklida: **políciou**."
+  },
+  "b1-u8-l13.build-ukradnute-bicykle-boli.prompt": {
+    "en": "The stolen bikes were found in Dúbravka.",
+    "t": "Oʻgʻirlangan velosipedlar Dubravkada topildi."
+  },
+  "b1-u8-l13.build-ukradnute-bicykle-boli.traps": {
+    "en": [
+      "Bicykle are things: **nájdené**. -í is only for men.",
+      "**V** answering where takes the locative: v **Dúbravke**."
+    ],
+    "t": [
+      "Bicykle — narsalar: **nájdené**. -í faqat erkaklar uchun.",
+      "«Qayerda?» ga javob boʻlgan **V** lokál bilan keladi: v **Dúbravke**."
+    ]
+  },
+  "b1-u8-l13.fill-v-septembri-bude.en": {
+    "en": "The man will be tried in September.",
+    "t": "Erkak sentabrda sud qilinadi."
+  },
+  "b1-u8-l13.fill-v-septembri-bude.why": {
+    "en": "The trial is still to come, so the future: **bude** + the participle.",
+    "t": "Sud hali oldinda, shuning uchun kelasi zamon: **bude** + sifatdosh."
+  },
+  "b1-u8-l13.speak-zlodej-bol-chyteny.en": {
+    "en": "The thief has been caught.",
+    "t": "Oʻgʻri qoʻlga olindi."
+  },
+  "b1-u8-l13.build-pachatel-bol-vypatrany.answers": {
+    "en": [
+      "The offender was tracked down thanks to the witness's description.",
+      "The offender was traced thanks to the witness's description.",
+      "The offender was found thanks to the witness's description."
+    ],
+    "t": [
+      "Jinoyatchi guvohning tavsifi sharofati bilan izlab topildi.",
+      "Jinoyatchi guvohning tavsifi sharofati bilan topildi.",
+      "Guvohning tavsifi sharofati bilan jinoyatchi izlab topildi.",
+      "Guvohning tavsifi sharofati bilan jinoyatchi topildi."
+    ]
+  },
+  "b1-u8-l13.build-pachatel-bol-vypatrany.distractors": {
+    "en": [
+      "despite",
+      "victim's"
+    ],
+    "t": [
+      "qaramay",
+      "jabrlanuvchining"
+    ]
+  },
+  "b1-u8-l13.build-bicykel-bol-vrateny.prompt": {
+    "en": "The bike was returned to its owner (a woman).",
+    "t": "Velosiped egasiga qaytarildi. (egasi — ayol)"
+  },
+  "b1-u8-l13.build-bicykel-bol-vrateny.traps": {
+    "en": [
+      "Returned **to** someone: the to-whom form, **majiteľke**.",
+      "Bicykel is masculine: bol **vrátený**."
+    ],
+    "t": [
+      "Kimgadir qaytarilgan: «kimga?» shakli, **majiteľke**.",
+      "Bicykel erkak jinsida: bol **vrátený**."
+    ]
+  },
+  "b1-u8-l14.titleEn": {
+    "en": "The bike's back",
+    "t": "Velosiped qaytdi"
+  },
+  "b1-u8-l14.choice-pani-walshova.question": {
+    "en": "Why is the police officer calling Emma?",
+    "t": "Politsiya xodimi Emmaga nega qoʻngʻiroq qilyapti?"
+  },
+  "b1-u8-l14.choice-pani-walshova.options": {
+    "en": [
+      "They've found her bike.",
+      "They need her statement again.",
+      "Her bike has been sold."
+    ],
+    "t": [
+      "Uning velosipedini topishdi.",
+      "Ularga yana uning koʻrsatmasi kerak.",
+      "Uning velosipedi sotib yuborilgan."
+    ]
+  },
+  "b1-u8-l14.garaz.en": {
+    "en": "garage",
+    "t": "garaj"
+  },
+  "b1-u8-l14.garaz.note": {
+    "en": "You met **garáž** in unit 2 (Tomáš's flat has one). It's feminine. The officer: Váš bicykel sme našli **v jednej garáži** v Dúbravke, s tridsiatimi ďalšími.",
+    "t": "**garáž** ni 2-boʻlimda uchratgansiz (Tomashning kvartirasida bor). U ayol jinsida. Politsiya xodimi: Váš bicykel sme našli **v jednej garáži** v Dúbravke, s tridsiatimi ďalšími. = Velosipedingizni Dubravkadagi bir garajdan yana oʻttizta velosiped bilan birga topdik."
+  },
+  "b1-u8-l14.zadrzat.en": {
+    "en": "to detain",
+    "t": "ushlab qolmoq"
+  },
+  "b1-u8-l14.zadrzat.note": {
+    "en": "What the police do before an arrest: Polícia **zadržala** muža, ktorý predával ukradnuté bicykle cez inzeráty.",
+    "t": "Politsiya hibsga olishdan oldin shunday qiladi: Polícia **zadržala** muža, ktorý predával ukradnuté bicykle cez inzeráty. = Politsiya eʼlonlar orqali oʻgʻirlangan velosipedlarni sotgan erkakni ushlab qoldi."
+  },
+  "b1-u8-l14.fill-policia-zadrzala-muza.en": {
+    "en": "The police have detained a man who was selling stolen bikes.",
+    "t": "Politsiya oʻgʻirlangan velosipedlarni sotayotgan erkakni ushlab qoldi."
+  },
+  "b1-u8-l14.fill-policia-zadrzala-muza.why": {
+    "en": "Ktorý is the subject of its own part (he was selling), so it keeps its basic form: **ktorý**.",
+    "t": "Ktorý oʻz qismida ega (u sotayotgan edi), shuning uchun asosiy shaklida qoladi: **ktorý**."
+  },
+  "b1-u8-l14.fill-vdaka-vasmu-popisu.en": {
+    "en": "Pani Bednárová, thanks to your description we caught him.",
+    "t": "Bednarova xonim, sizning tavsifingiz sharofati bilan uni qoʻlga oldik."
+  },
+  "b1-u8-l14.fill-vdaka-vasmu-popisu.why": {
+    "en": "**Vďaka** takes the to-whom form: váš popis → vďaka **vášmu** popisu.",
+    "t": "**Vďaka** «kimga?» shaklini talab qiladi: váš popis → vďaka **vášmu** popisu."
+  },
+  "b1-u8-l14.dobre-to-dopadlo.en": {
+    "en": "It turned out well.",
+    "t": "Yaxshi yakunlandi."
+  },
+  "b1-u8-l14.dobre-to-dopadlo.note": {
+    "en": "You know **Ako to dopadlo?** from unit 5 (dopadnúť = to turn out). Lucia: Vidíš, nakoniec to dobre dopadlo! The opposite: Zle to dopadlo.",
+    "t": "**Ako to dopadlo?** ni 5-boʻlimdan bilasiz (dopadnúť = yakunlanmoq, natijasi … boʻlmoq). Lusiya: Vidíš, nakoniec to dobre dopadlo! = Koʻrdingmi, oxir-oqibat hammasi yaxshi yakunlandi! Aksi: Zle to dopadlo. = Yomon yakunlandi."
+  },
+  "b1-u8-l14.build-bicykel-je-trochu.prompt": {
+    "en": "The bike's a bit damaged, but it works.",
+    "t": "Velosiped biroz shikastlangan, lekin ishlaydi."
+  },
+  "b1-u8-l14.build-bicykel-je-trochu.traps": {
+    "en": [
+      "Bicykel is masculine: **poškodený**.",
+      "One bike, so the singular: **funguje**."
+    ],
+    "t": [
+      "Bicykel erkak jinsida: **poškodený**.",
+      "Bitta velosiped, shuning uchun birlik: **funguje**."
+    ]
+  },
+  "b1-u8-l14.podozrivy-z-kradeze.en": {
+    "en": "suspected of theft",
+    "t": "oʻgʻirlikda gumon qilinayotgan"
+  },
+  "b1-u8-l14.podozrivy-z-kradeze.note": {
+    "en": "Until a court decides, the news calls him a suspect: **podozrivý z** + the genitive.",
+    "t": "Sud qaror chiqarmaguncha, yangiliklar uni gumondor deb ataydi: **podozrivý z** + genitív, oʻzbekchadagi «…da gumon qilinayotgan» kabi."
+  },
+  "b1-u8-l14.fill-podozrivy-z.en": {
+    "en": "The man is suspected of stealing Emma's bike.",
+    "t": "Erkak Emmaning velosipedini oʻgʻirlashda gumon qilinmoqda."
+  },
+  "b1-u8-l14.fill-podozrivy-z.why": {
+    "en": "**Z** takes the genitive. Krádež ends in a consonant, so it takes **-e**: z **krádeže**, like do lekárne.",
+    "t": "**Z** genitív bilan keladi. Krádež undosh bilan tugaydi, shuning uchun **-e** oladi: z **krádeže**, do lekárne kabi."
+  },
+  "b1-u8-l14.choice-ktory-titulok.question": {
+    "en": "Which headline is from a tabloid site?",
+    "t": "Qaysi sarlavha sariq saytdan olingan?"
+  },
+  "b1-u8-l14.choice-ktory-titulok.why": {
+    "en": "Tabloids shout: exclamation marks, no verb, the everyday **zlodej**. Serious news says **podozrivý z** krádeží: no court has decided yet.",
+    "t": "Sariq matbuot baqiradi: undov belgilari, feʼlsiz gaplar, kundalik **zlodej** soʻzi. Jiddiy yangiliklar **podozrivý z** krádeží deydi: sud hali qaror chiqarmagan."
+  },
+  "b1-u8-l14.match-garaz.pairs": {
+    "en": [
+      "garage",
+      "to detain",
+      "suspected of theft",
+      "It turned out well."
+    ],
+    "t": [
+      "garaj",
+      "ushlab qolmoq",
+      "oʻgʻirlikda gumon qilinayotgan",
+      "Yaxshi yakunlandi."
+    ]
+  },
+  "b1-u8-l14.speak-nakoniec-to-dobre.en": {
+    "en": "It turned out well in the end.",
+    "t": "Oxir-oqibat hammasi yaxshi yakunlandi."
+  },
+  "b1-u8-l14.build-muz-predaval-cez.answers": {
+    "en": [
+      "The man was selling stolen bikes through online ads.",
+      "The man was selling stolen bikes through ads on the internet.",
+      "The man sold stolen bikes through ads on the internet.",
+      "The man sold stolen bikes through online ads."
+    ],
+    "t": [
+      "Erkak oʻgʻirlangan velosipedlarni internetdagi eʼlonlar orqali sotayotgan edi.",
+      "Erkak oʻgʻirlangan velosipedlarni internetdagi eʼlonlar orqali sotgan.",
+      "Erkak internetdagi eʼlonlar orqali oʻgʻirlangan velosipedlarni sotayotgan edi.",
+      "Erkak oʻgʻirlangan velosipedlarni internet eʼlonlari orqali sotardi."
+    ]
+  },
+  "b1-u8-l14.build-muz-predaval-cez.distractors": {
+    "en": [
+      "bought",
+      "shops"
+    ],
+    "t": [
+      "olayotgan",
+      "doʻkonlar"
+    ]
+  },
+  "b1-u8-l14.build-emma-dakuje.prompt": {
+    "en": "Thank you very much, pani Bednárová, you helped us a lot.",
+    "t": "Katta rahmat, Bednarova xonim, bizga juda katta yordam berdingiz."
+  },
+  "b1-u8-l14.build-emma-dakuje.traps": {
+    "en": [
+      "Emma calls her landlady **vy**: ďakujem **vám**.",
+      "With vy the past form is always **-li**, even for one woman: ste **pomohli**."
+    ],
+    "t": [
+      "Emma uy egasiga **vy** deb murojaat qiladi: ďakujem **vám**.",
+      "vy bilan oʻtgan zamon shakli doim **-li** boʻladi, hatto bitta ayolga ham: ste **pomohli**."
+    ]
+  },
+  "b1-u8-l15.titleEn": {
+    "en": "Prefixes u-, vy-, o-",
+    "t": "Old qoʻshimchalar u-, vy-, o-"
+  },
+  "b1-u8-l15.grammar-prefix-same-meaning.title": {
+    "en": "Same meaning, now perfective",
+    "t": "Maʼno oʻsha, endi tugallangan tur"
+  },
+  "b1-u8-l15.grammar-prefix-same-meaning.body": {
+    "en": [
+      "You know from unit 6 that a prefix often just makes the perfective (liečiť → **vy**liečiť). **u-**, **vy-** and **o-** do it too: kradnúť → **u**kradnúť, pátrať → **vy**pátrať (to track down), klamať → **o**klamať, väzniť → **u**väzniť (to imprison).",
+      "And, as with vyhodiť in unit 6, a prefix can make a new verb: kradnúť gives three, for what is stolen from (next card)."
+    ],
+    "t": [
+      "6-boʻlimdan bilasizki, old qoʻshimcha koʻpincha shunchaki tugallangan turni yasaydi (liečiť → **vy**liečiť). **u-**, **vy-** va **o-** ham shunday qiladi: kradnúť → **u**kradnúť, pátrať → **vy**pátrať (izlab topmoq), klamať → **o**klamať, väzniť → **u**väzniť (qamoqqa tashlamoq).",
+      "6-boʻlimdagi vyhodiť kabi, old qoʻshimcha yangi feʼl ham yasashi mumkin: kradnúť dan uchta feʼl chiqadi — nima, qayerdan yoki kimdan oʻgʻirlanganiga qarab (keyingi karta)."
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-same-meaning.table.head": {
+    "en": [
+      "imperfective",
+      "perfective"
+    ],
+    "t": [
+      "tugallanmagan tur",
+      "tugallangan tur"
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-same-meaning.table.rows": {
+    "en": [
+      [
+        "kradnúť",
+        "**u**kradnúť"
+      ],
+      [
+        "pátrať po (to search for)",
+        "**vy**pátrať"
+      ],
+      [
+        "lúpiť (to rob)",
+        "**vy**lúpiť"
+      ],
+      [
+        "klamať",
+        "**o**klamať"
+      ],
+      [
+        "pýtať sa",
+        "**o**pýtať sa"
+      ],
+      [
+        "väzniť",
+        "**u**väzniť"
+      ]
+    ],
+    "t": [
+      [
+        "kradnúť",
+        "**u**kradnúť"
+      ],
+      [
+        "pátrať po (qidirmoq)",
+        "**vy**pátrať"
+      ],
+      [
+        "lúpiť (talamoq)",
+        "**vy**lúpiť"
+      ],
+      [
+        "klamať",
+        "**o**klamať"
+      ],
+      [
+        "pýtať sa",
+        "**o**pýtať sa"
+      ],
+      [
+        "väzniť",
+        "**u**väzniť"
+      ]
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-same-meaning.examples": {
+    "en": [
+      "The police searched for the thief for a long time, until they tracked him down.",
+      "That e-shop deceived a lot of people."
+    ],
+    "t": [
+      "Politsiya oʻgʻrini uzoq qidirdi va nihoyat izlab topdi.",
+      "Oʻsha internet-doʻkon koʻp odamni aldadi."
+    ]
+  },
+  "b1-u8-l15.grammar-ukradnut-vykradnut-okradnut.title": {
+    "en": "Ukradnúť, vykradnúť, okradnúť",
+    "t": "Ukradnúť, vykradnúť, okradnúť"
+  },
+  "b1-u8-l15.grammar-ukradnut-vykradnut-okradnut.body": {
+    "en": [
+      "**ukradnúť** a thing: ukradli mi bicykel. **vykradnúť** a place, taking things from it: vykradli pivnicu, auto, byt. **okradnúť** a person: v električke okradli turistu.",
+      "Like vyhodiť → vyhadzovať (unit 6), these new verbs get their own imperfective: vykradnúť → **vykrádať**, okradnúť → **okrádať**. The same with niesť (to carry) → **uniesť** (to kidnap) → **unášať**."
+    ],
+    "t": [
+      "**ukradnúť** — narsani: ukradli mi bicykel (velosipedimni oʻgʻirlashdi). **vykradnúť** — joyni, undagi narsalarni olib ketib: vykradli pivnicu, auto, byt (omborxonaga, mashinaga, kvartiraga oʻgʻri tushdi). **okradnúť** — odamni: v električke okradli turistu (tramvayda sayyohni talashdi).",
+      "6-boʻlimdagi vyhodiť → vyhadzovať kabi, bu yangi feʼllarning oʻz tugallanmagan turi bor: vykradnúť → **vykrádať**, okradnúť → **okrádať**. niesť (koʻtarib bormoq) ham shunday: **uniesť** (odam oʻgʻirlamoq) → **unášať**."
+    ]
+  },
+  "b1-u8-l15.grammar-ukradnut-vykradnut-okradnut.table.head": {
+    "en": [
+      "what is taken from",
+      "perfective",
+      "imperfective"
+    ],
+    "t": [
+      "toʻldiruvchi",
+      "tugallangan tur",
+      "tugallanmagan tur"
+    ]
+  },
+  "b1-u8-l15.grammar-ukradnut-vykradnut-okradnut.table.rows": {
+    "en": [
+      [
+        "a thing",
+        "**u**kradnúť bicykel",
+        "kradnúť"
+      ],
+      [
+        "a place",
+        "**vy**kradnúť pivnicu",
+        "vykrád**ať**"
+      ],
+      [
+        "a person",
+        "**o**kradnúť turistu",
+        "okrád**ať**"
+      ]
+    ],
+    "t": [
+      [
+        "narsa",
+        "**u**kradnúť bicykel",
+        "kradnúť"
+      ],
+      [
+        "joy",
+        "**vy**kradnúť pivnicu",
+        "vykrád**ať**"
+      ],
+      [
+        "odam",
+        "**o**kradnúť turistu",
+        "okrád**ať**"
+      ]
+    ]
+  },
+  "b1-u8-l15.grammar-ukradnut-vykradnut-okradnut.examples": {
+    "en": [
+      "Three cellars in our block have been broken into.",
+      "Thieves rob tourists on the trams."
+    ],
+    "t": [
+      "Bizning uyimizda yertoʻladagi uchta omborxonaga oʻgʻri tushdi.",
+      "Tramvaylarda oʻgʻrilar sayyohlarni talaydi."
+    ]
+  },
+  "b1-u8-l15.fill-v-nasom-dome.en": {
+    "en": "Three cellars in our block have been broken into.",
+    "t": "Bizning uyimizda yertoʻladagi uchta omborxonaga oʻgʻri tushdi."
+  },
+  "b1-u8-l15.fill-v-nasom-dome.why": {
+    "en": "A place they took things from is **vykradnúť**: vykradli pivnice. Ukradnúť is for a thing, okradnúť for a person.",
+    "t": "Narsalar olib ketilgan joy — **vykradnúť**: vykradli pivnice. Ukradnúť — narsa uchun, okradnúť — odam uchun."
+  },
+  "b1-u8-l15.fill-v-elektricke-okradli.en": {
+    "en": "Someone robbed a tourist on the tram.",
+    "t": "Tramvayda bir sayyohni talashdi."
+  },
+  "b1-u8-l15.fill-v-elektricke-okradli.why": {
+    "en": "The victim is a person, so it's **okradnúť**: okradli turistu. You ukradnúť a thing and vykradnúť a place.",
+    "t": "Jabrlanuvchi — odam, shuning uchun **okradnúť**: okradli turistu. Narsani ukradnúť, joyni esa vykradnúť qilishadi."
+  },
+  "b1-u8-l15.build-v-elektricke-mu-ukradli.prompt": {
+    "en": "They stole his phone on the tram.",
+    "t": "Tramvayda uning telefonini oʻgʻirlashdi."
+  },
+  "b1-u8-l15.build-v-elektricke-mu-ukradli.traps": {
+    "en": [
+      "The phone is a thing, so it's **ukradnúť**. Okradnúť takes the person: okradli ho.",
+      "With ukradnúť, the person who loses something goes in the to-whom form: **mu**."
+    ],
+    "t": [
+      "Telefon — narsa, shuning uchun **ukradnúť**. Okradnúť esa odamni oladi: okradli ho.",
+      "ukradnúť bilan narsasini yoʻqotgan odam «kimga?» shaklida keladi: **mu**."
+    ]
+  },
+  "b1-u8-l15.fill-policia-vypatrala.en": {
+    "en": "The police tracked the thief down after two weeks.",
+    "t": "Politsiya oʻgʻrini ikki haftadan keyin izlab topdi."
+  },
+  "b1-u8-l15.fill-policia-vypatrala.why": {
+    "en": "A result, reached after two weeks: the perfective **vypátrala**, with an object. Pátrať is the search itself, and takes po: pátrala po zlodejovi.",
+    "t": "Ikki haftadan keyin erishilgan natija: toʻldiruvchi oladigan tugallangan **vypátrala**. Pátrať — qidiruvning oʻzi, po bilan keladi: pátrala po zlodejovi."
+  },
+  "b1-u8-l15.choice-na-zaciatku-knihy.question": {
+    "en": "In Lucia's mum's detective novel, what happens at the start?",
+    "t": "Lusiyaning oyisi oʻqiyotgan detektiv romanning boshida nima boʻladi?"
+  },
+  "b1-u8-l15.choice-na-zaciatku-knihy.options": {
+    "en": [
+      "A businessman's son is kidnapped.",
+      "A businessman's son runs away.",
+      "A businessman's son carries a bag."
+    ],
+    "t": [
+      "Bir tadbirkorning oʻgʻlini oʻgʻirlab ketishadi.",
+      "Bir tadbirkorning oʻgʻli uydan qochib ketadi.",
+      "Bir tadbirkorning oʻgʻli sumka koʻtarib boradi."
+    ]
+  },
+  "b1-u8-l15.choice-na-zaciatku-knihy.why": {
+    "en": "Niesť is to carry, but **uniesť** a person is to kidnap them.",
+    "t": "Niesť — koʻtarib bormoq, lekin odamni **uniesť** — uni oʻgʻirlab ketmoq."
+  },
+  "b1-u8-l15.grammar-prefix-new-meaning.title": {
+    "en": "A new meaning: utiecť, vyšetriť, vypočúvať",
+    "t": "Yangi maʼno: utiecť, vyšetriť, vypočúvať"
+  },
+  "b1-u8-l15.grammar-prefix-new-meaning.body": {
+    "en": [
+      "Sometimes the prefix makes a new verb: tiecť (to flow) → **u**tiecť (to run away); šetriť (to save) → **vy**šetriť (to examine, to investigate), with vyšetrovať; chovať (to keep animals) → **vy**chovať (to bring up a child).",
+      "Počuť (to hear) and počúvať (to listen) give **vy**počuť – **vy**počúvať: to question a witness or a suspect."
+    ],
+    "t": [
+      "Baʼzan old qoʻshimcha yangi feʼl yasaydi: tiecť (oqmoq) → **u**tiecť (qochib ketmoq); šetriť (tejamoq) → **vy**šetriť (koʻrikdan oʻtkazmoq, tergov qilmoq), tugallanmagani — vyšetrovať; chovať (hayvon boqmoq) → **vy**chovať (bola tarbiyalamoq).",
+      "Počuť (eshitmoq) va počúvať (tinglamoq) dan **vy**počuť – **vy**počúvať chiqadi: guvoh yoki gumondorni soʻroq qilmoq."
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-new-meaning.table.head": {
+    "en": [
+      "without",
+      "with a prefix"
+    ],
+    "t": [
+      "old qoʻshimchasiz",
+      "old qoʻshimcha bilan"
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-new-meaning.table.rows": {
+    "en": [
+      [
+        "Voda tečie.",
+        "Zlodej **u**tiekol."
+      ],
+      [
+        "Šetrím peniaze.",
+        "Lekárka ma **vy**šetrila."
+      ],
+      [
+        "Chovám mačku.",
+        "Rodičia ma dobre **vy**chovali."
+      ],
+      [
+        "Počúvam rádio.",
+        "Polícia **vy**počúva svedkov."
+      ]
+    ],
+    "t": [
+      [
+        "Voda tečie.",
+        "Zlodej **u**tiekol."
+      ],
+      [
+        "Šetrím peniaze.",
+        "Lekárka ma **vy**šetrila."
+      ],
+      [
+        "Chovám mačku.",
+        "Rodičia ma dobre **vy**chovali."
+      ],
+      [
+        "Počúvam rádio.",
+        "Polícia **vy**počúva svedkov."
+      ]
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-new-meaning.examples": {
+    "en": [
+      "The thief fled the scene of the crime.",
+      "The police questioned pani Bednárová."
+    ],
+    "t": [
+      "Oʻgʻri jinoyat joyidan qochib ketdi.",
+      "Politsiya Bednarova xonimni soʻroq qildi."
+    ]
+  },
+  "b1-u8-l15.fill-zlodej-utiekol.en": {
+    "en": "The thief fled the scene of the crime on a bike.",
+    "t": "Oʻgʻri jinoyat joyidan velosipedda qochib ketdi."
+  },
+  "b1-u8-l15.fill-zlodej-utiekol.why": {
+    "en": "Running away is **utiecť**: utiekol. Tiecť, without u-, is what water does: voda tečie.",
+    "t": "Qochib ketish — **utiecť**: utiekol. u- siz tiecť — suvning ishi: voda tečie (suv oqyapti)."
+  },
+  "b1-u8-l15.fill-lekarka-ma-vysetrila.en": {
+    "en": "The doctor examined me and said I was healthy.",
+    "t": "Shifokor meni koʻrikdan oʻtkazdi va sogʻlom ekanimni aytdi."
+  },
+  "b1-u8-l15.fill-lekarka-ma-vysetrila.why": {
+    "en": "Examining a patient is **vyšetriť**: vy- turns šetriť (to save) into a new verb.",
+    "t": "Bemorni koʻrikdan oʻtkazish — **vyšetriť**: vy- šetriť (tejamoq) ni yangi feʼlga aylantiradi."
+  },
+  "b1-u8-l15.fill-policia-vypocuvala.en": {
+    "en": "The police questioned the witnesses all day.",
+    "t": "Politsiya kun boʻyi guvohlarni soʻroq qildi."
+  },
+  "b1-u8-l15.fill-policia-vypocuvala.why": {
+    "en": "Questioning witnesses is **vypočúvať**, imperfective for a whole day. Počúvať is listening to music, počuť hearing.",
+    "t": "Guvohlarni soʻroq qilish — **vypočúvať**, kun boʻyi davom etgani uchun tugallanmagan tur. Počúvať — musiqa tinglash, počuť — eshitish."
+  },
+  "b1-u8-l15.fill-v-noci-som-nic.en": {
+    "en": "I didn't hear anything at night; I was asleep.",
+    "t": "Kechasi hech narsa eshitmadim, uxlayotgan edim."
+  },
+  "b1-u8-l15.fill-v-noci-som-nic.why": {
+    "en": "**Počuť** is hearing, without trying; počúvať is listening on purpose, like počúvať hudbu.",
+    "t": "**Počuť** — harakat qilmasdan eshitish; počúvať — ataylab tinglash, počúvať hudbu kabi. Oʻzbekchadagi eshitmoq va tinglamoq farqi bilan bir xil."
+  },
+  "b1-u8-l15.build-policia-vypocula.prompt": {
+    "en": "The police questioned pani Bednárová.",
+    "t": "Politsiya Bednarova xonimni soʻroq qildi."
+  },
+  "b1-u8-l15.build-policia-vypocula.traps": {
+    "en": [
+      "Questioning a witness is **vypočuť**, with vy-. Počuť is just hearing.",
+      "She's the object, so -á changes to **-ú**: pani **Bednárovú**."
+    ],
+    "t": [
+      "Guvohni soʻroq qilish — vy- bilan **vypočuť**. Počuť — shunchaki eshitish.",
+      "U — toʻldiruvchi, shuning uchun -á **-ú** ga almashadi: pani **Bednárovú**."
+    ]
+  },
+  "b1-u8-l15.speak-zlodej-utiekol.en": {
+    "en": "The thief fled the scene of the crime.",
+    "t": "Oʻgʻri jinoyat joyidan qochib ketdi."
+  },
+  "b1-u8-l16.titleEn": {
+    "en": "Prefixes do-, pre-, roz-, od-",
+    "t": "Old qoʻshimchalar do-, pre-, roz-, od-"
+  },
+  "b1-u8-l16.grammar-prefix-do-pre.title": {
+    "en": "do- finishes, pre- does it again",
+    "t": "do- tugatadi, pre- qaytadan qiladi"
+  },
+  "b1-u8-l16.grammar-prefix-do-pre.body": {
+    "en": [
+      "**do-** says you finish something you've started: dopísať (to finish writing), dočítať (to finish reading), dopiť (to drink up). **pre-** says you do it again, differently: prepísať (to rewrite), prerobiť (to redo, to alter).",
+      "Like every perfective, they have no present: dopíšem = I'll finish writing it."
+    ],
+    "t": [
+      "**do-** boshlagan ishingizni tugatishingizni bildiradi: dopísať (yozib tugatmoq), dočítať (oʻqib tugatmoq), dopiť (ichib tugatmoq). **pre-** ishni qaytadan, boshqacha qilishingizni bildiradi: prepísať (qayta yozmoq), prerobiť (qayta qilmoq, oʻzgartirmoq). Oʻzbekchada bu maʼnolar koʻpincha -ib + tugatmoq yoki «qayta» bilan beriladi.",
+      "Har bir tugallangan feʼl kabi, ularning hozirgi zamoni yoʻq: dopíšem = yozib tugataman."
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-do-pre.table.head": {
+    "en": [
+      "verb",
+      "meaning"
+    ],
+    "t": [
+      "feʼl",
+      "maʼnosi"
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-do-pre.table.rows": {
+    "en": [
+      [
+        "**do**písať",
+        "to finish writing"
+      ],
+      [
+        "**do**čítať",
+        "to finish reading"
+      ],
+      [
+        "**do**piť",
+        "to drink up"
+      ],
+      [
+        "**pre**písať",
+        "to rewrite"
+      ],
+      [
+        "**pre**robiť",
+        "to redo, to alter"
+      ]
+    ],
+    "t": [
+      [
+        "**do**písať",
+        "yozib tugatmoq"
+      ],
+      [
+        "**do**čítať",
+        "oʻqib tugatmoq"
+      ],
+      [
+        "**do**piť",
+        "ichib tugatmoq"
+      ],
+      [
+        "**pre**písať",
+        "qayta yozmoq"
+      ],
+      [
+        "**pre**robiť",
+        "qayta qilmoq, oʻzgartirmoq"
+      ]
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-do-pre.examples": {
+    "en": [
+      "Lucia has finished writing her article on scams.",
+      "It's very long; I have to rewrite it."
+    ],
+    "t": [
+      "Lusiya firibgarliklar haqidagi maqolasini yozib tugatdi.",
+      "U juda uzun, uni qayta yozishim kerak."
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-roz-od.title": {
+    "en": "roz- opens up, od- takes away",
+    "t": "roz- ochadi, od- olib ketadi"
+  },
+  "b1-u8-l16.grammar-prefix-roz-od.body": {
+    "en": [
+      "**roz-** opens something up or breaks it into parts: rozbaliť (to unpack, unwrap), rozdeliť (to divide), rozbiť (to smash). **od-** takes something away or puts it aside: odložiť (to put away), and odniesť (to take away) and odísť, which you know from unit 5."
+    ],
+    "t": [
+      "**roz-** biror narsani ochadi yoki qismlarga boʻladi: rozbaliť (oʻramini ochmoq), rozdeliť (boʻlmoq, taqsimlamoq), rozbiť (sindirmoq). **od-** biror narsani olib ketadi yoki chetga qoʻyadi: odložiť (joyiga qoʻymoq, chetga qoʻymoq), shuningdek odniesť (olib ketmoq) va 5-boʻlimdan tanish odísť (ketmoq)."
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-roz-od.table.head": {
+    "en": [
+      "prefix",
+      "example",
+      "meaning"
+    ],
+    "t": [
+      "old qoʻshimcha",
+      "misol",
+      "maʼnosi"
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-roz-od.table.rows": {
+    "en": [
+      [
+        "roz-",
+        "**roz**baliť balík",
+        "to unpack a parcel"
+      ],
+      [
+        "roz-",
+        "**roz**deliť peniaze",
+        "to divide the money"
+      ],
+      [
+        "roz-",
+        "**roz**biť okno",
+        "to smash a window"
+      ],
+      [
+        "od-",
+        "**od**ložiť bicykel",
+        "to put the bike away"
+      ],
+      [
+        "od-",
+        "**od**niesť tašku",
+        "to take the bag away"
+      ]
+    ],
+    "t": [
+      [
+        "roz-",
+        "**roz**baliť balík",
+        "posilkani ochmoq"
+      ],
+      [
+        "roz-",
+        "**roz**deliť peniaze",
+        "pulni boʻlmoq"
+      ],
+      [
+        "roz-",
+        "**roz**biť okno",
+        "derazani sindirmoq"
+      ],
+      [
+        "od-",
+        "**od**ložiť bicykel",
+        "velosipedni joyiga qoʻymoq"
+      ],
+      [
+        "od-",
+        "**od**niesť tašku",
+        "sumkani olib ketmoq"
+      ]
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-roz-od.examples": {
+    "en": [
+      "Marek unpacked the new coffee machine.",
+      "Emma put her bike away in the cellar."
+    ],
+    "t": [
+      "Marek yangi qahva mashinasining oʻramini ochdi.",
+      "Emma velosipedini yertoʻladagi omborxonaga qoʻyib qoʻydi."
+    ]
+  },
+  "b1-u8-l16.fill-lucia-vcera-dopisala.en": {
+    "en": "Lucia finished writing her article on scams yesterday.",
+    "t": "Lusiya kecha firibgarliklar haqidagi maqolasini yozib tugatdi."
+  },
+  "b1-u8-l16.fill-lucia-vcera-dopisala.why": {
+    "en": "Finishing something is **do-**: dopísala. Prepísala would mean she rewrote it.",
+    "t": "Biror ishni tugatish — **do-**: dopísala. Prepísala esa uni qayta yozganini bildirardi."
+  },
+  "b1-u8-l16.fill-clanok-je-velmi-dlhy.en": {
+    "en": "The article is very long; I have to rewrite it.",
+    "t": "Maqola juda uzun, uni qayta yozishim kerak."
+  },
+  "b1-u8-l16.fill-clanok-je-velmi-dlhy.why": {
+    "en": "**pre-** = again, differently: prepísať, to rewrite. Dopísať would mean finishing it.",
+    "t": "**pre-** = qaytadan, boshqacha: prepísať, qayta yozmoq. Dopísať esa uni tugatishni bildirardi."
+  },
+  "b1-u8-l16.build-marek-rozbalil.prompt": {
+    "en": "Marek unpacked the new coffee machine.",
+    "t": "Marek yangi qahva mashinasining oʻramini ochdi."
+  },
+  "b1-u8-l16.build-marek-rozbalil.traps": {
+    "en": [
+      "Opening a box up is **roz-**: rozbalil. Zbaliť is the opposite, to pack.",
+      "Kávovar is masculine: **nový** kávovar."
+    ],
+    "t": [
+      "Qutini ochish — **roz-**: rozbalil. Zbaliť — aksi, joylamoq, yigʻishtirmoq.",
+      "Kávovar erkak jinsida: **nový** kávovar."
+    ]
+  },
+  "b1-u8-l16.choice-este-dopijem.question": {
+    "en": "Lucia: „Počkaj, ešte dopijem kávu.“ What will she do?",
+    "t": "Lusiya: «Počkaj, ešte dopijem kávu.» U nima qiladi?"
+  },
+  "b1-u8-l16.choice-este-dopijem.options": {
+    "en": [
+      "Finish her coffee",
+      "Make another coffee",
+      "Pour the coffee away"
+    ],
+    "t": [
+      "Qahvasini ichib tugatadi",
+      "Yana bitta qahva tayyorlaydi",
+      "Qahvani toʻkib tashlaydi"
+    ]
+  },
+  "b1-u8-l16.choice-este-dopijem.why": {
+    "en": "**do-** = to the end: dopiť, to drink up.",
+    "t": "**do-** = oxirigacha: dopiť, ichib tugatmoq."
+  },
+  "b1-u8-l16.fill-emma-odlozila.en": {
+    "en": "Emma put her bike away in the cellar.",
+    "t": "Emma velosipedini yertoʻladagi omborxonaga qoʻyib qoʻydi."
+  },
+  "b1-u8-l16.fill-emma-odlozila.why": {
+    "en": "Putting something away is **od-**: odložiť, odložila.",
+    "t": "Biror narsani joyiga qoʻyish — **od-**: odložiť, odložila."
+  },
+  "b1-u8-l16.fill-zlodej-rozbil.en": {
+    "en": "The thief smashed the car window and stole a laptop.",
+    "t": "Oʻgʻri mashinaning oynasini sindirib, noutbukni oʻgʻirladi."
+  },
+  "b1-u8-l16.fill-zlodej-rozbil.why": {
+    "en": "Breaking something to pieces is **roz-**: rozbiť, rozbil.",
+    "t": "Biror narsani parchalab sindirish — **roz-**: rozbiť, rozbil."
+  },
+  "b1-u8-l16.choice-ktora-predpona.question": {
+    "en": "Which prefix means “again, differently”?",
+    "t": "Qaysi old qoʻshimcha «qaytadan, boshqacha» degan maʼnoni bildiradi?"
+  },
+  "b1-u8-l16.choice-ktora-predpona.why": {
+    "en": "**pre-**: prepísať, prerobiť. Do- finishes, od- takes away.",
+    "t": "**pre-**: prepísať, prerobiť. Do- tugatadi, od- olib ketadi."
+  },
+  "b1-u8-l16.fill-pani-bednarova-mi.en": {
+    "en": "Pani Bednárová will alter my dress for the party.",
+    "t": "Bednarova xonim bazm uchun koʻylagimni oʻzgartirib tikib beradi."
+  },
+  "b1-u8-l16.fill-pani-bednarova-mi.why": {
+    "en": "Changing something to make it different is **pre-**: prerobiť. Pani Bednárová used to be a seamstress.",
+    "t": "Biror narsani boshqacha qilib oʻzgartirish — **pre-**: prerobiť. Bednarova xonim ilgari tikuvchi boʻlgan."
+  },
+  "b1-u8-l16.build-lucia-docitala.prompt": {
+    "en": "Lucia finished reading the book in one evening.",
+    "t": "Lusiya kitobni bir kechada oʻqib tugatdi."
+  },
+  "b1-u8-l16.build-lucia-docitala.traps": {
+    "en": [
+      "The book is the object, so kniha changes -a to **-u**: **knihu**.",
+      "**Za** + the object form says how long it took: za jeden **večer**."
+    ],
+    "t": [
+      "Kitob — toʻldiruvchi, shuning uchun kniha -a ni **-u** ga almashtiradi: **knihu**.",
+      "**Za** + toʻldiruvchi shakli qancha vaqt ketganini aytadi: za jeden **večer**."
+    ]
+  },
+  "b1-u8-l16.speak-pockaj-este-to.en": {
+    "en": "Hang on, I'll just finish writing it.",
+    "t": "Shoshma, hozir buni yozib tugataman."
+  },
+  "b1-u8-l16.build-marek-odniesol.answers": {
+    "en": [
+      "Marek took the old coffee machine to the cellar.",
+      "Marek took the old coffee machine down to the cellar.",
+      "Marek carried the old coffee machine down to the cellar."
+    ],
+    "t": [
+      "Marek eski qahva mashinasini yertoʻladagi omborxonaga olib tushdi.",
+      "Marek eski qahva mashinasini yertoʻladagi omborxonaga olib ketdi.",
+      "Marek eski qahva mashinasini omborxonaga olib tushdi.",
+      "Marek eski qahva mashinasini yertoʻlaga olib tushdi."
+    ]
+  },
+  "b1-u8-l16.build-marek-odniesol.distractors": {
+    "en": [
+      "brought",
+      "new"
+    ],
+    "t": [
+      "keltirdi",
+      "yangi"
+    ]
+  },
+  "b1-u8-l17.titleEn": {
+    "en": "An outlaw on film",
+    "t": "Kinodagi qaroqchi"
+  },
+  "b1-u8-l17.zbojnik.en": {
+    "en": "outlaw, highwayman",
+    "t": "qaroqchi"
+  },
+  "b1-u8-l17.zbojnik.note": {
+    "en": "In Slovak legends, **zbojníci** lived in the mountains (**v horách**) and robbed rich lords and merchants.",
+    "t": "Slovak afsonalarida qaroqchilar (**zbojníci**) togʻlarda (**v horách**) yashab, boy zodagonlar va savdogarlarni talashgan."
+  },
+  "b1-u8-l17.povest.en": {
+    "en": "legend, folk tale",
+    "t": "afsona, rivoyat"
+  },
+  "b1-u8-l17.povest.note": {
+    "en": "Feminine. **Podľa povesti** brali zbojníci **bohatým** a dávali **chudobným**. = According to legend, outlaws took from the rich and gave to the poor. A **legenda** is much the same.",
+    "t": "Ayol jinsida. **Podľa povesti** brali zbojníci **bohatým** a dávali **chudobným**. = Rivoyatlarga koʻra, qaroqchilar boylardan olib, kambagʻallarga berishgan. **legenda** ham deyarli shu maʼnoda."
+  },
+  "b1-u8-l17.choice-co-robili-zbojnici.question": {
+    "en": "What did the outlaws do, according to the legend?",
+    "t": "Afsonaga koʻra, qaroqchilar nima qilishgan?"
+  },
+  "b1-u8-l17.choice-co-robili-zbojnici.options": {
+    "en": [
+      "They took from the rich and gave to the poor.",
+      "They took from the poor and gave to the rich.",
+      "They worked for the rich."
+    ],
+    "t": [
+      "Boylardan olib, kambagʻallarga berishgan.",
+      "Kambagʻallardan olib, boylarga berishgan.",
+      "Boylar uchun ishlashgan."
+    ]
+  },
+  "b1-u8-l17.dej-filmu.en": {
+    "en": "the plot of the film",
+    "t": "film syujeti"
+  },
+  "b1-u8-l17.dej-filmu.note": {
+    "en": "You know **dej** and **hlavná postava** from unit 7. Tell the plot in the present: Film je o zbojníkovi, ktorý…",
+    "t": "**dej** va **hlavná postava** ni 7-boʻlimdan bilasiz. Syujetni hozirgi zamonda aytib bering: Film je o zbojníkovi, ktorý… = Film … qaroqchi haqida."
+  },
+  "b1-u8-l17.fill-film-je-o.en": {
+    "en": "The film is about an outlaw who takes from the rich.",
+    "t": "Film boylardan oladigan qaroqchi haqida."
+  },
+  "b1-u8-l17.fill-film-je-o.why": {
+    "en": "**O** (about) takes the locative; for a man, **-ovi**: o **zbojníkovi**, like o Marekovi.",
+    "t": "**O** (haqida) lokál bilan keladi; erkak uchun **-ovi**: o **zbojníkovi**, o Marekovi kabi."
+  },
+  "b1-u8-l17.v-hlavnej-ulohe.en": {
+    "en": "in the lead role",
+    "t": "bosh rolda"
+  },
+  "b1-u8-l17.v-hlavnej-ulohe.note": {
+    "en": "V hlavnej úlohe hrá **známy** (well-known) herec. **Nakrútiť** film means the same as natočiť film (unit 7): nakrútil ho slovenský režisér.",
+    "t": "V hlavnej úlohe hrá **známy** (taniqli) herec. = Bosh rolni taniqli aktyor oʻynaydi. **Nakrútiť** film natočiť film (7-boʻlim) bilan bir xil maʼnoda: nakrútil ho slovenský režisér (uni slovak rejissyori suratga olgan)."
+  },
+  "b1-u8-l17.build-film-nakrutil.prompt": {
+    "en": "A Slovak director made the film.",
+    "t": "Filmni slovak rejissyori suratga olgan."
+  },
+  "b1-u8-l17.build-film-nakrutil.traps": {
+    "en": [
+      "The director is the subject, so he keeps the basic form: **režisér**, even when the film comes first.",
+      "Režisér is a man: **nakrútil**."
+    ],
+    "t": [
+      "Rejissyor — ega, shuning uchun asosiy shaklida qoladi: **režisér**, film birinchi kelsa ham.",
+      "Režisér — erkak: **nakrútil**."
+    ]
+  },
+  "b1-u8-l17.hrdina.en": {
+    "en": "hero",
+    "t": "qahramon"
+  },
+  "b1-u8-l17.hrdina.note": {
+    "en": "Like kolega: hrdina, s hrdinom, hrdinovia. **hlavný hrdina** = the main character.",
+    "t": "kolega kabi oʻzgaradi: hrdina, s hrdinom, hrdinovia. **hlavný hrdina** = bosh qahramon."
+  },
+  "b1-u8-l17.fill-hlavny-hrdina.en": {
+    "en": "The film's main character is an outlaw who falls in love with a rich lord's daughter.",
+    "t": "Filmning bosh qahramoni — boy zodagonning qiziga oshiq boʻlib qoladigan qaroqchi."
+  },
+  "b1-u8-l17.fill-hlavny-hrdina.why": {
+    "en": "The hero is the subject of je, so he keeps the basic form: hlavný **hrdina**.",
+    "t": "Qahramon — je ning egasi, shuning uchun asosiy shaklida qoladi: hlavný **hrdina**."
+  },
+  "b1-u8-l17.choice-ako-sa-ti-pacil.question": {
+    "en": "Bara asks Tomáš what he thought of the film. Which answer gives a reason?",
+    "t": "Bara Tomashdan film haqidagi fikrini soʻrayapti. Qaysi javobda sabab aytilgan?"
+  },
+  "b1-u8-l17.choice-ako-sa-ti-pacil.why": {
+    "en": "**Lebo** (because) gives the reason. Film je o zbojníkovi tells the plot, not what he thought of it.",
+    "t": "**Lebo** (chunki) sababni bildiradi. Film je o zbojníkovi esa syujetni aytadi, uning fikrini emas."
+  },
+  "b1-u8-l17.match-zbojnik.pairs": {
+    "en": [
+      "outlaw",
+      "legend",
+      "plot",
+      "hero",
+      "director"
+    ],
+    "t": [
+      "qaroqchi",
+      "afsona",
+      "syujet",
+      "qahramon",
+      "rejissyor"
+    ]
+  },
+  "b1-u8-l17.speak-v-hlavnej-ulohe.en": {
+    "en": "A well-known actor plays the lead.",
+    "t": "Bosh rolni taniqli aktyor oʻynaydi."
+  },
+  "b1-u8-l17.build-film-bol-lepsi.prompt": {
+    "en": "Bara: “The film was better than the book, because the actors were excellent.”",
+    "t": "Bara: «Film kitobdan yaxshiroq edi, chunki aktyorlar ajoyib edi.»"
+  },
+  "b1-u8-l17.build-film-bol-lepsi.traps": {
+    "en": [
+      "Film is masculine: **lepší**.",
+      "The reason follows **lebo** (because). Preto brings in a result."
+    ],
+    "t": [
+      "Film erkak jinsida: **lepší**.",
+      "Sabab **lebo** (chunki) dan keyin keladi. Preto natijani bildiradi."
+    ]
+  },
+  "b1-u8-l17.build-film-je-o-zbojnikovi.prompt": {
+    "en": "The film is about an outlaw who takes from the rich and gives to the poor.",
+    "t": "Film boylardan olib, kambagʻallarga beradigan qaroqchi haqida."
+  },
+  "b1-u8-l17.build-film-je-o-zbojnikovi.traps": {
+    "en": [
+      "Taking **from** someone is brať + the to-whom form: berie **bohatým**.",
+      "A film's plot is told in the present: **berie**."
+    ],
+    "t": [
+      "Kimdandir olish — brať + «kimga?» shakli: berie **bohatým**. Oʻzbekchada esa «-dan»: boylardan.",
+      "Film syujeti hozirgi zamonda aytiladi: **berie**."
+    ]
+  },
+  "b1-u8-l17.fill-kazda-krajina-ma.en": {
+    "en": "Every country has its legends about heroes.",
+    "t": "Har bir mamlakatning qahramonlar haqidagi oʻz afsonalari bor."
+  },
+  "b1-u8-l17.fill-kazda-krajina-ma.why": {
+    "en": "The legends are the object, plural: legenda → **legendy**, like knihy.",
+    "t": "Afsonalar — toʻldiruvchi, koʻplikda: legenda → **legendy**, knihy kabi."
+  },
+  "b1-u8-l17.build-aj-v-irsku-mame.prompt": {
+    "en": "Emma: “We have lots of legends about heroes in Ireland too.”",
+    "t": "Emma: «Irlandiyada ham qahramonlar haqida koʻp afsonalar bor.»"
+  },
+  "b1-u8-l17.build-aj-v-irsku-mame.traps": {
+    "en": [
+      "After **veľa**, the genitive plural: povesť → veľa **povestí**, like veľa vecí.",
+      "**O** (about) takes the locative; in the plural, **-och**: o **hrdinoch**."
+    ],
+    "t": [
+      "**veľa** dan keyin genitív koʻplik keladi: povesť → veľa **povestí**, veľa vecí kabi.",
+      "**O** (haqida) lokál bilan keladi; koʻplikda **-och**: o **hrdinoch**."
+    ]
+  },
+  "b1-u8-l17.build-podla-povesti-zil.answers": {
+    "en": [
+      "According to legend, the outlaw lived in the mountains.",
+      "According to the legend, the outlaw lived in the mountains.",
+      "The legend says the outlaw lived in the mountains."
+    ],
+    "t": [
+      "Afsonaga koʻra, qaroqchi togʻlarda yashagan.",
+      "Rivoyatga koʻra, qaroqchi togʻlarda yashagan.",
+      "Afsonada aytilishicha, qaroqchi togʻlarda yashagan."
+    ]
+  },
+  "b1-u8-l17.build-podla-povesti-zil.distractors": {
+    "en": [
+      "forest",
+      "village"
+    ],
+    "t": [
+      "oʻrmonda",
+      "qishloqda"
+    ]
+  },
+  "b1-u8-l18.titleEn": {
+    "en": "Watch out for pickpockets",
+    "t": "Kissavurlardan ehtiyot boʻling"
+  },
+  "b1-u8-l18.vreckar.en": {
+    "en": "pickpocket",
+    "t": "kissavur"
+  },
+  "b1-u8-l18.vreckar.note": {
+    "en": "From **vrecko**, which is a pocket as well as a little bag: a vreckár steals from pockets and bags. Formally, a **vreckový zlodej**.",
+    "t": "**vrecko** soʻzidan, u choʻntak, shuningdek kichik xaltacha degani: vreckár choʻntak va sumkalardan oʻgʻirlaydi. Oʻzbekcha «kissavur» ham «kisa» soʻzidan. Rasmiy tilda — **vreckový zlodej**."
+  },
+  "b1-u8-l18.penazenka.en": {
+    "en": "purse, wallet",
+    "t": "hamyon"
+  },
+  "b1-u8-l18.penazenka.note": {
+    "en": "Bara's **peňaženka** had money, her cards and her **občiansky preukaz** in it.",
+    "t": "Baraning hamyonida (**peňaženka**) pul, kartalari va ID-kartasi (**občiansky preukaz**) bor edi."
+  },
+  "b1-u8-l18.choice-co-sa-stalo-bare.question": {
+    "en": "What happened to Bara in Vienna?",
+    "t": "Venada Baraning boshiga nima tushdi?"
+  },
+  "b1-u8-l18.choice-co-sa-stalo-bare.options": {
+    "en": [
+      "Her purse was stolen at the station, and they missed the train.",
+      "She lost her ticket and missed the train.",
+      "Her train was cancelled."
+    ],
+    "t": [
+      "Vokzalda hamyonini oʻgʻirlashdi va ular poyezddan qolib ketishdi.",
+      "U chiptasini yoʻqotdi va poyezddan qolib ketdi.",
+      "Uning poyezdi bekor qilindi."
+    ]
+  },
+  "b1-u8-l18.fill-na-stanici-jej.en": {
+    "en": "Someone stole her purse at the station.",
+    "t": "Vokzalda kimdir uning hamyonini oʻgʻirladi."
+  },
+  "b1-u8-l18.fill-na-stanici-jej.why": {
+    "en": "The person who loses something goes in the to-whom form: ona → **jej**.",
+    "t": "Narsasini yoʻqotgan odam «kimga?» shaklida keladi: ona → **jej**."
+  },
+  "b1-u8-l18.ma-dlhe-prsty.en": {
+    "en": "He's light-fingered.",
+    "t": "Qoʻli egri."
+  },
+  "b1-u8-l18.ma-dlhe-prsty.note": {
+    "en": "An idiom for someone who steals: he has long fingers. Also: **Všetko sa mu lepí na prsty.** = Everything sticks to his fingers.",
+    "t": "Oʻgʻrilik qiladigan odam haqidagi ibora: «uning barmoqlari uzun», oʻzbekchadagi «qoʻli egri» kabi. Yana: **Všetko sa mu lepí na prsty.** = Hamma narsa uning barmoqlariga yopishadi."
+  },
+  "b1-u8-l18.choice-pozor-na-neho.question": {
+    "en": "What does Lucia mean?",
+    "t": "Lusiya nima demoqchi?"
+  },
+  "b1-u8-l18.choice-pozor-na-neho.options": {
+    "en": [
+      "Watch him: he steals.",
+      "Watch him: he's very tall.",
+      "Watch him: he plays the piano."
+    ],
+    "t": [
+      "Undan ehtiyot boʻl: u oʻgʻrilik qiladi.",
+      "Undan ehtiyot boʻl: u juda baland boʻyli.",
+      "Undan ehtiyot boʻl: u pianino chaladi."
+    ]
+  },
+  "b1-u8-l18.tlacenica.en": {
+    "en": "crush, crowd",
+    "t": "tiqilinch, olomon"
+  },
+  "b1-u8-l18.tlacenica.note": {
+    "en": "Pickpockets work where people are pressed together: **v tlačenici** v električke, na stanici, na trhu.",
+    "t": "Kissavurlar odamlar bir-biriga siqilib turgan joyda ishlaydi: **v tlačenici** v električke, na stanici, na trhu (tramvaydagi, vokzaldagi, bozordagi tiqilinchda)."
+  },
+  "b1-u8-l18.fill-vreckari-casto.en": {
+    "en": "Pickpockets often steal in crowds.",
+    "t": "Kissavurlar koʻpincha tiqilinchda oʻgʻirlik qiladi."
+  },
+  "b1-u8-l18.fill-vreckari-casto.why": {
+    "en": "**V** answering where takes the locative: tlačenica → v **tlačenici**, like v električke.",
+    "t": "«Qayerda?» ga javob boʻlgan **V** lokál bilan keladi: tlačenica → v **tlačenici**, v električke kabi."
+  },
+  "b1-u8-l18.chranit-sa-pred.en": {
+    "en": "to protect yourself from",
+    "t": "…dan saqlanmoq, himoyalanmoq"
+  },
+  "b1-u8-l18.chranit-sa-pred.note": {
+    "en": "Ako sa chrániť pred vreckármi? **pred** + the with form. The police's tip: Majte tašku vpredu. = Keep your bag in front of you.",
+    "t": "Ako sa chrániť pred vreckármi? = Kissavurlardan qanday saqlanish kerak? **pred** + «bilan» shakli; oʻzbekchada esa «-dan». Politsiyaning maslahati: Majte tašku vpredu. = Sumkangizni oldingizda tuting."
+  },
+  "b1-u8-l18.build-ako-sa-chranit.prompt": {
+    "en": "How to protect yourself from pickpockets?",
+    "t": "Kissavurlardan qanday saqlanish kerak?"
+  },
+  "b1-u8-l18.build-ako-sa-chranit.traps": {
+    "en": [
+      "**Pred** takes the with form; in the plural, **-mi**: pred **vreckármi**.",
+      "**Chrániť sa** comes with sa: ako **sa** chrániť."
+    ],
+    "t": [
+      "**Pred** «bilan» shaklini talab qiladi; koʻplikda **-mi**: pred **vreckármi**.",
+      "**Chrániť sa** sa bilan keladi: ako **sa** chrániť."
+    ]
+  },
+  "b1-u8-l18.fill-penazenku-nenoste.en": {
+    "en": "Don't carry your wallet in your trouser pocket.",
+    "t": "Hamyoningizni shim choʻntagida olib yurmang."
+  },
+  "b1-u8-l18.fill-penazenku-nenoste.why": {
+    "en": "**Vo** (in) answering where takes the locative: vrecko → vo **vrecku**.",
+    "t": "«Qayerda?» ga javob boʻlgan **Vo** (ichida) lokál bilan keladi: vrecko → vo **vrecku**."
+  },
+  "b1-u8-l18.choice-na-policii-jej-dali.question": {
+    "en": "What did Bara get from the police in Vienna?",
+    "t": "Venada politsiya Baraga nima berdi?"
+  },
+  "b1-u8-l18.choice-na-policii-jej-dali.options": {
+    "en": [
+      "A confirmation that her documents had been stolen",
+      "A new ID card",
+      "A train ticket home"
+    ],
+    "t": [
+      "Hujjatlari oʻgʻirlangani haqida maʼlumotnoma",
+      "Yangi ID-karta",
+      "Uyga qaytish uchun poyezd chiptasi"
+    ]
+  },
+  "b1-u8-l18.match-vreckar.pairs": {
+    "en": [
+      "pickpocket",
+      "purse",
+      "crush, crowd",
+      "He's light-fingered.",
+      "to protect yourself from"
+    ],
+    "t": [
+      "kissavur",
+      "hamyon",
+      "tiqilinch, olomon",
+      "Qoʻli egri.",
+      "…dan saqlanmoq"
+    ]
+  },
+  "b1-u8-l18.speak-pozor-na-vreckarov.en": {
+    "en": "Watch out for pickpockets!",
+    "t": "Kissavurlardan ehtiyot boʻling!"
+  },
+  "b1-u8-l18.build-vreckari-kradnu-v.prompt": {
+    "en": "Lucia's article: “Pickpockets steal in crowds, so keep your bag in front of you.”",
+    "t": "Lusiyaning maqolasi: «Kissavurlar tiqilinchda oʻgʻirlik qiladi, shuning uchun sumkangizni oldingizda tuting.»"
+  },
+  "b1-u8-l18.build-vreckari-kradnu-v.traps": {
+    "en": [
+      "The second part is the result, so **preto** (so, that's why). Lebo would bring in a reason.",
+      "**V** answering where takes the locative: v **tlačenici**."
+    ],
+    "t": [
+      "Ikkinchi qism — natija, shuning uchun **preto** (shuning uchun). Lebo sababni bildirardi.",
+      "«Qayerda?» ga javob boʻlgan **V** lokál bilan keladi: v **tlačenici**."
+    ]
+  },
+  "b1-u8-l18.build-zmeskali-sme-posledny.answers": {
+    "en": [
+      "We missed the last train and had to sleep in Vienna.",
+      "We missed the last train and had to stay the night in Vienna.",
+      "We missed the last train and we had to sleep in Vienna."
+    ],
+    "t": [
+      "Oxirgi poyezddan qolib ketdik va Venada tunashga majbur boʻldik.",
+      "Oxirgi poyezdga ulgurmadik va Venada tunashga majbur boʻldik.",
+      "Oxirgi poyezddan qolib ketdik va Venada tunab qolishga majbur boʻldik.",
+      "Oxirgi poyezdga ulgurmay qoldik va Venada tunashimizga toʻgʻri keldi."
+    ]
+  },
+  "b1-u8-l18.build-zmeskali-sme-posledny.distractors": {
+    "en": [
+      "caught"
+    ],
+    "t": [
+      "ulgurdik"
+    ]
+  },
+  "b1-u8-l18.build-na-stanici-mi-ukradli.prompt": {
+    "en": "Bara: “Someone stole my purse with my documents in it at the station.”",
+    "t": "Bara: «Vokzalda hamyonimni ichidagi hujjatlarim bilan birga oʻgʻirlab ketishdi.»"
+  },
+  "b1-u8-l18.build-na-stanici-mi-ukradli.traps": {
+    "en": [
+      "**S** (with) takes the with form; in the plural, **-mi**: s **dokladmi**.",
+      "The person who loses something goes in the to-whom form: ukradli **mi**. Ma is the object form."
+    ],
+    "t": [
+      "**S** (bilan) «bilan» shaklini talab qiladi; koʻplikda **-mi**: s **dokladmi**.",
+      "Narsasini yoʻqotgan odam «kimga?» shaklida keladi: ukradli **mi**. Ma — toʻldiruvchi shakli."
+    ]
+  },
+  "b1-u8-l18.build-bara-potrebuje.prompt": {
+    "en": "Bara needs a new ID card.",
+    "t": "Baraga yangi ID-karta kerak."
+  },
+  "b1-u8-l18.build-bara-potrebuje.traps": {
+    "en": [
+      "Preukaz is masculine: **nový**.",
+      "The ID card is the object; a masculine thing doesn't change: **preukaz**."
+    ],
+    "t": [
+      "Preukaz erkak jinsida: **nový**.",
+      "ID-karta — toʻldiruvchi; erkak jinsidagi jonsiz narsa oʻzgarmaydi: **preukaz**."
+    ]
+  },
+  "b1-u8-l19.titleEn": {
+    "en": "Crime verbs in pairs",
+    "t": "Jinoyat feʼllari juftlikda"
+  },
+  "b1-u8-l19.grammar-crime-pairs.title": {
+    "en": "Pairs: a prefix or a new ending",
+    "t": "Juftliklar: old qoʻshimcha yoki yangi qoʻshimcha"
+  },
+  "b1-u8-l19.grammar-crime-pairs.body": {
+    "en": [
+      "Crime verbs come in pairs like all verbs. Some make the perfective with a prefix: kradnúť → **u**kradnúť, útočiť → **za**útočiť (to attack). Others change the ending, and the imperfective is the longer one: zatý**kať** → zatk**núť**, chyt**ať** → chyt**iť**, utek**ať** → utiecť, skrý**vať** → skryť (to hide), usvedč**ova**ť → usvedčiť (to prove guilty, a new verb from svedčiť).",
+      "One has no partner: **vyhrážať sa** (to threaten) is only imperfective. **Vlámať sa** (to break in) makes the longer one: vlam**ova**ť sa."
+    ],
+    "t": [
+      "Jinoyat feʼllari ham boshqa feʼllar kabi juft-juft keladi. Baʼzilari tugallangan turni old qoʻshimcha bilan yasaydi: kradnúť → **u**kradnúť, útočiť → **za**útočiť (hujum qilmoq). Boshqalarida qoʻshimcha oʻzgaradi, tugallanmagani esa uzunroq boʻladi: zatý**kať** → zatk**núť**, chyt**ať** → chyt**iť**, utek**ať** → utiecť, skrý**vať** → skryť (yashirmoq), usvedč**ova**ť → usvedčiť (aybini isbotlamoq, svedčiť dan yasalgan yangi feʼl).",
+      "Bittasining jufti yoʻq: **vyhrážať sa** (tahdid qilmoq) faqat tugallanmagan turda keladi. **Vlámať sa** (buzib kirmoq) esa uzunrogʻini yasaydi: vlam**ova**ť sa."
+    ]
+  },
+  "b1-u8-l19.grammar-crime-pairs.table.head": {
+    "en": [
+      "imperfective",
+      "perfective"
+    ],
+    "t": [
+      "tugallanmagan tur",
+      "tugallangan tur"
+    ]
+  },
+  "b1-u8-l19.grammar-crime-pairs.table.rows": {
+    "en": [
+      [
+        "kradnúť",
+        "**u**kradnúť"
+      ],
+      [
+        "usvedč**ova**ť",
+        "usvedčiť"
+      ],
+      [
+        "útočiť",
+        "**za**útočiť"
+      ],
+      [
+        "zatý**kať**",
+        "zatk**núť**"
+      ],
+      [
+        "chyt**ať**",
+        "chyt**iť**"
+      ],
+      [
+        "skrý**vať**",
+        "skry**ť**"
+      ],
+      [
+        "vyhrážať sa",
+        "—"
+      ],
+      [
+        "vlam**ova**ť sa",
+        "vlámať sa"
+      ]
+    ],
+    "t": [
+      [
+        "kradnúť",
+        "**u**kradnúť"
+      ],
+      [
+        "usvedč**ova**ť",
+        "usvedčiť"
+      ],
+      [
+        "útočiť",
+        "**za**útočiť"
+      ],
+      [
+        "zatý**kať**",
+        "zatk**núť**"
+      ],
+      [
+        "chyt**ať**",
+        "chyt**iť**"
+      ],
+      [
+        "skrý**vať**",
+        "skry**ť**"
+      ],
+      [
+        "vyhrážať sa",
+        "—"
+      ],
+      [
+        "vlam**ova**ť sa",
+        "vlámať sa"
+      ]
+    ]
+  },
+  "b1-u8-l19.grammar-crime-pairs.examples": {
+    "en": [
+      "The thief broke into the cellar at night.",
+      "He hid for a long time, but on Monday they caught him."
+    ],
+    "t": [
+      "Oʻgʻri kechasi yertoʻladagi omborxonaga buzib kirdi.",
+      "U uzoq vaqt yashirinib yurdi, lekin dushanba kuni uni qoʻlga olishdi."
+    ]
+  },
+  "b1-u8-l19.grammar-este-stale-uz.title": {
+    "en": "Ešte stále or už: going on, or done",
+    "t": "Ešte stále yoki už: davom etyapti yoki bajarildi"
+  },
+  "b1-u8-l19.grammar-este-stale-uz.body": {
+    "en": [
+      "**Ešte stále** (still) goes with the imperfective: the action is going on. **Už** (already) goes with the perfective past: it's done. Ešte stále pátrate po zlodejovi? – Nie, už sme ho vypátrali.",
+      "To say something will go on happening, use budem + the imperfective, as in A2: Ak ho nechytia, bude kradnúť aj **naďalej** (from now on too)."
+    ],
+    "t": [
+      "**Ešte stále** (hali ham) tugallanmagan tur bilan keladi: ish davom etyapti. **Už** (allaqachon) tugallangan turdagi oʻtgan zamon bilan keladi: ish bajarilgan. Ešte stále pátrate po zlodejovi? – Nie, už sme ho vypátrali. (Hali ham oʻgʻrini qidiryapsizmi? – Yoʻq, uni allaqachon topdik.)",
+      "Biror ish bundan keyin ham davom etishini aytish uchun A2 dagi kabi budem + tugallanmagan turni ishlating: Ak ho nechytia, bude kradnúť aj **naďalej** (bundan keyin ham)."
+    ]
+  },
+  "b1-u8-l19.grammar-este-stale-uz.examples": {
+    "en": [
+      "Are you still looking for my bike? – No, we've found it.",
+      "If they don't catch him, he'll go on stealing."
+    ],
+    "t": [
+      "Hali ham velosipedimni qidiryapsizmi? – Yoʻq, uni topdik.",
+      "Agar uni qoʻlga olishmasa, u oʻgʻirlikni davom ettiradi."
+    ]
+  },
+  "b1-u8-l19.fill-este-stale-patrate.en": {
+    "en": "Are you still searching for the thief? – No, we've tracked him down.",
+    "t": "Hali ham oʻgʻrini qidiryapsizmi? – Yoʻq, uni izlab topdik."
+  },
+  "b1-u8-l19.fill-este-stale-patrate.why": {
+    "en": "**Ešte stále** means it's going on, so the imperfective: **pátrate**. Vypátrať is the result.",
+    "t": "**Ešte stále** ish davom etayotganini bildiradi, shuning uchun tugallanmagan tur: **pátrate**. Vypátrať — natija."
+  },
+  "b1-u8-l19.fill-dlho-sa-skryval.en": {
+    "en": "The thief hid for a long time, but on Monday they caught him.",
+    "t": "Oʻgʻri uzoq vaqt yashirinib yurdi, lekin dushanba kuni uni qoʻlga olishdi."
+  },
+  "b1-u8-l19.fill-dlho-sa-skryval.why": {
+    "en": "One moment with a result (v pondelok): the perfective **chytili**. Chytali would only be trying.",
+    "t": "Natijasi bor bir lahza (v pondelok): tugallangan **chytili**. Chytali esa faqat urinishni bildirardi."
+  },
+  "b1-u8-l19.choice-bez-partnera.question": {
+    "en": "Which verb has no perfective partner?",
+    "t": "Qaysi feʼlning tugallangan jufti yoʻq?"
+  },
+  "b1-u8-l19.choice-bez-partnera.why": {
+    "en": "**Vyhrážať sa** (to threaten) is only imperfective. Kradnúť has ukradnúť, chytať has chytiť.",
+    "t": "**Vyhrážať sa** (tahdid qilmoq) faqat tugallanmagan turda keladi. Kradnúť ning jufti — ukradnúť, chytať ning jufti esa chytiť."
+  },
+  "b1-u8-l19.build-zlodej-sa-vlamal.prompt": {
+    "en": "The thief broke into the cellar at night.",
+    "t": "Oʻgʻri kechasi yertoʻladagi omborxonaga buzib kirdi."
+  },
+  "b1-u8-l19.build-zlodej-sa-vlamal.traps": {
+    "en": [
+      "**Vlámať sa** always comes with sa: zlodej **sa** vlámal.",
+      "Breaking **into** a place is **do** + the genitive: do **pivnice**."
+    ],
+    "t": [
+      "**Vlámať sa** doim sa bilan keladi: zlodej **sa** vlámal.",
+      "Biror joyga buzib kirish — **do** + genitív: do **pivnice**."
+    ]
+  },
+  "b1-u8-l19.fill-e-shop-sa-mu.en": {
+    "en": "When Marek asked for his money back, the e-shop threatened him with a lawyer.",
+    "t": "Marek pulini qaytarishni talab qilganda, internet-doʻkon unga advokat bilan tahdid qildi."
+  },
+  "b1-u8-l19.fill-e-shop-sa-mu.why": {
+    "en": "E-shop is masculine, so **vyhrážal**: vyhrážať sa takes sa, the person in the to-whom form (mu) and the threat in the with form (právnikom).",
+    "t": "E-shop erkak jinsida, shuning uchun **vyhrážal**: vyhrážať sa sa ni, odamni «kimga?» shaklida (mu), tahdidni esa «bilan» shaklida (právnikom) oladi, oʻzbekchadagi «unga … bilan tahdid qildi» kabi."
+  },
+  "b1-u8-l19.build-ak-ho-nechytia.prompt": {
+    "en": "If they don't catch him, he'll go on stealing.",
+    "t": "Agar uni qoʻlga olishmasa, u oʻgʻirlikni davom ettiradi."
+  },
+  "b1-u8-l19.build-ak-ho-nechytia.traps": {
+    "en": [
+      "Bude takes only an imperfective: bude **kradnúť**. Never bude ukradnúť.",
+      "If they **don't** catch him: ne- + chytia, written as one word: **nechytia**."
+    ],
+    "t": [
+      "Bude faqat tugallanmagan tur bilan keladi: bude **kradnúť**. «Bude ukradnúť» deyilmaydi.",
+      "Agar uni qoʻlga olishmasa: ne- + chytia, bitta soʻz qilib yoziladi: **nechytia**."
+    ]
+  },
+  "b1-u8-l19.fill-policia-v-lete-casto.en": {
+    "en": "In summer the police often arrest pickpockets at the station.",
+    "t": "Yozda politsiya vokzalda kissavurlarni tez-tez hibsga oladi."
+  },
+  "b1-u8-l19.fill-policia-v-lete-casto.why": {
+    "en": "**Často** (often) means again and again, so the imperfective: **zatýka**. Zatkne would be one arrest, still to come.",
+    "t": "**Často** (tez-tez) qayta-qayta degani, shuning uchun tugallanmagan tur: **zatýka**. Zatkne esa hali oldinda turgan bitta hibsni bildirardi."
+  },
+  "b1-u8-l19.fill-cele-tyzdne-skryval.en": {
+    "en": "He kept the stolen bikes hidden in a garage for weeks.",
+    "t": "U oʻgʻirlangan velosipedlarni haftalab garajda yashirib yurdi."
+  },
+  "b1-u8-l19.fill-cele-tyzdne-skryval.why": {
+    "en": "**Celé týždne** (for weeks) is a span of time, so the imperfective: **skrýval**.",
+    "t": "**Celé týždne** (haftalab) — vaqt oraligʻi, shuning uchun tugallanmagan tur: **skrýval**."
+  },
+  "b1-u8-l19.fill-jej-vypoved-ho.en": {
+    "en": "Pani Bednárová's statement proved him guilty.",
+    "t": "Bednarova xonimning koʻrsatmasi uning aybini isbotladi."
+  },
+  "b1-u8-l19.fill-jej-vypoved-ho.why": {
+    "en": "**Usvedčiť** (with u-) is to prove someone guilty, with the person as the object. Svedčiť is to testify, with proti: svedčila proti nemu.",
+    "t": "**Usvedčiť** (u- bilan) — kimningdir aybini isbotlamoq, odam toʻldiruvchi boʻladi. Svedčiť — guvohlik bermoq, proti bilan: svedčila proti nemu."
+  },
+  "b1-u8-l19.build-zlodej-utiekol-ale.prompt": {
+    "en": "The thief ran away, but they caught him.",
+    "t": "Oʻgʻri qochib ketdi, lekin uni qoʻlga olishdi."
+  },
+  "b1-u8-l19.build-zlodej-utiekol-ale.traps": {
+    "en": [
+      "He got away, a result: the perfective **utiekol**.",
+      "They managed to catch him, a result: **chytili**."
+    ],
+    "t": [
+      "U qochib ketdi — bu natija: tugallangan **utiekol**.",
+      "Ular uni qoʻlga olishga erishdi — bu ham natija: **chytili**."
+    ]
+  },
+  "b1-u8-l19.speak-uz-sme-ho-chytili.en": {
+    "en": "We've already caught him.",
+    "t": "Biz uni allaqachon qoʻlga oldik."
+  },
+  "b1-u8-l19.build-este-stale-hladaju.answers": {
+    "en": [
+      "They're still looking for the owners of the other bikes.",
+      "They are still looking for the owners of the other bikes.",
+      "They're still searching for the owners of the other bikes."
+    ],
+    "t": [
+      "Boshqa velosipedlarning egalarini hali ham qidirishyapti.",
+      "Qolgan velosipedlarning egalarini hali ham qidirishyapti.",
+      "Boshqa velosipedlarning egalarini hali ham izlashyapti.",
+      "Hali ham boshqa velosipedlarning egalarini qidirishyapti."
+    ]
+  },
+  "b1-u8-l19.build-este-stale-hladaju.distractors": {
+    "en": [
+      "already",
+      "thieves"
+    ],
+    "t": [
+      "allaqachon",
+      "oʻgʻrilarni"
+    ]
+  },
+  "b1-u8-pisanie.titleEn": {
+    "en": "Written practice",
+    "t": "Yozma mashq"
+  },
+  "b1-u8-pisanie.listen-bicykel-bol-zamknuty.en": {
+    "en": "The bike was locked in front of the building.",
+    "t": "Velosiped uy oldida qulflangan edi."
+  },
+  "b1-u8-pisanie.listen-musis-to-nahlasit.en": {
+    "en": "You have to report it to the police.",
+    "t": "Buni politsiyaga xabar qilishing kerak."
+  },
+  "b1-u8-pisanie.listen-potrebujem-potvrdenie.en": {
+    "en": "I need a confirmation of the theft for the insurance company.",
+    "t": "Sugʻurta kompaniyasi uchun oʻgʻirlik haqida maʼlumotnoma kerak."
+  },
+  "b1-u8-pisanie.listen-pani-bednarova-videla.en": {
+    "en": "Pani Bednárová saw a suspicious man.",
+    "t": "Bednarova xonim shubhali erkakni koʻrdi."
+  },
+  "b1-u8-pisanie.listen-marek-si-dal.en": {
+    "en": "Marek had his card blocked.",
+    "t": "Marek kartasini bloklatdi."
+  },
+  "b1-u8-pisanie.listen-zlodej-bol-chyteny.en": {
+    "en": "The thief was caught by the police.",
+    "t": "Oʻgʻri politsiya tomonidan qoʻlga olindi."
+  },
+  "b1-u8-pisanie.listen-sud-ho-uznal.en": {
+    "en": "The court found him guilty.",
+    "t": "Sud uni aybdor deb topdi."
+  },
+  "b1-u8-pisanie.listen-pozor-na-vreckarov.en": {
+    "en": "Watch out for pickpockets on the tram!",
+    "t": "Tramvayda kissavurlardan ehtiyot boʻling!"
+  },
+  "b1-u8-l20.titleEn": {
+    "en": "Review",
+    "t": "Takrorlash"
+  },
+  "b1-u8-l20.match-kradez.pairs": {
+    "en": [
+      "theft",
+      "offender",
+      "court",
+      "victim",
+      "prison"
+    ],
+    "t": [
+      "oʻgʻirlik",
+      "jinoyatchi",
+      "sud",
+      "jabrlanuvchi",
+      "qamoq"
+    ]
+  },
+  "b1-u8-l20.choice-prisla-som-nahlasit.question": {
+    "en": "Listen. Why has she come?",
+    "t": "Tinglang. U nega kelgan?"
+  },
+  "b1-u8-l20.choice-prisla-som-nahlasit.options": {
+    "en": [
+      "To report a stolen bike",
+      "To buy a bike",
+      "To report a lost bike lock"
+    ],
+    "t": [
+      "Velosiped oʻgʻirlangani haqida xabar bergani",
+      "Velosiped sotib olgani",
+      "Velosiped qulfi yoʻqolgani haqida xabar bergani"
+    ]
+  },
+  "b1-u8-l20.fill-pridite-kedykolvek.en": {
+    "en": "Come any time, we're here all day.",
+    "t": "Istalgan vaqtda keling, biz kun boʻyi shu yerdamiz."
+  },
+  "b1-u8-l20.fill-pridite-kedykolvek.why": {
+    "en": "Any time at all: kedy + **-koľvek**. Niekedy is sometimes, nikdy never.",
+    "t": "Istalgan vaqtda: kedy + **-koľvek**. Niekedy — baʼzan, nikdy — hech qachon."
+  },
+  "b1-u8-l20.build-policajt-ma-poziadal.prompt": {
+    "en": "The officer asked me to come tomorrow. (a woman speaking)",
+    "t": "Politsiya xodimi mendan ertaga kelishimni soʻradi. (ayol gapiryapti)"
+  },
+  "b1-u8-l20.build-policajt-ma-poziadal.traps": {
+    "en": [
+      "After **aby** comes the past form: aby som **prišla**.",
+      "A request is passed on with **aby**."
+    ],
+    "t": [
+      "**aby** dan keyin oʻtgan zamon shakli keladi: aby som **prišla**.",
+      "Iltimos **aby** bilan yetkaziladi."
+    ]
+  },
+  "b1-u8-l20.fill-pachatelia-boli-odsudeni.en": {
+    "en": "The offenders were sentenced to three years.",
+    "t": "Jinoyatchilar uch yil qamoq jazosiga hukm qilindi."
+  },
+  "b1-u8-l20.fill-pachatelia-boli-odsudeni.why": {
+    "en": "Páchatelia are men, so the plural participle takes **-í**: boli **odsúdení**.",
+    "t": "Páchatelia — erkaklar, shuning uchun koʻplikdagi sifatdosh **-í** oladi: boli **odsúdení**."
+  },
+  "b1-u8-l20.choice-formal-pistol.question": {
+    "en": "What's the formal word for pištoľ?",
+    "t": "Rasmiy tilda pištoľ qanday ataladi?"
+  },
+  "b1-u8-l20.fill-zlodeji-vykradli-auto.en": {
+    "en": "Thieves broke into the car and took a laptop.",
+    "t": "Oʻgʻrilar mashinaga buzib kirib, noutbukni olib ketishdi."
+  },
+  "b1-u8-l20.fill-zlodeji-vykradli-auto.why": {
+    "en": "Taking things **from** a place, like a car, is **vykradnúť**. Ukradli auto would mean the car itself is gone.",
+    "t": "Biror joydan, masalan, mashinadan narsalarni olish — **vykradnúť**. Ukradli auto esa mashinaning oʻzi yoʻqolganini bildirardi."
+  },
+  "b1-u8-l20.build-svedkyna-tvrdila.answers": {
+    "en": [
+      "The witness claimed that the offender was tall.",
+      "The witness claimed the offender was tall.",
+      "The witness claimed that the offender had been tall."
+    ],
+    "t": [
+      "Guvoh jinoyatchi baland boʻyli ekanini daʼvo qildi.",
+      "Guvoh jinoyatchi baland boʻyli boʻlganini daʼvo qildi.",
+      "Guvoh ayol jinoyatchi baland boʻyli ekanini daʼvo qildi.",
+      "Guvohning daʼvo qilishicha, jinoyatchi baland boʻyli edi."
+    ]
+  },
+  "b1-u8-l20.build-svedkyna-tvrdila.distractors": {
+    "en": [
+      "admitted",
+      "bald"
+    ],
+    "t": [
+      "kal",
+      "past"
+    ]
+  },
+  "b1-u8-l20.fill-bicykel-bol-vrateny.en": {
+    "en": "The bike was returned to its owner.",
+    "t": "Velosiped egasiga qaytarildi."
+  },
+  "b1-u8-l20.fill-bicykel-bol-vrateny.why": {
+    "en": "Returned **to** someone: the to-whom form, **majiteľke**.",
+    "t": "Kimgadir qaytarilgan: «kimga?» shakli, **majiteľke**."
+  },
+  "b1-u8-l20.speak-ja-som-ti-to-hovorila.en": {
+    "en": "I told you so!",
+    "t": "Men senga aytgandim-ku!"
+  },
+  "b1-u8-l20.choice-ma-dlhe-prsty.question": {
+    "en": "Lucia says about someone: „Má dlhé prsty.“ What kind of person is he?",
+    "t": "Lusiya bir odam haqida aytyapti: «Má dlhé prsty.» U qanday odam?"
+  },
+  "b1-u8-l20.choice-ma-dlhe-prsty.options": {
+    "en": [
+      "A thief",
+      "A pianist",
+      "A tall man"
+    ],
+    "t": [
+      "Oʻgʻri",
+      "Pianinochi",
+      "Baland boʻyli erkak"
+    ]
+  },
+  "b1-u8-l20.fill-este-stale-hladate.en": {
+    "en": "Are you still looking for my bike?",
+    "t": "Hali ham velosipedimni qidiryapsizmi?"
+  },
+  "b1-u8-l20.fill-este-stale-hladate.why": {
+    "en": "**Ešte stále** goes with the imperfective: **hľadáte**.",
+    "t": "**Ešte stále** tugallanmagan tur bilan keladi: **hľadáte**."
+  },
+  "b1-u8-l20.build-marek-nie-je-prva.prompt": {
+    "en": "Marek isn't the first victim.",
+    "t": "Marek birinchi jabrlanuvchi emas."
+  },
+  "b1-u8-l20.build-marek-nie-je-prva.traps": {
+    "en": [
+      "After **je**, the noun keeps its basic form: **obeť**.",
+      "Obeť is feminine, even for a man: **prvá** obeť."
+    ],
+    "t": [
+      "**je** dan keyin ot asosiy shaklida qoladi: **obeť**.",
+      "Obeť ayol jinsida, hatto erkak haqida boʻlsa ham: **prvá** obeť."
+    ]
+  },
+  "b1-u8-l20.fill-proti-nemu-svedcili.en": {
+    "en": "Two witnesses testified against the man.",
+    "t": "Erkakka qarshi ikki guvoh guvohlik berdi."
+  },
+  "b1-u8-l20.fill-proti-nemu-svedcili.why": {
+    "en": "Dvaja goes with the plural of men: svedok → **svedkovia**, like dvaja kamaráti.",
+    "t": "Dvaja erkaklar koʻpligi bilan keladi: svedok → **svedkovia**, dvaja kamaráti kabi."
+  },
+  "b1-u8-l20.choice-policajna-sprava.question": {
+    "en": "Which sentence would a police report use?",
+    "t": "Politsiya bayonnomasida qaysi gap ishlatiladi?"
+  },
+  "b1-u8-l20.choice-policajna-sprava.why": {
+    "en": "Reports use the passive and formal words: **páchateľ**, zadržaný **políciou**. Friends say Chytili ho.",
+    "t": "Bayonnomalarda majhul gap va rasmiy soʻzlar ishlatiladi: **páchateľ**, zadržaný **políciou**. Doʻstlar esa Chytili ho deydi."
+  },
+  "b1-u8-l20.build-film-je-o-zbojnikovi.answers": {
+    "en": [
+      "The film is about an outlaw who takes from the rich.",
+      "The film's about an outlaw who takes from the rich."
+    ],
+    "t": [
+      "Film boylardan oladigan qaroqchi haqida.",
+      "Film boylarni talaydigan qaroqchi haqida.",
+      "Bu film boylardan oladigan qaroqchi haqida.",
+      "Bu film boylarni talaydigan qaroqchi haqida."
+    ]
+  },
+  "b1-u8-l20.build-film-je-o-zbojnikovi.distractors": {
+    "en": [
+      "poor"
+    ],
+    "t": [
+      "kambagʻallardan"
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.titleEn": {
+    "en": "At half price",
+    "t": "Yarim narxda"
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions": {
+    "en": [
+      "Why did Marek trust the e-shop?",
+      "Did Veronika have doubts about the e-shop before Marek paid?",
+      "Why didn't Marek pay the extra hundred euros?",
+      "What has Marek heard since about the good reviews?",
+      "Is it certain that Marek will get his money back?",
+      "Why does Marek write this post?"
+    ],
+    "t": [
+      "Nega Marek internet-doʻkonga ishondi?",
+      "Marek pul toʻlashidan oldin Veronika internet-doʻkondan shubhalanganmi?",
+      "Nega Marek qoʻshimcha yuz yevroni toʻlamadi?",
+      "Keyinchalik Marek yaxshi sharhlar haqida nimani eshitdi?",
+      "Marek pulini qaytarib olishi aniqmi?",
+      "Marek bu postni nega yozyapti?"
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.0.options": {
+    "en": [
+      "Its website looked professional and had lots of good reviews.",
+      "It was the only shop that sold that coffee machine.",
+      "It promised to deliver the machine the next day."
+    ],
+    "t": [
+      "Uning sayti professional koʻrinardi va koʻplab yaxshi sharhlari bor edi.",
+      "U oʻsha qahva mashinasini sotadigan yagona doʻkon edi.",
+      "U mashinani ertasi kuniyoq yetkazib berishni vaʼda qildi."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.2.options": {
+    "en": [
+      "Veronika told him it was a scam.",
+      "The bank had already blocked his card.",
+      "The e-shop had already disappeared."
+    ],
+    "t": [
+      "Veronika unga bu firibgarlik ekanini aytdi.",
+      "Bank kartasini allaqachon bloklagan edi.",
+      "Internet-doʻkon allaqachon gʻoyib boʻlgan edi."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.3.options": {
+    "en": [
+      "People from the e-shop had written them.",
+      "Veronika had written them.",
+      "They were about a different coffee machine."
+    ],
+    "t": [
+      "Ularni internet-doʻkon xodimlari yozgan.",
+      "Ularni Veronika yozgan.",
+      "Ular boshqa qahva mashinasi haqida edi."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.5.options": {
+    "en": [
+      "To warn other people about offers that are too cheap.",
+      "To sell the coffee machine he bought online.",
+      "To say that Veronika was wrong."
+    ],
+    "t": [
+      "Boshqalarni haddan tashqari arzon takliflardan ogohlantirish uchun.",
+      "Internetdan sotib olgan qahva mashinasini sotish uchun.",
+      "Veronika nohaq boʻlganini aytish uchun."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.glosses": {
+    "en": [
+      "professional: as if made by people who know their job well"
+    ],
+    "t": [
+      "professional: oʻz ishini yaxshi biladigan odamlar qilgandek"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.titleEn": {
+    "en": "The bikes are going back to their owners",
+    "t": "Velosipedlar egalariga qaytmoqda"
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions": {
+    "en": [
+      "How did the police arrange to meet the man?",
+      "Does the man admit that he stole the bikes?",
+      "How many bikes have the police given back to their owners so far?",
+      "How did the owner quoted in the article feel before she got her bike back?",
+      "Who is the end of the article for?",
+      "Can owners go to any police station they like?"
+    ],
+    "t": [
+      "Politsiya erkak bilan uchrashuvni qanday kelishib oldi?",
+      "Erkak velosipedlarni oʻgʻirlaganini tan oladimi?",
+      "Politsiya hozircha nechta velosipedni egalariga qaytardi?",
+      "Maqolada soʻzlari keltirilgan ayol velosipedini qaytarib olishidan oldin nimani oʻylagan?",
+      "Maqolaning oxiri kimga qaratilgan?",
+      "Egalar istalgan politsiya boʻlimiga borishlari mumkinmi?"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.0.options": {
+    "en": [
+      "An officer wrote to him that he wanted to buy a bike.",
+      "The witness asked him to come to Petržalka.",
+      "An officer phoned him and said he was from the police."
+    ],
+    "t": [
+      "Bir politsiya xodimi unga velosiped sotib olmoqchi ekanini yozdi.",
+      "Guvoh undan Petrjalkaga kelishni soʻradi.",
+      "Bir politsiya xodimi unga qoʻngʻiroq qilib, politsiyadan ekanini aytdi."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.2.options": {
+    "en": [
+      "twelve",
+      "more than thirty",
+      "none yet"
+    ],
+    "t": [
+      "oʻn ikkita",
+      "oʻttizdan ortiq",
+      "hali birortasini ham"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.3.options": {
+    "en": [
+      "She had given up hope of seeing it again.",
+      "She was sure the police would find it.",
+      "She didn't know her bike had been stolen."
+    ],
+    "t": [
+      "U velosipedini yana koʻrishdan umidini uzgan edi.",
+      "U politsiya velosipedni topishiga amin edi.",
+      "U velosipedi oʻgʻirlanganini bilmas edi."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.4.options": {
+    "en": [
+      "People whose bikes were stolen in recent months",
+      "People who want to buy a cheap bike online",
+      "The witness who described the man"
+    ],
+    "t": [
+      "Soʻnggi oylarda velosipedi oʻgʻirlangan odamlarga",
+      "Internetdan arzon velosiped sotib olmoqchi boʻlgan odamlarga",
+      "Erkakni tasvirlab bergan guvohga"
+    ]
+  }
+}

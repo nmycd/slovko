@@ -666,6 +666,7 @@ splatiť      <platiť
 splniť       <plniť
 spoľahnúť    spoľahnem    spoľahnú     sa
 spoliehať    spolieham    spoliehajú   sa
+spomenúť     spomeniem    spomenú      si
 spomínať     spomínam     spomínajú
 sporiť       sporím       sporia
 spoznať      <poznať

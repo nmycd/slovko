@@ -8,6 +8,7 @@ Stage 1 is done once per level, for every textbook lesson, before any unit is
 written; stages 2–4 then run for each unit. Together they make a level complete
 in one pass: A1 needed a whole second course, written afterwards from the
 textbook's other edition, to show what its units had left out (see stage 3).
+A2 and B1 were each made in one pass (October 2026).
 
 Everything here runs from the repo root. Paid steps are marked **$**.
 
@@ -30,7 +31,8 @@ A level's model test, once its units exist, has a procedure of its own:
 
 ### More than one course
 
-A1 and A2 are live; B1 has its slot, with no units yet. Every stage runs the same
+A1 and A2 are live; B1's ten units are written and translated, kept to staff
+until launch. Every stage runs the same
 way for a later course, with `--course a2` or `--course b1` on each script (A1
 without it) and the course's own files:
 
@@ -98,7 +100,10 @@ Before any unit of a level is written, three things, in this order:
    the markers the gate searches for (`points-LN.tsv`). The brief, with the
    formats, is [INVENTORY.md](src/lib/course/INVENTORY.md). They stay in
    `research/`, which is git-ignored: they transcribe the book. A1's are in
-   `research/comparison/kk1/`.
+   `research/comparison/kk1/`; A2's and B1's in `research/inventory/a2/` and
+   `research/inventory/b1/`. The B1 book is bound with lesson 6 before lesson 5,
+   against its contents; B1's units follow the contents, since lesson 6 uses
+   lesson 5's genitive plural throughout.
 2. **The level's checklist**, from outside the book: what CEFR's
    self-assessment grid and the Slovak minimum (Kvapil et al. 2018) require at
    this level, item by item, in `src/lib/course/levels/<level>.ts`
@@ -199,8 +204,8 @@ and dictations only, and memorize rounds appear nowhere else.
 ### Graded reading (tentative)
 
 > **Tentative.** A design from October 2026. A1 unit 7's end text is open to every
-> learner; A1's other texts (units 2–10) and A2's twenty are drafts waiting for
-> the owner's approval. Expect the rules below to change.
+> learner; A1's other texts (units 2–10), A2's twenty and B1's twenty are drafts
+> waiting for the owner's approval. Expect the rules below to change.
 
 The textbook ends most lessons with a text to read and questions about it
 ("Čítajte a odpovedajte": A1 lesson 7 has a singer's day and ten yes/no items).
@@ -213,9 +218,10 @@ their meaning.
 **The exercise**, `read` ([types.ts](src/lib/course/types.ts)):
 
 - **A short text** in Slovak, a sentence per item of `text`, with an
-  optional Slovak `title`. Slovko's own cast (A2: its storyline,
-  `research/a2-plan/story.md`). The book's reading task tells you what *kind* of
-  text fits (a day told in the first person, a note, an ad), never its content.
+  optional Slovak `title`. Slovko's own cast (A2 and B1: their storylines,
+  `research/a2-plan/story.md` and `research/b1-plan/story.md`). The book's
+  reading task tells you what *kind* of text fits (a day told in the first
+  person, a note, an ad), never its content.
 - **3–6 questions** in the learner's language, in the order the text answers
   them: yes or no (`answer: true` or `false`), or with 2–4 `options` (`answer`, the
   right one's index). Each names the `sentence` that answers it (its index in
@@ -252,7 +258,7 @@ English. On the path it shows a page icon and "Reading". It isn't optional, unli
 the writing lesson: it counts towards the unit and the course like any lesson, so
 every learner reads (A1's can-do list asks for it).
 
-**How many, and where.** Two texts a unit: in A1 from unit 3, in A2 in every unit.
+**How many, and where.** Two texts a unit: in A1 from unit 3, in A2 and B1 in every unit.
 A1's units 1 and 2 get one each only if their words carry a text: unit 2's do
 (Lucia introduces herself, at the unit's end), unit 1's don't (set phrases and no
 verbs, so a text would be a dialogue of formulas its lessons already drill). A2's storyline
@@ -283,10 +289,11 @@ small and contradicts nothing: not the cast's facts, a later lesson, or the next
 course's story (an A1 text leaves Emma's internship search open, because A2
 settles it).
 
-**Questions that need understanding (A2).** A question answered by finding the
+**Questions that need understanding (A2, B1).** A question answered by finding the
 one sentence that holds its key word checks recognition, not reading. That suits
 A1; an A2 text should also ask, where it honestly can, about what a reader only
-knows by putting the text together:
+knows by putting the text together (a B1 text asks mostly such questions, with
+one or two plain ones):
 
 - a cause told in one place and its result in another;
 - a time or an order worked out from two sentences (who got there last, how long
@@ -313,18 +320,19 @@ to write.
 **What a text may use.** The words the course has taught before the reading
 lesson's place (a midpoint text: the first half of its unit), and, as an
 extended vocabulary, the book's glossary words of the unit's book lesson and the
-earlier ones (an A2 text: all of A1's too), glossed. The glossaries are the
-inventories' `glossary-LN.tsv` (stage 1; A1's in `research/comparison/kk1/`,
-A2's in `research/inventory/a2/`), local only. Only their Slovak guides the
+earlier ones (an A2 text: all of A1's too; a B1 text: A1's and A2's), glossed.
+The glossaries are the inventories' `glossary-LN.tsv` (stage 1; A1's in
+`research/comparison/kk1/`, A2's and B1's in `research/inventory/a2/` and
+`research/inventory/b1/`), local only. Only their Slovak guides the
 writer: the book's English glosses never go into the course, so each meaning is
 written afresh, and the text itself is ours, never the book's. Keep the new words
 few (a handful a text), so the text stays readable.
 
 Stage 3's coverage gate checks it: `npm run -s course:coverage -- u7` (A2's
-`-- a2 u7`: `-- a2-u7` alone checks A1), part 5,
+`-- a2 u7`, B1's `-- b1 u7`: `-- a2-u7` alone checks A1), part 5,
 takes every word of each text and looks for it in the course's Slovak before the
 text (earlier lessons, the exercises before it in its lesson, earlier courses for
-A2). Another form of a taught word counts as taught, looked up in the course's word
+A2 and B1). Another form of a taught word counts as taught, looked up in the course's word
 table (`src/lib/course/morphology/`: every form of every word the course uses, made
 from a few principal parts; the design is in
 [WORD-FORMS.md](src/lib/course/WORD-FORMS.md)): múzea is múzeum, bolela is bolieť, nemám is mať,
@@ -373,7 +381,7 @@ when a sentence passes 100 characters, the questions go back in the text, or eve
 yes/no answer is the same.
 
 **Second reader.** Before texts ship, someone who didn't write them reads them all,
-with each unit's Slovak in course order, A1's `cast.md` and A2's `story.md`.
+with each unit's Slovak in course order, A1's `cast.md` and A2's or B1's `story.md`.
 They check the Slovak itself, and every form against the lesson that teaches it,
 since the gate checks words, not grammar (no locative before A1's u8-l5, no past
 before u7-l5, no budem before u10-budem). They check that each question has one
@@ -438,6 +446,31 @@ didn't rule out the other player, two times counted from different moments). The
 owner reads them in dev mode; approved texts lose `draft`. A1's and A2's reading
 texts were voiced in one `--readings` batch the same day (475 clips, about 18,000
 characters), drafts included.
+
+**B1's texts** were written on 23 October 2026 the same way, as drafts, two a unit,
+then read by a second reader (one for units 1–5, one for 6–10) and translated.
+They are longer than A2's (18–29 sentences) and take the kinds of text the book's
+lessons read: e-mails and letters, articles and interviews in Bodka (Lucia's
+student magazine), two posts with friends' comments, a news report, an election
+leaflet. Three are dialogues:
+
+| Unit | Around the middle | At the end |
+| --- | --- | --- |
+| 1 | Čo po promócii?: Lucia interviews Martina after her graduation (after b1-u1-l12) | E-mail Martine: Emma's new job as Hudák's assistant |
+| 2 | Víkend na dedine: Emma writes to Tomáš about All Saints' Day at ujo Pavol's (after b1-u2-l10) | Kúpiť, či prenajať?: Lucia's article on how three friends found a home |
+| 3 | Náš prvý večierok: the first party in Emma and Lucia's flat (after b1-u3-hravali) | List z Dublinu: Emma's Christmas letter to pani Bednárová |
+| 4 | Drez, horoskop a šišky: Lucia's weekend: the sink, the horoscope vote, the last doughnut (after b1-u4-treba) | Konečne naživo: Tomáš tells Emma about his blind date with Bara |
+| 5 | Sobota na Chlebe: Bara's first hike, in white trainers (after b1-u5-l10) | Ako to dopadlo: Veronika's complaint to the travel agency pays off |
+| 6 | Môj prvý e-mail: pani Bednárová's first e-mail, to Emma (after b1-u6-l7) | Čo ďalej?: Lucia's article: Emma takes the contract, Marek starts his bistro |
+| 7 | Ľudia, ktorých poznáme: Bodka on Lucia's first exhibition (after b1-u7-l11) | Pred javiskom: Lucia interviews Bara after a ballet premiere |
+| 8 | Za polovicu ceny: Marek and a fake e-shop's coffee machine (after b1-u8-l8) | Bicykle sa vracajú majiteľom: a news report on the bike thief's arrest |
+| 9 | Vážení voliči: ujo Pavol's election leaflet (after b1-u9-l13) | Sedem hlasov: Emma tells Martina how ujo Pavol won by seven votes |
+| 10 | Walshovci na Slovensku: Emma's family in Levoča, Spiš and Bojnice (after b1-u10-l14) | Môj slovenský rok: Emma's year of Slovak holidays, for new foreign students |
+
+Both second readers changed no English, so the translations stood. They fixed
+Slovak that came before its lesson (a perfective present for a habit, numbers
+unit 10 teaches) and a plot detail the lessons tell otherwise. B1's texts aren't
+voiced yet.
 
 Open:
 - "Listen" on phones: a browser may refuse a clip started after the one before
@@ -586,6 +619,16 @@ This adds keys for new English text and marks changed English as stale. Fill in
 spellings for names). Slovak text is never translated. Explanations (`why`) aren't
 translated either but written afresh for each language's speakers, with the
 English only as a pointer to the point being made.
+
+**B1** (October 2026) was translated one agent per language and unit, from a terms
+list per language written first (`research/b1-plan/translation-terms-<lang>.md`).
+A local helper, `research/b1-plan/tools/tr.ts` (git-ignored with the rest of
+`research/`), exports a catalog's missing or stale entries with their Slovak
+(`npx tsx research/b1-plan/tools/tr.ts export <lang> <unit>`) and writes the
+filled ones back (`import`), so an interrupted catalog resumes where it stopped.
+Then one editor per language read all ten catalogs for consistency and added
+what they settled to the terms list. About four agents at a time stayed under the
+usage limit; ten at once hit it twice.
 
 ## 6. Spelling cards
 
@@ -847,7 +890,7 @@ npm run i18n:sync -- --check
 npx tsc --noEmit && npx eslint src
 ```
 
-For A2, the first two with `--course a2` as well.
+For A2 and B1, the first two with `--course a2` and `--course b1` as well.
 
 Then commit and push to `main`: Vercel deploys it. Commits are authored as
 `nmycd` (see the repo history).
@@ -926,7 +969,7 @@ These follow from the content; there's nothing to run.
   grammar card is indexed at build time and served as `/api/dictionary`, which
   the search on /learn fetches when first used. New content is searchable after
   the next deploy. It holds every course; the search shows the courses a learner
-  can see (A2 for dev mode only, until launch), and names each result's course
+  can see (B1 for staff only, until launch), and names each result's course
   once there's more than one.
 - **Word review deck.** Every intro card of up to three words (not a list)
   becomes a review item, reviewed both ways (recognition and recall) with FSRS
@@ -993,7 +1036,8 @@ Gaps in the pipeline, most also tracked in [DEBT.md](DEBT.md):
 - **Native-speaker review.** The Slovak and the four translations were written
   and checked by AI. As of October 2026 the English has been read and is fine,
   Ukrainian and Russian readers are reviewing, and Uzbek and Georgian are
-  planned. A Slovak teacher should still review the Slovak before launch.
+  planned (A1's; A2's and B1's have had no native reader yet). A Slovak teacher
+  should still review the Slovak before launch.
 - **Automation.** No CI runs the stage 10 checks; they're run by hand.
 - **Free production.** No exercise asks the learner to type a Slovak sentence
   from scratch, so the gate's "taught" means seen and assembled from tiles, not

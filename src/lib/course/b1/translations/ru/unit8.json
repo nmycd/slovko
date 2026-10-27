@@ -1,0 +1,4692 @@
+{
+  "b1-u8.titleEn": {
+    "en": "At the police station",
+    "t": "В полиции"
+  },
+  "b1-u8.topics": {
+    "en": [
+      "A stolen bike: “I told you so”",
+      "Reporting a theft: documents, a statement, insurance",
+      "Describing a suspect; a police appeal",
+      "An online scam and a blocked card",
+      "Crime in the news: tabloid and serious",
+      "Crimes, criminals and the court",
+      "Outlaws in legend and film",
+      "Pickpockets and a trip that goes wrong"
+    ],
+    "t": [
+      "Украли велосипед: «Я же тебе говорила»",
+      "Заявление о краже: документы, показания, страховка",
+      "Описание подозреваемого; обращение полиции",
+      "Мошенничество в интернете и заблокированная карта",
+      "Преступления в новостях: жёлтая пресса и серьёзные СМИ",
+      "Преступления, преступники и суд",
+      "Разбойники в легендах и кино",
+      "Карманники и неудачная поездка"
+    ]
+  },
+  "b1-u8.grammar": {
+    "en": [
+      "-koľvek: ktokoľvek, akýkoľvek, kdekoľvek, and their cases",
+      "Reporting verbs: tvrdiť, oznámiť, priznať, že; požiadať, poprosiť, aby",
+      "Passive participles from any verb, before the noun; vyšetrovaný or vyšetrený",
+      "The passive of events: bol chytený políciou",
+      "Prefixes u-, vy-, o-: ukradnúť, vykradnúť, okradnúť; vypočúvať",
+      "Prefixes do-, pre-, roz-, od-: dopísať, prepísať, rozbaliť, odložiť",
+      "Crime verbs in aspect pairs; ešte stále or už"
+    ],
+    "t": [
+      "-koľvek: ktokoľvek, akýkoľvek, kdekoľvek и их падежи",
+      "Глаголы речи: tvrdiť, oznámiť, priznať, že; požiadať, poprosiť, aby",
+      "Страдательные причастия от любого глагола, перед существительным; vyšetrovaný или vyšetrený",
+      "Пассив для событий: bol chytený políciou",
+      "Приставки u-, vy-, o-: ukradnúť, vykradnúť, okradnúť; vypočúvať",
+      "Приставки do-, pre-, roz-, od-: dopísať, prepísať, rozbaliť, odložiť",
+      "Глаголы о преступлениях в видовых парах; ešte stále или už"
+    ]
+  },
+  "b1-u8-l1.titleEn": {
+    "en": "The bike's gone",
+    "t": "Велосипед пропал"
+  },
+  "b1-u8-l1.bicykel-je-prec.en": {
+    "en": "The bike's gone!",
+    "t": "Велосипед пропал!"
+  },
+  "b1-u8-l1.bicykel-je-prec.note": {
+    "en": "**preč** = gone, away. Emma's **bicykel** (bike) stood in front of the block last night. Choď preč! = Go away!",
+    "t": "**preč** = прочь, нет на месте. **Bicykel** (велосипед) Эммы вчера вечером стоял перед домом. Choď preč! = Уходи!"
+  },
+  "b1-u8-l1.ukradnut.en": {
+    "en": "to steal",
+    "t": "украсть"
+  },
+  "b1-u8-l1.ukradnut.note": {
+    "en": "Niekto mi **ukradol** bicykel! = Someone has stolen my bike! The person who loses it goes in the to-whom form: **mi**. Past: ukradol, ukradla, ukradli.",
+    "t": "Niekto mi **ukradol** bicykel! = Кто-то украл у меня велосипед! Тот, у кого украли, стоит в дательном падеже: **mi** (у нас «у меня»). Прошедшее время: ukradol, ukradla, ukradli."
+  },
+  "b1-u8-l1.choice-emma-vyjde-rano.question": {
+    "en": "Emma comes out of the block in the morning, and her bike isn't there. What does she say?",
+    "t": "Утром Эмма выходит из дома, а велосипеда нет. Что она говорит?"
+  },
+  "b1-u8-l1.fill-niekto-mi-ukradol.en": {
+    "en": "Someone has stolen my bike!",
+    "t": "Кто-то украл у меня велосипед!"
+  },
+  "b1-u8-l1.fill-niekto-mi-ukradol.why": {
+    "en": "**Niekto** (someone) takes the masculine past form, whoever it was: niekto **ukradol**.",
+    "t": "С **niekto** (кто-то) глагол стоит в мужском роде, кто бы это ни был, как и у нас: niekto **ukradol**."
+  },
+  "b1-u8-l1.zamok-na-bicykel.en": {
+    "en": "bike lock",
+    "t": "велосипедный замок"
+  },
+  "b1-u8-l1.zamok-na-bicykel.note": {
+    "en": "You know **zámok** as a chateau; it's also a lock. The lock is lying by the stand, broken.",
+    "t": "**zámok** — и замок-дворец, и замок, которым запирают, совсем как у нас (только ударение, как всегда, на первом слоге). Замок лежит у стойки, сломанный."
+  },
+  "b1-u8-l1.poskodeny.en": {
+    "en": "damaged",
+    "t": "повреждённый"
+  },
+  "b1-u8-l1.poskodeny.note": {
+    "en": "From **poškodiť** (to damage): a participle, like zlomený or pokazený from A2. Zámok je poškodený.",
+    "t": "От **poškodiť** (повредить): причастие, как zlomený или pokazený с уровня A2. Zámok je poškodený. = Замок повреждён."
+  },
+  "b1-u8-l1.fill-zamok-je-poskodeny.en": {
+    "en": "The bike lock is damaged.",
+    "t": "Велосипедный замок повреждён."
+  },
+  "b1-u8-l1.fill-zamok-je-poskodeny.why": {
+    "en": "**Zámok** is masculine, so the participle takes **-ý**, like an adjective: zámok je **poškodený**.",
+    "t": "**Zámok** мужского рода, поэтому причастие, как прилагательное, оканчивается на **-ý**: zámok je **poškodený**. У нас здесь краткая форма («повреждён»), в словацком — полная."
+  },
+  "b1-u8-l1.build-niekto-mi-ukradol.prompt": {
+    "en": "Someone has stolen my bike!",
+    "t": "Кто-то украл у меня велосипед!"
+  },
+  "b1-u8-l1.build-niekto-mi-ukradol.traps": {
+    "en": [
+      "**Niekto** takes the masculine past form: niekto **ukradol**.",
+      "The person who loses something goes in the to-whom form: ukradol **mi** bicykel. Ma is the object form."
+    ],
+    "t": [
+      "С **niekto** глагол стоит в мужском роде: niekto **ukradol**.",
+      "Тот, у кого украли, — в дательном падеже: ukradol **mi** bicykel. Ma — винительный падеж."
+    ]
+  },
+  "b1-u8-l1.podozrivy.en": {
+    "en": "suspicious",
+    "t": "подозрительный"
+  },
+  "b1-u8-l1.podozrivy.note": {
+    "en": "Pani Bednárová, the landlady: Včera večer tu stál nejaký **podozrivý** muž. **To je podozrivé!** = That's suspicious!",
+    "t": "Госпожа Беднарова, хозяйка квартиры: Včera večer tu stál nejaký **podozrivý** muž. (Вчера вечером тут стоял какой-то подозрительный мужчина.) **To je podozrivé!** = Это подозрительно!"
+  },
+  "b1-u8-l1.choice-vcera-vecer-tu-stal.question": {
+    "en": "What did pani Bednárová see last night?",
+    "t": "Что госпожа Беднарова видела вчера вечером?"
+  },
+  "b1-u8-l1.choice-vcera-vecer-tu-stal.options": {
+    "en": [
+      "A suspicious man looking at the bikes",
+      "A police officer looking at the bikes",
+      "A man selling bikes"
+    ],
+    "t": [
+      "Подозрительного мужчину, который разглядывал велосипеды",
+      "Полицейского, который осматривал велосипеды",
+      "Мужчину, который продавал велосипеды"
+    ]
+  },
+  "b1-u8-l1.fill-to-je-podozrive.en": {
+    "en": "A man was looking at the bikes at night? That's suspicious!",
+    "t": "Мужчина ночью разглядывал велосипеды? Это подозрительно!"
+  },
+  "b1-u8-l1.fill-to-je-podozrive.why": {
+    "en": "**To** (that) goes with the neuter form, -é: to je **podozrivé**.",
+    "t": "С **to** (это) прилагательное стоит в среднем роде, на -é: to je **podozrivé**."
+  },
+  "b1-u8-l1.do-kelu.en": {
+    "en": "Damn it!",
+    "t": "Чёрт возьми!"
+  },
+  "b1-u8-l1.do-kelu.note": {
+    "en": "A mild swear word, fine among friends: Do kelu, kde mám kľúče?",
+    "t": "Мягкое ругательство, среди друзей можно: Do kelu, kde mám kľúče? (Чёрт, где мои ключи?)"
+  },
+  "b1-u8-l1.match-prec.pairs": {
+    "en": [
+      "gone",
+      "to steal",
+      "bike lock",
+      "damaged",
+      "suspicious"
+    ],
+    "t": [
+      "прочь, нет на месте",
+      "украсть",
+      "велосипедный замок",
+      "повреждённый",
+      "подозрительный"
+    ]
+  },
+  "b1-u8-l1.speak-do-kelu-bicykel.en": {
+    "en": "Damn it, the bike's gone!",
+    "t": "Чёрт возьми, велосипед пропал!"
+  },
+  "b1-u8-l1.build-zamok-bol-poskodeny.answers": {
+    "en": [
+      "The lock was damaged and the bike was gone.",
+      "The lock had been damaged and the bike was gone."
+    ],
+    "t": [
+      "Замок был повреждён, а велосипеда не было.",
+      "Замок был повреждён, и велосипеда не было.",
+      "Замок был повреждён, а велосипед пропал.",
+      "Замок был сломан, а велосипеда не было."
+    ]
+  },
+  "b1-u8-l1.build-zamok-bol-poskodeny.distractors": {
+    "en": [
+      "locked",
+      "found"
+    ],
+    "t": [
+      "заперт",
+      "найден"
+    ]
+  },
+  "b1-u8-l2.titleEn": {
+    "en": "I told you so",
+    "t": "Я же тебе говорила"
+  },
+  "b1-u8-l2.nemohla-som-sa-ti-dovolat.en": {
+    "en": "I couldn't get through to you. (a woman speaking)",
+    "t": "Я не могла до тебя дозвониться. (говорит женщина)"
+  },
+  "b1-u8-l2.nemohla-som-sa-ti-dovolat.note": {
+    "en": "**dovolať sa** = to get through on the phone: the person in the to-whom form (dovolať sa **Lucii**), a place with na or do (dovolať sa **do banky**).",
+    "t": "**dovolať sa** = дозвониться: кому — в дательном падеже (dovolať sa **Lucii**, у нас «до Луции»), куда — с na или do (dovolať sa **do banky**, в банк)."
+  },
+  "b1-u8-l2.tichy-rezim.en": {
+    "en": "silent mode",
+    "t": "беззвучный режим"
+  },
+  "b1-u8-l2.tichy-rezim.note": {
+    "en": "Lucia had her state exam: **Prepla som mobil na tichý režim.** = I switched my phone to silent. (**prepnúť** = to switch)",
+    "t": "У Луции был госэкзамен: **Prepla som mobil na tichý režim.** = Я переключила телефон в беззвучный режим. (**prepnúť** = переключить)"
+  },
+  "b1-u8-l2.choice-preco-lucia-nezdvihla.question": {
+    "en": "Why didn't Lucia answer the phone?",
+    "t": "Почему Луция не брала трубку?"
+  },
+  "b1-u8-l2.choice-preco-lucia-nezdvihla.options": {
+    "en": [
+      "Her phone was on silent during her exam.",
+      "Her phone had been stolen.",
+      "She was on the tram."
+    ],
+    "t": [
+      "На экзамене её телефон был в беззвучном режиме.",
+      "У неё украли телефон.",
+      "Она ехала в трамвае."
+    ]
+  },
+  "b1-u8-l2.fill-cele-rano-som-sa.en": {
+    "en": "I couldn't get through to you all morning.",
+    "t": "Я всё утро не могла до тебя дозвониться."
+  },
+  "b1-u8-l2.fill-cele-rano-som-sa.why": {
+    "en": "Getting through is **dovolať sa**, with sa: som **sa** ti nemohla **dovolať**. Zavolať has no sa: zavolala som ti (I called you).",
+    "t": "Дозвониться — **dovolať sa**, с sa: som **sa** ti nemohla **dovolať**. Zavolať — без sa: zavolala som ti (я тебе позвонила)."
+  },
+  "b1-u8-l2.ja-som-ti-to-hovorila.en": {
+    "en": "I told you so!",
+    "t": "Я же тебе говорила!"
+  },
+  "b1-u8-l2.ja-som-ti-to-hovorila.note": {
+    "en": "The stress is on **ja**. Without it, it's just a fact: Hovorila som ti to. = I told you. Emma objects: Nie je to moja **vina**! (vina = fault, guilt)",
+    "t": "Логическое ударение на **ja**, как наше «я же». Без него это просто факт: Hovorila som ti to. = Я тебе это говорила. Эмма возражает: Nie je to moja **vina**! (vina = вина)"
+  },
+  "b1-u8-l2.choice-co-povie-lucia.question": {
+    "en": "Lucia had warned Emma not to leave her bike outside. What does she say now?",
+    "t": "Луция предупреждала Эмму, чтобы та не оставляла велосипед на улице. Что она говорит теперь?"
+  },
+  "b1-u8-l2.pivnica.en": {
+    "en": "cellar",
+    "t": "подвал (кладовка в подвале)"
+  },
+  "b1-u8-l2.pivnica.note": {
+    "en": "You met **pivnica** in unit 2: every flat in a block has one, for bikes and old things. **v pivnici** (where), **do pivnice** (where to).",
+    "t": "**pivnica** вы знаете из раздела 2: в доме она есть у каждой квартиры, для велосипедов и старых вещей. Не «пивная»! **v pivnici** (где), **do pivnice** (куда)."
+  },
+  "b1-u8-l2.build-hovorila-som-ti-aby.prompt": {
+    "en": "I told you to put it in the cellar. (a woman speaking)",
+    "t": "Я тебе говорила, чтобы ты ставила его в подвал."
+  },
+  "b1-u8-l2.build-hovorila-som-ti-aby.traps": {
+    "en": [
+      "**Do** takes the genitive: pivnica → do **pivnice**.",
+      "This passes on advice, not a fact, so it takes **aby** + the past form: aby si ho dávala."
+    ],
+    "t": [
+      "**Do** требует родительного падежа: pivnica → do **pivnice**.",
+      "Это совет, а не факт, поэтому **aby** + форма прошедшего времени: aby si ho dávala, как наше «чтобы ты ставила»."
+    ]
+  },
+  "b1-u8-l2.zamknut.en": {
+    "en": "to lock",
+    "t": "запереть"
+  },
+  "b1-u8-l2.zamknut.note": {
+    "en": "Večer som bicykel **zamkla** pred domom. = I locked the bike in front of the block in the evening. Locked: **zamknutý**.",
+    "t": "Večer som bicykel **zamkla** pred domom. = Вечером я заперла велосипед перед домом. Запертый — **zamknutý**."
+  },
+  "b1-u8-l2.fill-bicykel-bol-zamknuty.en": {
+    "en": "The bike was locked in front of the block, but they stole it anyway.",
+    "t": "Велосипед был заперт перед домом, но его всё равно украли."
+  },
+  "b1-u8-l2.fill-bicykel-bol-zamknuty.why": {
+    "en": "Bicykel is masculine, so the participle after **bol** ends in **-ý**: bol **zamknutý**. Zamknúť is the verb itself.",
+    "t": "Bicykel мужского рода, поэтому причастие после **bol** оканчивается на **-ý**: bol **zamknutý** (у нас краткое «заперт»). Zamknúť — сам глагол."
+  },
+  "b1-u8-l2.policia.en": {
+    "en": "the police",
+    "t": "полиция"
+  },
+  "b1-u8-l2.policia.note": {
+    "en": "**na polícii** = at the police (station). Lucia: Musíš to **nahlásiť** na polícii. = You have to report it to the police.",
+    "t": "**na polícii** = в полиции. Луция: Musíš to **nahlásiť** na polícii. = Ты должна заявить об этом в полицию."
+  },
+  "b1-u8-l2.build-musis-to-nahlasit.prompt": {
+    "en": "You have to report it to the police.",
+    "t": "Ты должна заявить об этом в полицию."
+  },
+  "b1-u8-l2.build-musis-to-nahlasit.traps": {
+    "en": [
+      "Reporting it **at** the police station is where: na **polícii**, the locative. Na políciu is where to.",
+      "After **musíš**, the verb stays in the infinitive: musíš **nahlásiť**."
+    ],
+    "t": [
+      "Заявляют, находясь в полиции, — это «где?»: na **polícii**, предложный падеж (у нас «в полицию»). Na políciu — «куда?».",
+      "После **musíš** глагол остаётся в инфинитиве: musíš **nahlásiť**."
+    ]
+  },
+  "b1-u8-l2.build-ale-ja-som-ho-zamkla.prompt": {
+    "en": "But I did lock it, it's not my fault! (a woman speaking)",
+    "t": "Но я же его заперла, это не моя вина!"
+  },
+  "b1-u8-l2.build-ale-ja-som-ho-zamkla.traps": {
+    "en": [
+      "Emma is a woman, so the past form ends in **-la**: som ho **zamkla**.",
+      "**Vina** is feminine, so it's **moja** vina."
+    ],
+    "t": [
+      "Эмма — женщина, поэтому форма прошедшего времени на **-la**: som ho **zamkla**.",
+      "**Vina** женского рода, поэтому **moja** vina."
+    ]
+  },
+  "b1-u8-l2.match-dovolat-sa.pairs": {
+    "en": [
+      "to get through (on the phone)",
+      "silent mode",
+      "cellar",
+      "to lock",
+      "the police"
+    ],
+    "t": [
+      "дозвониться",
+      "беззвучный режим",
+      "подвал",
+      "запереть",
+      "полиция"
+    ]
+  },
+  "b1-u8-l2.speak-ja-som-ti-to.en": {
+    "en": "I told you so!",
+    "t": "Я же тебе говорила!"
+  },
+  "b1-u8-l2.build-na-skuske-som-mala.answers": {
+    "en": [
+      "I had my phone on silent in the exam.",
+      "I had my phone on silent during the exam.",
+      "My phone was on silent in the exam.",
+      "My phone was on silent during the exam."
+    ],
+    "t": [
+      "На экзамене у меня телефон был в беззвучном режиме.",
+      "На экзамене мой телефон был в беззвучном режиме.",
+      "У меня на экзамене телефон был в беззвучном режиме.",
+      "На экзамене у меня телефон был переключён в беззвучный режим."
+    ]
+  },
+  "b1-u8-l2.build-na-skuske-som-mala.distractors": {
+    "en": [
+      "off",
+      "broken"
+    ],
+    "t": [
+      "выключен",
+      "сломан"
+    ]
+  },
+  "b1-u8-l3.titleEn": {
+    "en": "At the police station",
+    "t": "В полиции"
+  },
+  "b1-u8-l3.co-sa-vam-stalo.en": {
+    "en": "What's happened (to you)?",
+    "t": "Что у вас случилось?"
+  },
+  "b1-u8-l3.co-sa-vam-stalo.note": {
+    "en": "The officer's first question. To a friend: **Čo sa ti stalo?**",
+    "t": "Первый вопрос полицейского. Другу: **Čo sa ti stalo?** (Что у тебя случилось?) Кому случилось — дательный падеж, у нас «у вас», «у тебя»."
+  },
+  "b1-u8-l3.nahlasit-kradez.en": {
+    "en": "to report a theft",
+    "t": "заявить о краже"
+  },
+  "b1-u8-l3.nahlasit-kradez.note": {
+    "en": "You know **nahlásiť krádež** from unit 1. **Krádež** is feminine. Prišla som nahlásiť krádež. = I've come to report a theft.",
+    "t": "**nahlásiť krádež** вы знаете из раздела 1: без предлога, у нас «заявить о краже». **Krádež** женского рода, как наша «кража». Prišla som nahlásiť krádež. = Я пришла заявить о краже."
+  },
+  "b1-u8-l3.choice-co-povie-emma.question": {
+    "en": "The officer asks Emma what has happened. What does she say?",
+    "t": "Полицейская спрашивает Эмму, что случилось. Что она отвечает?"
+  },
+  "b1-u8-l3.policajt.en": {
+    "en": "police officer",
+    "t": "полицейский"
+  },
+  "b1-u8-l3.policajt.note": {
+    "en": "At the desk sits a **policajtka**. The police station is the **policajné oddelenie** (or **policajná stanica**).",
+    "t": "За стойкой сидит **policajtka** (женщина-полицейский). Отделение полиции — **policajné oddelenie** (или **policajná stanica**)."
+  },
+  "b1-u8-l3.fill-emma-co-sa-ti.en": {
+    "en": "Emma, what's happened? You look awful.",
+    "t": "Эмма, что с тобой случилось? Ты плохо выглядишь."
+  },
+  "b1-u8-l3.fill-emma-co-sa-ti.why": {
+    "en": "A friend is ty, in the to-whom form: čo sa **ti** stalo? Vám is for someone you call vy.",
+    "t": "К подруге обращаются на «ты», а кому случилось — дательный падеж: čo sa **ti** stalo? Vám — для того, к кому обращаются на «вы»."
+  },
+  "b1-u8-l3.doklad.en": {
+    "en": "document, ID",
+    "t": "документ"
+  },
+  "b1-u8-l3.doklad.note": {
+    "en": "You know **doklad** from the foreign police in unit 1. Vaše doklady, prosím! Emma shows her pas.",
+    "t": "**doklad** (не «доклад»!) вы знаете по полиции по делам иностранцев из раздела 1. Vaše doklady, prosím! = Ваши документы, пожалуйста! Эмма показывает pas (паспорт)."
+  },
+  "b1-u8-l3.match-doklady.pairs": {
+    "en": [
+      "ID card",
+      "driving licence",
+      "passport",
+      "document",
+      "police officer"
+    ],
+    "t": [
+      "удостоверение личности",
+      "водительские права",
+      "паспорт",
+      "документ",
+      "полицейский"
+    ]
+  },
+  "b1-u8-l3.kde-a-kedy-sa-to-stalo.en": {
+    "en": "Where and when did it happen?",
+    "t": "Где и когда это произошло?"
+  },
+  "b1-u8-l3.kde-a-kedy-sa-to-stalo.note": {
+    "en": "**stať sa** = to happen. A time span takes **medzi** (between): medzi desiatou večer a šiestou ráno.",
+    "t": "**stať sa** = случиться, произойти. Промежуток времени — с **medzi** (между): medzi desiatou večer a šiestou ráno (между десятью вечера и шестью утра)."
+  },
+  "b1-u8-l3.build-stalo-sa-to-medzi.prompt": {
+    "en": "It happened between ten in the evening and six in the morning.",
+    "t": "Это произошло между десятью вечера и шестью утра."
+  },
+  "b1-u8-l3.build-stalo-sa-to-medzi.traps": {
+    "en": [
+      "After **medzi**, the hour takes the with form: medzi **desiatou**…",
+      "Both hours follow medzi, so both take the with form: a **šiestou** ráno."
+    ],
+    "t": [
+      "После **medzi** час стоит в творительном падеже, как наше «между десятью»: medzi **desiatou**…",
+      "Оба часа относятся к medzi, поэтому оба в творительном: a **šiestou** ráno."
+    ]
+  },
+  "b1-u8-l3.choice-kde-bol-bicykel.question": {
+    "en": "Where was the bike?",
+    "t": "Где был велосипед?"
+  },
+  "b1-u8-l3.choice-kde-bol-bicykel.options": {
+    "en": [
+      "Locked in front of the building on Lipová Street",
+      "In the cellar on Lipová Street",
+      "At the station"
+    ],
+    "t": [
+      "Заперт перед домом на Липовой улице",
+      "В подвале на Липовой улице",
+      "На вокзале"
+    ]
+  },
+  "b1-u8-l3.odcudzit.en": {
+    "en": "to steal (official)",
+    "t": "похитить (официально)"
+  },
+  "b1-u8-l3.odcudzit.note": {
+    "en": "The police's word for **ukradnúť**, in reports and on forms. The officer asks: **Čo vám bolo odcudzené?** = What was stolen from you?",
+    "t": "Полицейское слово вместо **ukradnúť**, в протоколах и бланках, как наше «похитить». Полицейская спрашивает: **Čo vám bolo odcudzené?** = Что у вас похитили?"
+  },
+  "b1-u8-l3.choice-co-vam-bolo-odcudzene.question": {
+    "en": "The officer asks Emma this. What does she answer?",
+    "t": "Полицейская задаёт Эмме этот вопрос. Что она отвечает?"
+  },
+  "b1-u8-l3.choice-co-vam-bolo-odcudzene.why": {
+    "en": "**Odcudzené** is the police's ukradnuté: the officer asks what was stolen, so Emma names the thing. The other answers say where and when.",
+    "t": "**Odcudzené** — полицейское ukradnuté: спрашивают, что похитили, поэтому Эмма называет вещь. Другие ответы говорят, где и когда."
+  },
+  "b1-u8-l3.je-nejaka-sanca.en": {
+    "en": "Is there any chance I'll see it again?",
+    "t": "Есть ли шанс, что я его ещё увижу?"
+  },
+  "b1-u8-l3.je-nejaka-sanca.note": {
+    "en": "**šanca** = chance. The officer's answer: **Urobíme, čo sa bude dať.** = We'll do what we can.",
+    "t": "**šanca** = шанс. Ответ полицейской: **Urobíme, čo sa bude dať.** = Сделаем всё, что сможем."
+  },
+  "b1-u8-l3.fill-urobime-co-sa-bude.en": {
+    "en": "We'll do what we can.",
+    "t": "Сделаем всё, что сможем."
+  },
+  "b1-u8-l3.fill-urobime-co-sa-bude.why": {
+    "en": "**Bude** takes an infinitive, as in budem písať: čo sa bude **dať**, what will be possible. A set phrase.",
+    "t": "**Bude** + инфинитив, как в budem písať: čo sa bude **dať** — что будет можно сделать. Устойчивое выражение."
+  },
+  "b1-u8-l3.build-je-nejaka-sanca.prompt": {
+    "en": "Is there any chance I'll see it (the bike) again?",
+    "t": "Есть ли шанс, что я его (велосипед) ещё увижу?"
+  },
+  "b1-u8-l3.build-je-nejaka-sanca.traps": {
+    "en": [
+      "Bicykel is masculine, so the object pronoun is **ho**. Ju is for a feminine noun.",
+      "Šanca is the subject of **je** (there is), so it keeps the basic form: nejaká **šanca**."
+    ],
+    "t": [
+      "Bicykel мужского рода, поэтому местоимение-дополнение — **ho**. Ju — для существительного женского рода.",
+      "Šanca — подлежащее при **je** (есть), поэтому стоит в начальной форме: nejaká **šanca**."
+    ]
+  },
+  "b1-u8-l3.speak-prisla-som-nahlasit.en": {
+    "en": "I've come to report a theft.",
+    "t": "Я пришла заявить о краже."
+  },
+  "b1-u8-l3.listen-vcera-v-noci-mi.en": {
+    "en": "My bike was stolen last night.",
+    "t": "Вчера ночью у меня украли велосипед."
+  },
+  "b1-u8-l3.build-v-karlovej-vsi-mame.answers": {
+    "en": [
+      "We have many bike thefts in Karlova Ves now.",
+      "We have a lot of bike thefts in Karlova Ves now.",
+      "There are many bike thefts in Karlova Ves now.",
+      "We have a lot of bike thefts in Karlova Ves at the moment."
+    ],
+    "t": [
+      "В районе Карлова-Вес у нас сейчас много краж велосипедов.",
+      "В Карлова-Вес у нас сейчас много краж велосипедов.",
+      "Сейчас в районе Карлова-Вес много краж велосипедов.",
+      "В районе Карлова-Вес сейчас много краж велосипедов."
+    ]
+  },
+  "b1-u8-l3.build-v-karlovej-vsi-mame.distractors": {
+    "en": [
+      "cars",
+      "few"
+    ],
+    "t": [
+      "машин",
+      "мало"
+    ]
+  },
+  "b1-u8-l4.titleEn": {
+    "en": "The statement and the confirmation",
+    "t": "Показания и справка"
+  },
+  "b1-u8-l4.vypoved.en": {
+    "en": "statement to the police",
+    "t": "показания в полиции"
+  },
+  "b1-u8-l4.vypoved.note": {
+    "en": "The officer writes down Emma's **výpoveď** and Emma signs it. A witness's statement: **výpoveď svedka**. At work, výpoveď is notice: dať výpoveď = to hand in your notice.",
+    "t": "Полицейская записывает **výpoveď** Эммы, и Эмма её подписывает. Показания свидетеля — **výpoveď svedka**. На работе výpoveď — это увольнение: dať výpoveď = уволиться, подать заявление об уходе."
+  },
+  "b1-u8-l4.choice-ste-majitelkou.question": {
+    "en": "The officer asks: „Ste majiteľkou bicykla?“ What does she want to know?",
+    "t": "Полицейская спрашивает: „Ste majiteľkou bicykla?“ Что она хочет узнать?"
+  },
+  "b1-u8-l4.choice-ste-majitelkou.options": {
+    "en": [
+      "Whether the bike is Emma's",
+      "Where Emma bought the bike",
+      "How much the bike cost"
+    ],
+    "t": [
+      "Принадлежит ли велосипед Эмме",
+      "Где Эмма купила велосипед",
+      "Сколько стоил велосипед"
+    ]
+  },
+  "b1-u8-l4.choice-precitajte-si.question": {
+    "en": "What does the officer ask Emma to do?",
+    "t": "О чём полицейская просит Эмму?"
+  },
+  "b1-u8-l4.choice-precitajte-si.options": {
+    "en": [
+      "Read the statement and sign it.",
+      "Write the statement again.",
+      "Bring the statement tomorrow."
+    ],
+    "t": [
+      "Прочитать показания и подписать их.",
+      "Написать показания заново.",
+      "Принести показания завтра."
+    ]
+  },
+  "b1-u8-l4.fill-emma-si-precitala.en": {
+    "en": "Emma read the statement and signed it.",
+    "t": "Эмма прочитала показания и подписала их."
+  },
+  "b1-u8-l4.fill-emma-si-precitala.why": {
+    "en": "Emma is a woman, and it's the past, like prečítala: **podpísala**.",
+    "t": "Эмма — женщина, и это прошедшее время, как prečítala: **podpísala**."
+  },
+  "b1-u8-l4.poistenie.en": {
+    "en": "insurance",
+    "t": "страхование, страховка"
+  },
+  "b1-u8-l4.poistenie.note": {
+    "en": "You know **poistenie** and the poisťovňa from unit 6, where Emma took out a poistka for her bike. **Mám bicykel poistený.** = My bike is insured (**poistiť** = to insure). With mať, the participle says how you keep something.",
+    "t": "**poistenie** и poisťovňa вы знаете из раздела 6, где Эмма оформила poistku на велосипед. **Mám bicykel poistený.** = Мой велосипед застрахован (**poistiť** = застраховать). С mať причастие говорит, в каком состоянии у вас что-то находится."
+  },
+  "b1-u8-l4.fill-mam-bicykel-poisteny.en": {
+    "en": "My bike is insured.",
+    "t": "Мой велосипед застрахован."
+  },
+  "b1-u8-l4.fill-mam-bicykel-poisteny.why": {
+    "en": "The participle agrees with **bicykel**, a masculine noun: mám bicykel **poistený**. Poistenie is the insurance itself.",
+    "t": "Причастие согласуется с **bicykel**, существительным мужского рода: mám bicykel **poistený**. Poistenie — сама страховка."
+  },
+  "b1-u8-l4.potvrdenie-o-kradezi.en": {
+    "en": "confirmation of the theft",
+    "t": "справка о краже"
+  },
+  "b1-u8-l4.potvrdenie-o-kradezi.note": {
+    "en": "**potvrdenie** = a confirmation (a paper), from **potvrdiť**, to confirm. Emma needs one **pre poisťovňu**, for the insurance company.",
+    "t": "**potvrdenie** = подтверждение, справка (бумага), от **potvrdiť**, подтвердить. Эмме она нужна **pre poisťovňu**, для страховой компании."
+  },
+  "b1-u8-l4.build-potrebujem-potvrdenie.prompt": {
+    "en": "I need a confirmation of the theft for the insurance company.",
+    "t": "Мне нужна справка о краже для страховой компании."
+  },
+  "b1-u8-l4.build-potrebujem-potvrdenie.traps": {
+    "en": [
+      "**Pre** (for) takes the object form: poisťovňa → pre **poisťovňu**.",
+      "**O** (about) takes the locative: krádež → o **krádeži**."
+    ],
+    "t": [
+      "**Pre** (для) требует винительного падежа, а не родительного, как у нас: poisťovňa → pre **poisťovňu**.",
+      "**O** (о) + предложный падеж: krádež → o **krádeži**."
+    ]
+  },
+  "b1-u8-l4.build-mohli-by-ste-mi.prompt": {
+    "en": "Could you give me a confirmation for the insurance company, please?",
+    "t": "Не могли бы вы дать мне справку для страховой компании?"
+  },
+  "b1-u8-l4.build-mohli-by-ste-mi.traps": {
+    "en": [
+      "To someone you call vy, the conditional is always **mohli** by ste, even for one person.",
+      "**Pre** (for) takes the object form: **poisťovňu**."
+    ],
+    "t": [
+      "К тому, к кому обращаются на «вы», условное наклонение всегда **mohli** by ste, даже к одному человеку, как наше «вы могли бы».",
+      "**Pre** (для) требует винительного падежа: **poisťovňu**."
+    ]
+  },
+  "b1-u8-l4.oblast.en": {
+    "en": "area",
+    "t": "область, район"
+  },
+  "b1-u8-l4.oblast.note": {
+    "en": "The officer: V tejto oblasti máme **zvýšený počet** krádeží. = We've had an increased number of thefts in this area. (**počet** = number, how many)",
+    "t": "Полицейская: V tejto oblasti máme **zvýšený počet** krádeží. = В этом районе у нас возросло число краж. (**počet** = число, количество)"
+  },
+  "b1-u8-l4.fill-v-tejto-oblasti.en": {
+    "en": "We've had an increased number of thefts in this area.",
+    "t": "В этом районе у нас возросло число краж."
+  },
+  "b1-u8-l4.fill-v-tejto-oblasti.why": {
+    "en": "**V** answering where takes the locative. Oblasť ends in a consonant and takes **-i**, like noc: v tejto **oblasti**, v noci.",
+    "t": "**V** на вопрос «где?» требует предложного падежа. Oblasť оканчивается на согласный и получает **-i**, как noc: v tejto **oblasti**, v noci."
+  },
+  "b1-u8-l4.cenne-veci.en": {
+    "en": "valuables",
+    "t": "ценные вещи"
+  },
+  "b1-u8-l4.cenne-veci.note": {
+    "en": "**cenný** = valuable. The officer's advice: **Nenechávajte** v aute cenné veci. (**nechávať**, nechať = to leave something somewhere)",
+    "t": "**cenný** = ценный. Совет полицейской: **Nenechávajte** v aute cenné veci. (**nechávať**, nechať = оставлять, оставить что-то где-то)"
+  },
+  "b1-u8-l4.build-nenechavajte-v-aute.prompt": {
+    "en": "Don't leave valuables in the car.",
+    "t": "Не оставляйте в машине ценные вещи."
+  },
+  "b1-u8-l4.build-nenechavajte-v-aute.traps": {
+    "en": [
+      "**V** answering where takes the locative: auto → v **aute**.",
+      "Veci is plural (feminine), so the adjective ends in **-é**: **cenné** veci."
+    ],
+    "t": [
+      "**V** на вопрос «где?» требует предложного падежа: auto → v **aute**.",
+      "Veci — множественное число (женский род), поэтому прилагательное оканчивается на **-é**: **cenné** veci."
+    ]
+  },
+  "b1-u8-l4.match-vypoved.pairs": {
+    "en": [
+      "statement",
+      "confirmation",
+      "insurance",
+      "area",
+      "valuables"
+    ],
+    "t": [
+      "показания",
+      "справка",
+      "страховка",
+      "район, область",
+      "ценные вещи"
+    ]
+  },
+  "b1-u8-l4.speak-mam-bicykel-poisteny.en": {
+    "en": "My bike is insured.",
+    "t": "Мой велосипед застрахован."
+  },
+  "b1-u8-l4.build-policajtka-mi-dala.answers": {
+    "en": [
+      "The officer gave me a theft confirmation for the insurer.",
+      "The officer gave me a confirmation of the theft for the insurance company.",
+      "The police officer gave me a confirmation of the theft for the insurance company.",
+      "The officer gave me a confirmation of the theft for the insurer."
+    ],
+    "t": [
+      "Полицейская дала мне справку о краже для страховой компании.",
+      "Полицейская дала мне справку о краже для страховой.",
+      "Сотрудница полиции дала мне справку о краже для страховой компании.",
+      "Полицейская выдала мне справку о краже для страховой компании."
+    ]
+  },
+  "b1-u8-l4.build-policajtka-mi-dala.distractors": {
+    "en": [
+      "bank",
+      "receipt"
+    ],
+    "t": [
+      "банка",
+      "чек"
+    ]
+  },
+  "b1-u8-l5.titleEn": {
+    "en": "What did he look like?",
+    "t": "Как он выглядел?"
+  },
+  "b1-u8-l5.pachatel.en": {
+    "en": "offender, perpetrator",
+    "t": "злоумышленник, преступник"
+  },
+  "b1-u8-l5.pachatel.note": {
+    "en": "The police's word for the person who did it; in everyday speech, zlodej (thief). Pani Bednárová, the **svedkyňa**, gives a **popis páchateľa**, a description of the offender.",
+    "t": "Полицейское слово для того, кто это сделал; в обычной речи — zlodej (вор). Госпожа Беднарова, **svedkyňa** (свидетельница), даёт **popis páchateľa**, описание злоумышленника."
+  },
+  "b1-u8-l5.vo-veku.en": {
+    "en": "aged",
+    "t": "в возрасте"
+  },
+  "b1-u8-l5.vo-veku.note": {
+    "en": "How the police give an age: muž **vo veku** 25 až 30 rokov = a man aged 25 to 30. In everyday speech: Mal asi dvadsaťpäť rokov.",
+    "t": "Так возраст указывает полиция: muž **vo veku** 25 až 30 rokov = мужчина в возрасте от 25 до 30 лет. В обычной речи: Mal asi dvadsaťpäť rokov. (Ему было лет двадцать пять.)"
+  },
+  "b1-u8-l5.stihlej-postavy.en": {
+    "en": "of slim build",
+    "t": "худощавого телосложения"
+  },
+  "b1-u8-l5.stihlej-postavy.note": {
+    "en": "You know **postava** (build) from A2: Má štíhlu postavu. A police description puts it in the genitive: **štíhlej postavy**, **silnej postavy** (heavily built). In everyday speech: Bol štíhly.",
+    "t": "**postava** (фигура, телосложение) вы знаете с уровня A2: Má štíhlu postavu. В полицейском описании — родительный падеж, как и у нас: **štíhlej postavy** (худощавого телосложения), **silnej postavy** (крепкого телосложения). В обычной речи: Bol štíhly."
+  },
+  "b1-u8-l5.choice-svedkyna-hovori.question": {
+    "en": "How does pani Bednárová describe the man?",
+    "t": "Как госпожа Беднарова описывает мужчину?"
+  },
+  "b1-u8-l5.choice-svedkyna-hovori.options": {
+    "en": [
+      "Tall, slim, with short dark hair",
+      "Short, heavily built, with long fair hair",
+      "Tall, heavily built and bald"
+    ],
+    "t": [
+      "Высокий, худощавый, с короткими тёмными волосами",
+      "Невысокий, крепкий, с длинными светлыми волосами",
+      "Высокий, крепкий и лысый"
+    ]
+  },
+  "b1-u8-l5.fill-pachatel-je-vo-veku.en": {
+    "en": "The offender is aged 25 to 30, of slim build.",
+    "t": "Злоумышленник в возрасте от 25 до 30 лет, худощавого телосложения."
+  },
+  "b1-u8-l5.fill-pachatel-je-vo-veku.why": {
+    "en": "Build in a police description goes in the genitive, the of form: **štíhlej** postavy, like tej novej študentky.",
+    "t": "Телосложение в полицейском описании стоит в родительном падеже, как и у нас: **štíhlej** postavy, как tej novej študentky."
+  },
+  "b1-u8-l5.build-bol-vysoky-asi.prompt": {
+    "en": "He was about 180 centimetres tall.",
+    "t": "Он был ростом около 180 сантиметров."
+  },
+  "b1-u8-l5.build-bol-vysoky-asi.traps": {
+    "en": [
+      "From five up the noun takes the genitive plural: 180 **centimetrov**, like päť rokov.",
+      "It's a man, so the masculine form: **vysoký**."
+    ],
+    "t": [
+      "Начиная с пяти, существительное стоит в родительном падеже множественного числа: 180 **centimetrov**, как päť rokov.",
+      "Это мужчина, поэтому мужской род: **vysoký**."
+    ]
+  },
+  "b1-u8-l5.plesaty.en": {
+    "en": "bald",
+    "t": "лысый"
+  },
+  "b1-u8-l5.plesaty.note": {
+    "en": "The opposite of a man with long hair. Bol plešatý a mal bradu. = He was bald and had a beard.",
+    "t": "Похоже на наше «плешивый», но значит просто «лысый». Bol plešatý a mal bradu. = Он был лысый и с бородой."
+  },
+  "b1-u8-l5.jazva.en": {
+    "en": "scar",
+    "t": "шрам"
+  },
+  "b1-u8-l5.jazva.note": {
+    "en": "Na tvári mal **jazvu**. = He had a scar on his face. A mole or a birthmark is a **materské znamienko**.",
+    "t": "Na tvári mal **jazvu**. = У него на лице был шрам. Родинка или родимое пятно — **materské znamienko**."
+  },
+  "b1-u8-l5.fill-na-tvari-mal.en": {
+    "en": "He had a scar on his face.",
+    "t": "У него на лице был шрам."
+  },
+  "b1-u8-l5.fill-na-tvari-mal.why": {
+    "en": "The scar is what he had, the object, so jazva changes -a to **-u**: mal **jazvu**.",
+    "t": "У нас шрам «был у него», а в словацком mať + дополнение, поэтому jazva меняет -a на **-u**: mal **jazvu**."
+  },
+  "b1-u8-l5.choice-policajny-popis.question": {
+    "en": "Which one sounds like a police description?",
+    "t": "Какая фраза звучит как полицейское описание?"
+  },
+  "b1-u8-l5.choice-policajny-popis.why": {
+    "en": "The police say **páchateľ**, give an age with **vo veku** and the build in the genitive: **štíhlej postavy**.",
+    "t": "Полиция говорит **páchateľ**, указывает возраст через **vo veku**, а телосложение — в родительном падеже: **štíhlej postavy**."
+  },
+  "b1-u8-l5.mikina-s-kapucnou.en": {
+    "en": "hoodie",
+    "t": "толстовка с капюшоном"
+  },
+  "b1-u8-l5.mikina-s-kapucnou.note": {
+    "en": "**mikina** = sweatshirt, **kapucňa** = hood. Mal na sebe tmavú mikinu s kapucňou. = He was wearing a dark hoodie.",
+    "t": "**mikina** = толстовка, **kapucňa** = капюшон. Mal na sebe tmavú mikinu s kapucňou. = На нём была тёмная толстовка с капюшоном. **Mať na sebe** — наше «на нём было»."
+  },
+  "b1-u8-l5.build-mal-na-sebe.prompt": {
+    "en": "He was wearing a dark hoodie and black trousers.",
+    "t": "На нём была тёмная толстовка с капюшоном и чёрные брюки."
+  },
+  "b1-u8-l5.build-mal-na-sebe.traps": {
+    "en": [
+      "What he was wearing is the object, so mikina changes -a to **-u**: **mikinu**.",
+      "The adjective follows mikinu into the object form: **tmavú** mikinu."
+    ],
+    "t": [
+      "То, что на нём было, — дополнение при mať, поэтому mikina меняет -a на **-u**: **mikinu**.",
+      "Прилагательное вслед за mikinu стоит в винительном падеже: **tmavú** mikinu."
+    ]
+  },
+  "b1-u8-l5.match-plesaty.pairs": {
+    "en": [
+      "bald",
+      "scar",
+      "of slim build",
+      "hoodie",
+      "offender"
+    ],
+    "t": [
+      "лысый",
+      "шрам",
+      "худощавого телосложения",
+      "толстовка с капюшоном",
+      "злоумышленник"
+    ]
+  },
+  "b1-u8-l5.speak-mal-kratke-tmave.en": {
+    "en": "He had short dark hair and a moustache.",
+    "t": "У него были короткие тёмные волосы и усы."
+  },
+  "b1-u8-l5.build-svedkyna-povedala.answers": {
+    "en": [
+      "The witness said the offender had a scar on his face.",
+      "The witness said that the offender had a scar on his face."
+    ],
+    "t": [
+      "Свидетельница сказала, что у злоумышленника на лице был шрам.",
+      "Свидетельница сказала, что у злоумышленника был шрам на лице.",
+      "Свидетельница сказала, что у преступника на лице был шрам."
+    ]
+  },
+  "b1-u8-l5.build-svedkyna-povedala.distractors": {
+    "en": [
+      "moustache"
+    ],
+    "t": [
+      "усы",
+      "свидетель"
+    ]
+  },
+  "b1-u8-l6.titleEn": {
+    "en": "Any information at all",
+    "t": "Любая информация"
+  },
+  "b1-u8-l6.policia-ziada-verejnost.en": {
+    "en": "The police are asking the public for help.",
+    "t": "Полиция просит граждан о помощи."
+  },
+  "b1-u8-l6.policia-ziada-verejnost.note": {
+    "en": "**verejnosť** = the public, **pomoc** = help (from pomôcť), **žiadať o** + the object form = to ask for. Police appeals ask for any **informácie** (information) at all.",
+    "t": "**verejnosť** = общественность, люди, **pomoc** = помощь (от pomôcť), **žiadať o** + винительный падеж = просить о чём-то (у нас «о» + предложный). В обращениях полиция просит сообщить любые **informácie** (сведения; в словацком — множественное число)."
+  },
+  "b1-u8-l6.grammar-kolvek-any.title": {
+    "en": "-koľvek: any … at all",
+    "t": "-koľvek: любой, какой угодно"
+  },
+  "b1-u8-l6.grammar-kolvek-any.body": {
+    "en": [
+      "You know **-koľvek** from unit 3: ktokoľvek, čokoľvek, kdekoľvek, kedykoľvek. Police appeals add two more, made from aký and ktorý: **akýkoľvek** (any kind of) and **ktorýkoľvek** (any one of them). It's always one word."
+    ],
+    "t": [
+      "**-koľvek** вы знаете из раздела 3: ktokoľvek, čokoľvek, kdekoľvek, kedykoľvek — наше «-угодно». В обращениях полиции есть ещё два слова, от aký и ktorý: **akýkoľvek** (какой угодно, любой) и **ktorýkoľvek** (любой из них). Пишется всегда слитно."
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-any.table.head": {
+    "en": [
+      "question word",
+      "+ -koľvek",
+      "meaning"
+    ],
+    "t": [
+      "вопросительное слово",
+      "+ -koľvek",
+      "значение"
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-any.table.rows": {
+    "en": [
+      [
+        "aký",
+        "aký**koľvek**",
+        "any (kind of)"
+      ],
+      [
+        "ktorý",
+        "ktorý**koľvek**",
+        "any (one)"
+      ]
+    ],
+    "t": [
+      [
+        "aký",
+        "aký**koľvek**",
+        "какой угодно, любой"
+      ],
+      [
+        "ktorý",
+        "ktorý**koľvek**",
+        "любой (из них)"
+      ]
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-any.examples": {
+    "en": [
+      "If you have any information, call 158.",
+      "You can come any time."
+    ],
+    "t": [
+      "Если у вас есть любая информация, звоните по номеру 158.",
+      "Вы можете прийти в любое время."
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-cases.title": {
+    "en": "The case ending goes inside",
+    "t": "Падежное окончание — внутри слова"
+  },
+  "b1-u8-l6.grammar-kolvek-cases.body": {
+    "en": [
+      "As with kto and čo in unit 3, -koľvek never changes. Aký and ktorý in front of it take their usual adjective endings: na **ktorom**koľvek oddelení, za **akú**koľvek pomoc.",
+      "In the plural: **aké**koľvek informácie, bez **akých**koľvek dokladov."
+    ],
+    "t": [
+      "Как у kto и čo в разделе 3, -koľvek никогда не меняется. Aký и ktorý перед ним получают обычные окончания прилагательного: na **ktorom**koľvek oddelení, za **akú**koľvek pomoc. Как наше «в каком угодно», только окончание оказывается внутри слова.",
+      "Во множественном числе: **aké**koľvek informácie, bez **akých**koľvek dokladov."
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-cases.table.head": {
+    "en": [
+      "case",
+      "masculine, neuter",
+      "feminine"
+    ],
+    "t": [
+      "падеж",
+      "мужской, средний род",
+      "женский род"
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-cases.table.rows": {
+    "en": [
+      [
+        "kto? čo?",
+        "ak**ý**koľvek, ak**é**koľvek",
+        "ak**á**koľvek"
+      ],
+      [
+        "koho? čoho?",
+        "ak**ého**koľvek",
+        "ak**ej**koľvek"
+      ],
+      [
+        "komu? čomu?",
+        "ak**ému**koľvek",
+        "ak**ej**koľvek"
+      ],
+      [
+        "koho? čo?",
+        "ak**ý**koľvek, ak**é**koľvek, ak**ého**koľvek (men)",
+        "ak**ú**koľvek"
+      ],
+      [
+        "o kom? o čom?",
+        "o ak**om**koľvek",
+        "o ak**ej**koľvek"
+      ],
+      [
+        "s kým? s čím?",
+        "s ak**ým**koľvek",
+        "s ak**ou**koľvek"
+      ]
+    ],
+    "t": [
+      [
+        "kto? čo?",
+        "ak**ý**koľvek, ak**é**koľvek",
+        "ak**á**koľvek"
+      ],
+      [
+        "koho? čoho?",
+        "ak**ého**koľvek",
+        "ak**ej**koľvek"
+      ],
+      [
+        "komu? čomu?",
+        "ak**ému**koľvek",
+        "ak**ej**koľvek"
+      ],
+      [
+        "koho? čo?",
+        "ak**ý**koľvek, ak**é**koľvek, ak**ého**koľvek (одуш.)",
+        "ak**ú**koľvek"
+      ],
+      [
+        "o kom? o čom?",
+        "o ak**om**koľvek",
+        "o ak**ej**koľvek"
+      ],
+      [
+        "s kým? s čím?",
+        "s ak**ým**koľvek",
+        "s ak**ou**koľvek"
+      ]
+    ]
+  },
+  "b1-u8-l6.grammar-kolvek-cases.examples": {
+    "en": [
+      "You can report information at any police station.",
+      "The police are grateful for any help."
+    ],
+    "t": [
+      "Сообщить информацию можно в любом отделении полиции.",
+      "Полиция благодарна за любую помощь."
+    ]
+  },
+  "b1-u8-l6.choice-zavolajte-nam-kedykolvek.question": {
+    "en": "What does this mean?",
+    "t": "Что это значит?"
+  },
+  "b1-u8-l6.choice-zavolajte-nam-kedykolvek.options": {
+    "en": [
+      "Call us any time.",
+      "Call us sometimes.",
+      "Call us now."
+    ],
+    "t": [
+      "Звоните нам в любое время.",
+      "Звоните нам иногда.",
+      "Позвоните нам сейчас."
+    ]
+  },
+  "b1-u8-l6.choice-zavolajte-nam-kedykolvek.why": {
+    "en": "**kedy** (when) + **-koľvek** = at any time at all.",
+    "t": "**kedy** (когда) + **-koľvek** = когда угодно, в любое время."
+  },
+  "b1-u8-l6.fill-ak-mate-akekolvek.en": {
+    "en": "If you have any information, call 158.",
+    "t": "Если у вас есть любая информация, звоните по номеру 158."
+  },
+  "b1-u8-l6.fill-ak-mate-akekolvek.why": {
+    "en": "Informácie is a feminine plural, the object: like aké informácie, **akékoľvek** informácie.",
+    "t": "Informácie — женский род, множественное число, дополнение: как aké informácie, так и **akékoľvek** informácie."
+  },
+  "b1-u8-l6.fill-na-ktoromkolvek.en": {
+    "en": "You can report information at any police station.",
+    "t": "Сообщить информацию можно в любом отделении полиции."
+  },
+  "b1-u8-l6.fill-na-ktoromkolvek.why": {
+    "en": "**Na** answering where takes the locative, and oddelenie is neuter: na ktor**om**, so na **ktoromkoľvek**. -koľvek never changes.",
+    "t": "**Na** на вопрос «где?» требует предложного падежа, а oddelenie — среднего рода: na ktor**om**, значит, na **ktoromkoľvek**. -koľvek не меняется."
+  },
+  "b1-u8-l6.build-mozete-prist-kedykolvek.prompt": {
+    "en": "You can come any time.",
+    "t": "Вы можете прийти в любое время."
+  },
+  "b1-u8-l6.build-mozete-prist-kedykolvek.traps": {
+    "en": [
+      "Any time at all is kedy + **-koľvek**, written as one word: **kedykoľvek**.",
+      "Niekedy is sometimes. Any time at all is **kedykoľvek**."
+    ],
+    "t": [
+      "«Когда угодно» — kedy + **-koľvek**, пишется слитно: **kedykoľvek**.",
+      "Niekedy — «иногда». «Когда угодно» — **kedykoľvek**."
+    ]
+  },
+  "b1-u8-l6.fill-inzerat-moze-dat.en": {
+    "en": "Anyone at all can put an ad online.",
+    "t": "Дать объявление в интернете может кто угодно."
+  },
+  "b1-u8-l6.fill-inzerat-moze-dat.why": {
+    "en": "The person who puts the ad online is the subject, so kto keeps its basic form: **ktokoľvek**.",
+    "t": "Тот, кто даёт объявление, — подлежащее, поэтому kto остаётся в начальной форме: **ktokoľvek**."
+  },
+  "b1-u8-l6.fill-policia-dakuje-za.en": {
+    "en": "The police are grateful for any help.",
+    "t": "Полиция благодарна за любую помощь."
+  },
+  "b1-u8-l6.fill-policia-dakuje-za.why": {
+    "en": "**Za** (for) takes the object form; pomoc is feminine, so ak**ú**, like akú: **akúkoľvek** pomoc.",
+    "t": "**Za** требует винительного падежа, как и у нас; pomoc женского рода, поэтому ak**ú**, как akú: **akúkoľvek** pomoc."
+  },
+  "b1-u8-l6.build-ak-ste-cokolvek.prompt": {
+    "en": "If you saw anything, call us.",
+    "t": "Если вы видели хоть что-то, позвоните нам."
+  },
+  "b1-u8-l6.build-ak-ste-cokolvek.traps": {
+    "en": [
+      "What you saw is the object, and čo stays as it is: **čokoľvek**.",
+      "The police speak to the public, vy, so the command ends in **-te**: **zavolajte**."
+    ],
+    "t": [
+      "То, что вы видели, — дополнение, а čo не меняется: **čokoľvek**.",
+      "Полиция обращается к людям на «вы», поэтому повелительная форма на **-te**: **zavolajte**."
+    ]
+  },
+  "b1-u8-l6.fill-lucia-sa-rozprava.en": {
+    "en": "Lucia isn't shy; she'll talk to anyone.",
+    "t": "Луция не стеснительная, она разговорится с кем угодно."
+  },
+  "b1-u8-l6.fill-lucia-sa-rozprava.why": {
+    "en": "**S** takes the with form: kto → **kým**, plus -koľvek: s **kýmkoľvek**.",
+    "t": "**S** требует творительного падежа: kto → **kým**, плюс -koľvek: s **kýmkoľvek** (с кем угодно)."
+  },
+  "b1-u8-l6.fill-bez-akychkolvek.en": {
+    "en": "That man was selling bikes without any papers at all.",
+    "t": "Тот мужчина продавал велосипеды безо всяких документов."
+  },
+  "b1-u8-l6.fill-bez-akychkolvek.why": {
+    "en": "**Bez** takes the genitive; in the plural aké becomes ak**ých**: bez **akýchkoľvek** dokladov.",
+    "t": "**Bez** требует родительного падежа, как и у нас; во множественном числе aké становится ak**ých**: bez **akýchkoľvek** dokladov."
+  },
+  "b1-u8-l6.build-zlodej-moze-byt.answers": {
+    "en": [
+      "The thief could be anywhere.",
+      "The thief can be anywhere.",
+      "The thief may be anywhere."
+    ],
+    "t": [
+      "Вор может быть где угодно.",
+      "Вор может находиться где угодно.",
+      "Вор может быть сейчас где угодно."
+    ]
+  },
+  "b1-u8-l6.build-zlodej-moze-byt.distractors": {
+    "en": [
+      "nowhere",
+      "anyone"
+    ],
+    "t": [
+      "нигде",
+      "кто"
+    ]
+  },
+  "b1-u8-l6.speak-zavolajte-nam-kedykolvek.en": {
+    "en": "Call us any time.",
+    "t": "Звоните нам в любое время."
+  },
+  "b1-u8-l7.titleEn": {
+    "en": "A cheap coffee machine",
+    "t": "Дешёвая кофемашина"
+  },
+  "b1-u8-l7.kavovar.en": {
+    "en": "coffee machine",
+    "t": "кофемашина"
+  },
+  "b1-u8-l7.kavovar.note": {
+    "en": "Marek wants a big **kávovar** for his bistro. An **e-shop** (internetový obchod) **predával** (was selling) one **za polovicu ceny**, at half price.",
+    "t": "Марек хочет большой **kávovar** для своего бистро (в словацком — мужской род). Один **e-shop** (интернет-магазин) **predával** (продавал) его **za polovicu ceny**, за полцены."
+  },
+  "b1-u8-l7.podvod.en": {
+    "en": "fraud, scam",
+    "t": "мошенничество, обман"
+  },
+  "b1-u8-l7.podvod.note": {
+    "en": "Veronika: **To je podvod!** = It's a scam! A person who cheats people: a **podvodník**.",
+    "t": "Вероника: **To je podvod!** = Это мошенничество! Человек, который обманывает людей, — **podvodník** (мошенник)."
+  },
+  "b1-u8-l7.choice-co-sa-stalo-marekovi.question": {
+    "en": "What happened to Marek?",
+    "t": "Что случилось с Мареком?"
+  },
+  "b1-u8-l7.choice-co-sa-stalo-marekovi.options": {
+    "en": [
+      "He paid for a coffee machine, but it never came and the e-shop vanished.",
+      "He bought a coffee machine, but it doesn't work.",
+      "He paid twice for one coffee machine."
+    ],
+    "t": [
+      "Он заплатил за кофемашину, но её так и не прислали, а интернет-магазин исчез.",
+      "Он купил кофемашину, но она не работает.",
+      "Он дважды заплатил за одну кофемашину."
+    ]
+  },
+  "b1-u8-l7.oklamat.en": {
+    "en": "to deceive, to take in",
+    "t": "обмануть"
+  },
+  "b1-u8-l7.oklamat.note": {
+    "en": "**klamať** = to lie (klamať niekomu, to lie to someone); **oklamať niekoho** = to deceive someone: Ten e-shop ma oklamal!",
+    "t": "**klamať** = врать (klamať niekomu, врать кому-то); **oklamať niekoho** = обмануть кого-то: Ten e-shop ma oklamal! (Этот интернет-магазин меня обманул!)"
+  },
+  "b1-u8-l7.fill-ten-e-shop-ma.en": {
+    "en": "That e-shop has taken me in!",
+    "t": "Этот интернет-магазин меня обманул!"
+  },
+  "b1-u8-l7.fill-ten-e-shop-ma.why": {
+    "en": "**Oklamať** takes the object form, short and unstressed: oklamal **ma**. Mi is the to-whom form, as in klamal mi (he lied to me).",
+    "t": "**Oklamať** требует винительного падежа, как наше «обмануть меня»; здесь краткая безударная форма: oklamal **ma**. Mi — дательный падеж, как в klamal mi (он мне врал)."
+  },
+  "b1-u8-l7.zablokovat-kartu.en": {
+    "en": "to block a card",
+    "t": "заблокировать карту"
+  },
+  "b1-u8-l7.zablokovat-kartu.note": {
+    "en": "Veronika: **Hneď si daj zablokovať kartu!** = Get your card blocked right away! **dať si** + an infinitive = to have something done.",
+    "t": "Вероника: **Hneď si daj zablokovať kartu!** = Сейчас же заблокируй карту! **dať si** + инфинитив = попросить, чтобы кто-то сделал что-то для вас: заблокирует карту банк."
+  },
+  "b1-u8-l7.build-daj-si-zablokovat.prompt": {
+    "en": "Get your card blocked! (to a friend)",
+    "t": "Попроси, чтобы тебе заблокировали карту!"
+  },
+  "b1-u8-l7.build-daj-si-zablokovat.traps": {
+    "en": [
+      "The card is the object, so karta changes -a to **-u**: **kartu**.",
+      "Having something done for yourself is **dať si**: daj **si** zablokovať kartu."
+    ],
+    "t": [
+      "Карта — дополнение, поэтому karta меняет -a на **-u**: **kartu**.",
+      "Чтобы что-то сделали для вас, говорят **dať si**: daj **si** zablokovať kartu."
+    ]
+  },
+  "b1-u8-l7.choice-marek-vola-do-banky.question": {
+    "en": "Marek calls his bank. What does he say?",
+    "t": "Марек звонит в банк. Что он говорит?"
+  },
+  "b1-u8-l7.trestne-oznamenie.en": {
+    "en": "criminal complaint",
+    "t": "заявление о преступлении"
+  },
+  "b1-u8-l7.trestne-oznamenie.note": {
+    "en": "Marek **podal trestné oznámenie**: he reported the fraud to the police. (**podať** = to hand in, to file)",
+    "t": "Марек **podal trestné oznámenie**: заявил в полицию о мошенничестве. (**podať** = подать)"
+  },
+  "b1-u8-l7.fill-marek-podal.en": {
+    "en": "Marek filed a criminal complaint with the police.",
+    "t": "Марек подал в полицию заявление о преступлении."
+  },
+  "b1-u8-l7.fill-marek-podal.why": {
+    "en": "After **trestné** you need a noun: **oznámenie**, made from oznámiť like potvrdenie from potvrdiť. Oznámiť is the verb.",
+    "t": "После **trestné** нужно существительное: **oznámenie**, оно образовано от oznámiť, как potvrdenie от potvrdiť. Oznámiť — глагол."
+  },
+  "b1-u8-l7.obet.en": {
+    "en": "victim",
+    "t": "жертва"
+  },
+  "b1-u8-l7.obet.note": {
+    "en": "Feminine, even for a man. The officer tells Marek he isn't the first **obeť**: that e-shop took in many people.",
+    "t": "Женского рода, даже если это мужчина, как и наша «жертва». В полиции Мареку говорят, что он не первая **obeť**: этот интернет-магазин обманул многих."
+  },
+  "b1-u8-l7.build-ja-som-ti-hovorila.prompt": {
+    "en": "I told you it was suspiciously cheap! (a woman speaking)",
+    "t": "Я же тебе говорила, что это подозрительно дёшево!"
+  },
+  "b1-u8-l7.build-ja-som-ti-hovorila.traps": {
+    "en": [
+      "Slovak keeps the tense as it was said: že **je** to lacné, though English says was.",
+      "It says how cheap, so it's the adverb: **podozrivo** lacné."
+    ],
+    "t": [
+      "Время остаётся таким, каким его сказали, как и у нас: že **je** to lacné («что это дёшево»).",
+      "Здесь говорится, насколько дёшево, поэтому нужно наречие: **podozrivo** lacné."
+    ]
+  },
+  "b1-u8-l7.build-kavovar-som-zaplatil.prompt": {
+    "en": "Marek writes to the e-shop: “I paid for the coffee machine back in May, but it still hasn't arrived.”",
+    "t": "Марек пишет в интернет-магазин: «Я заплатил за кофемашину ещё в мае, но она до сих пор не пришла»."
+  },
+  "b1-u8-l7.build-kavovar-som-zaplatil.traps": {
+    "en": [
+      "Marek writes about himself, a man: som **zaplatil**.",
+      "Kávovar is masculine: **neprišiel**."
+    ],
+    "t": [
+      "Марек пишет о себе, а он мужчина: som **zaplatil**.",
+      "Kávovar мужского рода, хотя наша «кофемашина» — женского: **neprišiel**."
+    ]
+  },
+  "b1-u8-l7.build-ziadam-vas-aby.prompt": {
+    "en": "He goes on: “I ask you to return my money.”",
+    "t": "Он продолжает: «Требую, чтобы вы вернули мне деньги»."
+  },
+  "b1-u8-l7.build-ziadam-vas-aby.traps": {
+    "en": [
+      "After **aby** comes the past form: aby ste **vrátili**.",
+      "A demand is passed on with **aby**: žiadam vás, **aby**…"
+    ],
+    "t": [
+      "После **aby** идёт форма прошедшего времени, как после нашего «чтобы»: aby ste **vrátili**.",
+      "Требование передаётся через **aby**: žiadam vás, **aby**…"
+    ]
+  },
+  "b1-u8-l7.match-kavovar.pairs": {
+    "en": [
+      "coffee machine",
+      "scam",
+      "to deceive",
+      "victim",
+      "criminal complaint"
+    ],
+    "t": [
+      "кофемашина",
+      "мошенничество",
+      "обмануть",
+      "жертва",
+      "заявление о преступлении"
+    ]
+  },
+  "b1-u8-l7.speak-to-je-podvod.en": {
+    "en": "It's a scam!",
+    "t": "Это мошенничество!"
+  },
+  "b1-u8-l7.build-banka-mu-zablokovala.answers": {
+    "en": [
+      "The bank blocked his card and may return his money.",
+      "The bank blocked his card and may give him his money back.",
+      "The bank blocked his card and might give him his money back.",
+      "The bank has blocked his card and may give him his money back.",
+      "The bank has blocked his card and might give him his money back."
+    ],
+    "t": [
+      "Банк заблокировал ему карту и, может быть, вернёт ему деньги.",
+      "Банк заблокировал ему карту и, возможно, вернёт ему деньги.",
+      "Банк заблокировал его карту и, может быть, вернёт ему деньги.",
+      "Банк заблокировал его карту и, возможно, вернёт ему деньги.",
+      "Банк заблокировал ему карту и, может быть, вернёт деньги."
+    ]
+  },
+  "b1-u8-l7.build-banka-mu-zablokovala.distractors": {
+    "en": [
+      "never",
+      "bill"
+    ],
+    "t": [
+      "никогда",
+      "счёт"
+    ]
+  },
+  "b1-u8-l8.titleEn": {
+    "en": "Reporting what people said",
+    "t": "Передаём чужие слова"
+  },
+  "b1-u8-l8.grammar-reporting-verbs.title": {
+    "en": "Beyond povedať: tvrdiť, oznámiť, priznať",
+    "t": "Не только povedať: tvrdiť, oznámiť, priznať"
+  },
+  "b1-u8-l8.grammar-reporting-verbs.body": {
+    "en": [
+      "You know povedal, že… from A2 and unit 5. To say **how** something was said, swap povedať for a more exact verb; the rest stays the same: a comma, **že**, and the tense as it was said.",
+      "**tvrdiť** = to claim (it may not be true), **oznámiť** = to inform, announce, **vysvetliť** = to explain, **priznať** = to admit, **sľúbiť** = to promise. The news also says **uviesť** (uviedol, uviedla) = to state."
+    ],
+    "t": [
+      "povedal, že… вы знаете с уровня A2 и из раздела 5. Чтобы сказать, **как** именно это было сказано, замените povedať более точным глаголом; остальное не меняется: запятая, **že** и время, как в прямой речи.",
+      "**tvrdiť** = утверждать (может быть, это неправда), **oznámiť** = сообщить, объявить, **vysvetliť** = объяснить, **priznať** = признать, **sľúbiť** = пообещать. В новостях говорят ещё **uviesť** (uviedol, uviedla) = заявить, сообщить."
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-verbs.table.head": {
+    "en": [
+      "they say…",
+      "you pass it on"
+    ],
+    "t": [
+      "прямая речь",
+      "косвенная речь"
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-verbs.table.rows": {
+    "en": [
+      [
+        "„Ten muž tu bol aj včera.“",
+        "Svedkyňa **tvrdila**, že ten muž tu bol aj včera."
+      ],
+      [
+        "„Karta je zablokovaná.“",
+        "Banka **oznámila**, že karta je zablokovaná."
+      ],
+      [
+        "„Zlodeji chodia v noci.“",
+        "Policajt **vysvetlil**, že zlodeji chodia v noci."
+      ],
+      [
+        "„Cena bola podozrivo nízka.“",
+        "Marek **priznal**, že cena bola podozrivo nízka."
+      ],
+      [
+        "„Zavolám vám.“",
+        "Policajtka **sľúbila**, že mi zavolá."
+      ]
+    ],
+    "t": [
+      [
+        "„Ten muž tu bol aj včera.“",
+        "Svedkyňa **tvrdila**, že ten muž tu bol aj včera."
+      ],
+      [
+        "„Karta je zablokovaná.“",
+        "Banka **oznámila**, že karta je zablokovaná."
+      ],
+      [
+        "„Zlodeji chodia v noci.“",
+        "Policajt **vysvetlil**, že zlodeji chodia v noci."
+      ],
+      [
+        "„Cena bola podozrivo nízka.“",
+        "Marek **priznal**, že cena bola podozrivo nízka."
+      ],
+      [
+        "„Zavolám vám.“",
+        "Policajtka **sľúbila**, že mi zavolá."
+      ]
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-verbs.examples": {
+    "en": [
+      "Pani Bednárová claimed she had seen the man before.",
+      "Marek admitted the price had been suspiciously low."
+    ],
+    "t": [
+      "Госпожа Беднарова утверждала, что уже видела этого мужчину раньше.",
+      "Марек признал, что цена была подозрительно низкой."
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-aby.title": {
+    "en": "Asked, advised, ordered: aby + the past form",
+    "t": "Попросил, посоветовал, приказал: aby + форма прошедшего времени"
+  },
+  "b1-u8-l8.grammar-reporting-aby.body": {
+    "en": [
+      "A request is passed on with **aby** + the past form, as in A2. These verbs say how it was asked: **požiadať** (to ask, formally) and **poprosiť** (to ask nicely), both with the person in the object form; **odporučiť** (to advise) and **prikázať** (to order), with the to-whom form; **žiadať** (to demand).",
+      "The person changes, as you saw in unit 5: „Podpíšte to!“ → Požiadala ma, aby som to podpísala."
+    ],
+    "t": [
+      "Просьбу передают через **aby** + форма прошедшего времени, как на уровне A2 (наше «чтобы» + прошедшее). Эти глаголы говорят, как именно попросили: **požiadať** (попросить, официально) и **poprosiť** (вежливо попросить) — оба с лицом в винительном падеже, как у нас; **odporučiť** (посоветовать, порекомендовать) и **prikázať** (приказать) — с дательным; **žiadať** (требовать).",
+      "Лицо меняется, как вы видели в разделе 5: „Podpíšte to!“ → Požiadala ma, aby som to podpísala."
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-aby.table.head": {
+    "en": [
+      "they say…",
+      "you pass it on"
+    ],
+    "t": [
+      "прямая речь",
+      "косвенная речь"
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-aby.table.rows": {
+    "en": [
+      [
+        "„Podpíšte výpoveď.“",
+        "Policajtka ma **požiadala**, aby som podpísala výpoveď."
+      ],
+      [
+        "„Pomôž mi, prosím.“",
+        "Marek ma **poprosil**, aby som mu pomohla."
+      ],
+      [
+        "„Nechávajte bicykle v pivnici.“",
+        "Policajt nám **odporučil**, aby sme nechávali bicykle v pivnici."
+      ],
+      [
+        "„Choďte domov!“",
+        "Policajt nám **prikázal**, aby sme išli domov."
+      ]
+    ],
+    "t": [
+      [
+        "„Podpíšte výpoveď.“",
+        "Policajtka ma **požiadala**, aby som podpísala výpoveď."
+      ],
+      [
+        "„Pomôž mi, prosím.“",
+        "Marek ma **poprosil**, aby som mu pomohla."
+      ],
+      [
+        "„Nechávajte bicykle v pivnici.“",
+        "Policajt nám **odporučil**, aby sme nechávali bicykle v pivnici."
+      ],
+      [
+        "„Choďte domov!“",
+        "Policajt nám **prikázal**, aby sme išli domov."
+      ]
+    ]
+  },
+  "b1-u8-l8.grammar-reporting-aby.examples": {
+    "en": [
+      "The officer asked me to sign the statement.",
+      "Lucia asked me to help her with her article."
+    ],
+    "t": [
+      "Полицейская попросила меня подписать показания.",
+      "Луция попросила меня помочь ей со статьёй."
+    ]
+  },
+  "b1-u8-l8.fill-pani-bednarova-tvrdila.en": {
+    "en": "Pani Bednárová claimed that she had seen the man before.",
+    "t": "Госпожа Беднарова утверждала, что уже видела этого мужчину раньше."
+  },
+  "b1-u8-l8.fill-pani-bednarova-tvrdila.why": {
+    "en": "A statement is passed on with **že**, and **tvrdiť** (to claim) takes it. Požiadať takes aby, pýtať sa takes či.",
+    "t": "Утверждение передают через **že**, и с ним идёт **tvrdiť** (утверждать). Požiadať — с aby, pýtať sa — с či (наше «ли»)."
+  },
+  "b1-u8-l8.fill-policajtka-ma-poziadala.en": {
+    "en": "The officer asked me to sign the statement.",
+    "t": "Полицейская попросила меня подписать показания."
+  },
+  "b1-u8-l8.fill-policajtka-ma-poziadala.why": {
+    "en": "A request is passed on with **aby** + the past form: požiadala ma, **aby** som podpísala.",
+    "t": "Просьбу передают через **aby** + форма прошедшего времени, как наше «попросила, чтобы я подписала»: požiadala ma, **aby** som podpísala."
+  },
+  "b1-u8-l8.build-marek-priznal.prompt": {
+    "en": "Marek admitted that the price had been suspiciously low.",
+    "t": "Марек признал, что цена была подозрительно низкой."
+  },
+  "b1-u8-l8.build-marek-priznal.traps": {
+    "en": [
+      "Marek admits a fact, so it's **že**. Aby passes on a request.",
+      "Marek is a man, so the past form ends in **-l**: **priznal**."
+    ],
+    "t": [
+      "Марек признаёт факт, поэтому **že**. Aby передаёт просьбу.",
+      "Марек — мужчина, поэтому форма прошедшего времени на **-l**: **priznal**."
+    ]
+  },
+  "b1-u8-l8.choice-zavolam-vam.question": {
+    "en": "The officer said: „Zavolám vám, keď niečo zistíme.“ How does Emma pass it on?",
+    "t": "Полицейская сказала: „Zavolám vám, keď niečo zistíme.“ Как Эмма это передаст?"
+  },
+  "b1-u8-l8.choice-zavolam-vam.why": {
+    "en": "Change the persons, as in unit 5: vám becomes **mi**, zavolám becomes **zavolá**, zistíme becomes **zistia**. A promise is a fact, so **že**.",
+    "t": "Меняются лица, как в разделе 5: vám → **mi**, zavolám → **zavolá**, zistíme → **zistia**. Обещание — это факт, поэтому **že**."
+  },
+  "b1-u8-l8.fill-banka-oznamila.en": {
+    "en": "The bank informed Marek that the card was blocked.",
+    "t": "Банк сообщил Мареку, что карта заблокирована."
+  },
+  "b1-u8-l8.fill-banka-oznamila.why": {
+    "en": "**Oznámiť** (to inform) passes on a fact with **že**. Poprosiť and prikázať pass on requests, with aby.",
+    "t": "**Oznámiť** (сообщить) передаёт факт через **že**. Poprosiť и prikázať передают просьбы, с aby."
+  },
+  "b1-u8-l8.build-lucia-ma-poprosila.prompt": {
+    "en": "Lucia asked me to help her with her article. (a woman speaking)",
+    "t": "Луция попросила меня помочь ей со статьёй. (говорит женщина)"
+  },
+  "b1-u8-l8.build-lucia-ma-poprosila.traps": {
+    "en": [
+      "**Poprosiť** takes the person in the object form: poprosila **ma**.",
+      "After **aby** comes the past form: aby som **pomohla**."
+    ],
+    "t": [
+      "**Poprosiť** требует винительного падежа лица, как наше «попросила меня»: poprosila **ma**.",
+      "После **aby** идёт форма прошедшего времени: aby som **pomohla**."
+    ]
+  },
+  "b1-u8-l8.fill-policajt-nam-odporucil.en": {
+    "en": "The officer advised us to keep our bikes in the cellar.",
+    "t": "Полицейский посоветовал нам держать велосипеды в подвале."
+  },
+  "b1-u8-l8.fill-policajt-nam-odporucil.why": {
+    "en": "Advice is passed on like a request, with **aby** + the past form: odporučil, **aby** sme nechávali.",
+    "t": "Совет передают как просьбу, через **aby** + форма прошедшего времени: odporučil, **aby** sme nechávali."
+  },
+  "b1-u8-l8.fill-e-shop-tvrdil.en": {
+    "en": "In an e-mail, the e-shop claimed it had already sent the coffee machine.",
+    "t": "В письме интернет-магазин утверждал, что уже отправил кофемашину."
+  },
+  "b1-u8-l8.fill-e-shop-tvrdil.why": {
+    "en": "It wasn't true, so it's **tvrdiť**, to claim. Priznať (to admit) would make it true; prikázať takes aby.",
+    "t": "Это была неправда, поэтому **tvrdiť** — утверждать. С priznať (признать) это было бы правдой; prikázať идёт с aby."
+  },
+  "b1-u8-l8.fill-podvodnik-ziadal.en": {
+    "en": "Then, in another e-mail, the e-shop demanded that Marek pay another hundred euros.",
+    "t": "Потом в следующем письме интернет-магазин потребовал, чтобы Марек заплатил ещё сто евро."
+  },
+  "b1-u8-l8.fill-podvodnik-ziadal.why": {
+    "en": "A demand is passed on with **aby**, and **žiadať** (to demand) takes it. Tvrdiť and priznať pass on facts, with že.",
+    "t": "Требование передают через **aby**, и с ним идёт **žiadať** (требовать). Tvrdiť и priznať передают факты, с že."
+  },
+  "b1-u8-l8.build-policajt-vysvetlil.answers": {
+    "en": [
+      "The officer explained that thieves come at night.",
+      "The officer explained that the thieves come at night.",
+      "The police officer explained that thieves come at night."
+    ],
+    "t": [
+      "Полицейский объяснил, что воры приходят ночью.",
+      "Полицейский объяснил, что воры ходят ночью.",
+      "Полицейский объяснил, что воры приходят по ночам.",
+      "Полицейский объяснил, что воры ходят по ночам."
+    ]
+  },
+  "b1-u8-l8.build-policajt-vysvetlil.distractors": {
+    "en": [
+      "admitted",
+      "morning"
+    ],
+    "t": [
+      "признал",
+      "утром"
+    ]
+  },
+  "b1-u8-l8.speak-marek-priznal-ze.en": {
+    "en": "Marek admitted it was a scam.",
+    "t": "Марек признал, что это было мошенничество."
+  },
+  "b1-u8-l8.build-banka-ho-poziadala.prompt": {
+    "en": "The bank asked him not to pay by card.",
+    "t": "Банк попросил его не платить картой."
+  },
+  "b1-u8-l8.build-banka-ho-poziadala.traps": {
+    "en": [
+      "**Požiadať** takes the person in the object form: požiadala **ho**.",
+      "After **aby** comes the past form: aby **neplatil**."
+    ],
+    "t": [
+      "**Požiadať** требует винительного падежа лица: požiadala **ho**.",
+      "После **aby** идёт форма прошедшего времени: aby **neplatil**."
+    ]
+  },
+  "b1-u8-l9.titleEn": {
+    "en": "Tabloid and serious news",
+    "t": "Жёлтая пресса и серьёзные новости"
+  },
+  "b1-u8-l9.bulvar.en": {
+    "en": "the tabloids",
+    "t": "жёлтая пресса"
+  },
+  "b1-u8-l9.bulvar.note": {
+    "en": "**bulvárne noviny**, a **bulvárny web** = a tabloid paper, a tabloid site. The opposite: a **seriózny denník**, a serious daily. Lucia: Bulvár **straší** ľudí. (strašiť = to scare)",
+    "t": "**bulvárne noviny**, **bulvárny web** = жёлтая газета, жёлтый сайт (ср. наше «бульварная пресса»). Противоположность — **seriózny denník**, серьёзная ежедневная газета. Луция: Bulvár **straší** ľudí. (strašiť = пугать)"
+  },
+  "b1-u8-l9.lupez.en": {
+    "en": "robbery",
+    "t": "грабёж, ограбление"
+  },
+  "b1-u8-l9.lupez.note": {
+    "en": "Taking something by force or threat. The robber is a **lupič**: Lupič **prepadol** banku. = A robber held up a bank. (**prepadnúť**)",
+    "t": "Когда отнимают силой или угрозой. Грабитель — **lupič**: Lupič **prepadol** banku. = Грабитель напал на банк. (**prepadnúť**)"
+  },
+  "b1-u8-l9.choice-v-petrzalke-prepadli.question": {
+    "en": "What happened in Petržalka?",
+    "t": "Что случилось в Петржалке?"
+  },
+  "b1-u8-l9.choice-v-petrzalke-prepadli.options": {
+    "en": [
+      "A bank was held up.",
+      "A bank was closed.",
+      "A new bank opened."
+    ],
+    "t": [
+      "Ограбили банк.",
+      "Банк закрылся.",
+      "Открылся новый банк."
+    ]
+  },
+  "b1-u8-l9.pobocka.en": {
+    "en": "branch",
+    "t": "отделение"
+  },
+  "b1-u8-l9.pobocka.note": {
+    "en": "You know **pobočka** from unit 6: pobočka banky = a bank branch. Its staff are **pracovníci**; a woman who works there is a **pracovníčka** banky.",
+    "t": "**pobočka** вы знаете из раздела 6: pobočka banky = отделение банка. Его сотрудники — **pracovníci**; сотрудница банка — **pracovníčka** banky."
+  },
+  "b1-u8-l9.fill-lupic-prepadol.en": {
+    "en": "A robber held up a bank branch in Petržalka.",
+    "t": "Грабитель напал на отделение банка в Петржалке."
+  },
+  "b1-u8-l9.fill-lupic-prepadol.why": {
+    "en": "The branch is the object of **prepadol**, so pobočka changes -a to **-u**: **pobočku**.",
+    "t": "Отделение — дополнение при **prepadol** (без предлога, у нас «напал на»), поэтому pobočka меняет -a на **-u**: **pobočku**."
+  },
+  "b1-u8-l9.strelna-zbran.en": {
+    "en": "firearm",
+    "t": "огнестрельное оружие"
+  },
+  "b1-u8-l9.strelna-zbran.note": {
+    "en": "The news's word for a gun; everyday Slovak says **pištoľ** (zbraň = weapon). **Vyhrážal sa** pracovníčke strelnou zbraňou. = He threatened the clerk with a gun: the person in the to-whom form. **Nikto nebol zranený.** = Nobody was hurt. (**zraniť** = to injure)",
+    "t": "Слово из новостей; в обычной речи — **pištoľ** (пистолет; zbraň = оружие). **Vyhrážal sa** pracovníčke strelnou zbraňou. = Он угрожал сотруднице огнестрельным оружием: кому — дательный падеж, как у нас. **Nikto nebol zranený.** = Никто не пострадал. (**zraniť** = ранить)"
+  },
+  "b1-u8-l9.financna-hotovost.en": {
+    "en": "cash (formal)",
+    "t": "наличные (официально)"
+  },
+  "b1-u8-l9.financna-hotovost.note": {
+    "en": "The serious press's word for **peniaze** in cash. You know **hotovosť**: platiť v hotovosti.",
+    "t": "Слово серьёзной прессы для **peniaze** наличными, как наше «денежные средства». **hotovosť** вы знаете: platiť v hotovosti (платить наличными)."
+  },
+  "b1-u8-l9.choice-ktora-veta-je-zo.question": {
+    "en": "Which sentence is from the serious daily?",
+    "t": "Какая фраза из серьёзной газеты?"
+  },
+  "b1-u8-l9.choice-ktora-veta-je-zo.why": {
+    "en": "The serious press uses formal words, **páchateľ** for lupič and **strelná zbraň** for pištoľ, and no exclamation marks.",
+    "t": "Серьёзная пресса пишет официальными словами — **páchateľ** вместо lupič, **strelná zbraň** вместо pištoľ — и без восклицательных знаков."
+  },
+  "b1-u8-l9.build-pachatel-sa-vyhrazal.prompt": {
+    "en": "A serious daily: “The offender threatened the clerk with a firearm.”",
+    "t": "Серьёзная газета: «Злоумышленник угрожал сотруднице огнестрельным оружием»."
+  },
+  "b1-u8-l9.build-pachatel-sa-vyhrazal.traps": {
+    "en": [
+      "A serious daily calls the person who did it **páchateľ**, the offender. Lupič is the everyday word.",
+      "The news says **strelnou zbraňou**, a firearm. Pištoľ is the everyday word.",
+      "**Vyhrážať sa** takes the person threatened in the to-whom form: **pracovníčke**."
+    ],
+    "t": [
+      "Серьёзная газета называет того, кто это сделал, **páchateľ** (злоумышленник). Lupič — обычное слово.",
+      "В новостях пишут **strelnou zbraňou** — огнестрельным оружием. Pištoľ — обычное слово.",
+      "**Vyhrážať sa** требует дательного падежа лица, как наше «угрожать кому»: **pracovníčke**."
+    ]
+  },
+  "b1-u8-l9.obava.en": {
+    "en": "fear, concern",
+    "t": "опасение, страх"
+  },
+  "b1-u8-l9.obava.note": {
+    "en": "You know **mať obavy** from unit 3. In the news, obava is formal for **strach** (fear): **v obave o svoj život** = in fear for one's life; in everyday speech, mala strach. The verb **obávať sa** gives the polite **Obávam sa, že…** = I'm afraid that…",
+    "t": "**mať obavy** вы знаете из раздела 3. В новостях obava — официальное слово вместо **strach** (страх): **v obave o svoj život** = опасаясь за свою жизнь; в обычной речи — mala strach. От глагола **obávať sa** — вежливое **Obávam sa, že…** = Боюсь, что…"
+  },
+  "b1-u8-l9.fill-v-obave-o-svoj.en": {
+    "en": "Fearing for her life, the bank clerk gave him the money.",
+    "t": "Опасаясь за свою жизнь, сотрудница банка отдала ему деньги."
+  },
+  "b1-u8-l9.fill-v-obave-o-svoj.why": {
+    "en": "**V** takes the locative: obava → v **obave**, like v Žiline.",
+    "t": "**V** требует предложного падежа: obava → v **obave**, как v Žiline."
+  },
+  "b1-u8-l9.fill-nikto-nebol-zraneny.en": {
+    "en": "Nobody was hurt in the robbery.",
+    "t": "При ограблении никто не пострадал."
+  },
+  "b1-u8-l9.fill-nikto-nebol-zraneny.why": {
+    "en": "**Nikto** (nobody) goes with the masculine singular: nebol nikto **zranený** (from zraniť, to injure).",
+    "t": "С **nikto** (никто) — мужской род, единственное число: nebol nikto **zranený** (от zraniť, ранить)."
+  },
+  "b1-u8-l9.build-lupic-utiekol.prompt": {
+    "en": "The robber got away with the money.",
+    "t": "Грабитель скрылся с деньгами."
+  },
+  "b1-u8-l9.build-lupic-utiekol.traps": {
+    "en": [
+      "**S** takes the with form: peniaze → s **peniazmi**.",
+      "Lupič is a man: **utiekol**. Utiecť has its own past: utiekol, utiekla."
+    ],
+    "t": [
+      "**S** требует творительного падежа: peniaze → s **peniazmi**.",
+      "Грабитель — мужчина: **utiekol**. У utiecť особое прошедшее время: utiekol, utiekla (ср. наше разговорное «утёк»)."
+    ]
+  },
+  "b1-u8-l9.fill-pachatel-utiekol-s.en": {
+    "en": "The offender got away with the cash.",
+    "t": "Злоумышленник скрылся с наличными денежными средствами."
+  },
+  "b1-u8-l9.fill-pachatel-utiekol-s.why": {
+    "en": "A serious daily keeps to formal words: **páchateľ** (the offender) goes with finančná hotovosť. Lupič utiekol s peniazmi is how a tabloid or a friend would put it.",
+    "t": "Серьёзная газета держится официальных слов: с **páchateľ** (злоумышленник) — finančná hotovosť. Lupič utiekol s peniazmi — так скажет жёлтая пресса или друг."
+  },
+  "b1-u8-l9.choice-formal-penazi.question": {
+    "en": "In a serious daily, what's the word for peniaze?",
+    "t": "Как в серьёзной газете называют peniaze?"
+  },
+  "b1-u8-l9.speak-nikto-nebol-zraneny.en": {
+    "en": "Nobody was hurt.",
+    "t": "Никто не пострадал."
+  },
+  "b1-u8-l9.build-radsej-citam-seriozne.prompt": {
+    "en": "Lucia: “I prefer reading serious news, because the tabloids scare people.”",
+    "t": "Луция: «Я предпочитаю читать серьёзные новости, потому что жёлтая пресса пугает людей»."
+  },
+  "b1-u8-l9.build-radsej-citam-seriozne.traps": {
+    "en": [
+      "The reason follows **lebo** (because). Preto (so, that's why) brings in a result.",
+      "People are the object of straší, and the object form of ľudia is **ľudí**."
+    ],
+    "t": [
+      "Причина идёт после **lebo** (потому что). Preto (поэтому) вводит следствие.",
+      "Люди — дополнение при straší, а винительный падеж от ľudia — **ľudí**."
+    ]
+  },
+  "b1-u8-l9.build-lupic-kricial-na.answers": {
+    "en": [
+      "The robber shouted at the clerk to give him the money.",
+      "The robber was shouting at the clerk to give him the money.",
+      "The robber shouted at the bank clerk to give him the money."
+    ],
+    "t": [
+      "Грабитель кричал на сотрудницу, чтобы она отдала ему деньги.",
+      "Грабитель кричал сотруднице, чтобы она отдала ему деньги.",
+      "Грабитель кричал на сотрудницу банка, чтобы она отдала ему деньги.",
+      "Грабитель кричал на сотрудницу, чтобы та отдала ему деньги."
+    ]
+  },
+  "b1-u8-l9.build-lupic-kricial-na.distractors": {
+    "en": [
+      "asked"
+    ],
+    "t": [
+      "попросил",
+      "дала"
+    ]
+  },
+  "b1-u8-l10.titleEn": {
+    "en": "Crimes and criminals",
+    "t": "Преступления и преступники"
+  },
+  "b1-u8-l10.zlocin.en": {
+    "en": "crime",
+    "t": "преступление"
+  },
+  "b1-u8-l10.zlocin.note": {
+    "en": "A criminal is a **zločinec**. The law and the police say **trestný čin** (criminal offence).",
+    "t": "Преступник — **zločinec**. Закон и полиция говорят **trestný čin** (уголовное преступление)."
+  },
+  "b1-u8-l10.trestny-cin.en": {
+    "en": "criminal offence",
+    "t": "уголовное преступление"
+  },
+  "b1-u8-l10.trestny-cin.note": {
+    "en": "**trestný** comes from **trest**, a punishment: a deed the law punishes. **podľa štatistík** = according to the statistics.",
+    "t": "**trestný** — от **trest**, наказание: деяние, которое закон наказывает (ср. «уголовно наказуемый»). **podľa štatistík** = по статистике."
+  },
+  "b1-u8-l10.kradez-zlodej-lupez-lupic.en": {
+    "en": "theft – thief, robbery – robber",
+    "t": "кража — вор, грабёж — грабитель"
+  },
+  "b1-u8-l10.kradez-zlodej-lupez-lupic.note": {
+    "en": "The crime and the person who commits it. A **lupič** takes by force or threat; a **zlodej** just takes.",
+    "t": "Преступление и тот, кто его совершает. **Lupič** отнимает силой или угрозой, а **zlodej** просто берёт."
+  },
+  "b1-u8-l10.fill-kto-kradne-je.en": {
+    "en": "Someone who steals is a thief.",
+    "t": "Кто крадёт, тот вор."
+  },
+  "b1-u8-l10.fill-kto-kradne-je.why": {
+    "en": "You need the person: **zlodej**. Krádež is the crime itself, the theft, and lúpež is a robbery.",
+    "t": "Нужно лицо: **zlodej**. Krádež — само преступление, кража, а lúpež — грабёж."
+  },
+  "b1-u8-l10.podvodnik.en": {
+    "en": "fraudster",
+    "t": "мошенник"
+  },
+  "b1-u8-l10.podvodnik.note": {
+    "en": "From **podvod**, a scam: the e-shop that took Marek in was run by podvodníci.",
+    "t": "От **podvod**, мошенничество: интернет-магазин, который обманул Марека, держали podvodníci."
+  },
+  "b1-u8-l10.vrazda-vrah.en": {
+    "en": "murder – murderer",
+    "t": "убийство — убийца"
+  },
+  "b1-u8-l10.vrazda-vrah.note": {
+    "en": "Lucia's mum's favourite detective novels always start with a **vražda**. A kidnapping is an **únos**, the kidnapper an **únosca**.",
+    "t": "**Vrah** — не «враг», а убийца. Любимые детективы мамы Луции всегда начинаются с **vražda**. Похищение — **únos**, похититель — **únosca**."
+  },
+  "b1-u8-l10.choice-mama-najradsej-cita.question": {
+    "en": "What does Lucia's mum like reading?",
+    "t": "Что любит читать мама Луции?"
+  },
+  "b1-u8-l10.choice-mama-najradsej-cita.options": {
+    "en": [
+      "Detective novels: she always wants to know who the murderer is.",
+      "The newspaper: she wants to know about every crime.",
+      "Love stories with a happy ending."
+    ],
+    "t": [
+      "Детективы: она всегда хочет знать, кто убийца.",
+      "Газету: она хочет знать о каждом преступлении.",
+      "Истории о любви со счастливым концом."
+    ]
+  },
+  "b1-u8-l10.match-zlodej.pairs": {
+    "en": [
+      "thief",
+      "robber",
+      "fraudster",
+      "murderer",
+      "criminal"
+    ],
+    "t": [
+      "вор",
+      "грабитель",
+      "мошенник",
+      "убийца",
+      "преступник"
+    ]
+  },
+  "b1-u8-l10.kradez-bicykla.en": {
+    "en": "bike theft",
+    "t": "кража велосипеда"
+  },
+  "b1-u8-l10.kradez-bicykla.note": {
+    "en": "After **krádež**, the thing stolen goes in the genitive: krádež bicykla, krádež peňazí. After **lúpež**, the place robbed: lúpež banky, or with an adjective, **banková** lúpež.",
+    "t": "После **krádež** украденная вещь стоит в родительном падеже, как и у нас: krádež bicykla, krádež peňazí. После **lúpež** — ограбленное место: lúpež banky или, с прилагательным, **banková** lúpež (ограбление банка)."
+  },
+  "b1-u8-l10.fill-v-lete-je-v-meste.en": {
+    "en": "In summer there are more bike thefts in town.",
+    "t": "Летом в городе больше краж велосипедов."
+  },
+  "b1-u8-l10.fill-v-lete-je-v-meste.why": {
+    "en": "The thing stolen goes in the genitive; in the plural, masculine **-ov**: krádeží **bicyklov**.",
+    "t": "Украденная вещь — в родительном падеже; во множественном числе у мужского рода **-ov**: krádeží **bicyklov**."
+  },
+  "b1-u8-l10.build-obavam-sa-ze.prompt": {
+    "en": "Emma: “I'm afraid I won't see that bike again.”",
+    "t": "Эмма: «Боюсь, что я этот велосипед больше не увижу»."
+  },
+  "b1-u8-l10.build-obavam-sa-ze.traps": {
+    "en": [
+      "**Obávať sa** comes with sa, like bojím sa: obávam **sa**.",
+      "Bicykel is masculine: **ten** bicykel."
+    ],
+    "t": [
+      "**Obávať sa** — с sa, как bojím sa: obávam **sa**.",
+      "Bicykel мужского рода: **ten** bicykel."
+    ]
+  },
+  "b1-u8-l10.fill-bankova-lupez.en": {
+    "en": "There was a bank robbery in Petržalka yesterday.",
+    "t": "Вчера в Петржалке было ограбление банка."
+  },
+  "b1-u8-l10.fill-bankova-lupez.why": {
+    "en": "Before a noun you need an adjective: banka → **banková** lúpež, like zub → zubný lekár.",
+    "t": "Перед существительным нужно прилагательное: banka → **banková** lúpež, как zub → zubný lekár."
+  },
+  "b1-u8-l10.build-kradez-je-trestny.prompt": {
+    "en": "Theft is a criminal offence.",
+    "t": "Кража — это уголовное преступление."
+  },
+  "b1-u8-l10.build-kradez-je-trestny.traps": {
+    "en": [
+      "Before **čin** you need the adjective: **trestný** čin. Trest is the punishment itself.",
+      "Čin is masculine, so the adjective ends in **-ý**: **trestný** čin."
+    ],
+    "t": [
+      "Перед **čin** нужно прилагательное: **trestný** čin. Trest — само наказание.",
+      "Čin мужского рода, поэтому прилагательное на **-ý**: **trestný** čin."
+    ]
+  },
+  "b1-u8-l10.choice-policia-hlada.question": {
+    "en": "Lucia writes: „Polícia hľadá ___, ktorý ukradol dvadsať bicyklov.“ Which word fits?",
+    "t": "Луция пишет: „Polícia hľadá ___, ktorý ukradol dvadsať bicyklov.“ Какое слово подходит?"
+  },
+  "b1-u8-l10.choice-policia-hlada.why": {
+    "en": "The police are looking for a person, so **zlodej**, in the object form: hľadá **zlodeja**. Krádež and podvod are crimes, not people.",
+    "t": "Полиция ищет человека, значит, **zlodej**, в винительном падеже: hľadá **zlodeja**, как наше «ищет вора». Krádež и podvod — преступления, а не люди."
+  },
+  "b1-u8-l10.speak-kto-je-vrah.en": {
+    "en": "Who's the murderer?",
+    "t": "Кто убийца?"
+  },
+  "b1-u8-l10.build-z-galerie-v-nitre.answers": {
+    "en": [
+      "An old painting was stolen from a gallery in Nitra.",
+      "An old painting has been stolen from a gallery in Nitra.",
+      "They stole an old painting from a gallery in Nitra.",
+      "Someone stole an old painting from a gallery in Nitra."
+    ],
+    "t": [
+      "Из галереи в Нитре украли старую картину.",
+      "Из галереи в Нитре украли старинную картину.",
+      "В Нитре из галереи украли старую картину.",
+      "Из галереи в Нитре была украдена старая картина."
+    ]
+  },
+  "b1-u8-l10.build-z-galerie-v-nitre.distractors": {
+    "en": [
+      "new",
+      "bought"
+    ],
+    "t": [
+      "новую",
+      "купили"
+    ]
+  },
+  "b1-u8-l10.build-podla-statistik.answers": {
+    "en": [
+      "According to statistics, the most common crime is theft.",
+      "According to the statistics, the most common crime is theft.",
+      "According to statistics, the most common criminal offence is theft."
+    ],
+    "t": [
+      "По статистике, самое частое преступление — кража.",
+      "По статистике, самое частое преступление — это кража.",
+      "Согласно статистике, самое частое преступление — кража.",
+      "По статистике, самое распространённое преступление — кража.",
+      "По статистике, самое частое уголовное преступление — кража."
+    ]
+  },
+  "b1-u8-l10.build-podla-statistik.distractors": {
+    "en": [
+      "murder",
+      "rarest"
+    ],
+    "t": [
+      "убийство",
+      "редкое"
+    ]
+  },
+  "b1-u8-l11.titleEn": {
+    "en": "In court",
+    "t": "В суде"
+  },
+  "b1-u8-l11.sud.en": {
+    "en": "court",
+    "t": "суд"
+  },
+  "b1-u8-l11.sud.note": {
+    "en": "**na súde** = in court. Lucia is writing a **článok** about scams, so she went to see a trial.",
+    "t": "**na súde** = в суде (по-словацки с «na»). Луция пишет **článok** (статью) о мошенничестве, поэтому пошла на судебное заседание."
+  },
+  "b1-u8-l11.sudca.en": {
+    "en": "judge",
+    "t": "судья"
+  },
+  "b1-u8-l11.sudca.note": {
+    "en": "Like kolega: sudca, so sudcom, dvaja sudcovia.",
+    "t": "Склоняется как kolega: sudca, so sudcom, dvaja sudcovia. Как и наш «судья», мужского рода, хотя оканчивается на -a."
+  },
+  "b1-u8-l11.pravnik.en": {
+    "en": "lawyer",
+    "t": "юрист"
+  },
+  "b1-u8-l11.pravnik.note": {
+    "en": "You know **právnik** from unit 1. In court the accused man's lawyer is his **obhajca**; the **prokurátor** accuses him. The law itself is the **zákon**.",
+    "t": "**právnik** вы знаете из раздела 1. В суде адвокат обвиняемого — его **obhajca** (защитник); обвиняет его **prokurátor** (прокурор). Сам закон — **zákon**."
+  },
+  "b1-u8-l11.choice-kto-rozhoduje.question": {
+    "en": "Who decides in court?",
+    "t": "Кто выносит решение в суде?"
+  },
+  "b1-u8-l11.choice-co-robil-muz.question": {
+    "en": "What did the man in court do?",
+    "t": "Что делал мужчина, которого судят?"
+  },
+  "b1-u8-l11.choice-co-robil-muz.options": {
+    "en": [
+      "He phoned old people, pretended to be their grandson and asked them for money.",
+      "He stole money from his grandmother.",
+      "He sold old people a phone."
+    ],
+    "t": [
+      "Звонил пожилым людям, выдавал себя за их внука и просил у них деньги.",
+      "Украл деньги у своей бабушки.",
+      "Продал пожилым людям телефон."
+    ]
+  },
+  "b1-u8-l11.obvineny-z-podvodu.en": {
+    "en": "charged with fraud",
+    "t": "обвинённый в мошенничестве"
+  },
+  "b1-u8-l11.obvineny-z-podvodu.note": {
+    "en": "**obviniť niekoho z niečoho** = to charge someone with something: **z** + the genitive.",
+    "t": "**obviniť niekoho z niečoho** = обвинить кого-то в чём-то: **z** + родительный падеж (у нас «в» + предложный)."
+  },
+  "b1-u8-l11.fill-muz-bol-obvineny.en": {
+    "en": "The man was charged with fraud.",
+    "t": "Мужчина был обвинён в мошенничестве."
+  },
+  "b1-u8-l11.fill-muz-bol-obvineny.why": {
+    "en": "**Obviniť z** takes the genitive, like every z: podvod → z **podvodu**.",
+    "t": "**Obviniť z** требует родительного падежа, как любое z: podvod → z **podvodu**."
+  },
+  "b1-u8-l11.svedcit.en": {
+    "en": "to testify",
+    "t": "давать показания, свидетельствовать"
+  },
+  "b1-u8-l11.svedcit.note": {
+    "en": "You know **svedok** (witness) from A2, when pán Kováč questioned every witness about the missing cake. **svedčiť proti niekomu** = to testify against someone, with the to-whom form.",
+    "t": "**svedok** (свидетель) вы знаете с уровня A2, когда пан Ковач расспрашивал всех свидетелей о пропавшем торте. **svedčiť proti niekomu** = свидетельствовать против кого-то, с дательным падежом (у нас «против» + родительный)."
+  },
+  "b1-u8-l11.build-proti-nemu-svedcili.prompt": {
+    "en": "Two witnesses testified against him.",
+    "t": "Против него дали показания двое свидетелей."
+  },
+  "b1-u8-l11.build-proti-nemu-svedcili.traps": {
+    "en": [
+      "After a preposition, on becomes **nemu**, with n-: proti **nemu**.",
+      "Counting men: **dvaja** svedkovia. Dva is for things."
+    ],
+    "t": [
+      "После предлога on становится **nemu**, с n-, как наше «него»: proti **nemu**.",
+      "Когда считают мужчин — **dvaja** svedkovia, как наше «двое». Dva — для предметов."
+    ]
+  },
+  "b1-u8-l11.vinny.en": {
+    "en": "guilty",
+    "t": "виновный"
+  },
+  "b1-u8-l11.vinny.note": {
+    "en": "Its opposite is **nevinný**, innocent. **uznať za vinného** = to find guilty. The verdict is the **rozsudok**.",
+    "t": "Противоположное — **nevinný**, невиновный. **uznať za vinného** = признать виновным. Приговор — **rozsudok**."
+  },
+  "b1-u8-l11.fill-sud-ho-uznal.en": {
+    "en": "The court found him guilty.",
+    "t": "Суд признал его виновным."
+  },
+  "b1-u8-l11.fill-sud-ho-uznal.why": {
+    "en": "**Za** here takes the object form, and for a man the adjective ends in **-ého**, like nového kamaráta: za **vinného**.",
+    "t": "**Za** здесь требует винительного падежа (у нас творительный — «виновным»), и для мужчины прилагательное оканчивается на **-ého**, как nového kamaráta: za **vinného**."
+  },
+  "b1-u8-l11.odsudit.en": {
+    "en": "to sentence, to convict",
+    "t": "осудить, приговорить"
+  },
+  "b1-u8-l11.odsudit.note": {
+    "en": "**odsúdiť na** + the time: Odsúdili ho na dva roky **väzenia** (prison). That's his **trest**, his sentence; a milder one is a **pokuta**, a fine.",
+    "t": "**odsúdiť na** + срок: Odsúdili ho na dva roky **väzenia** (тюрьмы), у нас «приговорили к двум годам». Это его **trest**, наказание; более мягкое — **pokuta**, штраф."
+  },
+  "b1-u8-l11.build-odsudili-ho-na.prompt": {
+    "en": "He was sentenced to two years in prison.",
+    "t": "Его приговорили к двум годам тюрьмы."
+  },
+  "b1-u8-l11.build-odsudili-ho-na.traps": {
+    "en": [
+      "Two years **of** prison: the genitive, **väzenia**.",
+      "With dva, tri, štyri the noun is plural: dva **roky**. Rokov is for five and up."
+    ],
+    "t": [
+      "Два года (чего?) тюрьмы — родительный падеж: **väzenia**.",
+      "С dva, tri, štyri существительное стоит во множественном числе: dva **roky**. Rokov — начиная с пяти."
+    ]
+  },
+  "b1-u8-l11.choice-nikto-nie-je-nad.question": {
+    "en": "What does this mean?",
+    "t": "Что это значит?"
+  },
+  "b1-u8-l11.choice-nikto-nie-je-nad.options": {
+    "en": [
+      "Nobody is above the law.",
+      "Nobody knows the law.",
+      "Nobody likes the law."
+    ],
+    "t": [
+      "Никто не стоит выше закона.",
+      "Никто не знает закона.",
+      "Никто не любит закон."
+    ]
+  },
+  "b1-u8-l11.match-sud.pairs": {
+    "en": [
+      "court",
+      "judge",
+      "lawyer",
+      "guilty",
+      "punishment"
+    ],
+    "t": [
+      "суд",
+      "судья",
+      "юрист",
+      "виновный",
+      "наказание"
+    ]
+  },
+  "b1-u8-l11.speak-sud-ho-uznal.en": {
+    "en": "The court found him guilty.",
+    "t": "Суд признал его виновным."
+  },
+  "b1-u8-l11.build-podla-mna-je-to.prompt": {
+    "en": "Lucia: “In my opinion it's the right verdict, because he lied to old people.”",
+    "t": "Луция: «По-моему, это правильный приговор, потому что он врал пожилым людям»."
+  },
+  "b1-u8-l11.build-podla-mna-je-to.traps": {
+    "en": [
+      "Lying to someone is klamať + the to-whom form: klamal **starým** ľuďom.",
+      "He did it before the trial, so the past: **klamal**."
+    ],
+    "t": [
+      "Врать кому-то — klamať + дательный падеж, как у нас: klamal **starým** ľuďom.",
+      "Он это делал до суда, значит, прошедшее время: **klamal**."
+    ]
+  },
+  "b1-u8-l11.build-obhajca-tvrdil.answers": {
+    "en": [
+      "The defence lawyer claimed that the man was innocent.",
+      "The defence lawyer claimed the man was innocent.",
+      "The lawyer claimed that the man was innocent.",
+      "The lawyer claimed the man was innocent."
+    ],
+    "t": [
+      "Защитник утверждал, что мужчина невиновен.",
+      "Адвокат утверждал, что мужчина невиновен.",
+      "Защитник утверждал, что этот мужчина невиновен."
+    ]
+  },
+  "b1-u8-l11.build-obhajca-tvrdil.distractors": {
+    "en": [
+      "admitted",
+      "guilty"
+    ],
+    "t": [
+      "признал",
+      "виновен"
+    ]
+  },
+  "b1-u8-l12.titleEn": {
+    "en": "Passive participles",
+    "t": "Страдательные причастия"
+  },
+  "b1-u8-l12.grammar-participles-any-verb.title": {
+    "en": "Participles from any verb",
+    "t": "Причастия от любого глагола"
+  },
+  "b1-u8-l12.grammar-participles-any-verb.body": {
+    "en": [
+      "From A2 you know uvarený and umytý: a verb turned into an adjective, for what has been done to something. They can be made from almost any verb that takes an object: **-ať → -aný**, **-iť → -ený**, and short verbs and verbs in **-núť** take **-tý**: ukradnúť → ukradnu**tý**, zatknúť (to arrest) → zatknu**tý**.",
+      "The noun for the action is made from the same stem, with -ie: zatknut**ý** → zatknut**ie** (an arrest), obvinen**ý** → obvinen**ie** (a charge), vlámať sa → vláman**ie** (a break-in)."
+    ],
+    "t": [
+      "С уровня A2 вы знаете uvarený и umytý: глагол, превращённый в прилагательное, — о том, что с чем-то сделали. Такие причастия можно образовать почти от любого глагола с дополнением: **-ať → -aný**, **-iť → -ený**, а короткие глаголы и глаголы на **-núť** получают **-tý**: ukradnúť → ukradnu**tý**, zatknúť (арестовать) → zatknu**tý**. Как наши «сделанный», «украденный», «убитый».",
+      "Существительное, называющее действие, образуется от той же основы с -ie: zatknut**ý** → zatknut**ie** (арест), obvinen**ý** → obvinen**ie** (обвинение), vlámať sa → vláman**ie** (взлом)."
+    ]
+  },
+  "b1-u8-l12.grammar-participles-any-verb.table.head": {
+    "en": [
+      "verb",
+      "participle"
+    ],
+    "t": [
+      "глагол",
+      "причастие"
+    ]
+  },
+  "b1-u8-l12.grammar-participles-any-verb.table.rows": {
+    "en": [
+      [
+        "spáchať (to commit)",
+        "spách**aný**"
+      ],
+      [
+        "vypátrať (to track down)",
+        "vypátr**aný**"
+      ],
+      [
+        "poškodiť",
+        "poškod**ený**"
+      ],
+      [
+        "chytiť (to catch)",
+        "chyt**ený**"
+      ],
+      [
+        "obviniť",
+        "obvin**ený**"
+      ],
+      [
+        "ukradnúť",
+        "ukradn**utý**"
+      ],
+      [
+        "zatknúť",
+        "zatkn**utý**"
+      ],
+      [
+        "zabiť (to kill)",
+        "zab**itý**"
+      ]
+    ],
+    "t": [
+      [
+        "spáchať (совершить)",
+        "spách**aný**"
+      ],
+      [
+        "vypátrať (разыскать)",
+        "vypátr**aný**"
+      ],
+      [
+        "poškodiť",
+        "poškod**ený**"
+      ],
+      [
+        "chytiť (поймать)",
+        "chyt**ený**"
+      ],
+      [
+        "obviniť",
+        "obvin**ený**"
+      ],
+      [
+        "ukradnúť",
+        "ukradn**utý**"
+      ],
+      [
+        "zatknúť",
+        "zatkn**utý**"
+      ],
+      [
+        "zabiť (убить)",
+        "zab**itý**"
+      ]
+    ]
+  },
+  "b1-u8-l12.grammar-participles-any-verb.examples": {
+    "en": [
+      "The lock was damaged.",
+      "The police announced a man's arrest."
+    ],
+    "t": [
+      "Замок был повреждён.",
+      "Полиция сообщила об аресте мужчины."
+    ]
+  },
+  "b1-u8-l12.grammar-participle-before-noun.title": {
+    "en": "Before the noun: ukradnutý bicykel",
+    "t": "Перед существительным: ukradnutý bicykel"
+  },
+  "b1-u8-l12.grammar-participle-before-noun.body": {
+    "en": [
+      "A participle before a noun says what a ktorý sentence says, in fewer words: bicykel, ktorý ukradli → **ukradnutý** bicykel. The news and the police like it.",
+      "It agrees like an adjective: ukradnut**á** taška, ukradnut**é** auto, ukradnut**é** bicykle, and **-í** for men: zatknut**í** muži."
+    ],
+    "t": [
+      "Причастие перед существительным говорит то же, что предложение с ktorý, только короче: bicykel, ktorý ukradli → **ukradnutý** bicykel, как наше «украденный велосипед». Его любят новости и полиция.",
+      "Оно согласуется, как прилагательное: ukradnut**á** taška, ukradnut**é** auto, ukradnut**é** bicykle, а для мужчин **-í**: zatknut**í** muži."
+    ]
+  },
+  "b1-u8-l12.grammar-participle-before-noun.table.head": {
+    "en": [
+      "with ktorý",
+      "with a participle"
+    ],
+    "t": [
+      "с ktorý",
+      "с причастием"
+    ]
+  },
+  "b1-u8-l12.grammar-participle-before-noun.table.rows": {
+    "en": [
+      [
+        "bicykel, ktorý ukradli",
+        "**ukradnutý** bicykel"
+      ],
+      [
+        "dvere, ktoré poškodili",
+        "**poškodené** dvere"
+      ],
+      [
+        "muž, ktorého zatkli",
+        "**zatknutý** muž"
+      ],
+      [
+        "okno, ktoré niekto rozbil",
+        "**rozbité** okno"
+      ]
+    ],
+    "t": [
+      [
+        "bicykel, ktorý ukradli",
+        "**ukradnutý** bicykel"
+      ],
+      [
+        "dvere, ktoré poškodili",
+        "**poškodené** dvere"
+      ],
+      [
+        "muž, ktorého zatkli",
+        "**zatknutý** muž"
+      ],
+      [
+        "okno, ktoré niekto rozbil",
+        "**rozbité** okno"
+      ]
+    ]
+  },
+  "b1-u8-l12.grammar-participle-before-noun.examples": {
+    "en": [
+      "The police have returned stolen bikes to their owners.",
+      "The arrested man was selling bikes online."
+    ],
+    "t": [
+      "Полиция вернула владельцам украденные велосипеды.",
+      "Арестованный мужчина продавал велосипеды в интернете."
+    ]
+  },
+  "b1-u8-l12.fill-policia-nasla.en": {
+    "en": "The police have found the stolen bike.",
+    "t": "Полиция нашла украденный велосипед."
+  },
+  "b1-u8-l12.fill-policia-nasla.why": {
+    "en": "Bicykel is masculine, so the participle before it ends in **-ý**: **ukradnutý** bicykel.",
+    "t": "Bicykel мужского рода, поэтому причастие перед ним оканчивается на **-ý**: **ukradnutý** bicykel."
+  },
+  "b1-u8-l12.choice-zatknuty-muz.question": {
+    "en": "Which one means “the arrested man”?",
+    "t": "Что из этого значит «арестованный мужчина»?"
+  },
+  "b1-u8-l12.choice-zatknuty-muz.why": {
+    "en": "Before a noun, the participle: zatknúť → **zatknutý** muž. Zatknutie is the noun, the arrest.",
+    "t": "Перед существительным — причастие: zatknúť → **zatknutý** muž. Zatknutie — существительное, арест."
+  },
+  "b1-u8-l12.fill-v-pivnici-boli.en": {
+    "en": "The cellar door had been damaged.",
+    "t": "Дверь в подвале была повреждена."
+  },
+  "b1-u8-l12.fill-v-pivnici-boli.why": {
+    "en": "**Dvere** is plural only, so the participle takes the plural **-é**: **poškodené** dvere.",
+    "t": "**Dvere** бывают только во множественном числе (у нас «дверь» — единственное), поэтому и причастие на **-é**: **poškodené** dvere."
+  },
+  "b1-u8-l12.build-ukradnute-bicykle-su.prompt": {
+    "en": "The stolen bikes are at the police station.",
+    "t": "Украденные велосипеды находятся в полиции."
+  },
+  "b1-u8-l12.build-ukradnute-bicykle-su.traps": {
+    "en": [
+      "Bicykle are things, not men, so the plural ends in **-é**: **ukradnuté** bicykle. -í is only for men.",
+      "**Na** answering where takes the locative: na **polícii**."
+    ],
+    "t": [
+      "Bicykle — предметы, а не мужчины, поэтому множественное число на **-é**: **ukradnuté** bicykle. -í — только для мужчин.",
+      "**Na** на вопрос «где?» требует предложного падежа: na **polícii**."
+    ]
+  },
+  "b1-u8-l12.grammar-participle-imperfective.title": {
+    "en": "Being done, or done: vyšetrovaný, vyšetrený",
+    "t": "Делается или сделано: vyšetrovaný, vyšetrený"
+  },
+  "b1-u8-l12.grammar-participle-imperfective.body": {
+    "en": [
+      "Imperfective verbs make participles too, for something still going on: vyšetrovať (to investigate) → **vyšetrovaný**, hľadať → **hľadaný** (wanted), súdiť → **súdený** (on trial). The perfective one says it's done: vyšetriť → **vyšetrený**, nájsť → **nájdený**, odsúdiť → **odsúdený**.",
+      "**Prípad** (the case) je ešte vyšetrovaný: the police haven't finished. **Hľadaný** muž: they're still looking for him."
+    ],
+    "t": [
+      "Причастия образуются и от глаголов несовершенного вида — о том, что ещё происходит: vyšetrovať (расследовать) → **vyšetrovaný**, hľadať → **hľadaný** (разыскиваемый), súdiť → **súdený** (тот, кого судят). Причастие совершенного вида говорит, что дело сделано: vyšetriť → **vyšetrený**, nájsť → **nájdený**, odsúdiť → **odsúdený**. Как наши «расследуемый» и «расследованный».",
+      "**Prípad** (дело) je ešte vyšetrovaný: полиция ещё не закончила. **Hľadaný** muž: его ещё ищут."
+    ]
+  },
+  "b1-u8-l12.grammar-participle-imperfective.table.head": {
+    "en": [
+      "imperfective: going on",
+      "perfective: done"
+    ],
+    "t": [
+      "несовершенный вид: процесс",
+      "совершенный вид: сделано"
+    ]
+  },
+  "b1-u8-l12.grammar-participle-imperfective.table.rows": {
+    "en": [
+      [
+        "vyšetro**vaný**",
+        "vyšetr**ený**"
+      ],
+      [
+        "**súdený**",
+        "**od**súdený"
+      ],
+      [
+        "vypoč**úvaný**",
+        "vypoč**utý**"
+      ],
+      [
+        "hľadaný",
+        "nájdený"
+      ]
+    ],
+    "t": [
+      [
+        "vyšetro**vaný**",
+        "vyšetr**ený**"
+      ],
+      [
+        "**súdený**",
+        "**od**súdený"
+      ],
+      [
+        "vypoč**úvaný**",
+        "vypoč**utý**"
+      ],
+      [
+        "hľadaný",
+        "nájdený"
+      ]
+    ]
+  },
+  "b1-u8-l12.grammar-participle-imperfective.examples": {
+    "en": [
+      "The case is still being investigated.",
+      "The bike that was found is at the police station."
+    ],
+    "t": [
+      "Дело всё ещё расследуется.",
+      "Найденный велосипед находится в полиции."
+    ]
+  },
+  "b1-u8-l12.fill-fotka-hladaneho.en": {
+    "en": "The police are still looking for him. There's a photo of the wanted man online.",
+    "t": "Полиция его ещё ищет. В интернете есть фото разыскиваемого мужчины."
+  },
+  "b1-u8-l12.fill-fotka-hladaneho.why": {
+    "en": "They're still looking for him, so the imperfective participle, in the genitive after fotka: **hľadaného** muža. Nájdený would mean they've found him.",
+    "t": "Его ещё ищут, поэтому причастие несовершенного вида, в родительном падеже после fotka: **hľadaného** muža. Nájdený значило бы, что его уже нашли."
+  },
+  "b1-u8-l12.fill-pripad-je-este.en": {
+    "en": "The case is still being investigated.",
+    "t": "Дело всё ещё расследуется."
+  },
+  "b1-u8-l12.fill-pripad-je-este.why": {
+    "en": "**Ešte stále** (still) means it's going on, so the imperfective participle: **vyšetrovaný**. Vyšetrený would mean the investigation is over.",
+    "t": "**Ešte stále** (всё ещё) значит, что процесс идёт, поэтому причастие несовершенного вида: **vyšetrovaný**. Vyšetrený значило бы, что расследование закончено."
+  },
+  "b1-u8-l12.fill-policia-oznamila.en": {
+    "en": "The police announced the arrest of a man who had been stealing bikes.",
+    "t": "Полиция сообщила об аресте мужчины, который крал велосипеды."
+  },
+  "b1-u8-l12.fill-policia-oznamila.why": {
+    "en": "After oznámila you need a noun, the object: **zatknutie**, made from zatknutý like vyšetrenie from vyšetrený.",
+    "t": "После oznámila нужно существительное-дополнение, без предлога (у нас «сообщила об аресте»): **zatknutie**, оно образовано от zatknutý, как vyšetrenie от vyšetrený."
+  },
+  "b1-u8-l12.fill-vratila-ukradnutu.en": {
+    "en": "The police gave the owner back her stolen bag.",
+    "t": "Полиция вернула владелице украденную сумку."
+  },
+  "b1-u8-l12.fill-vratila-ukradnutu.why": {
+    "en": "The bag is the object, so taška and its participle both take **-ú**: **ukradnutú** tašku.",
+    "t": "Сумка — дополнение, поэтому и taška, и причастие получают **-ú**: **ukradnutú** tašku."
+  },
+  "b1-u8-l12.build-na-policii-je-viac.answers": {
+    "en": [
+      "There are over thirty stolen bikes at the police station.",
+      "There are more than thirty stolen bikes at the police station.",
+      "The police have more than thirty stolen bikes."
+    ],
+    "t": [
+      "В полиции больше тридцати украденных велосипедов.",
+      "В полиции находится больше тридцати украденных велосипедов.",
+      "В полиции более тридцати украденных велосипедов."
+    ]
+  },
+  "b1-u8-l12.build-na-policii-je-viac.distractors": {
+    "en": [
+      "thirteen",
+      "bought"
+    ],
+    "t": [
+      "тринадцати",
+      "купленных"
+    ]
+  },
+  "b1-u8-l12.speak-zamok-bol-poskodeny.en": {
+    "en": "The lock was damaged.",
+    "t": "Замок был повреждён."
+  },
+  "b1-u8-l12.build-zatknuty-muz-predaval.prompt": {
+    "en": "The arrested man was selling stolen bikes online.",
+    "t": "Арестованный мужчина продавал украденные велосипеды в интернете."
+  },
+  "b1-u8-l12.build-zatknuty-muz-predaval.traps": {
+    "en": [
+      "Before a noun you need the participle: **zatknutý** muž.",
+      "The bikes are the object, so the plural keeps **-é**: **ukradnuté** bicykle."
+    ],
+    "t": [
+      "Перед существительным нужно причастие: **zatknutý** muž.",
+      "Велосипеды — дополнение, и множественное число сохраняет **-é**: **ukradnuté** bicykle."
+    ]
+  },
+  "b1-u8-l13.titleEn": {
+    "en": "The passive: what happened, and who did it",
+    "t": "Пассив: что случилось и кто это сделал"
+  },
+  "b1-u8-l13.grammar-passive-events.title": {
+    "en": "Was caught: the passive of an event",
+    "t": "Был пойман: пассив для событий"
+  },
+  "b1-u8-l13.grammar-passive-events.body": {
+    "en": [
+      "In A2, byť + the participle said how things are: Obchod je zatvorený. With bol or bude it tells what happened or will happen, without saying who did it: Bicykel **bol ukradnutý** v noci. Muž **bude súdený** v septembri.",
+      "The participle agrees with the subject: bicykel bol ukradnut**ý**, taška bola ukradnut**á**, bicykle boli ukradnut**é**, and for men **-í**: páchatelia boli zatknut**í**."
+    ],
+    "t": [
+      "На уровне A2 byť + причастие говорило о состоянии: Obchod je zatvorený. С bol или bude оно говорит о том, что случилось или случится, не называя, кто это сделал: Bicykel **bol ukradnutý** v noci. Muž **bude súdený** v septembri. Как наши «был украден», «будет судим».",
+      "Причастие согласуется с подлежащим: bicykel bol ukradnut**ý**, taška bola ukradnut**á**, bicykle boli ukradnut**é**, а для мужчин **-í**: páchatelia boli zatknut**í**. В словацком здесь полная форма, у нас — краткая («был украден»)."
+    ]
+  },
+  "b1-u8-l13.grammar-passive-events.table.head": {
+    "en": [
+      "active: who did it",
+      "passive: what happened"
+    ],
+    "t": [
+      "действительный залог: кто сделал",
+      "страдательный залог: что случилось"
+    ]
+  },
+  "b1-u8-l13.grammar-passive-events.table.rows": {
+    "en": [
+      [
+        "Niekto ukradol bicykel.",
+        "Bicykel **bol ukradnutý**."
+      ],
+      [
+        "Polícia zatkla muža.",
+        "Muž **bol zatknutý**."
+      ],
+      [
+        "Polícia našla bicykle.",
+        "Bicykle **boli nájdené**."
+      ],
+      [
+        "Súd ich odsúdi.",
+        "**Budú odsúdení**."
+      ]
+    ],
+    "t": [
+      [
+        "Niekto ukradol bicykel.",
+        "Bicykel **bol ukradnutý**."
+      ],
+      [
+        "Polícia zatkla muža.",
+        "Muž **bol zatknutý**."
+      ],
+      [
+        "Polícia našla bicykle.",
+        "Bicykle **boli nájdené**."
+      ],
+      [
+        "Súd ich odsúdi.",
+        "**Budú odsúdení**."
+      ]
+    ]
+  },
+  "b1-u8-l13.grammar-passive-events.examples": {
+    "en": [
+      "The bike was stolen last night.",
+      "The offenders were arrested."
+    ],
+    "t": [
+      "Велосипед был украден вчера ночью.",
+      "Злоумышленники были арестованы."
+    ]
+  },
+  "b1-u8-l13.grammar-passive-agent.title": {
+    "en": "By whom: the with form",
+    "t": "Кем: творительный падеж"
+  },
+  "b1-u8-l13.grammar-passive-agent.body": {
+    "en": [
+      "To say who did it, add the doer in the with form (the instrumental), with no s: chytený **políciou**, odsúdený **súdom**, zatknutý **policajtmi**.",
+      "The passive sounds official: it's for the news, police reports and speeches. In everyday speech Slovaks say it in the active, often with no subject at all: **Chytili ho.** = He's been caught."
+    ],
+    "t": [
+      "Чтобы сказать, кто это сделал, добавьте деятеля в творительном падеже, без s, совсем как у нас: chytený **políciou** (пойман полицией), odsúdený **súdom**, zatknutý **policajtmi**.",
+      "Пассив звучит официально: он для новостей, полицейских отчётов и речей. В обычной речи словаки, как и мы, говорят в действительном залоге, часто вообще без подлежащего: **Chytili ho.** = Его поймали."
+    ]
+  },
+  "b1-u8-l13.grammar-passive-agent.table.head": {
+    "en": [
+      "news, reports",
+      "everyday"
+    ],
+    "t": [
+      "новости, отчёты",
+      "обычная речь"
+    ]
+  },
+  "b1-u8-l13.grammar-passive-agent.table.rows": {
+    "en": [
+      [
+        "Zlodej bol chytený políciou.",
+        "Chytili ho."
+      ],
+      [
+        "Bicykel bol vrátený majiteľke.",
+        "Vrátili jej bicykel."
+      ],
+      [
+        "Páchateľ bol vypátraný.",
+        "Našli ho."
+      ]
+    ],
+    "t": [
+      [
+        "Zlodej bol chytený políciou.",
+        "Chytili ho."
+      ],
+      [
+        "Bicykel bol vrátený majiteľke.",
+        "Vrátili jej bicykel."
+      ],
+      [
+        "Páchateľ bol vypátraný.",
+        "Našli ho."
+      ]
+    ]
+  },
+  "b1-u8-l13.grammar-passive-agent.examples": {
+    "en": [
+      "The thief was caught by the police in Petržalka.",
+      "They caught him in Petržalka."
+    ],
+    "t": [
+      "Вор был пойман полицией в Петржалке.",
+      "Его поймали в Петржалке."
+    ]
+  },
+  "b1-u8-l13.fill-bicykel-bol-ukradnuty.en": {
+    "en": "The bike was stolen last night.",
+    "t": "Велосипед был украден вчера ночью."
+  },
+  "b1-u8-l13.fill-bicykel-bol-ukradnuty.why": {
+    "en": "A past event, with when it happened: **bol** + the participle. Je ukradnutý would only say how things are now.",
+    "t": "Событие в прошлом, с указанием, когда оно произошло: **bol** + причастие. Je ukradnutý говорило бы только о том, как обстоят дела сейчас."
+  },
+  "b1-u8-l13.fill-dvaja-pachatelia-boli.en": {
+    "en": "Two offenders were arrested.",
+    "t": "Двое злоумышленников были арестованы."
+  },
+  "b1-u8-l13.fill-dvaja-pachatelia-boli.why": {
+    "en": "Páchatelia are men, so the plural participle ends in **-í**: boli **zatknutí**.",
+    "t": "Páchatelia — мужчины, поэтому причастие во множественном числе на **-í**: boli **zatknutí**."
+  },
+  "b1-u8-l13.fill-chyteny-policiou.en": {
+    "en": "The thief was caught by the police in Petržalka.",
+    "t": "Вор был пойман полицией в Петржалке."
+  },
+  "b1-u8-l13.fill-chyteny-policiou.why": {
+    "en": "The doer goes in the with form, with no s: polícia → **políciou**.",
+    "t": "Деятель — в творительном падеже, без s, как наше «полицией»: polícia → **políciou**."
+  },
+  "b1-u8-l13.fill-podvodnik-bol-odsudeny.en": {
+    "en": "The fraudster was sentenced by the court to two years in prison.",
+    "t": "Мошенник был приговорён судом к двум годам тюрьмы."
+  },
+  "b1-u8-l13.fill-podvodnik-bol-odsudeny.why": {
+    "en": "The doer goes in the with form, with no s: súd → **súdom**, like políciou.",
+    "t": "Деятель — в творительном падеже, без s: súd → **súdom**, как políciou."
+  },
+  "b1-u8-l13.build-muz-bol-zatknuty.prompt": {
+    "en": "The man was arrested by the police.",
+    "t": "Мужчина был арестован полицией."
+  },
+  "b1-u8-l13.build-muz-bol-zatknuty.traps": {
+    "en": [
+      "The doer goes in the with form: **políciou**.",
+      "Muž is masculine: bol **zatknutý**."
+    ],
+    "t": [
+      "Деятель — в творительном падеже: **políciou**.",
+      "Muž мужского рода: bol **zatknutý**."
+    ]
+  },
+  "b1-u8-l13.choice-ktora-veta-kamaratke.question": {
+    "en": "Which sentence would you use when telling a friend?",
+    "t": "Какую фразу вы скажете подруге?"
+  },
+  "b1-u8-l13.choice-ktora-veta-kamaratke.why": {
+    "en": "Everyday Slovak prefers the active, often without saying who: **Chytili ho.** The passive with políciou sounds like a police report.",
+    "t": "В обычной речи словаки предпочитают действительный залог, часто не говоря, кто: **Chytili ho.** Пассив с políciou звучит как полицейский протокол."
+  },
+  "b1-u8-l13.choice-to-iste-ako.question": {
+    "en": "Which sentence says the same as „Polícia zatkla zlodeja.“?",
+    "t": "Какая фраза значит то же, что „Polícia zatkla zlodeja.“?"
+  },
+  "b1-u8-l13.choice-to-iste-ako.why": {
+    "en": "The object (zlodeja) becomes the subject, **zlodej**; byť + the participle follows, and the doer goes in the with form: **políciou**.",
+    "t": "Дополнение (zlodeja) становится подлежащим — **zlodej**; за ним byť + причастие, а деятель стоит в творительном падеже: **políciou**."
+  },
+  "b1-u8-l13.build-ukradnute-bicykle-boli.prompt": {
+    "en": "The stolen bikes were found in Dúbravka.",
+    "t": "Украденные велосипеды были найдены в Дубравке."
+  },
+  "b1-u8-l13.build-ukradnute-bicykle-boli.traps": {
+    "en": [
+      "Bicykle are things: **nájdené**. -í is only for men.",
+      "**V** answering where takes the locative: v **Dúbravke**."
+    ],
+    "t": [
+      "Bicykle — предметы: **nájdené**. -í — только для мужчин.",
+      "**V** на вопрос «где?» требует предложного падежа: v **Dúbravke**."
+    ]
+  },
+  "b1-u8-l13.fill-v-septembri-bude.en": {
+    "en": "The man will be tried in September.",
+    "t": "Мужчину будут судить в сентябре."
+  },
+  "b1-u8-l13.fill-v-septembri-bude.why": {
+    "en": "The trial is still to come, so the future: **bude** + the participle.",
+    "t": "Суд ещё впереди, поэтому будущее время: **bude** + причастие."
+  },
+  "b1-u8-l13.speak-zlodej-bol-chyteny.en": {
+    "en": "The thief has been caught.",
+    "t": "Вор пойман."
+  },
+  "b1-u8-l13.build-pachatel-bol-vypatrany.answers": {
+    "en": [
+      "The offender was tracked down thanks to the witness's description.",
+      "The offender was traced thanks to the witness's description.",
+      "The offender was found thanks to the witness's description."
+    ],
+    "t": [
+      "Злоумышленник был разыскан благодаря описанию свидетельницы.",
+      "Злоумышленника разыскали благодаря описанию свидетельницы.",
+      "Злоумышленник был найден благодаря описанию свидетельницы.",
+      "Злоумышленника нашли благодаря описанию свидетельницы."
+    ]
+  },
+  "b1-u8-l13.build-pachatel-bol-vypatrany.distractors": {
+    "en": [
+      "despite",
+      "victim's"
+    ],
+    "t": [
+      "несмотря",
+      "жертвы"
+    ]
+  },
+  "b1-u8-l13.build-bicykel-bol-vrateny.prompt": {
+    "en": "The bike was returned to its owner (a woman).",
+    "t": "Велосипед был возвращён владелице."
+  },
+  "b1-u8-l13.build-bicykel-bol-vrateny.traps": {
+    "en": [
+      "Returned **to** someone: the to-whom form, **majiteľke**.",
+      "Bicykel is masculine: bol **vrátený**."
+    ],
+    "t": [
+      "Возвращён **кому**: дательный падеж, **majiteľke**.",
+      "Bicykel мужского рода: bol **vrátený**."
+    ]
+  },
+  "b1-u8-l14.titleEn": {
+    "en": "The bike's back",
+    "t": "Велосипед вернулся"
+  },
+  "b1-u8-l14.choice-pani-walshova.question": {
+    "en": "Why is the police officer calling Emma?",
+    "t": "Почему Эмме звонят из полиции?"
+  },
+  "b1-u8-l14.choice-pani-walshova.options": {
+    "en": [
+      "They've found her bike.",
+      "They need her statement again.",
+      "Her bike has been sold."
+    ],
+    "t": [
+      "Нашли её велосипед.",
+      "Снова нужны её показания.",
+      "Её велосипед продали."
+    ]
+  },
+  "b1-u8-l14.garaz.en": {
+    "en": "garage",
+    "t": "гараж"
+  },
+  "b1-u8-l14.garaz.note": {
+    "en": "You met **garáž** in unit 2 (Tomáš's flat has one). It's feminine. The officer: Váš bicykel sme našli **v jednej garáži** v Dúbravke, s tridsiatimi ďalšími.",
+    "t": "**garáž** вы встречали в разделе 2 (у квартиры Томаша есть гараж). Это слово женского рода. Полицейский: Váš bicykel sme našli **v jednej garáži** v Dúbravke, s tridsiatimi ďalšími. (Ваш велосипед мы нашли в одном гараже в Дубравке, вместе с тридцатью другими.)"
+  },
+  "b1-u8-l14.zadrzat.en": {
+    "en": "to detain",
+    "t": "задержать"
+  },
+  "b1-u8-l14.zadrzat.note": {
+    "en": "What the police do before an arrest: Polícia **zadržala** muža, ktorý predával ukradnuté bicykle cez inzeráty.",
+    "t": "Это полиция делает до ареста, как и у нас: Polícia **zadržala** muža, ktorý predával ukradnuté bicykle cez inzeráty. (Полиция задержала мужчину, который продавал украденные велосипеды через объявления.)"
+  },
+  "b1-u8-l14.fill-policia-zadrzala-muza.en": {
+    "en": "The police have detained a man who was selling stolen bikes.",
+    "t": "Полиция задержала мужчину, который продавал украденные велосипеды."
+  },
+  "b1-u8-l14.fill-policia-zadrzala-muza.why": {
+    "en": "Ktorý is the subject of its own part (he was selling), so it keeps its basic form: **ktorý**.",
+    "t": "Ktorý — подлежащее своей части (он продавал), поэтому остаётся в начальной форме: **ktorý**."
+  },
+  "b1-u8-l14.fill-vdaka-vasmu-popisu.en": {
+    "en": "Pani Bednárová, thanks to your description we caught him.",
+    "t": "Госпожа Беднарова, благодаря вашему описанию мы его поймали."
+  },
+  "b1-u8-l14.fill-vdaka-vasmu-popisu.why": {
+    "en": "**Vďaka** takes the to-whom form: váš popis → vďaka **vášmu** popisu.",
+    "t": "**Vďaka** требует дательного падежа, как наше «благодаря»: váš popis → vďaka **vášmu** popisu."
+  },
+  "b1-u8-l14.dobre-to-dopadlo.en": {
+    "en": "It turned out well.",
+    "t": "Всё хорошо закончилось."
+  },
+  "b1-u8-l14.dobre-to-dopadlo.note": {
+    "en": "You know **Ako to dopadlo?** from unit 5 (dopadnúť = to turn out). Lucia: Vidíš, nakoniec to dobre dopadlo! The opposite: Zle to dopadlo.",
+    "t": "**Ako to dopadlo?** вы знаете из раздела 5 (dopadnúť = закончиться, обернуться). Луция: Vidíš, nakoniec to dobre dopadlo! (Видишь, в конце концов всё хорошо закончилось!) Противоположное: Zle to dopadlo."
+  },
+  "b1-u8-l14.build-bicykel-je-trochu.prompt": {
+    "en": "The bike's a bit damaged, but it works.",
+    "t": "Велосипед немного повреждён, но работает."
+  },
+  "b1-u8-l14.build-bicykel-je-trochu.traps": {
+    "en": [
+      "Bicykel is masculine: **poškodený**.",
+      "One bike, so the singular: **funguje**."
+    ],
+    "t": [
+      "Bicykel мужского рода: **poškodený**.",
+      "Велосипед один, поэтому единственное число: **funguje**."
+    ]
+  },
+  "b1-u8-l14.podozrivy-z-kradeze.en": {
+    "en": "suspected of theft",
+    "t": "подозреваемый в краже"
+  },
+  "b1-u8-l14.podozrivy-z-kradeze.note": {
+    "en": "Until a court decides, the news calls him a suspect: **podozrivý z** + the genitive.",
+    "t": "Пока суд не решил, новости называют его подозреваемым: **podozrivý z** + родительный падеж (у нас «в» + предложный)."
+  },
+  "b1-u8-l14.fill-podozrivy-z.en": {
+    "en": "The man is suspected of stealing Emma's bike.",
+    "t": "Мужчина подозревается в краже велосипеда Эммы."
+  },
+  "b1-u8-l14.fill-podozrivy-z.why": {
+    "en": "**Z** takes the genitive. Krádež ends in a consonant, so it takes **-e**: z **krádeže**, like do lekárne.",
+    "t": "**Z** требует родительного падежа. Krádež оканчивается на согласный, поэтому получает **-e**: z **krádeže**, как do lekárne."
+  },
+  "b1-u8-l14.choice-ktory-titulok.question": {
+    "en": "Which headline is from a tabloid site?",
+    "t": "Какой заголовок с жёлтого сайта?"
+  },
+  "b1-u8-l14.choice-ktory-titulok.why": {
+    "en": "Tabloids shout: exclamation marks, no verb, the everyday **zlodej**. Serious news says **podozrivý z** krádeží: no court has decided yet.",
+    "t": "Жёлтая пресса кричит: восклицательные знаки, нет глагола, обычное слово **zlodej**. Серьёзные новости пишут **podozrivý z** krádeží: суд ещё ничего не решил."
+  },
+  "b1-u8-l14.match-garaz.pairs": {
+    "en": [
+      "garage",
+      "to detain",
+      "suspected of theft",
+      "It turned out well."
+    ],
+    "t": [
+      "гараж",
+      "задержать",
+      "подозреваемый в краже",
+      "Всё хорошо закончилось."
+    ]
+  },
+  "b1-u8-l14.speak-nakoniec-to-dobre.en": {
+    "en": "It turned out well in the end.",
+    "t": "В конце концов всё хорошо закончилось."
+  },
+  "b1-u8-l14.build-muz-predaval-cez.answers": {
+    "en": [
+      "The man was selling stolen bikes through online ads.",
+      "The man was selling stolen bikes through ads on the internet.",
+      "The man sold stolen bikes through ads on the internet.",
+      "The man sold stolen bikes through online ads."
+    ],
+    "t": [
+      "Мужчина продавал украденные велосипеды через объявления в интернете.",
+      "Мужчина продавал краденые велосипеды через объявления в интернете.",
+      "Мужчина продавал украденные велосипеды по объявлениям в интернете."
+    ]
+  },
+  "b1-u8-l14.build-muz-predaval-cez.distractors": {
+    "en": [
+      "bought",
+      "shops"
+    ],
+    "t": [
+      "покупал",
+      "магазины"
+    ]
+  },
+  "b1-u8-l14.build-emma-dakuje.prompt": {
+    "en": "Thank you very much, pani Bednárová, you helped us a lot.",
+    "t": "Большое вам спасибо, госпожа Беднарова, вы нам очень помогли."
+  },
+  "b1-u8-l14.build-emma-dakuje.traps": {
+    "en": [
+      "Emma calls her landlady **vy**: ďakujem **vám**.",
+      "With vy the past form is always **-li**, even for one woman: ste **pomohli**."
+    ],
+    "t": [
+      "Эмма обращается к хозяйке квартиры на «вы»: ďakujem **vám**.",
+      "С vy форма прошедшего времени всегда на **-li**, даже для одной женщины, как наше «вы помогли»: ste **pomohli**."
+    ]
+  },
+  "b1-u8-l15.titleEn": {
+    "en": "Prefixes u-, vy-, o-",
+    "t": "Приставки u-, vy-, o-"
+  },
+  "b1-u8-l15.grammar-prefix-same-meaning.title": {
+    "en": "Same meaning, now perfective",
+    "t": "Значение то же, вид совершенный"
+  },
+  "b1-u8-l15.grammar-prefix-same-meaning.body": {
+    "en": [
+      "You know from unit 6 that a prefix often just makes the perfective (liečiť → **vy**liečiť). **u-**, **vy-** and **o-** do it too: kradnúť → **u**kradnúť, pátrať → **vy**pátrať (to track down), klamať → **o**klamať, väzniť → **u**väzniť (to imprison).",
+      "And, as with vyhodiť in unit 6, a prefix can make a new verb: kradnúť gives three, for what is stolen from (next card)."
+    ],
+    "t": [
+      "Из раздела 6 вы знаете, что приставка часто просто образует совершенный вид (liečiť → **vy**liečiť). Так же работают **u-**, **vy-** и **o-**: kradnúť → **u**kradnúť, pátrať → **vy**pátrať (разыскать), klamať → **o**klamať, väzniť → **u**väzniť (заключить в тюрьму). Как наши «красть — украсть», «обманывать — обмануть».",
+      "А как vyhodiť в разделе 6, приставка может дать и новый глагол: от kradnúť их три — смотря у кого или откуда крадут (следующая карточка)."
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-same-meaning.table.head": {
+    "en": [
+      "imperfective",
+      "perfective"
+    ],
+    "t": [
+      "несовершенный вид",
+      "совершенный вид"
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-same-meaning.table.rows": {
+    "en": [
+      [
+        "kradnúť",
+        "**u**kradnúť"
+      ],
+      [
+        "pátrať po (to search for)",
+        "**vy**pátrať"
+      ],
+      [
+        "lúpiť (to rob)",
+        "**vy**lúpiť"
+      ],
+      [
+        "klamať",
+        "**o**klamať"
+      ],
+      [
+        "pýtať sa",
+        "**o**pýtať sa"
+      ],
+      [
+        "väzniť",
+        "**u**väzniť"
+      ]
+    ],
+    "t": [
+      [
+        "kradnúť",
+        "**u**kradnúť"
+      ],
+      [
+        "pátrať po (искать, разыскивать)",
+        "**vy**pátrať"
+      ],
+      [
+        "lúpiť (грабить)",
+        "**vy**lúpiť"
+      ],
+      [
+        "klamať",
+        "**o**klamať"
+      ],
+      [
+        "pýtať sa",
+        "**o**pýtať sa"
+      ],
+      [
+        "väzniť",
+        "**u**väzniť"
+      ]
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-same-meaning.examples": {
+    "en": [
+      "The police searched for the thief for a long time, until they tracked him down.",
+      "That e-shop deceived a lot of people."
+    ],
+    "t": [
+      "Полиция долго искала вора, пока не разыскала его.",
+      "Этот интернет-магазин обманул многих людей."
+    ]
+  },
+  "b1-u8-l15.grammar-ukradnut-vykradnut-okradnut.title": {
+    "en": "Ukradnúť, vykradnúť, okradnúť",
+    "t": "Ukradnúť, vykradnúť, okradnúť"
+  },
+  "b1-u8-l15.grammar-ukradnut-vykradnut-okradnut.body": {
+    "en": [
+      "**ukradnúť** a thing: ukradli mi bicykel. **vykradnúť** a place, taking things from it: vykradli pivnicu, auto, byt. **okradnúť** a person: v električke okradli turistu.",
+      "Like vyhodiť → vyhadzovať (unit 6), these new verbs get their own imperfective: vykradnúť → **vykrádať**, okradnúť → **okrádať**. The same with niesť (to carry) → **uniesť** (to kidnap) → **unášať**."
+    ],
+    "t": [
+      "**ukradnúť** — вещь: ukradli mi bicykel. **vykradnúť** — место, вынести из него вещи (не наше «выкрасть»!): vykradli pivnicu, auto, byt. **okradnúť** — человека, как наше «обокрасть»: v električke okradli turistu.",
+      "Как vyhodiť → vyhadzovať (раздел 6), у этих новых глаголов есть свой несовершенный вид: vykradnúť → **vykrádať**, okradnúť → **okrádať**. Так же niesť (нести) → **uniesť** (похитить) → **unášať**."
+    ]
+  },
+  "b1-u8-l15.grammar-ukradnut-vykradnut-okradnut.table.head": {
+    "en": [
+      "what is taken from",
+      "perfective",
+      "imperfective"
+    ],
+    "t": [
+      "у кого / откуда крадут",
+      "совершенный вид",
+      "несовершенный вид"
+    ]
+  },
+  "b1-u8-l15.grammar-ukradnut-vykradnut-okradnut.table.rows": {
+    "en": [
+      [
+        "a thing",
+        "**u**kradnúť bicykel",
+        "kradnúť"
+      ],
+      [
+        "a place",
+        "**vy**kradnúť pivnicu",
+        "vykrád**ať**"
+      ],
+      [
+        "a person",
+        "**o**kradnúť turistu",
+        "okrád**ať**"
+      ]
+    ],
+    "t": [
+      [
+        "вещь",
+        "**u**kradnúť bicykel",
+        "kradnúť"
+      ],
+      [
+        "место",
+        "**vy**kradnúť pivnicu",
+        "vykrád**ať**"
+      ],
+      [
+        "человек",
+        "**o**kradnúť turistu",
+        "okrád**ať**"
+      ]
+    ]
+  },
+  "b1-u8-l15.grammar-ukradnut-vykradnut-okradnut.examples": {
+    "en": [
+      "Three cellars in our block have been broken into.",
+      "Thieves rob tourists on the trams."
+    ],
+    "t": [
+      "В нашем доме обворовали три подвала.",
+      "Воры в трамваях обкрадывают туристов."
+    ]
+  },
+  "b1-u8-l15.fill-v-nasom-dome.en": {
+    "en": "Three cellars in our block have been broken into.",
+    "t": "В нашем доме обворовали три подвала."
+  },
+  "b1-u8-l15.fill-v-nasom-dome.why": {
+    "en": "A place they took things from is **vykradnúť**: vykradli pivnice. Ukradnúť is for a thing, okradnúť for a person.",
+    "t": "Место, откуда вынесли вещи, — **vykradnúť**: vykradli pivnice. Ukradnúť — о вещи, okradnúť — о человеке."
+  },
+  "b1-u8-l15.fill-v-elektricke-okradli.en": {
+    "en": "Someone robbed a tourist on the tram.",
+    "t": "В трамвае обокрали одного туриста."
+  },
+  "b1-u8-l15.fill-v-elektricke-okradli.why": {
+    "en": "The victim is a person, so it's **okradnúť**: okradli turistu. You ukradnúť a thing and vykradnúť a place.",
+    "t": "Пострадал человек, поэтому **okradnúť**, как наше «обокрали»: okradli turistu. Ukradnúť — вещь, vykradnúť — место."
+  },
+  "b1-u8-l15.build-v-elektricke-mu-ukradli.prompt": {
+    "en": "They stole his phone on the tram.",
+    "t": "В трамвае у него украли телефон."
+  },
+  "b1-u8-l15.build-v-elektricke-mu-ukradli.traps": {
+    "en": [
+      "The phone is a thing, so it's **ukradnúť**. Okradnúť takes the person: okradli ho.",
+      "With ukradnúť, the person who loses something goes in the to-whom form: **mu**."
+    ],
+    "t": [
+      "Телефон — вещь, поэтому **ukradnúť**. Okradnúť требует человека: okradli ho.",
+      "С ukradnúť тот, у кого украли, стоит в дательном падеже: **mu** (у нас «у него»)."
+    ]
+  },
+  "b1-u8-l15.fill-policia-vypatrala.en": {
+    "en": "The police tracked the thief down after two weeks.",
+    "t": "Через две недели полиция разыскала вора."
+  },
+  "b1-u8-l15.fill-policia-vypatrala.why": {
+    "en": "A result, reached after two weeks: the perfective **vypátrala**, with an object. Pátrať is the search itself, and takes po: pátrala po zlodejovi.",
+    "t": "Результат, достигнутый через две недели: совершенный вид **vypátrala**, с дополнением. Pátrať — сам поиск, с po: pátrala po zlodejovi (у нас «искала вора»)."
+  },
+  "b1-u8-l15.choice-na-zaciatku-knihy.question": {
+    "en": "In Lucia's mum's detective novel, what happens at the start?",
+    "t": "Что происходит в начале детектива, который читает мама Луции?"
+  },
+  "b1-u8-l15.choice-na-zaciatku-knihy.options": {
+    "en": [
+      "A businessman's son is kidnapped.",
+      "A businessman's son runs away.",
+      "A businessman's son carries a bag."
+    ],
+    "t": [
+      "Похищают сына одного предпринимателя.",
+      "Сын одного предпринимателя убегает из дома.",
+      "Сын одного предпринимателя несёт сумку."
+    ]
+  },
+  "b1-u8-l15.choice-na-zaciatku-knihy.why": {
+    "en": "Niesť is to carry, but **uniesť** a person is to kidnap them.",
+    "t": "Niesť — нести, а **uniesť** человека — похитить его."
+  },
+  "b1-u8-l15.grammar-prefix-new-meaning.title": {
+    "en": "A new meaning: utiecť, vyšetriť, vypočúvať",
+    "t": "Новое значение: utiecť, vyšetriť, vypočúvať"
+  },
+  "b1-u8-l15.grammar-prefix-new-meaning.body": {
+    "en": [
+      "Sometimes the prefix makes a new verb: tiecť (to flow) → **u**tiecť (to run away); šetriť (to save) → **vy**šetriť (to examine, to investigate), with vyšetrovať; chovať (to keep animals) → **vy**chovať (to bring up a child).",
+      "Počuť (to hear) and počúvať (to listen) give **vy**počuť – **vy**počúvať: to question a witness or a suspect."
+    ],
+    "t": [
+      "Иногда приставка даёт новый глагол: tiecť (течь) → **u**tiecť (убежать); šetriť (экономить) → **vy**šetriť (обследовать, расследовать), несовершенный вид — vyšetrovať; chovať (держать животных) → **vy**chovať (воспитать ребёнка).",
+      "От počuť (слышать) и počúvať (слушать) — **vy**počuť – **vy**počúvať: допросить, допрашивать свидетеля или подозреваемого."
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-new-meaning.table.head": {
+    "en": [
+      "without",
+      "with a prefix"
+    ],
+    "t": [
+      "без приставки",
+      "с приставкой"
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-new-meaning.table.rows": {
+    "en": [
+      [
+        "Voda tečie.",
+        "Zlodej **u**tiekol."
+      ],
+      [
+        "Šetrím peniaze.",
+        "Lekárka ma **vy**šetrila."
+      ],
+      [
+        "Chovám mačku.",
+        "Rodičia ma dobre **vy**chovali."
+      ],
+      [
+        "Počúvam rádio.",
+        "Polícia **vy**počúva svedkov."
+      ]
+    ],
+    "t": [
+      [
+        "Voda tečie.",
+        "Zlodej **u**tiekol."
+      ],
+      [
+        "Šetrím peniaze.",
+        "Lekárka ma **vy**šetrila."
+      ],
+      [
+        "Chovám mačku.",
+        "Rodičia ma dobre **vy**chovali."
+      ],
+      [
+        "Počúvam rádio.",
+        "Polícia **vy**počúva svedkov."
+      ]
+    ]
+  },
+  "b1-u8-l15.grammar-prefix-new-meaning.examples": {
+    "en": [
+      "The thief fled the scene of the crime.",
+      "The police questioned pani Bednárová."
+    ],
+    "t": [
+      "Вор скрылся с места преступления.",
+      "Полиция допросила госпожу Беднарову."
+    ]
+  },
+  "b1-u8-l15.fill-zlodej-utiekol.en": {
+    "en": "The thief fled the scene of the crime on a bike.",
+    "t": "Вор скрылся с места преступления на велосипеде."
+  },
+  "b1-u8-l15.fill-zlodej-utiekol.why": {
+    "en": "Running away is **utiecť**: utiekol. Tiecť, without u-, is what water does: voda tečie.",
+    "t": "Убежать — **utiecť**: utiekol. Tiecť, без u-, — это то, что делает вода: voda tečie (вода течёт)."
+  },
+  "b1-u8-l15.fill-lekarka-ma-vysetrila.en": {
+    "en": "The doctor examined me and said I was healthy.",
+    "t": "Врач меня осмотрела и сказала, что я здорова."
+  },
+  "b1-u8-l15.fill-lekarka-ma-vysetrila.why": {
+    "en": "Examining a patient is **vyšetriť**: vy- turns šetriť (to save) into a new verb.",
+    "t": "Осмотреть пациента — **vyšetriť**: vy- превращает šetriť (экономить) в новый глагол."
+  },
+  "b1-u8-l15.fill-policia-vypocuvala.en": {
+    "en": "The police questioned the witnesses all day.",
+    "t": "Полиция весь день допрашивала свидетелей."
+  },
+  "b1-u8-l15.fill-policia-vypocuvala.why": {
+    "en": "Questioning witnesses is **vypočúvať**, imperfective for a whole day. Počúvať is listening to music, počuť hearing.",
+    "t": "Допрашивать свидетелей — **vypočúvať**, несовершенный вид, потому что весь день. Počúvať — слушать музыку, počuť — слышать."
+  },
+  "b1-u8-l15.fill-v-noci-som-nic.en": {
+    "en": "I didn't hear anything at night; I was asleep.",
+    "t": "Ночью я ничего не слышала, я спала."
+  },
+  "b1-u8-l15.fill-v-noci-som-nic.why": {
+    "en": "**Počuť** is hearing, without trying; počúvať is listening on purpose, like počúvať hudbu.",
+    "t": "**Počuť** — слышать, без всяких усилий; počúvať — слушать специально, как počúvať hudbu. Как наши «слышать» и «слушать»."
+  },
+  "b1-u8-l15.build-policia-vypocula.prompt": {
+    "en": "The police questioned pani Bednárová.",
+    "t": "Полиция допросила госпожу Беднарову."
+  },
+  "b1-u8-l15.build-policia-vypocula.traps": {
+    "en": [
+      "Questioning a witness is **vypočuť**, with vy-. Počuť is just hearing.",
+      "She's the object, so -á changes to **-ú**: pani **Bednárovú**."
+    ],
+    "t": [
+      "Допросить свидетеля — **vypočuť**, с vy-. Počuť — просто слышать.",
+      "Она — дополнение, поэтому -á меняется на **-ú**: pani **Bednárovú**."
+    ]
+  },
+  "b1-u8-l15.speak-zlodej-utiekol.en": {
+    "en": "The thief fled the scene of the crime.",
+    "t": "Вор скрылся с места преступления."
+  },
+  "b1-u8-l16.titleEn": {
+    "en": "Prefixes do-, pre-, roz-, od-",
+    "t": "Приставки do-, pre-, roz-, od-"
+  },
+  "b1-u8-l16.grammar-prefix-do-pre.title": {
+    "en": "do- finishes, pre- does it again",
+    "t": "do- доводит до конца, pre- переделывает"
+  },
+  "b1-u8-l16.grammar-prefix-do-pre.body": {
+    "en": [
+      "**do-** says you finish something you've started: dopísať (to finish writing), dočítať (to finish reading), dopiť (to drink up). **pre-** says you do it again, differently: prepísať (to rewrite), prerobiť (to redo, to alter).",
+      "Like every perfective, they have no present: dopíšem = I'll finish writing it."
+    ],
+    "t": [
+      "**do-** говорит, что вы заканчиваете начатое, как наше «до-»: dopísať (дописать), dočítať (дочитать), dopiť (допить). **pre-** — сделать заново, по-другому, как наше «пере-»: prepísať (переписать), prerobiť (переделать).",
+      "Как у всех глаголов совершенного вида, настоящего времени у них нет: dopíšem = я допишу."
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-do-pre.table.head": {
+    "en": [
+      "verb",
+      "meaning"
+    ],
+    "t": [
+      "глагол",
+      "значение"
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-do-pre.table.rows": {
+    "en": [
+      [
+        "**do**písať",
+        "to finish writing"
+      ],
+      [
+        "**do**čítať",
+        "to finish reading"
+      ],
+      [
+        "**do**piť",
+        "to drink up"
+      ],
+      [
+        "**pre**písať",
+        "to rewrite"
+      ],
+      [
+        "**pre**robiť",
+        "to redo, to alter"
+      ]
+    ],
+    "t": [
+      [
+        "**do**písať",
+        "дописать"
+      ],
+      [
+        "**do**čítať",
+        "дочитать"
+      ],
+      [
+        "**do**piť",
+        "допить"
+      ],
+      [
+        "**pre**písať",
+        "переписать"
+      ],
+      [
+        "**pre**robiť",
+        "переделать"
+      ]
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-do-pre.examples": {
+    "en": [
+      "Lucia has finished writing her article on scams.",
+      "It's very long; I have to rewrite it."
+    ],
+    "t": [
+      "Луция дописала статью о мошенничестве.",
+      "Она очень длинная, мне нужно её переписать."
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-roz-od.title": {
+    "en": "roz- opens up, od- takes away",
+    "t": "roz- раскрывает, od- убирает"
+  },
+  "b1-u8-l16.grammar-prefix-roz-od.body": {
+    "en": [
+      "**roz-** opens something up or breaks it into parts: rozbaliť (to unpack, unwrap), rozdeliť (to divide), rozbiť (to smash). **od-** takes something away or puts it aside: odložiť (to put away), and odniesť (to take away) and odísť, which you know from unit 5."
+    ],
+    "t": [
+      "**roz-** раскрывает что-то или разделяет на части, как наше «раз-»: rozbaliť (распаковать, развернуть), rozdeliť (разделить), rozbiť (разбить). **od-** убирает что-то или откладывает в сторону, как наше «от-»: odložiť (отложить, убрать), а также odniesť (отнести, унести) и odísť, который вы знаете из раздела 5."
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-roz-od.table.head": {
+    "en": [
+      "prefix",
+      "example",
+      "meaning"
+    ],
+    "t": [
+      "приставка",
+      "пример",
+      "значение"
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-roz-od.table.rows": {
+    "en": [
+      [
+        "roz-",
+        "**roz**baliť balík",
+        "to unpack a parcel"
+      ],
+      [
+        "roz-",
+        "**roz**deliť peniaze",
+        "to divide the money"
+      ],
+      [
+        "roz-",
+        "**roz**biť okno",
+        "to smash a window"
+      ],
+      [
+        "od-",
+        "**od**ložiť bicykel",
+        "to put the bike away"
+      ],
+      [
+        "od-",
+        "**od**niesť tašku",
+        "to take the bag away"
+      ]
+    ],
+    "t": [
+      [
+        "roz-",
+        "**roz**baliť balík",
+        "распаковать посылку"
+      ],
+      [
+        "roz-",
+        "**roz**deliť peniaze",
+        "разделить деньги"
+      ],
+      [
+        "roz-",
+        "**roz**biť okno",
+        "разбить окно"
+      ],
+      [
+        "od-",
+        "**od**ložiť bicykel",
+        "убрать велосипед"
+      ],
+      [
+        "od-",
+        "**od**niesť tašku",
+        "унести сумку"
+      ]
+    ]
+  },
+  "b1-u8-l16.grammar-prefix-roz-od.examples": {
+    "en": [
+      "Marek unpacked the new coffee machine.",
+      "Emma put her bike away in the cellar."
+    ],
+    "t": [
+      "Марек распаковал новую кофемашину.",
+      "Эмма убрала велосипед в подвал."
+    ]
+  },
+  "b1-u8-l16.fill-lucia-vcera-dopisala.en": {
+    "en": "Lucia finished writing her article on scams yesterday.",
+    "t": "Луция вчера дописала статью о мошенничестве."
+  },
+  "b1-u8-l16.fill-lucia-vcera-dopisala.why": {
+    "en": "Finishing something is **do-**: dopísala. Prepísala would mean she rewrote it.",
+    "t": "Закончить что-то — **do-**: dopísala. Prepísala значило бы, что она её переписала."
+  },
+  "b1-u8-l16.fill-clanok-je-velmi-dlhy.en": {
+    "en": "The article is very long; I have to rewrite it.",
+    "t": "Статья очень длинная, мне нужно её переписать."
+  },
+  "b1-u8-l16.fill-clanok-je-velmi-dlhy.why": {
+    "en": "**pre-** = again, differently: prepísať, to rewrite. Dopísať would mean finishing it.",
+    "t": "**pre-** = заново, по-другому: prepísať, переписать. Dopísať значило бы закончить."
+  },
+  "b1-u8-l16.build-marek-rozbalil.prompt": {
+    "en": "Marek unpacked the new coffee machine.",
+    "t": "Марек распаковал новую кофемашину."
+  },
+  "b1-u8-l16.build-marek-rozbalil.traps": {
+    "en": [
+      "Opening a box up is **roz-**: rozbalil. Zbaliť is the opposite, to pack.",
+      "Kávovar is masculine: **nový** kávovar."
+    ],
+    "t": [
+      "Открыть коробку — **roz-**: rozbalil. Zbaliť — наоборот, упаковать.",
+      "Kávovar мужского рода (у нас «кофемашина» — женского): **nový** kávovar."
+    ]
+  },
+  "b1-u8-l16.choice-este-dopijem.question": {
+    "en": "Lucia: „Počkaj, ešte dopijem kávu.“ What will she do?",
+    "t": "Луция: „Počkaj, ešte dopijem kávu.“ Что она сделает?"
+  },
+  "b1-u8-l16.choice-este-dopijem.options": {
+    "en": [
+      "Finish her coffee",
+      "Make another coffee",
+      "Pour the coffee away"
+    ],
+    "t": [
+      "Допьёт кофе",
+      "Сварит ещё кофе",
+      "Выльет кофе"
+    ]
+  },
+  "b1-u8-l16.choice-este-dopijem.why": {
+    "en": "**do-** = to the end: dopiť, to drink up.",
+    "t": "**do-** = до конца: dopiť, допить."
+  },
+  "b1-u8-l16.fill-emma-odlozila.en": {
+    "en": "Emma put her bike away in the cellar.",
+    "t": "Эмма убрала велосипед в подвал."
+  },
+  "b1-u8-l16.fill-emma-odlozila.why": {
+    "en": "Putting something away is **od-**: odložiť, odložila.",
+    "t": "Убрать что-то — **od-**: odložiť, odložila."
+  },
+  "b1-u8-l16.fill-zlodej-rozbil.en": {
+    "en": "The thief smashed the car window and stole a laptop.",
+    "t": "Вор разбил окно машины и украл ноутбук."
+  },
+  "b1-u8-l16.fill-zlodej-rozbil.why": {
+    "en": "Breaking something to pieces is **roz-**: rozbiť, rozbil.",
+    "t": "Разбить на куски — **roz-**, как наше «раз-»: rozbiť, rozbil."
+  },
+  "b1-u8-l16.choice-ktora-predpona.question": {
+    "en": "Which prefix means “again, differently”?",
+    "t": "Какая приставка значит «заново, по-другому»?"
+  },
+  "b1-u8-l16.choice-ktora-predpona.why": {
+    "en": "**pre-**: prepísať, prerobiť. Do- finishes, od- takes away.",
+    "t": "**pre-**: prepísať, prerobiť. Do- доводит до конца, od- убирает."
+  },
+  "b1-u8-l16.fill-pani-bednarova-mi.en": {
+    "en": "Pani Bednárová will alter my dress for the party.",
+    "t": "Госпожа Беднарова перешьёт мне платье к празднику."
+  },
+  "b1-u8-l16.fill-pani-bednarova-mi.why": {
+    "en": "Changing something to make it different is **pre-**: prerobiť. Pani Bednárová used to be a seamstress.",
+    "t": "Изменить что-то, чтобы стало по-другому, — **pre-**: prerobiť. Госпожа Беднарова раньше была портнихой."
+  },
+  "b1-u8-l16.build-lucia-docitala.prompt": {
+    "en": "Lucia finished reading the book in one evening.",
+    "t": "Луция дочитала книгу за один вечер."
+  },
+  "b1-u8-l16.build-lucia-docitala.traps": {
+    "en": [
+      "The book is the object, so kniha changes -a to **-u**: **knihu**.",
+      "**Za** + the object form says how long it took: za jeden **večer**."
+    ],
+    "t": [
+      "Книга — дополнение, поэтому kniha меняет -a на **-u**: **knihu**.",
+      "**Za** + винительный падеж говорит, сколько времени это заняло, как и у нас: za jeden **večer**."
+    ]
+  },
+  "b1-u8-l16.speak-pockaj-este-to.en": {
+    "en": "Hang on, I'll just finish writing it.",
+    "t": "Подожди, сейчас допишу."
+  },
+  "b1-u8-l16.build-marek-odniesol.answers": {
+    "en": [
+      "Marek took the old coffee machine to the cellar.",
+      "Marek took the old coffee machine down to the cellar.",
+      "Marek carried the old coffee machine down to the cellar."
+    ],
+    "t": [
+      "Марек отнёс старую кофемашину в подвал.",
+      "Марек отнёс в подвал старую кофемашину.",
+      "Марек унёс старую кофемашину в подвал."
+    ]
+  },
+  "b1-u8-l16.build-marek-odniesol.distractors": {
+    "en": [
+      "brought",
+      "new"
+    ],
+    "t": [
+      "принёс",
+      "новую"
+    ]
+  },
+  "b1-u8-l17.titleEn": {
+    "en": "An outlaw on film",
+    "t": "Разбойник в кино"
+  },
+  "b1-u8-l17.zbojnik.en": {
+    "en": "outlaw, highwayman",
+    "t": "разбойник"
+  },
+  "b1-u8-l17.zbojnik.note": {
+    "en": "In Slovak legends, **zbojníci** lived in the mountains (**v horách**) and robbed rich lords and merchants.",
+    "t": "В словацких легендах **zbojníci** жили в горах (**v horách**) и грабили богатых панов и купцов."
+  },
+  "b1-u8-l17.povest.en": {
+    "en": "legend, folk tale",
+    "t": "предание, легенда"
+  },
+  "b1-u8-l17.povest.note": {
+    "en": "Feminine. **Podľa povesti** brali zbojníci **bohatým** a dávali **chudobným**. = According to legend, outlaws took from the rich and gave to the poor. A **legenda** is much the same.",
+    "t": "Женского рода, и это не «повесть». **Podľa povesti** brali zbojníci **bohatým** a dávali **chudobným**. = По преданию, разбойники отнимали у богатых и отдавали бедным. **Legenda** — почти то же самое."
+  },
+  "b1-u8-l17.choice-co-robili-zbojnici.question": {
+    "en": "What did the outlaws do, according to the legend?",
+    "t": "Что, по преданию, делали разбойники?"
+  },
+  "b1-u8-l17.choice-co-robili-zbojnici.options": {
+    "en": [
+      "They took from the rich and gave to the poor.",
+      "They took from the poor and gave to the rich.",
+      "They worked for the rich."
+    ],
+    "t": [
+      "Отнимали у богатых и отдавали бедным.",
+      "Отнимали у бедных и отдавали богатым.",
+      "Работали на богатых."
+    ]
+  },
+  "b1-u8-l17.dej-filmu.en": {
+    "en": "the plot of the film",
+    "t": "сюжет фильма"
+  },
+  "b1-u8-l17.dej-filmu.note": {
+    "en": "You know **dej** and **hlavná postava** from unit 7. Tell the plot in the present: Film je o zbojníkovi, ktorý…",
+    "t": "**dej** и **hlavná postava** вы знаете из раздела 7. Сюжет пересказывают в настоящем времени: Film je o zbojníkovi, ktorý… (Фильм о разбойнике, который…)"
+  },
+  "b1-u8-l17.fill-film-je-o.en": {
+    "en": "The film is about an outlaw who takes from the rich.",
+    "t": "Фильм о разбойнике, который отнимает у богатых."
+  },
+  "b1-u8-l17.fill-film-je-o.why": {
+    "en": "**O** (about) takes the locative; for a man, **-ovi**: o **zbojníkovi**, like o Marekovi.",
+    "t": "**O** требует предложного падежа; у мужчин — **-ovi**: o **zbojníkovi**, как o Marekovi."
+  },
+  "b1-u8-l17.v-hlavnej-ulohe.en": {
+    "en": "in the lead role",
+    "t": "в главной роли"
+  },
+  "b1-u8-l17.v-hlavnej-ulohe.note": {
+    "en": "V hlavnej úlohe hrá **známy** (well-known) herec. **Nakrútiť** film means the same as natočiť film (unit 7): nakrútil ho slovenský režisér.",
+    "t": "V hlavnej úlohe hrá **známy** (известный) herec. **Nakrútiť** film значит то же, что natočiť film (раздел 7), — снять фильм: nakrútil ho slovenský režisér."
+  },
+  "b1-u8-l17.build-film-nakrutil.prompt": {
+    "en": "A Slovak director made the film.",
+    "t": "Этот фильм снял словацкий режиссёр."
+  },
+  "b1-u8-l17.build-film-nakrutil.traps": {
+    "en": [
+      "The director is the subject, so he keeps the basic form: **režisér**, even when the film comes first.",
+      "Režisér is a man: **nakrútil**."
+    ],
+    "t": [
+      "Режиссёр — подлежащее, поэтому стоит в начальной форме, даже если фильм назван первым: **režisér**.",
+      "Režisér — мужчина: **nakrútil**."
+    ]
+  },
+  "b1-u8-l17.hrdina.en": {
+    "en": "hero",
+    "t": "герой"
+  },
+  "b1-u8-l17.hrdina.note": {
+    "en": "Like kolega: hrdina, s hrdinom, hrdinovia. **hlavný hrdina** = the main character.",
+    "t": "Склоняется как kolega: hrdina, s hrdinom, hrdinovia. **hlavný hrdina** = главный герой."
+  },
+  "b1-u8-l17.fill-hlavny-hrdina.en": {
+    "en": "The film's main character is an outlaw who falls in love with a rich lord's daughter.",
+    "t": "Главный герой фильма — разбойник, который влюбляется в дочь богатого пана."
+  },
+  "b1-u8-l17.fill-hlavny-hrdina.why": {
+    "en": "The hero is the subject of je, so he keeps the basic form: hlavný **hrdina**.",
+    "t": "Герой — подлежащее при je, поэтому стоит в начальной форме: hlavný **hrdina**."
+  },
+  "b1-u8-l17.choice-ako-sa-ti-pacil.question": {
+    "en": "Bara asks Tomáš what he thought of the film. Which answer gives a reason?",
+    "t": "Бара спрашивает Томаша, как ему фильм. Какой ответ называет причину?"
+  },
+  "b1-u8-l17.choice-ako-sa-ti-pacil.why": {
+    "en": "**Lebo** (because) gives the reason. Film je o zbojníkovi tells the plot, not what he thought of it.",
+    "t": "**Lebo** (потому что) называет причину. Film je o zbojníkovi пересказывает сюжет, а не говорит, понравился ли фильм."
+  },
+  "b1-u8-l17.match-zbojnik.pairs": {
+    "en": [
+      "outlaw",
+      "legend",
+      "plot",
+      "hero",
+      "director"
+    ],
+    "t": [
+      "разбойник",
+      "предание",
+      "сюжет",
+      "герой",
+      "режиссёр"
+    ]
+  },
+  "b1-u8-l17.speak-v-hlavnej-ulohe.en": {
+    "en": "A well-known actor plays the lead.",
+    "t": "Главную роль играет известный актёр."
+  },
+  "b1-u8-l17.build-film-bol-lepsi.prompt": {
+    "en": "Bara: “The film was better than the book, because the actors were excellent.”",
+    "t": "Бара: «Фильм был лучше книги, потому что актёры были великолепны»."
+  },
+  "b1-u8-l17.build-film-bol-lepsi.traps": {
+    "en": [
+      "Film is masculine: **lepší**.",
+      "The reason follows **lebo** (because). Preto brings in a result."
+    ],
+    "t": [
+      "Film мужского рода: **lepší**.",
+      "Причина идёт после **lebo** (потому что). Preto вводит следствие."
+    ]
+  },
+  "b1-u8-l17.build-film-je-o-zbojnikovi.prompt": {
+    "en": "The film is about an outlaw who takes from the rich and gives to the poor.",
+    "t": "Фильм о разбойнике, который отнимает у богатых и отдаёт бедным."
+  },
+  "b1-u8-l17.build-film-je-o-zbojnikovi.traps": {
+    "en": [
+      "Taking **from** someone is brať + the to-whom form: berie **bohatým**.",
+      "A film's plot is told in the present: **berie**."
+    ],
+    "t": [
+      "Отнимать **у** кого-то — brať + дательный падеж (у нас «у» + родительный): berie **bohatým**.",
+      "Сюжет фильма пересказывают в настоящем времени: **berie**."
+    ]
+  },
+  "b1-u8-l17.fill-kazda-krajina-ma.en": {
+    "en": "Every country has its legends about heroes.",
+    "t": "У каждой страны есть свои легенды о героях."
+  },
+  "b1-u8-l17.fill-kazda-krajina-ma.why": {
+    "en": "The legends are the object, plural: legenda → **legendy**, like knihy.",
+    "t": "Легенды — дополнение, во множественном числе: legenda → **legendy**, как knihy."
+  },
+  "b1-u8-l17.build-aj-v-irsku-mame.prompt": {
+    "en": "Emma: “We have lots of legends about heroes in Ireland too.”",
+    "t": "Эмма: «В Ирландии у нас тоже много преданий о героях»."
+  },
+  "b1-u8-l17.build-aj-v-irsku-mame.traps": {
+    "en": [
+      "After **veľa**, the genitive plural: povesť → veľa **povestí**, like veľa vecí.",
+      "**O** (about) takes the locative; in the plural, **-och**: o **hrdinoch**."
+    ],
+    "t": [
+      "После **veľa** — родительный падеж множественного числа, как после нашего «много»: povesť → veľa **povestí**, как veľa vecí.",
+      "**O** требует предложного падежа; во множественном числе **-och**: o **hrdinoch**."
+    ]
+  },
+  "b1-u8-l17.build-podla-povesti-zil.answers": {
+    "en": [
+      "According to legend, the outlaw lived in the mountains.",
+      "According to the legend, the outlaw lived in the mountains.",
+      "The legend says the outlaw lived in the mountains."
+    ],
+    "t": [
+      "По преданию, разбойник жил в горах.",
+      "По легенде, разбойник жил в горах.",
+      "Согласно преданию, разбойник жил в горах."
+    ]
+  },
+  "b1-u8-l17.build-podla-povesti-zil.distractors": {
+    "en": [
+      "forest",
+      "village"
+    ],
+    "t": [
+      "лесу",
+      "деревне"
+    ]
+  },
+  "b1-u8-l18.titleEn": {
+    "en": "Watch out for pickpockets",
+    "t": "Осторожно, карманники"
+  },
+  "b1-u8-l18.vreckar.en": {
+    "en": "pickpocket",
+    "t": "карманник"
+  },
+  "b1-u8-l18.vreckar.note": {
+    "en": "From **vrecko**, which is a pocket as well as a little bag: a vreckár steals from pockets and bags. Formally, a **vreckový zlodej**.",
+    "t": "От **vrecko** — это и карман, и мешочек: vreckár ворует из карманов и сумок. Официально — **vreckový zlodej** (карманный вор)."
+  },
+  "b1-u8-l18.penazenka.en": {
+    "en": "purse, wallet",
+    "t": "кошелёк"
+  },
+  "b1-u8-l18.penazenka.note": {
+    "en": "Bara's **peňaženka** had money, her cards and her **občiansky preukaz** in it.",
+    "t": "В кошельке Бары (**peňaženka**) были деньги, карты и её **občiansky preukaz** (удостоверение личности)."
+  },
+  "b1-u8-l18.choice-co-sa-stalo-bare.question": {
+    "en": "What happened to Bara in Vienna?",
+    "t": "Что случилось с Барой в Вене?"
+  },
+  "b1-u8-l18.choice-co-sa-stalo-bare.options": {
+    "en": [
+      "Her purse was stolen at the station, and they missed the train.",
+      "She lost her ticket and missed the train.",
+      "Her train was cancelled."
+    ],
+    "t": [
+      "На вокзале у неё украли кошелёк, и они опоздали на поезд.",
+      "Она потеряла билет и опоздала на поезд.",
+      "Её поезд отменили."
+    ]
+  },
+  "b1-u8-l18.fill-na-stanici-jej.en": {
+    "en": "Someone stole her purse at the station.",
+    "t": "На вокзале у неё кто-то украл кошелёк."
+  },
+  "b1-u8-l18.fill-na-stanici-jej.why": {
+    "en": "The person who loses something goes in the to-whom form: ona → **jej**.",
+    "t": "Тот, у кого украли, стоит в дательном падеже: ona → **jej** (у нас «у неё»)."
+  },
+  "b1-u8-l18.ma-dlhe-prsty.en": {
+    "en": "He's light-fingered.",
+    "t": "Он нечист на руку."
+  },
+  "b1-u8-l18.ma-dlhe-prsty.note": {
+    "en": "An idiom for someone who steals: he has long fingers. Also: **Všetko sa mu lepí na prsty.** = Everything sticks to his fingers.",
+    "t": "Идиома о том, кто ворует: дословно «у него длинные пальцы». Ещё говорят: **Všetko sa mu lepí na prsty.** = У него всё к рукам прилипает."
+  },
+  "b1-u8-l18.choice-pozor-na-neho.question": {
+    "en": "What does Lucia mean?",
+    "t": "Что Луция имеет в виду?"
+  },
+  "b1-u8-l18.choice-pozor-na-neho.options": {
+    "en": [
+      "Watch him: he steals.",
+      "Watch him: he's very tall.",
+      "Watch him: he plays the piano."
+    ],
+    "t": [
+      "Осторожно с ним: он ворует.",
+      "Осторожно с ним: он очень высокий.",
+      "Осторожно с ним: он играет на пианино."
+    ]
+  },
+  "b1-u8-l18.tlacenica.en": {
+    "en": "crush, crowd",
+    "t": "давка, толчея"
+  },
+  "b1-u8-l18.tlacenica.note": {
+    "en": "Pickpockets work where people are pressed together: **v tlačenici** v električke, na stanici, na trhu.",
+    "t": "Карманники работают там, где люди стоят вплотную: **v tlačenici** v električke, na stanici, na trhu (в давке в трамвае, на вокзале, на рынке)."
+  },
+  "b1-u8-l18.fill-vreckari-casto.en": {
+    "en": "Pickpockets often steal in crowds.",
+    "t": "Карманники часто воруют в давке."
+  },
+  "b1-u8-l18.fill-vreckari-casto.why": {
+    "en": "**V** answering where takes the locative: tlačenica → v **tlačenici**, like v električke.",
+    "t": "**V** на вопрос «где?» требует предложного падежа: tlačenica → v **tlačenici**, как v električke."
+  },
+  "b1-u8-l18.chranit-sa-pred.en": {
+    "en": "to protect yourself from",
+    "t": "защищаться от"
+  },
+  "b1-u8-l18.chranit-sa-pred.note": {
+    "en": "Ako sa chrániť pred vreckármi? **pred** + the with form. The police's tip: Majte tašku vpredu. = Keep your bag in front of you.",
+    "t": "Ako sa chrániť pred vreckármi? (Как защититься от карманников?) **pred** + творительный падеж, у нас «от» + родительный. Совет полиции: Majte tašku vpredu. = Держите сумку перед собой."
+  },
+  "b1-u8-l18.build-ako-sa-chranit.prompt": {
+    "en": "How to protect yourself from pickpockets?",
+    "t": "Как защититься от карманников?"
+  },
+  "b1-u8-l18.build-ako-sa-chranit.traps": {
+    "en": [
+      "**Pred** takes the with form; in the plural, **-mi**: pred **vreckármi**.",
+      "**Chrániť sa** comes with sa: ako **sa** chrániť."
+    ],
+    "t": [
+      "**Pred** требует творительного падежа; во множественном числе **-mi**: pred **vreckármi**.",
+      "**Chrániť sa** — с sa: ako **sa** chrániť."
+    ]
+  },
+  "b1-u8-l18.fill-penazenku-nenoste.en": {
+    "en": "Don't carry your wallet in your trouser pocket.",
+    "t": "Не носите кошелёк в кармане брюк."
+  },
+  "b1-u8-l18.fill-penazenku-nenoste.why": {
+    "en": "**Vo** (in) answering where takes the locative: vrecko → vo **vrecku**.",
+    "t": "**Vo** (в) на вопрос «где?» требует предложного падежа: vrecko → vo **vrecku**."
+  },
+  "b1-u8-l18.choice-na-policii-jej-dali.question": {
+    "en": "What did Bara get from the police in Vienna?",
+    "t": "Что Бара получила в полиции в Вене?"
+  },
+  "b1-u8-l18.choice-na-policii-jej-dali.options": {
+    "en": [
+      "A confirmation that her documents had been stolen",
+      "A new ID card",
+      "A train ticket home"
+    ],
+    "t": [
+      "Справку о том, что у неё украли документы",
+      "Новое удостоверение личности",
+      "Билет на поезд домой"
+    ]
+  },
+  "b1-u8-l18.match-vreckar.pairs": {
+    "en": [
+      "pickpocket",
+      "purse",
+      "crush, crowd",
+      "He's light-fingered.",
+      "to protect yourself from"
+    ],
+    "t": [
+      "карманник",
+      "кошелёк",
+      "давка, толчея",
+      "Он нечист на руку.",
+      "защищаться от"
+    ]
+  },
+  "b1-u8-l18.speak-pozor-na-vreckarov.en": {
+    "en": "Watch out for pickpockets!",
+    "t": "Осторожно, карманники!"
+  },
+  "b1-u8-l18.build-vreckari-kradnu-v.prompt": {
+    "en": "Lucia's article: “Pickpockets steal in crowds, so keep your bag in front of you.”",
+    "t": "Статья Луции: «Карманники воруют в давке, поэтому держите сумку перед собой»."
+  },
+  "b1-u8-l18.build-vreckari-kradnu-v.traps": {
+    "en": [
+      "The second part is the result, so **preto** (so, that's why). Lebo would bring in a reason.",
+      "**V** answering where takes the locative: v **tlačenici**."
+    ],
+    "t": [
+      "Вторая часть — следствие, поэтому **preto** (поэтому). Lebo вводило бы причину.",
+      "**V** на вопрос «где?» требует предложного падежа: v **tlačenici**."
+    ]
+  },
+  "b1-u8-l18.build-zmeskali-sme-posledny.answers": {
+    "en": [
+      "We missed the last train and had to sleep in Vienna.",
+      "We missed the last train and had to stay the night in Vienna.",
+      "We missed the last train and we had to sleep in Vienna."
+    ],
+    "t": [
+      "Мы опоздали на последний поезд, и нам пришлось ночевать в Вене.",
+      "Мы опоздали на последний поезд и должны были ночевать в Вене.",
+      "Мы не успели на последний поезд, и нам пришлось ночевать в Вене.",
+      "Мы опоздали на последний поезд, и нам пришлось спать в Вене."
+    ]
+  },
+  "b1-u8-l18.build-zmeskali-sme-posledny.distractors": {
+    "en": [
+      "caught"
+    ],
+    "t": [
+      "успели"
+    ]
+  },
+  "b1-u8-l18.build-na-stanici-mi-ukradli.prompt": {
+    "en": "Bara: “Someone stole my purse with my documents in it at the station.”",
+    "t": "Бара: «На вокзале у меня украли кошелёк вместе с документами»."
+  },
+  "b1-u8-l18.build-na-stanici-mi-ukradli.traps": {
+    "en": [
+      "**S** (with) takes the with form; in the plural, **-mi**: s **dokladmi**.",
+      "The person who loses something goes in the to-whom form: ukradli **mi**. Ma is the object form."
+    ],
+    "t": [
+      "**S** требует творительного падежа; во множественном числе **-mi**: s **dokladmi**.",
+      "Тот, у кого украли, стоит в дательном падеже: ukradli **mi** (у нас «у меня»). Ma — винительный падеж."
+    ]
+  },
+  "b1-u8-l18.build-bara-potrebuje.prompt": {
+    "en": "Bara needs a new ID card.",
+    "t": "Баре нужно новое удостоверение личности."
+  },
+  "b1-u8-l18.build-bara-potrebuje.traps": {
+    "en": [
+      "Preukaz is masculine: **nový**.",
+      "The ID card is the object; a masculine thing doesn't change: **preukaz**."
+    ],
+    "t": [
+      "Preukaz мужского рода, хотя наше «удостоверение» — среднего: **nový**.",
+      "Удостоверение — дополнение, а неодушевлённое существительное мужского рода в винительном падеже не меняется: **preukaz**."
+    ]
+  },
+  "b1-u8-l19.titleEn": {
+    "en": "Crime verbs in pairs",
+    "t": "Глаголы о преступлениях в парах"
+  },
+  "b1-u8-l19.grammar-crime-pairs.title": {
+    "en": "Pairs: a prefix or a new ending",
+    "t": "Пары: приставка или новое окончание"
+  },
+  "b1-u8-l19.grammar-crime-pairs.body": {
+    "en": [
+      "Crime verbs come in pairs like all verbs. Some make the perfective with a prefix: kradnúť → **u**kradnúť, útočiť → **za**útočiť (to attack). Others change the ending, and the imperfective is the longer one: zatý**kať** → zatk**núť**, chyt**ať** → chyt**iť**, utek**ať** → utiecť, skrý**vať** → skryť (to hide), usvedč**ova**ť → usvedčiť (to prove guilty, a new verb from svedčiť).",
+      "One has no partner: **vyhrážať sa** (to threaten) is only imperfective. **Vlámať sa** (to break in) makes the longer one: vlam**ova**ť sa."
+    ],
+    "t": [
+      "Глаголы о преступлениях, как и все глаголы, образуют видовые пары. Одни получают совершенный вид с приставкой: kradnúť → **u**kradnúť, útočiť → **za**útočiť (напасть). У других меняется окончание, и несовершенный вид длиннее: zatý**kať** → zatk**núť**, chyt**ať** → chyt**iť**, utek**ať** → utiecť, skrý**vať** → skryť (спрятать), usvedč**ova**ť → usvedčiť (уличить, доказать вину; новый глагол от svedčiť).",
+      "У одного глагола пары нет: **vyhrážať sa** (угрожать) — только несовершенного вида. **Vlámať sa** (вломиться) образует более длинный: vlam**ova**ť sa."
+    ]
+  },
+  "b1-u8-l19.grammar-crime-pairs.table.head": {
+    "en": [
+      "imperfective",
+      "perfective"
+    ],
+    "t": [
+      "несовершенный вид",
+      "совершенный вид"
+    ]
+  },
+  "b1-u8-l19.grammar-crime-pairs.table.rows": {
+    "en": [
+      [
+        "kradnúť",
+        "**u**kradnúť"
+      ],
+      [
+        "usvedč**ova**ť",
+        "usvedčiť"
+      ],
+      [
+        "útočiť",
+        "**za**útočiť"
+      ],
+      [
+        "zatý**kať**",
+        "zatk**núť**"
+      ],
+      [
+        "chyt**ať**",
+        "chyt**iť**"
+      ],
+      [
+        "skrý**vať**",
+        "skry**ť**"
+      ],
+      [
+        "vyhrážať sa",
+        "—"
+      ],
+      [
+        "vlam**ova**ť sa",
+        "vlámať sa"
+      ]
+    ],
+    "t": [
+      [
+        "kradnúť",
+        "**u**kradnúť"
+      ],
+      [
+        "usvedč**ova**ť",
+        "usvedčiť"
+      ],
+      [
+        "útočiť",
+        "**za**útočiť"
+      ],
+      [
+        "zatý**kať**",
+        "zatk**núť**"
+      ],
+      [
+        "chyt**ať**",
+        "chyt**iť**"
+      ],
+      [
+        "skrý**vať**",
+        "skry**ť**"
+      ],
+      [
+        "vyhrážať sa",
+        "—"
+      ],
+      [
+        "vlam**ova**ť sa",
+        "vlámať sa"
+      ]
+    ]
+  },
+  "b1-u8-l19.grammar-crime-pairs.examples": {
+    "en": [
+      "The thief broke into the cellar at night.",
+      "He hid for a long time, but on Monday they caught him."
+    ],
+    "t": [
+      "Ночью вор вломился в подвал.",
+      "Он долго скрывался, но в понедельник его поймали."
+    ]
+  },
+  "b1-u8-l19.grammar-este-stale-uz.title": {
+    "en": "Ešte stále or už: going on, or done",
+    "t": "Ešte stále или už: процесс или результат"
+  },
+  "b1-u8-l19.grammar-este-stale-uz.body": {
+    "en": [
+      "**Ešte stále** (still) goes with the imperfective: the action is going on. **Už** (already) goes with the perfective past: it's done. Ešte stále pátrate po zlodejovi? – Nie, už sme ho vypátrali.",
+      "To say something will go on happening, use budem + the imperfective, as in A2: Ak ho nechytia, bude kradnúť aj **naďalej** (from now on too)."
+    ],
+    "t": [
+      "**Ešte stále** (всё ещё) идёт с несовершенным видом: действие продолжается. **Už** (уже) — с прошедшим временем совершенного вида: дело сделано. Ešte stále pátrate po zlodejovi? – Nie, už sme ho vypátrali. Как и у нас: «всё ещё ищете» — «уже нашли».",
+      "Чтобы сказать, что что-то будет продолжаться, используйте budem + несовершенный вид, как на уровне A2: Ak ho nechytia, bude kradnúť aj **naďalej** (и дальше)."
+    ]
+  },
+  "b1-u8-l19.grammar-este-stale-uz.examples": {
+    "en": [
+      "Are you still looking for my bike? – No, we've found it.",
+      "If they don't catch him, he'll go on stealing."
+    ],
+    "t": [
+      "Вы всё ещё ищете мой велосипед? – Нет, мы его уже нашли.",
+      "Если его не поймают, он и дальше будет красть."
+    ]
+  },
+  "b1-u8-l19.fill-este-stale-patrate.en": {
+    "en": "Are you still searching for the thief? – No, we've tracked him down.",
+    "t": "Вы всё ещё ищете вора? – Нет, мы его уже разыскали."
+  },
+  "b1-u8-l19.fill-este-stale-patrate.why": {
+    "en": "**Ešte stále** means it's going on, so the imperfective: **pátrate**. Vypátrať is the result.",
+    "t": "**Ešte stále** значит, что действие продолжается, поэтому несовершенный вид: **pátrate**. Vypátrať — результат."
+  },
+  "b1-u8-l19.fill-dlho-sa-skryval.en": {
+    "en": "The thief hid for a long time, but on Monday they caught him.",
+    "t": "Вор долго скрывался, но в понедельник его поймали."
+  },
+  "b1-u8-l19.fill-dlho-sa-skryval.why": {
+    "en": "One moment with a result (v pondelok): the perfective **chytili**. Chytali would only be trying.",
+    "t": "Один момент с результатом (v pondelok) — совершенный вид **chytili**. Chytali значило бы только попытки («ловили»)."
+  },
+  "b1-u8-l19.choice-bez-partnera.question": {
+    "en": "Which verb has no perfective partner?",
+    "t": "У какого глагола нет пары совершенного вида?"
+  },
+  "b1-u8-l19.choice-bez-partnera.why": {
+    "en": "**Vyhrážať sa** (to threaten) is only imperfective. Kradnúť has ukradnúť, chytať has chytiť.",
+    "t": "**Vyhrážať sa** (угрожать) — только несовершенного вида. У kradnúť есть ukradnúť, у chytať — chytiť."
+  },
+  "b1-u8-l19.build-zlodej-sa-vlamal.prompt": {
+    "en": "The thief broke into the cellar at night.",
+    "t": "Ночью вор вломился в подвал."
+  },
+  "b1-u8-l19.build-zlodej-sa-vlamal.traps": {
+    "en": [
+      "**Vlámať sa** always comes with sa: zlodej **sa** vlámal.",
+      "Breaking **into** a place is **do** + the genitive: do **pivnice**."
+    ],
+    "t": [
+      "**Vlámať sa** всегда с sa: zlodej **sa** vlámal.",
+      "Вломиться **в** какое-то место — **do** + родительный падеж: do **pivnice**."
+    ]
+  },
+  "b1-u8-l19.fill-e-shop-sa-mu.en": {
+    "en": "When Marek asked for his money back, the e-shop threatened him with a lawyer.",
+    "t": "Когда Марек требовал вернуть деньги, интернет-магазин угрожал ему адвокатом."
+  },
+  "b1-u8-l19.fill-e-shop-sa-mu.why": {
+    "en": "E-shop is masculine, so **vyhrážal**: vyhrážať sa takes sa, the person in the to-whom form (mu) and the threat in the with form (právnikom).",
+    "t": "E-shop мужского рода, поэтому **vyhrážal**: vyhrážať sa требует sa, лица в дательном падеже (mu) и угрозы в творительном (právnikom), как наше «угрожал ему адвокатом»."
+  },
+  "b1-u8-l19.build-ak-ho-nechytia.prompt": {
+    "en": "If they don't catch him, he'll go on stealing.",
+    "t": "Если его не поймают, он и дальше будет красть."
+  },
+  "b1-u8-l19.build-ak-ho-nechytia.traps": {
+    "en": [
+      "Bude takes only an imperfective: bude **kradnúť**. Never bude ukradnúť.",
+      "If they **don't** catch him: ne- + chytia, written as one word: **nechytia**."
+    ],
+    "t": [
+      "Bude сочетается только с несовершенным видом, как и у нас: bude **kradnúť**. Никогда bude ukradnúť.",
+      "Если его **не** поймают: ne- + chytia, пишется слитно: **nechytia**."
+    ]
+  },
+  "b1-u8-l19.fill-policia-v-lete-casto.en": {
+    "en": "In summer the police often arrest pickpockets at the station.",
+    "t": "Летом полиция часто арестовывает карманников на вокзале."
+  },
+  "b1-u8-l19.fill-policia-v-lete-casto.why": {
+    "en": "**Často** (often) means again and again, so the imperfective: **zatýka**. Zatkne would be one arrest, still to come.",
+    "t": "**Často** (часто) значит снова и снова, поэтому несовершенный вид: **zatýka**. Zatkne — это один арест, который ещё будет."
+  },
+  "b1-u8-l19.fill-cele-tyzdne-skryval.en": {
+    "en": "He kept the stolen bikes hidden in a garage for weeks.",
+    "t": "Украденные велосипеды он неделями прятал в гараже."
+  },
+  "b1-u8-l19.fill-cele-tyzdne-skryval.why": {
+    "en": "**Celé týždne** (for weeks) is a span of time, so the imperfective: **skrýval**.",
+    "t": "**Celé týždne** (неделями) — отрезок времени, поэтому несовершенный вид: **skrýval**."
+  },
+  "b1-u8-l19.fill-jej-vypoved-ho.en": {
+    "en": "Pani Bednárová's statement proved him guilty.",
+    "t": "Показания госпожи Беднаровой доказали его вину."
+  },
+  "b1-u8-l19.fill-jej-vypoved-ho.why": {
+    "en": "**Usvedčiť** (with u-) is to prove someone guilty, with the person as the object. Svedčiť is to testify, with proti: svedčila proti nemu.",
+    "t": "**Usvedčiť** (с u-) — доказать чью-то вину, уличить; человек — дополнение. Svedčiť — давать показания, с proti: svedčila proti nemu."
+  },
+  "b1-u8-l19.build-zlodej-utiekol-ale.prompt": {
+    "en": "The thief ran away, but they caught him.",
+    "t": "Вор сбежал, но его поймали."
+  },
+  "b1-u8-l19.build-zlodej-utiekol-ale.traps": {
+    "en": [
+      "He got away, a result: the perfective **utiekol**.",
+      "They managed to catch him, a result: **chytili**."
+    ],
+    "t": [
+      "Он сбежал — это результат, поэтому совершенный вид: **utiekol**.",
+      "Его удалось поймать — тоже результат: **chytili**."
+    ]
+  },
+  "b1-u8-l19.speak-uz-sme-ho-chytili.en": {
+    "en": "We've already caught him.",
+    "t": "Мы его уже поймали."
+  },
+  "b1-u8-l19.build-este-stale-hladaju.answers": {
+    "en": [
+      "They're still looking for the owners of the other bikes.",
+      "They are still looking for the owners of the other bikes.",
+      "They're still searching for the owners of the other bikes."
+    ],
+    "t": [
+      "Владельцев остальных велосипедов всё ещё ищут.",
+      "Всё ещё ищут владельцев остальных велосипедов.",
+      "Владельцев других велосипедов всё ещё ищут.",
+      "Они всё ещё ищут владельцев остальных велосипедов."
+    ]
+  },
+  "b1-u8-l19.build-este-stale-hladaju.distractors": {
+    "en": [
+      "already",
+      "thieves"
+    ],
+    "t": [
+      "уже",
+      "воров"
+    ]
+  },
+  "b1-u8-pisanie.titleEn": {
+    "en": "Written practice",
+    "t": "Письменная практика"
+  },
+  "b1-u8-pisanie.listen-bicykel-bol-zamknuty.en": {
+    "en": "The bike was locked in front of the building.",
+    "t": "Велосипед был заперт перед домом."
+  },
+  "b1-u8-pisanie.listen-musis-to-nahlasit.en": {
+    "en": "You have to report it to the police.",
+    "t": "Тебе нужно заявить об этом в полицию."
+  },
+  "b1-u8-pisanie.listen-potrebujem-potvrdenie.en": {
+    "en": "I need a confirmation of the theft for the insurance company.",
+    "t": "Мне нужна справка о краже для страховой компании."
+  },
+  "b1-u8-pisanie.listen-pani-bednarova-videla.en": {
+    "en": "Pani Bednárová saw a suspicious man.",
+    "t": "Госпожа Беднарова видела подозрительного мужчину."
+  },
+  "b1-u8-pisanie.listen-marek-si-dal.en": {
+    "en": "Marek had his card blocked.",
+    "t": "Марек попросил заблокировать ему карту."
+  },
+  "b1-u8-pisanie.listen-zlodej-bol-chyteny.en": {
+    "en": "The thief was caught by the police.",
+    "t": "Вор был пойман полицией."
+  },
+  "b1-u8-pisanie.listen-sud-ho-uznal.en": {
+    "en": "The court found him guilty.",
+    "t": "Суд признал его виновным."
+  },
+  "b1-u8-pisanie.listen-pozor-na-vreckarov.en": {
+    "en": "Watch out for pickpockets on the tram!",
+    "t": "Остерегайтесь карманников в трамвае!"
+  },
+  "b1-u8-l20.titleEn": {
+    "en": "Review",
+    "t": "Повторение"
+  },
+  "b1-u8-l20.match-kradez.pairs": {
+    "en": [
+      "theft",
+      "offender",
+      "court",
+      "victim",
+      "prison"
+    ],
+    "t": [
+      "кража",
+      "злоумышленник",
+      "суд",
+      "жертва",
+      "тюрьма"
+    ]
+  },
+  "b1-u8-l20.choice-prisla-som-nahlasit.question": {
+    "en": "Listen. Why has she come?",
+    "t": "Послушайте. Зачем она пришла?"
+  },
+  "b1-u8-l20.choice-prisla-som-nahlasit.options": {
+    "en": [
+      "To report a stolen bike",
+      "To buy a bike",
+      "To report a lost bike lock"
+    ],
+    "t": [
+      "Заявить о краже велосипеда",
+      "Купить велосипед",
+      "Заявить о потерянном велосипедном замке"
+    ]
+  },
+  "b1-u8-l20.fill-pridite-kedykolvek.en": {
+    "en": "Come any time, we're here all day.",
+    "t": "Приходите когда угодно, мы здесь весь день."
+  },
+  "b1-u8-l20.fill-pridite-kedykolvek.why": {
+    "en": "Any time at all: kedy + **-koľvek**. Niekedy is sometimes, nikdy never.",
+    "t": "Когда угодно: kedy + **-koľvek**. Niekedy — иногда, nikdy — никогда."
+  },
+  "b1-u8-l20.build-policajt-ma-poziadal.prompt": {
+    "en": "The officer asked me to come tomorrow. (a woman speaking)",
+    "t": "Полицейский попросил меня прийти завтра. (говорит женщина)"
+  },
+  "b1-u8-l20.build-policajt-ma-poziadal.traps": {
+    "en": [
+      "After **aby** comes the past form: aby som **prišla**.",
+      "A request is passed on with **aby**."
+    ],
+    "t": [
+      "После **aby** идёт форма прошедшего времени: aby som **prišla**.",
+      "Просьбу передают через **aby**."
+    ]
+  },
+  "b1-u8-l20.fill-pachatelia-boli-odsudeni.en": {
+    "en": "The offenders were sentenced to three years.",
+    "t": "Злоумышленники были приговорены к трём годам."
+  },
+  "b1-u8-l20.fill-pachatelia-boli-odsudeni.why": {
+    "en": "Páchatelia are men, so the plural participle takes **-í**: boli **odsúdení**.",
+    "t": "Páchatelia — мужчины, поэтому причастие во множественном числе на **-í**: boli **odsúdení**."
+  },
+  "b1-u8-l20.choice-formal-pistol.question": {
+    "en": "What's the formal word for pištoľ?",
+    "t": "Как официально называют pištoľ?"
+  },
+  "b1-u8-l20.fill-zlodeji-vykradli-auto.en": {
+    "en": "Thieves broke into the car and took a laptop.",
+    "t": "Воры вскрыли машину и забрали ноутбук."
+  },
+  "b1-u8-l20.fill-zlodeji-vykradli-auto.why": {
+    "en": "Taking things **from** a place, like a car, is **vykradnúť**. Ukradli auto would mean the car itself is gone.",
+    "t": "Взять вещи **из** какого-то места, например из машины, — **vykradnúť**. Ukradli auto значило бы, что пропала сама машина."
+  },
+  "b1-u8-l20.build-svedkyna-tvrdila.answers": {
+    "en": [
+      "The witness claimed that the offender was tall.",
+      "The witness claimed the offender was tall.",
+      "The witness claimed that the offender had been tall."
+    ],
+    "t": [
+      "Свидетельница утверждала, что злоумышленник был высоким.",
+      "Свидетельница утверждала, что злоумышленник был высокий.",
+      "Свидетельница утверждала, что преступник был высоким."
+    ]
+  },
+  "b1-u8-l20.build-svedkyna-tvrdila.distractors": {
+    "en": [
+      "admitted",
+      "bald"
+    ],
+    "t": [
+      "признала",
+      "лысым"
+    ]
+  },
+  "b1-u8-l20.fill-bicykel-bol-vrateny.en": {
+    "en": "The bike was returned to its owner.",
+    "t": "Велосипед был возвращён владелице."
+  },
+  "b1-u8-l20.fill-bicykel-bol-vrateny.why": {
+    "en": "Returned **to** someone: the to-whom form, **majiteľke**.",
+    "t": "Возвращён **кому**: дательный падеж, **majiteľke**."
+  },
+  "b1-u8-l20.speak-ja-som-ti-to-hovorila.en": {
+    "en": "I told you so!",
+    "t": "Я же тебе говорила!"
+  },
+  "b1-u8-l20.choice-ma-dlhe-prsty.question": {
+    "en": "Lucia says about someone: „Má dlhé prsty.“ What kind of person is he?",
+    "t": "Луция говорит о ком-то: „Má dlhé prsty.“ Что это за человек?"
+  },
+  "b1-u8-l20.choice-ma-dlhe-prsty.options": {
+    "en": [
+      "A thief",
+      "A pianist",
+      "A tall man"
+    ],
+    "t": [
+      "Вор",
+      "Пианист",
+      "Высокий мужчина"
+    ]
+  },
+  "b1-u8-l20.fill-este-stale-hladate.en": {
+    "en": "Are you still looking for my bike?",
+    "t": "Вы всё ещё ищете мой велосипед?"
+  },
+  "b1-u8-l20.fill-este-stale-hladate.why": {
+    "en": "**Ešte stále** goes with the imperfective: **hľadáte**.",
+    "t": "**Ešte stále** идёт с несовершенным видом: **hľadáte**."
+  },
+  "b1-u8-l20.build-marek-nie-je-prva.prompt": {
+    "en": "Marek isn't the first victim.",
+    "t": "Марек не первая жертва."
+  },
+  "b1-u8-l20.build-marek-nie-je-prva.traps": {
+    "en": [
+      "After **je**, the noun keeps its basic form: **obeť**.",
+      "Obeť is feminine, even for a man: **prvá** obeť."
+    ],
+    "t": [
+      "После **je** существительное остаётся в начальной форме: **obeť**.",
+      "Obeť женского рода, даже о мужчине, как наша «жертва»: **prvá** obeť."
+    ]
+  },
+  "b1-u8-l20.fill-proti-nemu-svedcili.en": {
+    "en": "Two witnesses testified against the man.",
+    "t": "Против мужчины дали показания двое свидетелей."
+  },
+  "b1-u8-l20.fill-proti-nemu-svedcili.why": {
+    "en": "Dvaja goes with the plural of men: svedok → **svedkovia**, like dvaja kamaráti.",
+    "t": "С dvaja — множественное число мужчин: svedok → **svedkovia**, как dvaja kamaráti."
+  },
+  "b1-u8-l20.choice-policajna-sprava.question": {
+    "en": "Which sentence would a police report use?",
+    "t": "Какую фразу использовали бы в полицейском протоколе?"
+  },
+  "b1-u8-l20.choice-policajna-sprava.why": {
+    "en": "Reports use the passive and formal words: **páchateľ**, zadržaný **políciou**. Friends say Chytili ho.",
+    "t": "В протоколах — пассив и официальные слова: **páchateľ**, zadržaný **políciou**. Друзья скажут Chytili ho."
+  },
+  "b1-u8-l20.build-film-je-o-zbojnikovi.answers": {
+    "en": [
+      "The film is about an outlaw who takes from the rich.",
+      "The film's about an outlaw who takes from the rich."
+    ],
+    "t": [
+      "Фильм о разбойнике, который отнимает у богатых.",
+      "Фильм рассказывает о разбойнике, который отнимает у богатых.",
+      "Этот фильм о разбойнике, который отнимает у богатых.",
+      "Фильм о разбойнике, который грабит богатых."
+    ]
+  },
+  "b1-u8-l20.build-film-je-o-zbojnikovi.distractors": {
+    "en": [
+      "poor"
+    ],
+    "t": [
+      "бедных"
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.titleEn": {
+    "en": "At half price",
+    "t": "За полцены"
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions": {
+    "en": [
+      "Why did Marek trust the e-shop?",
+      "Did Veronika have doubts about the e-shop before Marek paid?",
+      "Why didn't Marek pay the extra hundred euros?",
+      "What has Marek heard since about the good reviews?",
+      "Is it certain that Marek will get his money back?",
+      "Why does Marek write this post?"
+    ],
+    "t": [
+      "Почему Марек поверил интернет-магазину?",
+      "Сомневалась ли Вероника в интернет-магазине ещё до того, как Марек заплатил?",
+      "Почему Марек не стал платить ещё сто евро?",
+      "Что Марек узнал потом о хороших отзывах?",
+      "Точно ли Марек получит деньги обратно?",
+      "Зачем Марек пишет этот пост?"
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.0.options": {
+    "en": [
+      "Its website looked professional and had lots of good reviews.",
+      "It was the only shop that sold that coffee machine.",
+      "It promised to deliver the machine the next day."
+    ],
+    "t": [
+      "Сайт выглядел профессионально, и у него было много хороших отзывов.",
+      "Только этот магазин продавал такую кофемашину.",
+      "Магазин обещал доставить кофемашину на следующий день."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.2.options": {
+    "en": [
+      "Veronika told him it was a scam.",
+      "The bank had already blocked his card.",
+      "The e-shop had already disappeared."
+    ],
+    "t": [
+      "Вероника сказала ему, что это мошенничество.",
+      "Банк уже заблокировал ему карту.",
+      "Интернет-магазин уже исчез."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.3.options": {
+    "en": [
+      "People from the e-shop had written them.",
+      "Veronika had written them.",
+      "They were about a different coffee machine."
+    ],
+    "t": [
+      "Их написали люди из интернет-магазина.",
+      "Их написала Вероника.",
+      "Они были о другой кофемашине."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.5.options": {
+    "en": [
+      "To warn other people about offers that are too cheap.",
+      "To sell the coffee machine he bought online.",
+      "To say that Veronika was wrong."
+    ],
+    "t": [
+      "Чтобы предупредить других о слишком дешёвых предложениях.",
+      "Чтобы продать кофемашину, которую он купил в интернете.",
+      "Чтобы сказать, что Вероника была неправа."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.glosses": {
+    "en": [
+      "professional: as if made by people who know their job well"
+    ],
+    "t": [
+      "профессионально: как будто сделано людьми, которые хорошо знают своё дело"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.titleEn": {
+    "en": "The bikes are going back to their owners",
+    "t": "Велосипеды возвращаются к владельцам"
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions": {
+    "en": [
+      "How did the police arrange to meet the man?",
+      "Does the man admit that he stole the bikes?",
+      "How many bikes have the police given back to their owners so far?",
+      "How did the owner quoted in the article feel before she got her bike back?",
+      "Who is the end of the article for?",
+      "Can owners go to any police station they like?"
+    ],
+    "t": [
+      "Как полиция договорилась о встрече с мужчиной?",
+      "Признаёт ли мужчина, что украл велосипеды?",
+      "Сколько велосипедов полиция уже вернула владельцам?",
+      "Что чувствовала владелица, чьи слова приводятся в статье, пока ей не вернули велосипед?",
+      "Для кого написан конец статьи?",
+      "Могут ли владельцы прийти в любое отделение полиции?"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.0.options": {
+    "en": [
+      "An officer wrote to him that he wanted to buy a bike.",
+      "The witness asked him to come to Petržalka.",
+      "An officer phoned him and said he was from the police."
+    ],
+    "t": [
+      "Полицейский написал ему, что хочет купить велосипед.",
+      "Свидетельница попросила его прийти в Петржалку.",
+      "Полицейский позвонил ему и сказал, что он из полиции."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.2.options": {
+    "en": [
+      "twelve",
+      "more than thirty",
+      "none yet"
+    ],
+    "t": [
+      "двенадцать",
+      "больше тридцати",
+      "пока ни одного"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.3.options": {
+    "en": [
+      "She had given up hope of seeing it again.",
+      "She was sure the police would find it.",
+      "She didn't know her bike had been stolen."
+    ],
+    "t": [
+      "Она уже не надеялась его увидеть.",
+      "Она была уверена, что полиция его найдёт.",
+      "Она не знала, что её велосипед украли."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.4.options": {
+    "en": [
+      "People whose bikes were stolen in recent months",
+      "People who want to buy a cheap bike online",
+      "The witness who described the man"
+    ],
+    "t": [
+      "Для тех, у кого в последние месяцы украли велосипед",
+      "Для тех, кто хочет купить дешёвый велосипед в интернете",
+      "Для свидетельницы, которая описала мужчину"
+    ]
+  }
+}
