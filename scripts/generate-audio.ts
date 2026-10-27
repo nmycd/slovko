@@ -9,6 +9,9 @@
 //                                         # (old voice/model, removed phrases)
 //   npm run generate:audio -- --course a2 # the A2 course's audio (A1's without it)
 //   npm run generate:audio -- --readings  # only the reading texts, drafts too (no tiles or words)
+//   npm run generate:audio -- --budget 100000
+//                                         # stop at this many characters: phrases first, in
+//                                         # course order, then tiles and words with what's left
 //
 // The cache is every course's: --prune keeps what any course uses, whichever is named.
 //
@@ -83,12 +86,33 @@ async function main() {
   const unused = [...cached].filter((path) => !wanted.has(path));
   const characters = missing.reduce((n, text) => n + text.length, 0);
 
+  // --budget caps the whole run: the missing phrases in course order, so the earliest units
+  // come out whole, then tiles and words with what's left. Tiles and words wait while
+  // phrases are still missing.
+  const budget = value("--budget") ? Number(value("--budget")) : Infinity;
+  if (Number.isNaN(budget)) throw new Error("--budget takes a number of characters.");
+  const toVoice: string[] = [];
+  let phraseCharacters = 0;
+  for (const text of missing) {
+    if (phraseCharacters + text.length > budget) break;
+    toVoice.push(text);
+    phraseCharacters += text.length;
+  }
+  const phrasesLeft = missing.length - toVoice.length;
+
   console.log(`${files.course.level} · voice ${voiceId} · model ${ttsModel}`);
   if (phrasesStep) {
     console.log(`${phrases.length} phrases · ${phrases.length - missing.length} cached · ${missing.length} missing`);
     console.log(`characters to generate: ${characters.toLocaleString("en")}`);
+    if (phrasesLeft) {
+      console.log(
+        `within the budget: ${toVoice.length} phrases, ${phraseCharacters.toLocaleString("en")} characters; ` +
+          `${phrasesLeft} left for a later run, then tiles and words`,
+      );
+    }
     console.log(`unused clips in cache: ${unused.length}${prune ? " (will be deleted)" : ""}`);
   }
+  const tilesAndWords = !phrasesStep || !phrasesLeft;
   const tileOptions = {
     dryRun,
     prune,
@@ -98,11 +122,10 @@ async function main() {
     save: value("--save"),
     styles: styles(),
     revoice: args.has("--revoice"),
-    budget: value("--budget") ? Number(value("--budget")) : Infinity,
+    budget: budget - phraseCharacters,
     seed: value("--seed") ? Number(value("--seed")) : 1,
   };
   if (!Number.isInteger(tileOptions.seed)) throw new Error("--seed takes a whole number.");
-  if (Number.isNaN(tileOptions.budget)) throw new Error("--budget takes a number of characters.");
   const wordOptions = {
     dryRun,
     recut: tileOptions.recut,
@@ -112,6 +135,7 @@ async function main() {
     redo: value("--redo")?.split(",").filter(Boolean) ?? [],
   };
   if (dryRun) {
+    if (!tilesAndWords) return;
     if (only === null || only === "tiles") await generateTiles(allLessons, tileOptions);
     if (only === null || only === "words") await generateWords([...courseSingleWords[course]], wordOptions);
     return;
@@ -123,14 +147,14 @@ async function main() {
 
   let done = 0;
   let failed = 0;
-  const queue = [...missing];
+  const queue = [...toVoice];
 
   async function worker() {
     for (let text = queue.shift(); text !== undefined; text = queue.shift()) {
       try {
         await withRetries(() => cache.generateAndCache(text));
         done++;
-        console.log(`[${String(done).padStart(4)}/${missing.length}] ${text}`);
+        console.log(`[${String(done).padStart(4)}/${toVoice.length}] ${text}`);
       } catch (err) {
         failed++;
         console.error(`✗ ${text}: ${(err as Error).message}`);
@@ -145,8 +169,11 @@ async function main() {
   }
   if (phrasesStep) console.log(`\ngenerated ${done}, failed ${failed}`);
 
-  if (only === null || only === "tiles") failed += await generateTiles(allLessons, tileOptions);
-  if (only === null || only === "words") failed += await generateWords([...courseSingleWords[course]], wordOptions);
+  if (!tilesAndWords) console.log(`budget reached in the phrases: tiles and words wait for a later run`);
+  else {
+    if (only === null || only === "tiles") failed += await generateTiles(allLessons, tileOptions);
+    if (only === null || only === "words") failed += await generateWords([...courseSingleWords[course]], wordOptions);
+  }
   if (failed) process.exit(1);
 }
 
