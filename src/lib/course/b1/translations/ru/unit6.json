@@ -605,6 +605,62 @@
       "покупатель"
     ]
   },
+  "b1-u6-citanie-recenzie.titleEn": {
+    "en": "Reviews",
+    "t": "Отзывы"
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions": {
+    "en": [
+      "Why will Lucia buy her new headphones at the same shop?",
+      "Do Lucia and Michal feel the same about the shop now?",
+      "What does the shop offer Michal, and why?",
+      "Why could Jana's friend send her phone back when Jana couldn't?",
+      "Does the shop offer Jana a way round what she didn't like?"
+    ],
+    "t": [
+      "Почему Луция купит новые наушники в том же магазине?",
+      "Луция и Михал теперь одинаково относятся к магазину?",
+      "Что магазин предлагает Михалу и почему?",
+      "Почему подруга Яны смогла вернуть телефон, а Яна — нет?",
+      "Магазин предлагает Яне какой-то выход, раз ей что-то не понравилось?"
+    ]
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions.0.options": {
+    "en": [
+      "The staff were helpful, and she got her money back.",
+      "Her headphones were repaired within two weeks.",
+      "The shop gave her new headphones instead of her money."
+    ],
+    "t": [
+      "Персонал был отзывчивый, и ей вернули деньги.",
+      "Её наушники починили за две недели.",
+      "Магазин дал ей новые наушники вместо денег."
+    ]
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions.2.options": {
+    "en": [
+      "A repair he pays for, because his guarantee is over.",
+      "A free repair, because the washing machine cost so much.",
+      "His money back, because the washing machine is faulty."
+    ],
+    "t": [
+      "Платный ремонт, потому что гарантия уже закончилась.",
+      "Бесплатный ремонт, потому что стиральная машина стоила так дорого.",
+      "Возврат денег, потому что стиральная машина неисправна."
+    ]
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions.3.options": {
+    "en": [
+      "Her friend ordered hers online; Jana bought hers in the shop.",
+      "Jana's phone doesn't work, and her friend's does.",
+      "They bought different phones."
+    ],
+    "t": [
+      "Подруга заказала свой в интернете, а Яна купила в магазине.",
+      "Телефон Яны не работает, а у подруги работает.",
+      "Они купили разные телефоны."
+    ]
+  },
   "b1-u6-l4.titleEn": {
     "en": "An e-mail account",
     "t": "Электронная почта"
@@ -1263,6 +1319,84 @@
       "страховой полис"
     ]
   },
+  "b1-u6-citanie-prvy-email.titleEn": {
+    "en": "My first e-mail",
+    "t": "Моё первое электронное письмо"
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions": {
+    "en": [
+      "When did the rent reach pani Bednárová's account?",
+      "Now that the rent has come early, has pani Bednárová stopped worrying about her money in the bank?",
+      "Why is a repairman coming to the girls' flat?",
+      "Who will pay for the repair, and how?",
+      "Is the recipe in the attachment meant for Emma's mum?",
+      "What does pani Bednárová's husband think about e-mail?"
+    ],
+    "t": [
+      "Когда аренда пришла на счёт госпожи Беднаровой?",
+      "Аренда пришла раньше срока. Перестала ли госпожа Беднарова волноваться за свои деньги в банке?",
+      "Почему к девушкам в квартиру придёт мастер?",
+      "Кто заплатит за ремонт и как?",
+      "Рецепт во вложении — для мамы Эммы?",
+      "Что муж госпожи Беднаровой думает об электронной почте?"
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.0.options": {
+    "en": [
+      "On the 3rd, before the day Emma had given her.",
+      "On the 5th, just as Emma had said.",
+      "It hasn't arrived yet."
+    ],
+    "t": [
+      "Третьего числа, раньше, чем говорила Эмма.",
+      "Пятого, как и говорила Эмма.",
+      "Она ещё не пришла."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.2.options": {
+    "en": [
+      "Pán Bednár looked at the washing machine, but this time he couldn't fix it.",
+      "Pán Bednár hasn't had time to look at the washing machine.",
+      "Pán Bednár is away until Thursday."
+    ],
+    "t": [
+      "Пан Беднар посмотрел стиральную машину, но в этот раз не смог её починить.",
+      "У пана Беднара не было времени посмотреть стиральную машину.",
+      "Пана Беднара не будет до четверга."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.3.options": {
+    "en": [
+      "Pani Bednárová, in cash.",
+      "Pani Bednárová, by bank transfer.",
+      "Emma and Lucia, by bank transfer."
+    ],
+    "t": [
+      "Госпожа Беднарова, наличными.",
+      "Госпожа Беднарова, переводом.",
+      "Эмма и Луция, переводом."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.5.options": {
+    "en": [
+      "He said he didn't need it, but now he'd like an account too.",
+      "He has wanted an account of his own for a long time.",
+      "He still says he doesn't need it."
+    ],
+    "t": [
+      "Говорил, что она ему не нужна, а теперь тоже хочет свой ящик.",
+      "Он давно хочет свой собственный ящик.",
+      "Он по-прежнему говорит, что она ему не нужна."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.glosses": {
+    "en": [
+      "confused, not sure what to do (zmätený)"
+    ],
+    "t": [
+      "растерянная, не знающая, что делать (zmätený)"
+    ]
+  },
   "b1-u6-l8.titleEn": {
     "en": "Aspect pairs",
     "t": "Видовые пары"
@@ -1784,6 +1918,62 @@
       "пешеходный переход"
     ]
   },
+  "b1-u6-citanie-blog-instruktora.titleEn": {
+    "en": "The instructor writes",
+    "t": "Пишет инструктор"
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions": {
+    "en": [
+      "Did the instructor lose patience when parking took Lucia twenty minutes?",
+      "Which students does the instructor prefer, and why?",
+      "How has Lucia's driving changed in a month?",
+      "What does Lucia still have to learn?",
+      "Does the instructor think Lucia will manage what's left by the time she wants her licence?"
+    ],
+    "t": [
+      "Инструктор потерял терпение, когда Луция двадцать минут парковалась?",
+      "Каких учеников инструктор любит больше и почему?",
+      "Как за месяц изменилось вождение Луции?",
+      "Чему Луции ещё нужно научиться?",
+      "Инструктор считает, что Луция справится с остальным к тому времени, когда хочет получить права?"
+    ]
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions.1.options": {
+    "en": [
+      "Careful ones like Lucia: drivers who go too fast have accidents.",
+      "Brave ones like the young man: they aren't afraid of anything.",
+      "Neither: he finds both kinds just as hard to teach."
+    ],
+    "t": [
+      "Осторожных, как Луция: те, кто ездит слишком быстро, попадают в аварии.",
+      "Смелых, как тот молодой человек: они ничего не боятся.",
+      "Ни тех, ни других: и тех, и других ему одинаково трудно учить."
+    ]
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions.2.options": {
+    "en": [
+      "At first she braked at every crossroads; now she overtakes on the motorway with no trouble.",
+      "At first she drove too fast; now she brakes in good time.",
+      "At first she was calm; now she's nervous."
+    ],
+    "t": [
+      "Сначала тормозила перед каждым перекрёстком, а теперь без проблем обгоняет на автомагистрали.",
+      "Сначала ездила слишком быстро, а теперь вовремя тормозит.",
+      "Сначала была спокойной, а теперь нервничает."
+    ]
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions.3.options": {
+    "en": [
+      "parking",
+      "overtaking",
+      "filling up with petrol"
+    ],
+    "t": [
+      "парковаться",
+      "обгонять",
+      "заправлять машину"
+    ]
+  },
   "b1-u6-l10.titleEn": {
     "en": "A doctor today",
     "t": "Врач сегодня"
@@ -2136,6 +2326,60 @@
       "держать порядок",
       "ценить",
       "слушаться"
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.titleEn": {
+    "en": "Times are changing",
+    "t": "Времена меняются"
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions": {
+    "en": [
+      "Does Veronika see only bad changes in her work?",
+      "Why were pupils quiet in pani Horváthová's school days, as she sees it now?",
+      "Patients and students ask more questions today. How do the two women take it?",
+      "What does Veronika set against the long hours, in her advice?",
+      "Would pani Horváthová want students who disagree with her in her class?"
+    ],
+    "t": [
+      "Вероника видит в своей работе только плохие перемены?",
+      "Почему, как теперь считает госпожа Горватова, ученики в её школьные годы сидели тихо?",
+      "Пациенты и студенты сегодня задают больше вопросов. Как к этому относятся обе женщины?",
+      "Что Вероника в своём совете противопоставляет долгому рабочему дню?",
+      "Хотела бы госпожа Горватова видеть на своих занятиях студентов, которые с ней не согласны?"
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions.1.options": {
+    "en": [
+      "Not only out of respect: they were afraid of their teachers.",
+      "Only out of respect for their teachers."
+    ],
+    "t": [
+      "Не только из уважения: они боялись учителей.",
+      "Только из уважения к учителям."
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions.2.options": {
+    "en": [
+      "Veronika misses the old trust; pani Horváthová is glad of the change.",
+      "Both are glad of the change.",
+      "Both miss the old days."
+    ],
+    "t": [
+      "Веронике не хватает прежнего доверия, а госпожа Горватова рада переменам.",
+      "Обе рады переменам.",
+      "Обе скучают по старым временам."
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions.3.options": {
+    "en": [
+      "When you cure a patient, you know why you do the job.",
+      "Her patients' trust in their doctor.",
+      "More time for patients, thanks to computers."
+    ],
+    "t": [
+      "Когда вылечишь пациента, знаешь, зачем это делаешь.",
+      "Доверие пациентов к врачу.",
+      "Больше времени на пациентов благодаря компьютерам."
     ]
   },
   "b1-u6-l12.titleEn": {
@@ -5144,6 +5388,62 @@
       "Согласен, но…"
     ]
   },
+  "b1-u6-citanie-podnikatelsky-plan.titleEn": {
+    "en": "The business plan",
+    "t": "Бизнес-план"
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions": {
+    "en": [
+      "Why does Marek need a business plan?",
+      "Is Marek worried that there's nowhere to park at the bistro?",
+      "What do Emma's questions about lunch show?",
+      "Where does Emma stand on the bistro?",
+      "Does Marek agree to do it Emma's way?"
+    ],
+    "t": [
+      "Зачем Мареку бизнес-план?",
+      "Марека беспокоит, что у бистро негде парковаться?",
+      "Что показывают вопросы Эммы об обеде?",
+      "Что Эмма думает о бистро?",
+      "Марек соглашается сделать так, как говорит Эмма?"
+    ]
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions.0.options": {
+    "en": [
+      "Veronika wants one, and the bank won't lend him money without one.",
+      "Only the bank asks for one.",
+      "Lucia told him to write one."
+    ],
+    "t": [
+      "Его хочет Вероника, а без него банк не даст кредит.",
+      "Его требует только банк.",
+      "Луция велела ему его написать."
+    ]
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions.2.options": {
+    "en": [
+      "Marek knows roughly what a lunch will cost, but not how many he must sell.",
+      "Marek has no idea what a lunch will cost.",
+      "Marek has already worked out all his numbers."
+    ],
+    "t": [
+      "Марек примерно знает, сколько будет стоить обед, но не знает, сколько обедов должен продать.",
+      "Марек понятия не имеет, сколько будет стоить обед.",
+      "Марек уже всё подсчитал."
+    ]
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions.3.options": {
+    "en": [
+      "She thinks it's not a bad idea, but like Veronika she wants the numbers first.",
+      "She's against the bistro.",
+      "She's as sure as Lucia that it will work."
+    ],
+    "t": [
+      "Она считает идею неплохой, но, как и Вероника, хочет сначала цифры.",
+      "Она против бистро.",
+      "Она, как и Луция, уверена, что всё получится."
+    ]
+  },
   "b1-u6-l23.titleEn": {
     "en": "Employee or self-employed?",
     "t": "Сотрудник или предприниматель?"
@@ -5806,6 +6106,84 @@
     "en": "Money doesn't grow on trees.",
     "t": "Деньги с неба не падают."
   },
+  "b1-u6-citanie-co-dalej.titleEn": {
+    "en": "What next?",
+    "t": "Что дальше?"
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions": {
+    "en": [
+      "Did Emma take the contract because she had no other choice?",
+      "In what order did things happen for Marek?",
+      "What is Marek ready to do without that Emma said she needed?",
+      "Will Emma and Lucia be able to walk to the bistro?",
+      "How has Veronika's attitude to the bistro changed?",
+      "Which of the two does Lucia think made the better choice?"
+    ],
+    "t": [
+      "Эмма выбрала трудовой договор, потому что у неё не было другого выбора?",
+      "В каком порядке всё происходило у Марека?",
+      "Без чего Марек готов обойтись, хотя Эмме это, по её словам, необходимо?",
+      "Смогут ли Эмма и Луция ходить в бистро пешком?",
+      "Как изменилось отношение Вероники к бистро?",
+      "Кто из двоих, по мнению Луции, сделал лучший выбор?"
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.1.options": {
+    "en": [
+      "the business plan, then the loan, then his notice",
+      "his notice, then the business plan, then the loan",
+      "the loan, then the business plan, then his notice"
+    ],
+    "t": [
+      "бизнес-план, потом кредит, потом увольнение",
+      "увольнение, потом бизнес-план, потом кредит",
+      "кредит, потом бизнес-план, потом увольнение"
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.2.options": {
+    "en": [
+      "Security: a salary every month and paid holidays.",
+      "Freedom to set his own working hours.",
+      "Help with the business plan."
+    ],
+    "t": [
+      "Без стабильности: зарплаты каждый месяц и оплачиваемого отпуска.",
+      "Без свободы самому устанавливать рабочее время.",
+      "Без помощи с бизнес-планом."
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.4.options": {
+    "en": [
+      "She had doubts at first; now she has accepted it and tries out recipes with Marek.",
+      "She was thrilled at first; now she has doubts.",
+      "She had doubts at first, and she still won't hear of it."
+    ],
+    "t": [
+      "Сначала она сомневалась, а теперь смирилась и пробует с Мареком рецепты.",
+      "Сначала она была в восторге, а теперь сомневается.",
+      "Сначала она сомневалась и до сих пор слышать об этом не хочет."
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.5.options": {
+    "en": [
+      "Both of them: each knows what they need.",
+      "Emma, because she'll have security.",
+      "Marek, because he'll be his own boss."
+    ],
+    "t": [
+      "Оба: каждый знает, что ему нужно.",
+      "Эмма, потому что у неё будет стабильность.",
+      "Марек, потому что он будет сам себе хозяином."
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.glosses": {
+    "en": [
+      "will get going, will start doing well (rozbehnúť sa, of a business)"
+    ],
+    "t": [
+      "пойдёт, начнёт приносить доход (rozbehnúť sa — о бизнесе)"
+    ]
+  },
   "b1-u6-l26.titleEn": {
     "en": "Review",
     "t": "Повторение"
@@ -5990,162 +6368,6 @@
       "Прислать ему цифры за апрель.",
       "Прийти на совещание во вторник.",
       "Позвонить ему в среду в девять."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.titleEn": {
-    "en": "My first e-mail",
-    "t": "Моё первое электронное письмо"
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions": {
-    "en": [
-      "When did the rent reach pani Bednárová's account?",
-      "Now that the rent has come early, has pani Bednárová stopped worrying about her money in the bank?",
-      "Why is a repairman coming to the girls' flat?",
-      "Who will pay for the repair, and how?",
-      "Is the recipe in the attachment meant for Emma's mum?",
-      "What does pani Bednárová's husband think about e-mail?"
-    ],
-    "t": [
-      "Когда аренда пришла на счёт госпожи Беднаровой?",
-      "Аренда пришла раньше срока. Перестала ли госпожа Беднарова волноваться за свои деньги в банке?",
-      "Почему к девушкам в квартиру придёт мастер?",
-      "Кто заплатит за ремонт и как?",
-      "Рецепт во вложении — для мамы Эммы?",
-      "Что муж госпожи Беднаровой думает об электронной почте?"
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.0.options": {
-    "en": [
-      "On the 3rd, before the day Emma had given her.",
-      "On the 5th, just as Emma had said.",
-      "It hasn't arrived yet."
-    ],
-    "t": [
-      "Третьего числа, раньше, чем говорила Эмма.",
-      "Пятого, как и говорила Эмма.",
-      "Она ещё не пришла."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.2.options": {
-    "en": [
-      "Pán Bednár looked at the washing machine, but this time he couldn't fix it.",
-      "Pán Bednár hasn't had time to look at the washing machine.",
-      "Pán Bednár is away until Thursday."
-    ],
-    "t": [
-      "Пан Беднар посмотрел стиральную машину, но в этот раз не смог её починить.",
-      "У пана Беднара не было времени посмотреть стиральную машину.",
-      "Пана Беднара не будет до четверга."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.3.options": {
-    "en": [
-      "Pani Bednárová, in cash.",
-      "Pani Bednárová, by bank transfer.",
-      "Emma and Lucia, by bank transfer."
-    ],
-    "t": [
-      "Госпожа Беднарова, наличными.",
-      "Госпожа Беднарова, переводом.",
-      "Эмма и Луция, переводом."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.5.options": {
-    "en": [
-      "He said he didn't need it, but now he'd like an account too.",
-      "He has wanted an account of his own for a long time.",
-      "He still says he doesn't need it."
-    ],
-    "t": [
-      "Говорил, что она ему не нужна, а теперь тоже хочет свой ящик.",
-      "Он давно хочет свой собственный ящик.",
-      "Он по-прежнему говорит, что она ему не нужна."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.glosses": {
-    "en": [
-      "confused, not sure what to do (zmätený)"
-    ],
-    "t": [
-      "растерянная, не знающая, что делать (zmätený)"
-    ]
-  },
-  "b1-u6-citanie-co-dalej.titleEn": {
-    "en": "What next?",
-    "t": "Что дальше?"
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions": {
-    "en": [
-      "Did Emma take the contract because she had no other choice?",
-      "In what order did things happen for Marek?",
-      "What is Marek ready to do without that Emma said she needed?",
-      "Will Emma and Lucia be able to walk to the bistro?",
-      "How has Veronika's attitude to the bistro changed?",
-      "Which of the two does Lucia think made the better choice?"
-    ],
-    "t": [
-      "Эмма выбрала трудовой договор, потому что у неё не было другого выбора?",
-      "В каком порядке всё происходило у Марека?",
-      "Без чего Марек готов обойтись, хотя Эмме это, по её словам, необходимо?",
-      "Смогут ли Эмма и Луция ходить в бистро пешком?",
-      "Как изменилось отношение Вероники к бистро?",
-      "Кто из двоих, по мнению Луции, сделал лучший выбор?"
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.1.options": {
-    "en": [
-      "the business plan, then the loan, then his notice",
-      "his notice, then the business plan, then the loan",
-      "the loan, then the business plan, then his notice"
-    ],
-    "t": [
-      "бизнес-план, потом кредит, потом увольнение",
-      "увольнение, потом бизнес-план, потом кредит",
-      "кредит, потом бизнес-план, потом увольнение"
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.2.options": {
-    "en": [
-      "Security: a salary every month and paid holidays.",
-      "Freedom to set his own working hours.",
-      "Help with the business plan."
-    ],
-    "t": [
-      "Без стабильности: зарплаты каждый месяц и оплачиваемого отпуска.",
-      "Без свободы самому устанавливать рабочее время.",
-      "Без помощи с бизнес-планом."
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.4.options": {
-    "en": [
-      "She had doubts at first; now she has accepted it and tries out recipes with Marek.",
-      "She was thrilled at first; now she has doubts.",
-      "She had doubts at first, and she still won't hear of it."
-    ],
-    "t": [
-      "Сначала она сомневалась, а теперь смирилась и пробует с Мареком рецепты.",
-      "Сначала она была в восторге, а теперь сомневается.",
-      "Сначала она сомневалась и до сих пор слышать об этом не хочет."
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.5.options": {
-    "en": [
-      "Both of them: each knows what they need.",
-      "Emma, because she'll have security.",
-      "Marek, because he'll be his own boss."
-    ],
-    "t": [
-      "Оба: каждый знает, что ему нужно.",
-      "Эмма, потому что у неё будет стабильность.",
-      "Марек, потому что он будет сам себе хозяином."
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.glosses": {
-    "en": [
-      "will get going, will start doing well (rozbehnúť sa, of a business)"
-    ],
-    "t": [
-      "пойдёт, начнёт приносить доход (rozbehnúť sa — о бизнесе)"
     ]
   }
 }

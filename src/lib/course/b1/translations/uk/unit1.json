@@ -387,6 +387,76 @@
       "весілля"
     ]
   },
+  "b1-u1-citanie-fotky-z-promocie.titleEn": {
+    "en": "Photos from the graduation",
+    "t": "Фото з вручення дипломів"
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions": {
+    "en": [
+      "Why did Lucia keep telling people the seat next to her was taken?",
+      "Why did the woman in front of them ask for quiet?",
+      "Does Lucia agree with the man behind them?",
+      "Who wasn't at the graduation?",
+      "How has Martina's view of her chances changed?",
+      "Does Martina mean to prove the man behind them wrong?"
+    ],
+    "t": [
+      "Чому Луція весь час казала людям, що місце біля неї зайняте?",
+      "Чому жінка перед ними попросила тиші?",
+      "Луція погоджується з чоловіком, який сидів позаду них?",
+      "Кого не було на врученні дипломів?",
+      "Як змінилося те, що Мартіна думає про свої шанси?",
+      "Мартіна хоче довести чоловікові, який сидів позаду них, що він помиляється?"
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.0.options": {
+    "en": [
+      "She was keeping it for Marek, who was late.",
+      "Emma was sitting there.",
+      "It was for Tomáš."
+    ],
+    "t": [
+      "Вона тримала його для Марека, який запізнювався.",
+      "Там сиділа Емма.",
+      "Воно було для Томаша."
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.1.options": {
+    "en": [
+      "Lucia had just spoken to Marek when he arrived.",
+      "Martina had just got her diploma.",
+      "The man behind them was talking about journalists."
+    ],
+    "t": [
+      "Луція щойно щось сказала Марекові, коли той прийшов.",
+      "Мартіна щойно отримала диплом.",
+      "Чоловік позаду них говорив про журналістів."
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.3.options": {
+    "en": [
+      "Tomáš",
+      "Marek",
+      "Emma"
+    ],
+    "t": [
+      "Томаша",
+      "Марека",
+      "Емми"
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.4.options": {
+    "en": [
+      "At the ceremony she was unsure; now she believes she'll manage.",
+      "At the ceremony she was sure; now she has doubts.",
+      "She has never had any doubts."
+    ],
+    "t": [
+      "На врученні вона не була впевнена, а тепер вірить, що впорається.",
+      "На врученні вона була впевнена, а тепер сумнівається.",
+      "Вона ніколи не сумнівалася."
+    ]
+  },
   "b1-u1-l3.titleEn": {
     "en": "An article for Bodka",
     "t": "Стаття для журналу «Бодка»"
@@ -1446,6 +1516,84 @@
   "b1-u1-l7.speak-v-juni-mame-statnice.en": {
     "en": "We've got our state exams in June.",
     "t": "У червні в нас державні іспити."
+  },
+  "b1-u1-citanie-tri-slova.titleEn": {
+    "en": "Three words",
+    "t": "Три слова"
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions": {
+    "en": [
+      "Why didn't Emma know at first that she needed a pass for her coursework before an exam?",
+      "What did Emma think a docent was, and what is a docent really?",
+      "Has Emma taken exams like the state exams in Ireland?",
+      "What will Emma do first in June?",
+      "Did someone help Emma when she was new?",
+      "What is the point of Emma's column?"
+    ],
+    "t": [
+      "Чому Емма спершу не знала, що перед іспитом їй потрібен залік?",
+      "Ким Емма вважала доцента і хто такий доцент насправді?",
+      "Емма складала в Ірландії щось схоже на державні іспити?",
+      "Що Емма зробить у червні найперше?",
+      "Коли Емма була новенькою, їй хтось допоміг?",
+      "Навіщо Емма написала цю колонку?"
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.0.options": {
+    "en": [
+      "Her university in Dublin had exams, but no such passes.",
+      "She had never taken an exam before.",
+      "Lucia told her too late."
+    ],
+    "t": [
+      "В її університеті в Дубліні були іспити, але не заліки.",
+      "Вона ще ніколи не складала іспитів.",
+      "Луція сказала їй про це надто пізно."
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.1.options": {
+    "en": [
+      "She thought he was a medical doctor; he teaches at the university and does research.",
+      "She thought he taught at a university; he is really a medical doctor.",
+      "She thought he was a student; he is really the dean."
+    ],
+    "t": [
+      "Думала, що це лікар; а він викладає в університеті й займається дослідженнями.",
+      "Думала, що він викладає в університеті; а насправді це лікар.",
+      "Думала, що це студент; а насправді це декан."
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.3.options": {
+    "en": [
+      "Defend her bachelor's thesis",
+      "Take an exam on everything she has learned",
+      "Get her bachelor's title"
+    ],
+    "t": [
+      "Захистить бакалаврську роботу",
+      "Складе іспит з усього, що вивчила",
+      "Отримає ступінь бакалавра"
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.5.options": {
+    "en": [
+      "To tell new students not to be afraid to ask.",
+      "To explain how exams work in Ireland.",
+      "To say that Slovak universities are too hard."
+    ],
+    "t": [
+      "Щоб сказати новим студентам, що не треба боятися питати.",
+      "Щоб пояснити, як складають іспити в Ірландії.",
+      "Щоб сказати, що словацькі університети надто складні."
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.glosses": {
+    "en": [
+      "luckily (šťastie = luck)"
+    ],
+    "t": [
+      "на щастя (šťastie — щастя)"
+    ]
   },
   "b1-u1-l8.titleEn": {
     "en": "I'm looking for a job",
@@ -2607,6 +2755,74 @@
   "b1-u1-l12.speak-chcem-sa-zaevidovat.en": {
     "en": "I'd like to register at the job centre.",
     "t": "Я хочу стати на облік у центрі зайнятості."
+  },
+  "b1-u1-citanie-co-po-promocii.titleEn": {
+    "en": "What comes after graduation?",
+    "t": "Що після вручення дипломів?"
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
+    "en": [
+      "Did Martina get the job after her first interview?",
+      "How long did Martina wait at the job centre on Monday?",
+      "Why couldn't Martina register on Monday?",
+      "Is Martina confident that she'll find a job?",
+      "According to Martina, what does a student job give you?"
+    ],
+    "t": [
+      "Мартіна отримала роботу після першої співбесіди?",
+      "Скільки Мартіна чекала в центрі зайнятості в понеділок?",
+      "Чому Мартіна не змогла стати на облік у понеділок?",
+      "Мартіна впевнена, що знайде роботу?",
+      "Що, за словами Мартіни, дає підробіток?"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
+    "en": [
+      "almost two hours",
+      "about ten minutes",
+      "the whole day"
+    ],
+    "t": [
+      "майже дві години",
+      "хвилин десять",
+      "цілий день"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
+    "en": [
+      "She didn't have her school-leaving certificate with her.",
+      "She didn't have her ID card with her.",
+      "The job centre was closed."
+    ],
+    "t": [
+      "Вона не мала з собою атестата.",
+      "Вона не мала з собою посвідчення особи.",
+      "Центр зайнятості був зачинений."
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+    "en": [
+      "money and experience",
+      "money, but no experience",
+      "neither money nor experience"
+    ],
+    "t": [
+      "гроші й досвід",
+      "гроші, але не досвід",
+      "ні грошей, ні досвіду"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
+    "en": [
+      "would advise (poradiť = to give advice)",
+      "a few",
+      "experience: what you learn by doing something yourself"
+    ],
+    "t": [
+      "порадила б (poradiť — порадити)",
+      "кілька",
+      "досвід: те, чого вчишся, коли робиш щось сам"
+    ]
   },
   "b1-u1-viete-kde.titleEn": {
     "en": "Do you know where…?",
@@ -3900,6 +4116,48 @@
       "роботу"
     ]
   },
+  "b1-u1-citanie-list-do-radia.titleEn": {
+    "en": "A letter to the radio station",
+    "t": "Лист на радіо"
+  },
+  "b1-u1-citanie-list-do-radia.read-list-do-radia.questions": {
+    "en": [
+      "How does Martina answer the ad's wish for experience in the field?",
+      "Is Martina still reporting for the student radio?",
+      "Does Martina already know the radio's programmes?",
+      "Martina would like to make interviews like the radio's, with young people from all over Europe. What would help her?"
+    ],
+    "t": [
+      "В оголошенні вітається досвід роботи за фахом. Як Мартіна на це відповідає?",
+      "Мартіна й досі працює репортеркою на студентському радіо?",
+      "Мартіна вже знає передачі цього радіо?",
+      "Мартіна хотіла б робити такі інтерв'ю, як на цьому радіо, — з молоддю з усієї Європи. Що їй у цьому допомогло б?"
+    ]
+  },
+  "b1-u1-citanie-list-do-radia.read-list-do-radia.questions.0.options": {
+    "en": [
+      "She has had no job with a contract yet, but she reported for the student radio for two years.",
+      "She has two years' experience with a contract at a radio station.",
+      "She has no experience of radio at all."
+    ],
+    "t": [
+      "Роботи за договором у неї ще не було, але два роки вона була репортеркою студентського радіо.",
+      "Вона має два роки досвіду роботи на радіо за договором.",
+      "Вона не має жодного досвіду роботи на радіо."
+    ]
+  },
+  "b1-u1-citanie-list-do-radia.read-list-do-radia.questions.3.options": {
+    "en": [
+      "She has made interviews before, also with students from abroad, and she speaks German and English.",
+      "She has worked for a radio station with a contract.",
+      "She studied in Vienna for two years."
+    ],
+    "t": [
+      "Вона вже робила інтерв'ю, зокрема з іноземними студентами, і говорить німецькою та англійською.",
+      "Вона працювала на радіо за договором.",
+      "Вона два роки навчалася у Відні."
+    ]
+  },
   "b1-u1-l17.titleEn": {
     "en": "An interview with Mr Hudák",
     "t": "Співбесіда в пана Гудака"
@@ -4255,6 +4513,84 @@
   "b1-u1-l18.speak-dvadsat-deka-sunky.en": {
     "en": "Two hundred grams of ham, please.",
     "t": "Двісті грамів шинки, будь ласка."
+  },
+  "b1-u1-citanie-preco-prave-emma.titleEn": {
+    "en": "Why Emma?",
+    "t": "Чому саме Емма?"
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions": {
+    "en": [
+      "Why didn't the man with five years' experience get the job?",
+      "Did Mr Hudák know how the young man in the suit had behaved at reception?",
+      "Why didn't the other woman candidate get the job?",
+      "When did Mr Hudák call Emma, and why then?",
+      "What will Emma write on the form instead of a birth number?",
+      "Does Petra think Emma will make Mr Hudák's days easier?"
+    ],
+    "t": [
+      "Чому роботу не отримав кандидат із п'ятьма роками досвіду?",
+      "Пан Гудак знав, як молодий чоловік у костюмі поводився на рецепції?",
+      "Чому роботу не отримала інша кандидатка?",
+      "Коли пан Гудак зателефонував Еммі і чому саме тоді?",
+      "Що Емма напише в анкеті замість персонального номера?",
+      "Петра вважає, що Емма полегшить панові Гудаку життя?"
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.0.options": {
+    "en": [
+      "He wanted full-time work and twice the pay, but the job is twenty hours a week.",
+      "He hadn't greeted Petra at reception.",
+      "He could only start in January."
+    ],
+    "t": [
+      "Він хотів повну ставку й удвічі більшу зарплату, а робота — на двадцять годин на тиждень.",
+      "Він не привітався з Петрою на рецепції.",
+      "Він міг почати лише в січні."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.2.options": {
+    "en": [
+      "She could only start in January, and Mr Hudák needs someone now.",
+      "She wanted to earn twice as much.",
+      "She hadn't greeted Petra at reception."
+    ],
+    "t": [
+      "Вона могла почати лише в січні, а панові Гудаку хтось потрібен уже зараз.",
+      "Вона хотіла заробляти вдвічі більше.",
+      "Вона не привіталася з Петрою на рецепції."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.3.options": {
+    "en": [
+      "On Wednesday: he was afraid someone else would take her on.",
+      "On Friday, as he had told her.",
+      "On Thursday, when she came to sign her contract."
+    ],
+    "t": [
+      "У середу: боявся, що її візьме на роботу хтось інший.",
+      "У п'ятницю, як він їй і обіцяв.",
+      "У четвер, коли вона прийшла підписати договір."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.4.options": {
+    "en": [
+      "Her passport number",
+      "Her account number",
+      "Nothing: she'll leave it empty."
+    ],
+    "t": [
+      "Номер паспорта",
+      "Номер рахунку",
+      "Нічого: залишить поле порожнім."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.glosses": {
+    "en": [
+      "parental (na rodičovskej dovolenke = on parental leave)"
+    ],
+    "t": [
+      "батьківська (na rodičovskej dovolenke — у відпустці по догляду за дитиною)"
+    ]
   },
   "b1-u1-l19.titleEn": {
     "en": "At the foreign police",
@@ -4793,6 +5129,72 @@
     "en": "What's your account number?",
     "t": "Який у вас номер рахунку?"
   },
+  "b1-u1-citanie-email-martine.titleEn": {
+    "en": "An e-mail to Martina",
+    "t": "Лист Мартіні"
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions": {
+    "en": [
+      "How much did Emma change in Martina's cover letter?",
+      "Was Emma the only woman Mr Hudák invited for an interview?",
+      "Was Emma nervous before her interview?",
+      "How long did Emma wait for Mr Hudák's answer after her interview?",
+      "Who waited longer at an office?",
+      "Does Emma already know when Martina's interview is?"
+    ],
+    "t": [
+      "Скільки Емма змінила в мотиваційному листі Мартіни?",
+      "Емма була єдиною жінкою, яку пан Гудак запросив на співбесіду?",
+      "Емма нервувала перед співбесідою?",
+      "Скільки Емма чекала на відповідь пана Гудака після співбесіди?",
+      "Хто довше чекав в установі?",
+      "Емма вже знає, коли в Мартіни співбесіда?"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
+    "en": [
+      "only two words",
+      "almost all of it",
+      "nothing at all"
+    ],
+    "t": [
+      "лише два слова",
+      "майже все",
+      "зовсім нічого"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
+    "en": [
+      "about a day",
+      "until Friday",
+      "a whole week"
+    ],
+    "t": [
+      "близько доби",
+      "до п'ятниці",
+      "цілий тиждень"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
+    "en": [
+      "Martina, at the job centre",
+      "Emma, at the foreign police",
+      "Neither: they waited just as long"
+    ],
+    "t": [
+      "Мартіна, у центрі зайнятості",
+      "Емма, у поліції у справах іноземців",
+      "Ніхто: вони чекали однаково довго"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.glosses": {
+    "en": [
+      "parental (na rodičovskej dovolenke = on parental leave)"
+    ],
+    "t": [
+      "батьківська (na rodičovskej dovolenke — у відпустці по догляду за дитиною)"
+    ]
+  },
   "b1-u1-l21.titleEn": {
     "en": "Review",
     "t": "Повторення"
@@ -4986,140 +5388,6 @@
       "Озиватися.",
       "Зателефонувати на радіостанцію.",
       "Прийти в офіс."
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.titleEn": {
-    "en": "What comes after graduation?",
-    "t": "Що після вручення дипломів?"
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
-    "en": [
-      "Did Martina get the job after her first interview?",
-      "How long did Martina wait at the job centre on Monday?",
-      "Why couldn't Martina register on Monday?",
-      "Is Martina confident that she'll find a job?",
-      "According to Martina, what does a student job give you?"
-    ],
-    "t": [
-      "Мартіна отримала роботу після першої співбесіди?",
-      "Скільки Мартіна чекала в центрі зайнятості в понеділок?",
-      "Чому Мартіна не змогла стати на облік у понеділок?",
-      "Мартіна впевнена, що знайде роботу?",
-      "Що, за словами Мартіни, дає підробіток?"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
-    "en": [
-      "almost two hours",
-      "about ten minutes",
-      "the whole day"
-    ],
-    "t": [
-      "майже дві години",
-      "хвилин десять",
-      "цілий день"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
-    "en": [
-      "She didn't have her school-leaving certificate with her.",
-      "She didn't have her ID card with her.",
-      "The job centre was closed."
-    ],
-    "t": [
-      "Вона не мала з собою атестата.",
-      "Вона не мала з собою посвідчення особи.",
-      "Центр зайнятості був зачинений."
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
-    "en": [
-      "money and experience",
-      "money, but no experience",
-      "neither money nor experience"
-    ],
-    "t": [
-      "гроші й досвід",
-      "гроші, але не досвід",
-      "ні грошей, ні досвіду"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
-    "en": [
-      "would advise (poradiť = to give advice)",
-      "a few",
-      "experience: what you learn by doing something yourself"
-    ],
-    "t": [
-      "порадила б (poradiť — порадити)",
-      "кілька",
-      "досвід: те, чого вчишся, коли робиш щось сам"
-    ]
-  },
-  "b1-u1-citanie-email-martine.titleEn": {
-    "en": "An e-mail to Martina",
-    "t": "Лист Мартіні"
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions": {
-    "en": [
-      "How much did Emma change in Martina's cover letter?",
-      "Was Emma the only woman Mr Hudák invited for an interview?",
-      "Was Emma nervous before her interview?",
-      "How long did Emma wait for Mr Hudák's answer after her interview?",
-      "Who waited longer at an office?",
-      "Does Emma already know when Martina's interview is?"
-    ],
-    "t": [
-      "Скільки Емма змінила в мотиваційному листі Мартіни?",
-      "Емма була єдиною жінкою, яку пан Гудак запросив на співбесіду?",
-      "Емма нервувала перед співбесідою?",
-      "Скільки Емма чекала на відповідь пана Гудака після співбесіди?",
-      "Хто довше чекав в установі?",
-      "Емма вже знає, коли в Мартіни співбесіда?"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
-    "en": [
-      "only two words",
-      "almost all of it",
-      "nothing at all"
-    ],
-    "t": [
-      "лише два слова",
-      "майже все",
-      "зовсім нічого"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
-    "en": [
-      "about a day",
-      "until Friday",
-      "a whole week"
-    ],
-    "t": [
-      "близько доби",
-      "до п'ятниці",
-      "цілий тиждень"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
-    "en": [
-      "Martina, at the job centre",
-      "Emma, at the foreign police",
-      "Neither: they waited just as long"
-    ],
-    "t": [
-      "Мартіна, у центрі зайнятості",
-      "Емма, у поліції у справах іноземців",
-      "Ніхто: вони чекали однаково довго"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.glosses": {
-    "en": [
-      "parental (na rodičovskej dovolenke = on parental leave)"
-    ],
-    "t": [
-      "батьківська (na rodičovskej dovolenke — у відпустці по догляду за дитиною)"
     ]
   }
 }

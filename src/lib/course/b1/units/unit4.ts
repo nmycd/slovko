@@ -1294,6 +1294,80 @@ export const unit4: Unit = {
         },
       ],
     },
+    // Graded reading (draft): Veronika answers Bodka's lifestyle poll with a column: her night
+    // shift on the ice (l7), half her patients needn't have come, Emma's flu jab (l8), small
+    // steps. Knows l1–l8: nothing of Rača, Bara, the house rules or the team-building.
+    {
+      id: "b1-u4-citanie-po-nocnej",
+      title: "Po nočnej",
+      titleEn: "After the night shift",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-po-nocnej",
+          type: "read",
+          title: "Po nočnej",
+          text: [
+            "Na našu anketu o zdravom životnom štýle odpovedá lekárka Veronika, ktorá pracuje v nemocnici.",
+            "Minulý týždeň som mala nočnú a večer začalo mrznúť.",
+            "Do rána sme mali osem úrazov, lebo ľudia padali na ľade.",
+            "Jedna študentka sa ponáhľala na autobus a zlomila si ruku.",
+            "Jeden pán sa na ulici pozeral do mobilu, a keď spadol, mal na hlave veľkú ranu.",
+            "Rana veľmi krvácala, ale stačilo ju ošetriť a dať na ňu obväz.",
+            "Horšie to bolo s jedným lyžiarom, ktorý mal v noci operáciu kolena.",
+            "Ráno som išla domov veľmi pomaly a pozerala som sa pod nohy.",
+            "Myslela som na to, že polovica mojich pacientov k nám vôbec nemusela prísť.",
+            "Študentke by stačilo, keby odišla z domu o päť minút skôr.",
+            "A pánovi by stačilo, keby si správy prečítal doma.",
+            "Preto svojim pacientom stále hovorím: prevencia je lepšia ako liečba.",
+            "A nie sú to len úrazy, v januári je v nemocnici aj veľa ľudí s chrípkou.",
+            "Moja kamarátka Emma má v januári tri skúšky a hovorila, že na očkovanie nemá čas.",
+            "Nakoniec sa dala zaočkovať a celé to trvalo desať minút.",
+            "Keby dostala chrípku, bola by týždeň v posteli a skúšky by nezvládla.",
+            "V ankete ste písali, že nemáte čas na pohyb ani na spánok.",
+            "Rozumiem vám, aj ja mám veľa práce a málo spánku.",
+            "Ale stres, káva a málo spánku škodia zdraviu pomaly, a preto to hneď nevidíme.",
+            "Stačí málo: choďte spať o hodinu skôr a do školy choďte pešo.",
+            "A keď mrzne, pozerajte sa pod nohy, nie do mobilu!",
+          ],
+          questions: [
+            { question: "Did the man with the phone need an operation?", answer: false, sentence: [4, 5, 6] },
+            {
+              question: "What does Veronika say about the student and the man with the phone?",
+              options: [
+                "Neither of them needed to end up in hospital.",
+                "Both of them broke a bone.",
+                "Both of them were hurt skiing.",
+              ],
+              answer: 0,
+              sentence: [3, 4, 8, 9, 10],
+            },
+            {
+              question: "Why was the flu jab worth Emma's time, according to Veronika?",
+              options: [
+                "It took ten minutes, and flu would have put her in bed for a week in her exam month.",
+                "It took a whole morning, but her exams were already over.",
+                "She already had flu, and the jab helped her get better.",
+              ],
+              answer: 0,
+              sentence: [13, 14, 15],
+            },
+            {
+              question: "What is the point of Veronika's column?",
+              options: [
+                "Small things done in time keep many people out of hospital.",
+                "Injuries in winter can't be avoided.",
+                "Doctors can cure everything, so there's no need to worry.",
+              ],
+              answer: 0,
+              sentence: [8, 11, 19],
+            },
+            { question: "Does Veronika follow her own advice about walking on ice?", answer: true, sentence: [7, 20] },
+          ],
+        },
+      ],
+    },
     // The dative plural: what A2 taught (-om, -ám), the soft -iam, and dvom, trom, štyrom;
     // with two objects, the accusative and the dative plural side by side.
     {
@@ -2274,6 +2348,77 @@ export const unit4: Unit = {
         { id: "speak-nie-som-osamely", type: "speak", sk: "Nie som osamelý, len som sám.", en: "I'm not lonely, I'm just on my own." },
       ],
     },
+    // Graded reading (draft): Tomáš's longer reply to Emma's "Ako to myslíš, že si sám?" (l14) on
+    // his first Sunday in Rača: Sundays in Košice then (l13), lunch alone now, the post, his mum's
+    // call, chess with Bara after her show; he'll come to Lucia's lunch. Knows l1–l14.
+    {
+      id: "b1-u4-citanie-nedela-v-raci",
+      title: "Nedeľa v Rači",
+      titleEn: "Sunday in Rača",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-nedela-v-raci",
+          type: "read",
+          title: "Nedeľa v Rači",
+          text: [
+            "V nedeľu večer poslal Tomáš Emme dlhšiu správu.",
+            "Ahoj Emma, pod príspevkom som ti odpovedal len krátko, tak ti to vysvetlím lepšie.",
+            "Keď som bol malý, bola u nás nedeľa sviatočný deň.",
+            "Sviatočne sme sa obliekali a s babkou sme chodili do kostola.",
+            "Kravatu som nemal rád ani ako dieťa a dnes ju nenosím vôbec.",
+            "Na obed varila mama a pri stole sme sedeli aj tri hodiny.",
+            "Dnes som si obed uvaril sám a zjedol som ho za desať minút.",
+            "Ráno bola mama v kostole, a tak mi cez otca odkázala, aby som jej zavolal večer.",
+            "Večer bolo v byte také ticho, že som napísal ten príspevok.",
+            "Hneď ste mi začali písať vy: Lucia ma pozvala na obed a Marek napísal vtipný komentár.",
+            "Potom som zavolal mame a rozprávali sme sa celú hodinu.",
+            "Najviac ju zaujímalo, či jem teplé jedlo.",
+            "Potom som čakal na Baru, ako každý večer.",
+            "Bara hrá na husliach v divadle, a keď skončí predstavenie, hráme spolu šach na internete.",
+            "Zatiaľ skoro vždy vyhrá ona, ale vôbec mi to neprekáža.",
+            "Som sám, ale nie som osamelý: mám šach a mám vás.",
+            "Chýba mi iba jedna vec: plný stôl v nedeľu.",
+            "Preto odkáž Lucii, že na obed prídem veľmi rád.",
+            "Tomáš",
+          ],
+          questions: [
+            {
+              question: "Did Tomáš spend as long over his Sunday lunch today as his family did when he was a boy?",
+              answer: false,
+              sentence: [5, 6],
+            },
+            {
+              question: "Had his friends written to Tomáš before he rang his mother in the evening?",
+              answer: true,
+              sentence: [8, 9, 10],
+            },
+            { question: "Could Tomáš give his mother a good answer to what she most wanted to know?", answer: true, sentence: [6, 11] },
+            {
+              question: "Why does Tomáš say he isn't lonely, though he spent Sunday on his own?",
+              options: [
+                "He has friends who wrote to him at once, and chess with Bara every evening.",
+                "He had Sunday lunch at Lucia's.",
+                "He spent the day at his parents'.",
+              ],
+              answer: 0,
+              sentence: [6, 9, 10, 12, 13, 15],
+            },
+            {
+              question: "Why will Tomáš gladly come to Lucia's lunch?",
+              options: [
+                "He misses a full table on Sundays.",
+                "He can't cook for himself.",
+                "He has nothing to do on Sunday evenings.",
+              ],
+              answer: 0,
+              sentence: [6, 12, 16, 17],
+            },
+          ],
+        },
+      ],
+    },
     // Sunday evening in the girls' flat: pani Bednárová brings doughnuts and a reminder
     // about quiet after ten; Emma and Lucia agree on house rules.
     {
@@ -2945,6 +3090,76 @@ export const unit4: Unit = {
           distractors: ["her", "us"],
         },
         { id: "speak-zober-si-to", type: "speak", sk: "Zober si to so sebou.", en: "Take it with you." },
+      ],
+    },
+    // Graded reading (draft): Kristína's column in Bodka: quiet at meetings, not with Daniel and
+    // football; the horoscope vote of l2 from her side, her proposal on paper, Lucia's "Musíš veriť
+    // sama sebe" (l17). Knows l1–l17: nothing of Daniel changing his mind (l27).
+    {
+      id: "b1-u4-citanie-som-proti",
+      title: "Som proti",
+      titleEn: "I'm against",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-som-proti",
+          type: "read",
+          title: "Som proti",
+          text: [
+            "Tento mesiac pre nás píše Kristína z našej redakcie.",
+            "Na poradách redakcie skoro nič nepoviem, a tak si kolegovia myslia, že nemám vlastný názor.",
+            "Názor mám, ale neverím sama sebe.",
+            "Keď mám niečo povedať pred všetkými, bojím sa, že sa na mne všetci budú smiať.",
+            "S Danielom sa však o futbale rozprávam aj celú hodinu.",
+            "Na poslednej porade nám Lucia musela povedať, aby sme neodbočovali od témy.",
+            "Témou bol horoskop: Daniel navrhol, aby sme ho zrušili.",
+            "Ja horoskopom neverím, ale čítam ho ako prvý, lebo ma baví.",
+            "A viem, že ho nečítam iba ja, lebo čitatelia nám najčastejšie píšu práve o horoskope.",
+            "Keď sa Lucia opýtala, kto je proti, chvíľu som mlčala ako ryba.",
+            "Potom som povedala „Som proti“ tak ticho, že ma skoro nikto nepočul.",
+            "Bolo to nerozhodné, a tak horoskop zatiaľ máme.",
+            "Mala som aj vlastný návrh, aby sme písali o priateľoch na internete.",
+            "Ten som však na porade nepovedala, napísala som ho Lucii na papier.",
+            "Po porade mi Lucia povedala: „Vidíš? Musíš veriť sama sebe.“",
+            "Nabudúce chcem svoj návrh povedať sama, pred všetkými.",
+            "A ak ste aj vy tichí ako ja, nebojte sa povedať, čo si myslíte.",
+          ],
+          questions: [
+            { question: "Is Kristína quiet with everyone?", answer: false, sentence: [1, 4] },
+            {
+              question: "Kristína doesn't believe in horoscopes. Why was she against dropping the horoscope?",
+              options: [
+                "She enjoys reading it, and readers write about it most.",
+                "She believes what it says.",
+                "Daniel asked her to vote against dropping it.",
+              ],
+              answer: 0,
+              sentence: [6, 7, 8],
+            },
+            { question: "Was Kristína nervous when she voted?", answer: true, sentence: [9, 10] },
+            {
+              question: "How did Kristína's proposal about friends online reach the meeting, and why that way?",
+              options: [
+                "On paper: she's afraid that everyone will laugh at her.",
+                "Daniel said it for her while they were talking about football.",
+                "She said it aloud, because Lucia had told her to believe in herself.",
+              ],
+              answer: 0,
+              sentence: [3, 12, 13, 14],
+            },
+            {
+              question: "What does Kristína want quiet readers to do?",
+              options: [
+                "Say what they think, as she wants to do herself next time.",
+                "Write their ideas down on paper, as she did.",
+                "Leave the talking to people who aren't afraid.",
+              ],
+              answer: 0,
+              sentence: [13, 15, 16],
+            },
+          ],
+        },
       ],
     },
     // Si for svoj: your own things; and sa or si with washing, combing and dressing.
@@ -3730,6 +3945,81 @@ export const unit4: Unit = {
             "Communication in the team improved after the team-building.",
           ],
           distractors: ["before", "worse"],
+        },
+      ],
+    },
+    // Graded reading (draft): Petra from reception reviews the team-building weekend (l22) on the
+    // agency's website: a temperament test for the teams (story.md's u4 row), Tomáš the cholerik
+    // decides at a crossroads, Rasťo's map left at the hotel, paintball. Knows l1–l22.
+    {
+      id: "b1-u4-citanie-vikend-v-horach",
+      title: "Víkend v horách",
+      titleEn: "A weekend in the mountains",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-vikend-v-horach",
+          type: "read",
+          title: "Víkend v horách",
+          text: [
+            "Na stránke agentúry napísala Petra z recepcie, ako sa jej páčil firemný víkend.",
+            "Keď nám šéf povedal, že ideme na teambuilding do hôr, vôbec som sa netešila.",
+            "Šport ma nikdy nebavil a zima mi lezie na nervy.",
+            "V piatok večer sme v hoteli odpovedali na otázky, aký máme temperament.",
+            "Potom nás dali do tímov: v každom bol jeden cholerik, sangvinik, flegmatik a melancholik.",
+            "Ja som vraj flegmatička, Emma sangvinička a Tomáš cholerik: rozhodný, ale netrpezlivý.",
+            "V sobotu sme v snehu hľadali poklad a každý tím dostal mapu.",
+            "Rasťo bol v inom tíme a mapu tam mal on.",
+            "Na jednom mieste sme sa nevedeli dohodnúť, kam ísť.",
+            "Emma chcela ísť doľava, ja doprava a náš melancholik mlčal ako ryba.",
+            "Tomáš bol netrpezlivý a po minúte povedal: „Ideme rovno!“",
+            "Mal pravdu a náš tím bol pri poklade zo všetkých prvý.",
+            "Tím, v ktorom bol Rasťo, prišiel posledný, lebo mapa vraj celý deň ležala v hoteli.",
+            "V nedeľu sme hrali paintball a ja som zistila, že aj mňa môže šport baviť.",
+            "Predtým som veľa kolegov poznala len z recepcie, ale teraz sa s nimi rozprávam aj na obede.",
+            "Agentúru preto odporúčam firmám, kde sa ľudia poznajú len z e-mailov.",
+            "Len si zoberte so sebou teplé čižmy!",
+          ],
+          questions: [
+            { question: "Did Petra's team agree at once which way to go?", answer: false, sentence: [8, 9, 10] },
+            {
+              question: "Judging by the treasure hunt, was the test right about Tomáš?",
+              answer: true,
+              sentence: [5, 10, 11],
+            },
+            {
+              question: "What did Rasťo do with his team's map?",
+              options: [
+                "He left it at the hotel.",
+                "He lost it in the snow.",
+                "He used it to get his team to the treasure first.",
+              ],
+              answer: 0,
+              sentence: [7, 11, 12],
+            },
+            {
+              question: "How did Petra's view of the weekend change?",
+              options: [
+                "She didn't look forward to it, but found she can enjoy sport, and she recommends it.",
+                "She looked forward to it, but was disappointed.",
+                "She enjoyed it, but she wouldn't recommend the agency.",
+              ],
+              answer: 0,
+              sentence: [1, 2, 13, 15],
+            },
+            {
+              question: "Why does Petra recommend the agency to firms where people know each other only from e-mails?",
+              options: [
+                "Before the weekend she knew many colleagues only from reception; now she talks to them at lunch.",
+                "She already knew all her colleagues well before the weekend.",
+                "Sport has always been her hobby.",
+              ],
+              answer: 0,
+              sentence: [2, 14, 15],
+            },
+          ],
+          glosses: [{ sk: "flegmatička", en: "a woman of the calm, steady type (a flegmatik)" }],
         },
       ],
     },

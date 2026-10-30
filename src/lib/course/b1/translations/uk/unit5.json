@@ -433,6 +433,50 @@
       "чотиризірковий готель"
     ]
   },
+  "b1-u5-citanie-nieco-netypicke.titleEn": {
+    "en": "Something unusual",
+    "t": "Щось незвичайне"
+  },
+  "b1-u5-citanie-nieco-netypicke.read-nieco-netypicke.questions": {
+    "en": [
+      "Does the week in the Low Tatras cost less per person than the week in the castle?",
+      "Why didn't they take the week in the castle?",
+      "Does Marek get the unusual holiday he wanted, in the end?",
+      "How will they get to the hotel?",
+      "Was Marek right that Veronika needed a rest more than anything?"
+    ],
+    "t": [
+      "Тиждень у Низьких Татрах коштує на особу менше, ніж тиждень у замку?",
+      "Чому вони не взяли тиждень у замку?",
+      "Марек зрештою отримує незвичайний відпочинок, якого хотів?",
+      "Як вони доберуться до готелю?",
+      "Марек мав рацію, що Вероніці понад усе потрібен відпочинок?"
+    ]
+  },
+  "b1-u5-citanie-nieco-netypicke.read-nieco-netypicke.questions.1.options": {
+    "en": [
+      "Veronika wasn't sure they could afford it, and Marek put her rest first.",
+      "The agent said it was too expensive for them.",
+      "Marek didn't like the idea."
+    ],
+    "t": [
+      "Вероніка не була певна, що їм це по кишені, а для Марека на першому місці був її відпочинок.",
+      "Працівниця турагенції сказала, що для них це задорого.",
+      "Марекові ця ідея не сподобалася."
+    ]
+  },
+  "b1-u5-citanie-nieco-netypicke.read-nieco-netypicke.questions.3.options": {
+    "en": [
+      "By train, on their own: the journey isn't included in the price.",
+      "By the agency's bus: the journey is included in the price.",
+      "In Marek's car: the hotel is in a forest."
+    ],
+    "t": [
+      "Поїздом, самі: дорога не входить у вартість.",
+      "Автобусом агенції: дорога входить у вартість.",
+      "Марековою машиною: готель у лісі."
+    ]
+  },
   "b1-u5-l3.titleEn": {
     "en": "Off to the seaside",
     "t": "До моря!"
@@ -1290,6 +1334,76 @@
       "економити енергію",
       "охороняти природу",
       "забруднення повітря"
+    ]
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.titleEn": {
+    "en": "What can I do?",
+    "t": "Що можу зробити я?"
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.read-co-mozem-urobit-ja.questions": {
+    "en": [
+      "Why didn't Lucia sort her rubbish in the dorm?",
+      "How did Lucia and Emma start sorting their rubbish?",
+      "Lucia's classmate thinks living green is expensive. Does Lucia agree?",
+      "What does Lucia say to her classmate's question?",
+      "What does Lucia ask her readers to do?",
+      "Has Lucia's classmate changed his mind?"
+    ],
+    "t": [
+      "Чому Луція не сортувала сміття в гуртожитку?",
+      "Як Луція й Емма почали сортувати сміття?",
+      "Однокурсник Луції вважає, що жити екологічно — дорого. Луція з ним згодна?",
+      "Що Луція відповідає на запитання однокурсника?",
+      "Що Луція просить зробити читачів?",
+      "Однокурсник Луції змінив думку?"
+    ]
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.read-co-mozem-urobit-ja.questions.0.options": {
+    "en": [
+      "There was only one bin there for everything.",
+      "Pani Bednárová didn't want her to.",
+      "She sorted it, but nobody else did."
+    ],
+    "t": [
+      "Там був лише один контейнер на все.",
+      "Пані Беднарова цього не хотіла.",
+      "Вона сортувала, але більше ніхто."
+    ]
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.read-co-mozem-urobit-ja.questions.1.options": {
+    "en": [
+      "Pani Bednárová found plastic bottles in their rubbish and showed them the bins; they laughed at first, but they sort now.",
+      "They started on their own as soon as they moved into the flat.",
+      "Lucia learnt it in the dorm and taught Emma."
+    ],
+    "t": [
+      "Пані Беднарова знайшла в їхньому смітті пластикові пляшки й показала їм контейнери; спершу вони сміялися, а тепер сортують.",
+      "Вони почали самі, щойно переїхали в квартиру.",
+      "Луція навчилася цього в гуртожитку й навчила Емму."
+    ]
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.read-co-mozem-urobit-ja.questions.3.options": {
+    "en": [
+      "One student won't change the climate, but if all students did something, it would add up.",
+      "He's right: one student can't do anything, so there's no point in trying.",
+      "Only people who live in a dorm can do something."
+    ],
+    "t": [
+      "Один студент клімату не змінить, але якби щось робили всі студенти, це було б чимало.",
+      "Він має рацію: один студент нічого не може, тож і пробувати нема сенсу.",
+      "Щось можуть зробити лише ті, хто живе в гуртожитку."
+    ]
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.read-co-mozem-urobit-ja.questions.4.options": {
+    "en": [
+      "Try it themselves for a month and write to the magazine about how it went.",
+      "Write to her classmate and change his mind.",
+      "Move out of the dorm into a flat."
+    ],
+    "t": [
+      "Спробувати самим протягом місяця й написати в журнал, як вийшло.",
+      "Написати її однокурсникові й переконати його.",
+      "Переїхати з гуртожитку в квартиру."
     ]
   },
   "b1-u5-l7.titleEn": {
@@ -2483,6 +2597,64 @@
     "en": "We were wet, but happy.",
     "t": "Ми були мокрі, але щасливі."
   },
+  "b1-u5-citanie-sobota-na-chlebe.titleEn": {
+    "en": "Saturday on Chleb",
+    "t": "Субота на Хлебі"
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions": {
+    "en": [
+      "Tomáš had told everyone to bring walking boots, water and a jacket. Which of them did Bara bring?",
+      "Bara said she wasn't thirsty. Did that turn out to be true?",
+      "Did Bara fall asleep on the drive home?",
+      "Why has Bara got a red nose?",
+      "Does Bara want to go hiking again?",
+      "Who wasn't on the hike?"
+    ],
+    "t": [
+      "Томаш сказав усім узяти туристичні черевики, воду й куртку. Що з цього взяла Бара?",
+      "Бара сказала, що не хоче пити. Це виявилося правдою?",
+      "Бара заснула дорогою додому?",
+      "Чому в Бари червоний ніс?",
+      "Бара хоче знову піти в похід?",
+      "Кого не було в поході?"
+    ]
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.0.options": {
+    "en": [
+      "None of them.",
+      "Only the water.",
+      "Only the jacket."
+    ],
+    "t": [
+      "Нічого з цього.",
+      "Лише воду.",
+      "Лише куртку."
+    ]
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.3.options": {
+    "en": [
+      "She laughed off Marek's advice and got sunburnt.",
+      "She was so cold at the top.",
+      "She put on too much sun cream."
+    ],
+    "t": [
+      "Вона посміялася з Марекової поради й обгоріла.",
+      "Їй було дуже холодно на вершині.",
+      "Вона намазалася надто товстим шаром крему."
+    ]
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.5.options": {
+    "en": [
+      "Lucia",
+      "Marek",
+      "Emma"
+    ],
+    "t": [
+      "Луції",
+      "Марека",
+      "Емми"
+    ]
+  },
   "b1-u5-l11.titleEn": {
     "en": "The genitive plural at work",
     "t": "Де потрібен родовий множини"
@@ -3048,6 +3220,50 @@
   "b1-u5-l12.speak-v-meste-je-malo.en": {
     "en": "There are few car parks in town.",
     "t": "У місті мало парковок."
+  },
+  "b1-u5-citanie-leto-v-chorvatsku.titleEn": {
+    "en": "Summer in Croatia",
+    "t": "Літо в Хорватії"
+  },
+  "b1-u5-citanie-leto-v-chorvatsku.read-leto-v-chorvatsku.questions": {
+    "en": [
+      "Does the cheapest offer for two people suit both girls?",
+      "Would a week at the hotel near Split cost the two of them more than they can spend on a place to stay?",
+      "Which offer meets all their wishes?",
+      "How can the girls see Dubrovník without the sightseeing tour?"
+    ],
+    "t": [
+      "Найдешевша пропозиція для двох підходить обом дівчатам?",
+      "Тиждень у готелі біля Спліта коштував би їм двом більше, ніж вони можуть витратити на житло?",
+      "Яка пропозиція відповідає всім їхнім бажанням?",
+      "Як дівчата можуть побачити Дубровник без екскурсійного туру?"
+    ]
+  },
+  "b1-u5-citanie-leto-v-chorvatsku.read-leto-v-chorvatsku.questions.2.options": {
+    "en": [
+      "the holiday flats near Dubrovník",
+      "the hotel near Split",
+      "the campsite on the island",
+      "the sightseeing tour"
+    ],
+    "t": [
+      "апартаменти біля Дубровника",
+      "готель біля Спліта",
+      "кемпінг на острові",
+      "екскурсійний тур"
+    ]
+  },
+  "b1-u5-citanie-leto-v-chorvatsku.read-leto-v-chorvatsku.questions.3.options": {
+    "en": [
+      "On a day trip sold by the rep at the holiday flats.",
+      "They can't: only the tour goes there.",
+      "On the tour after all: it costs less than they can spend."
+    ],
+    "t": [
+      "Поїхати на екскурсію, яку продає представниця турагенції в апартаментах.",
+      "Ніяк: туди їздить лише тур.",
+      "Таки з туром: він коштує менше, ніж вони можуть витратити."
+    ]
   },
   "b1-u5-l13.titleEn": {
     "en": "Counting people",
@@ -4080,6 +4296,34 @@
   "b1-u5-l16.speak-posielame-vam-srdecny.en": {
     "en": "Warmest greetings to you all!",
     "t": "Шлемо вам щирий привіт!"
+  },
+  "b1-u5-citanie-pohladnica-z-hor.titleEn": {
+    "en": "A postcard from the mountains",
+    "t": "Листівка з гір"
+  },
+  "b1-u5-citanie-pohladnica-z-hor.read-pohladnica-z-hor.questions": {
+    "en": [
+      "Has reception kept its word about the pool?",
+      "Did Veronika get her way about how they went up the mountain?",
+      "What does each of them say about the other?"
+    ],
+    "t": [
+      "На рецепції дотримали слова щодо басейну?",
+      "Вероніка домоглася свого, коли вирішували, як підніматися на гору?",
+      "Що кожен із них каже про іншого?"
+    ]
+  },
+  "b1-u5-citanie-pohladnica-z-hor.read-pohladnica-z-hor.questions.2.options": {
+    "en": [
+      "Each says the other can't stop thinking about work.",
+      "Each says the other is having a proper rest.",
+      "Veronika says Marek is still thinking about his kitchen; Marek says she has really forgotten the hospital."
+    ],
+    "t": [
+      "Кожен каже, що інший ніяк не перестане думати про роботу.",
+      "Кожен каже, що інший як слід відпочиває.",
+      "Вероніка каже, що Марек і далі думає про свою кухню, а Марек — що вона справді забула про лікарню."
+    ]
   },
   "b1-u5-l17.titleEn": {
     "en": "Whose? Two ways to say it",
@@ -5580,6 +5824,64 @@
     "en": "They promised us a pool, but the reality was different.",
     "t": "Нам обіцяли басейн, але насправді все було інакше."
   },
+  "b1-u5-citanie-ako-to-dopadlo.titleEn": {
+    "en": "How it turned out",
+    "t": "Чим усе закінчилося"
+  },
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions": {
+    "en": [
+      "Did the pool open later in the week, as reception kept saying it would?",
+      "Why didn't they move to a quieter room?",
+      "Why isn't the missed connection the travel agency's fault?",
+      "Did the agency pay back more than the massages had cost them?",
+      "What did Marek think of the complaint?",
+      "Does Veronika's advice about photos come from her own complaint?"
+    ],
+    "t": [
+      "Басейн відкрили пізніше того тижня, як щодня обіцяли на рецепції?",
+      "Чому вони не перейшли в тихіший номер?",
+      "Чому турагенція не винна в тому, що вони не встигли на пересадку?",
+      "Турагенція повернула більше, ніж вони заплатили за масажі?",
+      "Що Марек думав про скаргу?",
+      "Порада Вероніки про фотографії — з досвіду її власної скарги?"
+    ]
+  },
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.1.options": {
+    "en": [
+      "Reception said no other room was free.",
+      "They didn't ask for one.",
+      "The quieter rooms cost extra."
+    ],
+    "t": [
+      "На рецепції сказали, що іншого вільного номера немає.",
+      "Вони про це не просили.",
+      "Тихіші номери коштували дорожче."
+    ]
+  },
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.2.options": {
+    "en": [
+      "They had arranged the journey themselves.",
+      "The travel agency had booked the train for them.",
+      "They caught the connection in the end."
+    ],
+    "t": [
+      "Дорогу вони організували самі.",
+      "Квитки на поїзд їм купила турагенція.",
+      "Зрештою вони встигли на пересадку."
+    ]
+  },
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.4.options": {
+    "en": [
+      "That it was pointless; now he says it was his idea.",
+      "That it was his idea from the start.",
+      "That it was pointless, and he still thinks so."
+    ],
+    "t": [
+      "Що вона не має сенсу; а тепер каже, що це була його ідея.",
+      "Що це від початку була його ідея.",
+      "Що вона не має сенсу, і він досі так думає."
+    ]
+  },
   "b1-u5-l23.titleEn": {
     "en": "Review",
     "t": "Повторення"
@@ -5755,122 +6057,6 @@
       "Томаш знається на комп'ютерах.",
       "Томаш залежний від комп'ютерів.",
       "Томаш відмовився від комп'ютерів."
-    ]
-  },
-  "b1-u5-citanie-sobota-na-chlebe.titleEn": {
-    "en": "Saturday on Chleb",
-    "t": "Субота на Хлебі"
-  },
-  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions": {
-    "en": [
-      "Tomáš had told everyone to bring walking boots, water and a jacket. Which of them did Bara bring?",
-      "Bara said she wasn't thirsty. Did that turn out to be true?",
-      "Did Bara fall asleep on the drive home?",
-      "Why has Bara got a red nose?",
-      "Does Bara want to go hiking again?",
-      "Who wasn't on the hike?"
-    ],
-    "t": [
-      "Томаш сказав усім узяти туристичні черевики, воду й куртку. Що з цього взяла Бара?",
-      "Бара сказала, що не хоче пити. Це виявилося правдою?",
-      "Бара заснула дорогою додому?",
-      "Чому в Бари червоний ніс?",
-      "Бара хоче знову піти в похід?",
-      "Кого не було в поході?"
-    ]
-  },
-  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.0.options": {
-    "en": [
-      "None of them.",
-      "Only the water.",
-      "Only the jacket."
-    ],
-    "t": [
-      "Нічого з цього.",
-      "Лише воду.",
-      "Лише куртку."
-    ]
-  },
-  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.3.options": {
-    "en": [
-      "She laughed off Marek's advice and got sunburnt.",
-      "She was so cold at the top.",
-      "She put on too much sun cream."
-    ],
-    "t": [
-      "Вона посміялася з Марекової поради й обгоріла.",
-      "Їй було дуже холодно на вершині.",
-      "Вона намазалася надто товстим шаром крему."
-    ]
-  },
-  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.5.options": {
-    "en": [
-      "Lucia",
-      "Marek",
-      "Emma"
-    ],
-    "t": [
-      "Луції",
-      "Марека",
-      "Емми"
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.titleEn": {
-    "en": "How it turned out",
-    "t": "Чим усе закінчилося"
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions": {
-    "en": [
-      "Did the pool open later in the week, as reception kept saying it would?",
-      "Why didn't they move to a quieter room?",
-      "Why isn't the missed connection the travel agency's fault?",
-      "Did the agency pay back more than the massages had cost them?",
-      "What did Marek think of the complaint?",
-      "Does Veronika's advice about photos come from her own complaint?"
-    ],
-    "t": [
-      "Басейн відкрили пізніше того тижня, як щодня обіцяли на рецепції?",
-      "Чому вони не перейшли в тихіший номер?",
-      "Чому турагенція не винна в тому, що вони не встигли на пересадку?",
-      "Турагенція повернула більше, ніж вони заплатили за масажі?",
-      "Що Марек думав про скаргу?",
-      "Порада Вероніки про фотографії — з досвіду її власної скарги?"
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.1.options": {
-    "en": [
-      "Reception said no other room was free.",
-      "They didn't ask for one.",
-      "The quieter rooms cost extra."
-    ],
-    "t": [
-      "На рецепції сказали, що іншого вільного номера немає.",
-      "Вони про це не просили.",
-      "Тихіші номери коштували дорожче."
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.2.options": {
-    "en": [
-      "They had arranged the journey themselves.",
-      "The travel agency had booked the train for them.",
-      "They caught the connection in the end."
-    ],
-    "t": [
-      "Дорогу вони організували самі.",
-      "Квитки на поїзд їм купила турагенція.",
-      "Зрештою вони встигли на пересадку."
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.4.options": {
-    "en": [
-      "That it was pointless; now he says it was his idea.",
-      "That it was his idea from the start.",
-      "That it was pointless, and he still thinks so."
-    ],
-    "t": [
-      "Що вона не має сенсу; а тепер каже, що це була його ідея.",
-      "Що це від початку була його ідея.",
-      "Що вона не має сенсу, і він досі так думає."
     ]
   }
 }

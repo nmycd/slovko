@@ -373,6 +373,97 @@ export const unit10: Unit = {
         { id: "speak-dnes-veceriame-u", type: "speak", sk: "Dnes večeriame u Šimkovcov.", en: "Tonight we're having dinner at the Šimkos'." },
       ],
     },
+    // Graded reading (draft): the evening of the graduation (l1), the Šimkos driving home to
+    // Žilina and talking about the Walshes (l2): the compliment Emma passed on, the two fathers'
+    // greetings, Emma interpreting all evening, and babka's idea of a dinner at home, which l14
+    // holds. Knows only l1–l2: nothing of the week's plan (l3) or Emma's mum's diet (l13).
+    {
+      id: "b1-u10-citanie-cesta-do-ziliny",
+      title: "Cesta do Žiliny",
+      titleEn: "The drive to Žilina",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-cesta-do-ziliny",
+          type: "read",
+          title: "Cesta do Žiliny",
+          text: [
+            "Večer po promócii sa Luciini rodičia a babka Helena vracali autom do Žiliny.",
+            "Celú cestu sa rozprávali iba o Walshovcoch.",
+            "Emmina mama mi povedala, že máme veľmi milú dcéru.",
+            "A ja som jej po anglicky nevedela povedať, že aj oni majú milú dcéru.",
+            "Ja som sa celý týždeň učil povedať po anglicky „Teší ma“.",
+            "Keď som to pánovi Walshovi povedal, odpovedal mi po slovensky: „Teší ma!“",
+            "Potom sme sa už len smiali, lebo nikto z nás nevedel povedať nič viac.",
+            "A tak celý večer tlmočila Emma.",
+            "Keď sme odchádzali, ešte stále nič nezjedla.",
+            "Chcela by som Walshovcov ešte raz vidieť pred ich odletom.",
+            "Mohli by sme ich pozvať do nejakej dobrej reštaurácie v Žiline.",
+            "Do reštaurácie? Hostí pozývame domov, nie do reštaurácie.",
+            "Uvarím im to najlepšie, čo viem.",
+            "Ale ako sa s nimi budeme rozprávať? Asi sa budem musieť naučiť po anglicky.",
+            "Netreba, jedlo nepotrebuje tlmočníka.",
+            "A Emmy sa opýtame, čo jedia.",
+            "Keď prišli domov, babka ešte v noci hľadala v kuchyni svoje staré recepty.",
+          ],
+          speakers: [
+            null,
+            null,
+            "Pani Šimková",
+            "Pani Šimková",
+            "Pán Šimko",
+            "Pán Šimko",
+            "Pán Šimko",
+            "Babka Helena",
+            "Babka Helena",
+            "Pani Šimková",
+            "Pani Šimková",
+            "Babka Helena",
+            "Babka Helena",
+            "Pani Šimková",
+            "Babka Helena",
+            "Pán Šimko",
+            null,
+          ],
+          questions: [
+            { question: "Could Lucia's mum return Emma's mum's compliment in English?", answer: false, sentence: [2, 3] },
+            {
+              question: "What happened when the two fathers met?",
+              options: [
+                "Each greeted the other in the other's language.",
+                "They greeted each other in English.",
+                "Emma interpreted their greeting.",
+              ],
+              answer: 0,
+              sentence: [4, 5],
+            },
+            {
+              question: "How does the plan for seeing the Walshes again change?",
+              options: [
+                "From a restaurant in Žilina to a dinner at home that babka will cook.",
+                "From a dinner at home to a restaurant in Žilina.",
+                "From a dinner in Žilina to a restaurant in Bratislava.",
+              ],
+              answer: 0,
+              sentence: [10, 11, 12],
+            },
+            {
+              question: "Lucia's mum is worried that they can't talk to the Walshes. What is babka's answer?",
+              options: [
+                "Good food makes guests welcome without words.",
+                "Lucia's mum should learn English first.",
+                "They should take the Walshes to a restaurant after all.",
+              ],
+              answer: 0,
+              sentence: [13, 14],
+            },
+            { question: "Did babka start thinking about what to cook for the Walshes that same night?", answer: true, sentence: [12, 16] },
+          ],
+          glosses: [{ sk: "tlmočníka", en: "an interpreter (tlmočník: someone who interprets)" }],
+        },
+      ],
+    },
     // After the graduation: Emma, Lucia and Tomáš plan the Walshes' week in Slovakia.
     {
       id: "b1-u10-l3",
@@ -1505,6 +1596,80 @@ export const unit10: Unit = {
           ref: "b1-u10-l9#grammar-styles",
         },
         { id: "speak-je-to-goticky", type: "speak", sk: "Je to gotický kostol.", en: "It's a Gothic church." },
+      ],
+    },
+    // Graded reading (draft): the tip sheet Emma finds in the Levoča guesthouse (l3), from its
+    // owner: Spiš Castle (l5), the ice cave (l8), Vlkolínec (l8) and Levoča's altar (l5), with
+    // centuries (l6), the sa forms (l7) and styles (l9), opening hours and prices. Matching a
+    // sight to a visitor; the Walshes' own visits are told by the e-mail after l14.
+    {
+      id: "b1-u10-citanie-kam-na-vylet",
+      title: "Kam na výlet?",
+      titleEn: "Where to go for a day?",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-kam-na-vylet",
+          type: "read",
+          title: "Kam na výlet?",
+          text: [
+            "V izbe penziónu v Levoči našla Emma list od majiteľky.",
+            "Milí hostia, vitajte v Levoči! Tu je niekoľko mojich nápadov na výlety.",
+            "Spišský hrad je od nás len pätnásť minút autom.",
+            "Je to zrúcanina, ale patrí k najväčším hradom v Európe.",
+            "Najstaršie časti hradu sú z dvanásteho storočia, ale v roku 1780 hrad vyhorel.",
+            "Z parkoviska sa na hrad ide pešo dvadsať minút, a to stále hore, tak si zoberte pohodlné topánky.",
+            "Lístky sa predávajú pri vchode a hrad je otvorený každý deň od deviatej do šiestej.",
+            "Do Dobšinskej ľadovej jaskyne je to od nás hodina autom.",
+            "Vnútri je aj v lete okolo nula stupňov, preto si určite zoberte bundy.",
+            "Prehliadky začínajú každú celú hodinu od deviatej do štvrtej.",
+            "V pondelok je jaskyňa zatvorená.",
+            "Lístok stojí dvanásť eur, pre deti šesť eur, a v jaskyni sa nefotí.",
+            "Do Vlkolínca je to hodina a pol, ale stojí to za to.",
+            "Je to dedina so starými drevenicami, v ktorých ešte stále bývajú ľudia.",
+            "Preto vás prosím, aby ste tam boli ticho a nechodili ľuďom do záhrad.",
+            "A ak máte radi gotiku, nemusíte chodiť ďaleko.",
+            "V kostole na našom námestí je najvyšší drevený gotický oltár na svete, zo šestnásteho storočia.",
+            "Kostol je otvorený do piatej.",
+            "Prajem vám krásny pobyt!",
+            "Majiteľka penziónu",
+          ],
+          questions: [
+            {
+              question: "What should guests take to the castle, and what to the cave?",
+              options: [
+                "Comfortable shoes to the castle, jackets to the cave.",
+                "Jackets to the castle, comfortable shoes to the cave.",
+                "Nothing special to either of them.",
+              ],
+              answer: 0,
+              sentence: [5, 8],
+            },
+            { question: "On a Monday, is the castle open but the ice cave closed?", answer: true, sentence: [6, 10] },
+            {
+              question: "Why does the owner ask guests to be quiet in Vlkolínec?",
+              options: [
+                "People still live in its old wooden houses.",
+                "The houses are empty and could fall down.",
+                "It's a church, not a village.",
+              ],
+              answer: 0,
+              sentence: [13, 14],
+            },
+            { question: "Did the fire at Spiš Castle come before the altar in Levoča was made?", answer: false, sentence: [4, 16] },
+            {
+              question: "Of the owner's tips, which is nearest to the guesthouse, and which is furthest?",
+              options: [
+                "Nearest: the church on the square; furthest: Vlkolínec.",
+                "Nearest: Spiš Castle; furthest: the ice cave.",
+                "Nearest: the ice cave; furthest: Spiš Castle.",
+              ],
+              answer: 0,
+              sentence: [2, 7, 12, 15, 16],
+            },
+          ],
+        },
       ],
     },
     // Day three: Bojnice Chateau and its collections; Liam and Sarah at the zoo.
@@ -2754,6 +2919,80 @@ export const unit10: Unit = {
         },
       ],
     },
+    // Graded reading (draft): babka Helena's letter to Marek with her recipe for bryndzové
+    // halušky, for the bistro's menu (l16), in her my form (l16) with the recipe participles
+    // (l15). The bistro's name is u6's; it opens in l18, which the letter doesn't reach.
+    {
+      id: "b1-u10-citanie-list-od-babky",
+      title: "List od babky",
+      titleEn: "A letter from Grandma",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-list-od-babky",
+          type: "read",
+          title: "List od babky",
+          text: [
+            "Milý Marek, posielam ti recept na bryndzové halušky, ako si ma prosil.",
+            "Do telefónu by som ti ho nevedela dobre vysvetliť, tak ti ho radšej píšem.",
+            "Keď si mi povedal, že sa tvoje bistro bude volať Helena, najprv som sa smiala.",
+            "Myslela som si, že to nemyslíš vážne.",
+            "Dnes som rada, že moje jedlá budú jesť aj ľudia, ktorých nepoznám.",
+            "Tento recept mám od svojej mamy.",
+            "Varím podľa neho celý život a nikdy som v ňom nič nezmenila.",
+            "Na štyri porcie potrebuješ kilo zemiakov, tristo gramov múky, jedno vajce a soľ.",
+            "A ešte dvesto päťdesiat gramov bryndze a trochu slaniny.",
+            "Zemiaky ošúpeme, ale postrúhame ich až na poslednú chvíľu.",
+            "Keby postrúhané zemiaky dlho čakali, boli by tmavé, a halušky tiež.",
+            "K zemiakom pridáme múku, vajce a soľ a urobíme husté cesto.",
+            "Ak je cesto veľmi husté, pridáme trochu vody.",
+            "Cesto hádžeme po malých kúskoch do vriacej vody.",
+            "Uvarené halušky scedíme a hneď ich zmiešame s bryndzou.",
+            "Nakoniec ich posypeme opraženou slaninou.",
+            "A ešte jedna rada: halušky nikdy nečakajú na hostí, to hostia čakajú na halušky.",
+            "Keď halušky dlho stoja, sú studené a nikomu nechutia.",
+            "Keď bistro otvoríš, prídem a ochutnám ich.",
+            "Ak nebudú také ako moje, poviem ti to ako prvá.",
+            "Tvoja babka",
+          ],
+          questions: [
+            {
+              question: "How has babka's view of a bistro named after her changed?",
+              options: [
+                "At first she laughed and didn't take it seriously; now she's glad.",
+                "At first she was glad; now she'd rather Marek changed it.",
+                "She has never liked it.",
+              ],
+              answer: 0,
+              sentence: [2, 3, 4],
+            },
+            { question: "Is the recipe babka sends still the same as her mother's?", answer: true, sentence: [5, 6] },
+            {
+              question: "When should the potatoes be grated, and why then?",
+              options: [
+                "At the last minute, so that they don't go dark while they wait.",
+                "The evening before, so that the dough is ready in time.",
+                "Before the water goes on, so that they can rest a while.",
+              ],
+              answer: 0,
+              sentence: [9, 10],
+            },
+            { question: "Does babka say halušky can be cooked before the guests arrive?", answer: false, sentence: [16, 17] },
+            {
+              question: "What will babka do when the bistro opens?",
+              options: [
+                "Taste the halušky, and tell Marek honestly if they aren't like hers.",
+                "Praise the halušky, whatever they're like.",
+                "Stay at home and wait for Marek to tell her how it went.",
+              ],
+              answer: 0,
+              sentence: [18, 19],
+            },
+          ],
+        },
+      ],
+    },
     // Numerals in every case (s dvoma, k trom, od piatich), and fractions.
     {
       id: "b1-u10-l17",
@@ -3593,6 +3832,83 @@ export const unit10: Unit = {
             { sk: "mýtus", en: "myth" },
             { sk: "typický", en: "typical" },
             { sk: "v skutočnosti", en: "in reality" },
+          ],
+        },
+      ],
+    },
+    // Graded reading (draft): Emma's column on the typical Slovak (l21): Lucia's poll tested on
+    // her friends (Marek's bistro, l18; the Šimkos' dinner for her parents, l14; Bara's first
+    // hike, u5), her dad's myth about the weather (l21) and the ice cave (the e-mail after l14),
+    // a colleague's compliment (u3), Lucia's main idea (l21). No holidays: the end text has them.
+    {
+      id: "b1-u10-citanie-aky-je-typicky-slovak",
+      title: "Aký je typický Slovák?",
+      titleEn: "What is a typical Slovak like?",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-aky-je-typicky-slovak",
+          type: "read",
+          title: "Aký je typický Slovák?",
+          text: [
+            "Keď som pred tromi rokmi prišla do Bratislavy, o Slovákoch som nevedela skoro nič.",
+            "A moji spolužiaci o Írsku vedeli len to, že tam stále prší a ľudia pijú veľa piva.",
+            "Podľa Luciinej ankety je typický Slovák pracovitý, pohostinný a rád chodí na hory.",
+            "Pracovitý? Áno, napríklad Marek, ktorý v júli otvoril vlastné bistro.",
+            "Pohostinný? Luciini rodičia pozvali mojich na večeru, hoci sa bez mňa nemohli ani rozprávať.",
+            "Rád chodí na hory? Bara bola tento rok na túre v horách prvýkrát v živote.",
+            "Dve veci z troch platia, tretia nie.",
+            "A čo Íri? Môj otec si pred cestou myslel, že na Slovensku je stále zima a ľudia sú nepríjemní.",
+            "V skutočnosti bolo celý týždeň tridsať stupňov a všetci boli k nemu milí.",
+            "Zima mu bola iba raz: v ľadovej jaskyni, lebo neveril sprievodcovi a bundu nechal v aute.",
+            "A jeden kolega mi raz povedal, že na cudzinku hovorím po slovensky celkom dobre.",
+            "Myslel to dobre, ale aj v milých slovách môže byť predsudok.",
+            "Ako napísala Lucia, stereotypy sú jednoduché, a preto ich ľudia radi opakujú.",
+            "Keď však niekoho naozaj poznáme, vidíme, že je iný.",
+            "Podľa mňa typický Slovák neexistuje, pretože každý Slovák je iný.",
+            "A typická Írka? Ani tá neexistuje.",
+            "Emma Walsh",
+          ],
+          questions: [
+            { question: "When Emma came, did she and her classmates know little about each other's country?", answer: true, sentence: [0, 1] },
+            {
+              question: "Which of the poll's three traits doesn't fit Emma's friends?",
+              options: ["Liking the mountains", "Being hard-working", "Being hospitable"],
+              answer: 0,
+              sentence: [2, 3, 4, 5, 6],
+            },
+            { question: "Did Slovakia turn out the way Emma's dad had expected?", answer: false, sentence: [7, 8] },
+            {
+              question: "What is odd about the one time Emma's dad was cold in Slovakia?",
+              options: [
+                "He had expected Slovakia to be cold, yet in the one cold place he didn't believe the guide.",
+                "He was cold all week, just as he had expected.",
+                "He was cold on the hot days, because he had left his jacket at home.",
+              ],
+              answer: 0,
+              sentence: [7, 8, 9],
+            },
+            {
+              question: "What makes Emma hear a prejudice in her colleague's kind words?",
+              options: [
+                "He praised her Slovak as quite good for a foreigner.",
+                "He meant to be rude to her.",
+                "He told her that her Slovak was poor.",
+              ],
+              answer: 0,
+              sentence: [10, 11],
+            },
+            {
+              question: "What is the point of Emma's column?",
+              options: [
+                "There's no typical Slovak or typical Irishwoman: when you know people, you see each is different.",
+                "Lucia's poll got the typical Slovak right.",
+                "The myths about the Irish are true, but those about Slovaks aren't.",
+              ],
+              answer: 0,
+              sentence: [12, 13, 14, 15],
+            },
           ],
         },
       ],

@@ -370,6 +370,62 @@
       "გატეხილი"
     ]
   },
+  "b1-u8-citanie-telefonat-do-ziliny.titleEn": {
+    "en": "A call to Žilina",
+    "t": "ზარი ჟილინაში"
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions": {
+    "en": [
+      "Does Lucia believe Emma when she says she locked the bike?",
+      "What had Lucia's mum told her before the exam, and did Lucia do it?",
+      "When her mum says she told her so, how does Lucia take it?",
+      "Why does Lucia's mum tell her she told her so?",
+      "By the end of the call, does Lucia still think she was right to tell Emma she'd told her so?"
+    ],
+    "t": [
+      "სჯერა ლუციას ემასი, როცა ამბობს, რომ ველოსიპედი ჩაკეტა?",
+      "რა უთხრა დედამ ლუციას გამოცდამდე და გააკეთა ეს ლუციამ?",
+      "როცა დედა ეუბნება „ხომ გეუბნებოდი!“, როგორ ხვდება ამას ლუცია?",
+      "რატომ ეუბნება ლუციას დედა „ხომ გეუბნებოდი!“?",
+      "ზარის ბოლოს ისევ ფიქრობს ლუცია, რომ სწორად მოიქცა, როცა ემას „ხომ გეუბნებოდი!“ უთხრა?"
+    ]
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions.1.options": {
+    "en": [
+      "To go to bed earlier; she didn't, she studied until two in the morning.",
+      "To go to bed earlier; she did, but she couldn't sleep.",
+      "To switch her phone to silent mode; she forgot to."
+    ],
+    "t": [
+      "უფრო ადრე დაწოლა; არ დაწვა, ღამის ორ საათამდე მეცადინეობდა.",
+      "უფრო ადრე დაწოლა; დაწვა, მაგრამ ვერ დაიძინა.",
+      "მობილურის უხმო რეჟიმზე გადართვა; დაავიწყდა."
+    ]
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions.2.options": {
+    "en": [
+      "She's annoyed: the exam is over, so it can't help her now.",
+      "She's grateful for the advice.",
+      "She's upset because she failed the exam."
+    ],
+    "t": [
+      "გაღიზიანებულია: გამოცდა უკვე დამთავრდა, ახლა ეს ვეღარ დაეხმარება.",
+      "რჩევისთვის მადლიერია.",
+      "განაწყენებულია, რადგან გამოცდა ვერ ჩააბარა."
+    ]
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions.3.options": {
+    "en": [
+      "To show Lucia how Emma felt when she heard it.",
+      "Because Lucia failed her exam.",
+      "Because Lucia didn't call her after the exam."
+    ],
+    "t": [
+      "რომ ლუციას აჩვენოს, როგორ იგრძნო თავი ემამ, როცა ეს მოისმინა.",
+      "იმიტომ, რომ ლუციამ გამოცდა ვერ ჩააბარა.",
+      "იმიტომ, რომ ლუციამ გამოცდის შემდეგ არ დაურეკა."
+    ]
+  },
   "b1-u8-l3.titleEn": {
     "en": "At the police station",
     "t": "პოლიციის განყოფილებაში"
@@ -892,6 +948,62 @@
     ],
     "t": [
       "ულვაში"
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.titleEn": {
+    "en": "The witness's statement",
+    "t": "მოწმის ჩვენება"
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions": {
+    "en": [
+      "Why did the man seem suspicious to her last night, but not last Saturday?",
+      "Which of these men fits her description?",
+      "What did she and her husband think of the man last night?",
+      "Did she see the bike being stolen?",
+      "Does she now think she should have called the police anyway?"
+    ],
+    "t": [
+      "რატომ მოეჩვენა მას კაცი საეჭვოდ წუხელ, გასულ შაბათს კი — არა?",
+      "რომელი კაცი შეესაბამება მის აღწერილობას?",
+      "რა იფიქრეს წუხელ მან და მისმა ქმარმა იმ კაცზე?",
+      "დაინახა მან, როგორ მოიპარეს ველოსიპედი?",
+      "ახლა ფიქრობს, რომ პოლიციაში მაინც უნდა დაერეკა?"
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions.0.options": {
+    "en": [
+      "Last night he was looking at the bike locks and quickly put his hood up when he saw her.",
+      "Last night he was standing in the dark, so she couldn't see his face.",
+      "Last night he ran away as soon as he saw her."
+    ],
+    "t": [
+      "წუხელ ველოსიპედების საკეტებს ათვალიერებდა და, როცა დაინახა, სწრაფად წამოიხურა კაპიუშონი.",
+      "წუხელ სიბნელეში იდგა, ამიტომ მისი სახე ვერ დაინახა.",
+      "წუხელ, როგორც კი დაინახა, გაიქცა."
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions.1.options": {
+    "en": [
+      "A slim man with short dark hair, a moustache, a scar and white trainers",
+      "A slim bald man with a beard, a scar and white trainers",
+      "A heavily built man with short dark hair, a moustache and black trainers"
+    ],
+    "t": [
+      "გამხდარი კაცი მოკლე მუქი თმით, ულვაშით, ნაიარევით და თეთრი სპორტული ფეხსაცმლით",
+      "გამხდარი მელოტი კაცი წვერით, ნაიარევით და თეთრი სპორტული ფეხსაცმლით",
+      "მსხვილი აღნაგობის კაცი მოკლე მუქი თმით, ულვაშით და შავი სპორტული ფეხსაცმლით"
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions.2.options": {
+    "en": [
+      "She found him suspicious; her husband thought he was just waiting for someone.",
+      "Both thought he was just waiting for someone.",
+      "Her husband found him suspicious; she thought he was just waiting for someone."
+    ],
+    "t": [
+      "თვითონ საეჭვოდ მიიჩნია; ქმარს კი ეგონა, რომ უბრალოდ ვიღაცას ელოდა.",
+      "ორივეს ეგონა, რომ უბრალოდ ვიღაცას ელოდა.",
+      "ქმარმა საეჭვოდ მიიჩნია; თავად მას კი ეგონა, რომ უბრალოდ ვიღაცას ელოდა."
     ]
   },
   "b1-u8-l6.titleEn": {
@@ -1658,6 +1770,84 @@
       "**aby**-ს შემდეგ წარსულის ფორმა მოდის: aby **neplatil**."
     ]
   },
+  "b1-u8-citanie-za-polovicu-ceny.titleEn": {
+    "en": "At half price",
+    "t": "ნახევარ ფასად"
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions": {
+    "en": [
+      "Why did Marek trust the e-shop?",
+      "Did Veronika have doubts about the e-shop before Marek paid?",
+      "Why didn't Marek pay the extra hundred euros?",
+      "What has Marek heard since about the good reviews?",
+      "Is it certain that Marek will get his money back?",
+      "Why does Marek write this post?"
+    ],
+    "t": [
+      "რატომ ენდო მარეკი ინტერნეტმაღაზიას?",
+      "ეპარებოდა ვერონიკას ეჭვი ინტერნეტმაღაზიაში, სანამ მარეკი ფულს გადაიხდიდა?",
+      "რატომ არ გადაიხადა მარეკმა დამატებით ასი ევრო?",
+      "რა გაიგო მარეკმა მოგვიანებით კარგი შეფასებების შესახებ?",
+      "დანამდვილებით ცნობილია, რომ მარეკი ფულს დაიბრუნებს?",
+      "რატომ წერს მარეკი ამ პოსტს?"
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.0.options": {
+    "en": [
+      "Its website looked professional and had lots of good reviews.",
+      "It was the only shop that sold that coffee machine.",
+      "It promised to deliver the machine the next day."
+    ],
+    "t": [
+      "მისი საიტი პროფესიონალურად გამოიყურებოდა და ბევრი კარგი შეფასება ჰქონდა.",
+      "ეს ერთადერთი მაღაზია იყო, რომელიც იმ ყავის აპარატს ყიდდა.",
+      "დაჰპირდა, რომ აპარატს მეორე დღესვე მიუტანდა."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.2.options": {
+    "en": [
+      "Veronika told him it was a scam.",
+      "The bank had already blocked his card.",
+      "The e-shop had already disappeared."
+    ],
+    "t": [
+      "ვერონიკამ უთხრა, რომ ეს თაღლითობა იყო.",
+      "ბანკს მისი ბარათი უკვე დაბლოკილი ჰქონდა.",
+      "ინტერნეტმაღაზია უკვე გამქრალი იყო."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.3.options": {
+    "en": [
+      "People from the e-shop had written them.",
+      "Veronika had written them.",
+      "They were about a different coffee machine."
+    ],
+    "t": [
+      "ისინი ინტერნეტმაღაზიის ხალხს დაეწერა.",
+      "ისინი ვერონიკას დაეწერა.",
+      "ისინი სხვა ყავის აპარატს ეხებოდა."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.5.options": {
+    "en": [
+      "To warn other people about offers that are too cheap.",
+      "To sell the coffee machine he bought online.",
+      "To say that Veronika was wrong."
+    ],
+    "t": [
+      "რომ სხვები ზედმეტად იაფი შეთავაზებებისგან გააფრთხილოს.",
+      "რომ ინტერნეტით ნაყიდი ყავის აპარატი გაყიდოს.",
+      "რომ თქვას, ვერონიკა ცდებოდა."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.glosses": {
+    "en": [
+      "professional: as if made by people who know their job well"
+    ],
+    "t": [
+      "პროფესიონალურად: ისე, თითქოს საქმის მცოდნე ხალხს გაეკეთებინოს"
+    ]
+  },
   "b1-u8-l9.titleEn": {
     "en": "Tabloid and serious news",
     "t": "ყვითელი პრესა და სერიოზული ახალი ამბები"
@@ -2227,6 +2417,50 @@
     "t": [
       "აღიარა",
       "დამნაშავე"
+    ]
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.titleEn": {
+    "en": "One trial, two articles",
+    "t": "ერთი სასამართლო, ორი სტატია"
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.read-jeden-sud-dva-clanky.questions": {
+    "en": [
+      "Do both reports say that the man pretended to be a grandson?",
+      "Do the two reports agree on how many people the man cheated?",
+      "Which of these is only in the serious paper's report?",
+      "Did the court accept the defence lawyer's argument?",
+      "How does Lucia's view of the sentence differ from the tabloid's?"
+    ],
+    "t": [
+      "ორივე სტატიაში წერია, რომ კაცი თავს შვილიშვილად ასაღებდა?",
+      "ემთხვევა ორი სტატია იმაში, თუ რამდენი ადამიანი მოატყუა კაცმა?",
+      "ამათგან რომელია მხოლოდ სერიოზული გაზეთის სტატიაში?",
+      "მიიღო სასამართლომ დამცველის არგუმენტი?",
+      "რით განსხვავდება ლუციას აზრი განაჩენზე ყვითელი გაზეთის აზრისგან?"
+    ]
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.read-jeden-sud-dva-clanky.questions.2.options": {
+    "en": [
+      "That a friend of the man collected the money",
+      "That one of the women cried in court",
+      "That the man will spend two years in prison"
+    ],
+    "t": [
+      "რომ ფულს კაცის მეგობარი იღებდა",
+      "რომ ერთ-ერთი ქალი სასამართლოში ტიროდა",
+      "რომ კაცი ორ წელს ციხეში გაატარებს"
+    ]
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.read-jeden-sud-dva-clanky.questions.4.options": {
+    "en": [
+      "She thinks it's right; the tabloid suggests it's too mild.",
+      "She thinks it's too mild, and so does the tabloid.",
+      "She thinks it's too harsh; the tabloid thinks it's right."
+    ],
+    "t": [
+      "მისი აზრით, სამართლიანია; ყვითელი გაზეთი კი მიანიშნებს, რომ ზედმეტად მსუბუქია.",
+      "მისი აზრით, ზედმეტად მსუბუქია, და ყვითელი გაზეთიც ასე ფიქრობს.",
+      "მისი აზრით, ზედმეტად მკაცრია; ყვითელი გაზეთი კი სამართლიანად თვლის."
     ]
   },
   "b1-u8-l12.titleEn": {
@@ -3838,6 +4072,70 @@
       "სოფელში"
     ]
   },
+  "b1-u8-citanie-stary-film-novy-divak.titleEn": {
+    "en": "An old film, a new viewer",
+    "t": "ძველი ფილმი, ახალი მაყურებელი"
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions": {
+    "en": [
+      "What did Tomáš expect of the film, and was he right?",
+      "Why does Tomáš give the film only 80 percent?",
+      "Does Tomáš recommend the film to people who think as he used to?",
+      "Do Tomáš and Bara agree about the songs?",
+      "Which does Bara like better, the book or the film, and why?"
+    ],
+    "t": [
+      "რას ელოდა ტომაში ფილმისგან და მართალი აღმოჩნდა?",
+      "რატომ აძლევს ტომაში ფილმს მხოლოდ 80 პროცენტს?",
+      "ურჩევს ტომაში ფილმს მათ, ვინც ისე ფიქრობს, როგორც თვითონ ფიქრობდა ადრე?",
+      "ერთნაირად ფიქრობენ ტომაში და ბარა სიმღერებზე?",
+      "რომელი მოსწონს ბარას უფრო მეტად, წიგნი თუ ფილმი, და რატომ?"
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions.0.options": {
+    "en": [
+      "He expected it to be boring, and he was wrong.",
+      "He expected it to be boring, and he was right.",
+      "He expected it to be funny, and he was right."
+    ],
+    "t": [
+      "მოსაწყენი ეგონა და შეცდა.",
+      "მოსაწყენი ეგონა და მართალი აღმოჩნდა.",
+      "სასაცილო ეგონა და მართალი აღმოჩნდა."
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions.1.options": {
+    "en": [
+      "He didn't enjoy all the singing.",
+      "He found the plot weak.",
+      "He didn't like the actor in the lead."
+    ],
+    "t": [
+      "ამდენი სიმღერა არ ესიამოვნა.",
+      "სიუჟეტი სუსტად მიიჩნია.",
+      "მთავარ როლში მსახიობი არ მოეწონა."
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions.4.options": {
+    "en": [
+      "The film: the actors are excellent, and the book bored her at school.",
+      "The book: she read it at school and loved it.",
+      "Both the same: she likes the actors and the story."
+    ],
+    "t": [
+      "ფილმი: მსახიობები შესანიშნავები არიან, წიგნი კი სკოლაში მოსაწყენი ეჩვენებოდა.",
+      "წიგნი: სკოლაში წაიკითხა და ძალიან მოეწონა.",
+      "ორივე ერთნაირად: მოსწონს მსახიობებიც და სიუჟეტიც."
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.glosses": {
+    "en": [
+      "songs (pieseň)"
+    ],
+    "t": [
+      "სიმღერები (pieseň)"
+    ]
+  },
   "b1-u8-l18.titleEn": {
     "en": "Watch out for pickpockets",
     "t": "ფრთხილად, ჯიბგირები!"
@@ -4342,6 +4640,76 @@
     "en": "Watch out for pickpockets on the tram!",
     "t": "ტრამვაიში ჯიბგირებს გაუფრთხილდით!"
   },
+  "b1-u8-citanie-bicykle-sa-vracaju.titleEn": {
+    "en": "The bikes are going back to their owners",
+    "t": "ველოსიპედები მეპატრონეებს უბრუნდება"
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions": {
+    "en": [
+      "How did the police arrange to meet the man?",
+      "Does the man admit that he stole the bikes?",
+      "How many bikes have the police given back to their owners so far?",
+      "How did the owner quoted in the article feel before she got her bike back?",
+      "Who is the end of the article for?",
+      "Can owners go to any police station they like?"
+    ],
+    "t": [
+      "როგორ მოაწყო პოლიციამ ამ კაცთან შეხვედრა?",
+      "აღიარებს კაცი, რომ ველოსიპედები მოიპარა?",
+      "რამდენი ველოსიპედი დაუბრუნა პოლიციამ მეპატრონეებს აქამდე?",
+      "როგორ გრძნობდა თავს სტატიაში ციტირებული მეპატრონე, სანამ ველოსიპედს დაიბრუნებდა?",
+      "ვისთვისაა სტატიის ბოლო ნაწილი?",
+      "შეუძლიათ მეპატრონეებს ნებისმიერ პოლიციის განყოფილებაში მისვლა?"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.0.options": {
+    "en": [
+      "An officer wrote to him that he wanted to buy a bike.",
+      "The witness asked him to come to Petržalka.",
+      "An officer phoned him and said he was from the police."
+    ],
+    "t": [
+      "ერთმა პოლიციელმა მისწერა, რომ ველოსიპედის ყიდვა უნდოდა.",
+      "მოწმემ სთხოვა, პეტრჟალკაში მისულიყო.",
+      "ერთმა პოლიციელმა დაურეკა და უთხრა, რომ პოლიციიდან იყო."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.2.options": {
+    "en": [
+      "twelve",
+      "more than thirty",
+      "none yet"
+    ],
+    "t": [
+      "თორმეტი",
+      "ოცდაათზე მეტი",
+      "ჯერ არცერთი"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.3.options": {
+    "en": [
+      "She had given up hope of seeing it again.",
+      "She was sure the police would find it.",
+      "She didn't know her bike had been stolen."
+    ],
+    "t": [
+      "იმედი გადაწურული ჰქონდა, რომ მას კიდევ ნახავდა.",
+      "დარწმუნებული იყო, რომ პოლიცია მას იპოვიდა.",
+      "არ იცოდა, რომ ველოსიპედი მოპარეს."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.4.options": {
+    "en": [
+      "People whose bikes were stolen in recent months",
+      "People who want to buy a cheap bike online",
+      "The witness who described the man"
+    ],
+    "t": [
+      "მათთვის, ვისაც ბოლო თვეებში ველოსიპედი მოპარეს",
+      "მათთვის, ვისაც ინტერნეტით იაფი ველოსიპედის ყიდვა უნდა",
+      "მოწმისთვის, რომელმაც კაცი აღწერა"
+    ]
+  },
   "b1-u8-l20.titleEn": {
     "en": "Review",
     "t": "გამეორება"
@@ -4525,154 +4893,6 @@
     ],
     "t": [
       "ღარიბებს"
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.titleEn": {
-    "en": "At half price",
-    "t": "ნახევარ ფასად"
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions": {
-    "en": [
-      "Why did Marek trust the e-shop?",
-      "Did Veronika have doubts about the e-shop before Marek paid?",
-      "Why didn't Marek pay the extra hundred euros?",
-      "What has Marek heard since about the good reviews?",
-      "Is it certain that Marek will get his money back?",
-      "Why does Marek write this post?"
-    ],
-    "t": [
-      "რატომ ენდო მარეკი ინტერნეტმაღაზიას?",
-      "ეპარებოდა ვერონიკას ეჭვი ინტერნეტმაღაზიაში, სანამ მარეკი ფულს გადაიხდიდა?",
-      "რატომ არ გადაიხადა მარეკმა დამატებით ასი ევრო?",
-      "რა გაიგო მარეკმა მოგვიანებით კარგი შეფასებების შესახებ?",
-      "დანამდვილებით ცნობილია, რომ მარეკი ფულს დაიბრუნებს?",
-      "რატომ წერს მარეკი ამ პოსტს?"
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.0.options": {
-    "en": [
-      "Its website looked professional and had lots of good reviews.",
-      "It was the only shop that sold that coffee machine.",
-      "It promised to deliver the machine the next day."
-    ],
-    "t": [
-      "მისი საიტი პროფესიონალურად გამოიყურებოდა და ბევრი კარგი შეფასება ჰქონდა.",
-      "ეს ერთადერთი მაღაზია იყო, რომელიც იმ ყავის აპარატს ყიდდა.",
-      "დაჰპირდა, რომ აპარატს მეორე დღესვე მიუტანდა."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.2.options": {
-    "en": [
-      "Veronika told him it was a scam.",
-      "The bank had already blocked his card.",
-      "The e-shop had already disappeared."
-    ],
-    "t": [
-      "ვერონიკამ უთხრა, რომ ეს თაღლითობა იყო.",
-      "ბანკს მისი ბარათი უკვე დაბლოკილი ჰქონდა.",
-      "ინტერნეტმაღაზია უკვე გამქრალი იყო."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.3.options": {
-    "en": [
-      "People from the e-shop had written them.",
-      "Veronika had written them.",
-      "They were about a different coffee machine."
-    ],
-    "t": [
-      "ისინი ინტერნეტმაღაზიის ხალხს დაეწერა.",
-      "ისინი ვერონიკას დაეწერა.",
-      "ისინი სხვა ყავის აპარატს ეხებოდა."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.5.options": {
-    "en": [
-      "To warn other people about offers that are too cheap.",
-      "To sell the coffee machine he bought online.",
-      "To say that Veronika was wrong."
-    ],
-    "t": [
-      "რომ სხვები ზედმეტად იაფი შეთავაზებებისგან გააფრთხილოს.",
-      "რომ ინტერნეტით ნაყიდი ყავის აპარატი გაყიდოს.",
-      "რომ თქვას, ვერონიკა ცდებოდა."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.glosses": {
-    "en": [
-      "professional: as if made by people who know their job well"
-    ],
-    "t": [
-      "პროფესიონალურად: ისე, თითქოს საქმის მცოდნე ხალხს გაეკეთებინოს"
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.titleEn": {
-    "en": "The bikes are going back to their owners",
-    "t": "ველოსიპედები მეპატრონეებს უბრუნდება"
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions": {
-    "en": [
-      "How did the police arrange to meet the man?",
-      "Does the man admit that he stole the bikes?",
-      "How many bikes have the police given back to their owners so far?",
-      "How did the owner quoted in the article feel before she got her bike back?",
-      "Who is the end of the article for?",
-      "Can owners go to any police station they like?"
-    ],
-    "t": [
-      "როგორ მოაწყო პოლიციამ ამ კაცთან შეხვედრა?",
-      "აღიარებს კაცი, რომ ველოსიპედები მოიპარა?",
-      "რამდენი ველოსიპედი დაუბრუნა პოლიციამ მეპატრონეებს აქამდე?",
-      "როგორ გრძნობდა თავს სტატიაში ციტირებული მეპატრონე, სანამ ველოსიპედს დაიბრუნებდა?",
-      "ვისთვისაა სტატიის ბოლო ნაწილი?",
-      "შეუძლიათ მეპატრონეებს ნებისმიერ პოლიციის განყოფილებაში მისვლა?"
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.0.options": {
-    "en": [
-      "An officer wrote to him that he wanted to buy a bike.",
-      "The witness asked him to come to Petržalka.",
-      "An officer phoned him and said he was from the police."
-    ],
-    "t": [
-      "ერთმა პოლიციელმა მისწერა, რომ ველოსიპედის ყიდვა უნდოდა.",
-      "მოწმემ სთხოვა, პეტრჟალკაში მისულიყო.",
-      "ერთმა პოლიციელმა დაურეკა და უთხრა, რომ პოლიციიდან იყო."
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.2.options": {
-    "en": [
-      "twelve",
-      "more than thirty",
-      "none yet"
-    ],
-    "t": [
-      "თორმეტი",
-      "ოცდაათზე მეტი",
-      "ჯერ არცერთი"
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.3.options": {
-    "en": [
-      "She had given up hope of seeing it again.",
-      "She was sure the police would find it.",
-      "She didn't know her bike had been stolen."
-    ],
-    "t": [
-      "იმედი გადაწურული ჰქონდა, რომ მას კიდევ ნახავდა.",
-      "დარწმუნებული იყო, რომ პოლიცია მას იპოვიდა.",
-      "არ იცოდა, რომ ველოსიპედი მოპარეს."
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.4.options": {
-    "en": [
-      "People whose bikes were stolen in recent months",
-      "People who want to buy a cheap bike online",
-      "The witness who described the man"
-    ],
-    "t": [
-      "მათთვის, ვისაც ბოლო თვეებში ველოსიპედი მოპარეს",
-      "მათთვის, ვისაც ინტერნეტით იაფი ველოსიპედის ყიდვა უნდა",
-      "მოწმისთვის, რომელმაც კაცი აღწერა"
     ]
   }
 }

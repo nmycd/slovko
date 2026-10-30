@@ -1493,6 +1493,62 @@
       "hamshira"
     ]
   },
+  "b1-u4-citanie-po-nocnej.titleEn": {
+    "en": "After the night shift",
+    "t": "Tungi navbatchilikdan keyin"
+  },
+  "b1-u4-citanie-po-nocnej.read-po-nocnej.questions": {
+    "en": [
+      "Did the man with the phone need an operation?",
+      "What does Veronika say about the student and the man with the phone?",
+      "Why was the flu jab worth Emma's time, according to Veronika?",
+      "What is the point of Veronika's column?",
+      "Does Veronika follow her own advice about walking on ice?"
+    ],
+    "t": [
+      "Telefonga qarab ketayotgan erkakka operatsiya kerak boʻldimi?",
+      "Veronika talaba qiz va telefonga qarab ketayotgan erkak haqida nima deydi?",
+      "Veronikaning fikricha, nega grippga qarshi emlanish Emmaning vaqtiga arzigan?",
+      "Veronikaning maqolasidan maqsad nima?",
+      "Veronika muzda yurish haqidagi oʻz maslahatiga amal qiladimi?"
+    ]
+  },
+  "b1-u4-citanie-po-nocnej.read-po-nocnej.questions.1.options": {
+    "en": [
+      "Neither of them needed to end up in hospital.",
+      "Both of them broke a bone.",
+      "Both of them were hurt skiing."
+    ],
+    "t": [
+      "Ikkalasi ham kasalxonaga tushmasligi mumkin edi.",
+      "Ikkalasi ham suyagini sindirgan.",
+      "Ikkalasi ham changʻida uchayotib jarohat olgan."
+    ]
+  },
+  "b1-u4-citanie-po-nocnej.read-po-nocnej.questions.2.options": {
+    "en": [
+      "It took ten minutes, and flu would have put her in bed for a week in her exam month.",
+      "It took a whole morning, but her exams were already over.",
+      "She already had flu, and the jab helped her get better."
+    ],
+    "t": [
+      "Oʻn daqiqa vaqt oldi, gripp esa uni imtihonlar oyida bir haftaga toʻshakka yotqizib qoʻyardi.",
+      "Butun ertalab vaqt oldi, lekin imtihonlari allaqachon tugagan edi.",
+      "U allaqachon gripp boʻlgan edi, emlash esa tuzalishiga yordam berdi."
+    ]
+  },
+  "b1-u4-citanie-po-nocnej.read-po-nocnej.questions.3.options": {
+    "en": [
+      "Small things done in time keep many people out of hospital.",
+      "Injuries in winter can't be avoided.",
+      "Doctors can cure everything, so there's no need to worry."
+    ],
+    "t": [
+      "Oʻz vaqtida qilingan kichik ishlar koʻp odamni kasalxonadan asraydi.",
+      "Qishda jarohatlardan qochib boʻlmaydi.",
+      "Shifokorlar hamma narsani davolay oladi, shuning uchun xavotirga oʻrin yoʻq."
+    ]
+  },
   "b1-u4-l9.titleEn": {
     "en": "The dative plural",
     "t": "Koʻplikda datív"
@@ -2938,6 +2994,50 @@
     "en": "I'm not lonely, I'm just on my own.",
     "t": "Yolgʻiz emasman, shunchaki bir oʻzimman."
   },
+  "b1-u4-citanie-nedela-v-raci.titleEn": {
+    "en": "Sunday in Rača",
+    "t": "Rachadagi yakshanba"
+  },
+  "b1-u4-citanie-nedela-v-raci.read-nedela-v-raci.questions": {
+    "en": [
+      "Did Tomáš spend as long over his Sunday lunch today as his family did when he was a boy?",
+      "Had his friends written to Tomáš before he rang his mother in the evening?",
+      "Could Tomáš give his mother a good answer to what she most wanted to know?",
+      "Why does Tomáš say he isn't lonely, though he spent Sunday on his own?",
+      "Why will Tomáš gladly come to Lucia's lunch?"
+    ],
+    "t": [
+      "Tomash bugun yakshanbalik tushlikda bolaligida oilasi bilan oʻtirganchalik uzoq oʻtirdimi?",
+      "Kechqurun Tomash onasiga qoʻngʻiroq qilishidan oldin doʻstlari unga yozishganmidi?",
+      "Tomash onasini eng koʻp qiziqtirgan savolga yaxshi javob bera oldimi?",
+      "Yakshanbani bir oʻzi oʻtkazgan boʻlsa ham, nega Tomash oʻzini yolgʻiz his qilmasligini aytadi?",
+      "Nega Tomash Lusiyanikiga tushlikka mamnuniyat bilan boradi?"
+    ]
+  },
+  "b1-u4-citanie-nedela-v-raci.read-nedela-v-raci.questions.3.options": {
+    "en": [
+      "He has friends who wrote to him at once, and chess with Bara every evening.",
+      "He had Sunday lunch at Lucia's.",
+      "He spent the day at his parents'."
+    ],
+    "t": [
+      "Unga darhol yozgan doʻstlari bor, har kechqurun esa Bara bilan shaxmat oʻynaydi.",
+      "Yakshanbalik tushlikni Lusiyanikida yedi.",
+      "Kunni ota-onasinikida oʻtkazdi."
+    ]
+  },
+  "b1-u4-citanie-nedela-v-raci.read-nedela-v-raci.questions.4.options": {
+    "en": [
+      "He misses a full table on Sundays.",
+      "He can't cook for himself.",
+      "He has nothing to do on Sunday evenings."
+    ],
+    "t": [
+      "Yakshanba kunlari toʻla dasturxonni sogʻinadi.",
+      "Oʻziga ovqat pishira olmaydi.",
+      "Yakshanba oqshomlari qiladigan ishi yoʻq."
+    ]
+  },
   "b1-u4-l15.titleEn": {
     "en": "House rules",
     "t": "Uy qoidalari"
@@ -3252,6 +3352,84 @@
     "t": [
       "Ega yoʻq, faqat infinitív bor, shuning uchun **-é** oladi: je **zakázané**.",
       "Soat oʻndan keyin shovqinga ruxsat yoʻq, u taqiqlangan: **zakázané**."
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.titleEn": {
+    "en": "The sink, the horoscope and the doughnuts",
+    "t": "Rakovina, horoskop va ponchiklar"
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions": {
+    "en": [
+      "Was Emma pleased to find the sink full?",
+      "Where did Lucia stand in the vote on the horoscope?",
+      "Had the neighbours heard noise from the girls' kitchen in the night?",
+      "Emma suggested taking turns with the washing-up. What did the girls agree on in the end?",
+      "What does Daniel make of Lucia's confession about the horoscope?",
+      "Who does Emma's comment suggest ate the last doughnut?"
+    ],
+    "t": [
+      "Rakovina toʻla ekanini koʻrib Emma xursand boʻldimi?",
+      "Horoskop boʻyicha ovoz berishda Lusiya qaysi tomonda edi?",
+      "Qoʻshnilar kechasi qizlarning oshxonasidan shovqin eshitishganmi?",
+      "Emma idish yuvishni navbatma-navbat qilishni taklif qildi. Oxir-oqibat qizlar nimada kelishishdi?",
+      "Lusiyaning horoskop haqidagi iqroriga Daniel qanday qaraydi?",
+      "Emmaning izohiga koʻra, oxirgi ponchikni kim yegan?"
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.1.options": {
+    "en": [
+      "Neither for nor against: she writes it herself.",
+      "For dropping it, like Daniel.",
+      "Against dropping it, like Kristína."
+    ],
+    "t": [
+      "Na yoqlab, na qarshi: horoskopni oʻzi yozadi.",
+      "Olib tashlash tarafdori, Daniel kabi.",
+      "Olib tashlashga qarshi, Kristina kabi."
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.3.options": {
+    "en": [
+      "Emma does the washing-up and Lucia cleans the bathroom.",
+      "They take turns with the washing-up.",
+      "Lucia does the washing-up and Emma cleans the bathroom."
+    ],
+    "t": [
+      "Emma idish yuvadi, Lusiya esa hammomni tozalaydi.",
+      "Idishlarni navbatma-navbat yuvishadi.",
+      "Lusiya idish yuvadi, Emma esa hammomni tozalaydi."
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.4.options": {
+    "en": [
+      "It's one more reason to drop it.",
+      "It's a reason to keep it.",
+      "He'd like to write it himself."
+    ],
+    "t": [
+      "Bu uni olib tashlash uchun yana bir sabab.",
+      "Bu uni saqlab qolish uchun sabab.",
+      "U horoskopni oʻzi yozmoqchi."
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.5.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "pani Bednárová"
+    ],
+    "t": [
+      "Lusiya",
+      "Emma",
+      "Bednarova xonim"
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.glosses": {
+    "en": [
+      "slang for sestra (sister), as brothers and sisters say it"
+    ],
+    "t": [
+      "jargon: sestra (singil, opa); aka-ukalar va opa-singillar bir-biriga shunday deydi"
     ]
   },
   "b1-u4-l16.titleEn": {
@@ -3617,6 +3795,62 @@
   "b1-u4-l17.speak-zober-si-to.en": {
     "en": "Take it with you.",
     "t": "Buni oʻzing bilan olib ol."
+  },
+  "b1-u4-citanie-som-proti.titleEn": {
+    "en": "I'm against",
+    "t": "Men qarshiman"
+  },
+  "b1-u4-citanie-som-proti.read-som-proti.questions": {
+    "en": [
+      "Is Kristína quiet with everyone?",
+      "Kristína doesn't believe in horoscopes. Why was she against dropping the horoscope?",
+      "Was Kristína nervous when she voted?",
+      "How did Kristína's proposal about friends online reach the meeting, and why that way?",
+      "What does Kristína want quiet readers to do?"
+    ],
+    "t": [
+      "Kristina hamma bilan kamgapmi?",
+      "Kristina goroskoplarga ishonmaydi. Nega u goroskopni olib tashlashga qarshi boʻldi?",
+      "Ovoz berayotganda Kristina hayajonlandimi?",
+      "Kristinaning internetdagi doʻstlar haqidagi taklifi yigʻilishga qanday yetib bordi va nega aynan shunday?",
+      "Kristina kamgap oʻquvchilardan nima qilishlarini xohlaydi?"
+    ]
+  },
+  "b1-u4-citanie-som-proti.read-som-proti.questions.1.options": {
+    "en": [
+      "She enjoys reading it, and readers write about it most.",
+      "She believes what it says.",
+      "Daniel asked her to vote against dropping it."
+    ],
+    "t": [
+      "Uni oʻqish unga yoqadi, oʻquvchilar esa eng koʻp u haqda yozishadi.",
+      "U goroskopda yozilganlarga ishonadi.",
+      "Daniel undan goroskopni olib tashlashga qarshi ovoz berishni soʻradi."
+    ]
+  },
+  "b1-u4-citanie-som-proti.read-som-proti.questions.3.options": {
+    "en": [
+      "On paper: she's afraid that everyone will laugh at her.",
+      "Daniel said it for her while they were talking about football.",
+      "She said it aloud, because Lucia had told her to believe in herself."
+    ],
+    "t": [
+      "Qogʻozda: hamma uning ustidan kulishidan qoʻrqadi.",
+      "Futbol haqida gaplashayotganlarida Daniel uning oʻrniga aytdi.",
+      "Ovoz chiqarib aytdi, chunki Lusiya unga oʻziga ishonishni aytgan edi."
+    ]
+  },
+  "b1-u4-citanie-som-proti.read-som-proti.questions.4.options": {
+    "en": [
+      "Say what they think, as she wants to do herself next time.",
+      "Write their ideas down on paper, as she did.",
+      "Leave the talking to people who aren't afraid."
+    ],
+    "t": [
+      "Oʻylaganlarini aytishlarini, xuddi oʻzi keyingi safar qilmoqchi boʻlganidek.",
+      "Gʻoyalarini xuddi u kabi qogʻozga yozishlarini.",
+      "Gapirishni qoʻrqmaydiganlarga qoldirishlarini."
+    ]
   },
   "b1-u4-l18.titleEn": {
     "en": "He washed his car",
@@ -4640,6 +4874,70 @@
       "yomonlashdi"
     ]
   },
+  "b1-u4-citanie-vikend-v-horach.titleEn": {
+    "en": "A weekend in the mountains",
+    "t": "Togʻdagi dam olish kunlari"
+  },
+  "b1-u4-citanie-vikend-v-horach.read-vikend-v-horach.questions": {
+    "en": [
+      "Did Petra's team agree at once which way to go?",
+      "Judging by the treasure hunt, was the test right about Tomáš?",
+      "What did Rasťo do with his team's map?",
+      "How did Petra's view of the weekend change?",
+      "Why does Petra recommend the agency to firms where people know each other only from e-mails?"
+    ],
+    "t": [
+      "Petraning jamoasi qayoqqa borish haqida darhol kelishib oldimi?",
+      "Xazina qidirishga qaraganda, test Tomash haqida toʻgʻri chiqdimi?",
+      "Rastyo oʻz jamoasining xaritasini nima qildi?",
+      "Petraning dam olish kunlariga munosabati qanday oʻzgardi?",
+      "Nega Petra agentlikni xodimlari bir-birini faqat elektron xatlardan taniydigan firmalarga tavsiya qiladi?"
+    ]
+  },
+  "b1-u4-citanie-vikend-v-horach.read-vikend-v-horach.questions.2.options": {
+    "en": [
+      "He left it at the hotel.",
+      "He lost it in the snow.",
+      "He used it to get his team to the treasure first."
+    ],
+    "t": [
+      "Mehmonxonada qoldirib ketdi.",
+      "Qorda yoʻqotib qoʻydi.",
+      "Uning yordamida jamoasini xazinaga birinchi boʻlib olib bordi."
+    ]
+  },
+  "b1-u4-citanie-vikend-v-horach.read-vikend-v-horach.questions.3.options": {
+    "en": [
+      "She didn't look forward to it, but found she can enjoy sport, and she recommends it.",
+      "She looked forward to it, but was disappointed.",
+      "She enjoyed it, but she wouldn't recommend the agency."
+    ],
+    "t": [
+      "Avval uni intiqlik bilan kutmagan, lekin sport ham unga yoqishi mumkinligini bildi va agentlikni tavsiya qiladi.",
+      "Uni intiqlik bilan kutgan, lekin hafsalasi pir boʻldi.",
+      "Unga yoqdi, lekin agentlikni tavsiya qilmaydi."
+    ]
+  },
+  "b1-u4-citanie-vikend-v-horach.read-vikend-v-horach.questions.4.options": {
+    "en": [
+      "Before the weekend she knew many colleagues only from reception; now she talks to them at lunch.",
+      "She already knew all her colleagues well before the weekend.",
+      "Sport has always been her hobby."
+    ],
+    "t": [
+      "Dam olish kunlaridan oldin koʻp hamkasblarini faqat qabulxonadan tanirdi, endi esa tushlikda ular bilan gaplashadi.",
+      "Dam olish kunlaridan oldin ham barcha hamkasblarini yaxshi tanirdi.",
+      "Sport doim uning sevimli mashgʻuloti boʻlgan."
+    ]
+  },
+  "b1-u4-citanie-vikend-v-horach.read-vikend-v-horach.glosses": {
+    "en": [
+      "a woman of the calm, steady type (a flegmatik)"
+    ],
+    "t": [
+      "xotirjam, bosiq tabiatli ayol (flegmatik)"
+    ]
+  },
   "b1-u4-l23.titleEn": {
     "en": "Friends online",
     "t": "Internetdagi doʻstlar"
@@ -5406,6 +5704,72 @@
     "en": "I trust you, you're my friend.",
     "t": "Senga ishonaman, sen mening doʻstimsan."
   },
+  "b1-u4-citanie-konecne-nazivo.titleEn": {
+    "en": "In person at last",
+    "t": "Nihoyat yuzma-yuz"
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions": {
+    "en": [
+      "Why is Emma surprised that Tomáš was nervous?",
+      "Does Emma think of Tomáš as a patient man?",
+      "Did Bara arrive on time?",
+      "What didn't they talk about?",
+      "Are Tomáš's evenings still as quiet as on his first Sunday in Rača?",
+      "Why are they going to play chess in person on Saturday?"
+    ],
+    "t": [
+      "Tomash hayajonlangani Emmani nega ajablantiradi?",
+      "Emma Tomashni sabrli odam deb biladimi?",
+      "Bara oʻz vaqtida keldimi?",
+      "Ular nima haqida gaplashishmadi?",
+      "Tomashning kechqurunlari hali ham Rachadagi birinchi yakshanbasidagidek jimjitmi?",
+      "Nega ular shanba kuni yuzma-yuz shaxmat oʻynashmoqchi?"
+    ]
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.0.options": {
+    "en": [
+      "He was a real leader at the team-building weekend.",
+      "He had already seen Bara's photo.",
+      "He and Bara had already met in person."
+    ],
+    "t": [
+      "Teambuildingda u haqiqiy yetakchi edi.",
+      "U Baraning suratini oldin koʻrgan edi.",
+      "U Bara bilan oldin yuzma-yuz uchrashgan edi."
+    ]
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.3.options": {
+    "en": [
+      "chess",
+      "the theatre",
+      "Tomáš's new flat"
+    ],
+    "t": [
+      "shaxmat",
+      "teatr",
+      "Tomashning yangi kvartirasi"
+    ]
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.5.options": {
+    "en": [
+      "Tomáš thinks he would win in person.",
+      "Bara thinks she would lose in person.",
+      "Tomáš always wins online and wants a harder game."
+    ],
+    "t": [
+      "Tomash yuzma-yuz oʻynasa, oʻzi yutadi, deb oʻylaydi.",
+      "Bara yuzma-yuz oʻynasa, yutqazadi, deb oʻylaydi.",
+      "Internetda doim Tomash yutadi va u qiyinroq oʻyin istaydi."
+    ]
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.glosses": {
+    "en": [
+      "acting on the moment, without planning"
+    ],
+    "t": [
+      "oʻylab oʻtirmay, oʻsha zahoti harakat qiladigan"
+    ]
+  },
   "b1-u4-l27.titleEn": {
     "en": "Review",
     "t": "Takrorlash"
@@ -5572,150 +5936,6 @@
     "t": [
       "sekin",
       "shifokor"
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.titleEn": {
-    "en": "The sink, the horoscope and the doughnuts",
-    "t": "Rakovina, horoskop va ponchiklar"
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions": {
-    "en": [
-      "Was Emma pleased to find the sink full?",
-      "Where did Lucia stand in the vote on the horoscope?",
-      "Had the neighbours heard noise from the girls' kitchen in the night?",
-      "Emma suggested taking turns with the washing-up. What did the girls agree on in the end?",
-      "What does Daniel make of Lucia's confession about the horoscope?",
-      "Who does Emma's comment suggest ate the last doughnut?"
-    ],
-    "t": [
-      "Rakovina toʻla ekanini koʻrib Emma xursand boʻldimi?",
-      "Horoskop boʻyicha ovoz berishda Lusiya qaysi tomonda edi?",
-      "Qoʻshnilar kechasi qizlarning oshxonasidan shovqin eshitishganmi?",
-      "Emma idish yuvishni navbatma-navbat qilishni taklif qildi. Oxir-oqibat qizlar nimada kelishishdi?",
-      "Lusiyaning horoskop haqidagi iqroriga Daniel qanday qaraydi?",
-      "Emmaning izohiga koʻra, oxirgi ponchikni kim yegan?"
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.1.options": {
-    "en": [
-      "Neither for nor against: she writes it herself.",
-      "For dropping it, like Daniel.",
-      "Against dropping it, like Kristína."
-    ],
-    "t": [
-      "Na yoqlab, na qarshi: horoskopni oʻzi yozadi.",
-      "Olib tashlash tarafdori, Daniel kabi.",
-      "Olib tashlashga qarshi, Kristina kabi."
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.3.options": {
-    "en": [
-      "Emma does the washing-up and Lucia cleans the bathroom.",
-      "They take turns with the washing-up.",
-      "Lucia does the washing-up and Emma cleans the bathroom."
-    ],
-    "t": [
-      "Emma idish yuvadi, Lusiya esa hammomni tozalaydi.",
-      "Idishlarni navbatma-navbat yuvishadi.",
-      "Lusiya idish yuvadi, Emma esa hammomni tozalaydi."
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.4.options": {
-    "en": [
-      "It's one more reason to drop it.",
-      "It's a reason to keep it.",
-      "He'd like to write it himself."
-    ],
-    "t": [
-      "Bu uni olib tashlash uchun yana bir sabab.",
-      "Bu uni saqlab qolish uchun sabab.",
-      "U horoskopni oʻzi yozmoqchi."
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.5.options": {
-    "en": [
-      "Lucia",
-      "Emma",
-      "pani Bednárová"
-    ],
-    "t": [
-      "Lusiya",
-      "Emma",
-      "Bednarova xonim"
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.glosses": {
-    "en": [
-      "slang for sestra (sister), as brothers and sisters say it"
-    ],
-    "t": [
-      "jargon: sestra (singil, opa); aka-ukalar va opa-singillar bir-biriga shunday deydi"
-    ]
-  },
-  "b1-u4-citanie-konecne-nazivo.titleEn": {
-    "en": "In person at last",
-    "t": "Nihoyat yuzma-yuz"
-  },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions": {
-    "en": [
-      "Why is Emma surprised that Tomáš was nervous?",
-      "Does Emma think of Tomáš as a patient man?",
-      "Did Bara arrive on time?",
-      "What didn't they talk about?",
-      "Are Tomáš's evenings still as quiet as on his first Sunday in Rača?",
-      "Why are they going to play chess in person on Saturday?"
-    ],
-    "t": [
-      "Tomash hayajonlangani Emmani nega ajablantiradi?",
-      "Emma Tomashni sabrli odam deb biladimi?",
-      "Bara oʻz vaqtida keldimi?",
-      "Ular nima haqida gaplashishmadi?",
-      "Tomashning kechqurunlari hali ham Rachadagi birinchi yakshanbasidagidek jimjitmi?",
-      "Nega ular shanba kuni yuzma-yuz shaxmat oʻynashmoqchi?"
-    ]
-  },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.0.options": {
-    "en": [
-      "He was a real leader at the team-building weekend.",
-      "He had already seen Bara's photo.",
-      "He and Bara had already met in person."
-    ],
-    "t": [
-      "Teambuildingda u haqiqiy yetakchi edi.",
-      "U Baraning suratini oldin koʻrgan edi.",
-      "U Bara bilan oldin yuzma-yuz uchrashgan edi."
-    ]
-  },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.3.options": {
-    "en": [
-      "chess",
-      "the theatre",
-      "Tomáš's new flat"
-    ],
-    "t": [
-      "shaxmat",
-      "teatr",
-      "Tomashning yangi kvartirasi"
-    ]
-  },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.5.options": {
-    "en": [
-      "Tomáš thinks he would win in person.",
-      "Bara thinks she would lose in person.",
-      "Tomáš always wins online and wants a harder game."
-    ],
-    "t": [
-      "Tomash yuzma-yuz oʻynasa, oʻzi yutadi, deb oʻylaydi.",
-      "Bara yuzma-yuz oʻynasa, yutqazadi, deb oʻylaydi.",
-      "Internetda doim Tomash yutadi va u qiyinroq oʻyin istaydi."
-    ]
-  },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.glosses": {
-    "en": [
-      "acting on the moment, without planning"
-    ],
-    "t": [
-      "oʻylab oʻtirmay, oʻsha zahoti harakat qiladigan"
     ]
   }
 }

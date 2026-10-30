@@ -1397,6 +1397,62 @@
       "Slovakiya"
     ]
   },
+  "b1-u9-citanie-dve-republiky.titleEn": {
+    "en": "Two republics",
+    "t": "Ikki respublika"
+  },
+  "b1-u9-citanie-dve-republiky.read-dve-republiky.questions": {
+    "en": [
+      "Which of the two states is older?",
+      "Do Slovaks and the Irish elect their presidents equally often?",
+      "Has Ireland been in the European Union longer than Slovakia?",
+      "Which colour is on both flags?",
+      "What does Emma mean when she says Slovakia is far from Ireland only on the map?"
+    ],
+    "t": [
+      "Bu ikki davlatdan qaysi biri avvalroq vujudga kelgan?",
+      "Slovaklar va irlandlar oʻz prezidentlarini bir xil muddatda saylashadimi?",
+      "Irlandiya Yevropa Ittifoqiga Slovakiyadan uzoqroq vaqtdan beri aʼzomi?",
+      "Qaysi rang ikkala bayroqda ham bor?",
+      "Emma Slovakiya Irlandiyadan faqat xaritada uzoq, deganda nimani nazarda tutadi?"
+    ]
+  },
+  "b1-u9-citanie-dve-republiky.read-dve-republiky.questions.0.options": {
+    "en": [
+      "Ireland",
+      "Slovakia",
+      "They were founded in the same year."
+    ],
+    "t": [
+      "Irlandiya",
+      "Slovakiya",
+      "Ikkalasi bir yilda vujudga kelgan."
+    ]
+  },
+  "b1-u9-citanie-dve-republiky.read-dve-republiky.questions.3.options": {
+    "en": [
+      "white",
+      "blue",
+      "green"
+    ],
+    "t": [
+      "oq",
+      "koʻk",
+      "yashil"
+    ]
+  },
+  "b1-u9-citanie-dve-republiky.read-dve-republiky.questions.4.options": {
+    "en": [
+      "The two countries are far apart, but much alike in how they're run.",
+      "The two countries are close to each other on the map.",
+      "She still finds the two countries very different."
+    ],
+    "t": [
+      "Ikki mamlakat bir-biridan uzoq, lekin boshqaruvi jihatidan juda oʻxshash.",
+      "Ikki mamlakat xaritada bir-biriga yaqin.",
+      "U hamon bu ikki mamlakatni juda boshqacha deb hisoblaydi."
+    ]
+  },
   "b1-u9-l8.titleEn": {
     "en": "Aspect pairs",
     "t": "Tur juftliklari"
@@ -2030,6 +2086,48 @@
   "b1-u9-l10.speak-nezaujimam-sa-o-politiku.en": {
     "en": "I'm not interested in politics.",
     "t": "Men siyosatga qiziqmayman."
+  },
+  "b1-u9-citanie-chodite-volit.titleEn": {
+    "en": "Do you vote?",
+    "t": "Saylovga borasizmi?"
+  },
+  "b1-u9-citanie-chodite-volit.read-chodite-volit.questions": {
+    "en": [
+      "The old mayor never built the pavement he kept promising. What do the neighbour and teta Mirka make of that?",
+      "Before Emma's comment, did Peter do the same as Emma's colleague at election time?",
+      "What makes Peter change his mind?",
+      "Is Emma the only one who says she can't vote?"
+    ],
+    "t": [
+      "Eski qishloq boshligʻi doim vaʼda qilgan piyodalar yoʻlagini hech qachon qurmadi. Qoʻshni ayol va Mirka yanga bundan qanday xulosa chiqaradi?",
+      "Emmaning izohidan oldin Peter saylov paytida Emmaning hamkasbi kabi yoʻl tutardimi?",
+      "Peterning fikrini nima oʻzgartiradi?",
+      "Ovoz bera olmasligini aytgan yagona odam Emmami?"
+    ]
+  },
+  "b1-u9-citanie-chodite-volit.read-chodite-volit.questions.0.options": {
+    "en": [
+      "The neighbour: voting changes nothing. Teta Mirka: that's exactly why people should vote.",
+      "The neighbour: that's exactly why people should vote. Teta Mirka: voting changes nothing.",
+      "Both of them: nothing will change, whoever wins."
+    ],
+    "t": [
+      "Qoʻshni: saylov hech narsani oʻzgartirmaydi. Mirka yanga: aynan shuning uchun saylovga borish kerak.",
+      "Qoʻshni: aynan shuning uchun saylovga borish kerak. Mirka yanga: saylov hech narsani oʻzgartirmaydi.",
+      "Ikkalasi ham: kim yutmasin, hech narsa oʻzgarmaydi."
+    ]
+  },
+  "b1-u9-citanie-chodite-volit.read-chodite-volit.questions.2.options": {
+    "en": [
+      "Emma would like to vote but can't.",
+      "Kristína's point that others choose for those who don't vote.",
+      "Lucia's uncle is standing for mayor."
+    ],
+    "t": [
+      "Emma ovoz bermoqchi, lekin bera olmaydi.",
+      "Kristinaning: ovoz bermaganlar oʻrniga boshqalar tanlaydi, degan gapi.",
+      "Lusiyaning togʻasi qishloq boshligʻi lavozimiga nomzodini qoʻygan."
+    ]
   },
   "b1-u9-l11.titleEn": {
     "en": "It's important that…",
@@ -2692,6 +2790,84 @@
   "b1-u9-l13.speak-nebudem-zvysovat-dane.en": {
     "en": "I won't raise taxes.",
     "t": "Soliqlarni oshirmayman."
+  },
+  "b1-u9-citanie-vazeni-volici.titleEn": {
+    "en": "Dear voters",
+    "t": "Hurmatli saylovchilar"
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions": {
+    "en": [
+      "How do the children get to school now?",
+      "Why do young families need fast internet, according to ujo Pavol?",
+      "Will people from the village have to pay for a place at the market?",
+      "What will the market change for the village?",
+      "What does ujo Pavol say about promises?",
+      "Does ujo Pavol want the voters to come to the meeting with questions?"
+    ],
+    "t": [
+      "Bolalar hozir maktabga qanday boradi?",
+      "Pavol togʻaning fikricha, yosh oilalarga tez internet nega kerak?",
+      "Qishloq aholisi bozordagi joy uchun pul toʻlashi kerakmi?",
+      "Bozor qishloq uchun nimani oʻzgartiradi?",
+      "Pavol togʻa vaʼdalar haqida nima deydi?",
+      "Pavol togʻa saylovchilar uchrashuvga savollar bilan kelishini xohlaydimi?"
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.0.options": {
+    "en": [
+      "On foot, along a road with a lot of cars",
+      "On foot, along an old pavement",
+      "By car: their parents drive them"
+    ],
+    "t": [
+      "Piyoda, mashinalar koʻp yuradigan yoʻl boʻylab",
+      "Piyoda, eski piyodalar yoʻlagi boʻylab",
+      "Mashinada: ularni ota-onalari olib boradi"
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.1.options": {
+    "en": [
+      "Many parents now work from home.",
+      "Their children walk to school.",
+      "They sell vegetables at the market."
+    ],
+    "t": [
+      "Hozir koʻp ota-onalar uydan turib ishlaydi.",
+      "Ularning bolalari maktabga piyoda boradi.",
+      "Ular bozorda sabzavot sotadi."
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.3.options": {
+    "en": [
+      "People won't have to go to Žilina for all their shopping.",
+      "The village will earn money for its budget from the stalls.",
+      "Farmers from Žilina will come to sell their vegetables."
+    ],
+    "t": [
+      "Odamlar har bir xarid uchun Jilinaga borishlari shart boʻlmaydi.",
+      "Qishloq rastalardan byudjetiga pul ishlaydi.",
+      "Jilinadan fermerlar sabzavot sotgani keladi."
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.4.options": {
+    "en": [
+      "He doesn't want to promise things he can't keep.",
+      "He'll promise whatever the voters ask for at the meeting.",
+      "He promises to lower taxes."
+    ],
+    "t": [
+      "U bajara olmaydigan narsalarni vaʼda qilishni istamaydi.",
+      "U uchrashuvda saylovchilar nima soʻrasa, shuni vaʼda qiladi.",
+      "U soliqlarni kamaytirishni vaʼda qiladi."
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.glosses": {
+    "en": [
+      "goulash: a thick meat stew with paprika, often cooked in a big pot"
+    ],
+    "t": [
+      "gulyash: qizil qalampir (paprika) qoʻshilgan quyuq goʻshtli taom, koʻpincha katta qozonda pishiriladi"
+    ]
   },
   "b1-u9-l14.titleEn": {
     "en": "Verbs and their cases",
@@ -3475,6 +3651,62 @@
     "en": "I don't agree with that.",
     "t": "Men bunga qoʻshilmayman."
   },
+  "b1-u9-citanie-pri-mikrofone.titleEn": {
+    "en": "At the microphone",
+    "t": "Mikrofon oldida"
+  },
+  "b1-u9-citanie-pri-mikrofone.read-pri-mikrofone.questions": {
+    "en": [
+      "Is it Mikula's turn to speak when he asks about the market?",
+      "What do the two candidates think of a market every Saturday?",
+      "How would Mikula pay for the new playground?",
+      "The playground would be for children. Does ujo Pavol still say no to the higher taxes?",
+      "When the talk turns to children, what does each candidate want to build?"
+    ],
+    "t": [
+      "Mikula bozor haqida soʻraganda, gapirish navbati unda edimi?",
+      "Ikki nomzod har shanba boʻladigan bozor haqida qanday fikrda?",
+      "Mikula yangi oʻyin maydonchasi uchun pulni qayerdan topmoqchi?",
+      "Maydoncha bolalar uchun boʻlardi. Shunga qaramay, Pavol togʻa soliqlarni oshirishga qarshimi?",
+      "Gap bolalarga kelganda, har bir nomzod nima qurmoqchi?"
+    ]
+  },
+  "b1-u9-citanie-pri-mikrofone.read-pri-mikrofone.questions.1.options": {
+    "en": [
+      "Mikula: people shop in Žilina anyway. Ujo Pavol: not everyone can get to Žilina easily.",
+      "Mikula: the village needs one. Ujo Pavol: people shop in Žilina anyway.",
+      "Both of them: it would help people who have no car."
+    ],
+    "t": [
+      "Mikula: odamlar baribir Jilinada xarid qiladi. Pavol togʻa: Jilinaga hamma ham oson borolmaydi.",
+      "Mikula: qishloqqa bozor kerak. Pavol togʻa: odamlar baribir Jilinada xarid qiladi.",
+      "Ikkalasi ham: bozor mashinasi yoʻqlarga yordam beradi."
+    ]
+  },
+  "b1-u9-citanie-pri-mikrofone.read-pri-mikrofone.questions.2.options": {
+    "en": [
+      "Partly with ministry money his party would help him get, partly from the village, so taxes would go up.",
+      "All of it with ministry money, so taxes wouldn't change.",
+      "All of it from the village's budget, which is big enough."
+    ],
+    "t": [
+      "Bir qismini partiyasi yordamida vazirlikdan olinadigan pulga, bir qismini qishloq hisobidan, shuning uchun soliqlar oshadi.",
+      "Hammasini vazirlik puliga, shuning uchun soliqlar oʻzgarmaydi.",
+      "Hammasini qishloq byudjetidan, u yetarlicha katta."
+    ]
+  },
+  "b1-u9-citanie-pri-mikrofone.read-pri-mikrofone.questions.4.options": {
+    "en": [
+      "Mikula a playground, ujo Pavol a pavement to the school",
+      "Mikula a pavement to the school, ujo Pavol a playground",
+      "Both of them want a new playground."
+    ],
+    "t": [
+      "Mikula — oʻyin maydonchasi, Pavol togʻa — maktabgacha piyodalar yoʻlagi",
+      "Mikula — maktabgacha piyodalar yoʻlagi, Pavol togʻa — oʻyin maydonchasi",
+      "Ikkalasi ham yangi oʻyin maydonchasi qurmoqchi."
+    ]
+  },
   "b1-u9-l17.titleEn": {
     "en": "If you elect me…",
     "t": "Agar meni saylasangiz…"
@@ -3857,6 +4089,70 @@
       "**Kto** (kim) erkak shaklini talab qiladi: kto **vyhral**."
     ]
   },
+  "b1-u9-citanie-oznam-o-volbach.titleEn": {
+    "en": "Election notice",
+    "t": "Saylov haqida eʼlon"
+  },
+  "b1-u9-citanie-oznam-o-volbach.read-oznam-o-volbach.questions": {
+    "en": [
+      "Can a foreigner of 30 with permanent residence in the village vote?",
+      "A student with permanent residence in the village spends the term in Bratislava. Can she vote by post?",
+      "Which of these people can vote on Saturday?",
+      "What must a voter do for the vote to count?",
+      "A neighbour is ill in bed on Saturday. What does the notice offer her?"
+    ],
+    "t": [
+      "Qishloqda doimiy manzili boʻlgan 30 yoshli chet ellik ovoz bera oladimi?",
+      "Qishloqda doimiy manzili boʻlgan talaba qiz semestr davomida Bratislavada yashaydi. U pochta orqali ovoz bera oladimi?",
+      "Quyidagilardan kim shanba kuni ovoz bera oladi?",
+      "Ovoz haqiqiy boʻlishi uchun saylovchi nima qilishi kerak?",
+      "Qoʻshni ayol shanba kuni kasal boʻlib yotibdi. Eʼlon unga nimani taklif qiladi?"
+    ]
+  },
+  "b1-u9-citanie-oznam-o-volbach.read-oznam-o-volbach.questions.2.options": {
+    "en": [
+      "A woman of 40 with permanent residence here who comes at 7 p.m. with her identity card",
+      "A man with permanent residence here who comes at 9 p.m.",
+      "A man with permanent residence in Žilina who is visiting his family here"
+    ],
+    "t": [
+      "Shu yerda doimiy manzili boʻlgan, soat 19:00 da ID-kartasi bilan kelgan 40 yoshli ayol",
+      "Shu yerda doimiy manzili boʻlgan, soat 21:00 da kelgan erkak",
+      "Doimiy manzili Jilinada boʻlgan, bu yerdagi oilasini koʻrgani kelgan erkak"
+    ]
+  },
+  "b1-u9-citanie-oznam-o-volbach.read-oznam-o-volbach.questions.3.options": {
+    "en": [
+      "Choose one candidate, put the paper in the envelope and the envelope in the box.",
+      "Choose both candidates and put the paper in the box.",
+      "Put the ballot paper in the box without an envelope."
+    ],
+    "t": [
+      "Bitta nomzodni tanlab, byulletenni konvertga, konvertni esa qutiga solishi.",
+      "Ikkala nomzodni tanlab, byulletenni qutiga solishi.",
+      "Byulletenni konvertsiz qutiga solishi."
+    ]
+  },
+  "b1-u9-citanie-oznam-o-volbach.read-oznam-o-volbach.questions.4.options": {
+    "en": [
+      "She can call the office, and two people will bring the ballot box to her home.",
+      "She can send her vote by post.",
+      "Nothing: anyone who can't come to the school can't vote."
+    ],
+    "t": [
+      "Maʼmuriyatga qoʻngʻiroq qilishi mumkin, ikki kishi saylov qutisini uyiga olib keladi.",
+      "Ovozini pochta orqali yuborishi mumkin.",
+      "Hech narsa: maktabga kela olmaganlar ovoz bera olmaydi."
+    ]
+  },
+  "b1-u9-citanie-oznam-o-volbach.read-oznam-o-volbach.glosses": {
+    "en": [
+      "of the committee: here, the people who run the polling station"
+    ],
+    "t": [
+      "komissiyaning: bu yerda saylov uchastkasini boshqaradigan odamlar"
+    ]
+  },
   "b1-u9-l19.titleEn": {
     "en": "At the seminar",
     "t": "Seminarda"
@@ -4135,6 +4431,76 @@
     "en": "I agree with you, Lucia.",
     "t": "Sen bilan roziman, Lusiya."
   },
+  "b1-u9-citanie-sedem-hlasov.titleEn": {
+    "en": "Seven votes",
+    "t": "Yetti ovoz"
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions": {
+    "en": [
+      "Why did Emma and teta Mirka have to go back home on Saturday morning?",
+      "How did ujo Pavol take his win?",
+      "Did pán Mikula congratulate ujo Pavol?",
+      "If eight of the people who voted for ujo Pavol had stayed at home, would he still have won?",
+      "What does Emma find strange?",
+      "Why did Emma talk about the village election at the seminar?"
+    ],
+    "t": [
+      "Nega Emma va Mirka yanga shanba kuni ertalab uyga qaytishlari kerak boʻldi?",
+      "Pavol togʻa gʻalabasini qanday qabul qildi?",
+      "Janob Mikula Pavol togʻani tabrikladimi?",
+      "Agar Pavol togʻaga ovoz berganlardan sakkiz kishi uyda qolganida, u baribir yutgan boʻlarmidi?",
+      "Emmaga nima gʻalati tuyuladi?",
+      "Nega Emma seminarda qishloqdagi saylov haqida gapirdi?"
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.0.options": {
+    "en": [
+      "Teta Mirka had left her identity card at home.",
+      "Emma had forgotten her identity card.",
+      "Emma wanted to vote too and needed her card."
+    ],
+    "t": [
+      "Mirka yanga ID-kartasini uyda qoldirgan edi.",
+      "Emma ID-kartasini unutgan edi.",
+      "Emma ham ovoz bermoqchi edi va unga kartasi kerak edi."
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.1.options": {
+    "en": [
+      "Calmly: he was already thinking about the pavement.",
+      "He cried with joy.",
+      "He couldn't believe it and didn't say a word."
+    ],
+    "t": [
+      "Xotirjam: u allaqachon piyodalar yoʻlagi haqida oʻylayotgan edi.",
+      "U xursandligidan yigʻladi.",
+      "U ishonolmadi va bir ogʻiz ham gapirmadi."
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.4.options": {
+    "en": [
+      "Rasťo can vote but doesn't, and she'd like to vote but can't.",
+      "Rasťo wanted to know who had won.",
+      "Rasťo would like to vote but isn't allowed to."
+    ],
+    "t": [
+      "Rastyo ovoz bera oladi, lekin bermaydi, Emma esa ovoz berishni xohlaydi, lekin bera olmaydi.",
+      "Rastyo kim yutganini bilmoqchi edi.",
+      "Rastyo ovoz berishni xohlaydi, lekin unga ruxsat yoʻq."
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.5.options": {
+    "en": [
+      "A student asked why she's interested in elections she can't vote in.",
+      "Pani Horváthová asked her how her weekend had been.",
+      "Her talk was about elections in Slovak villages."
+    ],
+    "t": [
+      "Bir talaba undan ovoz bera olmaydigan saylovlar unga nega qiziqligini soʻradi.",
+      "Horvatova xonim undan dam olish kunlari qanday oʻtganini soʻradi.",
+      "Uning maʼruzasi Slovakiya qishloqlaridagi saylovlar haqida edi."
+    ]
+  },
   "b1-u9-l20.titleEn": {
     "en": "Review",
     "t": "Takrorlash"
@@ -4320,153 +4686,5 @@
   "b1-u9-l20.choice-hlava-statu-v-irsku.why": {
     "en": "Ireland is a republic, so its **hlava štátu** is a **prezident**, elected every seven years.",
     "t": "Irlandiya — respublika, shuning uchun uning **hlava štátu** si — har yetti yilda saylanadigan **prezident**."
-  },
-  "b1-u9-citanie-vazeni-volici.titleEn": {
-    "en": "Dear voters",
-    "t": "Hurmatli saylovchilar"
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions": {
-    "en": [
-      "How do the children get to school now?",
-      "Why do young families need fast internet, according to ujo Pavol?",
-      "Will people from the village have to pay for a place at the market?",
-      "What will the market change for the village?",
-      "What does ujo Pavol say about promises?",
-      "Does ujo Pavol want the voters to come to the meeting with questions?"
-    ],
-    "t": [
-      "Bolalar hozir maktabga qanday boradi?",
-      "Pavol togʻaning fikricha, yosh oilalarga tez internet nega kerak?",
-      "Qishloq aholisi bozordagi joy uchun pul toʻlashi kerakmi?",
-      "Bozor qishloq uchun nimani oʻzgartiradi?",
-      "Pavol togʻa vaʼdalar haqida nima deydi?",
-      "Pavol togʻa saylovchilar uchrashuvga savollar bilan kelishini xohlaydimi?"
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.0.options": {
-    "en": [
-      "On foot, along a road with a lot of cars",
-      "On foot, along an old pavement",
-      "By car: their parents drive them"
-    ],
-    "t": [
-      "Piyoda, mashinalar koʻp yuradigan yoʻl boʻylab",
-      "Piyoda, eski piyodalar yoʻlagi boʻylab",
-      "Mashinada: ularni ota-onalari olib boradi"
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.1.options": {
-    "en": [
-      "Many parents now work from home.",
-      "Their children walk to school.",
-      "They sell vegetables at the market."
-    ],
-    "t": [
-      "Hozir koʻp ota-onalar uydan turib ishlaydi.",
-      "Ularning bolalari maktabga piyoda boradi.",
-      "Ular bozorda sabzavot sotadi."
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.3.options": {
-    "en": [
-      "People won't have to go to Žilina for all their shopping.",
-      "The village will earn money for its budget from the stalls.",
-      "Farmers from Žilina will come to sell their vegetables."
-    ],
-    "t": [
-      "Odamlar har bir xarid uchun Jilinaga borishlari shart boʻlmaydi.",
-      "Qishloq rastalardan byudjetiga pul ishlaydi.",
-      "Jilinadan fermerlar sabzavot sotgani keladi."
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.4.options": {
-    "en": [
-      "He doesn't want to promise things he can't keep.",
-      "He'll promise whatever the voters ask for at the meeting.",
-      "He promises to lower taxes."
-    ],
-    "t": [
-      "U bajara olmaydigan narsalarni vaʼda qilishni istamaydi.",
-      "U uchrashuvda saylovchilar nima soʻrasa, shuni vaʼda qiladi.",
-      "U soliqlarni kamaytirishni vaʼda qiladi."
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.glosses": {
-    "en": [
-      "goulash: a thick meat stew with paprika, often cooked in a big pot"
-    ],
-    "t": [
-      "gulyash: qizil qalampir (paprika) qoʻshilgan quyuq goʻshtli taom, koʻpincha katta qozonda pishiriladi"
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.titleEn": {
-    "en": "Seven votes",
-    "t": "Yetti ovoz"
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions": {
-    "en": [
-      "Why did Emma and teta Mirka have to go back home on Saturday morning?",
-      "How did ujo Pavol take his win?",
-      "Did pán Mikula congratulate ujo Pavol?",
-      "If eight of the people who voted for ujo Pavol had stayed at home, would he still have won?",
-      "What does Emma find strange?",
-      "Why did Emma talk about the village election at the seminar?"
-    ],
-    "t": [
-      "Nega Emma va Mirka yanga shanba kuni ertalab uyga qaytishlari kerak boʻldi?",
-      "Pavol togʻa gʻalabasini qanday qabul qildi?",
-      "Janob Mikula Pavol togʻani tabrikladimi?",
-      "Agar Pavol togʻaga ovoz berganlardan sakkiz kishi uyda qolganida, u baribir yutgan boʻlarmidi?",
-      "Emmaga nima gʻalati tuyuladi?",
-      "Nega Emma seminarda qishloqdagi saylov haqida gapirdi?"
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.0.options": {
-    "en": [
-      "Teta Mirka had left her identity card at home.",
-      "Emma had forgotten her identity card.",
-      "Emma wanted to vote too and needed her card."
-    ],
-    "t": [
-      "Mirka yanga ID-kartasini uyda qoldirgan edi.",
-      "Emma ID-kartasini unutgan edi.",
-      "Emma ham ovoz bermoqchi edi va unga kartasi kerak edi."
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.1.options": {
-    "en": [
-      "Calmly: he was already thinking about the pavement.",
-      "He cried with joy.",
-      "He couldn't believe it and didn't say a word."
-    ],
-    "t": [
-      "Xotirjam: u allaqachon piyodalar yoʻlagi haqida oʻylayotgan edi.",
-      "U xursandligidan yigʻladi.",
-      "U ishonolmadi va bir ogʻiz ham gapirmadi."
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.4.options": {
-    "en": [
-      "Rasťo can vote but doesn't, and she'd like to vote but can't.",
-      "Rasťo wanted to know who had won.",
-      "Rasťo would like to vote but isn't allowed to."
-    ],
-    "t": [
-      "Rastyo ovoz bera oladi, lekin bermaydi, Emma esa ovoz berishni xohlaydi, lekin bera olmaydi.",
-      "Rastyo kim yutganini bilmoqchi edi.",
-      "Rastyo ovoz berishni xohlaydi, lekin unga ruxsat yoʻq."
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.5.options": {
-    "en": [
-      "A student asked why she's interested in elections she can't vote in.",
-      "Pani Horváthová asked her how her weekend had been.",
-      "Her talk was about elections in Slovak villages."
-    ],
-    "t": [
-      "Bir talaba undan ovoz bera olmaydigan saylovlar unga nega qiziqligini soʻradi.",
-      "Horvatova xonim undan dam olish kunlari qanday oʻtganini soʻradi.",
-      "Uning maʼruzasi Slovakiya qishloqlaridagi saylovlar haqida edi."
-    ]
   }
 }

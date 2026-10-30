@@ -604,6 +604,62 @@
       "მომხმარებელი"
     ]
   },
+  "b1-u6-citanie-recenzie.titleEn": {
+    "en": "Reviews",
+    "t": "შეფასებები"
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions": {
+    "en": [
+      "Why will Lucia buy her new headphones at the same shop?",
+      "Do Lucia and Michal feel the same about the shop now?",
+      "What does the shop offer Michal, and why?",
+      "Why could Jana's friend send her phone back when Jana couldn't?",
+      "Does the shop offer Jana a way round what she didn't like?"
+    ],
+    "t": [
+      "რატომ იყიდის ლუცია ახალ ყურსასმენებს ისევ იმავე მაღაზიაში?",
+      "ლუცია და მიხალი ახლა მაღაზიაზე ერთნაირად ფიქრობენ?",
+      "რას სთავაზობს მაღაზია მიხალს და რატომ?",
+      "რატომ შეძლო იანას მეგობარმა ტელეფონის დაბრუნება, იანამ კი ვერა?",
+      "სთავაზობს მაღაზია იანას გამოსავალს იმისთვის, რაც არ მოეწონა?"
+    ]
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions.0.options": {
+    "en": [
+      "The staff were helpful, and she got her money back.",
+      "Her headphones were repaired within two weeks.",
+      "The shop gave her new headphones instead of her money."
+    ],
+    "t": [
+      "პერსონალი ყურადღებიანი იყო და ფული დაუბრუნეს.",
+      "ყურსასმენები ორ კვირაში შეუკეთეს.",
+      "მაღაზიამ ფულის ნაცვლად ახალი ყურსასმენები მისცა."
+    ]
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions.2.options": {
+    "en": [
+      "A repair he pays for, because his guarantee is over.",
+      "A free repair, because the washing machine cost so much.",
+      "His money back, because the washing machine is faulty."
+    ],
+    "t": [
+      "ფასიან შეკეთებას, რადგან გარანტიის ვადა გაუვიდა.",
+      "უფასო შეკეთებას, რადგან სარეცხი მანქანა ასე ძვირი ღირდა.",
+      "ფულის დაბრუნებას, რადგან სარეცხი მანქანა გაუმართავია."
+    ]
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions.3.options": {
+    "en": [
+      "Her friend ordered hers online; Jana bought hers in the shop.",
+      "Jana's phone doesn't work, and her friend's does.",
+      "They bought different phones."
+    ],
+    "t": [
+      "მეგობარმა ინტერნეტით შეუკვეთა, იანამ კი მაღაზიაში იყიდა.",
+      "იანას ტელეფონი არ მუშაობს, მეგობრისა კი მუშაობს.",
+      "სხვადასხვა ტელეფონი იყიდეს."
+    ]
+  },
   "b1-u6-l4.titleEn": {
     "en": "An e-mail account",
     "t": "ელფოსტის ანგარიში"
@@ -1260,6 +1316,84 @@
       "სადაზღვევო პოლისი"
     ]
   },
+  "b1-u6-citanie-prvy-email.titleEn": {
+    "en": "My first e-mail",
+    "t": "ჩემი პირველი მეილი"
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions": {
+    "en": [
+      "When did the rent reach pani Bednárová's account?",
+      "Now that the rent has come early, has pani Bednárová stopped worrying about her money in the bank?",
+      "Why is a repairman coming to the girls' flat?",
+      "Who will pay for the repair, and how?",
+      "Is the recipe in the attachment meant for Emma's mum?",
+      "What does pani Bednárová's husband think about e-mail?"
+    ],
+    "t": [
+      "როდის ჩაირიცხა ქირა ქალბატონ ბედნაროვას ანგარიშზე?",
+      "ქირა ადრე ჩაირიცხა. შეწყვიტა ამის შემდეგ ქალბატონმა ბედნაროვამ ბანკში თავის ფულზე ნერვიულობა?",
+      "რატომ მოდის ხელოსანი გოგოების ბინაში?",
+      "ვინ გადაიხდის შეკეთების ფულს და როგორ?",
+      "დანართში გაგზავნილი რეცეპტი ემას დედისთვისაა?",
+      "რას ფიქრობს ქალბატონ ბედნაროვას ქმარი მეილზე?"
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.0.options": {
+    "en": [
+      "On the 3rd, before the day Emma had given her.",
+      "On the 5th, just as Emma had said.",
+      "It hasn't arrived yet."
+    ],
+    "t": [
+      "3 რიცხვში, იმ დღეზე ადრე, რომელიც ემამ უთხრა.",
+      "5 რიცხვში, ზუსტად ისე, როგორც ემამ თქვა.",
+      "ჯერ არ ჩარიცხულა."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.2.options": {
+    "en": [
+      "Pán Bednár looked at the washing machine, but this time he couldn't fix it.",
+      "Pán Bednár hasn't had time to look at the washing machine.",
+      "Pán Bednár is away until Thursday."
+    ],
+    "t": [
+      "ბატონმა ბედნარმა სარეცხ მანქანას დახედა, მაგრამ ამჯერად ვერ შეაკეთა.",
+      "ბატონ ბედნარს სარეცხი მანქანის დასათვალიერებლად დრო არ ჰქონდა.",
+      "ბატონი ბედნარი ხუთშაბათამდე არ არის."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.3.options": {
+    "en": [
+      "Pani Bednárová, in cash.",
+      "Pani Bednárová, by bank transfer.",
+      "Emma and Lucia, by bank transfer."
+    ],
+    "t": [
+      "ქალბატონი ბედნაროვა, ნაღდით.",
+      "ქალბატონი ბედნაროვა, საბანკო გადარიცხვით.",
+      "ემა და ლუცია, საბანკო გადარიცხვით."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.5.options": {
+    "en": [
+      "He said he didn't need it, but now he'd like an account too.",
+      "He has wanted an account of his own for a long time.",
+      "He still says he doesn't need it."
+    ],
+    "t": [
+      "თქვა, რომ არ სჭირდება, ახლა კი თვითონაც უნდა ელფოსტის ანგარიში.",
+      "დიდი ხანია, საკუთარი ანგარიში უნდა.",
+      "ისევ ამბობს, რომ არ სჭირდება."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.glosses": {
+    "en": [
+      "confused, not sure what to do (zmätený)"
+    ],
+    "t": [
+      "დაბნეული, არ იცის, რა ქნას (zmätený)"
+    ]
+  },
   "b1-u6-l8.titleEn": {
     "en": "Aspect pairs",
     "t": "ასპექტური წყვილები"
@@ -1780,6 +1914,62 @@
       "ფეხით მოსიარულეთა გადასასვლელი"
     ]
   },
+  "b1-u6-citanie-blog-instruktora.titleEn": {
+    "en": "The instructor writes",
+    "t": "ინსტრუქტორი წერს"
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions": {
+    "en": [
+      "Did the instructor lose patience when parking took Lucia twenty minutes?",
+      "Which students does the instructor prefer, and why?",
+      "How has Lucia's driving changed in a month?",
+      "What does Lucia still have to learn?",
+      "Does the instructor think Lucia will manage what's left by the time she wants her licence?"
+    ],
+    "t": [
+      "დაკარგა ინსტრუქტორმა მოთმინება, როცა ლუციას პარკირებას ოცი წუთი მოუნდა?",
+      "როგორ მოსწავლეებს ანიჭებს ინსტრუქტორი უპირატესობას და რატომ?",
+      "როგორ შეიცვალა ერთ თვეში ლუციას მანქანის ტარება?",
+      "ჯერ კიდევ რა უნდა ისწავლოს ლუციამ?",
+      "ფიქრობს ინსტრუქტორი, რომ ლუცია დარჩენილს მოასწრებს იმ დრომდე, როცა მართვის მოწმობის აღება უნდა?"
+    ]
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions.1.options": {
+    "en": [
+      "Careful ones like Lucia: drivers who go too fast have accidents.",
+      "Brave ones like the young man: they aren't afraid of anything.",
+      "Neither: he finds both kinds just as hard to teach."
+    ],
+    "t": [
+      "ფრთხილებს, ლუციასავით: ძალიან სწრაფად მავალ მძღოლებს ავარია ემართებათ.",
+      "მამაცებს, იმ ახალგაზრდასავით: არაფრის ეშინიათ.",
+      "არც ერთს: ორივე ტიპის სწავლება ერთნაირად რთულია."
+    ]
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions.2.options": {
+    "en": [
+      "At first she braked at every crossroads; now she overtakes on the motorway with no trouble.",
+      "At first she drove too fast; now she brakes in good time.",
+      "At first she was calm; now she's nervous."
+    ],
+    "t": [
+      "თავიდან ყოველ გზაჯვარედინთან ამუხრუჭებდა; ახლა ავტომაგისტრალზე უპრობლემოდ უსწრებს სხვებს.",
+      "თავიდან ძალიან სწრაფად დადიოდა; ახლა დროულად ამუხრუჭებს.",
+      "თავიდან მშვიდი იყო; ახლა ნერვიულობს."
+    ]
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions.3.options": {
+    "en": [
+      "parking",
+      "overtaking",
+      "filling up with petrol"
+    ],
+    "t": [
+      "პარკირება",
+      "გასწრება",
+      "საწვავის ჩასხმა"
+    ]
+  },
   "b1-u6-l10.titleEn": {
     "en": "A doctor today",
     "t": "ექიმი დღეს"
@@ -2131,6 +2321,60 @@
       "წესრიგის შენარჩუნება",
       "დაფასება",
       "დაჯერება"
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.titleEn": {
+    "en": "Times are changing",
+    "t": "დრო იცვლება"
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions": {
+    "en": [
+      "Does Veronika see only bad changes in her work?",
+      "Why were pupils quiet in pani Horváthová's school days, as she sees it now?",
+      "Patients and students ask more questions today. How do the two women take it?",
+      "What does Veronika set against the long hours, in her advice?",
+      "Would pani Horváthová want students who disagree with her in her class?"
+    ],
+    "t": [
+      "ვერონიკა თავის საქმეში მხოლოდ ცუდ ცვლილებებს ხედავს?",
+      "როგორც ახლა ფიქრობს ქალბატონი ჰორვატოვა, რატომ ისხდნენ მოსწავლეები ჩუმად, როცა თვითონ სკოლაში დადიოდა?",
+      "დღეს პაციენტებიც და სტუდენტებიც მეტ კითხვას სვამენ. როგორ ხვდებიან ამას ეს ორი ქალი?",
+      "ვერონიკას რჩევით, რა ამართლებს ხანგრძლივ სამუშაო საათებს?",
+      "ისურვებდა ქალბატონი ჰორვატოვა თავის აუდიტორიაში სტუდენტებს, რომლებიც მას არ ეთანხმებიან?"
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions.1.options": {
+    "en": [
+      "Not only out of respect: they were afraid of their teachers.",
+      "Only out of respect for their teachers."
+    ],
+    "t": [
+      "არა მარტო პატივისცემის გამო: მასწავლებლების ეშინოდათ.",
+      "მხოლოდ მასწავლებლების პატივისცემის გამო."
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions.2.options": {
+    "en": [
+      "Veronika misses the old trust; pani Horváthová is glad of the change.",
+      "Both are glad of the change.",
+      "Both miss the old days."
+    ],
+    "t": [
+      "ვერონიკას ძველებური ნდობა აკლია; ქალბატონ ჰორვატოვას ცვლილება უხარია.",
+      "ორივეს უხარია ცვლილება.",
+      "ორივე ძველ დროს მისტირის."
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions.3.options": {
+    "en": [
+      "When you cure a patient, you know why you do the job.",
+      "Her patients' trust in their doctor.",
+      "More time for patients, thanks to computers."
+    ],
+    "t": [
+      "როცა პაციენტს განკურნავ, იცი, რატომ აკეთებ ამ საქმეს.",
+      "პაციენტების ნდობა ექიმისადმი.",
+      "პაციენტებისთვის მეტი დრო კომპიუტერების წყალობით."
     ]
   },
   "b1-u6-l12.titleEn": {
@@ -5135,6 +5379,62 @@
       "ვეთანხმები, მაგრამ…"
     ]
   },
+  "b1-u6-citanie-podnikatelsky-plan.titleEn": {
+    "en": "The business plan",
+    "t": "ბიზნესგეგმა"
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions": {
+    "en": [
+      "Why does Marek need a business plan?",
+      "Is Marek worried that there's nowhere to park at the bistro?",
+      "What do Emma's questions about lunch show?",
+      "Where does Emma stand on the bistro?",
+      "Does Marek agree to do it Emma's way?"
+    ],
+    "t": [
+      "რატომ სჭირდება მარეკს ბიზნესგეგმა?",
+      "აწუხებს მარეკს, რომ ბისტროსთან პარკირების ადგილი არ არის?",
+      "რას აჩენს ემას კითხვები სადილზე?",
+      "რა პოზიცია აქვს ემას ბისტროსთან დაკავშირებით?",
+      "თანხმდება მარეკი, ისე მოიქცეს, როგორც ემა ამბობს?"
+    ]
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions.0.options": {
+    "en": [
+      "Veronika wants one, and the bank won't lend him money without one.",
+      "Only the bank asks for one.",
+      "Lucia told him to write one."
+    ],
+    "t": [
+      "ვერონიკას უნდა, ბანკი კი მის გარეშე სესხს არ მისცემს.",
+      "მხოლოდ ბანკი ითხოვს.",
+      "ლუციამ უთხრა, დაწერეო."
+    ]
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions.2.options": {
+    "en": [
+      "Marek knows roughly what a lunch will cost, but not how many he must sell.",
+      "Marek has no idea what a lunch will cost.",
+      "Marek has already worked out all his numbers."
+    ],
+    "t": [
+      "მარეკმა დაახლოებით იცის, რა ეღირება სადილი, მაგრამ არ იცის, რამდენი უნდა გაყიდოს.",
+      "მარეკს წარმოდგენა არ აქვს, რა ეღირება სადილი.",
+      "მარეკს ყველა ციფრი უკვე დათვლილი აქვს."
+    ]
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions.3.options": {
+    "en": [
+      "She thinks it's not a bad idea, but like Veronika she wants the numbers first.",
+      "She's against the bistro.",
+      "She's as sure as Lucia that it will work."
+    ],
+    "t": [
+      "ფიქრობს, რომ იდეა ცუდი არ არის, მაგრამ ვერონიკასავით ჯერ ციფრები უნდა.",
+      "ბისტროს წინააღმდეგია.",
+      "ლუციასავით დარწმუნებულია, რომ გამოუვა."
+    ]
+  },
   "b1-u6-l23.titleEn": {
     "en": "Employee or self-employed?",
     "t": "დაქირავებული თუ ინდივიდუალური მეწარმე?"
@@ -5795,6 +6095,84 @@
     "en": "Money doesn't grow on trees.",
     "t": "ფული ციდან არ ჩამოვარდება."
   },
+  "b1-u6-citanie-co-dalej.titleEn": {
+    "en": "What next?",
+    "t": "რა იქნება შემდეგ?"
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions": {
+    "en": [
+      "Did Emma take the contract because she had no other choice?",
+      "In what order did things happen for Marek?",
+      "What is Marek ready to do without that Emma said she needed?",
+      "Will Emma and Lucia be able to walk to the bistro?",
+      "How has Veronika's attitude to the bistro changed?",
+      "Which of the two does Lucia think made the better choice?"
+    ],
+    "t": [
+      "ემამ ხელშეკრულება იმიტომ აირჩია, რომ სხვა გზა არ ჰქონდა?",
+      "რა თანმიმდევრობით მოხდა ყველაფერი მარეკთან?",
+      "ემამ თქვა, რომ ერთი რამ სჭირდება. მარეკი მზადაა, ამის გარეშე იყოს. რა არის ეს?",
+      "შეძლებენ ემა და ლუცია ბისტრომდე ფეხით მისვლას?",
+      "როგორ შეიცვალა ვერონიკას დამოკიდებულება ბისტროსადმი?",
+      "ლუციას აზრით, ორიდან რომელმა გააკეთა უკეთესი არჩევანი?"
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.1.options": {
+    "en": [
+      "the business plan, then the loan, then his notice",
+      "his notice, then the business plan, then the loan",
+      "the loan, then the business plan, then his notice"
+    ],
+    "t": [
+      "ჯერ ბიზნესგეგმა, მერე სესხი, მერე სამსახურიდან წასვლა",
+      "ჯერ სამსახურიდან წასვლა, მერე ბიზნესგეგმა, მერე სესხი",
+      "ჯერ სესხი, მერე ბიზნესგეგმა, მერე სამსახურიდან წასვლა"
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.2.options": {
+    "en": [
+      "Security: a salary every month and paid holidays.",
+      "Freedom to set his own working hours.",
+      "Help with the business plan."
+    ],
+    "t": [
+      "სტაბილურობა: ყოველთვიური ხელფასი და ანაზღაურებადი შვებულება.",
+      "სამუშაო საათების თვითონ დადგენის თავისუფლება.",
+      "დახმარება ბიზნესგეგმაში."
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.4.options": {
+    "en": [
+      "She had doubts at first; now she has accepted it and tries out recipes with Marek.",
+      "She was thrilled at first; now she has doubts.",
+      "She had doubts at first, and she still won't hear of it."
+    ],
+    "t": [
+      "თავიდან ეჭვი ეპარებოდა; ახლა შეეგუა და მარეკთან ერთად რეცეპტებს სცდის.",
+      "თავიდან აღფრთოვანებული იყო; ახლა ეჭვი ეპარება.",
+      "თავიდან ეჭვი ეპარებოდა და ახლაც მოსმენა არ უნდა."
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.5.options": {
+    "en": [
+      "Both of them: each knows what they need.",
+      "Emma, because she'll have security.",
+      "Marek, because he'll be his own boss."
+    ],
+    "t": [
+      "ორივემ: თითოეულმა იცის, რა სჭირდება.",
+      "ემამ, რადგან სტაბილურობა ექნება.",
+      "მარეკმა, რადგან თავისი თავის ბატონ-პატრონი იქნება."
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.glosses": {
+    "en": [
+      "will get going, will start doing well (rozbehnúť sa, of a business)"
+    ],
+    "t": [
+      "აეწყობა, წარმატებით დაიწყებს მუშაობას (rozbehnúť sa, ბიზნესზე)"
+    ]
+  },
   "b1-u6-l26.titleEn": {
     "en": "Review",
     "t": "გამეორება"
@@ -5979,162 +6357,6 @@
       "აპრილის მონაცემები გაუგზავნონ.",
       "სამშაბათს თათბირზე მივიდნენ.",
       "ოთხშაბათს ცხრაზე დაურეკონ."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.titleEn": {
-    "en": "My first e-mail",
-    "t": "ჩემი პირველი მეილი"
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions": {
-    "en": [
-      "When did the rent reach pani Bednárová's account?",
-      "Now that the rent has come early, has pani Bednárová stopped worrying about her money in the bank?",
-      "Why is a repairman coming to the girls' flat?",
-      "Who will pay for the repair, and how?",
-      "Is the recipe in the attachment meant for Emma's mum?",
-      "What does pani Bednárová's husband think about e-mail?"
-    ],
-    "t": [
-      "როდის ჩაირიცხა ქირა ქალბატონ ბედნაროვას ანგარიშზე?",
-      "ქირა ადრე ჩაირიცხა. შეწყვიტა ამის შემდეგ ქალბატონმა ბედნაროვამ ბანკში თავის ფულზე ნერვიულობა?",
-      "რატომ მოდის ხელოსანი გოგოების ბინაში?",
-      "ვინ გადაიხდის შეკეთების ფულს და როგორ?",
-      "დანართში გაგზავნილი რეცეპტი ემას დედისთვისაა?",
-      "რას ფიქრობს ქალბატონ ბედნაროვას ქმარი მეილზე?"
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.0.options": {
-    "en": [
-      "On the 3rd, before the day Emma had given her.",
-      "On the 5th, just as Emma had said.",
-      "It hasn't arrived yet."
-    ],
-    "t": [
-      "3 რიცხვში, იმ დღეზე ადრე, რომელიც ემამ უთხრა.",
-      "5 რიცხვში, ზუსტად ისე, როგორც ემამ თქვა.",
-      "ჯერ არ ჩარიცხულა."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.2.options": {
-    "en": [
-      "Pán Bednár looked at the washing machine, but this time he couldn't fix it.",
-      "Pán Bednár hasn't had time to look at the washing machine.",
-      "Pán Bednár is away until Thursday."
-    ],
-    "t": [
-      "ბატონმა ბედნარმა სარეცხ მანქანას დახედა, მაგრამ ამჯერად ვერ შეაკეთა.",
-      "ბატონ ბედნარს სარეცხი მანქანის დასათვალიერებლად დრო არ ჰქონდა.",
-      "ბატონი ბედნარი ხუთშაბათამდე არ არის."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.3.options": {
-    "en": [
-      "Pani Bednárová, in cash.",
-      "Pani Bednárová, by bank transfer.",
-      "Emma and Lucia, by bank transfer."
-    ],
-    "t": [
-      "ქალბატონი ბედნაროვა, ნაღდით.",
-      "ქალბატონი ბედნაროვა, საბანკო გადარიცხვით.",
-      "ემა და ლუცია, საბანკო გადარიცხვით."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.5.options": {
-    "en": [
-      "He said he didn't need it, but now he'd like an account too.",
-      "He has wanted an account of his own for a long time.",
-      "He still says he doesn't need it."
-    ],
-    "t": [
-      "თქვა, რომ არ სჭირდება, ახლა კი თვითონაც უნდა ელფოსტის ანგარიში.",
-      "დიდი ხანია, საკუთარი ანგარიში უნდა.",
-      "ისევ ამბობს, რომ არ სჭირდება."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.glosses": {
-    "en": [
-      "confused, not sure what to do (zmätený)"
-    ],
-    "t": [
-      "დაბნეული, არ იცის, რა ქნას (zmätený)"
-    ]
-  },
-  "b1-u6-citanie-co-dalej.titleEn": {
-    "en": "What next?",
-    "t": "რა იქნება შემდეგ?"
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions": {
-    "en": [
-      "Did Emma take the contract because she had no other choice?",
-      "In what order did things happen for Marek?",
-      "What is Marek ready to do without that Emma said she needed?",
-      "Will Emma and Lucia be able to walk to the bistro?",
-      "How has Veronika's attitude to the bistro changed?",
-      "Which of the two does Lucia think made the better choice?"
-    ],
-    "t": [
-      "ემამ ხელშეკრულება იმიტომ აირჩია, რომ სხვა გზა არ ჰქონდა?",
-      "რა თანმიმდევრობით მოხდა ყველაფერი მარეკთან?",
-      "ემამ თქვა, რომ ერთი რამ სჭირდება. მარეკი მზადაა, ამის გარეშე იყოს. რა არის ეს?",
-      "შეძლებენ ემა და ლუცია ბისტრომდე ფეხით მისვლას?",
-      "როგორ შეიცვალა ვერონიკას დამოკიდებულება ბისტროსადმი?",
-      "ლუციას აზრით, ორიდან რომელმა გააკეთა უკეთესი არჩევანი?"
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.1.options": {
-    "en": [
-      "the business plan, then the loan, then his notice",
-      "his notice, then the business plan, then the loan",
-      "the loan, then the business plan, then his notice"
-    ],
-    "t": [
-      "ჯერ ბიზნესგეგმა, მერე სესხი, მერე სამსახურიდან წასვლა",
-      "ჯერ სამსახურიდან წასვლა, მერე ბიზნესგეგმა, მერე სესხი",
-      "ჯერ სესხი, მერე ბიზნესგეგმა, მერე სამსახურიდან წასვლა"
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.2.options": {
-    "en": [
-      "Security: a salary every month and paid holidays.",
-      "Freedom to set his own working hours.",
-      "Help with the business plan."
-    ],
-    "t": [
-      "სტაბილურობა: ყოველთვიური ხელფასი და ანაზღაურებადი შვებულება.",
-      "სამუშაო საათების თვითონ დადგენის თავისუფლება.",
-      "დახმარება ბიზნესგეგმაში."
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.4.options": {
-    "en": [
-      "She had doubts at first; now she has accepted it and tries out recipes with Marek.",
-      "She was thrilled at first; now she has doubts.",
-      "She had doubts at first, and she still won't hear of it."
-    ],
-    "t": [
-      "თავიდან ეჭვი ეპარებოდა; ახლა შეეგუა და მარეკთან ერთად რეცეპტებს სცდის.",
-      "თავიდან აღფრთოვანებული იყო; ახლა ეჭვი ეპარება.",
-      "თავიდან ეჭვი ეპარებოდა და ახლაც მოსმენა არ უნდა."
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.5.options": {
-    "en": [
-      "Both of them: each knows what they need.",
-      "Emma, because she'll have security.",
-      "Marek, because he'll be his own boss."
-    ],
-    "t": [
-      "ორივემ: თითოეულმა იცის, რა სჭირდება.",
-      "ემამ, რადგან სტაბილურობა ექნება.",
-      "მარეკმა, რადგან თავისი თავის ბატონ-პატრონი იქნება."
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.glosses": {
-    "en": [
-      "will get going, will start doing well (rozbehnúť sa, of a business)"
-    ],
-    "t": [
-      "აეწყობა, წარმატებით დაიწყებს მუშაობას (rozbehnúť sa, ბიზნესზე)"
     ]
   }
 }

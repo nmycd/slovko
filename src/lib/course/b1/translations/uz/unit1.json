@@ -385,6 +385,76 @@
       "toʻyga"
     ]
   },
+  "b1-u1-citanie-fotky-z-promocie.titleEn": {
+    "en": "Photos from the graduation",
+    "t": "Bitiruv marosimidan suratlar"
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions": {
+    "en": [
+      "Why did Lucia keep telling people the seat next to her was taken?",
+      "Why did the woman in front of them ask for quiet?",
+      "Does Lucia agree with the man behind them?",
+      "Who wasn't at the graduation?",
+      "How has Martina's view of her chances changed?",
+      "Does Martina mean to prove the man behind them wrong?"
+    ],
+    "t": [
+      "Nega Lusiya odamlarga yonidagi joy band, deb qayta-qayta aytdi?",
+      "Nega oldilaridagi ayol jimroq boʻlishni soʻradi?",
+      "Lusiya orqalaridagi kishining gapiga qoʻshiladimi?",
+      "Bitiruv marosimida kim boʻlmadi?",
+      "Martinaning oʻz imkoniyatlari haqidagi fikri qanday oʻzgardi?",
+      "Martina orqalaridagi kishining nohaqligini isbotlamoqchimi?"
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.0.options": {
+    "en": [
+      "She was keeping it for Marek, who was late.",
+      "Emma was sitting there.",
+      "It was for Tomáš."
+    ],
+    "t": [
+      "Joyni kechikayotgan Marek uchun saqlab turgan edi.",
+      "U yerda Emma oʻtirgan edi.",
+      "Joy Tomash uchun edi."
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.1.options": {
+    "en": [
+      "Lucia had just spoken to Marek when he arrived.",
+      "Martina had just got her diploma.",
+      "The man behind them was talking about journalists."
+    ],
+    "t": [
+      "Lusiya endigina kelgan Marekka nimadir degan edi.",
+      "Martina hozirgina diplomini olgan edi.",
+      "Orqalaridagi kishi jurnalistlar haqida gapirayotgan edi."
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.3.options": {
+    "en": [
+      "Tomáš",
+      "Marek",
+      "Emma"
+    ],
+    "t": [
+      "Tomash",
+      "Marek",
+      "Emma"
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.4.options": {
+    "en": [
+      "At the ceremony she was unsure; now she believes she'll manage.",
+      "At the ceremony she was sure; now she has doubts.",
+      "She has never had any doubts."
+    ],
+    "t": [
+      "Marosimda ikkilanib turgan edi, endi esa uddalashiga ishonadi.",
+      "Marosimda ishonchi komil edi, endi esa shubhalanyapti.",
+      "U hech qachon shubhalanmagan."
+    ]
+  },
   "b1-u1-l3.titleEn": {
     "en": "An article for Bodka",
     "t": "«Bodka» uchun maqola"
@@ -1442,6 +1512,84 @@
   "b1-u1-l7.speak-v-juni-mame-statnice.en": {
     "en": "We've got our state exams in June.",
     "t": "Iyunda davlat imtihonlarimiz bor."
+  },
+  "b1-u1-citanie-tri-slova.titleEn": {
+    "en": "Three words",
+    "t": "Uch soʻz"
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions": {
+    "en": [
+      "Why didn't Emma know at first that she needed a pass for her coursework before an exam?",
+      "What did Emma think a docent was, and what is a docent really?",
+      "Has Emma taken exams like the state exams in Ireland?",
+      "What will Emma do first in June?",
+      "Did someone help Emma when she was new?",
+      "What is the point of Emma's column?"
+    ],
+    "t": [
+      "Nega Emma avvaliga imtihondan oldin sinovdan oʻtishi kerakligini bilmagan?",
+      "Emma dotsentni kim deb oʻylagan va aslida dotsent kim?",
+      "Emma Irlandiyada davlat imtihonlariga oʻxshash imtihonlar topshirganmi?",
+      "Iyunda Emma avval nima qiladi?",
+      "Emma yangi kelganida unga kimdir yordam berganmi?",
+      "Emmaning maqolasidan maqsad nima?"
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.0.options": {
+    "en": [
+      "Her university in Dublin had exams, but no such passes.",
+      "She had never taken an exam before.",
+      "Lucia told her too late."
+    ],
+    "t": [
+      "Dublindagi universitetida imtihonlar boʻlgan, bunday sinovlar esa boʻlmagan.",
+      "U ilgari hech qachon imtihon topshirmagan edi.",
+      "Lusiya unga juda kech aytgan edi."
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.1.options": {
+    "en": [
+      "She thought he was a medical doctor; he teaches at the university and does research.",
+      "She thought he taught at a university; he is really a medical doctor.",
+      "She thought he was a student; he is really the dean."
+    ],
+    "t": [
+      "Shifokor deb oʻylagan; aslida u universitetda dars beradi va tadqiqot olib boradi.",
+      "Universitet oʻqituvchisi deb oʻylagan; aslida u shifokor.",
+      "Talaba deb oʻylagan; aslida u dekan."
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.3.options": {
+    "en": [
+      "Defend her bachelor's thesis",
+      "Take an exam on everything she has learned",
+      "Get her bachelor's title"
+    ],
+    "t": [
+      "Bitiruv malakaviy ishini himoya qiladi",
+      "Oʻrgangan hamma narsasidan imtihon topshiradi",
+      "Bakalavr unvonini oladi"
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.5.options": {
+    "en": [
+      "To tell new students not to be afraid to ask.",
+      "To explain how exams work in Ireland.",
+      "To say that Slovak universities are too hard."
+    ],
+    "t": [
+      "Yangi talabalarga soʻrashdan qoʻrqmaslikni aytish.",
+      "Irlandiyada imtihonlar qanday oʻtishini tushuntirish.",
+      "Slovakiya universitetlari juda qiyin ekanini aytish."
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.glosses": {
+    "en": [
+      "luckily (šťastie = luck)"
+    ],
+    "t": [
+      "xayriyatki (šťastie = baxt)"
+    ]
   },
   "b1-u1-l8.titleEn": {
     "en": "I'm looking for a job",
@@ -2600,6 +2748,74 @@
   "b1-u1-l12.speak-chcem-sa-zaevidovat.en": {
     "en": "I'd like to register at the job centre.",
     "t": "Bandlik markazida roʻyxatdan oʻtmoqchiman."
+  },
+  "b1-u1-citanie-co-po-promocii.titleEn": {
+    "en": "What comes after graduation?",
+    "t": "Bitiruvdan keyin nima?"
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
+    "en": [
+      "Did Martina get the job after her first interview?",
+      "How long did Martina wait at the job centre on Monday?",
+      "Why couldn't Martina register on Monday?",
+      "Is Martina confident that she'll find a job?",
+      "According to Martina, what does a student job give you?"
+    ],
+    "t": [
+      "Martina birinchi ish suhbatidan keyin ishga qabul qilindimi?",
+      "Dushanba kuni Martina bandlik markazida qancha kutdi?",
+      "Nega Martina dushanba kuni roʻyxatdan oʻta olmadi?",
+      "Martina ish topishiga ishonadimi?",
+      "Martinaning fikricha, oʻqish davridagi vaqtinchalik ish nima beradi?"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
+    "en": [
+      "almost two hours",
+      "about ten minutes",
+      "the whole day"
+    ],
+    "t": [
+      "qariyb ikki soat",
+      "taxminan oʻn daqiqa",
+      "kun boʻyi"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
+    "en": [
+      "She didn't have her school-leaving certificate with her.",
+      "She didn't have her ID card with her.",
+      "The job centre was closed."
+    ],
+    "t": [
+      "Attestati yonida yoʻq edi.",
+      "ID-kartasi yonida yoʻq edi.",
+      "Bandlik markazi yopiq edi."
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+    "en": [
+      "money and experience",
+      "money, but no experience",
+      "neither money nor experience"
+    ],
+    "t": [
+      "pul ham, tajriba ham",
+      "pul, lekin tajriba emas",
+      "na pul, na tajriba"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
+    "en": [
+      "would advise (poradiť = to give advice)",
+      "a few",
+      "experience: what you learn by doing something yourself"
+    ],
+    "t": [
+      "maslahat berarding (poradiť = maslahat bermoq)",
+      "bir necha",
+      "tajriba: biror ishni oʻzing qilib koʻrib oʻrgangan narsang"
+    ]
   },
   "b1-u1-viete-kde.titleEn": {
     "en": "Do you know where…?",
@@ -3887,6 +4103,48 @@
       "gazetaga"
     ]
   },
+  "b1-u1-citanie-list-do-radia.titleEn": {
+    "en": "A letter to the radio station",
+    "t": "Radioga xat"
+  },
+  "b1-u1-citanie-list-do-radia.read-list-do-radia.questions": {
+    "en": [
+      "How does Martina answer the ad's wish for experience in the field?",
+      "Is Martina still reporting for the student radio?",
+      "Does Martina already know the radio's programmes?",
+      "Martina would like to make interviews like the radio's, with young people from all over Europe. What would help her?"
+    ],
+    "t": [
+      "Eʼlonda soha boʻyicha tajriba boʻlsa, maʼqul, deyilgan. Martina bunga qanday javob beradi?",
+      "Martina hali ham talabalar radiosida reportyor boʻlib ishlayaptimi?",
+      "Martina bu radioning eshittirishlarini avvaldan biladimi?",
+      "Martina ham bu radiodagidek butun Yevropadan kelgan yoshlardan intervyu olmoqchi. Bu ishda unga nima qoʻl keladi?"
+    ]
+  },
+  "b1-u1-citanie-list-do-radia.read-list-do-radia.questions.0.options": {
+    "en": [
+      "She has had no job with a contract yet, but she reported for the student radio for two years.",
+      "She has two years' experience with a contract at a radio station.",
+      "She has no experience of radio at all."
+    ],
+    "t": [
+      "Hali mehnat shartnomasi bilan ishlamagan, lekin ikki yil talabalar radiosida reportyor boʻlgan.",
+      "Radioda mehnat shartnomasi bilan ishlagan ikki yillik tajribasi bor.",
+      "Radio sohasida umuman tajribasi yoʻq."
+    ]
+  },
+  "b1-u1-citanie-list-do-radia.read-list-do-radia.questions.3.options": {
+    "en": [
+      "She has made interviews before, also with students from abroad, and she speaks German and English.",
+      "She has worked for a radio station with a contract.",
+      "She studied in Vienna for two years."
+    ],
+    "t": [
+      "Avval ham intervyu olgan, chet ellik talabalardan ham; nemis va ingliz tillarini biladi.",
+      "Radioda mehnat shartnomasi bilan ishlagan.",
+      "Ikki yil Venada oʻqigan."
+    ]
+  },
   "b1-u1-l17.titleEn": {
     "en": "An interview with Mr Hudák",
     "t": "Janob Hudak bilan ish suhbati"
@@ -4242,6 +4500,84 @@
   "b1-u1-l18.speak-dvadsat-deka-sunky.en": {
     "en": "Two hundred grams of ham, please.",
     "t": "Ikki yuz gramm vetchina bering, iltimos."
+  },
+  "b1-u1-citanie-preco-prave-emma.titleEn": {
+    "en": "Why Emma?",
+    "t": "Nega aynan Emma?"
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions": {
+    "en": [
+      "Why didn't the man with five years' experience get the job?",
+      "Did Mr Hudák know how the young man in the suit had behaved at reception?",
+      "Why didn't the other woman candidate get the job?",
+      "When did Mr Hudák call Emma, and why then?",
+      "What will Emma write on the form instead of a birth number?",
+      "Does Petra think Emma will make Mr Hudák's days easier?"
+    ],
+    "t": [
+      "Nega besh yillik tajribasi bor erkak ishga olinmadi?",
+      "Janob Hudak kostyum kiygan yigitning qabulxonada oʻzini qanday tutganini bilarmidi?",
+      "Nega ikkinchi ayol nomzod ishga olinmadi?",
+      "Janob Hudak Emmaga qachon qoʻngʻiroq qildi va nega aynan oʻshanda?",
+      "Emma anketaga shaxsiy raqam oʻrniga nima yozadi?",
+      "Petra, Emma janob Hudakning ishini yengillashtiradi, deb oʻylaydimi?"
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.0.options": {
+    "en": [
+      "He wanted full-time work and twice the pay, but the job is twenty hours a week.",
+      "He hadn't greeted Petra at reception.",
+      "He could only start in January."
+    ],
+    "t": [
+      "Toʻliq stavkada ishlab, ikki baravar koʻp maosh olmoqchi edi, ish esa haftasiga yigirma soat.",
+      "Qabulxonada Petra bilan salomlashmagan edi.",
+      "Faqat yanvarda ish boshlay olardi."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.2.options": {
+    "en": [
+      "She could only start in January, and Mr Hudák needs someone now.",
+      "She wanted to earn twice as much.",
+      "She hadn't greeted Petra at reception."
+    ],
+    "t": [
+      "Faqat yanvarda ish boshlay olardi, janob Hudakka esa hoziroq odam kerak.",
+      "Ikki baravar koʻp maosh olmoqchi edi.",
+      "Qabulxonada Petra bilan salomlashmagan edi."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.3.options": {
+    "en": [
+      "On Wednesday: he was afraid someone else would take her on.",
+      "On Friday, as he had told her.",
+      "On Thursday, when she came to sign her contract."
+    ],
+    "t": [
+      "Chorshanba kuni: uni boshqa birov ishga olib qoʻyishidan qoʻrqdi.",
+      "Juma kuni, oʻzi aytganidek.",
+      "Payshanba kuni, Emma shartnomani imzolagani kelganda."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.4.options": {
+    "en": [
+      "Her passport number",
+      "Her account number",
+      "Nothing: she'll leave it empty."
+    ],
+    "t": [
+      "Pasport raqamini",
+      "Hisob raqamini",
+      "Hech narsa: boʻsh qoldiradi."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.glosses": {
+    "en": [
+      "parental (na rodičovskej dovolenke = on parental leave)"
+    ],
+    "t": [
+      "ota-onalik (na rodičovskej dovolenke = bola parvarishi boʻyicha taʼtilda)"
+    ]
   },
   "b1-u1-l19.titleEn": {
     "en": "At the foreign police",
@@ -4777,6 +5113,72 @@
     "en": "What's your account number?",
     "t": "Hisob raqamingiz qanday?"
   },
+  "b1-u1-citanie-email-martine.titleEn": {
+    "en": "An e-mail to Martina",
+    "t": "Martinaga elektron xat"
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions": {
+    "en": [
+      "How much did Emma change in Martina's cover letter?",
+      "Was Emma the only woman Mr Hudák invited for an interview?",
+      "Was Emma nervous before her interview?",
+      "How long did Emma wait for Mr Hudák's answer after her interview?",
+      "Who waited longer at an office?",
+      "Does Emma already know when Martina's interview is?"
+    ],
+    "t": [
+      "Emma Martinaning motivatsion xatida qanchasini oʻzgartirdi?",
+      "Janob Hudak ish suhbatiga taklif qilgan yagona ayol Emma edimi?",
+      "Ish suhbatidan oldin Emma hayajonlanganmidi?",
+      "Ish suhbatidan keyin Emma janob Hudakning javobini qancha kutdi?",
+      "Idorada kim koʻproq kutdi?",
+      "Emma Martinaning ish suhbati qachon ekanini allaqachon biladimi?"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
+    "en": [
+      "only two words",
+      "almost all of it",
+      "nothing at all"
+    ],
+    "t": [
+      "faqat ikki soʻzni",
+      "deyarli hammasini",
+      "hech narsani"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
+    "en": [
+      "about a day",
+      "until Friday",
+      "a whole week"
+    ],
+    "t": [
+      "taxminan bir kun",
+      "jumagacha",
+      "butun bir hafta"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
+    "en": [
+      "Martina, at the job centre",
+      "Emma, at the foreign police",
+      "Neither: they waited just as long"
+    ],
+    "t": [
+      "Martina, bandlik markazida",
+      "Emma, chet elliklar politsiyasida",
+      "Hech biri: ikkalasi bir xil kutdi"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.glosses": {
+    "en": [
+      "parental (na rodičovskej dovolenke = on parental leave)"
+    ],
+    "t": [
+      "ota-onalik (na rodičovskej dovolenke = bola parvarishi boʻyicha taʼtilda)"
+    ]
+  },
   "b1-u1-l21.titleEn": {
     "en": "Review",
     "t": "Takrorlash"
@@ -4970,140 +5372,6 @@
       "Darak berib turishini.",
       "Radioga qoʻngʻiroq qilishini.",
       "Idoraga kelishini."
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.titleEn": {
-    "en": "What comes after graduation?",
-    "t": "Bitiruvdan keyin nima?"
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
-    "en": [
-      "Did Martina get the job after her first interview?",
-      "How long did Martina wait at the job centre on Monday?",
-      "Why couldn't Martina register on Monday?",
-      "Is Martina confident that she'll find a job?",
-      "According to Martina, what does a student job give you?"
-    ],
-    "t": [
-      "Martina birinchi ish suhbatidan keyin ishga qabul qilindimi?",
-      "Dushanba kuni Martina bandlik markazida qancha kutdi?",
-      "Nega Martina dushanba kuni roʻyxatdan oʻta olmadi?",
-      "Martina ish topishiga ishonadimi?",
-      "Martinaning fikricha, oʻqish davridagi vaqtinchalik ish nima beradi?"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
-    "en": [
-      "almost two hours",
-      "about ten minutes",
-      "the whole day"
-    ],
-    "t": [
-      "qariyb ikki soat",
-      "taxminan oʻn daqiqa",
-      "kun boʻyi"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
-    "en": [
-      "She didn't have her school-leaving certificate with her.",
-      "She didn't have her ID card with her.",
-      "The job centre was closed."
-    ],
-    "t": [
-      "Attestati yonida yoʻq edi.",
-      "ID-kartasi yonida yoʻq edi.",
-      "Bandlik markazi yopiq edi."
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
-    "en": [
-      "money and experience",
-      "money, but no experience",
-      "neither money nor experience"
-    ],
-    "t": [
-      "pul ham, tajriba ham",
-      "pul, lekin tajriba emas",
-      "na pul, na tajriba"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
-    "en": [
-      "would advise (poradiť = to give advice)",
-      "a few",
-      "experience: what you learn by doing something yourself"
-    ],
-    "t": [
-      "maslahat berarding (poradiť = maslahat bermoq)",
-      "bir necha",
-      "tajriba: biror ishni oʻzing qilib koʻrib oʻrgangan narsang"
-    ]
-  },
-  "b1-u1-citanie-email-martine.titleEn": {
-    "en": "An e-mail to Martina",
-    "t": "Martinaga elektron xat"
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions": {
-    "en": [
-      "How much did Emma change in Martina's cover letter?",
-      "Was Emma the only woman Mr Hudák invited for an interview?",
-      "Was Emma nervous before her interview?",
-      "How long did Emma wait for Mr Hudák's answer after her interview?",
-      "Who waited longer at an office?",
-      "Does Emma already know when Martina's interview is?"
-    ],
-    "t": [
-      "Emma Martinaning motivatsion xatida qanchasini oʻzgartirdi?",
-      "Janob Hudak ish suhbatiga taklif qilgan yagona ayol Emma edimi?",
-      "Ish suhbatidan oldin Emma hayajonlanganmidi?",
-      "Ish suhbatidan keyin Emma janob Hudakning javobini qancha kutdi?",
-      "Idorada kim koʻproq kutdi?",
-      "Emma Martinaning ish suhbati qachon ekanini allaqachon biladimi?"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
-    "en": [
-      "only two words",
-      "almost all of it",
-      "nothing at all"
-    ],
-    "t": [
-      "faqat ikki soʻzni",
-      "deyarli hammasini",
-      "hech narsani"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
-    "en": [
-      "about a day",
-      "until Friday",
-      "a whole week"
-    ],
-    "t": [
-      "taxminan bir kun",
-      "jumagacha",
-      "butun bir hafta"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
-    "en": [
-      "Martina, at the job centre",
-      "Emma, at the foreign police",
-      "Neither: they waited just as long"
-    ],
-    "t": [
-      "Martina, bandlik markazida",
-      "Emma, chet elliklar politsiyasida",
-      "Hech biri: ikkalasi bir xil kutdi"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.glosses": {
-    "en": [
-      "parental (na rodičovskej dovolenke = on parental leave)"
-    ],
-    "t": [
-      "ota-onalik (na rodičovskej dovolenke = bola parvarishi boʻyicha taʼtilda)"
     ]
   }
 }

@@ -1177,6 +1177,62 @@
       "опрос"
     ]
   },
+  "b1-u7-citanie-vecer-v-piatom-rade.titleEn": {
+    "en": "An evening in the fifth row",
+    "t": "Вечер в пятом ряду"
+  },
+  "b1-u7-citanie-vecer-v-piatom-rade.read-vecer-v-piatom-rade.questions": {
+    "en": [
+      "What made Lucia laugh?",
+      "Emma spent the week worrying about what to wear. Did that turn out to be necessary?",
+      "Why did the man in Emma's seat leave?",
+      "How was this audience different from the one at the Christmas shows of Emma's childhood?",
+      "Has Emma changed her mind about going to plays where the actors speak?"
+    ],
+    "t": [
+      "Что рассмешило Луцию?",
+      "Эмма целую неделю переживала, что надеть. Это действительно было важно?",
+      "Почему мужчина, который сидел на месте Эммы, ушёл?",
+      "Чем эти зрители отличались от зрителей на рождественских спектаклях, которые Эмма видела в детстве?",
+      "Эмма изменила мнение о спектаклях, где актёры говорят?"
+    ]
+  },
+  "b1-u7-citanie-vecer-v-piatom-rade.read-vecer-v-piatom-rade.questions.0.options": {
+    "en": [
+      "Emma's reason: she had been afraid she wouldn't understand the actors.",
+      "Emma had last been to the theatre only a week before.",
+      "Emma had never been to a theatre before."
+    ],
+    "t": [
+      "Причина Эммы: она боялась, что не поймёт актёров.",
+      "Эмма в последний раз была в театре всего неделю назад.",
+      "Эмма ещё ни разу не была в театре."
+    ]
+  },
+  "b1-u7-citanie-vecer-v-piatom-rade.read-vecer-v-piatom-rade.questions.2.options": {
+    "en": [
+      "His ticket was for the next day.",
+      "He was in the wrong row.",
+      "He had no ticket."
+    ],
+    "t": [
+      "Его билет был на следующий день.",
+      "Он сидел не в том ряду.",
+      "У него не было билета."
+    ]
+  },
+  "b1-u7-citanie-vecer-v-piatom-rade.read-vecer-v-piatom-rade.questions.3.options": {
+    "en": [
+      "It was quiet during the show and shouted only at the end.",
+      "It shouted at the dancers during the show.",
+      "It didn't shout at all, it only clapped."
+    ],
+    "t": [
+      "Во время спектакля они сидели тихо и кричали только в конце.",
+      "Во время спектакля они кричали на танцоров.",
+      "Они совсем не кричали, только аплодировали."
+    ]
+  },
   "b1-u7-l7.titleEn": {
     "en": "Shall we go to the cinema?",
     "t": "Пойдём в кино?"
@@ -1826,6 +1882,70 @@
     "en": "The plot was a bit slow.",
     "t": "Сюжет был немного медленным."
   },
+  "b1-u7-citanie-cudzinka-doma.titleEn": {
+    "en": "A stranger at home",
+    "t": "Чужая дома"
+  },
+  "b1-u7-citanie-cudzinka-doma.read-cudzinka-doma.questions": {
+    "en": [
+      "What did the film's very small budget mean for who acts in it?",
+      "Did the slow start bore Filip?",
+      "Why does Emma call the film her own story the other way round?",
+      "Does Lucia disagree with Filip about the start of the film?",
+      "What does Veronika think of the part Filip liked best?"
+    ],
+    "t": [
+      "Что очень маленький бюджет фильма значил для того, кто в нём играет?",
+      "Филипу было скучно из-за медленного начала?",
+      "Почему Эмма говорит, что фильм — это её собственная история, только наоборот?",
+      "Луция не согласна с Филипом насчёт начала фильма?",
+      "Что Вероника думает о сцене, которая больше всего понравилась Филипу?"
+    ]
+  },
+  "b1-u7-citanie-cudzinka-doma.read-cudzinka-doma.questions.0.options": {
+    "en": [
+      "Mostly the director's friends act in it, but the doctor is played by a theatre actress.",
+      "Well-known actors act in it for very little money.",
+      "Only the director's friends act in it, the doctor too."
+    ],
+    "t": [
+      "Играют в основном друзья режиссёра, но врача играет театральная актриса.",
+      "Известные актёры играют в нём почти бесплатно.",
+      "Играют только друзья режиссёра, врача тоже."
+    ]
+  },
+  "b1-u7-citanie-cudzinka-doma.read-cudzinka-doma.questions.2.options": {
+    "en": [
+      "She's Irish and lives in Slovakia, while the doctor is Slovak and comes home from Ireland.",
+      "She's Slovak and has lived in Ireland, just like the doctor.",
+      "She's going home to Ireland, just like the doctor."
+    ],
+    "t": [
+      "Она ирландка и живёт в Словакии, а врач — словачка, которая возвращается домой из Ирландии.",
+      "Она словачка и жила в Ирландии, как и врач.",
+      "Она возвращается домой в Ирландию, как и врач."
+    ]
+  },
+  "b1-u7-citanie-cudzinka-doma.read-cudzinka-doma.questions.4.options": {
+    "en": [
+      "A doctor working at night has no time for such a call.",
+      "It shows a night at a hospital just as it really is.",
+      "It's the reason she won't see the film."
+    ],
+    "t": [
+      "У врача, который работает ночью, нет времени на такие звонки.",
+      "Там ночь в больнице показана точно такой, какая она есть.",
+      "Из-за неё она не будет смотреть фильм."
+    ]
+  },
+  "b1-u7-citanie-cudzinka-doma.read-cudzinka-doma.glosses": {
+    "en": [
+      "an actress, a woman who acts (herec is a man)"
+    ],
+    "t": [
+      "актриса (herec — актёр, мужчина)"
+    ]
+  },
   "b1-u7-l10.titleEn": {
     "en": "At the opening",
     "t": "На вернисаже"
@@ -2190,6 +2310,70 @@
   "b1-u7-l11.speak-vytvarne-umenie-mam.en": {
     "en": "I know art inside out.",
     "t": "Изобразительное искусство я знаю как свои пять пальцев."
+  },
+  "b1-u7-citanie-ludia-ktorych-pozname.titleEn": {
+    "en": "People we know",
+    "t": "Люди, которых мы знаем"
+  },
+  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions": {
+    "en": [
+      "When did Marek get to the gallery?",
+      "Where is babka Helena in her portrait?",
+      "Why did pán Kováč's face seem familiar to the young student?",
+      "Modern art means nothing to babka Helena. Did she like any of the young painter's paintings?",
+      "Can you see the exhibition on a Monday?"
+    ],
+    "t": [
+      "Когда Марек пришёл в галерею?",
+      "Где бабушка Гелена на своём портрете?",
+      "Почему пан Ковач показался молодой студентке знакомым?",
+      "Современное искусство бабушке Гелене ничего не говорит. Понравилась ли ей хоть одна картина молодого художника?",
+      "Можно ли посмотреть выставку в понедельник?"
+    ]
+  },
+  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.0.options": {
+    "en": [
+      "at ten past six",
+      "at six",
+      "at half past six"
+    ],
+    "t": [
+      "в десять минут седьмого",
+      "в шесть",
+      "в половине седьмого"
+    ]
+  },
+  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.1.options": {
+    "en": [
+      "In her kitchen, with a big spoon in her hand.",
+      "In her garden, with a book in her hand.",
+      "In front of the gallery."
+    ],
+    "t": [
+      "На своей кухне, с большой ложкой в руке.",
+      "В своём саду, с книгой в руке.",
+      "Перед галереей."
+    ]
+  },
+  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.2.options": {
+    "en": [
+      "She had lived in the dorm where he worked as the porter.",
+      "He had been her teacher in her first year.",
+      "He had been the porter at the gallery."
+    ],
+    "t": [
+      "Она жила в общежитии, где он работал вахтёром.",
+      "Он был её преподавателем на первом курсе.",
+      "Он был вахтёром в галерее."
+    ]
+  },
+  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.glosses": {
+    "en": [
+      "an exercise book, the kind children write in at school (zošit)"
+    ],
+    "t": [
+      "тетрадь, как у школьников (zošit)"
+    ]
   },
   "b1-u7-l12.titleEn": {
     "en": "Writers and poets",
@@ -3578,6 +3762,62 @@
       "тратить"
     ]
   },
+  "b1-u7-citanie-list-do-redakcie.titleEn": {
+    "en": "A letter to the editor",
+    "t": "Письмо в редакцию"
+  },
+  "b1-u7-citanie-list-do-redakcie.read-list-do-redakcie.questions": {
+    "en": [
+      "What does pani Bednárová think of the young designer's idea?",
+      "Why did people make clothes from old shirts then, and why do they now?",
+      "Did the two students think her dress was new?",
+      "Was the student's hundred euros worth more to pani Bednárová than her dress?",
+      "Pani Bednárová tells the story of her dress. What point does she make with it?"
+    ],
+    "t": [
+      "Что госпожа Беднарова думает об идее молодого дизайнера одежды?",
+      "Почему одежду из старых рубашек шили тогда и почему шьют сейчас?",
+      "Две студентки думали, что её платье новое?",
+      "Сто евро от студентки были для госпожи Беднаровой дороже платья?",
+      "Госпожа Беднарова рассказывает историю своего платья. Что она хочет этим показать?"
+    ]
+  },
+  "b1-u7-citanie-list-do-redakcie.read-list-do-redakcie.questions.0.options": {
+    "en": [
+      "It's nice, but people already did it in the seventies.",
+      "It's new: nobody made clothes from old shirts before.",
+      "It's a bad idea: clothes from old shirts aren't fashionable."
+    ],
+    "t": [
+      "Она хорошая, но так делали ещё в семидесятых.",
+      "Она новая: раньше никто не шил одежду из старых рубашек.",
+      "Она плохая: одежда из старых рубашек не в моде."
+    ]
+  },
+  "b1-u7-citanie-list-do-redakcie.read-list-do-redakcie.questions.1.options": {
+    "en": [
+      "Then because the shops had few nice things; now because it's a trend.",
+      "Then because it was the fashion; now to save money.",
+      "Both then and now because it was cheaper than buying new."
+    ],
+    "t": [
+      "Тогда — потому что в магазинах было мало красивых вещей, сейчас — потому что это тренд.",
+      "Тогда — потому что это было модно, сейчас — чтобы сэкономить.",
+      "И тогда, и сейчас — потому что так дешевле, чем покупать новое."
+    ]
+  },
+  "b1-u7-citanie-list-do-redakcie.read-list-do-redakcie.questions.4.options": {
+    "en": [
+      "Fashion keeps coming back: young people like her dress from the seventies.",
+      "Young people today don't like old clothes.",
+      "It's better to buy new clothes every year."
+    ],
+    "t": [
+      "Мода возвращается: молодым нравится её платье из семидесятых.",
+      "Сегодняшней молодёжи не нравится старая одежда.",
+      "Лучше каждый год покупать новую одежду."
+    ]
+  },
   "b1-u7-l19.titleEn": {
     "en": "I know him, not her",
     "t": "Его я знаю, а её нет"
@@ -4498,6 +4738,48 @@
     "en": "Samko looks like his dad.",
     "t": "Самко похож на папу."
   },
+  "b1-u7-citanie-stare-fotky.titleEn": {
+    "en": "Old photos",
+    "t": "Старые фотографии"
+  },
+  "b1-u7-citanie-stare-fotky.read-stare-fotky.questions": {
+    "en": [
+      "Who was the young woman Emma took for Lucia?",
+      "Does Samko look like his father?",
+      "What is the same in the old photo of babka and in Lucia's portrait of her?",
+      "Is the portrait of babka in Lucia's room the one from the exhibition?"
+    ],
+    "t": [
+      "Кто была та молодая женщина, которую Эмма приняла за Луцию?",
+      "Самко похож на своего папу?",
+      "Что одинаково на старой фотографии бабушки и на портрете бабушки работы Луции?",
+      "Портрет бабушки в комнате Луции — тот же самый, что был на выставке?"
+    ]
+  },
+  "b1-u7-citanie-stare-fotky.read-stare-fotky.questions.0.options": {
+    "en": [
+      "Lucia's mum, who looks very like her.",
+      "Lucia herself, without her glasses.",
+      "Babka Helena when she was young."
+    ],
+    "t": [
+      "Мама Луции, которая очень на неё похожа.",
+      "Сама Луция, без очков.",
+      "Бабушка Гелена в молодости."
+    ]
+  },
+  "b1-u7-citanie-stare-fotky.read-stare-fotky.questions.2.options": {
+    "en": [
+      "The kitchen and babka's smile.",
+      "Babka's long dark hair.",
+      "Nothing: the portrait is in another kitchen."
+    ],
+    "t": [
+      "Кухня и бабушкина улыбка.",
+      "Бабушкины длинные тёмные волосы.",
+      "Ничего: портрет сделан в другой кухне."
+    ]
+  },
   "b1-u7-l23.titleEn": {
     "en": "Cause and result",
     "t": "Причина и следствие"
@@ -5151,6 +5433,64 @@
     "en": "Samko looks like his dad.",
     "t": "Самко похож на папу."
   },
+  "b1-u7-citanie-pred-javiskom.titleEn": {
+    "en": "In front of the stage",
+    "t": "Перед сценой"
+  },
+  "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions": {
+    "en": [
+      "Who was nervous before the premiere?",
+      "Who drank the glass of champagne that Tomáš bought for Bara?",
+      "How did Tomáš's view of ballet change?",
+      "Does Bara think you need formal clothes for the theatre?",
+      "According to Bara, is a student ticket at her theatre cheaper than a cinema ticket?",
+      "Will Bara's theatre do something that the young people in Lucia's poll suggested?"
+    ],
+    "t": [
+      "Кто волновался перед премьерой?",
+      "Кто выпил бокал шампанского, который Томаш купил Баре?",
+      "Как изменилось отношение Томаша к балету?",
+      "Считает ли Бара, что в театр нужна нарядная одежда?",
+      "По словам Бары, студенческий билет в её театр дешевле, чем билет в кино?",
+      "Сделает ли театр Бары то, что предложили молодые люди в опросе Луции?"
+    ]
+  },
+  "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.0.options": {
+    "en": [
+      "Bara, but not the dancers.",
+      "The dancers, but not Bara.",
+      "Both Bara and the dancers."
+    ],
+    "t": [
+      "Бара, но не танцоры.",
+      "Танцоры, но не Бара.",
+      "И Бара, и танцоры."
+    ]
+  },
+  "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.1.options": {
+    "en": [
+      "Tomáš himself, because Bara doesn't drink before the second act.",
+      "Lucia, because Bara doesn't drink before the second act.",
+      "Bara, because she was nervous before the second act."
+    ],
+    "t": [
+      "Сам Томаш, потому что Бара не пьёт перед вторым действием.",
+      "Луция, потому что Бара не пьёт перед вторым действием.",
+      "Бара, потому что она волновалась перед вторым действием."
+    ]
+  },
+  "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.2.options": {
+    "en": [
+      "Before the show he said it bored him; the next day he asked about the next premiere.",
+      "He looked forward to it, but the show bored him.",
+      "It bored him before the show, and it still bores him."
+    ],
+    "t": [
+      "До спектакля он говорил, что балет ему неинтересен, а на следующий день спросил о следующей премьере.",
+      "Он ждал спектакля с нетерпением, но спектакль ему наскучил.",
+      "Балет был ему неинтересен до спектакля и неинтересен до сих пор."
+    ]
+  },
   "b1-u7-l26.titleEn": {
     "en": "Review",
     "t": "Повторение"
@@ -5334,128 +5674,6 @@
     "t": [
       "семидесятые",
       "кольца"
-    ]
-  },
-  "b1-u7-citanie-ludia-ktorych-pozname.titleEn": {
-    "en": "People we know",
-    "t": "Люди, которых мы знаем"
-  },
-  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions": {
-    "en": [
-      "When did Marek get to the gallery?",
-      "Where is babka Helena in her portrait?",
-      "Why did pán Kováč's face seem familiar to the young student?",
-      "Modern art means nothing to babka Helena. Did she like any of the young painter's paintings?",
-      "Can you see the exhibition on a Monday?"
-    ],
-    "t": [
-      "Когда Марек пришёл в галерею?",
-      "Где бабушка Гелена на своём портрете?",
-      "Почему пан Ковач показался молодой студентке знакомым?",
-      "Современное искусство бабушке Гелене ничего не говорит. Понравилась ли ей хоть одна картина молодого художника?",
-      "Можно ли посмотреть выставку в понедельник?"
-    ]
-  },
-  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.0.options": {
-    "en": [
-      "at ten past six",
-      "at six",
-      "at half past six"
-    ],
-    "t": [
-      "в десять минут седьмого",
-      "в шесть",
-      "в половине седьмого"
-    ]
-  },
-  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.1.options": {
-    "en": [
-      "In her kitchen, with a big spoon in her hand.",
-      "In her garden, with a book in her hand.",
-      "In front of the gallery."
-    ],
-    "t": [
-      "На своей кухне, с большой ложкой в руке.",
-      "В своём саду, с книгой в руке.",
-      "Перед галереей."
-    ]
-  },
-  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.2.options": {
-    "en": [
-      "She had lived in the dorm where he worked as the porter.",
-      "He had been her teacher in her first year.",
-      "He had been the porter at the gallery."
-    ],
-    "t": [
-      "Она жила в общежитии, где он работал вахтёром.",
-      "Он был её преподавателем на первом курсе.",
-      "Он был вахтёром в галерее."
-    ]
-  },
-  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.glosses": {
-    "en": [
-      "an exercise book, the kind children write in at school (zošit)"
-    ],
-    "t": [
-      "тетрадь, как у школьников (zošit)"
-    ]
-  },
-  "b1-u7-citanie-pred-javiskom.titleEn": {
-    "en": "In front of the stage",
-    "t": "Перед сценой"
-  },
-  "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions": {
-    "en": [
-      "Who was nervous before the premiere?",
-      "Who drank the glass of champagne that Tomáš bought for Bara?",
-      "How did Tomáš's view of ballet change?",
-      "Does Bara think you need formal clothes for the theatre?",
-      "According to Bara, is a student ticket at her theatre cheaper than a cinema ticket?",
-      "Will Bara's theatre do something that the young people in Lucia's poll suggested?"
-    ],
-    "t": [
-      "Кто волновался перед премьерой?",
-      "Кто выпил бокал шампанского, который Томаш купил Баре?",
-      "Как изменилось отношение Томаша к балету?",
-      "Считает ли Бара, что в театр нужна нарядная одежда?",
-      "По словам Бары, студенческий билет в её театр дешевле, чем билет в кино?",
-      "Сделает ли театр Бары то, что предложили молодые люди в опросе Луции?"
-    ]
-  },
-  "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.0.options": {
-    "en": [
-      "Bara, but not the dancers.",
-      "The dancers, but not Bara.",
-      "Both Bara and the dancers."
-    ],
-    "t": [
-      "Бара, но не танцоры.",
-      "Танцоры, но не Бара.",
-      "И Бара, и танцоры."
-    ]
-  },
-  "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.1.options": {
-    "en": [
-      "Tomáš himself, because Bara doesn't drink before the second act.",
-      "Lucia, because Bara doesn't drink before the second act.",
-      "Bara, because she was nervous before the second act."
-    ],
-    "t": [
-      "Сам Томаш, потому что Бара не пьёт перед вторым действием.",
-      "Луция, потому что Бара не пьёт перед вторым действием.",
-      "Бара, потому что она волновалась перед вторым действием."
-    ]
-  },
-  "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.2.options": {
-    "en": [
-      "Before the show he said it bored him; the next day he asked about the next premiere.",
-      "He looked forward to it, but the show bored him.",
-      "It bored him before the show, and it still bores him."
-    ],
-    "t": [
-      "До спектакля он говорил, что балет ему неинтересен, а на следующий день спросил о следующей премьере.",
-      "Он ждал спектакля с нетерпением, но спектакль ему наскучил.",
-      "Балет был ему неинтересен до спектакля и неинтересен до сих пор."
     ]
   }
 }

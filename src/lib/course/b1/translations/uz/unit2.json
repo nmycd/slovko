@@ -712,6 +712,76 @@
       "Tomashsiz"
     ]
   },
+  "b1-u2-citanie-obhliadka-v-raci.titleEn": {
+    "en": "The viewing in Rača",
+    "t": "Rachada kvartira koʻrish"
+  },
+  "b1-u2-citanie-obhliadka-v-raci.read-obhliadka-v-raci.questions": {
+    "en": [
+      "Why would Lucia like to come back in the daytime?",
+      "How long does it take Emma to get to the centre from her flat?",
+      "Would the garage be useful to Tomáš?",
+      "From when could Tomáš live in the flat?",
+      "Does Tomáš say yes to the flat at the viewing?",
+      "What does the way home show about Emma and Lucia?"
+    ],
+    "t": [
+      "Nega Lusiya kunduzi yana kelishni xohlaydi?",
+      "Emma oʻz kvartirasidan markazga qancha vaqtda yetib boradi?",
+      "Garaj Tomashga asqotarmidi?",
+      "Tomash bu kvartirada qachondan yashay olardi?",
+      "Tomash kvartirani koʻrayotganda uni olishga rozilik beradimi?",
+      "Uyga qaytishda Emma va Lusiya haqida nima ayon boʻladi?"
+    ]
+  },
+  "b1-u2-citanie-obhliadka-v-raci.read-obhliadka-v-raci.questions.0.options": {
+    "en": [
+      "to see how sunny the flat is",
+      "to see the garage in the basement",
+      "to try the tram to the centre"
+    ],
+    "t": [
+      "kvartiraga qancha quyosh tushishini koʻrish uchun",
+      "yertoʻla qavatidagi garajni koʻrish uchun",
+      "markazga tramvayda borib koʻrish uchun"
+    ]
+  },
+  "b1-u2-citanie-obhliadka-v-raci.read-obhliadka-v-raci.questions.1.options": {
+    "en": [
+      "about ten minutes",
+      "about twenty minutes",
+      "about half an hour"
+    ],
+    "t": [
+      "taxminan oʻn daqiqada",
+      "taxminan yigirma daqiqada",
+      "taxminan yarim soatda"
+    ]
+  },
+  "b1-u2-citanie-obhliadka-v-raci.read-obhliadka-v-raci.questions.3.options": {
+    "en": [
+      "from the end of December",
+      "from the end of November",
+      "from March"
+    ],
+    "t": [
+      "dekabr oxiridan",
+      "noyabr oxiridan",
+      "martdan"
+    ]
+  },
+  "b1-u2-citanie-obhliadka-v-raci.read-obhliadka-v-raci.questions.5.options": {
+    "en": [
+      "Lucia is taken with the flat; Emma thinks about everyday problems.",
+      "Emma is taken with the flat; Lucia thinks about the costs.",
+      "Neither of them liked the flat."
+    ],
+    "t": [
+      "Lusiya kvartiraga maftun boʻldi; Emma kundalik muammolarni oʻylaydi.",
+      "Emma kvartiraga maftun boʻldi; Lusiya xarajatlarni oʻylaydi.",
+      "Kvartira ikkalasiga ham yoqmadi."
+    ]
+  },
   "b1-u2-l5.titleEn": {
     "en": "Good advice is worth more than gold",
     "t": "Yaxshi maslahat oltindan qimmat"
@@ -1587,6 +1657,48 @@
       "bogʻda"
     ]
   },
+  "b1-u2-citanie-byvanie-pre-studentov.titleEn": {
+    "en": "Housing for students",
+    "t": "Talabalar uchun uy-joy"
+  },
+  "b1-u2-citanie-byvanie-pre-studentov.read-byvanie-pre-studentov.questions": {
+    "en": [
+      "Which offer could Sofia answer?",
+      "Who could move in with Ivana and Jana?",
+      "Can Matej rent pán Kalina's studio flat?",
+      "Would the floor of pán Kalina's studio suit Matej?"
+    ],
+    "t": [
+      "Sofiya qaysi eʼlonga javob bera olardi?",
+      "Ivana va Yana bilan kim birga yashay olardi?",
+      "Matey janob Kalinaning bir xonali kvartirasini ijaraga ola oladimi?",
+      "Janob Kalinaning bir xonali kvartirasi joylashgan qavat Mateyga mos kelarmidi?"
+    ]
+  },
+  "b1-u2-citanie-byvanie-pre-studentov.read-byvanie-pre-studentov.questions.0.options": {
+    "en": [
+      "pani Gregorová's room in the house",
+      "the room in Ivana and Jana's flat",
+      "pán Kalina's studio flat"
+    ],
+    "t": [
+      "Gregorova xonimning uyidagi xona",
+      "Ivana va Yananing kvartirasidagi xona",
+      "janob Kalinaning bir xonali kvartirasi"
+    ]
+  },
+  "b1-u2-citanie-byvanie-pre-studentov.read-byvanie-pre-studentov.questions.1.options": {
+    "en": [
+      "neither Sofia nor Matej",
+      "Sofia",
+      "Matej"
+    ],
+    "t": [
+      "na Sofiya, na Matey",
+      "Sofiya",
+      "Matey"
+    ]
+  },
   "b1-u2-l9.titleEn": {
     "en": "On the housing estate",
     "t": "Turar joy massivida"
@@ -1956,6 +2068,84 @@
     "t": [
       "Joyni bildiruvchi **Na** dan keyin lokál keladi: na **cintoríne**.",
       "Dam olish kunlari oʻtdi, shuning uchun oʻtgan zamon: sme **pomáhali**."
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.titleEn": {
+    "en": "A weekend in the village",
+    "t": "Qishloqdagi dam olish kunlari"
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions": {
+    "en": [
+      "Where was ujo Pavol waiting for Emma and Lucia?",
+      "Is All Saints' Day kept like this in Ireland too?",
+      "Where did they take the apples?",
+      "Was Samko disappointed by Emma's answer?",
+      "Why wouldn't Emma like to live in the village?",
+      "What does Emma want to know from Tomáš?"
+    ],
+    "t": [
+      "Pavol togʻa Emma va Lusiyani qayerda kutib turdi?",
+      "Irlandiyada ham Barcha avliyolar kuni shunday nishonlanadimi?",
+      "Ular olmalarni qayerga olib borishdi?",
+      "Emmaning javobi Samkoni xafa qildimi?",
+      "Nega Emma qishloqda yashashni xohlamasdi?",
+      "Emma Tomashdan nimani bilmoqchi?"
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.0.options": {
+    "en": [
+      "at the station in Žilina",
+      "at the bus stop in the village",
+      "at the cemetery"
+    ],
+    "t": [
+      "Jilinadagi vokzalda",
+      "qishloqdagi avtobus bekatida",
+      "qabristonda"
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.2.options": {
+    "en": [
+      "to the cellar",
+      "to the kitchen",
+      "to the neighbours"
+    ],
+    "t": [
+      "yertoʻladagi omborxonaga",
+      "oshxonaga",
+      "qoʻshnilarnikiga"
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.4.options": {
+    "en": [
+      "There are few buses to town, and none in the evening.",
+      "It's too quiet for her.",
+      "She doesn't like anything about village life."
+    ],
+    "t": [
+      "Shaharga avtobus kam qatnaydi, kechqurun esa umuman yoʻq.",
+      "U yer uning uchun juda jimjit.",
+      "Unga qishloq hayotidagi hech narsa yoqmaydi."
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.5.options": {
+    "en": [
+      "whether the bank has answered about his mortgage",
+      "whether he liked the weekend in the village",
+      "whether he would like a cat"
+    ],
+    "t": [
+      "bank uning ipoteka arizasiga javob berdimi, yoʻqmi",
+      "qishloqdagi dam olish kunlari unga yoqdimi, yoʻqmi",
+      "u mushuk istaydimi, yoʻqmi"
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.glosses": {
+    "en": [
+      "like this, in this way"
+    ],
+    "t": [
+      "shunday, bu tarzda"
     ]
   },
   "b1-u2-l11.titleEn": {
@@ -2636,6 +2826,62 @@
     "t": [
       "kecha",
       "oqovani"
+    ]
+  },
+  "b1-u2-citanie-sprava-a-listok.titleEn": {
+    "en": "A message and a note",
+    "t": "Xabar va xatcha"
+  },
+  "b1-u2-citanie-sprava-a-listok.read-sprava-a-listok.questions": {
+    "en": [
+      "How long had the tap been dripping when it was fixed?",
+      "Was Emma right to think that the girls had broken the washing machine?",
+      "Who pays for which repair?",
+      "Does pani Bednárová think one of the problems is the girls' fault?",
+      "What does the note show about pani Bednárová?"
+    ],
+    "t": [
+      "Jumrak tuzatilganda u necha kundan beri tomchilayotgan edi?",
+      "Qizlar kir yuvish mashinasini buzib qoʻydi, deb oʻylaganida Emma haq edimi?",
+      "Qaysi taʼmir uchun kim toʻlaydi?",
+      "Bednarova xonim muammolardan biriga qizlar aybdor, deb hisoblaydimi?",
+      "Xatcha Bednarova xonim haqida nimani koʻrsatadi?"
+    ]
+  },
+  "b1-u2-citanie-sprava-a-listok.read-sprava-a-listok.questions.0.options": {
+    "en": [
+      "about four days",
+      "one day",
+      "two weeks"
+    ],
+    "t": [
+      "taxminan toʻrt kundan beri",
+      "bir kundan beri",
+      "ikki haftadan beri"
+    ]
+  },
+  "b1-u2-citanie-sprava-a-listok.read-sprava-a-listok.questions.2.options": {
+    "en": [
+      "Pani Bednárová pays for the washing machine; the tap and the drain cost nothing.",
+      "The girls pay for the washing machine; the tap and the drain cost nothing.",
+      "The girls pay for the drain; pani Bednárová pays for the tap."
+    ],
+    "t": [
+      "Kir yuvish mashinasi uchun Bednarova xonim toʻlaydi; jumrak va oqova uchun hech kim toʻlamaydi.",
+      "Kir yuvish mashinasi uchun qizlar toʻlaydi; jumrak va oqova uchun hech kim toʻlamaydi.",
+      "Oqova uchun qizlar toʻlaydi; jumrak uchun Bednarova xonim toʻlaydi."
+    ]
+  },
+  "b1-u2-citanie-sprava-a-listok.read-sprava-a-listok.questions.4.options": {
+    "en": [
+      "She's strict about the rules, but kind.",
+      "She's angry and wants the girls to pay for everything.",
+      "She doesn't mind noise late at night."
+    ],
+    "t": [
+      "Qoidalarda qatʼiy, lekin mehribon.",
+      "Jahli chiqqan va hammasini qizlar toʻlashini xohlaydi.",
+      "Kech tunda shovqin boʻlsa ham, unga baribir."
     ]
   },
   "b1-u2-l14.titleEn": {
@@ -3610,6 +3856,50 @@
     "t": [
       "sotdi",
       "ikkita"
+    ]
+  },
+  "b1-u2-citanie-odpoved-z-kosic.titleEn": {
+    "en": "A reply from Košice",
+    "t": "Koshitsedan javob"
+  },
+  "b1-u2-citanie-odpoved-z-kosic.read-odpoved-z-kosic.questions": {
+    "en": [
+      "Why didn't Tomáš choose the house in the village, though it's much bigger?",
+      "Would the flat in the centre have cost Tomáš more in the end?",
+      "Does Tomáš plan to take the full thirty years to pay off his mortgage?",
+      "Does Tomáš think Emma is completely wrong about renting?",
+      "Why will Tomáš and Emma be able to play tennis more often?"
+    ],
+    "t": [
+      "Qishloqdagi uy ancha katta boʻlsa ham, nega Tomash uni tanlamadi?",
+      "Markazdagi kvartira oxir-oqibat Tomashga qimmatroqqa tushgan boʻlarmidi?",
+      "Tomash ipotekani toʻliq oʻttiz yil davomida toʻlamoqchimi?",
+      "Tomash ijara masalasida Emmani butunlay nohaq, deb hisoblaydimi?",
+      "Nega Tomash va Emma tennisni tez-tez oʻynay oladigan boʻladi?"
+    ]
+  },
+  "b1-u2-citanie-odpoved-z-kosic.read-odpoved-z-kosic.questions.0.options": {
+    "en": [
+      "You need a car there, and the further out you live, the longer you're stuck in traffic.",
+      "It was too small for him.",
+      "It had no garden."
+    ],
+    "t": [
+      "U yerda mashina kerak, odam shahardan qancha uzoqda yashasa, tirbandlikda shuncha koʻp turadi.",
+      "U uy unga juda kichik edi.",
+      "Uning bogʻi yoʻq edi."
+    ]
+  },
+  "b1-u2-citanie-odpoved-z-kosic.read-odpoved-z-kosic.questions.4.options": {
+    "en": [
+      "He'll live in Bratislava and won't have to travel there every week.",
+      "He'll have more free time at work.",
+      "He'll come to Bratislava by train more often."
+    ],
+    "t": [
+      "U Bratislavada yashaydi va har hafta u yerga yoʻl yurishi shart boʻlmaydi.",
+      "Ishda boʻsh vaqti koʻproq boʻladi.",
+      "U Bratislavaga poyezdda tez-tez keladigan boʻladi."
     ]
   },
   "b1-u2-l18.titleEn": {
@@ -5001,6 +5291,88 @@
     "en": "The sooner, the better.",
     "t": "Qancha tez boʻlsa, shuncha yaxshi."
   },
+  "b1-u2-citanie-kupit-ci-prenajat.titleEn": {
+    "en": "Buy or rent?",
+    "t": "Sotib olishmi yoki ijaraga olishmi?"
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions": {
+    "en": [
+      "Something breaks in Tomáš's new flat. Who pays for the repair?",
+      "Are Veronika and Marek saving up for a holiday together?",
+      "Where are half of Veronika's books for now?",
+      "Why does Emma think renting is better?",
+      "Does Lucia agree with Emma about renting?",
+      "What is the article's conclusion?"
+    ],
+    "t": [
+      "Tomashning yangi kvartirasida biror narsa buziladi. Taʼmir uchun kim toʻlaydi?",
+      "Veronika va Marek birga taʼtilga pul yigʻishyaptimi?",
+      "Veronikaning kitoblarining yarmi hozircha qayerda?",
+      "Nega Emma ijarani yaxshiroq deb hisoblaydi?",
+      "Lusiya ijara masalasida Emma bilan rozimi?",
+      "Maqolaning xulosasi qanday?"
+    ]
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.0.options": {
+    "en": [
+      "Tomáš himself",
+      "the bank",
+      "pán Mráz"
+    ],
+    "t": [
+      "Tomashning oʻzi",
+      "bank",
+      "janob Mraz"
+    ]
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.2.options": {
+    "en": [
+      "in boxes in the cellar",
+      "in her old flat",
+      "at Emma and Lucia's"
+    ],
+    "t": [
+      "yertoʻladagi omborxonada, qutilarda",
+      "eski kvartirasida",
+      "Emma va Lusiyanikida"
+    ]
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.3.options": {
+    "en": [
+      "She doesn't know yet where she'll live after her studies.",
+      "She wants to live in the centre.",
+      "Mortgages are only for families."
+    ],
+    "t": [
+      "U oʻqishdan keyin qayerda yashashini hali bilmaydi.",
+      "U markazda yashamoqchi.",
+      "Ipoteka faqat oilalar uchun."
+    ]
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.5.options": {
+    "en": [
+      "There's no one right answer: it depends on your priorities.",
+      "Buying is always better than renting.",
+      "Renting is always better than buying."
+    ],
+    "t": [
+      "Yagona toʻgʻri javob yoʻq: hammasi ustuvorliklaringizga bogʻliq.",
+      "Sotib olish har doim ijaradan yaxshiroq.",
+      "Ijara har doim sotib olishdan yaxshiroq."
+    ]
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.glosses": {
+    "en": [
+      "himself, on his own",
+      "differently, in another way",
+      "doesn't exist: there isn't one"
+    ],
+    "t": [
+      "oʻzi, oʻz hisobidan",
+      "boshqacha, boshqa yoʻl bilan",
+      "mavjud emas: yoʻq"
+    ]
+  },
   "b1-u2-l24.titleEn": {
     "en": "Review",
     "t": "Takrorlash"
@@ -5170,166 +5542,6 @@
     "t": [
       "nafratlanadi",
       "kvartiradagi"
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.titleEn": {
-    "en": "A weekend in the village",
-    "t": "Qishloqdagi dam olish kunlari"
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions": {
-    "en": [
-      "Where was ujo Pavol waiting for Emma and Lucia?",
-      "Is All Saints' Day kept like this in Ireland too?",
-      "Where did they take the apples?",
-      "Was Samko disappointed by Emma's answer?",
-      "Why wouldn't Emma like to live in the village?",
-      "What does Emma want to know from Tomáš?"
-    ],
-    "t": [
-      "Pavol togʻa Emma va Lusiyani qayerda kutib turdi?",
-      "Irlandiyada ham Barcha avliyolar kuni shunday nishonlanadimi?",
-      "Ular olmalarni qayerga olib borishdi?",
-      "Emmaning javobi Samkoni xafa qildimi?",
-      "Nega Emma qishloqda yashashni xohlamasdi?",
-      "Emma Tomashdan nimani bilmoqchi?"
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.0.options": {
-    "en": [
-      "at the station in Žilina",
-      "at the bus stop in the village",
-      "at the cemetery"
-    ],
-    "t": [
-      "Jilinadagi vokzalda",
-      "qishloqdagi avtobus bekatida",
-      "qabristonda"
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.2.options": {
-    "en": [
-      "to the cellar",
-      "to the kitchen",
-      "to the neighbours"
-    ],
-    "t": [
-      "yertoʻladagi omborxonaga",
-      "oshxonaga",
-      "qoʻshnilarnikiga"
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.4.options": {
-    "en": [
-      "There are few buses to town, and none in the evening.",
-      "It's too quiet for her.",
-      "She doesn't like anything about village life."
-    ],
-    "t": [
-      "Shaharga avtobus kam qatnaydi, kechqurun esa umuman yoʻq.",
-      "U yer uning uchun juda jimjit.",
-      "Unga qishloq hayotidagi hech narsa yoqmaydi."
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.5.options": {
-    "en": [
-      "whether the bank has answered about his mortgage",
-      "whether he liked the weekend in the village",
-      "whether he would like a cat"
-    ],
-    "t": [
-      "bank uning ipoteka arizasiga javob berdimi, yoʻqmi",
-      "qishloqdagi dam olish kunlari unga yoqdimi, yoʻqmi",
-      "u mushuk istaydimi, yoʻqmi"
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.glosses": {
-    "en": [
-      "like this, in this way"
-    ],
-    "t": [
-      "shunday, bu tarzda"
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.titleEn": {
-    "en": "Buy or rent?",
-    "t": "Sotib olishmi yoki ijaraga olishmi?"
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions": {
-    "en": [
-      "Something breaks in Tomáš's new flat. Who pays for the repair?",
-      "Are Veronika and Marek saving up for a holiday together?",
-      "Where are half of Veronika's books for now?",
-      "Why does Emma think renting is better?",
-      "Does Lucia agree with Emma about renting?",
-      "What is the article's conclusion?"
-    ],
-    "t": [
-      "Tomashning yangi kvartirasida biror narsa buziladi. Taʼmir uchun kim toʻlaydi?",
-      "Veronika va Marek birga taʼtilga pul yigʻishyaptimi?",
-      "Veronikaning kitoblarining yarmi hozircha qayerda?",
-      "Nega Emma ijarani yaxshiroq deb hisoblaydi?",
-      "Lusiya ijara masalasida Emma bilan rozimi?",
-      "Maqolaning xulosasi qanday?"
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.0.options": {
-    "en": [
-      "Tomáš himself",
-      "the bank",
-      "pán Mráz"
-    ],
-    "t": [
-      "Tomashning oʻzi",
-      "bank",
-      "janob Mraz"
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.2.options": {
-    "en": [
-      "in boxes in the cellar",
-      "in her old flat",
-      "at Emma and Lucia's"
-    ],
-    "t": [
-      "yertoʻladagi omborxonada, qutilarda",
-      "eski kvartirasida",
-      "Emma va Lusiyanikida"
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.3.options": {
-    "en": [
-      "She doesn't know yet where she'll live after her studies.",
-      "She wants to live in the centre.",
-      "Mortgages are only for families."
-    ],
-    "t": [
-      "U oʻqishdan keyin qayerda yashashini hali bilmaydi.",
-      "U markazda yashamoqchi.",
-      "Ipoteka faqat oilalar uchun."
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.5.options": {
-    "en": [
-      "There's no one right answer: it depends on your priorities.",
-      "Buying is always better than renting.",
-      "Renting is always better than buying."
-    ],
-    "t": [
-      "Yagona toʻgʻri javob yoʻq: hammasi ustuvorliklaringizga bogʻliq.",
-      "Sotib olish har doim ijaradan yaxshiroq.",
-      "Ijara har doim sotib olishdan yaxshiroq."
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.glosses": {
-    "en": [
-      "himself, on his own",
-      "differently, in another way",
-      "doesn't exist: there isn't one"
-    ],
-    "t": [
-      "oʻzi, oʻz hisobidan",
-      "boshqacha, boshqa yoʻl bilan",
-      "mavjud emas: yoʻq"
     ]
   }
 }

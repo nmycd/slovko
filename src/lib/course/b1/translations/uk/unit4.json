@@ -1493,6 +1493,62 @@
       "медсестра"
     ]
   },
+  "b1-u4-citanie-po-nocnej.titleEn": {
+    "en": "After the night shift",
+    "t": "Після нічної зміни"
+  },
+  "b1-u4-citanie-po-nocnej.read-po-nocnej.questions": {
+    "en": [
+      "Did the man with the phone need an operation?",
+      "What does Veronika say about the student and the man with the phone?",
+      "Why was the flu jab worth Emma's time, according to Veronika?",
+      "What is the point of Veronika's column?",
+      "Does Veronika follow her own advice about walking on ice?"
+    ],
+    "t": [
+      "Чоловікові з телефоном знадобилася операція?",
+      "Що Вероніка каже про студентку й чоловіка з телефоном?",
+      "Чому, на думку Вероніки, Еммі варто було витратити час на щеплення від грипу?",
+      "Навіщо Вероніка написала цю колонку?",
+      "Вероніка сама дотримується своєї поради, як ходити по льоду?"
+    ]
+  },
+  "b1-u4-citanie-po-nocnej.read-po-nocnej.questions.1.options": {
+    "en": [
+      "Neither of them needed to end up in hospital.",
+      "Both of them broke a bone.",
+      "Both of them were hurt skiing."
+    ],
+    "t": [
+      "Обоє могли б і не потрапити до лікарні.",
+      "Обоє зламали кістку.",
+      "Обоє травмувалися на лижах."
+    ]
+  },
+  "b1-u4-citanie-po-nocnej.read-po-nocnej.questions.2.options": {
+    "en": [
+      "It took ten minutes, and flu would have put her in bed for a week in her exam month.",
+      "It took a whole morning, but her exams were already over.",
+      "She already had flu, and the jab helped her get better."
+    ],
+    "t": [
+      "Щеплення забрало десять хвилин, а через грип вона тиждень пролежала б у ліжку в місяць іспитів.",
+      "Щеплення забрало цілий ранок, але іспити вже закінчилися.",
+      "Вона вже хворіла на грип, і щеплення допомогло їй одужати."
+    ]
+  },
+  "b1-u4-citanie-po-nocnej.read-po-nocnej.questions.3.options": {
+    "en": [
+      "Small things done in time keep many people out of hospital.",
+      "Injuries in winter can't be avoided.",
+      "Doctors can cure everything, so there's no need to worry."
+    ],
+    "t": [
+      "Дрібниці, зроблені вчасно, вбережуть багатьох від лікарні.",
+      "Узимку травм не уникнути.",
+      "Лікарі можуть вилікувати все, тож хвилюватися не варто."
+    ]
+  },
   "b1-u4-l9.titleEn": {
     "en": "The dative plural",
     "t": "Давальний відмінок множини"
@@ -2938,6 +2994,50 @@
     "en": "I'm not lonely, I'm just on my own.",
     "t": "Я не самотній, я просто сам."
   },
+  "b1-u4-citanie-nedela-v-raci.titleEn": {
+    "en": "Sunday in Rača",
+    "t": "Неділя в Рачі"
+  },
+  "b1-u4-citanie-nedela-v-raci.read-nedela-v-raci.questions": {
+    "en": [
+      "Did Tomáš spend as long over his Sunday lunch today as his family did when he was a boy?",
+      "Had his friends written to Tomáš before he rang his mother in the evening?",
+      "Could Tomáš give his mother a good answer to what she most wanted to know?",
+      "Why does Tomáš say he isn't lonely, though he spent Sunday on his own?",
+      "Why will Tomáš gladly come to Lucia's lunch?"
+    ],
+    "t": [
+      "Томаш цієї неділі обідав так само довго, як колись у дитинстві з родиною?",
+      "Друзі написали Томашеві ще до того, як він увечері зателефонував мамі?",
+      "Томаш міг дати мамі добру відповідь на те, що її найбільше цікавило?",
+      "Чому Томаш каже, що не самотній, хоч провів неділю сам?",
+      "Чому Томаш охоче прийде до Луції на обід?"
+    ]
+  },
+  "b1-u4-citanie-nedela-v-raci.read-nedela-v-raci.questions.3.options": {
+    "en": [
+      "He has friends who wrote to him at once, and chess with Bara every evening.",
+      "He had Sunday lunch at Lucia's.",
+      "He spent the day at his parents'."
+    ],
+    "t": [
+      "У нього є друзі, які одразу йому написали, і шахи з Барою щовечора.",
+      "Він обідав у неділю в Луції.",
+      "Він провів день у батьків."
+    ]
+  },
+  "b1-u4-citanie-nedela-v-raci.read-nedela-v-raci.questions.4.options": {
+    "en": [
+      "He misses a full table on Sundays.",
+      "He can't cook for himself.",
+      "He has nothing to do on Sunday evenings."
+    ],
+    "t": [
+      "Йому бракує недільного застілля.",
+      "Він не вміє сам собі готувати.",
+      "Йому нічого робити в неділю ввечері."
+    ]
+  },
   "b1-u4-l15.titleEn": {
     "en": "House rules",
     "t": "Правила будинку"
@@ -3252,6 +3352,84 @@
     "t": [
       "Підмета немає, лише інфінітив, тож **-é**: je **zakázané**.",
       "Шум після десятої не дозволений, а заборонений: **zakázané**."
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.titleEn": {
+    "en": "The sink, the horoscope and the doughnuts",
+    "t": "Мийка, гороскоп і пончики"
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions": {
+    "en": [
+      "Was Emma pleased to find the sink full?",
+      "Where did Lucia stand in the vote on the horoscope?",
+      "Had the neighbours heard noise from the girls' kitchen in the night?",
+      "Emma suggested taking turns with the washing-up. What did the girls agree on in the end?",
+      "What does Daniel make of Lucia's confession about the horoscope?",
+      "Who does Emma's comment suggest ate the last doughnut?"
+    ],
+    "t": [
+      "Емма зраділа, що мийка повна?",
+      "Як Луція голосувала щодо гороскопа?",
+      "Сусіди чули вночі шум із кухні дівчат?",
+      "Емма запропонувала чергуватися з миттям посуду. Про що дівчата зрештою домовилися?",
+      "Що Даніель думає про Луціїне зізнання щодо гороскопа?",
+      "Хто, судячи з Емминого коментаря, з'їв останній пончик?"
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.1.options": {
+    "en": [
+      "Neither for nor against: she writes it herself.",
+      "For dropping it, like Daniel.",
+      "Against dropping it, like Kristína."
+    ],
+    "t": [
+      "Ні за, ні проти: гороскоп пише вона сама.",
+      "За те, щоб його прибрати, як Даніель.",
+      "Проти того, щоб його прибирати, як Крістіна."
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.3.options": {
+    "en": [
+      "Emma does the washing-up and Lucia cleans the bathroom.",
+      "They take turns with the washing-up.",
+      "Lucia does the washing-up and Emma cleans the bathroom."
+    ],
+    "t": [
+      "Емма миє посуд, а Луція прибирає ванну.",
+      "Вони чергуються з миттям посуду.",
+      "Луція миє посуд, а Емма прибирає ванну."
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.4.options": {
+    "en": [
+      "It's one more reason to drop it.",
+      "It's a reason to keep it.",
+      "He'd like to write it himself."
+    ],
+    "t": [
+      "Це ще одна причина його прибрати.",
+      "Це причина його залишити.",
+      "Він хотів би писати його сам."
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.5.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "pani Bednárová"
+    ],
+    "t": [
+      "Луція",
+      "Емма",
+      "пані Беднарова"
+    ]
+  },
+  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.glosses": {
+    "en": [
+      "slang for sestra (sister), as brothers and sisters say it"
+    ],
+    "t": [
+      "розм. від sestra (сестра), як наше «сеструха»: так кажуть між собою брати й сестри"
     ]
   },
   "b1-u4-l16.titleEn": {
@@ -3616,6 +3794,62 @@
   "b1-u4-l17.speak-zober-si-to.en": {
     "en": "Take it with you.",
     "t": "Візьми це з собою."
+  },
+  "b1-u4-citanie-som-proti.titleEn": {
+    "en": "I'm against",
+    "t": "Я проти"
+  },
+  "b1-u4-citanie-som-proti.read-som-proti.questions": {
+    "en": [
+      "Is Kristína quiet with everyone?",
+      "Kristína doesn't believe in horoscopes. Why was she against dropping the horoscope?",
+      "Was Kristína nervous when she voted?",
+      "How did Kristína's proposal about friends online reach the meeting, and why that way?",
+      "What does Kristína want quiet readers to do?"
+    ],
+    "t": [
+      "Крістіна з усіма мовчазна?",
+      "Крістіна не вірить гороскопам. Чому вона була проти того, щоб прибрати гороскоп?",
+      "Крістіна нервувала, коли голосувала?",
+      "Як Крістіна передала на нараді свою пропозицію про друзів в інтернеті і чому саме так?",
+      "Чого Крістіна хоче від тихих читачів?"
+    ]
+  },
+  "b1-u4-citanie-som-proti.read-som-proti.questions.1.options": {
+    "en": [
+      "She enjoys reading it, and readers write about it most.",
+      "She believes what it says.",
+      "Daniel asked her to vote against dropping it."
+    ],
+    "t": [
+      "Їй подобається його читати, і читачі найчастіше пишуть про нього.",
+      "Вона вірить тому, що там написано.",
+      "Її попросив так проголосувати Даніель."
+    ]
+  },
+  "b1-u4-citanie-som-proti.read-som-proti.questions.3.options": {
+    "en": [
+      "On paper: she's afraid that everyone will laugh at her.",
+      "Daniel said it for her while they were talking about football.",
+      "She said it aloud, because Lucia had told her to believe in herself."
+    ],
+    "t": [
+      "На папері: вона боїться, що всі з неї сміятимуться.",
+      "Даніель озвучив її замість неї, поки вони говорили про футбол.",
+      "Вона сказала її вголос, бо Луція порадила їй вірити в себе."
+    ]
+  },
+  "b1-u4-citanie-som-proti.read-som-proti.questions.4.options": {
+    "en": [
+      "Say what they think, as she wants to do herself next time.",
+      "Write their ideas down on paper, as she did.",
+      "Leave the talking to people who aren't afraid."
+    ],
+    "t": [
+      "Казати, що вони думають, — як вона й сама хоче зробити наступного разу.",
+      "Записувати свої ідеї на папері, як вона.",
+      "Залишити розмови тим, хто не боїться."
+    ]
   },
   "b1-u4-l18.titleEn": {
     "en": "He washed his car",
@@ -4638,6 +4872,70 @@
       "погіршилася"
     ]
   },
+  "b1-u4-citanie-vikend-v-horach.titleEn": {
+    "en": "A weekend in the mountains",
+    "t": "Вихідні в горах"
+  },
+  "b1-u4-citanie-vikend-v-horach.read-vikend-v-horach.questions": {
+    "en": [
+      "Did Petra's team agree at once which way to go?",
+      "Judging by the treasure hunt, was the test right about Tomáš?",
+      "What did Rasťo do with his team's map?",
+      "How did Petra's view of the weekend change?",
+      "Why does Petra recommend the agency to firms where people know each other only from e-mails?"
+    ],
+    "t": [
+      "Команда Петри одразу домовилася, куди йти?",
+      "Судячи з пошуку скарбу, тест правильно описав Томаша?",
+      "Що Растьо зробив із картою своєї команди?",
+      "Як змінилося ставлення Петри до цих вихідних?",
+      "Чому Петра радить агенцію фірмам, де люди знають одне одного лише з імейлів?"
+    ]
+  },
+  "b1-u4-citanie-vikend-v-horach.read-vikend-v-horach.questions.2.options": {
+    "en": [
+      "He left it at the hotel.",
+      "He lost it in the snow.",
+      "He used it to get his team to the treasure first."
+    ],
+    "t": [
+      "Залишив її в готелі.",
+      "Загубив її в снігу.",
+      "З її допомогою першим привів команду до скарбу."
+    ]
+  },
+  "b1-u4-citanie-vikend-v-horach.read-vikend-v-horach.questions.3.options": {
+    "en": [
+      "She didn't look forward to it, but found she can enjoy sport, and she recommends it.",
+      "She looked forward to it, but was disappointed.",
+      "She enjoyed it, but she wouldn't recommend the agency."
+    ],
+    "t": [
+      "Спершу не раділа, але виявила, що спорт може їй подобатися, і тепер радить такі вихідні.",
+      "Спершу раділа, але розчарувалася.",
+      "Їй сподобалося, але агенцію вона б не радила."
+    ]
+  },
+  "b1-u4-citanie-vikend-v-horach.read-vikend-v-horach.questions.4.options": {
+    "en": [
+      "Before the weekend she knew many colleagues only from reception; now she talks to them at lunch.",
+      "She already knew all her colleagues well before the weekend.",
+      "Sport has always been her hobby."
+    ],
+    "t": [
+      "До вихідних вона знала багатьох колег лише з рецепції, а тепер розмовляє з ними на обіді.",
+      "Вона й до вихідних добре знала всіх колег.",
+      "Спорт завжди був її захопленням."
+    ]
+  },
+  "b1-u4-citanie-vikend-v-horach.read-vikend-v-horach.glosses": {
+    "en": [
+      "a woman of the calm, steady type (a flegmatik)"
+    ],
+    "t": [
+      "жінка спокійного, врівноваженого типу (flegmatik)"
+    ]
+  },
   "b1-u4-l23.titleEn": {
     "en": "Friends online",
     "t": "Друзі в інтернеті"
@@ -5403,6 +5701,72 @@
     "en": "I trust you, you're my friend.",
     "t": "Я тобі довіряю, ти мій друг."
   },
+  "b1-u4-citanie-konecne-nazivo.titleEn": {
+    "en": "In person at last",
+    "t": "Нарешті наживо"
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions": {
+    "en": [
+      "Why is Emma surprised that Tomáš was nervous?",
+      "Does Emma think of Tomáš as a patient man?",
+      "Did Bara arrive on time?",
+      "What didn't they talk about?",
+      "Are Tomáš's evenings still as quiet as on his first Sunday in Rača?",
+      "Why are they going to play chess in person on Saturday?"
+    ],
+    "t": [
+      "Чому Емму дивує, що Томаш нервував?",
+      "Емма вважає Томаша терплячою людиною?",
+      "Бара прийшла вчасно?",
+      "Про що вони не говорили?",
+      "Томашеві вечори досі такі тихі, як у першу неділю в Рачі?",
+      "Чому в суботу вони гратимуть у шахи наживо?"
+    ]
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.0.options": {
+    "en": [
+      "He was a real leader at the team-building weekend.",
+      "He had already seen Bara's photo.",
+      "He and Bara had already met in person."
+    ],
+    "t": [
+      "На тимбілдингу він був справжнім лідером.",
+      "Він уже бачив фото Бари.",
+      "Вони з Барою вже зустрічалися наживо."
+    ]
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.3.options": {
+    "en": [
+      "chess",
+      "the theatre",
+      "Tomáš's new flat"
+    ],
+    "t": [
+      "про шахи",
+      "про театр",
+      "про Томашеву нову квартиру"
+    ]
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.5.options": {
+    "en": [
+      "Tomáš thinks he would win in person.",
+      "Bara thinks she would lose in person.",
+      "Tomáš always wins online and wants a harder game."
+    ],
+    "t": [
+      "Томаш думає, що наживо виграв би він.",
+      "Бара думає, що наживо програла б.",
+      "Томаш онлайн завжди виграє і хоче складнішої гри."
+    ]
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.glosses": {
+    "en": [
+      "acting on the moment, without planning"
+    ],
+    "t": [
+      "діє під впливом моменту, без планів"
+    ]
+  },
   "b1-u4-l27.titleEn": {
     "en": "Review",
     "t": "Повторення"
@@ -5569,150 +5933,6 @@
     "t": [
       "повільно",
       "лікар"
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.titleEn": {
-    "en": "The sink, the horoscope and the doughnuts",
-    "t": "Мийка, гороскоп і пончики"
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions": {
-    "en": [
-      "Was Emma pleased to find the sink full?",
-      "Where did Lucia stand in the vote on the horoscope?",
-      "Had the neighbours heard noise from the girls' kitchen in the night?",
-      "Emma suggested taking turns with the washing-up. What did the girls agree on in the end?",
-      "What does Daniel make of Lucia's confession about the horoscope?",
-      "Who does Emma's comment suggest ate the last doughnut?"
-    ],
-    "t": [
-      "Емма зраділа, що мийка повна?",
-      "Як Луція голосувала щодо гороскопа?",
-      "Сусіди чули вночі шум із кухні дівчат?",
-      "Емма запропонувала чергуватися з миттям посуду. Про що дівчата зрештою домовилися?",
-      "Що Даніель думає про Луціїне зізнання щодо гороскопа?",
-      "Хто, судячи з Емминого коментаря, з'їв останній пончик?"
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.1.options": {
-    "en": [
-      "Neither for nor against: she writes it herself.",
-      "For dropping it, like Daniel.",
-      "Against dropping it, like Kristína."
-    ],
-    "t": [
-      "Ні за, ні проти: гороскоп пише вона сама.",
-      "За те, щоб його прибрати, як Даніель.",
-      "Проти того, щоб його прибирати, як Крістіна."
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.3.options": {
-    "en": [
-      "Emma does the washing-up and Lucia cleans the bathroom.",
-      "They take turns with the washing-up.",
-      "Lucia does the washing-up and Emma cleans the bathroom."
-    ],
-    "t": [
-      "Емма миє посуд, а Луція прибирає ванну.",
-      "Вони чергуються з миттям посуду.",
-      "Луція миє посуд, а Емма прибирає ванну."
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.4.options": {
-    "en": [
-      "It's one more reason to drop it.",
-      "It's a reason to keep it.",
-      "He'd like to write it himself."
-    ],
-    "t": [
-      "Це ще одна причина його прибрати.",
-      "Це причина його залишити.",
-      "Він хотів би писати його сам."
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.5.options": {
-    "en": [
-      "Lucia",
-      "Emma",
-      "pani Bednárová"
-    ],
-    "t": [
-      "Луція",
-      "Емма",
-      "пані Беднарова"
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.glosses": {
-    "en": [
-      "slang for sestra (sister), as brothers and sisters say it"
-    ],
-    "t": [
-      "розм. від sestra (сестра), як наше «сеструха»: так кажуть між собою брати й сестри"
-    ]
-  },
-  "b1-u4-citanie-konecne-nazivo.titleEn": {
-    "en": "In person at last",
-    "t": "Нарешті наживо"
-  },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions": {
-    "en": [
-      "Why is Emma surprised that Tomáš was nervous?",
-      "Does Emma think of Tomáš as a patient man?",
-      "Did Bara arrive on time?",
-      "What didn't they talk about?",
-      "Are Tomáš's evenings still as quiet as on his first Sunday in Rača?",
-      "Why are they going to play chess in person on Saturday?"
-    ],
-    "t": [
-      "Чому Емму дивує, що Томаш нервував?",
-      "Емма вважає Томаша терплячою людиною?",
-      "Бара прийшла вчасно?",
-      "Про що вони не говорили?",
-      "Томашеві вечори досі такі тихі, як у першу неділю в Рачі?",
-      "Чому в суботу вони гратимуть у шахи наживо?"
-    ]
-  },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.0.options": {
-    "en": [
-      "He was a real leader at the team-building weekend.",
-      "He had already seen Bara's photo.",
-      "He and Bara had already met in person."
-    ],
-    "t": [
-      "На тимбілдингу він був справжнім лідером.",
-      "Він уже бачив фото Бари.",
-      "Вони з Барою вже зустрічалися наживо."
-    ]
-  },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.3.options": {
-    "en": [
-      "chess",
-      "the theatre",
-      "Tomáš's new flat"
-    ],
-    "t": [
-      "про шахи",
-      "про театр",
-      "про Томашеву нову квартиру"
-    ]
-  },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.5.options": {
-    "en": [
-      "Tomáš thinks he would win in person.",
-      "Bara thinks she would lose in person.",
-      "Tomáš always wins online and wants a harder game."
-    ],
-    "t": [
-      "Томаш думає, що наживо виграв би він.",
-      "Бара думає, що наживо програла б.",
-      "Томаш онлайн завжди виграє і хоче складнішої гри."
-    ]
-  },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.glosses": {
-    "en": [
-      "acting on the moment, without planning"
-    ],
-    "t": [
-      "діє під впливом моменту, без планів"
     ]
   }
 }

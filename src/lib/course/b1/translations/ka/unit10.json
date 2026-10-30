@@ -587,6 +587,70 @@
     "en": "Tonight we're having dinner at the Šimkos'.",
     "t": "დღეს შიმკოებთან ვვახშმობთ."
   },
+  "b1-u10-citanie-cesta-do-ziliny.titleEn": {
+    "en": "The drive to Žilina",
+    "t": "გზა ჟილინისკენ"
+  },
+  "b1-u10-citanie-cesta-do-ziliny.read-cesta-do-ziliny.questions": {
+    "en": [
+      "Could Lucia's mum return Emma's mum's compliment in English?",
+      "What happened when the two fathers met?",
+      "How does the plan for seeing the Walshes again change?",
+      "Lucia's mum is worried that they can't talk to the Walshes. What is babka's answer?",
+      "Did babka start thinking about what to cook for the Walshes that same night?"
+    ],
+    "t": [
+      "შეძლო ლუციას დედამ ემას დედის კომპლიმენტზე ინგლისურად პასუხის გაცემა?",
+      "რა მოხდა, როცა ორი მამა ერთმანეთს შეხვდა?",
+      "როგორ იცვლება უოლშებთან ხელახლა შეხვედრის გეგმა?",
+      "ლუციას დედა ღელავს, რომ უოლშებთან ლაპარაკს ვერ შეძლებენ. რას პასუხობს ბებია?",
+      "იმავე ღამეს დაიწყო ბებიამ ფიქრი, რა მოემზადებინა უოლშებისთვის?"
+    ]
+  },
+  "b1-u10-citanie-cesta-do-ziliny.read-cesta-do-ziliny.questions.1.options": {
+    "en": [
+      "Each greeted the other in the other's language.",
+      "They greeted each other in English.",
+      "Emma interpreted their greeting."
+    ],
+    "t": [
+      "თითოეული მეორეს მისივე ენაზე მიესალმა.",
+      "ერთმანეთს ინგლისურად მიესალმნენ.",
+      "მათ მისალმებას ემა თარგმნიდა."
+    ]
+  },
+  "b1-u10-citanie-cesta-do-ziliny.read-cesta-do-ziliny.questions.2.options": {
+    "en": [
+      "From a restaurant in Žilina to a dinner at home that babka will cook.",
+      "From a dinner at home to a restaurant in Žilina.",
+      "From a dinner in Žilina to a restaurant in Bratislava."
+    ],
+    "t": [
+      "ჟილინის რესტორნიდან სახლში ვახშმამდე, რომელსაც ბებია მოამზადებს.",
+      "სახლში ვახშმიდან ჟილინის რესტორნამდე.",
+      "ჟილინაში ვახშმიდან ბრატისლავის რესტორნამდე."
+    ]
+  },
+  "b1-u10-citanie-cesta-do-ziliny.read-cesta-do-ziliny.questions.3.options": {
+    "en": [
+      "Good food makes guests welcome without words.",
+      "Lucia's mum should learn English first.",
+      "They should take the Walshes to a restaurant after all."
+    ],
+    "t": [
+      "კარგი საჭმელი სტუმრებს სიტყვების გარეშეც აგრძნობინებს, რომ სასურველები არიან.",
+      "ლუციას დედამ ჯერ ინგლისური უნდა ისწავლოს.",
+      "მაინც რესტორანში უნდა წაიყვანონ უოლშები."
+    ]
+  },
+  "b1-u10-citanie-cesta-do-ziliny.read-cesta-do-ziliny.glosses": {
+    "en": [
+      "an interpreter (tlmočník: someone who interprets)"
+    ],
+    "t": [
+      "თარჯიმანი (tlmočník: ვინც ზეპირად თარგმნის)"
+    ]
+  },
   "b1-u10-l3.titleEn": {
     "en": "What should we recommend?",
     "t": "რა ვურჩიოთ?"
@@ -2418,6 +2482,62 @@
     "en": "It's a Gothic church.",
     "t": "ეს გოთიკური ეკლესიაა."
   },
+  "b1-u10-citanie-kam-na-vylet.titleEn": {
+    "en": "Where to go for a day?",
+    "t": "სად წავიდეთ ერთი დღით?"
+  },
+  "b1-u10-citanie-kam-na-vylet.read-kam-na-vylet.questions": {
+    "en": [
+      "What should guests take to the castle, and what to the cave?",
+      "On a Monday, is the castle open but the ice cave closed?",
+      "Why does the owner ask guests to be quiet in Vlkolínec?",
+      "Did the fire at Spiš Castle come before the altar in Levoča was made?",
+      "Of the owner's tips, which is nearest to the guesthouse, and which is furthest?"
+    ],
+    "t": [
+      "რა უნდა წაიღონ სტუმრებმა ციხესიმაგრეში და რა — მღვიმეში?",
+      "ორშაბათს ციხესიმაგრე ღიაა, ყინულის მღვიმე კი დაკეტილი?",
+      "რატომ სთხოვს მეპატრონე სტუმრებს, რომ ვლკოლინეცში ჩუმად იყვნენ?",
+      "სპიშის ციხესიმაგრის ხანძარი ლევოჩის საკურთხევლის შექმნამდე მოხდა?",
+      "მეპატრონის რჩევებიდან რომელია საოჯახო სასტუმროსთან ყველაზე ახლოს და რომელი — ყველაზე შორს?"
+    ]
+  },
+  "b1-u10-citanie-kam-na-vylet.read-kam-na-vylet.questions.0.options": {
+    "en": [
+      "Comfortable shoes to the castle, jackets to the cave.",
+      "Jackets to the castle, comfortable shoes to the cave.",
+      "Nothing special to either of them."
+    ],
+    "t": [
+      "ციხესიმაგრეში კომფორტული ფეხსაცმელი, მღვიმეში — ქურთუკები.",
+      "ციხესიმაგრეში ქურთუკები, მღვიმეში — კომფორტული ფეხსაცმელი.",
+      "არც ერთში არაფერი განსაკუთრებული."
+    ]
+  },
+  "b1-u10-citanie-kam-na-vylet.read-kam-na-vylet.questions.2.options": {
+    "en": [
+      "People still live in its old wooden houses.",
+      "The houses are empty and could fall down.",
+      "It's a church, not a village."
+    ],
+    "t": [
+      "მის ძველ ხის სახლებში ჯერ კიდევ ცხოვრობენ ადამიანები.",
+      "სახლები ცარიელია და შეიძლება ჩამოინგრეს.",
+      "ეს ეკლესიაა და არა სოფელი."
+    ]
+  },
+  "b1-u10-citanie-kam-na-vylet.read-kam-na-vylet.questions.4.options": {
+    "en": [
+      "Nearest: the church on the square; furthest: Vlkolínec.",
+      "Nearest: Spiš Castle; furthest: the ice cave.",
+      "Nearest: the ice cave; furthest: Spiš Castle."
+    ],
+    "t": [
+      "ყველაზე ახლოს — ეკლესია მოედანზე; ყველაზე შორს — ვლკოლინეცი.",
+      "ყველაზე ახლოს — სპიშის ციხესიმაგრე; ყველაზე შორს — ყინულის მღვიმე.",
+      "ყველაზე ახლოს — ყინულის მღვიმე; ყველაზე შორს — სპიშის ციხესიმაგრე."
+    ]
+  },
   "b1-u10-l10.titleEn": {
     "en": "Bojnice Chateau",
     "t": "ბოინიცეს სასახლე"
@@ -3621,6 +3741,64 @@
       "ონკანის წყალი"
     ]
   },
+  "b1-u10-citanie-walshovci-na-slovensku.titleEn": {
+    "en": "The Walshes in Slovakia",
+    "t": "უოლშები სლოვაკეთში"
+  },
+  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions": {
+    "en": [
+      "Why does Emma say Lucia was a little bit right?",
+      "Did Emma's dad wear his own jacket in the ice cave?",
+      "What did Liam and Sarah do while their parents looked at the chateau's collection?",
+      "What did Emma's dad buy at the fair?",
+      "At the Šimkos', did Emma's dad try only the plum brandy?",
+      "Was the ice cave Tomáš's idea?"
+    ],
+    "t": [
+      "რატომ ამბობს ემა, რომ ლუცია ცოტათი მართალი იყო?",
+      "ემას მამას ყინულის მღვიმეში თავისი ქურთუკი ეცვა?",
+      "რას აკეთებდნენ ლიამი და სარა, სანამ მშობლები სასახლის კოლექციას ათვალიერებდნენ?",
+      "რა იყიდა ემას მამამ ბაზრობაზე?",
+      "შიმკოებთან ემას მამამ მხოლოდ ქლიავის არაყი გასინჯა?",
+      "ყინულის მღვიმე ტომაშის იდეა იყო?"
+    ]
+  },
+  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.0.options": {
+    "en": [
+      "Liam and Sarah get bored at the castles.",
+      "Emma's dad gets bored at the castles.",
+      "The whole family gets bored at the castles."
+    ],
+    "t": [
+      "ლიამსა და სარას ციხესიმაგრეებში ბეზრდებათ.",
+      "ემას მამას ციხესიმაგრეებში ბეზრდება.",
+      "მთელ ოჯახს ციხესიმაგრეებში ბეზრდება."
+    ]
+  },
+  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.2.options": {
+    "en": [
+      "They spent the afternoon at the zoo.",
+      "They looked at the paintings and the clocks too.",
+      "They went back to the ice cave."
+    ],
+    "t": [
+      "შუადღე ზოოპარკში გაატარეს.",
+      "ისინიც ნახატებსა და საათებს ათვალიერებდნენ.",
+      "ყინულის მღვიმეში დაბრუნდნენ."
+    ]
+  },
+  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.3.options": {
+    "en": [
+      "A fujara, though he can't play it.",
+      "A fujara, because he plays it well.",
+      "Nothing: he only listened to the fujara."
+    ],
+    "t": [
+      "ფუიარა, თუმცა მასზე დაკვრა არ იცის.",
+      "ფუიარა, რადგან მასზე კარგად უკრავს.",
+      "არაფერი: მხოლოდ ფუიარას უსმენდა."
+    ]
+  },
   "b1-u10-l15.titleEn": {
     "en": "Steamed buns",
     "t": "ორთქლზე მოხარშული ფუნთუშები"
@@ -4134,6 +4312,62 @@
       "გადაწურვა",
       "ინგრედიენტები",
       "მდუღარე წყალი"
+    ]
+  },
+  "b1-u10-citanie-list-od-babky.titleEn": {
+    "en": "A letter from Grandma",
+    "t": "წერილი ბებიისგან"
+  },
+  "b1-u10-citanie-list-od-babky.read-list-od-babky.questions": {
+    "en": [
+      "How has babka's view of a bistro named after her changed?",
+      "Is the recipe babka sends still the same as her mother's?",
+      "When should the potatoes be grated, and why then?",
+      "Does babka say halušky can be cooked before the guests arrive?",
+      "What will babka do when the bistro opens?"
+    ],
+    "t": [
+      "როგორ შეიცვალა ბებიის აზრი ბისტროზე, რომელსაც მისი სახელი დაერქმევა?",
+      "ბებიის გამოგზავნილი რეცეპტი ისევ ისეთივეა, როგორიც მისი დედისა იყო?",
+      "როდის უნდა გაიხეხოს კარტოფილი და რატომ მაშინ?",
+      "ამბობს ბებია, რომ გალუშკების მოხარშვა სტუმრების მოსვლამდე შეიძლება?",
+      "რას გააკეთებს ბებია, როცა ბისტრო გაიხსნება?"
+    ]
+  },
+  "b1-u10-citanie-list-od-babky.read-list-od-babky.questions.0.options": {
+    "en": [
+      "At first she laughed and didn't take it seriously; now she's glad.",
+      "At first she was glad; now she'd rather Marek changed it.",
+      "She has never liked it."
+    ],
+    "t": [
+      "ჯერ გაეცინა და სერიოზულად არ მიიღო; ახლა უხარია.",
+      "ჯერ უხაროდა; ახლა ურჩევნია, მარეკმა სახელი შეცვალოს.",
+      "არასდროს მოსწონებია."
+    ]
+  },
+  "b1-u10-citanie-list-od-babky.read-list-od-babky.questions.2.options": {
+    "en": [
+      "At the last minute, so that they don't go dark while they wait.",
+      "The evening before, so that the dough is ready in time.",
+      "Before the water goes on, so that they can rest a while."
+    ],
+    "t": [
+      "ბოლო წუთს, რომ ლოდინში არ გაშავდეს.",
+      "წინა საღამოს, რომ ცომი დროზე მზად იყოს.",
+      "წყლის დადგმამდე, რომ ცოტა ხანს დაისვენოს."
+    ]
+  },
+  "b1-u10-citanie-list-od-babky.read-list-od-babky.questions.4.options": {
+    "en": [
+      "Taste the halušky, and tell Marek honestly if they aren't like hers.",
+      "Praise the halušky, whatever they're like.",
+      "Stay at home and wait for Marek to tell her how it went."
+    ],
+    "t": [
+      "გასინჯავს გალუშკებს და, თუ მისნაირი არ იქნება, მარეკს გულწრფელად ეტყვის.",
+      "გალუშკებს შეაქებს, როგორიც არ უნდა იყოს.",
+      "სახლში დარჩება და დაელოდება, როდის მოუყვება მარეკი, როგორ ჩაიარა."
     ]
   },
   "b1-u10-l17.titleEn": {
@@ -5462,6 +5696,76 @@
       "სინამდვილეში"
     ]
   },
+  "b1-u10-citanie-aky-je-typicky-slovak.titleEn": {
+    "en": "What is a typical Slovak like?",
+    "t": "როგორია ტიპური სლოვაკი?"
+  },
+  "b1-u10-citanie-aky-je-typicky-slovak.read-aky-je-typicky-slovak.questions": {
+    "en": [
+      "When Emma came, did she and her classmates know little about each other's country?",
+      "Which of the poll's three traits doesn't fit Emma's friends?",
+      "Did Slovakia turn out the way Emma's dad had expected?",
+      "What is odd about the one time Emma's dad was cold in Slovakia?",
+      "What makes Emma hear a prejudice in her colleague's kind words?",
+      "What is the point of Emma's column?"
+    ],
+    "t": [
+      "როცა ემა ჩამოვიდა, მან და მისმა თანაკურსელებმა ცოტა რამ იცოდნენ ერთმანეთის ქვეყნის შესახებ?",
+      "გამოკითხვის სამი თვისებიდან რომელი არ ესადაგება ემას მეგობრებს?",
+      "აღმოჩნდა სლოვაკეთი ისეთი, როგორსაც ემას მამა ელოდა?",
+      "რა არის უცნაური იმ ერთადერთ შემთხვევაში, როცა ემას მამას სლოვაკეთში შესცივდა?",
+      "რის გამო ესმის ემას კოლეგის თბილ სიტყვებში ცრურწმენა?",
+      "რა არის ემას სტატიის მთავარი აზრი?"
+    ]
+  },
+  "b1-u10-citanie-aky-je-typicky-slovak.read-aky-je-typicky-slovak.questions.1.options": {
+    "en": [
+      "Liking the mountains",
+      "Being hard-working",
+      "Being hospitable"
+    ],
+    "t": [
+      "მთების სიყვარული",
+      "შრომისმოყვარეობა",
+      "სტუმართმოყვარეობა"
+    ]
+  },
+  "b1-u10-citanie-aky-je-typicky-slovak.read-aky-je-typicky-slovak.questions.3.options": {
+    "en": [
+      "He had expected Slovakia to be cold, yet in the one cold place he didn't believe the guide.",
+      "He was cold all week, just as he had expected.",
+      "He was cold on the hot days, because he had left his jacket at home."
+    ],
+    "t": [
+      "ელოდა, რომ სლოვაკეთში ცივა, მაგრამ ერთადერთ ცივ ადგილას გიდს არ დაუჯერა.",
+      "მთელი კვირა ციოდა, ზუსტად როგორც ელოდა.",
+      "ცხელ დღეებში ციოდა, რადგან ქურთუკი სახლში დატოვა."
+    ]
+  },
+  "b1-u10-citanie-aky-je-typicky-slovak.read-aky-je-typicky-slovak.questions.4.options": {
+    "en": [
+      "He praised her Slovak as quite good for a foreigner.",
+      "He meant to be rude to her.",
+      "He told her that her Slovak was poor."
+    ],
+    "t": [
+      "შეაქო, რომ უცხოელისთვის საკმაოდ კარგად ლაპარაკობს სლოვაკურად.",
+      "მასთან უხეშად მოქცევა უნდოდა.",
+      "უთხრა, რომ სლოვაკურად ცუდად ლაპარაკობს."
+    ]
+  },
+  "b1-u10-citanie-aky-je-typicky-slovak.read-aky-je-typicky-slovak.questions.5.options": {
+    "en": [
+      "There's no typical Slovak or typical Irishwoman: when you know people, you see each is different.",
+      "Lucia's poll got the typical Slovak right.",
+      "The myths about the Irish are true, but those about Slovaks aren't."
+    ],
+    "t": [
+      "არც ტიპური სლოვაკი არსებობს და არც ტიპური ირლანდიელი ქალი: როცა ადამიანებს იცნობ, ხედავ, რომ ყველა განსხვავებულია.",
+      "ლუციას გამოკითხვამ ტიპური სლოვაკი სწორად აღწერა.",
+      "ირლანდიელებზე მითები სიმართლეა, სლოვაკებზე კი — არა."
+    ]
+  },
   "b1-u10-l22.titleEn": {
     "en": "Customs are still alive",
     "t": "ჩვეულებები ჯერ კიდევ ცოცხალია"
@@ -6315,6 +6619,64 @@
     "en": "The carol singers go from house to house.",
     "t": "მეალილოეები სახლიდან სახლში დადიან."
   },
+  "b1-u10-citanie-moj-slovensky-rok.titleEn": {
+    "en": "My Slovak year",
+    "t": "ჩემი სლოვაკური წელი"
+  },
+  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions": {
+    "en": [
+      "Why did babka Helena tell Emma about Christmas Eve?",
+      "Does Emma know who ate the last doughnut?",
+      "Was Easter the first time Emma went to ujo Pavol's village?",
+      "Why did Samko and his friends whip Emma and pour water on her?",
+      "What do the neighbours in Dublin think of Emma's dad's fujara?",
+      "Will Emma and Lucia live in the same flat next year?"
+    ],
+    "t": [
+      "რატომ უყვებოდა ბებია ჰელენა ემას შობის წინა დღეზე?",
+      "იცის ემამ, ვინ შეჭამა ბოლო პონჩიკი?",
+      "აღდგომაზე პირველად იყო ემა ბიძა პავოლის სოფელში?",
+      "რატომ აწკეპლეს სამკომ და მისმა მეგობრებმა ემა და რატომ გადაასხეს წყალი?",
+      "რას ფიქრობენ დუბლინელი მეზობლები ემას მამის ფუიარაზე?",
+      "მომავალ წელს ემა და ლუცია იმავე ბინაში იცხოვრებენ?"
+    ]
+  },
+  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.0.options": {
+    "en": [
+      "Emma spent this Christmas at home in Dublin.",
+      "Emma spent Christmas Eve with babka Helena.",
+      "Babka Helena spent this Christmas in Dublin."
+    ],
+    "t": [
+      "ემამ ეს შობა შინ, დუბლინში გაატარა.",
+      "ემამ შობის წინა დღე ბებია ჰელენასთან გაატარა.",
+      "ბებია ჰელენამ ეს შობა დუბლინში გაატარა."
+    ]
+  },
+  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.3.options": {
+    "en": [
+      "So that she'd be healthy all year.",
+      "Because she hadn't given them any eggs.",
+      "To thank her for the chocolate she had given them."
+    ],
+    "t": [
+      "რომ მთელი წელი ჯანმრთელი ყოფილიყო.",
+      "რადგან მათთვის კვერცხები არ მიუცია.",
+      "რომ მადლობა გადაეხადათ შოკოლადისთვის, რომელიც მან მისცა."
+    ]
+  },
+  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.4.options": {
+    "en": [
+      "They'd like him to stop playing it.",
+      "They'd like to learn to play it too.",
+      "They haven't heard it yet."
+    ],
+    "t": [
+      "უნდათ, რომ დაკვრა შეწყვიტოს.",
+      "უნდათ, რომ თვითონაც ისწავლონ დაკვრა.",
+      "ჯერ არ გაუგონიათ."
+    ]
+  },
   "b1-u10-l26.titleEn": {
     "en": "Big review",
     "t": "დიდი გამეორება"
@@ -6482,121 +6844,5 @@
   "b1-u10-l26.speak-veselu-velku-noc.en": {
     "en": "Happy Easter!",
     "t": "გილოცავთ აღდგომას!"
-  },
-  "b1-u10-citanie-walshovci-na-slovensku.titleEn": {
-    "en": "The Walshes in Slovakia",
-    "t": "უოლშები სლოვაკეთში"
-  },
-  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions": {
-    "en": [
-      "Why does Emma say Lucia was a little bit right?",
-      "Did Emma's dad wear his own jacket in the ice cave?",
-      "What did Liam and Sarah do while their parents looked at the chateau's collection?",
-      "What did Emma's dad buy at the fair?",
-      "At the Šimkos', did Emma's dad try only the plum brandy?",
-      "Was the ice cave Tomáš's idea?"
-    ],
-    "t": [
-      "რატომ ამბობს ემა, რომ ლუცია ცოტათი მართალი იყო?",
-      "ემას მამას ყინულის მღვიმეში თავისი ქურთუკი ეცვა?",
-      "რას აკეთებდნენ ლიამი და სარა, სანამ მშობლები სასახლის კოლექციას ათვალიერებდნენ?",
-      "რა იყიდა ემას მამამ ბაზრობაზე?",
-      "შიმკოებთან ემას მამამ მხოლოდ ქლიავის არაყი გასინჯა?",
-      "ყინულის მღვიმე ტომაშის იდეა იყო?"
-    ]
-  },
-  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.0.options": {
-    "en": [
-      "Liam and Sarah get bored at the castles.",
-      "Emma's dad gets bored at the castles.",
-      "The whole family gets bored at the castles."
-    ],
-    "t": [
-      "ლიამსა და სარას ციხესიმაგრეებში ბეზრდებათ.",
-      "ემას მამას ციხესიმაგრეებში ბეზრდება.",
-      "მთელ ოჯახს ციხესიმაგრეებში ბეზრდება."
-    ]
-  },
-  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.2.options": {
-    "en": [
-      "They spent the afternoon at the zoo.",
-      "They looked at the paintings and the clocks too.",
-      "They went back to the ice cave."
-    ],
-    "t": [
-      "შუადღე ზოოპარკში გაატარეს.",
-      "ისინიც ნახატებსა და საათებს ათვალიერებდნენ.",
-      "ყინულის მღვიმეში დაბრუნდნენ."
-    ]
-  },
-  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.3.options": {
-    "en": [
-      "A fujara, though he can't play it.",
-      "A fujara, because he plays it well.",
-      "Nothing: he only listened to the fujara."
-    ],
-    "t": [
-      "ფუიარა, თუმცა მასზე დაკვრა არ იცის.",
-      "ფუიარა, რადგან მასზე კარგად უკრავს.",
-      "არაფერი: მხოლოდ ფუიარას უსმენდა."
-    ]
-  },
-  "b1-u10-citanie-moj-slovensky-rok.titleEn": {
-    "en": "My Slovak year",
-    "t": "ჩემი სლოვაკური წელი"
-  },
-  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions": {
-    "en": [
-      "Why did babka Helena tell Emma about Christmas Eve?",
-      "Does Emma know who ate the last doughnut?",
-      "Was Easter the first time Emma went to ujo Pavol's village?",
-      "Why did Samko and his friends whip Emma and pour water on her?",
-      "What do the neighbours in Dublin think of Emma's dad's fujara?",
-      "Will Emma and Lucia live in the same flat next year?"
-    ],
-    "t": [
-      "რატომ უყვებოდა ბებია ჰელენა ემას შობის წინა დღეზე?",
-      "იცის ემამ, ვინ შეჭამა ბოლო პონჩიკი?",
-      "აღდგომაზე პირველად იყო ემა ბიძა პავოლის სოფელში?",
-      "რატომ აწკეპლეს სამკომ და მისმა მეგობრებმა ემა და რატომ გადაასხეს წყალი?",
-      "რას ფიქრობენ დუბლინელი მეზობლები ემას მამის ფუიარაზე?",
-      "მომავალ წელს ემა და ლუცია იმავე ბინაში იცხოვრებენ?"
-    ]
-  },
-  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.0.options": {
-    "en": [
-      "Emma spent this Christmas at home in Dublin.",
-      "Emma spent Christmas Eve with babka Helena.",
-      "Babka Helena spent this Christmas in Dublin."
-    ],
-    "t": [
-      "ემამ ეს შობა შინ, დუბლინში გაატარა.",
-      "ემამ შობის წინა დღე ბებია ჰელენასთან გაატარა.",
-      "ბებია ჰელენამ ეს შობა დუბლინში გაატარა."
-    ]
-  },
-  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.3.options": {
-    "en": [
-      "So that she'd be healthy all year.",
-      "Because she hadn't given them any eggs.",
-      "To thank her for the chocolate she had given them."
-    ],
-    "t": [
-      "რომ მთელი წელი ჯანმრთელი ყოფილიყო.",
-      "რადგან მათთვის კვერცხები არ მიუცია.",
-      "რომ მადლობა გადაეხადათ შოკოლადისთვის, რომელიც მან მისცა."
-    ]
-  },
-  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.4.options": {
-    "en": [
-      "They'd like him to stop playing it.",
-      "They'd like to learn to play it too.",
-      "They haven't heard it yet."
-    ],
-    "t": [
-      "უნდათ, რომ დაკვრა შეწყვიტოს.",
-      "უნდათ, რომ თვითონაც ისწავლონ დაკვრა.",
-      "ჯერ არ გაუგონიათ."
-    ]
   }
 }

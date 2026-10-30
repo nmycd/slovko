@@ -1397,6 +1397,62 @@
       "словацком"
     ]
   },
+  "b1-u9-citanie-dve-republiky.titleEn": {
+    "en": "Two republics",
+    "t": "Две республики"
+  },
+  "b1-u9-citanie-dve-republiky.read-dve-republiky.questions": {
+    "en": [
+      "Which of the two states is older?",
+      "Do Slovaks and the Irish elect their presidents equally often?",
+      "Has Ireland been in the European Union longer than Slovakia?",
+      "Which colour is on both flags?",
+      "What does Emma mean when she says Slovakia is far from Ireland only on the map?"
+    ],
+    "t": [
+      "Какое из двух государств старше?",
+      "Словаки и ирландцы выбирают президента одинаково часто?",
+      "Ирландия в Европейском союзе дольше, чем Словакия?",
+      "Какой цвет есть на обоих флагах?",
+      "Что Эмма имеет в виду, когда говорит, что Словакия далеко от Ирландии только на карте?"
+    ]
+  },
+  "b1-u9-citanie-dve-republiky.read-dve-republiky.questions.0.options": {
+    "en": [
+      "Ireland",
+      "Slovakia",
+      "They were founded in the same year."
+    ],
+    "t": [
+      "Ирландия",
+      "Словакия",
+      "Они появились в один и тот же год."
+    ]
+  },
+  "b1-u9-citanie-dve-republiky.read-dve-republiky.questions.3.options": {
+    "en": [
+      "white",
+      "blue",
+      "green"
+    ],
+    "t": [
+      "белый",
+      "синий",
+      "зелёный"
+    ]
+  },
+  "b1-u9-citanie-dve-republiky.read-dve-republiky.questions.4.options": {
+    "en": [
+      "The two countries are far apart, but much alike in how they're run.",
+      "The two countries are close to each other on the map.",
+      "She still finds the two countries very different."
+    ],
+    "t": [
+      "Страны далеко друг от друга, но устроены очень похоже.",
+      "На карте эти страны близко друг к другу.",
+      "Ей до сих пор кажется, что эти страны очень разные."
+    ]
+  },
   "b1-u9-l8.titleEn": {
     "en": "Aspect pairs",
     "t": "Видовые пары"
@@ -2030,6 +2086,48 @@
   "b1-u9-l10.speak-nezaujimam-sa-o-politiku.en": {
     "en": "I'm not interested in politics.",
     "t": "Я не интересуюсь политикой."
+  },
+  "b1-u9-citanie-chodite-volit.titleEn": {
+    "en": "Do you vote?",
+    "t": "Вы ходите на выборы?"
+  },
+  "b1-u9-citanie-chodite-volit.read-chodite-volit.questions": {
+    "en": [
+      "The old mayor never built the pavement he kept promising. What do the neighbour and teta Mirka make of that?",
+      "Before Emma's comment, did Peter do the same as Emma's colleague at election time?",
+      "What makes Peter change his mind?",
+      "Is Emma the only one who says she can't vote?"
+    ],
+    "t": [
+      "Прежний староста так и не построил тротуар, который всё время обещал. Какие выводы из этого делают соседка и тётя Мирка?",
+      "До комментария Эммы Петер на выборах поступал так же, как коллега Эммы?",
+      "Что заставляет Петера передумать?",
+      "Эмма — единственная, кто говорит, что не может голосовать?"
+    ]
+  },
+  "b1-u9-citanie-chodite-volit.read-chodite-volit.questions.0.options": {
+    "en": [
+      "The neighbour: voting changes nothing. Teta Mirka: that's exactly why people should vote.",
+      "The neighbour: that's exactly why people should vote. Teta Mirka: voting changes nothing.",
+      "Both of them: nothing will change, whoever wins."
+    ],
+    "t": [
+      "Соседка: выборы ничего не меняют. Тётя Мирка: именно поэтому и надо идти голосовать.",
+      "Соседка: именно поэтому и надо идти голосовать. Тётя Мирка: выборы ничего не меняют.",
+      "Обе: кто бы ни победил, ничего не изменится."
+    ]
+  },
+  "b1-u9-citanie-chodite-volit.read-chodite-volit.questions.2.options": {
+    "en": [
+      "Emma would like to vote but can't.",
+      "Kristína's point that others choose for those who don't vote.",
+      "Lucia's uncle is standing for mayor."
+    ],
+    "t": [
+      "Эмма хотела бы голосовать, но не может.",
+      "Мысль Кристины, что за тех, кто не голосует, выбирают другие.",
+      "Дядя Луции баллотируется в старосты."
+    ]
   },
   "b1-u9-l11.titleEn": {
     "en": "It's important that…",
@@ -2692,6 +2790,84 @@
   "b1-u9-l13.speak-nebudem-zvysovat-dane.en": {
     "en": "I won't raise taxes.",
     "t": "Я не буду повышать налоги."
+  },
+  "b1-u9-citanie-vazeni-volici.titleEn": {
+    "en": "Dear voters",
+    "t": "Уважаемые избиратели"
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions": {
+    "en": [
+      "How do the children get to school now?",
+      "Why do young families need fast internet, according to ujo Pavol?",
+      "Will people from the village have to pay for a place at the market?",
+      "What will the market change for the village?",
+      "What does ujo Pavol say about promises?",
+      "Does ujo Pavol want the voters to come to the meeting with questions?"
+    ],
+    "t": [
+      "Как дети сейчас добираются до школы?",
+      "Зачем, по словам дяди Павола, молодым семьям быстрый интернет?",
+      "Придётся ли жителям деревни платить за место на рынке?",
+      "Что рынок изменит для деревни?",
+      "Что дядя Павол говорит об обещаниях?",
+      "Хочет ли дядя Павол, чтобы избиратели пришли на встречу с вопросами?"
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.0.options": {
+    "en": [
+      "On foot, along a road with a lot of cars",
+      "On foot, along an old pavement",
+      "By car: their parents drive them"
+    ],
+    "t": [
+      "Пешком, по дороге, где ездит много машин",
+      "Пешком, по старому тротуару",
+      "На машине: их возят родители"
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.1.options": {
+    "en": [
+      "Many parents now work from home.",
+      "Their children walk to school.",
+      "They sell vegetables at the market."
+    ],
+    "t": [
+      "Многие родители сейчас работают из дома.",
+      "Их дети ходят в школу пешком.",
+      "Они продают овощи на рынке."
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.3.options": {
+    "en": [
+      "People won't have to go to Žilina for all their shopping.",
+      "The village will earn money for its budget from the stalls.",
+      "Farmers from Žilina will come to sell their vegetables."
+    ],
+    "t": [
+      "Людям не придётся ездить за каждой покупкой в Жилину.",
+      "Деревня будет зарабатывать на прилавках деньги для бюджета.",
+      "Фермеры из Жилины будут приезжать продавать свои овощи."
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.4.options": {
+    "en": [
+      "He doesn't want to promise things he can't keep.",
+      "He'll promise whatever the voters ask for at the meeting.",
+      "He promises to lower taxes."
+    ],
+    "t": [
+      "Он не хочет обещать того, чего не сможет выполнить.",
+      "Он пообещает всё, о чём избиратели попросят на встрече.",
+      "Он обещает снизить налоги."
+    ]
+  },
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.glosses": {
+    "en": [
+      "goulash: a thick meat stew with paprika, often cooked in a big pot"
+    ],
+    "t": [
+      "гуляш: густое мясное блюдо с паприкой, его часто варят в большом котле"
+    ]
   },
   "b1-u9-l14.titleEn": {
     "en": "Verbs and their cases",
@@ -3475,6 +3651,62 @@
     "en": "I don't agree with that.",
     "t": "Я с этим не согласен (не согласна)."
   },
+  "b1-u9-citanie-pri-mikrofone.titleEn": {
+    "en": "At the microphone",
+    "t": "У микрофона"
+  },
+  "b1-u9-citanie-pri-mikrofone.read-pri-mikrofone.questions": {
+    "en": [
+      "Is it Mikula's turn to speak when he asks about the market?",
+      "What do the two candidates think of a market every Saturday?",
+      "How would Mikula pay for the new playground?",
+      "The playground would be for children. Does ujo Pavol still say no to the higher taxes?",
+      "When the talk turns to children, what does each candidate want to build?"
+    ],
+    "t": [
+      "Пан Микула говорил в свою очередь, когда спросил о рынке?",
+      "Что оба кандидата думают о рынке каждую субботу?",
+      "На какие деньги пан Микула построил бы новую площадку?",
+      "Площадка была бы для детей. Дядя Павол всё равно против повышения налогов?",
+      "Когда речь заходит о детях, что хочет построить каждый из кандидатов?"
+    ]
+  },
+  "b1-u9-citanie-pri-mikrofone.read-pri-mikrofone.questions.1.options": {
+    "en": [
+      "Mikula: people shop in Žilina anyway. Ujo Pavol: not everyone can get to Žilina easily.",
+      "Mikula: the village needs one. Ujo Pavol: people shop in Žilina anyway.",
+      "Both of them: it would help people who have no car."
+    ],
+    "t": [
+      "Микула: люди всё равно покупают в Жилине. Дядя Павол: не каждый может легко добраться до Жилины.",
+      "Микула: деревне он нужен. Дядя Павол: люди всё равно покупают в Жилине.",
+      "Оба: он помог бы людям без машины."
+    ]
+  },
+  "b1-u9-citanie-pri-mikrofone.read-pri-mikrofone.questions.2.options": {
+    "en": [
+      "Partly with ministry money his party would help him get, partly from the village, so taxes would go up.",
+      "All of it with ministry money, so taxes wouldn't change.",
+      "All of it from the village's budget, which is big enough."
+    ],
+    "t": [
+      "Частично на деньги министерства, которые ему помогла бы получить партия, частично на деньги деревни, так что налоги выросли бы.",
+      "Целиком на деньги министерства, так что налоги не изменились бы.",
+      "Целиком из бюджета деревни, которого на это хватит."
+    ]
+  },
+  "b1-u9-citanie-pri-mikrofone.read-pri-mikrofone.questions.4.options": {
+    "en": [
+      "Mikula a playground, ujo Pavol a pavement to the school",
+      "Mikula a pavement to the school, ujo Pavol a playground",
+      "Both of them want a new playground."
+    ],
+    "t": [
+      "Микула — площадку, дядя Павол — тротуар к школе",
+      "Микула — тротуар к школе, дядя Павол — площадку",
+      "Оба хотят новую площадку."
+    ]
+  },
   "b1-u9-l17.titleEn": {
     "en": "If you elect me…",
     "t": "Если вы меня изберёте…"
@@ -3860,6 +4092,70 @@
       "**Kto** (кто) требует формы мужского рода, как у нас «кто победил»: kto **vyhral**."
     ]
   },
+  "b1-u9-citanie-oznam-o-volbach.titleEn": {
+    "en": "Election notice",
+    "t": "Объявление о выборах"
+  },
+  "b1-u9-citanie-oznam-o-volbach.read-oznam-o-volbach.questions": {
+    "en": [
+      "Can a foreigner of 30 with permanent residence in the village vote?",
+      "A student with permanent residence in the village spends the term in Bratislava. Can she vote by post?",
+      "Which of these people can vote on Saturday?",
+      "What must a voter do for the vote to count?",
+      "A neighbour is ill in bed on Saturday. What does the notice offer her?"
+    ],
+    "t": [
+      "Может ли голосовать тридцатилетний иностранец с постоянным местом жительства в деревне?",
+      "Студентка с постоянным местом жительства в деревне во время семестра живёт в Братиславе. Она может проголосовать по почте?",
+      "Кто из этих людей может проголосовать в субботу?",
+      "Что должен сделать избиратель, чтобы его голос засчитали?",
+      "Соседка в субботу больна и лежит в постели. Что ей предлагает объявление?"
+    ]
+  },
+  "b1-u9-citanie-oznam-o-volbach.read-oznam-o-volbach.questions.2.options": {
+    "en": [
+      "A woman of 40 with permanent residence here who comes at 7 p.m. with her identity card",
+      "A man with permanent residence here who comes at 9 p.m.",
+      "A man with permanent residence in Žilina who is visiting his family here"
+    ],
+    "t": [
+      "Сорокалетняя женщина с постоянным местом жительства здесь, которая приходит в 19:00 с удостоверением личности",
+      "Мужчина с постоянным местом жительства здесь, который приходит в 21:00",
+      "Мужчина с постоянным местом жительства в Жилине, который приехал сюда к родным"
+    ]
+  },
+  "b1-u9-citanie-oznam-o-volbach.read-oznam-o-volbach.questions.3.options": {
+    "en": [
+      "Choose one candidate, put the paper in the envelope and the envelope in the box.",
+      "Choose both candidates and put the paper in the box.",
+      "Put the ballot paper in the box without an envelope."
+    ],
+    "t": [
+      "Выбрать одного кандидата, положить бюллетень в конверт, а конверт — в урну.",
+      "Выбрать обоих кандидатов и опустить бюллетень в урну.",
+      "Опустить бюллетень в урну без конверта."
+    ]
+  },
+  "b1-u9-citanie-oznam-o-volbach.read-oznam-o-volbach.questions.4.options": {
+    "en": [
+      "She can call the office, and two people will bring the ballot box to her home.",
+      "She can send her vote by post.",
+      "Nothing: anyone who can't come to the school can't vote."
+    ],
+    "t": [
+      "Она может позвонить в сельскую администрацию, и два человека принесут ей урну домой.",
+      "Она может отправить свой голос по почте.",
+      "Ничего: кто не может прийти в школу, тот не голосует."
+    ]
+  },
+  "b1-u9-citanie-oznam-o-volbach.read-oznam-o-volbach.glosses": {
+    "en": [
+      "of the committee: here, the people who run the polling station"
+    ],
+    "t": [
+      "комиссии: здесь — люди, которые работают на избирательном участке"
+    ]
+  },
   "b1-u9-l19.titleEn": {
     "en": "At the seminar",
     "t": "На семинаре"
@@ -4138,6 +4434,76 @@
     "en": "I agree with you, Lucia.",
     "t": "Я с тобой согласен (согласна), Луция."
   },
+  "b1-u9-citanie-sedem-hlasov.titleEn": {
+    "en": "Seven votes",
+    "t": "Семь голосов"
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions": {
+    "en": [
+      "Why did Emma and teta Mirka have to go back home on Saturday morning?",
+      "How did ujo Pavol take his win?",
+      "Did pán Mikula congratulate ujo Pavol?",
+      "If eight of the people who voted for ujo Pavol had stayed at home, would he still have won?",
+      "What does Emma find strange?",
+      "Why did Emma talk about the village election at the seminar?"
+    ],
+    "t": [
+      "Почему Эмме и тёте Мирке пришлось в субботу утром вернуться домой?",
+      "Как дядя Павол принял свою победу?",
+      "Поздравил ли пан Микула дядю Павола?",
+      "Если бы восемь человек из тех, кто голосовал за дядю Павола, остались дома, победил бы он всё равно?",
+      "Что Эмме кажется странным?",
+      "Почему Эмма рассказала о выборах в деревне на семинаре?"
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.0.options": {
+    "en": [
+      "Teta Mirka had left her identity card at home.",
+      "Emma had forgotten her identity card.",
+      "Emma wanted to vote too and needed her card."
+    ],
+    "t": [
+      "Тётя Мирка забыла дома удостоверение личности.",
+      "Эмма забыла своё удостоверение личности.",
+      "Эмма тоже хотела проголосовать, и ей нужно было удостоверение."
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.1.options": {
+    "en": [
+      "Calmly: he was already thinking about the pavement.",
+      "He cried with joy.",
+      "He couldn't believe it and didn't say a word."
+    ],
+    "t": [
+      "Спокойно: он уже думал о тротуаре.",
+      "Он плакал от радости.",
+      "Он не мог в это поверить и не сказал ни слова."
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.4.options": {
+    "en": [
+      "Rasťo can vote but doesn't, and she'd like to vote but can't.",
+      "Rasťo wanted to know who had won.",
+      "Rasťo would like to vote but isn't allowed to."
+    ],
+    "t": [
+      "Растё может голосовать, но не ходит, а она хотела бы, но не может.",
+      "Растё хотел знать, кто победил.",
+      "Растё хотел бы голосовать, но ему нельзя."
+    ]
+  },
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.5.options": {
+    "en": [
+      "A student asked why she's interested in elections she can't vote in.",
+      "Pani Horváthová asked her how her weekend had been.",
+      "Her talk was about elections in Slovak villages."
+    ],
+    "t": [
+      "Один студент спросил, почему её интересуют выборы, на которых она не может голосовать.",
+      "Госпожа Горватова спросила, как прошли её выходные.",
+      "Её доклад был о выборах в словацких деревнях."
+    ]
+  },
   "b1-u9-l20.titleEn": {
     "en": "Review",
     "t": "Повторение"
@@ -4323,153 +4689,5 @@
   "b1-u9-l20.choice-hlava-statu-v-irsku.why": {
     "en": "Ireland is a republic, so its **hlava štátu** is a **prezident**, elected every seven years.",
     "t": "Ирландия — республика, поэтому её **hlava štátu** — **prezident**, которого избирают каждые семь лет."
-  },
-  "b1-u9-citanie-vazeni-volici.titleEn": {
-    "en": "Dear voters",
-    "t": "Уважаемые избиратели"
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions": {
-    "en": [
-      "How do the children get to school now?",
-      "Why do young families need fast internet, according to ujo Pavol?",
-      "Will people from the village have to pay for a place at the market?",
-      "What will the market change for the village?",
-      "What does ujo Pavol say about promises?",
-      "Does ujo Pavol want the voters to come to the meeting with questions?"
-    ],
-    "t": [
-      "Как дети сейчас добираются до школы?",
-      "Зачем, по словам дяди Павола, молодым семьям быстрый интернет?",
-      "Придётся ли жителям деревни платить за место на рынке?",
-      "Что рынок изменит для деревни?",
-      "Что дядя Павол говорит об обещаниях?",
-      "Хочет ли дядя Павол, чтобы избиратели пришли на встречу с вопросами?"
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.0.options": {
-    "en": [
-      "On foot, along a road with a lot of cars",
-      "On foot, along an old pavement",
-      "By car: their parents drive them"
-    ],
-    "t": [
-      "Пешком, по дороге, где ездит много машин",
-      "Пешком, по старому тротуару",
-      "На машине: их возят родители"
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.1.options": {
-    "en": [
-      "Many parents now work from home.",
-      "Their children walk to school.",
-      "They sell vegetables at the market."
-    ],
-    "t": [
-      "Многие родители сейчас работают из дома.",
-      "Их дети ходят в школу пешком.",
-      "Они продают овощи на рынке."
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.3.options": {
-    "en": [
-      "People won't have to go to Žilina for all their shopping.",
-      "The village will earn money for its budget from the stalls.",
-      "Farmers from Žilina will come to sell their vegetables."
-    ],
-    "t": [
-      "Людям не придётся ездить за каждой покупкой в Жилину.",
-      "Деревня будет зарабатывать на прилавках деньги для бюджета.",
-      "Фермеры из Жилины будут приезжать продавать свои овощи."
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.4.options": {
-    "en": [
-      "He doesn't want to promise things he can't keep.",
-      "He'll promise whatever the voters ask for at the meeting.",
-      "He promises to lower taxes."
-    ],
-    "t": [
-      "Он не хочет обещать того, чего не сможет выполнить.",
-      "Он пообещает всё, о чём избиратели попросят на встрече.",
-      "Он обещает снизить налоги."
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.glosses": {
-    "en": [
-      "goulash: a thick meat stew with paprika, often cooked in a big pot"
-    ],
-    "t": [
-      "гуляш: густое мясное блюдо с паприкой, его часто варят в большом котле"
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.titleEn": {
-    "en": "Seven votes",
-    "t": "Семь голосов"
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions": {
-    "en": [
-      "Why did Emma and teta Mirka have to go back home on Saturday morning?",
-      "How did ujo Pavol take his win?",
-      "Did pán Mikula congratulate ujo Pavol?",
-      "If eight of the people who voted for ujo Pavol had stayed at home, would he still have won?",
-      "What does Emma find strange?",
-      "Why did Emma talk about the village election at the seminar?"
-    ],
-    "t": [
-      "Почему Эмме и тёте Мирке пришлось в субботу утром вернуться домой?",
-      "Как дядя Павол принял свою победу?",
-      "Поздравил ли пан Микула дядю Павола?",
-      "Если бы восемь человек из тех, кто голосовал за дядю Павола, остались дома, победил бы он всё равно?",
-      "Что Эмме кажется странным?",
-      "Почему Эмма рассказала о выборах в деревне на семинаре?"
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.0.options": {
-    "en": [
-      "Teta Mirka had left her identity card at home.",
-      "Emma had forgotten her identity card.",
-      "Emma wanted to vote too and needed her card."
-    ],
-    "t": [
-      "Тётя Мирка забыла дома удостоверение личности.",
-      "Эмма забыла своё удостоверение личности.",
-      "Эмма тоже хотела проголосовать, и ей нужно было удостоверение."
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.1.options": {
-    "en": [
-      "Calmly: he was already thinking about the pavement.",
-      "He cried with joy.",
-      "He couldn't believe it and didn't say a word."
-    ],
-    "t": [
-      "Спокойно: он уже думал о тротуаре.",
-      "Он плакал от радости.",
-      "Он не мог в это поверить и не сказал ни слова."
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.4.options": {
-    "en": [
-      "Rasťo can vote but doesn't, and she'd like to vote but can't.",
-      "Rasťo wanted to know who had won.",
-      "Rasťo would like to vote but isn't allowed to."
-    ],
-    "t": [
-      "Растё может голосовать, но не ходит, а она хотела бы, но не может.",
-      "Растё хотел знать, кто победил.",
-      "Растё хотел бы голосовать, но ему нельзя."
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.5.options": {
-    "en": [
-      "A student asked why she's interested in elections she can't vote in.",
-      "Pani Horváthová asked her how her weekend had been.",
-      "Her talk was about elections in Slovak villages."
-    ],
-    "t": [
-      "Один студент спросил, почему её интересуют выборы, на которых она не может голосовать.",
-      "Госпожа Горватова спросила, как прошли её выходные.",
-      "Её доклад был о выборах в словацких деревнях."
-    ]
   }
 }

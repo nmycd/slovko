@@ -605,6 +605,62 @@
       "mijoz"
     ]
   },
+  "b1-u6-citanie-recenzie.titleEn": {
+    "en": "Reviews",
+    "t": "Sharhlar"
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions": {
+    "en": [
+      "Why will Lucia buy her new headphones at the same shop?",
+      "Do Lucia and Michal feel the same about the shop now?",
+      "What does the shop offer Michal, and why?",
+      "Why could Jana's friend send her phone back when Jana couldn't?",
+      "Does the shop offer Jana a way round what she didn't like?"
+    ],
+    "t": [
+      "Nega Lusiya yangi quloqchinlarni yana oʻsha doʻkondan oladi?",
+      "Lusiya va Mixal endi doʻkon haqida bir xil fikrdami?",
+      "Doʻkon Mixalga nima taklif qiladi va nega?",
+      "Nega Yananing dugonasi telefonini qaytara oldi, Yana esa qaytara olmadi?",
+      "Doʻkon Yanaga unga yoqmagan narsani hal qilish yoʻlini taklif qiladimi?"
+    ]
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions.0.options": {
+    "en": [
+      "The staff were helpful, and she got her money back.",
+      "Her headphones were repaired within two weeks.",
+      "The shop gave her new headphones instead of her money."
+    ],
+    "t": [
+      "Xodimlar yordamga tayyor edi, pulini ham qaytarib berishdi.",
+      "Quloqchinlari ikki hafta ichida taʼmirlandi.",
+      "Doʻkon unga pul oʻrniga yangi quloqchin berdi."
+    ]
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions.2.options": {
+    "en": [
+      "A repair he pays for, because his guarantee is over.",
+      "A free repair, because the washing machine cost so much.",
+      "His money back, because the washing machine is faulty."
+    ],
+    "t": [
+      "Pulli taʼmir, chunki kafolat muddati tugagan.",
+      "Bepul taʼmir, chunki kir yuvish mashinasi juda qimmat boʻlgan.",
+      "Pulini qaytarish, chunki kir yuvish mashinasi nosoz."
+    ]
+  },
+  "b1-u6-citanie-recenzie.read-recenzie.questions.3.options": {
+    "en": [
+      "Her friend ordered hers online; Jana bought hers in the shop.",
+      "Jana's phone doesn't work, and her friend's does.",
+      "They bought different phones."
+    ],
+    "t": [
+      "Dugonasi telefonni internet orqali buyurtma qilgan; Yana esa doʻkondan sotib olgan.",
+      "Yananing telefoni ishlamaydi, dugonasiniki esa ishlaydi.",
+      "Ular har xil telefon sotib olishgan."
+    ]
+  },
   "b1-u6-l4.titleEn": {
     "en": "An e-mail account",
     "t": "Elektron pochta qutisi"
@@ -1265,6 +1321,84 @@
       "sugʻurta polisi"
     ]
   },
+  "b1-u6-citanie-prvy-email.titleEn": {
+    "en": "My first e-mail",
+    "t": "Mening birinchi elektron xatim"
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions": {
+    "en": [
+      "When did the rent reach pani Bednárová's account?",
+      "Now that the rent has come early, has pani Bednárová stopped worrying about her money in the bank?",
+      "Why is a repairman coming to the girls' flat?",
+      "Who will pay for the repair, and how?",
+      "Is the recipe in the attachment meant for Emma's mum?",
+      "What does pani Bednárová's husband think about e-mail?"
+    ],
+    "t": [
+      "Ijara haqi Bednarova xonimning hisobiga qachon tushdi?",
+      "Ijara haqi erta kelganidan keyin Bednarova xonim bankdagi puli haqida xavotirlanmay qoʻydimi?",
+      "Qizlarning kvartirasiga nega usta keladi?",
+      "Taʼmir uchun kim va qanday toʻlaydi?",
+      "Ilovadagi retsept Emmaning oyisi uchunmi?",
+      "Bednarova xonimning eri elektron pochta haqida qanday fikrda?"
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.0.options": {
+    "en": [
+      "On the 3rd, before the day Emma had given her.",
+      "On the 5th, just as Emma had said.",
+      "It hasn't arrived yet."
+    ],
+    "t": [
+      "Oyning 3-kuni, Emma aytgan kundan oldin.",
+      "Oyning 5-kuni, xuddi Emma aytganidek.",
+      "Hali kelmagan."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.2.options": {
+    "en": [
+      "Pán Bednár looked at the washing machine, but this time he couldn't fix it.",
+      "Pán Bednár hasn't had time to look at the washing machine.",
+      "Pán Bednár is away until Thursday."
+    ],
+    "t": [
+      "Janob Bednar kir yuvish mashinasini koʻrdi, lekin bu safar uni tuzata olmadi.",
+      "Janob Bednarning kir yuvish mashinasini koʻrishga vaqti boʻlmadi.",
+      "Janob Bednar payshanbagacha safarda."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.3.options": {
+    "en": [
+      "Pani Bednárová, in cash.",
+      "Pani Bednárová, by bank transfer.",
+      "Emma and Lucia, by bank transfer."
+    ],
+    "t": [
+      "Bednarova xonim, naqd pulda.",
+      "Bednarova xonim, bank oʻtkazmasi orqali.",
+      "Emma va Lusiya, bank oʻtkazmasi orqali."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.5.options": {
+    "en": [
+      "He said he didn't need it, but now he'd like an account too.",
+      "He has wanted an account of his own for a long time.",
+      "He still says he doesn't need it."
+    ],
+    "t": [
+      "Kerak emas degan edi, endi esa oʻziga ham pochta qutisi ochilishini xohlaydi.",
+      "U anchadan beri oʻz pochta qutisini xohlaydi.",
+      "U hali ham bu unga kerak emas, deydi."
+    ]
+  },
+  "b1-u6-citanie-prvy-email.read-prvy-email.glosses": {
+    "en": [
+      "confused, not sure what to do (zmätený)"
+    ],
+    "t": [
+      "sarosimaga tushgan, nima qilishini bilmay qolgan (zmätený)"
+    ]
+  },
   "b1-u6-l8.titleEn": {
     "en": "Aspect pairs",
     "t": "Tur juftliklari"
@@ -1785,6 +1919,62 @@
       "piyodalar oʻtish joyi"
     ]
   },
+  "b1-u6-citanie-blog-instruktora.titleEn": {
+    "en": "The instructor writes",
+    "t": "Instruktor yozadi"
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions": {
+    "en": [
+      "Did the instructor lose patience when parking took Lucia twenty minutes?",
+      "Which students does the instructor prefer, and why?",
+      "How has Lucia's driving changed in a month?",
+      "What does Lucia still have to learn?",
+      "Does the instructor think Lucia will manage what's left by the time she wants her licence?"
+    ],
+    "t": [
+      "Lusiya yigirma daqiqa davomida parkovka qila olmaganda instruktorning sabri tugadimi?",
+      "Instruktor qanday oʻquvchilarni koʻproq yoqtiradi va nega?",
+      "Bir oy ichida Lusiyaning mashina haydashi qanday oʻzgardi?",
+      "Lusiya hali nimani oʻrganishi kerak?",
+      "Instruktorning fikricha, Lusiya haydovchilik guvohnomasini olmoqchi boʻlgan vaqtgacha qolganini uddalaydimi?"
+    ]
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions.1.options": {
+    "en": [
+      "Careful ones like Lucia: drivers who go too fast have accidents.",
+      "Brave ones like the young man: they aren't afraid of anything.",
+      "Neither: he finds both kinds just as hard to teach."
+    ],
+    "t": [
+      "Lusiyaga oʻxshagan ehtiyotkorlarni: juda tez haydaydiganlar avariyaga uchraydi.",
+      "Haligi yigitga oʻxshagan jasurlarni: ular hech narsadan qoʻrqmaydi.",
+      "Hech birini: ikkalasini ham oʻrgatish birdek qiyin."
+    ]
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions.2.options": {
+    "en": [
+      "At first she braked at every crossroads; now she overtakes on the motorway with no trouble.",
+      "At first she drove too fast; now she brakes in good time.",
+      "At first she was calm; now she's nervous."
+    ],
+    "t": [
+      "Avval har bir chorrahada tormoz berardi; endi avtomagistralda bemalol quvib oʻtadi.",
+      "Avval juda tez haydardi; endi oʻz vaqtida tormoz beradi.",
+      "Avval xotirjam edi; endi hayajonlanadi."
+    ]
+  },
+  "b1-u6-citanie-blog-instruktora.read-blog-instruktora.questions.3.options": {
+    "en": [
+      "parking",
+      "overtaking",
+      "filling up with petrol"
+    ],
+    "t": [
+      "parkovka qilishni",
+      "quvib oʻtishni",
+      "benzin quyishni"
+    ]
+  },
   "b1-u6-l10.titleEn": {
     "en": "A doctor today",
     "t": "Bugungi shifokor"
@@ -2136,6 +2326,60 @@
       "tartibni saqlamoq",
       "qadrlamoq",
       "gapga kirmoq"
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.titleEn": {
+    "en": "Times are changing",
+    "t": "Zamonlar oʻzgaryapti"
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions": {
+    "en": [
+      "Does Veronika see only bad changes in her work?",
+      "Why were pupils quiet in pani Horváthová's school days, as she sees it now?",
+      "Patients and students ask more questions today. How do the two women take it?",
+      "What does Veronika set against the long hours, in her advice?",
+      "Would pani Horváthová want students who disagree with her in her class?"
+    ],
+    "t": [
+      "Veronika oʻz ishida faqat yomon oʻzgarishlarni koʻradimi?",
+      "Horvatova xonim hozir qanday deb oʻylaydi: u maktabda oʻqigan paytlarda oʻquvchilar nega jim oʻtirishgan?",
+      "Bugun bemorlar ham, talabalar ham koʻproq savol beradi. Ikki ayol bunga qanday qaraydi?",
+      "Veronikaning maslahatiga koʻra, uzoq ish soatlarini nima oqlaydi?",
+      "Horvatova xonim oʻz darsida u bilan rozi boʻlmaydigan talabalar boʻlishini xohlarmidi?"
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions.1.options": {
+    "en": [
+      "Not only out of respect: they were afraid of their teachers.",
+      "Only out of respect for their teachers."
+    ],
+    "t": [
+      "Faqat hurmatdan emas: ular oʻqituvchilardan qoʻrqishgan.",
+      "Faqat oʻqituvchilarga hurmatdan."
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions.2.options": {
+    "en": [
+      "Veronika misses the old trust; pani Horváthová is glad of the change.",
+      "Both are glad of the change.",
+      "Both miss the old days."
+    ],
+    "t": [
+      "Veronika avvalgi ishonchni sogʻinadi; Horvatova xonim esa oʻzgarishdan xursand.",
+      "Ikkalasi ham oʻzgarishdan xursand.",
+      "Ikkalasi ham eski kunlarni sogʻinadi."
+    ]
+  },
+  "b1-u6-citanie-casy-sa-menia.read-casy-sa-menia.questions.3.options": {
+    "en": [
+      "When you cure a patient, you know why you do the job.",
+      "Her patients' trust in their doctor.",
+      "More time for patients, thanks to computers."
+    ],
+    "t": [
+      "Bemorni davolaganingizda, bu ishni nega qilayotganingizni bilasiz.",
+      "Bemorlarning shifokorga ishonchi.",
+      "Kompyuterlar tufayli bemorlarga koʻproq vaqt."
     ]
   },
   "b1-u6-l12.titleEn": {
@@ -5141,6 +5385,62 @@
       "Roziman, lekin…"
     ]
   },
+  "b1-u6-citanie-podnikatelsky-plan.titleEn": {
+    "en": "The business plan",
+    "t": "Biznes-reja"
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions": {
+    "en": [
+      "Why does Marek need a business plan?",
+      "Is Marek worried that there's nowhere to park at the bistro?",
+      "What do Emma's questions about lunch show?",
+      "Where does Emma stand on the bistro?",
+      "Does Marek agree to do it Emma's way?"
+    ],
+    "t": [
+      "Nega Marekka biznes-reja kerak?",
+      "Bistro yonida mashina qoʻyadigan joy yoʻqligi Marekni xavotirga soladimi?",
+      "Emmaning tushlik haqidagi savollari nimani koʻrsatadi?",
+      "Emmaning bistroga munosabati qanday?",
+      "Marek Emma aytgandek qilishga rozi boʻladimi?"
+    ]
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions.0.options": {
+    "en": [
+      "Veronika wants one, and the bank won't lend him money without one.",
+      "Only the bank asks for one.",
+      "Lucia told him to write one."
+    ],
+    "t": [
+      "Veronika shuni xohlaydi, bank esa usiz kredit bermaydi.",
+      "Uni faqat bank talab qiladi.",
+      "Uni yozishni Lusiya aytdi."
+    ]
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions.2.options": {
+    "en": [
+      "Marek knows roughly what a lunch will cost, but not how many he must sell.",
+      "Marek has no idea what a lunch will cost.",
+      "Marek has already worked out all his numbers."
+    ],
+    "t": [
+      "Marek tushlik taxminan qancha turishini biladi, lekin nechtasini sotishi kerakligini bilmaydi.",
+      "Marek tushlik qancha turishini umuman bilmaydi.",
+      "Marek barcha hisob-kitoblarini allaqachon qilib boʻlgan."
+    ]
+  },
+  "b1-u6-citanie-podnikatelsky-plan.read-podnikatelsky-plan.questions.3.options": {
+    "en": [
+      "She thinks it's not a bad idea, but like Veronika she wants the numbers first.",
+      "She's against the bistro.",
+      "She's as sure as Lucia that it will work."
+    ],
+    "t": [
+      "Gʻoyani yomon emas, deb hisoblaydi, lekin Veronika kabi avval raqamlarni koʻrmoqchi.",
+      "U bistroga qarshi.",
+      "U ham Lusiya kabi bu ish yurishiga ishonadi."
+    ]
+  },
   "b1-u6-l23.titleEn": {
     "en": "Employee or self-employed?",
     "t": "Xodimmi yoki yakka tartibdagi tadbirkor?"
@@ -5801,6 +6101,84 @@
     "en": "Money doesn't grow on trees.",
     "t": "Pul osmondan yogʻilmaydi."
   },
+  "b1-u6-citanie-co-dalej.titleEn": {
+    "en": "What next?",
+    "t": "Keyin nima?"
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions": {
+    "en": [
+      "Did Emma take the contract because she had no other choice?",
+      "In what order did things happen for Marek?",
+      "What is Marek ready to do without that Emma said she needed?",
+      "Will Emma and Lucia be able to walk to the bistro?",
+      "How has Veronika's attitude to the bistro changed?",
+      "Which of the two does Lucia think made the better choice?"
+    ],
+    "t": [
+      "Emma shartnomani boshqa iloji boʻlmagani uchun tanladimi?",
+      "Marekda voqealar qanday tartibda roʻy berdi?",
+      "Emma oʻziga kerak degan narsalardan Marek nimadan voz kechishga tayyor?",
+      "Emma va Lusiya bistroga piyoda bora oladimi?",
+      "Veronikaning bistroga munosabati qanday oʻzgardi?",
+      "Lusiyaning fikricha, ikkisidan qaysi biri yaxshiroq tanlov qildi?"
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.1.options": {
+    "en": [
+      "the business plan, then the loan, then his notice",
+      "his notice, then the business plan, then the loan",
+      "the loan, then the business plan, then his notice"
+    ],
+    "t": [
+      "avval biznes-reja, keyin kredit, keyin ishdan boʻshash haqida ariza",
+      "avval ishdan boʻshash haqida ariza, keyin biznes-reja, keyin kredit",
+      "avval kredit, keyin biznes-reja, keyin ishdan boʻshash haqida ariza"
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.2.options": {
+    "en": [
+      "Security: a salary every month and paid holidays.",
+      "Freedom to set his own working hours.",
+      "Help with the business plan."
+    ],
+    "t": [
+      "Barqarorlikdan: har oy maosh va haq toʻlanadigan taʼtildan.",
+      "Ish vaqtini oʻzi belgilash erkinligidan.",
+      "Biznes-reja boʻyicha yordamdan."
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.4.options": {
+    "en": [
+      "She had doubts at first; now she has accepted it and tries out recipes with Marek.",
+      "She was thrilled at first; now she has doubts.",
+      "She had doubts at first, and she still won't hear of it."
+    ],
+    "t": [
+      "Avvaliga xavotirda edi; endi bunga koʻnikdi va Marek bilan retseptlarni sinab koʻryapti.",
+      "Avvaliga behad xursand edi; endi xavotirda.",
+      "Avvaliga xavotirda edi va hali ham bu haqda eshitishni istamaydi."
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.5.options": {
+    "en": [
+      "Both of them: each knows what they need.",
+      "Emma, because she'll have security.",
+      "Marek, because he'll be his own boss."
+    ],
+    "t": [
+      "Ikkalasi ham: har biri oʻziga nima kerakligini biladi.",
+      "Emma, chunki unda barqarorlik boʻladi.",
+      "Marek, chunki u oʻziga oʻzi xoʻjayin boʻladi."
+    ]
+  },
+  "b1-u6-citanie-co-dalej.read-co-dalej.glosses": {
+    "en": [
+      "will get going, will start doing well (rozbehnúť sa, of a business)"
+    ],
+    "t": [
+      "yurishib ketadi, yaxshi ishlay boshlaydi (rozbehnúť sa, biznes haqida)"
+    ]
+  },
   "b1-u6-l26.titleEn": {
     "en": "Review",
     "t": "Takrorlash"
@@ -5985,162 +6363,6 @@
       "Unga aprel oyi raqamlarini yuborish.",
       "Seshanba kuni yigʻilishga kelish.",
       "Chorshanba kuni soat toʻqqizda unga qoʻngʻiroq qilish."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.titleEn": {
-    "en": "My first e-mail",
-    "t": "Mening birinchi elektron xatim"
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions": {
-    "en": [
-      "When did the rent reach pani Bednárová's account?",
-      "Now that the rent has come early, has pani Bednárová stopped worrying about her money in the bank?",
-      "Why is a repairman coming to the girls' flat?",
-      "Who will pay for the repair, and how?",
-      "Is the recipe in the attachment meant for Emma's mum?",
-      "What does pani Bednárová's husband think about e-mail?"
-    ],
-    "t": [
-      "Ijara haqi Bednarova xonimning hisobiga qachon tushdi?",
-      "Ijara haqi erta kelganidan keyin Bednarova xonim bankdagi puli haqida xavotirlanmay qoʻydimi?",
-      "Qizlarning kvartirasiga nega usta keladi?",
-      "Taʼmir uchun kim va qanday toʻlaydi?",
-      "Ilovadagi retsept Emmaning oyisi uchunmi?",
-      "Bednarova xonimning eri elektron pochta haqida qanday fikrda?"
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.0.options": {
-    "en": [
-      "On the 3rd, before the day Emma had given her.",
-      "On the 5th, just as Emma had said.",
-      "It hasn't arrived yet."
-    ],
-    "t": [
-      "Oyning 3-kuni, Emma aytgan kundan oldin.",
-      "Oyning 5-kuni, xuddi Emma aytganidek.",
-      "Hali kelmagan."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.2.options": {
-    "en": [
-      "Pán Bednár looked at the washing machine, but this time he couldn't fix it.",
-      "Pán Bednár hasn't had time to look at the washing machine.",
-      "Pán Bednár is away until Thursday."
-    ],
-    "t": [
-      "Janob Bednar kir yuvish mashinasini koʻrdi, lekin bu safar uni tuzata olmadi.",
-      "Janob Bednarning kir yuvish mashinasini koʻrishga vaqti boʻlmadi.",
-      "Janob Bednar payshanbagacha safarda."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.3.options": {
-    "en": [
-      "Pani Bednárová, in cash.",
-      "Pani Bednárová, by bank transfer.",
-      "Emma and Lucia, by bank transfer."
-    ],
-    "t": [
-      "Bednarova xonim, naqd pulda.",
-      "Bednarova xonim, bank oʻtkazmasi orqali.",
-      "Emma va Lusiya, bank oʻtkazmasi orqali."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.5.options": {
-    "en": [
-      "He said he didn't need it, but now he'd like an account too.",
-      "He has wanted an account of his own for a long time.",
-      "He still says he doesn't need it."
-    ],
-    "t": [
-      "Kerak emas degan edi, endi esa oʻziga ham pochta qutisi ochilishini xohlaydi.",
-      "U anchadan beri oʻz pochta qutisini xohlaydi.",
-      "U hali ham bu unga kerak emas, deydi."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.glosses": {
-    "en": [
-      "confused, not sure what to do (zmätený)"
-    ],
-    "t": [
-      "sarosimaga tushgan, nima qilishini bilmay qolgan (zmätený)"
-    ]
-  },
-  "b1-u6-citanie-co-dalej.titleEn": {
-    "en": "What next?",
-    "t": "Keyin nima?"
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions": {
-    "en": [
-      "Did Emma take the contract because she had no other choice?",
-      "In what order did things happen for Marek?",
-      "What is Marek ready to do without that Emma said she needed?",
-      "Will Emma and Lucia be able to walk to the bistro?",
-      "How has Veronika's attitude to the bistro changed?",
-      "Which of the two does Lucia think made the better choice?"
-    ],
-    "t": [
-      "Emma shartnomani boshqa iloji boʻlmagani uchun tanladimi?",
-      "Marekda voqealar qanday tartibda roʻy berdi?",
-      "Emma oʻziga kerak degan narsalardan Marek nimadan voz kechishga tayyor?",
-      "Emma va Lusiya bistroga piyoda bora oladimi?",
-      "Veronikaning bistroga munosabati qanday oʻzgardi?",
-      "Lusiyaning fikricha, ikkisidan qaysi biri yaxshiroq tanlov qildi?"
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.1.options": {
-    "en": [
-      "the business plan, then the loan, then his notice",
-      "his notice, then the business plan, then the loan",
-      "the loan, then the business plan, then his notice"
-    ],
-    "t": [
-      "avval biznes-reja, keyin kredit, keyin ishdan boʻshash haqida ariza",
-      "avval ishdan boʻshash haqida ariza, keyin biznes-reja, keyin kredit",
-      "avval kredit, keyin biznes-reja, keyin ishdan boʻshash haqida ariza"
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.2.options": {
-    "en": [
-      "Security: a salary every month and paid holidays.",
-      "Freedom to set his own working hours.",
-      "Help with the business plan."
-    ],
-    "t": [
-      "Barqarorlikdan: har oy maosh va haq toʻlanadigan taʼtildan.",
-      "Ish vaqtini oʻzi belgilash erkinligidan.",
-      "Biznes-reja boʻyicha yordamdan."
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.4.options": {
-    "en": [
-      "She had doubts at first; now she has accepted it and tries out recipes with Marek.",
-      "She was thrilled at first; now she has doubts.",
-      "She had doubts at first, and she still won't hear of it."
-    ],
-    "t": [
-      "Avvaliga xavotirda edi; endi bunga koʻnikdi va Marek bilan retseptlarni sinab koʻryapti.",
-      "Avvaliga behad xursand edi; endi xavotirda.",
-      "Avvaliga xavotirda edi va hali ham bu haqda eshitishni istamaydi."
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.5.options": {
-    "en": [
-      "Both of them: each knows what they need.",
-      "Emma, because she'll have security.",
-      "Marek, because he'll be his own boss."
-    ],
-    "t": [
-      "Ikkalasi ham: har biri oʻziga nima kerakligini biladi.",
-      "Emma, chunki unda barqarorlik boʻladi.",
-      "Marek, chunki u oʻziga oʻzi xoʻjayin boʻladi."
-    ]
-  },
-  "b1-u6-citanie-co-dalej.read-co-dalej.glosses": {
-    "en": [
-      "will get going, will start doing well (rozbehnúť sa, of a business)"
-    ],
-    "t": [
-      "yurishib ketadi, yaxshi ishlay boshlaydi (rozbehnúť sa, biznes haqida)"
     ]
   }
 }

@@ -371,6 +371,62 @@
       "buzuq"
     ]
   },
+  "b1-u8-citanie-telefonat-do-ziliny.titleEn": {
+    "en": "A call to Žilina",
+    "t": "Jilinaga qoʻngʻiroq"
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions": {
+    "en": [
+      "Does Lucia believe Emma when she says she locked the bike?",
+      "What had Lucia's mum told her before the exam, and did Lucia do it?",
+      "When her mum says she told her so, how does Lucia take it?",
+      "Why does Lucia's mum tell her she told her so?",
+      "By the end of the call, does Lucia still think she was right to tell Emma she'd told her so?"
+    ],
+    "t": [
+      "Emma velosipedni qulflaganini aytganda Lusiya unga ishonadimi?",
+      "Imtihondan oldin onasi Lusiyaga nima degan edi va Lusiya shunday qildimi?",
+      "Onasi «Aytgandim-ku!» deganda, Lusiya buni qanday qabul qiladi?",
+      "Nega Lusiyaning onasi unga «Aytgandim-ku!» deydi?",
+      "Suhbat oxirida Lusiya hamon Emmaga «Aytgandim-ku!» deganini toʻgʻri deb hisoblaydimi?"
+    ]
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions.1.options": {
+    "en": [
+      "To go to bed earlier; she didn't, she studied until two in the morning.",
+      "To go to bed earlier; she did, but she couldn't sleep.",
+      "To switch her phone to silent mode; she forgot to."
+    ],
+    "t": [
+      "Ertaroq yotishni; yotmadi, tungi soat ikkigacha dars qildi.",
+      "Ertaroq yotishni; yotdi, lekin uxlay olmadi.",
+      "Telefonini ovozsiz rejimga oʻtkazishni; esidan chiqardi."
+    ]
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions.2.options": {
+    "en": [
+      "She's annoyed: the exam is over, so it can't help her now.",
+      "She's grateful for the advice.",
+      "She's upset because she failed the exam."
+    ],
+    "t": [
+      "Achchiqlanadi: imtihon tugadi, endi bu unga yordam bermaydi.",
+      "Maslahat uchun minnatdor boʻladi.",
+      "Xafa boʻladi, chunki imtihondan oʻtolmadi."
+    ]
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions.3.options": {
+    "en": [
+      "To show Lucia how Emma felt when she heard it.",
+      "Because Lucia failed her exam.",
+      "Because Lucia didn't call her after the exam."
+    ],
+    "t": [
+      "Lusiyaga Emma bu gapni eshitganda oʻzini qanday his qilganini koʻrsatish uchun.",
+      "Lusiya imtihondan oʻtolmagani uchun.",
+      "Lusiya imtihondan keyin unga qoʻngʻiroq qilmagani uchun."
+    ]
+  },
   "b1-u8-l3.titleEn": {
     "en": "At the police station",
     "t": "Politsiyada"
@@ -896,6 +952,62 @@
     "t": [
       "moʻylov",
       "chandiqni"
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.titleEn": {
+    "en": "The witness's statement",
+    "t": "Guvoh ayolning koʻrsatmasi"
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions": {
+    "en": [
+      "Why did the man seem suspicious to her last night, but not last Saturday?",
+      "Which of these men fits her description?",
+      "What did she and her husband think of the man last night?",
+      "Did she see the bike being stolen?",
+      "Does she now think she should have called the police anyway?"
+    ],
+    "t": [
+      "Nega oʻsha erkak unga kecha kechqurun shubhali tuyuldi, oʻtgan shanba esa yoʻq?",
+      "Quyidagi erkaklardan qaysi biri uning tavsifiga mos keladi?",
+      "Kecha kechqurun guvoh ayol va uning eri oʻsha erkak haqida nima deb oʻylashdi?",
+      "U velosiped oʻgʻirlanayotganini koʻrdimi?",
+      "U endi baribir politsiyaga qoʻngʻiroq qilish kerak edi, deb hisoblaydimi?"
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions.0.options": {
+    "en": [
+      "Last night he was looking at the bike locks and quickly put his hood up when he saw her.",
+      "Last night he was standing in the dark, so she couldn't see his face.",
+      "Last night he ran away as soon as he saw her."
+    ],
+    "t": [
+      "Kecha u velosiped qulflariga qarab turgan edi va uni koʻrib, tezda kapyushonini kiydi.",
+      "Kecha u qorongʻida turgan edi, shuning uchun ayol uning yuzini koʻra olmadi.",
+      "Kecha u ayolni koʻrishi bilan qochib ketdi."
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions.1.options": {
+    "en": [
+      "A slim man with short dark hair, a moustache, a scar and white trainers",
+      "A slim bald man with a beard, a scar and white trainers",
+      "A heavily built man with short dark hair, a moustache and black trainers"
+    ],
+    "t": [
+      "Qisqa toʻq rangli sochli, moʻylovli, chandiqli, oq krossovka kiygan ozgʻin erkak",
+      "Soqolli, chandiqli, oq krossovka kiygan ozgʻin kal erkak",
+      "Qisqa toʻq rangli sochli, moʻylovli, qora krossovka kiygan yirik gavdali erkak"
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions.2.options": {
+    "en": [
+      "She found him suspicious; her husband thought he was just waiting for someone.",
+      "Both thought he was just waiting for someone.",
+      "Her husband found him suspicious; she thought he was just waiting for someone."
+    ],
+    "t": [
+      "Ayol uni shubhali deb bildi; eri esa u shunchaki kimnidir kutyapti, deb oʻyladi.",
+      "Ikkalasi ham u shunchaki kimnidir kutyapti, deb oʻylashdi.",
+      "Eri uni shubhali deb bildi; ayol esa u shunchaki kimnidir kutyapti, deb oʻyladi."
     ]
   },
   "b1-u8-l6.titleEn": {
@@ -1665,6 +1777,84 @@
       "**aby** dan keyin oʻtgan zamon shakli keladi: aby **neplatil**."
     ]
   },
+  "b1-u8-citanie-za-polovicu-ceny.titleEn": {
+    "en": "At half price",
+    "t": "Yarim narxda"
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions": {
+    "en": [
+      "Why did Marek trust the e-shop?",
+      "Did Veronika have doubts about the e-shop before Marek paid?",
+      "Why didn't Marek pay the extra hundred euros?",
+      "What has Marek heard since about the good reviews?",
+      "Is it certain that Marek will get his money back?",
+      "Why does Marek write this post?"
+    ],
+    "t": [
+      "Nega Marek internet-doʻkonga ishondi?",
+      "Marek pul toʻlashidan oldin Veronika internet-doʻkondan shubhalanganmi?",
+      "Nega Marek qoʻshimcha yuz yevroni toʻlamadi?",
+      "Keyinchalik Marek yaxshi sharhlar haqida nimani eshitdi?",
+      "Marek pulini qaytarib olishi aniqmi?",
+      "Marek bu postni nega yozyapti?"
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.0.options": {
+    "en": [
+      "Its website looked professional and had lots of good reviews.",
+      "It was the only shop that sold that coffee machine.",
+      "It promised to deliver the machine the next day."
+    ],
+    "t": [
+      "Uning sayti professional koʻrinardi va koʻplab yaxshi sharhlari bor edi.",
+      "U oʻsha qahva mashinasini sotadigan yagona doʻkon edi.",
+      "U mashinani ertasi kuniyoq yetkazib berishni vaʼda qildi."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.2.options": {
+    "en": [
+      "Veronika told him it was a scam.",
+      "The bank had already blocked his card.",
+      "The e-shop had already disappeared."
+    ],
+    "t": [
+      "Veronika unga bu firibgarlik ekanini aytdi.",
+      "Bank kartasini allaqachon bloklagan edi.",
+      "Internet-doʻkon allaqachon gʻoyib boʻlgan edi."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.3.options": {
+    "en": [
+      "People from the e-shop had written them.",
+      "Veronika had written them.",
+      "They were about a different coffee machine."
+    ],
+    "t": [
+      "Ularni internet-doʻkon xodimlari yozgan.",
+      "Ularni Veronika yozgan.",
+      "Ular boshqa qahva mashinasi haqida edi."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.5.options": {
+    "en": [
+      "To warn other people about offers that are too cheap.",
+      "To sell the coffee machine he bought online.",
+      "To say that Veronika was wrong."
+    ],
+    "t": [
+      "Boshqalarni haddan tashqari arzon takliflardan ogohlantirish uchun.",
+      "Internetdan sotib olgan qahva mashinasini sotish uchun.",
+      "Veronika nohaq boʻlganini aytish uchun."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.glosses": {
+    "en": [
+      "professional: as if made by people who know their job well"
+    ],
+    "t": [
+      "professional: oʻz ishini yaxshi biladigan odamlar qilgandek"
+    ]
+  },
   "b1-u8-l9.titleEn": {
     "en": "Tabloid and serious news",
     "t": "Sariq matbuot va jiddiy yangiliklar"
@@ -2237,6 +2427,50 @@
     "t": [
       "aybdor",
       "sudya"
+    ]
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.titleEn": {
+    "en": "One trial, two articles",
+    "t": "Bitta sud, ikkita maqola"
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.read-jeden-sud-dva-clanky.questions": {
+    "en": [
+      "Do both reports say that the man pretended to be a grandson?",
+      "Do the two reports agree on how many people the man cheated?",
+      "Which of these is only in the serious paper's report?",
+      "Did the court accept the defence lawyer's argument?",
+      "How does Lucia's view of the sentence differ from the tabloid's?"
+    ],
+    "t": [
+      "Ikkala maqolada ham erkak oʻzini nevara qilib koʻrsatgani aytilganmi?",
+      "Erkak nechta odamni aldagani boʻyicha ikki maqola bir-biriga mos keladimi?",
+      "Quyidagilardan qaysi biri faqat jiddiy gazetaning maqolasida bor?",
+      "Sud himoyachining dalilini qabul qildimi?",
+      "Lusiyaning hukm haqidagi fikri sariq gazetanikidan qanday farq qiladi?"
+    ]
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.read-jeden-sud-dva-clanky.questions.2.options": {
+    "en": [
+      "That a friend of the man collected the money",
+      "That one of the women cried in court",
+      "That the man will spend two years in prison"
+    ],
+    "t": [
+      "Pullarni erkakning doʻsti olib ketgani",
+      "Ayollardan biri sudda yigʻlagani",
+      "Erkak ikki yil qamoqda oʻtirishi"
+    ]
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.read-jeden-sud-dva-clanky.questions.4.options": {
+    "en": [
+      "She thinks it's right; the tabloid suggests it's too mild.",
+      "She thinks it's too mild, and so does the tabloid.",
+      "She thinks it's too harsh; the tabloid thinks it's right."
+    ],
+    "t": [
+      "U hukmni toʻgʻri deb hisoblaydi; sariq gazeta esa uni juda yengil deb shama qiladi.",
+      "U hukmni juda yengil deb hisoblaydi, sariq gazeta ham.",
+      "U hukmni juda qattiq deb hisoblaydi; sariq gazeta esa uni toʻgʻri deb biladi."
     ]
   },
   "b1-u8-l12.titleEn": {
@@ -3851,6 +4085,70 @@
       "qishloqda"
     ]
   },
+  "b1-u8-citanie-stary-film-novy-divak.titleEn": {
+    "en": "An old film, a new viewer",
+    "t": "Eski film, yangi tomoshabin"
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions": {
+    "en": [
+      "What did Tomáš expect of the film, and was he right?",
+      "Why does Tomáš give the film only 80 percent?",
+      "Does Tomáš recommend the film to people who think as he used to?",
+      "Do Tomáš and Bara agree about the songs?",
+      "Which does Bara like better, the book or the film, and why?"
+    ],
+    "t": [
+      "Tomash filmdan nima kutgan edi va u haq chiqdimi?",
+      "Nega Tomash filmga atigi 80 foiz beradi?",
+      "Tomash filmni avval oʻzi kabi oʻylaydigan odamlarga tavsiya qiladimi?",
+      "Tomash va Bara qoʻshiqlar haqida bir fikrdami?",
+      "Baraga qaysi biri koʻproq yoqadi, kitobmi yoki filmmi, va nega?"
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions.0.options": {
+    "en": [
+      "He expected it to be boring, and he was wrong.",
+      "He expected it to be boring, and he was right.",
+      "He expected it to be funny, and he was right."
+    ],
+    "t": [
+      "Zerikarli boʻladi, deb oʻylagan va yanglishgan.",
+      "Zerikarli boʻladi, deb oʻylagan va haq chiqqan.",
+      "Kulgili boʻladi, deb oʻylagan va haq chiqqan."
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions.1.options": {
+    "en": [
+      "He didn't enjoy all the singing.",
+      "He found the plot weak.",
+      "He didn't like the actor in the lead."
+    ],
+    "t": [
+      "Doim qoʻshiq aytilishi unga yoqmadi.",
+      "Syujetni boʻsh deb topdi.",
+      "Bosh roldagi aktyor unga yoqmadi."
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions.4.options": {
+    "en": [
+      "The film: the actors are excellent, and the book bored her at school.",
+      "The book: she read it at school and loved it.",
+      "Both the same: she likes the actors and the story."
+    ],
+    "t": [
+      "Film: aktyorlar ajoyib, kitob esa maktabda uni zeriktirgan.",
+      "Kitob: uni maktabda oʻqigan va juda yoqtirgan.",
+      "Ikkalasi bir xil: unga aktyorlar ham, syujet ham yoqadi."
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.glosses": {
+    "en": [
+      "songs (pieseň)"
+    ],
+    "t": [
+      "qoʻshiqlar (pieseň)"
+    ]
+  },
   "b1-u8-l18.titleEn": {
     "en": "Watch out for pickpockets",
     "t": "Kissavurlardan ehtiyot boʻling"
@@ -4357,6 +4655,76 @@
     "en": "Watch out for pickpockets on the tram!",
     "t": "Tramvayda kissavurlardan ehtiyot boʻling!"
   },
+  "b1-u8-citanie-bicykle-sa-vracaju.titleEn": {
+    "en": "The bikes are going back to their owners",
+    "t": "Velosipedlar egalariga qaytmoqda"
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions": {
+    "en": [
+      "How did the police arrange to meet the man?",
+      "Does the man admit that he stole the bikes?",
+      "How many bikes have the police given back to their owners so far?",
+      "How did the owner quoted in the article feel before she got her bike back?",
+      "Who is the end of the article for?",
+      "Can owners go to any police station they like?"
+    ],
+    "t": [
+      "Politsiya erkak bilan uchrashuvni qanday kelishib oldi?",
+      "Erkak velosipedlarni oʻgʻirlaganini tan oladimi?",
+      "Politsiya hozircha nechta velosipedni egalariga qaytardi?",
+      "Maqolada soʻzlari keltirilgan ayol velosipedini qaytarib olishidan oldin nimani oʻylagan?",
+      "Maqolaning oxiri kimga qaratilgan?",
+      "Egalar istalgan politsiya boʻlimiga borishlari mumkinmi?"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.0.options": {
+    "en": [
+      "An officer wrote to him that he wanted to buy a bike.",
+      "The witness asked him to come to Petržalka.",
+      "An officer phoned him and said he was from the police."
+    ],
+    "t": [
+      "Bir politsiya xodimi unga velosiped sotib olmoqchi ekanini yozdi.",
+      "Guvoh undan Petrjalkaga kelishni soʻradi.",
+      "Bir politsiya xodimi unga qoʻngʻiroq qilib, politsiyadan ekanini aytdi."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.2.options": {
+    "en": [
+      "twelve",
+      "more than thirty",
+      "none yet"
+    ],
+    "t": [
+      "oʻn ikkita",
+      "oʻttizdan ortiq",
+      "hali birortasini ham"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.3.options": {
+    "en": [
+      "She had given up hope of seeing it again.",
+      "She was sure the police would find it.",
+      "She didn't know her bike had been stolen."
+    ],
+    "t": [
+      "U velosipedini yana koʻrishdan umidini uzgan edi.",
+      "U politsiya velosipedni topishiga amin edi.",
+      "U velosipedi oʻgʻirlanganini bilmas edi."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.4.options": {
+    "en": [
+      "People whose bikes were stolen in recent months",
+      "People who want to buy a cheap bike online",
+      "The witness who described the man"
+    ],
+    "t": [
+      "Soʻnggi oylarda velosipedi oʻgʻirlangan odamlarga",
+      "Internetdan arzon velosiped sotib olmoqchi boʻlgan odamlarga",
+      "Erkakni tasvirlab bergan guvohga"
+    ]
+  },
   "b1-u8-l20.titleEn": {
     "en": "Review",
     "t": "Takrorlash"
@@ -4542,154 +4910,6 @@
     ],
     "t": [
       "kambagʻallardan"
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.titleEn": {
-    "en": "At half price",
-    "t": "Yarim narxda"
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions": {
-    "en": [
-      "Why did Marek trust the e-shop?",
-      "Did Veronika have doubts about the e-shop before Marek paid?",
-      "Why didn't Marek pay the extra hundred euros?",
-      "What has Marek heard since about the good reviews?",
-      "Is it certain that Marek will get his money back?",
-      "Why does Marek write this post?"
-    ],
-    "t": [
-      "Nega Marek internet-doʻkonga ishondi?",
-      "Marek pul toʻlashidan oldin Veronika internet-doʻkondan shubhalanganmi?",
-      "Nega Marek qoʻshimcha yuz yevroni toʻlamadi?",
-      "Keyinchalik Marek yaxshi sharhlar haqida nimani eshitdi?",
-      "Marek pulini qaytarib olishi aniqmi?",
-      "Marek bu postni nega yozyapti?"
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.0.options": {
-    "en": [
-      "Its website looked professional and had lots of good reviews.",
-      "It was the only shop that sold that coffee machine.",
-      "It promised to deliver the machine the next day."
-    ],
-    "t": [
-      "Uning sayti professional koʻrinardi va koʻplab yaxshi sharhlari bor edi.",
-      "U oʻsha qahva mashinasini sotadigan yagona doʻkon edi.",
-      "U mashinani ertasi kuniyoq yetkazib berishni vaʼda qildi."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.2.options": {
-    "en": [
-      "Veronika told him it was a scam.",
-      "The bank had already blocked his card.",
-      "The e-shop had already disappeared."
-    ],
-    "t": [
-      "Veronika unga bu firibgarlik ekanini aytdi.",
-      "Bank kartasini allaqachon bloklagan edi.",
-      "Internet-doʻkon allaqachon gʻoyib boʻlgan edi."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.3.options": {
-    "en": [
-      "People from the e-shop had written them.",
-      "Veronika had written them.",
-      "They were about a different coffee machine."
-    ],
-    "t": [
-      "Ularni internet-doʻkon xodimlari yozgan.",
-      "Ularni Veronika yozgan.",
-      "Ular boshqa qahva mashinasi haqida edi."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.5.options": {
-    "en": [
-      "To warn other people about offers that are too cheap.",
-      "To sell the coffee machine he bought online.",
-      "To say that Veronika was wrong."
-    ],
-    "t": [
-      "Boshqalarni haddan tashqari arzon takliflardan ogohlantirish uchun.",
-      "Internetdan sotib olgan qahva mashinasini sotish uchun.",
-      "Veronika nohaq boʻlganini aytish uchun."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.glosses": {
-    "en": [
-      "professional: as if made by people who know their job well"
-    ],
-    "t": [
-      "professional: oʻz ishini yaxshi biladigan odamlar qilgandek"
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.titleEn": {
-    "en": "The bikes are going back to their owners",
-    "t": "Velosipedlar egalariga qaytmoqda"
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions": {
-    "en": [
-      "How did the police arrange to meet the man?",
-      "Does the man admit that he stole the bikes?",
-      "How many bikes have the police given back to their owners so far?",
-      "How did the owner quoted in the article feel before she got her bike back?",
-      "Who is the end of the article for?",
-      "Can owners go to any police station they like?"
-    ],
-    "t": [
-      "Politsiya erkak bilan uchrashuvni qanday kelishib oldi?",
-      "Erkak velosipedlarni oʻgʻirlaganini tan oladimi?",
-      "Politsiya hozircha nechta velosipedni egalariga qaytardi?",
-      "Maqolada soʻzlari keltirilgan ayol velosipedini qaytarib olishidan oldin nimani oʻylagan?",
-      "Maqolaning oxiri kimga qaratilgan?",
-      "Egalar istalgan politsiya boʻlimiga borishlari mumkinmi?"
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.0.options": {
-    "en": [
-      "An officer wrote to him that he wanted to buy a bike.",
-      "The witness asked him to come to Petržalka.",
-      "An officer phoned him and said he was from the police."
-    ],
-    "t": [
-      "Bir politsiya xodimi unga velosiped sotib olmoqchi ekanini yozdi.",
-      "Guvoh undan Petrjalkaga kelishni soʻradi.",
-      "Bir politsiya xodimi unga qoʻngʻiroq qilib, politsiyadan ekanini aytdi."
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.2.options": {
-    "en": [
-      "twelve",
-      "more than thirty",
-      "none yet"
-    ],
-    "t": [
-      "oʻn ikkita",
-      "oʻttizdan ortiq",
-      "hali birortasini ham"
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.3.options": {
-    "en": [
-      "She had given up hope of seeing it again.",
-      "She was sure the police would find it.",
-      "She didn't know her bike had been stolen."
-    ],
-    "t": [
-      "U velosipedini yana koʻrishdan umidini uzgan edi.",
-      "U politsiya velosipedni topishiga amin edi.",
-      "U velosipedi oʻgʻirlanganini bilmas edi."
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.4.options": {
-    "en": [
-      "People whose bikes were stolen in recent months",
-      "People who want to buy a cheap bike online",
-      "The witness who described the man"
-    ],
-    "t": [
-      "Soʻnggi oylarda velosipedi oʻgʻirlangan odamlarga",
-      "Internetdan arzon velosiped sotib olmoqchi boʻlgan odamlarga",
-      "Erkakni tasvirlab bergan guvohga"
     ]
   }
 }

@@ -1360,6 +1360,62 @@
       "набридає"
     ]
   },
+  "b1-u3-citanie-dakujem-za-sobotu.titleEn": {
+    "en": "Thanks for Saturday",
+    "t": "Дякую за суботу"
+  },
+  "b1-u3-citanie-dakujem-za-sobotu.read-dakujem-za-sobotu.questions": {
+    "en": [
+      "What did Daniel do about the carpet, and why?",
+      "Does Petra think Lucia meant to hurt Tomáš?",
+      "How did Petra's feelings about the party change?",
+      "Did Petra stay at the party longer than Tomáš?",
+      "What does Petra offer to do next time, and why?"
+    ],
+    "t": [
+      "Що Даніель зробив із килимом і чому?",
+      "Петра вважає, що Луція хотіла образити Томаша?",
+      "Як змінилося ставлення Петри до вечірки?",
+      "Петра залишилася на вечірці довше, ніж Томаш?",
+      "Що Петра пропонує зробити наступного разу і чому?"
+    ]
+  },
+  "b1-u3-citanie-dakujem-za-sobotu.read-dakujem-za-sobotu.questions.0.options": {
+    "en": [
+      "He brought salt from the kitchen, because salt is said to help with red wine.",
+      "He brought water from the kitchen, because water is said to help with red wine.",
+      "He brought Tomáš another glass from the kitchen."
+    ],
+    "t": [
+      "Приніс із кухні сіль, бо кажуть, що від червоного вина допомагає сіль.",
+      "Приніс із кухні воду, бо кажуть, що від червоного вина допомагає вода.",
+      "Приніс Томашеві з кухні ще один келих."
+    ]
+  },
+  "b1-u3-citanie-dakujem-za-sobotu.read-dakujem-za-sobotu.questions.2.options": {
+    "en": [
+      "She nearly stayed away, as she knew only Emma, but she wasn't bored for a minute and left after midnight.",
+      "She looked forward to it, but she was bored and left early.",
+      "She knew everyone there, so she was glad to come, but the landlady spoilt her evening."
+    ],
+    "t": [
+      "Вона мало не залишилася вдома, бо знала лише Емму, але ні хвилини не нудьгувала й пішла після півночі.",
+      "Вона чекала на вечірку з нетерпінням, але нудьгувала й пішла рано.",
+      "Вона знала там усіх, тож охоче прийшла, але господиня зіпсувала їй вечір."
+    ]
+  },
+  "b1-u3-citanie-dakujem-za-sobotu.read-dakujem-za-sobotu.questions.4.options": {
+    "en": [
+      "Bring a cake, so that Lucia doesn't have to cook all day.",
+      "Bring a cake, because Lucia's food wasn't very good.",
+      "Help Lucia in the kitchen, because she cooked all day."
+    ],
+    "t": [
+      "Принести пиріг, щоб Луції не довелося цілий день куховарити.",
+      "Принести пиріг, бо Луціїна їжа була не дуже смачна.",
+      "Допомогти Луції на кухні, бо вона куховарила цілий день."
+    ]
+  },
   "b1-u3-ospravedlnenie.titleEn": {
     "en": "A letter of apology",
     "t": "Лист із вибаченням"
@@ -2133,6 +2189,62 @@
       "Далі йде причина: **pretože** (бо, тому що). Preto (тому) вводило б наслідок."
     ]
   },
+  "b1-u3-citanie-anketa.titleEn": {
+    "en": "Who does the housework at your place?",
+    "t": "Хто у вас удома займається хатніми справами?"
+  },
+  "b1-u3-citanie-anketa.read-anketa.questions": {
+    "en": [
+      "How was the work shared in pani Bednárová's marriage?",
+      "Why does Marek do more housework now than before?",
+      "Did Daniel's mother do the cooking, as pani Bednárová did?",
+      "Pani Bednárová says almost nobody young can cook. Who answers her in the poll?",
+      "Pani Bednárová thinks young people don't enjoy housework. Do some of the young people in the poll enjoy a job at home?"
+    ],
+    "t": [
+      "Як були розподілені обов'язки в шлюбі пані Беднарової?",
+      "Чому Марек тепер робить по дому більше, ніж раніше?",
+      "Мама Даніеля куховарила, як пані Беднарова?",
+      "Пані Беднарова каже, що майже ніхто з молодих не вміє куховарити. Хто їй відповідає в опитуванні?",
+      "Пані Беднарова вважає, що молодим хатні справи не подобаються. А комусь із молодих в опитуванні подобається якась хатня робота?"
+    ]
+  },
+  "b1-u3-citanie-anketa.read-anketa.questions.0.options": {
+    "en": [
+      "She cooked, washed and ironed; her husband did the repairs and had the last word.",
+      "They both cooked, and she had the last word.",
+      "Her husband did the housework, and she did the repairs."
+    ],
+    "t": [
+      "Вона варила, прала й прасувала, а чоловік усе лагодив і мав останнє слово.",
+      "Обоє куховарили, а останнє слово мала вона.",
+      "Хатню роботу робив чоловік, а лагодила все вона."
+    ]
+  },
+  "b1-u3-citanie-anketa.read-anketa.questions.1.options": {
+    "en": [
+      "Veronika lives with him, and as a doctor she often works at night.",
+      "Veronika lives with him, but she does nothing at home.",
+      "He lives alone, but he has guests more often now."
+    ],
+    "t": [
+      "З ним живе Вероніка, а вона лікарка й часто працює вночі.",
+      "З ним живе Вероніка, але вдома вона нічого не робить.",
+      "Він живе сам, але тепер у нього частіше бувають гості."
+    ]
+  },
+  "b1-u3-citanie-anketa.read-anketa.questions.3.options": {
+    "en": [
+      "Emma, who says Lucia cooks very well.",
+      "Daniel, who says he cooks very well.",
+      "Nobody: everyone agrees with her."
+    ],
+    "t": [
+      "Емма: вона каже, що Луція куховарить дуже добре.",
+      "Даніель: він каже, що сам куховарить дуже добре.",
+      "Ніхто: усі з нею згодні."
+    ]
+  },
   "b1-u3-detstvo.titleEn": {
     "en": "When I was little",
     "t": "Коли я була маленькою"
@@ -2635,6 +2747,84 @@
     "t": [
       "будемо",
       "учора"
+    ]
+  },
+  "b1-u3-citanie-nas-prvy-vecierok.titleEn": {
+    "en": "Our first party",
+    "t": "Наша перша вечірка"
+  },
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions": {
+    "en": [
+      "Did pani Bednárová come to the party?",
+      "Why did Tomáš go home before the others?",
+      "Was pani Bednárová asleep before she came to the door?",
+      "What would the girls have done if they'd known she was asleep?",
+      "Who apologised to whom, and how?",
+      "Who is the advice at the end of the article for?"
+    ],
+    "t": [
+      "Пані Беднарова прийшла на вечірку?",
+      "Чому Томаш пішов додому раніше за інших?",
+      "Пані Беднарова спала, перш ніж підійшла до дверей?",
+      "Що зробили б дівчата, якби знали, що вона спить?",
+      "Хто перед ким вибачився і як?",
+      "Для кого порада наприкінці статті?"
+    ]
+  },
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.1.options": {
+    "en": [
+      "Lucia said something to him that she shouldn't have.",
+      "Pani Bednárová sent the guests home.",
+      "The party was over."
+    ],
+    "t": [
+      "Луція сказала йому те, чого не слід було казати.",
+      "Пані Беднарова відправила гостей додому.",
+      "Вечірка закінчилася."
+    ]
+  },
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.3.options": {
+    "en": [
+      "turned the music down earlier",
+      "not invited her at all",
+      "had the party in a bar"
+    ],
+    "t": [
+      "раніше стишили б музику",
+      "зовсім не запрошували б її",
+      "влаштували б вечірку в барі"
+    ]
+  },
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.4.options": {
+    "en": [
+      "Lucia texted Tomáš, and Emma wrote pani Bednárová a letter.",
+      "Tomáš texted Lucia, and Lucia wrote pani Bednárová a letter.",
+      "Lucia wrote Tomáš a letter, and Emma texted pani Bednárová."
+    ],
+    "t": [
+      "Луція написала Томашеві есемеску, а Емма — лист пані Беднаровій.",
+      "Томаш написав Луції есемеску, а Луція — лист пані Беднаровій.",
+      "Луція написала Томашеві лист, а Емма — есемеску пані Беднаровій."
+    ]
+  },
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.5.options": {
+    "en": [
+      "students who live in rented flats",
+      "landladies and landlords",
+      "people who don't like parties"
+    ],
+    "t": [
+      "для студентів, які винаймають житло",
+      "для господинь і господарів, що здають житло",
+      "для тих, хто не любить вечірок"
+    ]
+  },
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.glosses": {
+    "en": [
+      "woke (her) up (zobudiť: budiť done once)"
+    ],
+    "t": [
+      "розбудила (zobudiť: доконаний вид від budiť)"
     ]
   },
   "b1-u3-samko.titleEn": {
@@ -4419,6 +4609,62 @@
       "друзів"
     ]
   },
+  "b1-u3-citanie-na-zapase.titleEn": {
+    "en": "At the match",
+    "t": "На матчі"
+  },
+  "b1-u3-citanie-na-zapase.read-na-zapase.questions": {
+    "en": [
+      "Samko is afraid of dogs and the dark. Is he braver when he plays hockey?",
+      "How was teta Mirka's childhood different from Samko's?",
+      "Was Samko's team ahead at any point before the last minute?",
+      "Which of his team's goals did Samko score?",
+      "What does Lucia ask in return for coming to watch Samko at the Olympics?"
+    ],
+    "t": [
+      "Самко боїться собак і темряви. А коли грає в хокей, він сміливіший?",
+      "Чим дитинство тітки Мірки відрізнялося від Самкового?",
+      "Команда Самка хоч раз вела в рахунку до останньої хвилини?",
+      "Які з голів своєї команди забив Самко?",
+      "Луція прийде подивитися на Самка на Олімпіаді. Що вона просить натомість?"
+    ]
+  },
+  "b1-u3-citanie-na-zapase.read-na-zapase.questions.1.options": {
+    "en": [
+      "She spent whole days outside and nobody worried; she worries about Samko when he goes to school without his parents.",
+      "She was never allowed outside alone, but Samko goes wherever he likes.",
+      "Her parents worried about her just as she worries about Samko."
+    ],
+    "t": [
+      "Вона цілими днями була надворі, і ніхто за неї не боявся; а вона боїться за Самка, коли він іде до школи без батьків.",
+      "Її ніколи не пускали надвір саму, а Самко ходить куди хоче.",
+      "Батьки боялися за неї так само, як вона боїться за Самка."
+    ]
+  },
+  "b1-u3-citanie-na-zapase.read-na-zapase.questions.3.options": {
+    "en": [
+      "the first and the third",
+      "the first and the second",
+      "only the third"
+    ],
+    "t": [
+      "перший і третій",
+      "перший і другий",
+      "лише третій"
+    ]
+  },
+  "b1-u3-citanie-na-zapase.read-na-zapase.questions.4.options": {
+    "en": [
+      "That his mum doesn't shout at the referee, as she did today.",
+      "That the match is in Žilina, near his home.",
+      "That Samko scores at least two goals."
+    ],
+    "t": [
+      "Щоб його мама не кричала на суддю, як сьогодні.",
+      "Щоб матч був у Жиліні, біля його дому.",
+      "Щоб Самко забив щонайменше два голи."
+    ]
+  },
   "b1-u3-sa-si.titleEn": {
     "en": "Never without sa",
     "t": "Ніколи без sa"
@@ -5271,6 +5517,62 @@
       "сміявся"
     ]
   },
+  "b1-u3-citanie-najlepsi-vecierok.titleEn": {
+    "en": "The best party?",
+    "t": "Найкраща вечірка?"
+  },
+  "b1-u3-citanie-najlepsi-vecierok.read-najlepsi-vecierok.questions": {
+    "en": [
+      "How long after the party did Rasťo write?",
+      "Petra laughed at Rasťo's karaoke too. Does she agree that everyone liked it?",
+      "What does Tomáš put right in Rasťo's e-mail?",
+      "How does Emma take what Rasťo said to her?",
+      "Rasťo says he helped Mr Hudák with his speech. Does Mr Hudák mean to give next year's speech without his help?"
+    ],
+    "t": [
+      "Через скільки часу після вечірки Растьо написав колегам?",
+      "Петра теж сміялася, коли Растьо співав караоке. Вона погоджується, що всім це сподобалося?",
+      "Що Томаш виправляє в імейлі Растя?",
+      "Як Емма сприймає те, що їй сказав Растьо?",
+      "Растьо пише, що допомагав панові Гудаку з промовою. Пан Гудак збирається наступного року виголосити промову без його допомоги?"
+    ]
+  },
+  "b1-u3-citanie-najlepsi-vecierok.read-najlepsi-vecierok.questions.0.options": {
+    "en": [
+      "three days",
+      "the next morning",
+      "a week"
+    ],
+    "t": [
+      "через три дні",
+      "наступного ранку",
+      "через тиждень"
+    ]
+  },
+  "b1-u3-citanie-najlepsi-vecierok.read-najlepsi-vecierok.questions.2.options": {
+    "en": [
+      "how well Emma speaks Slovak",
+      "how long Mr Hudák spoke",
+      "whether Emma thanked Rasťo"
+    ],
+    "t": [
+      "як добре Емма говорить словацькою",
+      "як довго говорив пан Гудак",
+      "чи подякувала Емма Растьові"
+    ]
+  },
+  "b1-u3-citanie-najlepsi-vecierok.read-najlepsi-vecierok.questions.3.options": {
+    "en": [
+      "She doesn't think he meant it badly.",
+      "She wants him to say sorry.",
+      "She took it as a compliment and thanked him."
+    ],
+    "t": [
+      "Вона вважає, що він не мав на увазі нічого поганого.",
+      "Вона хоче, щоб він вибачився.",
+      "Вона сприйняла це як комплімент і подякувала йому."
+    ]
+  },
   "b1-u3-dublin.titleEn": {
     "en": "Christmas in Dublin",
     "t": "Різдво в Дубліні"
@@ -5714,6 +6016,76 @@
     "en": "Sarah is thrilled with the dog.",
     "t": "Сара в захваті від собаки."
   },
+  "b1-u3-citanie-list-z-dublinu.titleEn": {
+    "en": "A letter from Dublin",
+    "t": "Лист із Дубліна"
+  },
+  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions": {
+    "en": [
+      "Why does Emma write pani Bednárová a letter, not an e-mail?",
+      "Why would Emma's mum like a recipe from pani Bednárová?",
+      "How did Emma's mum feel about the dog?",
+      "Did Liam get the present he wanted?",
+      "According to Emma, is English simpler than Slovak when it comes to ty and vy?",
+      "Emma says ty to Mr Hudák now. Why will she still say vy to pani Bednárová?"
+    ],
+    "t": [
+      "Чому Емма пише пані Беднаровій лист, а не імейл?",
+      "Чому Еммина мама хотіла б отримати рецепт від пані Беднарової?",
+      "Як Еммина мама ставилася до собаки?",
+      "Ліам отримав подарунок, який хотів?",
+      "На думку Емми, з «ти» і «ви» в англійській простіше, ніж у словацькій?",
+      "Тепер Емма звертається до пана Гудака на «ти». Чому до пані Беднарової вона й далі звертатиметься на «ви»?"
+    ]
+  },
+  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.0.options": {
+    "en": [
+      "Pani Bednárová has no e-mail.",
+      "Emma has no internet in Dublin.",
+      "A letter is more polite."
+    ],
+    "t": [
+      "У пані Беднарової немає імейлу.",
+      "У Дубліні в Емми немає інтернету.",
+      "Лист — це чемніше."
+    ]
+  },
+  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.1.options": {
+    "en": [
+      "She liked the Christmas biscuits Emma brought.",
+      "She wants to bake something for the dog.",
+      "Pani Bednárová offered it in her note."
+    ],
+    "t": [
+      "Їй смакувало різдвяне печиво, яке привезла Емма.",
+      "Вона хоче спекти щось для собаки.",
+      "Пані Беднарова запропонувала його у своїй записці."
+    ]
+  },
+  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.2.options": {
+    "en": [
+      "Worried at first, desperate after the first night, fond of it now.",
+      "Thrilled at first, and desperate now.",
+      "Desperate at first, and she still doesn't like it."
+    ],
+    "t": [
+      "Спершу непокоїлася, після першої ночі була в розпачі, а тепер його любить.",
+      "Спершу була в захваті, а тепер у розпачі.",
+      "Спершу була в розпачі й досі його не любить."
+    ]
+  },
+  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.5.options": {
+    "en": [
+      "It's the older person who suggests saying ty.",
+      "Pani Bednárová is her landlady, not a friend.",
+      "She says ty only to people at work."
+    ],
+    "t": [
+      "Перейти на «ти» пропонує старший.",
+      "Пані Беднарова — її господиня, а не подруга.",
+      "На «ти» вона звертається лише до людей з роботи."
+    ]
+  },
   "b1-u3-opakovanie.titleEn": {
     "en": "Review",
     "t": "Повторення"
@@ -5880,154 +6252,6 @@
     "t": [
       "Один раз, просто зараз: наказова форма доконаного виду, **nechaj** to.",
       "Ви зробите це самі, ja: **dám** to do poriadku."
-    ]
-  },
-  "b1-u3-citanie-nas-prvy-vecierok.titleEn": {
-    "en": "Our first party",
-    "t": "Наша перша вечірка"
-  },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions": {
-    "en": [
-      "Did pani Bednárová come to the party?",
-      "Why did Tomáš go home before the others?",
-      "Was pani Bednárová asleep before she came to the door?",
-      "What would the girls have done if they'd known she was asleep?",
-      "Who apologised to whom, and how?",
-      "Who is the advice at the end of the article for?"
-    ],
-    "t": [
-      "Пані Беднарова прийшла на вечірку?",
-      "Чому Томаш пішов додому раніше за інших?",
-      "Пані Беднарова спала, перш ніж підійшла до дверей?",
-      "Що зробили б дівчата, якби знали, що вона спить?",
-      "Хто перед ким вибачився і як?",
-      "Для кого порада наприкінці статті?"
-    ]
-  },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.1.options": {
-    "en": [
-      "Lucia said something to him that she shouldn't have.",
-      "Pani Bednárová sent the guests home.",
-      "The party was over."
-    ],
-    "t": [
-      "Луція сказала йому те, чого не слід було казати.",
-      "Пані Беднарова відправила гостей додому.",
-      "Вечірка закінчилася."
-    ]
-  },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.3.options": {
-    "en": [
-      "turned the music down earlier",
-      "not invited her at all",
-      "had the party in a bar"
-    ],
-    "t": [
-      "раніше стишили б музику",
-      "зовсім не запрошували б її",
-      "влаштували б вечірку в барі"
-    ]
-  },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.4.options": {
-    "en": [
-      "Lucia texted Tomáš, and Emma wrote pani Bednárová a letter.",
-      "Tomáš texted Lucia, and Lucia wrote pani Bednárová a letter.",
-      "Lucia wrote Tomáš a letter, and Emma texted pani Bednárová."
-    ],
-    "t": [
-      "Луція написала Томашеві есемеску, а Емма — лист пані Беднаровій.",
-      "Томаш написав Луції есемеску, а Луція — лист пані Беднаровій.",
-      "Луція написала Томашеві лист, а Емма — есемеску пані Беднаровій."
-    ]
-  },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.5.options": {
-    "en": [
-      "students who live in rented flats",
-      "landladies and landlords",
-      "people who don't like parties"
-    ],
-    "t": [
-      "для студентів, які винаймають житло",
-      "для господинь і господарів, що здають житло",
-      "для тих, хто не любить вечірок"
-    ]
-  },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.glosses": {
-    "en": [
-      "woke (her) up (zobudiť: budiť done once)"
-    ],
-    "t": [
-      "розбудила (zobudiť: доконаний вид від budiť)"
-    ]
-  },
-  "b1-u3-citanie-list-z-dublinu.titleEn": {
-    "en": "A letter from Dublin",
-    "t": "Лист із Дубліна"
-  },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions": {
-    "en": [
-      "Why does Emma write pani Bednárová a letter, not an e-mail?",
-      "Why would Emma's mum like a recipe from pani Bednárová?",
-      "How did Emma's mum feel about the dog?",
-      "Did Liam get the present he wanted?",
-      "According to Emma, is English simpler than Slovak when it comes to ty and vy?",
-      "Emma says ty to Mr Hudák now. Why will she still say vy to pani Bednárová?"
-    ],
-    "t": [
-      "Чому Емма пише пані Беднаровій лист, а не імейл?",
-      "Чому Еммина мама хотіла б отримати рецепт від пані Беднарової?",
-      "Як Еммина мама ставилася до собаки?",
-      "Ліам отримав подарунок, який хотів?",
-      "На думку Емми, з «ти» і «ви» в англійській простіше, ніж у словацькій?",
-      "Тепер Емма звертається до пана Гудака на «ти». Чому до пані Беднарової вона й далі звертатиметься на «ви»?"
-    ]
-  },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.0.options": {
-    "en": [
-      "Pani Bednárová has no e-mail.",
-      "Emma has no internet in Dublin.",
-      "A letter is more polite."
-    ],
-    "t": [
-      "У пані Беднарової немає імейлу.",
-      "У Дубліні в Емми немає інтернету.",
-      "Лист — це чемніше."
-    ]
-  },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.1.options": {
-    "en": [
-      "She liked the Christmas biscuits Emma brought.",
-      "She wants to bake something for the dog.",
-      "Pani Bednárová offered it in her note."
-    ],
-    "t": [
-      "Їй смакувало різдвяне печиво, яке привезла Емма.",
-      "Вона хоче спекти щось для собаки.",
-      "Пані Беднарова запропонувала його у своїй записці."
-    ]
-  },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.2.options": {
-    "en": [
-      "Worried at first, desperate after the first night, fond of it now.",
-      "Thrilled at first, and desperate now.",
-      "Desperate at first, and she still doesn't like it."
-    ],
-    "t": [
-      "Спершу непокоїлася, після першої ночі була в розпачі, а тепер його любить.",
-      "Спершу була в захваті, а тепер у розпачі.",
-      "Спершу була в розпачі й досі його не любить."
-    ]
-  },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.5.options": {
-    "en": [
-      "It's the older person who suggests saying ty.",
-      "Pani Bednárová is her landlady, not a friend.",
-      "She says ty only to people at work."
-    ],
-    "t": [
-      "Перейти на «ти» пропонує старший.",
-      "Пані Беднарова — її господиня, а не подруга.",
-      "На «ти» вона звертається лише до людей з роботи."
     ]
   }
 }

@@ -372,6 +372,62 @@
       "зламаний"
     ]
   },
+  "b1-u8-citanie-telefonat-do-ziliny.titleEn": {
+    "en": "A call to Žilina",
+    "t": "Дзвінок до Жиліни"
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions": {
+    "en": [
+      "Does Lucia believe Emma when she says she locked the bike?",
+      "What had Lucia's mum told her before the exam, and did Lucia do it?",
+      "When her mum says she told her so, how does Lucia take it?",
+      "Why does Lucia's mum tell her she told her so?",
+      "By the end of the call, does Lucia still think she was right to tell Emma she'd told her so?"
+    ],
+    "t": [
+      "Луція вірить Еммі, що та замкнула велосипед?",
+      "Що мама радила Луції перед іспитом і чи Луція це зробила?",
+      "Як Луція сприймає мамине «я ж тобі казала»?",
+      "Чому Луціїна мама каже їй «я ж тобі казала»?",
+      "Наприкінці розмови Луція досі вважає, що правильно зробила, коли сказала Еммі «я ж тобі казала»?"
+    ]
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions.1.options": {
+    "en": [
+      "To go to bed earlier; she didn't, she studied until two in the morning.",
+      "To go to bed earlier; she did, but she couldn't sleep.",
+      "To switch her phone to silent mode; she forgot to."
+    ],
+    "t": [
+      "Лягти раніше спати; не зробила, вчилася до другої ночі.",
+      "Лягти раніше спати; зробила, але не могла заснути.",
+      "Увімкнути на телефоні беззвучний режим; вона забула."
+    ]
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions.2.options": {
+    "en": [
+      "She's annoyed: the exam is over, so it can't help her now.",
+      "She's grateful for the advice.",
+      "She's upset because she failed the exam."
+    ],
+    "t": [
+      "Її це дратує: іспит уже позаду, тепер це не допоможе.",
+      "Вона вдячна за пораду.",
+      "Вона засмучена, бо не склала іспиту."
+    ]
+  },
+  "b1-u8-citanie-telefonat-do-ziliny.read-telefonat-do-ziliny.questions.3.options": {
+    "en": [
+      "To show Lucia how Emma felt when she heard it.",
+      "Because Lucia failed her exam.",
+      "Because Lucia didn't call her after the exam."
+    ],
+    "t": [
+      "Щоб показати Луції, як почувалася Емма, коли це почула.",
+      "Бо Луція не склала іспиту.",
+      "Бо Луція не подзвонила їй після іспиту."
+    ]
+  },
   "b1-u8-l3.titleEn": {
     "en": "At the police station",
     "t": "У відділку поліції"
@@ -896,6 +952,62 @@
     ],
     "t": [
       "вуса"
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.titleEn": {
+    "en": "The witness's statement",
+    "t": "Показання свідки"
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions": {
+    "en": [
+      "Why did the man seem suspicious to her last night, but not last Saturday?",
+      "Which of these men fits her description?",
+      "What did she and her husband think of the man last night?",
+      "Did she see the bike being stolen?",
+      "Does she now think she should have called the police anyway?"
+    ],
+    "t": [
+      "Чому вчора ввечері чоловік видався їй підозрілим, а минулої суботи — ні?",
+      "Який із цих чоловіків відповідає її опису?",
+      "Що вона й чоловік подумали вчора ввечері про незнайомця?",
+      "Вона бачила, як крали велосипед?",
+      "Тепер вона вважає, що все-таки слід було викликати поліцію?"
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions.0.options": {
+    "en": [
+      "Last night he was looking at the bike locks and quickly put his hood up when he saw her.",
+      "Last night he was standing in the dark, so she couldn't see his face.",
+      "Last night he ran away as soon as he saw her."
+    ],
+    "t": [
+      "Учора він роздивлявся замки на велосипедах і, побачивши її, швидко накинув капюшон.",
+      "Учора він стояв у темряві, тож вона не бачила його обличчя.",
+      "Учора він утік, щойно її побачив."
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions.1.options": {
+    "en": [
+      "A slim man with short dark hair, a moustache, a scar and white trainers",
+      "A slim bald man with a beard, a scar and white trainers",
+      "A heavily built man with short dark hair, a moustache and black trainers"
+    ],
+    "t": [
+      "Худорлявий чоловік із коротким темним волоссям, вусами, шрамом, у білих кросівках",
+      "Худорлявий лисий чоловік із бородою, шрамом, у білих кросівках",
+      "Кремезний чоловік із коротким темним волоссям, вусами, у чорних кросівках"
+    ]
+  },
+  "b1-u8-citanie-vypoved-svedkyne.read-vypoved-svedkyne.questions.2.options": {
+    "en": [
+      "She found him suspicious; her husband thought he was just waiting for someone.",
+      "Both thought he was just waiting for someone.",
+      "Her husband found him suspicious; she thought he was just waiting for someone."
+    ],
+    "t": [
+      "Їй він здався підозрілим, а чоловік думав, що той просто когось чекає.",
+      "Обоє думали, що він просто когось чекає.",
+      "Чоловікові він здався підозрілим, а вона думала, що той просто когось чекає."
     ]
   },
   "b1-u8-l6.titleEn": {
@@ -1662,6 +1774,84 @@
       "Після **aby** — форма минулого часу: aby **neplatil**."
     ]
   },
+  "b1-u8-citanie-za-polovicu-ceny.titleEn": {
+    "en": "At half price",
+    "t": "За пів ціни"
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions": {
+    "en": [
+      "Why did Marek trust the e-shop?",
+      "Did Veronika have doubts about the e-shop before Marek paid?",
+      "Why didn't Marek pay the extra hundred euros?",
+      "What has Marek heard since about the good reviews?",
+      "Is it certain that Marek will get his money back?",
+      "Why does Marek write this post?"
+    ],
+    "t": [
+      "Чому Марек довіряв інтернет-магазину?",
+      "Вероніка мала сумніви щодо інтернет-магазину ще до того, як Марек заплатив?",
+      "Чому Марек не заплатив додаткові сто євро?",
+      "Що Марек згодом дізнався про добрі відгуки?",
+      "Марек напевно отримає гроші назад?",
+      "Навіщо Марек пише цей допис?"
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.0.options": {
+    "en": [
+      "Its website looked professional and had lots of good reviews.",
+      "It was the only shop that sold that coffee machine.",
+      "It promised to deliver the machine the next day."
+    ],
+    "t": [
+      "Його сайт мав професійний вигляд і багато добрих відгуків.",
+      "Це був єдиний магазин, що продавав таку кавоварку.",
+      "Він обіцяв доставити кавоварку наступного дня."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.2.options": {
+    "en": [
+      "Veronika told him it was a scam.",
+      "The bank had already blocked his card.",
+      "The e-shop had already disappeared."
+    ],
+    "t": [
+      "Вероніка сказала йому, що це шахрайство.",
+      "Банк уже заблокував його картку.",
+      "Інтернет-магазин уже зник."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.3.options": {
+    "en": [
+      "People from the e-shop had written them.",
+      "Veronika had written them.",
+      "They were about a different coffee machine."
+    ],
+    "t": [
+      "Їх написали люди з інтернет-магазину.",
+      "Їх написала Вероніка.",
+      "Вони були про іншу кавоварку."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.5.options": {
+    "en": [
+      "To warn other people about offers that are too cheap.",
+      "To sell the coffee machine he bought online.",
+      "To say that Veronika was wrong."
+    ],
+    "t": [
+      "Щоб застерегти інших від надто дешевих пропозицій.",
+      "Щоб продати кавоварку, яку він купив в інтернеті.",
+      "Щоб сказати, що Вероніка помилялася."
+    ]
+  },
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.glosses": {
+    "en": [
+      "professional: as if made by people who know their job well"
+    ],
+    "t": [
+      "професійно: так, ніби зробили люди, які добре знають свою справу"
+    ]
+  },
   "b1-u8-l9.titleEn": {
     "en": "Tabloid and serious news",
     "t": "Жовта преса і серйозні новини"
@@ -2233,6 +2423,50 @@
     "t": [
       "визнав",
       "винний"
+    ]
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.titleEn": {
+    "en": "One trial, two articles",
+    "t": "Один суд, дві статті"
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.read-jeden-sud-dva-clanky.questions": {
+    "en": [
+      "Do both reports say that the man pretended to be a grandson?",
+      "Do the two reports agree on how many people the man cheated?",
+      "Which of these is only in the serious paper's report?",
+      "Did the court accept the defence lawyer's argument?",
+      "How does Lucia's view of the sentence differ from the tabloid's?"
+    ],
+    "t": [
+      "В обох статтях написано, що чоловік видавав себе за онука?",
+      "Обидві статті називають однакову кількість ошуканих людей?",
+      "Що з цього є лише в статті серйозної газети?",
+      "Суд прийняв аргумент захисника?",
+      "Чим Луціїна думка про вирок відрізняється від думки жовтої преси?"
+    ]
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.read-jeden-sud-dva-clanky.questions.2.options": {
+    "en": [
+      "That a friend of the man collected the money",
+      "That one of the women cried in court",
+      "That the man will spend two years in prison"
+    ],
+    "t": [
+      "Що гроші забирав приятель цього чоловіка",
+      "Що одна з жінок плакала в суді",
+      "Що чоловік проведе два роки у в'язниці"
+    ]
+  },
+  "b1-u8-citanie-jeden-sud-dva-clanky.read-jeden-sud-dva-clanky.questions.4.options": {
+    "en": [
+      "She thinks it's right; the tabloid suggests it's too mild.",
+      "She thinks it's too mild, and so does the tabloid.",
+      "She thinks it's too harsh; the tabloid thinks it's right."
+    ],
+    "t": [
+      "Вона вважає його справедливим, а жовта преса натякає, що він надто м'який.",
+      "Вона вважає його надто м'яким, як і жовта преса.",
+      "Вона вважає його надто суворим, а жовта преса — справедливим."
     ]
   },
   "b1-u8-l12.titleEn": {
@@ -3845,6 +4079,70 @@
       "селі"
     ]
   },
+  "b1-u8-citanie-stary-film-novy-divak.titleEn": {
+    "en": "An old film, a new viewer",
+    "t": "Старий фільм, новий глядач"
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions": {
+    "en": [
+      "What did Tomáš expect of the film, and was he right?",
+      "Why does Tomáš give the film only 80 percent?",
+      "Does Tomáš recommend the film to people who think as he used to?",
+      "Do Tomáš and Bara agree about the songs?",
+      "Which does Bara like better, the book or the film, and why?"
+    ],
+    "t": [
+      "Чого Томаш чекав від фільму і чи мав рацію?",
+      "Чому Томаш ставить фільму лише 80 відсотків?",
+      "Томаш радить фільм тим, хто думає так, як він колись?",
+      "Томаш і Бара однакової думки про пісні?",
+      "Що Барі подобається більше — книжка чи фільм — і чому?"
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions.0.options": {
+    "en": [
+      "He expected it to be boring, and he was wrong.",
+      "He expected it to be boring, and he was right.",
+      "He expected it to be funny, and he was right."
+    ],
+    "t": [
+      "Думав, що він буде нудним, і помилився.",
+      "Думав, що він буде нудним, і мав рацію.",
+      "Думав, що він буде смішним, і мав рацію."
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions.1.options": {
+    "en": [
+      "He didn't enjoy all the singing.",
+      "He found the plot weak.",
+      "He didn't like the actor in the lead."
+    ],
+    "t": [
+      "Йому набридли постійні пісні.",
+      "Сюжет здався йому слабким.",
+      "Йому не сподобався актор у головній ролі."
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.questions.4.options": {
+    "en": [
+      "The film: the actors are excellent, and the book bored her at school.",
+      "The book: she read it at school and loved it.",
+      "Both the same: she likes the actors and the story."
+    ],
+    "t": [
+      "Фільм: актори чудові, а книжка в школі здавалася їй нудною.",
+      "Книжка: вона читала її в школі, і їй дуже сподобалося.",
+      "Однаково: їй подобаються і актори, і сюжет."
+    ]
+  },
+  "b1-u8-citanie-stary-film-novy-divak.read-stary-film-novy-divak.glosses": {
+    "en": [
+      "songs (pieseň)"
+    ],
+    "t": [
+      "пісні (pieseň)"
+    ]
+  },
   "b1-u8-l18.titleEn": {
     "en": "Watch out for pickpockets",
     "t": "Стережіться кишенькових злодіїв"
@@ -4350,6 +4648,76 @@
     "en": "Watch out for pickpockets on the tram!",
     "t": "Стережіться кишенькових злодіїв у трамваї!"
   },
+  "b1-u8-citanie-bicykle-sa-vracaju.titleEn": {
+    "en": "The bikes are going back to their owners",
+    "t": "Велосипеди повертаються до власників"
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions": {
+    "en": [
+      "How did the police arrange to meet the man?",
+      "Does the man admit that he stole the bikes?",
+      "How many bikes have the police given back to their owners so far?",
+      "How did the owner quoted in the article feel before she got her bike back?",
+      "Who is the end of the article for?",
+      "Can owners go to any police station they like?"
+    ],
+    "t": [
+      "Як поліція домовилася про зустріч із чоловіком?",
+      "Чоловік визнає, що вкрав велосипеди?",
+      "Скільки велосипедів поліція вже повернула власникам?",
+      "Що відчувала власниця, яку цитує стаття, перш ніж їй повернули велосипед?",
+      "Для кого кінець статті?",
+      "Власники можуть прийти в будь-який відділок поліції?"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.0.options": {
+    "en": [
+      "An officer wrote to him that he wanted to buy a bike.",
+      "The witness asked him to come to Petržalka.",
+      "An officer phoned him and said he was from the police."
+    ],
+    "t": [
+      "Поліцейський написав йому, що хоче купити велосипед.",
+      "Свідка попросила його прийти в Петржалку.",
+      "Поліцейський зателефонував йому й сказав, що він з поліції."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.2.options": {
+    "en": [
+      "twelve",
+      "more than thirty",
+      "none yet"
+    ],
+    "t": [
+      "дванадцять",
+      "понад тридцять",
+      "поки жодного"
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.3.options": {
+    "en": [
+      "She had given up hope of seeing it again.",
+      "She was sure the police would find it.",
+      "She didn't know her bike had been stolen."
+    ],
+    "t": [
+      "Вона вже не сподівалася його побачити.",
+      "Вона була певна, що поліція його знайде.",
+      "Вона не знала, що її велосипед украли."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.4.options": {
+    "en": [
+      "People whose bikes were stolen in recent months",
+      "People who want to buy a cheap bike online",
+      "The witness who described the man"
+    ],
+    "t": [
+      "Для людей, у яких за останні місяці вкрали велосипед",
+      "Для людей, які хочуть дешево купити велосипед в інтернеті",
+      "Для свідки, яка описала чоловіка"
+    ]
+  },
   "b1-u8-l20.titleEn": {
     "en": "Review",
     "t": "Повторення"
@@ -4533,154 +4901,6 @@
     ],
     "t": [
       "бідних"
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.titleEn": {
-    "en": "At half price",
-    "t": "За пів ціни"
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions": {
-    "en": [
-      "Why did Marek trust the e-shop?",
-      "Did Veronika have doubts about the e-shop before Marek paid?",
-      "Why didn't Marek pay the extra hundred euros?",
-      "What has Marek heard since about the good reviews?",
-      "Is it certain that Marek will get his money back?",
-      "Why does Marek write this post?"
-    ],
-    "t": [
-      "Чому Марек довіряв інтернет-магазину?",
-      "Вероніка мала сумніви щодо інтернет-магазину ще до того, як Марек заплатив?",
-      "Чому Марек не заплатив додаткові сто євро?",
-      "Що Марек згодом дізнався про добрі відгуки?",
-      "Марек напевно отримає гроші назад?",
-      "Навіщо Марек пише цей допис?"
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.0.options": {
-    "en": [
-      "Its website looked professional and had lots of good reviews.",
-      "It was the only shop that sold that coffee machine.",
-      "It promised to deliver the machine the next day."
-    ],
-    "t": [
-      "Його сайт мав професійний вигляд і багато добрих відгуків.",
-      "Це був єдиний магазин, що продавав таку кавоварку.",
-      "Він обіцяв доставити кавоварку наступного дня."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.2.options": {
-    "en": [
-      "Veronika told him it was a scam.",
-      "The bank had already blocked his card.",
-      "The e-shop had already disappeared."
-    ],
-    "t": [
-      "Вероніка сказала йому, що це шахрайство.",
-      "Банк уже заблокував його картку.",
-      "Інтернет-магазин уже зник."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.3.options": {
-    "en": [
-      "People from the e-shop had written them.",
-      "Veronika had written them.",
-      "They were about a different coffee machine."
-    ],
-    "t": [
-      "Їх написали люди з інтернет-магазину.",
-      "Їх написала Вероніка.",
-      "Вони були про іншу кавоварку."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.5.options": {
-    "en": [
-      "To warn other people about offers that are too cheap.",
-      "To sell the coffee machine he bought online.",
-      "To say that Veronika was wrong."
-    ],
-    "t": [
-      "Щоб застерегти інших від надто дешевих пропозицій.",
-      "Щоб продати кавоварку, яку він купив в інтернеті.",
-      "Щоб сказати, що Вероніка помилялася."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.glosses": {
-    "en": [
-      "professional: as if made by people who know their job well"
-    ],
-    "t": [
-      "професійно: так, ніби зробили люди, які добре знають свою справу"
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.titleEn": {
-    "en": "The bikes are going back to their owners",
-    "t": "Велосипеди повертаються до власників"
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions": {
-    "en": [
-      "How did the police arrange to meet the man?",
-      "Does the man admit that he stole the bikes?",
-      "How many bikes have the police given back to their owners so far?",
-      "How did the owner quoted in the article feel before she got her bike back?",
-      "Who is the end of the article for?",
-      "Can owners go to any police station they like?"
-    ],
-    "t": [
-      "Як поліція домовилася про зустріч із чоловіком?",
-      "Чоловік визнає, що вкрав велосипеди?",
-      "Скільки велосипедів поліція вже повернула власникам?",
-      "Що відчувала власниця, яку цитує стаття, перш ніж їй повернули велосипед?",
-      "Для кого кінець статті?",
-      "Власники можуть прийти в будь-який відділок поліції?"
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.0.options": {
-    "en": [
-      "An officer wrote to him that he wanted to buy a bike.",
-      "The witness asked him to come to Petržalka.",
-      "An officer phoned him and said he was from the police."
-    ],
-    "t": [
-      "Поліцейський написав йому, що хоче купити велосипед.",
-      "Свідка попросила його прийти в Петржалку.",
-      "Поліцейський зателефонував йому й сказав, що він з поліції."
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.2.options": {
-    "en": [
-      "twelve",
-      "more than thirty",
-      "none yet"
-    ],
-    "t": [
-      "дванадцять",
-      "понад тридцять",
-      "поки жодного"
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.3.options": {
-    "en": [
-      "She had given up hope of seeing it again.",
-      "She was sure the police would find it.",
-      "She didn't know her bike had been stolen."
-    ],
-    "t": [
-      "Вона вже не сподівалася його побачити.",
-      "Вона була певна, що поліція його знайде.",
-      "Вона не знала, що її велосипед украли."
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.4.options": {
-    "en": [
-      "People whose bikes were stolen in recent months",
-      "People who want to buy a cheap bike online",
-      "The witness who described the man"
-    ],
-    "t": [
-      "Для людей, у яких за останні місяці вкрали велосипед",
-      "Для людей, які хочуть дешево купити велосипед в інтернеті",
-      "Для свідки, яка описала чоловіка"
     ]
   }
 }

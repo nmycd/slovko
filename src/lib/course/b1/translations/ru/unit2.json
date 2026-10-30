@@ -714,6 +714,76 @@
       "без"
     ]
   },
+  "b1-u2-citanie-obhliadka-v-raci.titleEn": {
+    "en": "The viewing in Rača",
+    "t": "Просмотр квартиры в Раче"
+  },
+  "b1-u2-citanie-obhliadka-v-raci.read-obhliadka-v-raci.questions": {
+    "en": [
+      "Why would Lucia like to come back in the daytime?",
+      "How long does it take Emma to get to the centre from her flat?",
+      "Would the garage be useful to Tomáš?",
+      "From when could Tomáš live in the flat?",
+      "Does Tomáš say yes to the flat at the viewing?",
+      "What does the way home show about Emma and Lucia?"
+    ],
+    "t": [
+      "Почему Луция хотела бы прийти сюда ещё и днём?",
+      "Сколько времени Эмма добирается до центра от своей квартиры?",
+      "Пригодился бы Томашу гараж?",
+      "С какого времени Томаш мог бы жить в этой квартире?",
+      "Томаш на просмотре говорит, что берёт квартиру?",
+      "Что видно из того, о чём Эмма и Луция говорят по дороге домой?"
+    ]
+  },
+  "b1-u2-citanie-obhliadka-v-raci.read-obhliadka-v-raci.questions.0.options": {
+    "en": [
+      "to see how sunny the flat is",
+      "to see the garage in the basement",
+      "to try the tram to the centre"
+    ],
+    "t": [
+      "чтобы увидеть, сколько в квартире солнца",
+      "чтобы посмотреть гараж в подвале",
+      "чтобы попробовать доехать на трамвае до центра"
+    ]
+  },
+  "b1-u2-citanie-obhliadka-v-raci.read-obhliadka-v-raci.questions.1.options": {
+    "en": [
+      "about ten minutes",
+      "about twenty minutes",
+      "about half an hour"
+    ],
+    "t": [
+      "около десяти минут",
+      "около двадцати минут",
+      "около получаса"
+    ]
+  },
+  "b1-u2-citanie-obhliadka-v-raci.read-obhliadka-v-raci.questions.3.options": {
+    "en": [
+      "from the end of December",
+      "from the end of November",
+      "from March"
+    ],
+    "t": [
+      "с конца декабря",
+      "с конца ноября",
+      "с марта"
+    ]
+  },
+  "b1-u2-citanie-obhliadka-v-raci.read-obhliadka-v-raci.questions.5.options": {
+    "en": [
+      "Lucia is taken with the flat; Emma thinks about everyday problems.",
+      "Emma is taken with the flat; Lucia thinks about the costs.",
+      "Neither of them liked the flat."
+    ],
+    "t": [
+      "Луция в восторге от квартиры, а Эмма думает о бытовых проблемах.",
+      "Эмма в восторге от квартиры, а Луция думает о расходах.",
+      "Квартира не понравилась ни одной из них."
+    ]
+  },
   "b1-u2-l5.titleEn": {
     "en": "Good advice is worth more than gold",
     "t": "Хороший совет дороже золота"
@@ -1589,6 +1659,48 @@
       "саду"
     ]
   },
+  "b1-u2-citanie-byvanie-pre-studentov.titleEn": {
+    "en": "Housing for students",
+    "t": "Жильё для студентов"
+  },
+  "b1-u2-citanie-byvanie-pre-studentov.read-byvanie-pre-studentov.questions": {
+    "en": [
+      "Which offer could Sofia answer?",
+      "Who could move in with Ivana and Jana?",
+      "Can Matej rent pán Kalina's studio flat?",
+      "Would the floor of pán Kalina's studio suit Matej?"
+    ],
+    "t": [
+      "На какое предложение могла бы откликнуться София?",
+      "Кто мог бы поселиться вместе с Иваной и Яной?",
+      "Матей может снять однушку пана Калины?",
+      "Подошёл бы Матею этаж, на котором находится однушка пана Калины?"
+    ]
+  },
+  "b1-u2-citanie-byvanie-pre-studentov.read-byvanie-pre-studentov.questions.0.options": {
+    "en": [
+      "pani Gregorová's room in the house",
+      "the room in Ivana and Jana's flat",
+      "pán Kalina's studio flat"
+    ],
+    "t": [
+      "комната в доме госпожи Грегоровой",
+      "комната в квартире Иваны и Яны",
+      "однушка пана Калины"
+    ]
+  },
+  "b1-u2-citanie-byvanie-pre-studentov.read-byvanie-pre-studentov.questions.1.options": {
+    "en": [
+      "neither Sofia nor Matej",
+      "Sofia",
+      "Matej"
+    ],
+    "t": [
+      "ни София, ни Матей",
+      "София",
+      "Матей"
+    ]
+  },
   "b1-u2-l9.titleEn": {
     "en": "On the housing estate",
     "t": "В спальном районе"
@@ -1958,6 +2070,84 @@
     "t": [
       "**Na** в значении «где» требует предложного падежа: na **cintoríne**.",
       "Выходные уже прошли, поэтому прошедшее время: sme **pomáhali**."
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.titleEn": {
+    "en": "A weekend in the village",
+    "t": "Выходные в деревне"
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions": {
+    "en": [
+      "Where was ujo Pavol waiting for Emma and Lucia?",
+      "Is All Saints' Day kept like this in Ireland too?",
+      "Where did they take the apples?",
+      "Was Samko disappointed by Emma's answer?",
+      "Why wouldn't Emma like to live in the village?",
+      "What does Emma want to know from Tomáš?"
+    ],
+    "t": [
+      "Где дядя Павол ждал Эмму и Луцию?",
+      "В Ирландии этот праздник отмечают так же?",
+      "Куда отнесли яблоки?",
+      "Самко расстроился из-за ответа Эммы?",
+      "Почему Эмма не хотела бы жить в деревне?",
+      "Что Эмма хочет узнать у Томаша?"
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.0.options": {
+    "en": [
+      "at the station in Žilina",
+      "at the bus stop in the village",
+      "at the cemetery"
+    ],
+    "t": [
+      "на вокзале в Жилине",
+      "на автобусной остановке в деревне",
+      "на кладбище"
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.2.options": {
+    "en": [
+      "to the cellar",
+      "to the kitchen",
+      "to the neighbours"
+    ],
+    "t": [
+      "в погреб",
+      "на кухню",
+      "к соседям"
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.4.options": {
+    "en": [
+      "There are few buses to town, and none in the evening.",
+      "It's too quiet for her.",
+      "She doesn't like anything about village life."
+    ],
+    "t": [
+      "Автобусы в город ходят редко, а вечером не ходят совсем.",
+      "Там для неё слишком тихо.",
+      "Ей ничего не нравится в деревенской жизни."
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.5.options": {
+    "en": [
+      "whether the bank has answered about his mortgage",
+      "whether he liked the weekend in the village",
+      "whether he would like a cat"
+    ],
+    "t": [
+      "ответил ли банк насчёт его ипотеки",
+      "понравились ли ему выходные в деревне",
+      "хотел бы он кошку"
+    ]
+  },
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.glosses": {
+    "en": [
+      "like this, in this way"
+    ],
+    "t": [
+      "так, таким образом"
     ]
   },
   "b1-u2-l11.titleEn": {
@@ -2640,6 +2830,62 @@
     "t": [
       "вчера",
       "слив"
+    ]
+  },
+  "b1-u2-citanie-sprava-a-listok.titleEn": {
+    "en": "A message and a note",
+    "t": "Сообщение и записка"
+  },
+  "b1-u2-citanie-sprava-a-listok.read-sprava-a-listok.questions": {
+    "en": [
+      "How long had the tap been dripping when it was fixed?",
+      "Was Emma right to think that the girls had broken the washing machine?",
+      "Who pays for which repair?",
+      "Does pani Bednárová think one of the problems is the girls' fault?",
+      "What does the note show about pani Bednárová?"
+    ],
+    "t": [
+      "Сколько времени капал кран, прежде чем его починили?",
+      "Эмма была права, когда думала, что стиральную машину сломали девушки?",
+      "Кто за какой ремонт платит?",
+      "Госпожа Беднарова считает, что в какой-то из проблем виноваты девушки?",
+      "Какая госпожа Беднарова, судя по записке?"
+    ]
+  },
+  "b1-u2-citanie-sprava-a-listok.read-sprava-a-listok.questions.0.options": {
+    "en": [
+      "about four days",
+      "one day",
+      "two weeks"
+    ],
+    "t": [
+      "около четырёх дней",
+      "один день",
+      "две недели"
+    ]
+  },
+  "b1-u2-citanie-sprava-a-listok.read-sprava-a-listok.questions.2.options": {
+    "en": [
+      "Pani Bednárová pays for the washing machine; the tap and the drain cost nothing.",
+      "The girls pay for the washing machine; the tap and the drain cost nothing.",
+      "The girls pay for the drain; pani Bednárová pays for the tap."
+    ],
+    "t": [
+      "Госпожа Беднарова платит за стиральную машину, а кран и слив ничего не стоили.",
+      "Девушки платят за стиральную машину, а кран и слив ничего не стоили.",
+      "Девушки платят за слив, а госпожа Беднарова — за кран."
+    ]
+  },
+  "b1-u2-citanie-sprava-a-listok.read-sprava-a-listok.questions.4.options": {
+    "en": [
+      "She's strict about the rules, but kind.",
+      "She's angry and wants the girls to pay for everything.",
+      "She doesn't mind noise late at night."
+    ],
+    "t": [
+      "Она строго следит за правилами, но добрая.",
+      "Она сердится и хочет, чтобы за всё платили девушки.",
+      "Её не беспокоит шум поздно вечером."
     ]
   },
   "b1-u2-l14.titleEn": {
@@ -3616,6 +3862,50 @@
     "t": [
       "продал",
       "две"
+    ]
+  },
+  "b1-u2-citanie-odpoved-z-kosic.titleEn": {
+    "en": "A reply from Košice",
+    "t": "Ответ из Кошице"
+  },
+  "b1-u2-citanie-odpoved-z-kosic.read-odpoved-z-kosic.questions": {
+    "en": [
+      "Why didn't Tomáš choose the house in the village, though it's much bigger?",
+      "Would the flat in the centre have cost Tomáš more in the end?",
+      "Does Tomáš plan to take the full thirty years to pay off his mortgage?",
+      "Does Tomáš think Emma is completely wrong about renting?",
+      "Why will Tomáš and Emma be able to play tennis more often?"
+    ],
+    "t": [
+      "Почему Томаш не выбрал дом в деревне, хотя он гораздо больше?",
+      "Квартира в центре в итоге обошлась бы Томашу дороже?",
+      "Томаш собирается выплачивать ипотеку все тридцать лет?",
+      "Томаш считает, что Эмма совсем не права насчёт аренды?",
+      "Почему Томаш и Эмма смогут чаще играть в теннис?"
+    ]
+  },
+  "b1-u2-citanie-odpoved-z-kosic.read-odpoved-z-kosic.questions.0.options": {
+    "en": [
+      "You need a car there, and the further out you live, the longer you're stuck in traffic.",
+      "It was too small for him.",
+      "It had no garden."
+    ],
+    "t": [
+      "Там нужна машина, а чем дальше от города живёшь, тем дольше стоишь в пробках.",
+      "Он был для него слишком маленьким.",
+      "Там не было сада."
+    ]
+  },
+  "b1-u2-citanie-odpoved-z-kosic.read-odpoved-z-kosic.questions.4.options": {
+    "en": [
+      "He'll live in Bratislava and won't have to travel there every week.",
+      "He'll have more free time at work.",
+      "He'll come to Bratislava by train more often."
+    ],
+    "t": [
+      "Он будет жить в Братиславе, и ему не придётся каждую неделю туда ездить.",
+      "На работе у него будет больше свободного времени.",
+      "Он будет чаще приезжать в Братиславу на поезде."
     ]
   },
   "b1-u2-l18.titleEn": {
@@ -5009,6 +5299,88 @@
     "en": "The sooner, the better.",
     "t": "Чем скорее, тем лучше."
   },
+  "b1-u2-citanie-kupit-ci-prenajat.titleEn": {
+    "en": "Buy or rent?",
+    "t": "Купить или снять?"
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions": {
+    "en": [
+      "Something breaks in Tomáš's new flat. Who pays for the repair?",
+      "Are Veronika and Marek saving up for a holiday together?",
+      "Where are half of Veronika's books for now?",
+      "Why does Emma think renting is better?",
+      "Does Lucia agree with Emma about renting?",
+      "What is the article's conclusion?"
+    ],
+    "t": [
+      "В новой квартире Томаша что-то сломалось. Кто заплатит за ремонт?",
+      "Вероника и Марек вместе копят на отпуск?",
+      "Где пока что половина книг Вероники?",
+      "Почему Эмма считает, что снимать лучше?",
+      "Луция согласна с Эммой насчёт аренды?",
+      "Какой вывод делает статья?"
+    ]
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.0.options": {
+    "en": [
+      "Tomáš himself",
+      "the bank",
+      "pán Mráz"
+    ],
+    "t": [
+      "сам Томаш",
+      "банк",
+      "пан Мраз"
+    ]
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.2.options": {
+    "en": [
+      "in boxes in the cellar",
+      "in her old flat",
+      "at Emma and Lucia's"
+    ],
+    "t": [
+      "в коробках в подвале",
+      "в её старой квартире",
+      "у Эммы и Луции"
+    ]
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.3.options": {
+    "en": [
+      "She doesn't know yet where she'll live after her studies.",
+      "She wants to live in the centre.",
+      "Mortgages are only for families."
+    ],
+    "t": [
+      "Она ещё не знает, где будет жить после учёбы.",
+      "Она хочет жить в центре.",
+      "Ипотека — только для семей."
+    ]
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.5.options": {
+    "en": [
+      "There's no one right answer: it depends on your priorities.",
+      "Buying is always better than renting.",
+      "Renting is always better than buying."
+    ],
+    "t": [
+      "Единственно правильного ответа нет: всё зависит от ваших приоритетов.",
+      "Купить всегда лучше, чем снимать.",
+      "Снимать всегда лучше, чем покупать."
+    ]
+  },
+  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.glosses": {
+    "en": [
+      "himself, on his own",
+      "differently, in another way",
+      "doesn't exist: there isn't one"
+    ],
+    "t": [
+      "сам",
+      "иначе, по-другому",
+      "не существует: такого нет"
+    ]
+  },
   "b1-u2-l24.titleEn": {
     "en": "Review",
     "t": "Повторение"
@@ -5178,166 +5550,6 @@
     "t": [
       "ненавидит",
       "квартире"
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.titleEn": {
-    "en": "A weekend in the village",
-    "t": "Выходные в деревне"
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions": {
-    "en": [
-      "Where was ujo Pavol waiting for Emma and Lucia?",
-      "Is All Saints' Day kept like this in Ireland too?",
-      "Where did they take the apples?",
-      "Was Samko disappointed by Emma's answer?",
-      "Why wouldn't Emma like to live in the village?",
-      "What does Emma want to know from Tomáš?"
-    ],
-    "t": [
-      "Где дядя Павол ждал Эмму и Луцию?",
-      "В Ирландии этот праздник отмечают так же?",
-      "Куда отнесли яблоки?",
-      "Самко расстроился из-за ответа Эммы?",
-      "Почему Эмма не хотела бы жить в деревне?",
-      "Что Эмма хочет узнать у Томаша?"
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.0.options": {
-    "en": [
-      "at the station in Žilina",
-      "at the bus stop in the village",
-      "at the cemetery"
-    ],
-    "t": [
-      "на вокзале в Жилине",
-      "на автобусной остановке в деревне",
-      "на кладбище"
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.2.options": {
-    "en": [
-      "to the cellar",
-      "to the kitchen",
-      "to the neighbours"
-    ],
-    "t": [
-      "в погреб",
-      "на кухню",
-      "к соседям"
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.4.options": {
-    "en": [
-      "There are few buses to town, and none in the evening.",
-      "It's too quiet for her.",
-      "She doesn't like anything about village life."
-    ],
-    "t": [
-      "Автобусы в город ходят редко, а вечером не ходят совсем.",
-      "Там для неё слишком тихо.",
-      "Ей ничего не нравится в деревенской жизни."
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.5.options": {
-    "en": [
-      "whether the bank has answered about his mortgage",
-      "whether he liked the weekend in the village",
-      "whether he would like a cat"
-    ],
-    "t": [
-      "ответил ли банк насчёт его ипотеки",
-      "понравились ли ему выходные в деревне",
-      "хотел бы он кошку"
-    ]
-  },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.glosses": {
-    "en": [
-      "like this, in this way"
-    ],
-    "t": [
-      "так, таким образом"
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.titleEn": {
-    "en": "Buy or rent?",
-    "t": "Купить или снять?"
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions": {
-    "en": [
-      "Something breaks in Tomáš's new flat. Who pays for the repair?",
-      "Are Veronika and Marek saving up for a holiday together?",
-      "Where are half of Veronika's books for now?",
-      "Why does Emma think renting is better?",
-      "Does Lucia agree with Emma about renting?",
-      "What is the article's conclusion?"
-    ],
-    "t": [
-      "В новой квартире Томаша что-то сломалось. Кто заплатит за ремонт?",
-      "Вероника и Марек вместе копят на отпуск?",
-      "Где пока что половина книг Вероники?",
-      "Почему Эмма считает, что снимать лучше?",
-      "Луция согласна с Эммой насчёт аренды?",
-      "Какой вывод делает статья?"
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.0.options": {
-    "en": [
-      "Tomáš himself",
-      "the bank",
-      "pán Mráz"
-    ],
-    "t": [
-      "сам Томаш",
-      "банк",
-      "пан Мраз"
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.2.options": {
-    "en": [
-      "in boxes in the cellar",
-      "in her old flat",
-      "at Emma and Lucia's"
-    ],
-    "t": [
-      "в коробках в подвале",
-      "в её старой квартире",
-      "у Эммы и Луции"
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.3.options": {
-    "en": [
-      "She doesn't know yet where she'll live after her studies.",
-      "She wants to live in the centre.",
-      "Mortgages are only for families."
-    ],
-    "t": [
-      "Она ещё не знает, где будет жить после учёбы.",
-      "Она хочет жить в центре.",
-      "Ипотека — только для семей."
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.5.options": {
-    "en": [
-      "There's no one right answer: it depends on your priorities.",
-      "Buying is always better than renting.",
-      "Renting is always better than buying."
-    ],
-    "t": [
-      "Единственно правильного ответа нет: всё зависит от ваших приоритетов.",
-      "Купить всегда лучше, чем снимать.",
-      "Снимать всегда лучше, чем покупать."
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.glosses": {
-    "en": [
-      "himself, on his own",
-      "differently, in another way",
-      "doesn't exist: there isn't one"
-    ],
-    "t": [
-      "сам",
-      "иначе, по-другому",
-      "не существует: такого нет"
     ]
   }
 }

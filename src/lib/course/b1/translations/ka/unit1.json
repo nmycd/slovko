@@ -387,6 +387,76 @@
       "არ"
     ]
   },
+  "b1-u1-citanie-fotky-z-promocie.titleEn": {
+    "en": "Photos from the graduation",
+    "t": "ფოტოები დიპლომების გადაცემის ცერემონიიდან"
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions": {
+    "en": [
+      "Why did Lucia keep telling people the seat next to her was taken?",
+      "Why did the woman in front of them ask for quiet?",
+      "Does Lucia agree with the man behind them?",
+      "Who wasn't at the graduation?",
+      "How has Martina's view of her chances changed?",
+      "Does Martina mean to prove the man behind them wrong?"
+    ],
+    "t": [
+      "რატომ უმეორებდა ლუცია ხალხს, რომ მის გვერდით ადგილი დაკავებული იყო?",
+      "რატომ სთხოვა მათ წინ მჯდომმა ქალმა სიჩუმე?",
+      "ეთანხმება ლუცია მათ უკან მყოფ კაცს?",
+      "ვინ არ იყო ცერემონიაზე?",
+      "როგორ შეიცვალა მარტინას აზრი საკუთარ შანსებზე?",
+      "აპირებს მარტინა, დაუმტკიცოს მათ უკან მყოფ კაცს, რომ ცდება?"
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.0.options": {
+    "en": [
+      "She was keeping it for Marek, who was late.",
+      "Emma was sitting there.",
+      "It was for Tomáš."
+    ],
+    "t": [
+      "მარეკისთვის იკავებდა, რომელიც აგვიანებდა.",
+      "იქ ემა იჯდა.",
+      "ადგილი ტომაშისთვის იყო."
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.1.options": {
+    "en": [
+      "Lucia had just spoken to Marek when he arrived.",
+      "Martina had just got her diploma.",
+      "The man behind them was talking about journalists."
+    ],
+    "t": [
+      "ლუციამ ახლახან მოსულ მარეკს რაღაც უთხრა.",
+      "მარტინამ ახლახან აიღო დიპლომი.",
+      "მათ უკან მყოფი კაცი ჟურნალისტებზე ლაპარაკობდა."
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.3.options": {
+    "en": [
+      "Tomáš",
+      "Marek",
+      "Emma"
+    ],
+    "t": [
+      "ტომაში",
+      "მარეკი",
+      "ემა"
+    ]
+  },
+  "b1-u1-citanie-fotky-z-promocie.read-fotky-z-promocie.questions.4.options": {
+    "en": [
+      "At the ceremony she was unsure; now she believes she'll manage.",
+      "At the ceremony she was sure; now she has doubts.",
+      "She has never had any doubts."
+    ],
+    "t": [
+      "ცერემონიაზე დარწმუნებული არ იყო, ახლა კი სჯერა, რომ შეძლებს.",
+      "ცერემონიაზე დარწმუნებული იყო, ახლა კი ეჭვი ეპარება.",
+      "ეჭვი არასდროს ჰქონია."
+    ]
+  },
   "b1-u1-l3.titleEn": {
     "en": "An article for Bodka",
     "t": "სტატია ჟურნალ „ბოდკასთვის“"
@@ -1445,6 +1515,84 @@
   "b1-u1-l7.speak-v-juni-mame-statnice.en": {
     "en": "We've got our state exams in June.",
     "t": "ივნისში სახელმწიფო გამოცდები გვაქვს."
+  },
+  "b1-u1-citanie-tri-slova.titleEn": {
+    "en": "Three words",
+    "t": "სამი სიტყვა"
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions": {
+    "en": [
+      "Why didn't Emma know at first that she needed a pass for her coursework before an exam?",
+      "What did Emma think a docent was, and what is a docent really?",
+      "Has Emma taken exams like the state exams in Ireland?",
+      "What will Emma do first in June?",
+      "Did someone help Emma when she was new?",
+      "What is the point of Emma's column?"
+    ],
+    "t": [
+      "რატომ არ იცოდა ემამ თავიდან, რომ გამოცდამდე ჩათვლა სჭირდებოდა?",
+      "ვინ ეგონა ემას დოცენტი და ვინ არის დოცენტი სინამდვილეში?",
+      "ჩაუბარებია ემას ირლანდიაში სახელმწიფო გამოცდების მსგავსი გამოცდები?",
+      "რას გააკეთებს ემა ივნისში პირველ რიგში?",
+      "დაეხმარა ვინმე ემას, როცა ახალი მოსული იყო?",
+      "რა მიზანი აქვს ემას სტატიას?"
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.0.options": {
+    "en": [
+      "Her university in Dublin had exams, but no such passes.",
+      "She had never taken an exam before.",
+      "Lucia told her too late."
+    ],
+    "t": [
+      "დუბლინის უნივერსიტეტში გამოცდები ჰქონდათ, ასეთი ჩათვლები კი არა.",
+      "მანამდე გამოცდა არასდროს ჩაუბარებია.",
+      "ლუციამ ძალიან გვიან უთხრა."
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.1.options": {
+    "en": [
+      "She thought he was a medical doctor; he teaches at the university and does research.",
+      "She thought he taught at a university; he is really a medical doctor.",
+      "She thought he was a student; he is really the dean."
+    ],
+    "t": [
+      "ექიმი ეგონა; სინამდვილეში უნივერსიტეტში ასწავლის და კვლევას აწარმოებს.",
+      "უნივერსიტეტის მასწავლებელი ეგონა; სინამდვილეში ექიმია.",
+      "სტუდენტი ეგონა; სინამდვილეში დეკანია."
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.3.options": {
+    "en": [
+      "Defend her bachelor's thesis",
+      "Take an exam on everything she has learned",
+      "Get her bachelor's title"
+    ],
+    "t": [
+      "საბაკალავრო ნაშრომს დაიცავს",
+      "გამოცდას ჩააბარებს ყველაფერში, რაც ისწავლა",
+      "ბაკალავრის ხარისხს მიიღებს"
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.questions.5.options": {
+    "en": [
+      "To tell new students not to be afraid to ask.",
+      "To explain how exams work in Ireland.",
+      "To say that Slovak universities are too hard."
+    ],
+    "t": [
+      "ახალ სტუდენტებს უთხრას, რომ კითხვის დასმის არ შეეშინდეთ.",
+      "ახსნას, როგორ ტარდება გამოცდები ირლანდიაში.",
+      "თქვას, რომ სლოვაკური უნივერსიტეტები ზედმეტად რთულია."
+    ]
+  },
+  "b1-u1-citanie-tri-slova.read-tri-slova.glosses": {
+    "en": [
+      "luckily (šťastie = luck)"
+    ],
+    "t": [
+      "საბედნიეროდ (šťastie = იღბალი)"
+    ]
   },
   "b1-u1-l8.titleEn": {
     "en": "I'm looking for a job",
@@ -2605,6 +2753,74 @@
   "b1-u1-l12.speak-chcem-sa-zaevidovat.en": {
     "en": "I'd like to register at the job centre.",
     "t": "მინდა, დასაქმების სამსახურში აღრიცხვაზე დავდგე."
+  },
+  "b1-u1-citanie-co-po-promocii.titleEn": {
+    "en": "What comes after graduation?",
+    "t": "დიპლომის აღების შემდეგ რა?"
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
+    "en": [
+      "Did Martina get the job after her first interview?",
+      "How long did Martina wait at the job centre on Monday?",
+      "Why couldn't Martina register on Monday?",
+      "Is Martina confident that she'll find a job?",
+      "According to Martina, what does a student job give you?"
+    ],
+    "t": [
+      "მარტინამ პირველი გასაუბრების შემდეგ სამსახური მიიღო?",
+      "ორშაბათს რამდენ ხანს ელოდა მარტინა დასაქმების სამსახურში?",
+      "რატომ ვერ დადგა მარტინა ორშაბათს აღრიცხვაზე?",
+      "დარწმუნებულია მარტინა, რომ სამსახურს იპოვის?",
+      "მარტინას აზრით, რას აძლევს სტუდენტს დროებითი სამუშაო?"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
+    "en": [
+      "almost two hours",
+      "about ten minutes",
+      "the whole day"
+    ],
+    "t": [
+      "თითქმის ორი საათი",
+      "დაახლოებით ათი წუთი",
+      "მთელი დღე"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
+    "en": [
+      "She didn't have her school-leaving certificate with her.",
+      "She didn't have her ID card with her.",
+      "The job centre was closed."
+    ],
+    "t": [
+      "ატესტატი თან არ ჰქონდა.",
+      "პირადობის მოწმობა თან არ ჰქონდა.",
+      "დასაქმების სამსახური დაკეტილი იყო."
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+    "en": [
+      "money and experience",
+      "money, but no experience",
+      "neither money nor experience"
+    ],
+    "t": [
+      "ფულსაც და გამოცდილებასაც",
+      "ფულს, მაგრამ არა გამოცდილებას",
+      "არც ფულს, არც გამოცდილებას"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
+    "en": [
+      "would advise (poradiť = to give advice)",
+      "a few",
+      "experience: what you learn by doing something yourself"
+    ],
+    "t": [
+      "ურჩევდი (poradiť = რჩევის მიცემა)",
+      "რამდენიმე",
+      "გამოცდილება: ის, რასაც რამის თვითონ კეთებით სწავლობთ"
+    ]
   },
   "b1-u1-viete-kde.titleEn": {
     "en": "Do you know where…?",
@@ -3895,6 +4111,48 @@
       "გაზეთში"
     ]
   },
+  "b1-u1-citanie-list-do-radia.titleEn": {
+    "en": "A letter to the radio station",
+    "t": "წერილი რადიოსადგურს"
+  },
+  "b1-u1-citanie-list-do-radia.read-list-do-radia.questions": {
+    "en": [
+      "How does Martina answer the ad's wish for experience in the field?",
+      "Is Martina still reporting for the student radio?",
+      "Does Martina already know the radio's programmes?",
+      "Martina would like to make interviews like the radio's, with young people from all over Europe. What would help her?"
+    ],
+    "t": [
+      "განცხადებაში წერია, რომ სპეციალობით გამოცდილება სასურველია. როგორ პასუხობს ამას მარტინა?",
+      "ისევ მუშაობს მარტინა რეპორტიორად სტუდენტურ რადიოში?",
+      "იცნობს მარტინა უკვე ამ რადიოს გადაცემებს?",
+      "მარტინას სურს, ამ რადიოს მსგავსად, მთელი ევროპის ახალგაზრდებისგან აიღოს ინტერვიუები. რა დაეხმარება ამაში?"
+    ]
+  },
+  "b1-u1-citanie-list-do-radia.read-list-do-radia.questions.0.options": {
+    "en": [
+      "She has had no job with a contract yet, but she reported for the student radio for two years.",
+      "She has two years' experience with a contract at a radio station.",
+      "She has no experience of radio at all."
+    ],
+    "t": [
+      "შრომითი ხელშეკრულებით ჯერ არ უმუშავია, მაგრამ ორი წელი სტუდენტურ რადიოში რეპორტიორად მუშაობდა.",
+      "რადიოსადგურში შრომითი ხელშეკრულებით მუშაობის ორწლიანი გამოცდილება აქვს.",
+      "რადიოში მუშაობის არანაირი გამოცდილება არ აქვს."
+    ]
+  },
+  "b1-u1-citanie-list-do-radia.read-list-do-radia.questions.3.options": {
+    "en": [
+      "She has made interviews before, also with students from abroad, and she speaks German and English.",
+      "She has worked for a radio station with a contract.",
+      "She studied in Vienna for two years."
+    ],
+    "t": [
+      "ინტერვიუები უკვე აუღია, უცხოელი სტუდენტებისგანაც, და გერმანული და ინგლისური იცის.",
+      "რადიოსადგურში შრომითი ხელშეკრულებით უმუშავია.",
+      "ორი წელი ვენაში სწავლობდა."
+    ]
+  },
   "b1-u1-l17.titleEn": {
     "en": "An interview with Mr Hudák",
     "t": "გასაუბრება ბატონ ჰუდაკთან"
@@ -4250,6 +4508,84 @@
   "b1-u1-l18.speak-dvadsat-deka-sunky.en": {
     "en": "Two hundred grams of ham, please.",
     "t": "ორასი გრამი ლორი, თუ შეიძლება."
+  },
+  "b1-u1-citanie-preco-prave-emma.titleEn": {
+    "en": "Why Emma?",
+    "t": "რატომ მაინცდამაინც ემა?"
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions": {
+    "en": [
+      "Why didn't the man with five years' experience get the job?",
+      "Did Mr Hudák know how the young man in the suit had behaved at reception?",
+      "Why didn't the other woman candidate get the job?",
+      "When did Mr Hudák call Emma, and why then?",
+      "What will Emma write on the form instead of a birth number?",
+      "Does Petra think Emma will make Mr Hudák's days easier?"
+    ],
+    "t": [
+      "რატომ არ აიყვანეს სამსახურში ხუთწლიანი გამოცდილების მქონე კაცი?",
+      "იცოდა ბატონმა ჰუდაკმა, როგორ მოიქცა კოსტიუმიანი ახალგაზრდა კაცი რეცეფციაზე?",
+      "რატომ არ აიყვანეს მეორე ქალი კანდიდატი?",
+      "როდის დაურეკა ბატონმა ჰუდაკმა ემას და რატომ მაშინ?",
+      "რას ჩაწერს ემა ანკეტაში პირადი ნომრის ნაცვლად?",
+      "ფიქრობს პეტრა, რომ ემა ბატონ ჰუდაკს საქმეს გაუადვილებს?"
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.0.options": {
+    "en": [
+      "He wanted full-time work and twice the pay, but the job is twenty hours a week.",
+      "He hadn't greeted Petra at reception.",
+      "He could only start in January."
+    ],
+    "t": [
+      "სრულ განაკვეთზე მუშაობა და ორჯერ მეტი ხელფასი უნდოდა, სამუშაო კი კვირაში ოცი საათია.",
+      "რეცეფციაზე პეტრას არ მიესალმა.",
+      "მუშაობის დაწყება მხოლოდ იანვარში შეეძლო."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.2.options": {
+    "en": [
+      "She could only start in January, and Mr Hudák needs someone now.",
+      "She wanted to earn twice as much.",
+      "She hadn't greeted Petra at reception."
+    ],
+    "t": [
+      "მუშაობის დაწყება მხოლოდ იანვარში შეეძლო, ბატონ ჰუდაკს კი ვინმე ახლავე სჭირდება.",
+      "ორჯერ მეტის გამომუშავება უნდოდა.",
+      "რეცეფციაზე პეტრას არ მიესალმა."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.3.options": {
+    "en": [
+      "On Wednesday: he was afraid someone else would take her on.",
+      "On Friday, as he had told her.",
+      "On Thursday, when she came to sign her contract."
+    ],
+    "t": [
+      "ოთხშაბათს: ეშინოდა, რომ სხვა ვინმე აიყვანდა სამსახურში.",
+      "პარასკევს, როგორც უთხრა.",
+      "ხუთშაბათს, როცა ხელშეკრულების მოსაწერად მოვიდა."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.questions.4.options": {
+    "en": [
+      "Her passport number",
+      "Her account number",
+      "Nothing: she'll leave it empty."
+    ],
+    "t": [
+      "პასპორტის ნომერს",
+      "ანგარიშის ნომერს",
+      "არაფერს: ცარიელს დატოვებს."
+    ]
+  },
+  "b1-u1-citanie-preco-prave-emma.read-preco-prave-emma.glosses": {
+    "en": [
+      "parental (na rodičovskej dovolenke = on parental leave)"
+    ],
+    "t": [
+      "მშობლის (na rodičovskej dovolenke = დეკრეტულ შვებულებაში)"
+    ]
   },
   "b1-u1-l19.titleEn": {
     "en": "At the foreign police",
@@ -4786,6 +5122,72 @@
     "en": "What's your account number?",
     "t": "რა არის თქვენი ანგარიშის ნომერი?"
   },
+  "b1-u1-citanie-email-martine.titleEn": {
+    "en": "An e-mail to Martina",
+    "t": "მეილი მარტინას"
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions": {
+    "en": [
+      "How much did Emma change in Martina's cover letter?",
+      "Was Emma the only woman Mr Hudák invited for an interview?",
+      "Was Emma nervous before her interview?",
+      "How long did Emma wait for Mr Hudák's answer after her interview?",
+      "Who waited longer at an office?",
+      "Does Emma already know when Martina's interview is?"
+    ],
+    "t": [
+      "რამდენი რამ შეცვალა ემამ მარტინას სამოტივაციო წერილში?",
+      "ემა ერთადერთი ქალი იყო, ვინც ბატონმა ჰუდაკმა გასაუბრებაზე დაიბარა?",
+      "ღელავდა ემა გასაუბრების წინ?",
+      "გასაუბრების შემდეგ რამდენ ხანს ელოდა ემა ბატონ ჰუდაკის პასუხს?",
+      "ვინ ელოდა უფრო დიდხანს დაწესებულებაში?",
+      "ემამ უკვე იცის, როდის აქვს მარტინას გასაუბრება?"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
+    "en": [
+      "only two words",
+      "almost all of it",
+      "nothing at all"
+    ],
+    "t": [
+      "მხოლოდ ორი სიტყვა",
+      "თითქმის ყველაფერი",
+      "საერთოდ არაფერი"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
+    "en": [
+      "about a day",
+      "until Friday",
+      "a whole week"
+    ],
+    "t": [
+      "დაახლოებით ერთი დღე",
+      "პარასკევამდე",
+      "მთელი კვირა"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
+    "en": [
+      "Martina, at the job centre",
+      "Emma, at the foreign police",
+      "Neither: they waited just as long"
+    ],
+    "t": [
+      "მარტინა, დასაქმების სამსახურში",
+      "ემა, უცხოელთა პოლიციაში",
+      "არც ერთი: ორივე ერთნაირ ხანს ელოდა"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.glosses": {
+    "en": [
+      "parental (na rodičovskej dovolenke = on parental leave)"
+    ],
+    "t": [
+      "მშობლის (na rodičovskej dovolenke = დეკრეტულ შვებულებაში)"
+    ]
+  },
   "b1-u1-l21.titleEn": {
     "en": "Review",
     "t": "გამეორება"
@@ -4981,140 +5383,6 @@
       "რომ კავშირზე იყოს.",
       "რომ რადიოში დარეკოს.",
       "რომ ოფისში მოვიდეს."
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.titleEn": {
-    "en": "What comes after graduation?",
-    "t": "დიპლომის აღების შემდეგ რა?"
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
-    "en": [
-      "Did Martina get the job after her first interview?",
-      "How long did Martina wait at the job centre on Monday?",
-      "Why couldn't Martina register on Monday?",
-      "Is Martina confident that she'll find a job?",
-      "According to Martina, what does a student job give you?"
-    ],
-    "t": [
-      "მარტინამ პირველი გასაუბრების შემდეგ სამსახური მიიღო?",
-      "ორშაბათს რამდენ ხანს ელოდა მარტინა დასაქმების სამსახურში?",
-      "რატომ ვერ დადგა მარტინა ორშაბათს აღრიცხვაზე?",
-      "დარწმუნებულია მარტინა, რომ სამსახურს იპოვის?",
-      "მარტინას აზრით, რას აძლევს სტუდენტს დროებითი სამუშაო?"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
-    "en": [
-      "almost two hours",
-      "about ten minutes",
-      "the whole day"
-    ],
-    "t": [
-      "თითქმის ორი საათი",
-      "დაახლოებით ათი წუთი",
-      "მთელი დღე"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
-    "en": [
-      "She didn't have her school-leaving certificate with her.",
-      "She didn't have her ID card with her.",
-      "The job centre was closed."
-    ],
-    "t": [
-      "ატესტატი თან არ ჰქონდა.",
-      "პირადობის მოწმობა თან არ ჰქონდა.",
-      "დასაქმების სამსახური დაკეტილი იყო."
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
-    "en": [
-      "money and experience",
-      "money, but no experience",
-      "neither money nor experience"
-    ],
-    "t": [
-      "ფულსაც და გამოცდილებასაც",
-      "ფულს, მაგრამ არა გამოცდილებას",
-      "არც ფულს, არც გამოცდილებას"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
-    "en": [
-      "would advise (poradiť = to give advice)",
-      "a few",
-      "experience: what you learn by doing something yourself"
-    ],
-    "t": [
-      "ურჩევდი (poradiť = რჩევის მიცემა)",
-      "რამდენიმე",
-      "გამოცდილება: ის, რასაც რამის თვითონ კეთებით სწავლობთ"
-    ]
-  },
-  "b1-u1-citanie-email-martine.titleEn": {
-    "en": "An e-mail to Martina",
-    "t": "მეილი მარტინას"
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions": {
-    "en": [
-      "How much did Emma change in Martina's cover letter?",
-      "Was Emma the only woman Mr Hudák invited for an interview?",
-      "Was Emma nervous before her interview?",
-      "How long did Emma wait for Mr Hudák's answer after her interview?",
-      "Who waited longer at an office?",
-      "Does Emma already know when Martina's interview is?"
-    ],
-    "t": [
-      "რამდენი რამ შეცვალა ემამ მარტინას სამოტივაციო წერილში?",
-      "ემა ერთადერთი ქალი იყო, ვინც ბატონმა ჰუდაკმა გასაუბრებაზე დაიბარა?",
-      "ღელავდა ემა გასაუბრების წინ?",
-      "გასაუბრების შემდეგ რამდენ ხანს ელოდა ემა ბატონ ჰუდაკის პასუხს?",
-      "ვინ ელოდა უფრო დიდხანს დაწესებულებაში?",
-      "ემამ უკვე იცის, როდის აქვს მარტინას გასაუბრება?"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
-    "en": [
-      "only two words",
-      "almost all of it",
-      "nothing at all"
-    ],
-    "t": [
-      "მხოლოდ ორი სიტყვა",
-      "თითქმის ყველაფერი",
-      "საერთოდ არაფერი"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
-    "en": [
-      "about a day",
-      "until Friday",
-      "a whole week"
-    ],
-    "t": [
-      "დაახლოებით ერთი დღე",
-      "პარასკევამდე",
-      "მთელი კვირა"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
-    "en": [
-      "Martina, at the job centre",
-      "Emma, at the foreign police",
-      "Neither: they waited just as long"
-    ],
-    "t": [
-      "მარტინა, დასაქმების სამსახურში",
-      "ემა, უცხოელთა პოლიციაში",
-      "არც ერთი: ორივე ერთნაირ ხანს ელოდა"
-    ]
-  },
-  "b1-u1-citanie-email-martine.read-email-martine.glosses": {
-    "en": [
-      "parental (na rodičovskej dovolenke = on parental leave)"
-    ],
-    "t": [
-      "მშობლის (na rodičovskej dovolenke = დეკრეტულ შვებულებაში)"
     ]
   }
 }

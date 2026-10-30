@@ -432,6 +432,50 @@
       "ოთხვარსკვლავიანი სასტუმრო"
     ]
   },
+  "b1-u5-citanie-nieco-netypicke.titleEn": {
+    "en": "Something unusual",
+    "t": "რაღაც უჩვეულო"
+  },
+  "b1-u5-citanie-nieco-netypicke.read-nieco-netypicke.questions": {
+    "en": [
+      "Does the week in the Low Tatras cost less per person than the week in the castle?",
+      "Why didn't they take the week in the castle?",
+      "Does Marek get the unusual holiday he wanted, in the end?",
+      "How will they get to the hotel?",
+      "Was Marek right that Veronika needed a rest more than anything?"
+    ],
+    "t": [
+      "დაბალ ტატრებში კვირა ერთ ადამიანზე უფრო იაფი ჯდება, ვიდრე კვირა ციხესიმაგრეში?",
+      "რატომ არ აირჩიეს კვირა ციხესიმაგრეში?",
+      "საბოლოოდ ექნება მარეკს ის უჩვეულო დასვენება, რომელიც უნდოდა?",
+      "როგორ მივლენ სასტუმრომდე?",
+      "მართალი იყო მარეკი, რომ ვერონიკას ყველაზე მეტად დასვენება სჭირდებოდა?"
+    ]
+  },
+  "b1-u5-citanie-nieco-netypicke.read-nieco-netypicke.questions.1.options": {
+    "en": [
+      "Veronika wasn't sure they could afford it, and Marek put her rest first.",
+      "The agent said it was too expensive for them.",
+      "Marek didn't like the idea."
+    ],
+    "t": [
+      "ვერონიკა დარწმუნებული არ იყო, რომ ამის საშუალება ჰქონდათ, მარეკმა კი მისი დასვენება დააყენა წინა პლანზე.",
+      "აგენტმა თქვა, რომ მათთვის ძალიან ძვირი იყო.",
+      "მარეკს იდეა არ მოეწონა."
+    ]
+  },
+  "b1-u5-citanie-nieco-netypicke.read-nieco-netypicke.questions.3.options": {
+    "en": [
+      "By train, on their own: the journey isn't included in the price.",
+      "By the agency's bus: the journey is included in the price.",
+      "In Marek's car: the hotel is in a forest."
+    ],
+    "t": [
+      "მატარებლით, თავად: მგზავრობა ფასში არ შედის.",
+      "სააგენტოს ავტობუსით: მგზავრობა ფასში შედის.",
+      "მარეკის მანქანით: სასტუმრო ტყეშია."
+    ]
+  },
   "b1-u5-l3.titleEn": {
     "en": "Off to the seaside",
     "t": "ზღვაზე მივდივართ"
@@ -1286,6 +1330,76 @@
       "ენერგიის დაზოგვა",
       "ბუნების დაცვა",
       "ჰაერის დაბინძურება"
+    ]
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.titleEn": {
+    "en": "What can I do?",
+    "t": "მე რა შემიძლია გავაკეთო?"
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.read-co-mozem-urobit-ja.questions": {
+    "en": [
+      "Why didn't Lucia sort her rubbish in the dorm?",
+      "How did Lucia and Emma start sorting their rubbish?",
+      "Lucia's classmate thinks living green is expensive. Does Lucia agree?",
+      "What does Lucia say to her classmate's question?",
+      "What does Lucia ask her readers to do?",
+      "Has Lucia's classmate changed his mind?"
+    ],
+    "t": [
+      "რატომ არ ახარისხებდა ლუცია ნაგავს საერთო საცხოვრებელში?",
+      "როგორ დაიწყეს ლუციამ და ემამ ნაგვის დახარისხება?",
+      "ლუციას თანაკურსელი ფიქრობს, რომ ეკოლოგიური ცხოვრება ძვირია. ეთანხმება ლუცია?",
+      "რას პასუხობს ლუცია თანაკურსელის კითხვას?",
+      "რას სთხოვს ლუცია მკითხველებს?",
+      "შეიცვალა ლუციას თანაკურსელმა აზრი?"
+    ]
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.read-co-mozem-urobit-ja.questions.0.options": {
+    "en": [
+      "There was only one bin there for everything.",
+      "Pani Bednárová didn't want her to.",
+      "She sorted it, but nobody else did."
+    ],
+    "t": [
+      "იქ ყველაფრისთვის მხოლოდ ერთი კონტეინერი იყო.",
+      "ქალბატონ ბედნაროვას არ უნდოდა.",
+      "ახარისხებდა, მაგრამ სხვა არავინ."
+    ]
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.read-co-mozem-urobit-ja.questions.1.options": {
+    "en": [
+      "Pani Bednárová found plastic bottles in their rubbish and showed them the bins; they laughed at first, but they sort now.",
+      "They started on their own as soon as they moved into the flat.",
+      "Lucia learnt it in the dorm and taught Emma."
+    ],
+    "t": [
+      "ქალბატონმა ბედნაროვამ მათ ნაგავში პლასტმასის ბოთლები იპოვა და კონტეინერები აჩვენა; ჯერ იცინოდნენ, ახლა კი ახარისხებენ.",
+      "ბინაში გადასვლისთანავე თავად დაიწყეს.",
+      "ლუციამ ეს საერთო საცხოვრებელში ისწავლა და ემას ასწავლა."
+    ]
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.read-co-mozem-urobit-ja.questions.3.options": {
+    "en": [
+      "One student won't change the climate, but if all students did something, it would add up.",
+      "He's right: one student can't do anything, so there's no point in trying.",
+      "Only people who live in a dorm can do something."
+    ],
+    "t": [
+      "ერთი სტუდენტი კლიმატს ვერ შეცვლის, მაგრამ ყველა სტუდენტი რომ რამეს აკეთებდეს, ეს ბევრი იქნებოდა.",
+      "მართალია: ერთ სტუდენტს არაფრის გაკეთება არ შეუძლია, ამიტომ ცდას აზრი არ აქვს.",
+      "რაღაცის გაკეთება მხოლოდ საერთო საცხოვრებელში მცხოვრებლებს შეუძლიათ."
+    ]
+  },
+  "b1-u5-citanie-co-mozem-urobit-ja.read-co-mozem-urobit-ja.questions.4.options": {
+    "en": [
+      "Try it themselves for a month and write to the magazine about how it went.",
+      "Write to her classmate and change his mind.",
+      "Move out of the dorm into a flat."
+    ],
+    "t": [
+      "ერთი თვე თავად სცადონ და ჟურნალს მისწერონ, როგორ გამოუვიდათ.",
+      "მის თანაკურსელს მისწერონ და აზრი შეაცვლევინონ.",
+      "საერთო საცხოვრებლიდან ბინაში გადავიდნენ."
     ]
   },
   "b1-u5-l7.titleEn": {
@@ -2479,6 +2593,64 @@
     "en": "We were wet, but happy.",
     "t": "სველები ვიყავით, მაგრამ ბედნიერები."
   },
+  "b1-u5-citanie-sobota-na-chlebe.titleEn": {
+    "en": "Saturday on Chleb",
+    "t": "შაბათი ხლებზე"
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions": {
+    "en": [
+      "Tomáš had told everyone to bring walking boots, water and a jacket. Which of them did Bara bring?",
+      "Bara said she wasn't thirsty. Did that turn out to be true?",
+      "Did Bara fall asleep on the drive home?",
+      "Why has Bara got a red nose?",
+      "Does Bara want to go hiking again?",
+      "Who wasn't on the hike?"
+    ],
+    "t": [
+      "ტომაშმა ყველას უთხრა, სალაშქრო ფეხსაცმელი, წყალი და ქურთუკი წამოეღოთ. ამათგან რა წამოიღო ბარამ?",
+      "ბარამ თქვა, რომ არ სწყურია. მართალი აღმოჩნდა?",
+      "ჩაეძინა ბარას მანქანაში სახლისკენ მიმავალ გზაზე?",
+      "რატომ აქვს ბარას წითელი ცხვირი?",
+      "უნდა ბარას კიდევ ლაშქრობაზე წასვლა?",
+      "ვინ არ იყო ლაშქრობაზე?"
+    ]
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.0.options": {
+    "en": [
+      "None of them.",
+      "Only the water.",
+      "Only the jacket."
+    ],
+    "t": [
+      "არაფერი.",
+      "მხოლოდ წყალი.",
+      "მხოლოდ ქურთუკი."
+    ]
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.3.options": {
+    "en": [
+      "She laughed off Marek's advice and got sunburnt.",
+      "She was so cold at the top.",
+      "She put on too much sun cream."
+    ],
+    "t": [
+      "მარეკის რჩევა სიცილით უგულებელყო და მზეზე დაიწვა.",
+      "მწვერვალზე ძალიან შესცივდა.",
+      "ზედმეტად ბევრი მზისგან დამცავი კრემი წაისვა."
+    ]
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.5.options": {
+    "en": [
+      "Lucia",
+      "Marek",
+      "Emma"
+    ],
+    "t": [
+      "ლუცია",
+      "მარეკი",
+      "ემა"
+    ]
+  },
   "b1-u5-l11.titleEn": {
     "en": "The genitive plural at work",
     "t": "genitív მრავლობითი პრაქტიკაში"
@@ -3044,6 +3216,50 @@
   "b1-u5-l12.speak-v-meste-je-malo.en": {
     "en": "There are few car parks in town.",
     "t": "ქალაქში ცოტა ავტოსადგომია."
+  },
+  "b1-u5-citanie-leto-v-chorvatsku.titleEn": {
+    "en": "Summer in Croatia",
+    "t": "ზაფხული ხორვატიაში"
+  },
+  "b1-u5-citanie-leto-v-chorvatsku.read-leto-v-chorvatsku.questions": {
+    "en": [
+      "Does the cheapest offer for two people suit both girls?",
+      "Would a week at the hotel near Split cost the two of them more than they can spend on a place to stay?",
+      "Which offer meets all their wishes?",
+      "How can the girls see Dubrovník without the sightseeing tour?"
+    ],
+    "t": [
+      "ორი ადამიანისთვის ყველაზე იაფი შეთავაზება ორივე გოგოს აწყობს?",
+      "სპლიტთან ახლოს სასტუმროში ერთი კვირა ორივეს იმაზე მეტი დაუჯდებოდა, რისი დახარჯვაც საცხოვრებელზე შეუძლიათ?",
+      "რომელი შეთავაზება აკმაყოფილებს მათ ყველა სურვილს?",
+      "როგორ შეუძლიათ გოგოებს დუბროვნიკის ნახვა შემეცნებითი ტურის გარეშე?"
+    ]
+  },
+  "b1-u5-citanie-leto-v-chorvatsku.read-leto-v-chorvatsku.questions.2.options": {
+    "en": [
+      "the holiday flats near Dubrovník",
+      "the hotel near Split",
+      "the campsite on the island",
+      "the sightseeing tour"
+    ],
+    "t": [
+      "აპარტამენტები დუბროვნიკთან ახლოს",
+      "სასტუმრო სპლიტთან ახლოს",
+      "კემპინგი კუნძულზე",
+      "შემეცნებითი ტური"
+    ]
+  },
+  "b1-u5-citanie-leto-v-chorvatsku.read-leto-v-chorvatsku.questions.3.options": {
+    "en": [
+      "On a day trip sold by the rep at the holiday flats.",
+      "They can't: only the tour goes there.",
+      "On the tour after all: it costs less than they can spend."
+    ],
+    "t": [
+      "ერთდღიანი ექსკურსიით, რომელსაც აპარტამენტებთან სააგენტოს წარმომადგენელი ყიდის.",
+      "ვერ ნახავენ: იქ მხოლოდ ტური მიდის.",
+      "მაინც ტურით: ის იმაზე იაფია, რისი დახარჯვაც შეუძლიათ."
+    ]
   },
   "b1-u5-l13.titleEn": {
     "en": "Counting people",
@@ -4077,6 +4293,34 @@
   "b1-u5-l16.speak-posielame-vam-srdecny.en": {
     "en": "Warmest greetings to you all!",
     "t": "გულითად მოკითხვას გიგზავნით!"
+  },
+  "b1-u5-citanie-pohladnica-z-hor.titleEn": {
+    "en": "A postcard from the mountains",
+    "t": "ღია ბარათი მთებიდან"
+  },
+  "b1-u5-citanie-pohladnica-z-hor.read-pohladnica-z-hor.questions": {
+    "en": [
+      "Has reception kept its word about the pool?",
+      "Did Veronika get her way about how they went up the mountain?",
+      "What does each of them say about the other?"
+    ],
+    "t": [
+      "შეასრულა რეცეფციამ აუზთან დაკავშირებული დანაპირები?",
+      "მთაზე ასვლისას ვერონიკამ თავისი გაიტანა?",
+      "რას ამბობს თითოეული მეორეზე?"
+    ]
+  },
+  "b1-u5-citanie-pohladnica-z-hor.read-pohladnica-z-hor.questions.2.options": {
+    "en": [
+      "Each says the other can't stop thinking about work.",
+      "Each says the other is having a proper rest.",
+      "Veronika says Marek is still thinking about his kitchen; Marek says she has really forgotten the hospital."
+    ],
+    "t": [
+      "თითოეული ამბობს, რომ მეორეს სამსახური თავიდან არ ამოსდის.",
+      "თითოეული ამბობს, რომ მეორე კარგად ისვენებს.",
+      "ვერონიკა ამბობს, რომ მარეკი ისევ თავის სამზარეულოზე ფიქრობს; მარეკი ამბობს, რომ მას საავადმყოფო მართლა დაავიწყდა."
+    ]
   },
   "b1-u5-l17.titleEn": {
     "en": "Whose? Two ways to say it",
@@ -5575,6 +5819,64 @@
     "en": "They promised us a pool, but the reality was different.",
     "t": "აუზს დაგვპირდნენ, მაგრამ რეალობა სხვანაირი იყო."
   },
+  "b1-u5-citanie-ako-to-dopadlo.titleEn": {
+    "en": "How it turned out",
+    "t": "როგორ დამთავრდა"
+  },
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions": {
+    "en": [
+      "Did the pool open later in the week, as reception kept saying it would?",
+      "Why didn't they move to a quieter room?",
+      "Why isn't the missed connection the travel agency's fault?",
+      "Did the agency pay back more than the massages had cost them?",
+      "What did Marek think of the complaint?",
+      "Does Veronika's advice about photos come from her own complaint?"
+    ],
+    "t": [
+      "გაიხსნა აუზი მოგვიანებით, იმავე კვირაში, როგორც რეცეფციაზე სულ ამბობდნენ?",
+      "რატომ არ გადავიდნენ უფრო წყნარ ოთახში?",
+      "რატომ არ არის სააგენტოს ბრალი, რომ შემდეგ მატარებელს ვერ მიუსწრეს?",
+      "დაუბრუნა სააგენტომ იმაზე მეტი, ვიდრე მასაჟში გადაიხადეს?",
+      "რას ფიქრობდა მარეკი საჩივარზე?",
+      "ფოტოებზე ვერონიკას რჩევა მისივე საჩივრის გამოცდილებიდან მოდის?"
+    ]
+  },
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.1.options": {
+    "en": [
+      "Reception said no other room was free.",
+      "They didn't ask for one.",
+      "The quieter rooms cost extra."
+    ],
+    "t": [
+      "რეცეფციაზე უთხრეს, რომ სხვა ოთახი თავისუფალი არ იყო.",
+      "არ უთხოვიათ.",
+      "უფრო წყნარ ოთახებში დამატებით უნდა გადაეხადათ."
+    ]
+  },
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.2.options": {
+    "en": [
+      "They had arranged the journey themselves.",
+      "The travel agency had booked the train for them.",
+      "They caught the connection in the end."
+    ],
+    "t": [
+      "მგზავრობა თვითონ მოაგვარეს.",
+      "ტურისტულმა სააგენტომ მათთვის მატარებლის ბილეთები დაჯავშნა.",
+      "ბოლოს მაინც მიუსწრეს შემდეგ მატარებელს."
+    ]
+  },
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.4.options": {
+    "en": [
+      "That it was pointless; now he says it was his idea.",
+      "That it was his idea from the start.",
+      "That it was pointless, and he still thinks so."
+    ],
+    "t": [
+      "რომ აზრი არ ჰქონდა; ახლა კი ამბობს, რომ ეს მისი იდეა იყო.",
+      "რომ თავიდანვე მისი იდეა იყო.",
+      "რომ აზრი არ ჰქონდა, და დღემდე ასე ფიქრობს."
+    ]
+  },
   "b1-u5-l23.titleEn": {
     "en": "Review",
     "t": "გამეორება"
@@ -5748,122 +6050,6 @@
       "ტომაში კომპიუტერებში კარგად ერკვევა.",
       "ტომაში კომპიუტერებზეა დამოკიდებული.",
       "ტომაშმა კომპიუტერებზე უარი თქვა."
-    ]
-  },
-  "b1-u5-citanie-sobota-na-chlebe.titleEn": {
-    "en": "Saturday on Chleb",
-    "t": "შაბათი ხლებზე"
-  },
-  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions": {
-    "en": [
-      "Tomáš had told everyone to bring walking boots, water and a jacket. Which of them did Bara bring?",
-      "Bara said she wasn't thirsty. Did that turn out to be true?",
-      "Did Bara fall asleep on the drive home?",
-      "Why has Bara got a red nose?",
-      "Does Bara want to go hiking again?",
-      "Who wasn't on the hike?"
-    ],
-    "t": [
-      "ტომაშმა ყველას უთხრა, სალაშქრო ფეხსაცმელი, წყალი და ქურთუკი წამოეღოთ. ამათგან რა წამოიღო ბარამ?",
-      "ბარამ თქვა, რომ არ სწყურია. მართალი აღმოჩნდა?",
-      "ჩაეძინა ბარას მანქანაში სახლისკენ მიმავალ გზაზე?",
-      "რატომ აქვს ბარას წითელი ცხვირი?",
-      "უნდა ბარას კიდევ ლაშქრობაზე წასვლა?",
-      "ვინ არ იყო ლაშქრობაზე?"
-    ]
-  },
-  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.0.options": {
-    "en": [
-      "None of them.",
-      "Only the water.",
-      "Only the jacket."
-    ],
-    "t": [
-      "არაფერი.",
-      "მხოლოდ წყალი.",
-      "მხოლოდ ქურთუკი."
-    ]
-  },
-  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.3.options": {
-    "en": [
-      "She laughed off Marek's advice and got sunburnt.",
-      "She was so cold at the top.",
-      "She put on too much sun cream."
-    ],
-    "t": [
-      "მარეკის რჩევა სიცილით უგულებელყო და მზეზე დაიწვა.",
-      "მწვერვალზე ძალიან შესცივდა.",
-      "ზედმეტად ბევრი მზისგან დამცავი კრემი წაისვა."
-    ]
-  },
-  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.5.options": {
-    "en": [
-      "Lucia",
-      "Marek",
-      "Emma"
-    ],
-    "t": [
-      "ლუცია",
-      "მარეკი",
-      "ემა"
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.titleEn": {
-    "en": "How it turned out",
-    "t": "როგორ დამთავრდა"
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions": {
-    "en": [
-      "Did the pool open later in the week, as reception kept saying it would?",
-      "Why didn't they move to a quieter room?",
-      "Why isn't the missed connection the travel agency's fault?",
-      "Did the agency pay back more than the massages had cost them?",
-      "What did Marek think of the complaint?",
-      "Does Veronika's advice about photos come from her own complaint?"
-    ],
-    "t": [
-      "გაიხსნა აუზი მოგვიანებით, იმავე კვირაში, როგორც რეცეფციაზე სულ ამბობდნენ?",
-      "რატომ არ გადავიდნენ უფრო წყნარ ოთახში?",
-      "რატომ არ არის სააგენტოს ბრალი, რომ შემდეგ მატარებელს ვერ მიუსწრეს?",
-      "დაუბრუნა სააგენტომ იმაზე მეტი, ვიდრე მასაჟში გადაიხადეს?",
-      "რას ფიქრობდა მარეკი საჩივარზე?",
-      "ფოტოებზე ვერონიკას რჩევა მისივე საჩივრის გამოცდილებიდან მოდის?"
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.1.options": {
-    "en": [
-      "Reception said no other room was free.",
-      "They didn't ask for one.",
-      "The quieter rooms cost extra."
-    ],
-    "t": [
-      "რეცეფციაზე უთხრეს, რომ სხვა ოთახი თავისუფალი არ იყო.",
-      "არ უთხოვიათ.",
-      "უფრო წყნარ ოთახებში დამატებით უნდა გადაეხადათ."
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.2.options": {
-    "en": [
-      "They had arranged the journey themselves.",
-      "The travel agency had booked the train for them.",
-      "They caught the connection in the end."
-    ],
-    "t": [
-      "მგზავრობა თვითონ მოაგვარეს.",
-      "ტურისტულმა სააგენტომ მათთვის მატარებლის ბილეთები დაჯავშნა.",
-      "ბოლოს მაინც მიუსწრეს შემდეგ მატარებელს."
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.4.options": {
-    "en": [
-      "That it was pointless; now he says it was his idea.",
-      "That it was his idea from the start.",
-      "That it was pointless, and he still thinks so."
-    ],
-    "t": [
-      "რომ აზრი არ ჰქონდა; ახლა კი ამბობს, რომ ეს მისი იდეა იყო.",
-      "რომ თავიდანვე მისი იდეა იყო.",
-      "რომ აზრი არ ჰქონდა, და დღემდე ასე ფიქრობს."
     ]
   }
 }

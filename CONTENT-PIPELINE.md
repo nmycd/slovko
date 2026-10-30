@@ -205,8 +205,8 @@ and dictations only, and memorize rounds appear nowhere else.
 
 > **Tentative.** A design from October 2026. A1 unit 7's end text is open to every
 > learner; A1's other texts (thirty-nine, four a unit), A2's (fifty, five a unit)
-> and B1's are drafts waiting for the owner's approval. Expect the rules below to
-> change.
+> and B1's (sixty, six a unit) are drafts waiting for the owner's approval. Expect
+> the rules below to change.
 
 The textbook ends most lessons with a text to read and questions about it
 ("Čítajte a odpovedajte": A1 lesson 7 has a singer's day and ten yes/no items).
@@ -563,6 +563,31 @@ Both second readers changed no English, so the translations stood. They fixed
 Slovak that came before its lesson (a perfective present for a habit, numbers
 unit 10 teaches) and a plot detail the lessons tell otherwise. B1's texts aren't
 voiced yet.
+
+On 30 October 2026 forty more were added, four a unit, to six a unit, every
+question drawing on more than one sentence (often a paragraph or the whole text):
+
+| Unit | New texts (after which lesson) |
+| --- | --- |
+| 1 | Fotky z promócie: Lucia's post with comments (l2); Tri slová: Emma's column on the final year (l7); List do rádia: Martina's cover letter (l16); Prečo práve Emma?: Hudák and Petra at reception (l18) |
+| 2 | Obhliadka v Rači: the viewing (l4); Bývanie pre študentov: housing ads and wishes (l8); Správa a lístok: the dripping tap, a message and a note (l13); Odpoveď z Košíc: Tomáš's e-mail (l17) |
+| 3 | Ďakujem za sobotu: Petra's thanks for the party (urazit-sa); Kto u vás robí domáce práce?: a Bodka poll (nazory); Na zápase: Samko's match (sport); Najlepší večierok?: the office party by e-mail (co-tym-chces-povedat) |
+| 4 | Po nočnej: Veronika's column (l8); Nedeľa v Rači: Tomáš's Sundays then and now (l14); Som proti: Kristína's side of the vote (l17); Víkend v horách: a review of the team-building (l22) |
+| 5 | Niečo netypické: at the travel agency (l2); Čo môžem urobiť ja?: Lucia on the planet (l6); Leto v Chorvátsku: a catalogue page with notes (l12); Pohľadnica z hôr: Veronika's postcard (l16) |
+| 6 | Recenzie: a shop's reviews and replies (l3); Inštruktor píše: Lucia's driving instructor's blog (l9); Časy sa menia: a doctor and a teacher, then and now (l11); Podnikateľský plán: Marek's bistro plan (l22) |
+| 7 | Večer v piatom rade: the premiere from the audience (l6); Cudzinka doma: a film review with comments (l9); List do redakcie: pani Bednárová writes to Bodka (l18); Staré fotky: who's in the photo (l22) |
+| 8 | Telefonát do Žiliny: Lucia and her mum (l2); Výpoveď svedkyne: the statement as written (l5); Jeden súd, dva články: a tabloid and a serious report (l11); Starý film, nový divák: Tomáš's film review (l17) |
+| 9 | Dve republiky: Emma's seminar handout (l7); Chodíte voliť?: a post with comments (l10); Pri mikrofóne: the candidates on the radio (l16); Oznam o voľbách: polling hours and rules (l18) |
+| 10 | Cesta do Žiliny: the Šimkos drive home (l2); Kam na výlet?: a guesthouse's tip sheet (l9); List od babky: babka's recipe for Marek (l16); Aký je typický Slovák?: Emma's column (l21) |
+
+The four second readers found Slovak taught later than its place (všetko, čo; až for
+"as many as"; zase for "in turn"; tiež after a negative; smiať sa with the dative),
+plot slips across the writers' texts (a viewing dated after an e-mail that already
+discusses the mortgage, a post's time of day, a ticket a day out in an e-mail
+written the morning after), and
+questions that one sentence still answered; they reworked those. The older "Sedem
+hlasov" moved its radio interview from Thursday to Wednesday, out of the 48 hours
+of election silence.
 
 Open:
 - "Listen" on phones: a browser may refuse a clip started after the one before
