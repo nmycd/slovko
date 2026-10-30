@@ -304,8 +304,9 @@ function Player({
     if (first) logAnswer(r, answer, tiles);
     if (r.skipped) return;
     if (!item.retry && first) {
-      stats.current.graded++;
-      if (r.correct) stats.current.right++;
+      // A reading text counts each of its questions, not all-or-nothing.
+      stats.current.graded += r.tally?.total ?? 1;
+      stats.current.right += r.tally ? r.tally.right : r.correct ? 1 : 0;
     }
     // Mistakes come back once at the end of the lesson.
     if (!r.correct && !item.retry && !queue.some((q) => q.key === `${item.key}r`)) {
