@@ -17,7 +17,7 @@
 //      their markers (needs the local inventory).
 //   4. Checklist: the outside standard's items, each where the level says it's taught.
 //   5. Reading texts: each word of a text taught before it, or from the book's glossary
-//      and glossed.
+//      and glossed; at least 80 % of its distinct words taught.
 //
 // The inventory is derived from a copyrighted book, so it lives in git-ignored
 // research/ and may be missing: then 1 and 3 are skipped with a note. Exits with
@@ -36,6 +36,8 @@ import { levelRows, markerTexts, norm, strip, tokens, vocabTexts, type Row } fro
 const FIELD_MIN = 0.7;
 /** Per-unit glossary fields with fewer entries than this aren't flagged: one word would swing them 25 %+. */
 const FIELD_MIN_ENTRIES = 4;
+/** A reading text whose distinct words are taught before it below this share is flagged (the owner's "80 %"). */
+const READ_MIN = 0.8;
 
 const { files, rest: args } = courseArg();
 const flagValue = (name: string) => {
@@ -686,7 +688,8 @@ heading("5. Reading texts: each word taught before the text, or from the book's 
                 `${w} isn't taught before it${from}${isTaught(metAs(met, w)) ? " (only in a note)" : ""}: ` +
                   (!haveInventory || inGlossary(u.number, w) ? "gloss it" : "not in the book's glossary either"),
               );
-            else if (glossed.has(w) && haveInventory && !inGlossary(u.number, w))
+            // Only a new word needs the book's glossary; one taught in another form is glossed by choice.
+            else if (glossed.has(w) && haveInventory && !isTaught(before) && !inGlossary(u.number, w))
               problems.push(`${w} is glossed, but not in the book's glossary up to this unit`);
             else if (glossed.has(w))
               shownGlossed.push(
@@ -699,11 +702,17 @@ heading("5. Reading texts: each word taught before the text, or from the book's 
                       : `${w} (${before.stem} taught before, unverified)`,
               );
           }
+          const taughtCount = words.length - shownGlossed.length - problems.length;
+          if (words.length && taughtCount / words.length < READ_MIN)
+            problems.push(
+              `only ${Math.round((100 * taughtCount) / words.length)} % of its words are taught before it ` +
+                `(under ${100 * READ_MIN} %): gloss fewer, or say it with taught words`,
+            );
           for (const p of problems) flags.push(`reading ${where}: ${p}`);
           if (shown(u.number)) {
             console.log(
               `${problems.length ? "!" : " "} ${where}${l.draft ? " (draft)" : ""}: ${e.text.length} sentences, ` +
-                `${e.questions.length} questions, ${words.length} words, ${words.length - shownGlossed.length - problems.length} taught before it` +
+                `${e.questions.length} questions, ${words.length} words, ${taughtCount} taught before it` +
                 (shownGlossed.length ? `, glossed: ${shownGlossed.join(", ")}` : ""),
             );
             for (const p of problems) console.log(`    ${p}`);

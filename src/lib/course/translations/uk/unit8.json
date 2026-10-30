@@ -609,6 +609,58 @@
     "en": "I have a meeting on Monday.",
     "t": "У понеділок у мене нарада."
   },
+  "u8-citanie-tenis.titleEn": {
+    "en": "Shall we play tennis?",
+    "t": "Зіграємо в теніс?"
+  },
+  "u8-citanie-tenis.read-tenis.questions": {
+    "en": [
+      "Does Marek work today?",
+      "What does Tomáš have this afternoon?",
+      "On which day will they play tennis?",
+      "Is Tomáš still asleep at seven in the morning?",
+      "At what time will they play?"
+    ],
+    "t": [
+      "Марек сьогодні працює?",
+      "Що в Томаша сьогодні після обіду?",
+      "У який день вони гратимуть у теніс?",
+      "О сьомій ранку Томаш ще спить?",
+      "О котрій вони гратимуть?"
+    ]
+  },
+  "u8-citanie-tenis.read-tenis.questions.1.options": {
+    "en": [
+      "a team meeting",
+      "an appointment with the director"
+    ],
+    "t": [
+      "нарада",
+      "зустріч із директором"
+    ]
+  },
+  "u8-citanie-tenis.read-tenis.questions.2.options": {
+    "en": [
+      "Wednesday",
+      "Tuesday",
+      "Monday"
+    ],
+    "t": [
+      "у середу",
+      "у вівторок",
+      "у понеділок"
+    ]
+  },
+  "u8-citanie-tenis.read-tenis.questions.4.options": {
+    "en": [
+      "at five in the afternoon",
+      "at seven in the morning"
+    ],
+    "t": [
+      "о п'ятій дня",
+      "о сьомій ранку"
+    ]
+  },
   "u8-l3.titleEn": {
     "en": "What's the date?",
     "t": "Яке сьогодні число?"
@@ -2317,6 +2369,50 @@
   "u8-l6.speak-mozem-sediet-pri.en": {
     "en": "Can I sit by the window?",
     "t": "Можна мені сісти біля вікна?"
+  },
+  "u8-citanie-piatok.titleEn": {
+    "en": "In the technical department",
+    "t": "У технічному відділі"
+  },
+  "u8-citanie-piatok.read-piatok.questions": {
+    "en": [
+      "On which floor does Tomáš work?",
+      "Who is sitting at Tomáš's desk?",
+      "Is Tomáš at the meeting?",
+      "Is Tomáš working today?",
+      "Did the director forget that it's Friday?"
+    ],
+    "t": [
+      "На якому поверсі працює Томаш?",
+      "Хто сидить за столом Томаша?",
+      "Томаш на нараді?",
+      "Томаш сьогодні працює?",
+      "Директор забув, що сьогодні п'ятниця?"
+    ]
+  },
+  "u8-citanie-piatok.read-piatok.questions.0.options": {
+    "en": [
+      "the second",
+      "the first",
+      "the third"
+    ],
+    "t": [
+      "на третьому",
+      "на другому",
+      "на четвертому"
+    ]
+  },
+  "u8-citanie-piatok.read-piatok.questions.1.options": {
+    "en": [
+      "nobody",
+      "the director",
+      "a colleague"
+    ],
+    "t": [
+      "ніхто",
+      "директор",
+      "колега"
+    ]
   },
   "u8-mnozne.titleEn": {
     "en": "Where? The plural",

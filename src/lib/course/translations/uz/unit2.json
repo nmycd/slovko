@@ -773,6 +773,58 @@
     "en": "That's the university.",
     "t": "Bu universitet."
   },
+  "u2-citanie-kto-je-to.titleEn": {
+    "en": "Who's that?",
+    "t": "Bu kim?"
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.questions": {
+    "en": [
+      "Where is Eva from?",
+      "Is Eva a student?",
+      "Is Giulia Emma's friend?",
+      "Where is Giulia from?",
+      "Is Martin a student?"
+    ],
+    "t": [
+      "Eva qayerdan?",
+      "Eva talabami?",
+      "Juliya Emmaning dugonasimi?",
+      "Juliya qayerdan?",
+      "Martin talabami?"
+    ]
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.questions.0.options": {
+    "en": [
+      "Poland",
+      "Italy",
+      "Slovakia"
+    ],
+    "t": [
+      "Polshadan",
+      "Italiyadan",
+      "Slovakiyadan"
+    ]
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.questions.3.options": {
+    "en": [
+      "Italy",
+      "Poland"
+    ],
+    "t": [
+      "Italiyadan",
+      "Polshadan"
+    ]
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.glosses": {
+    "en": [
+      "my (with a feminine word: moja kamarátka)",
+      "too, also"
+    ],
+    "t": [
+      "mening (ayol jinsidagi soʻz bilan: moja kamarátka)",
+      "ham"
+    ]
+  },
   "u2-l4.titleEn": {
     "en": "I study and I work",
     "t": "Oʻqiyman va ishlayman"
@@ -1626,6 +1678,60 @@
     "en": "How old are you?",
     "t": "Necha yoshdasan?"
   },
+  "u2-citanie-marek.titleEn": {
+    "en": "This is Marek",
+    "t": "Bu — Marek"
+  },
+  "u2-citanie-marek.read-to-je-marek.questions": {
+    "en": [
+      "Who introduces Marek to Emma?",
+      "Does Marek greet Emma as politely as she greets him?",
+      "What does Marek think Emma is?",
+      "Is Emma a student?",
+      "How old is Marek?"
+    ],
+    "t": [
+      "Marekni Emma bilan kim tanishtiradi?",
+      "Marek ham Emma bilan hurmat bilan salomlashadimi?",
+      "Marekning fikricha, Emma kim?",
+      "Emma talabami?",
+      "Marek necha yoshda?"
+    ]
+  },
+  "u2-citanie-marek.read-to-je-marek.questions.0.options": {
+    "en": [
+      "Lucia",
+      "Tomáš"
+    ],
+    "t": [
+      "Lusiya",
+      "Tomash"
+    ]
+  },
+  "u2-citanie-marek.read-to-je-marek.questions.2.options": {
+    "en": [
+      "German",
+      "Irish",
+      "Slovak"
+    ],
+    "t": [
+      "nemis",
+      "irlandiyalik",
+      "slovak"
+    ]
+  },
+  "u2-citanie-marek.read-to-je-marek.questions.4.options": {
+    "en": [
+      "28",
+      "19",
+      "30"
+    ],
+    "t": [
+      "28",
+      "19",
+      "30"
+    ]
+  },
   "u2-telefon.titleEn": {
     "en": "On the phone",
     "t": "Telefonda"
@@ -1777,6 +1883,60 @@
   "u2-telefon.speak-halo-tu-je.en": {
     "en": "Hello? It's Emma.",
     "t": "Allo? Bu Emma."
+  },
+  "u2-citanie-telefon.titleEn": {
+    "en": "The phone number",
+    "t": "Telefon raqami"
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions": {
+    "en": [
+      "Who answers the phone?",
+      "Is Emma doing well?",
+      "Whose number does Emma want?",
+      "Does Emma get the number right the first time?",
+      "What is Tomáš's number?"
+    ],
+    "t": [
+      "Telefonni kim koʻtaradi?",
+      "Emmaning ahvoli yaxshimi?",
+      "Emma kimning raqamini soʻraydi?",
+      "Emma raqamni birinchi safardayoq toʻgʻri takrorlaydimi?",
+      "Tomashning raqami qanaqa?"
+    ]
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions.0.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "Tomáš"
+    ],
+    "t": [
+      "Lusiya",
+      "Emma",
+      "Tomash"
+    ]
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions.2.options": {
+    "en": [
+      "Tomáš's",
+      "Lucia's"
+    ],
+    "t": [
+      "Tomashniki",
+      "Lusiyaniki"
+    ]
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions.4.options": {
+    "en": [
+      "0904 12 30 15",
+      "0905 12 30 15",
+      "0904 12 13 15"
+    ],
+    "t": [
+      "0904 12 30 15",
+      "0905 12 30 15",
+      "0904 12 13 15"
+    ]
   },
   "u2-pisanie.titleEn": {
     "en": "Written practice",

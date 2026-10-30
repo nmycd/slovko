@@ -184,6 +184,72 @@
     "en": "I'm reading the newspaper.",
     "t": "გაზეთს ვკითხულობ."
   },
+  "u10-citanie-koncert.titleEn": {
+    "en": "A concert on the square",
+    "t": "კონცერტი მოედანზე"
+  },
+  "u10-citanie-koncert.read-koncert.questions": {
+    "en": [
+      "When was the concert?",
+      "Who sang and danced?",
+      "Were there many people on the square?",
+      "Did students pay for the concert?",
+      "Did Eva like the concert?",
+      "Who is the concert in June for?"
+    ],
+    "t": [
+      "როდის იყო კონცერტი?",
+      "ვინ მღეროდა და ცეკვავდა?",
+      "მოედანზე ბევრი ხალხი იყო?",
+      "სტუდენტებმა კონცერტისთვის გადაიხადეს?",
+      "ევას მოეწონა კონცერტი?",
+      "ვისთვისაა ივნისის კონცერტი?"
+    ]
+  },
+  "u10-citanie-koncert.read-koncert.questions.0.options": {
+    "en": [
+      "on Saturday evening",
+      "on Sunday evening",
+      "on Saturday morning"
+    ],
+    "t": [
+      "შაბათს საღამოს",
+      "კვირას საღამოს",
+      "შაბათს დილით"
+    ]
+  },
+  "u10-citanie-koncert.read-koncert.questions.1.options": {
+    "en": [
+      "students",
+      "teachers",
+      "children"
+    ],
+    "t": [
+      "სტუდენტები",
+      "მასწავლებლები",
+      "ბავშვები"
+    ]
+  },
+  "u10-citanie-koncert.read-koncert.questions.5.options": {
+    "en": [
+      "children",
+      "students",
+      "teachers"
+    ],
+    "t": [
+      "ბავშვებისთვის",
+      "სტუდენტებისთვის",
+      "მასწავლებლებისთვის"
+    ]
+  },
+  "u10-citanie-koncert.read-koncert.glosses": {
+    "en": [
+      "a concert, live music"
+    ],
+    "t": [
+      "კონცერტი, ცოცხალი მუსიკა"
+    ]
+  },
   "u10-l2.titleEn": {
     "en": "Weather and small ads",
     "t": "ამინდი და განცხადებები"
@@ -1306,6 +1372,62 @@
   "u10-budem.speak-zajtra-budem-doma.en": {
     "en": "I'll be at home tomorrow.",
     "t": "ხვალ სახლში ვიქნები."
+  },
+  "u10-citanie-studenti.titleEn": {
+    "en": "Dear students",
+    "t": "ძვირფასო სტუდენტებო"
+  },
+  "u10-citanie-studenti.read-mili-studenti.questions": {
+    "en": [
+      "What did the students write this year?",
+      "Can the students read a Slovak newspaper now?",
+      "When is the exam?",
+      "Where will pani Horváthová be on Monday and Tuesday?",
+      "Is the party before the exam?"
+    ],
+    "t": [
+      "რას წერდნენ სტუდენტები წელს?",
+      "შეუძლიათ ახლა სტუდენტებს სლოვაკური გაზეთის კითხვა?",
+      "როდის არის გამოცდა?",
+      "სად იქნება ქალბატონი ჰორვატოვა ორშაბათს და სამშაბათს?",
+      "წვეულება გამოცდამდეა?"
+    ]
+  },
+  "u10-citanie-studenti.read-mili-studenti.questions.0.options": {
+    "en": [
+      "e-mails, CVs and papers",
+      "postcards and letters",
+      "articles for the newspaper"
+    ],
+    "t": [
+      "მეილებს, რეზიუმეებს და რეფერატებს",
+      "ღია ბარათებს და წერილებს",
+      "სტატიებს გაზეთისთვის"
+    ]
+  },
+  "u10-citanie-studenti.read-mili-studenti.questions.2.options": {
+    "en": [
+      "on Wednesday at nine",
+      "on Monday at nine",
+      "on Wednesday at ten"
+    ],
+    "t": [
+      "ოთხშაბათს ცხრა საათზე",
+      "ორშაბათს ცხრა საათზე",
+      "ოთხშაბათს ათ საათზე"
+    ]
+  },
+  "u10-citanie-studenti.read-mili-studenti.questions.3.options": {
+    "en": [
+      "in her office",
+      "at home",
+      "in the café"
+    ],
+    "t": [
+      "ოფისში",
+      "სახლში",
+      "კაფეში"
+    ]
   },
   "u10-l5.titleEn": {
     "en": "Emma reads the paper",

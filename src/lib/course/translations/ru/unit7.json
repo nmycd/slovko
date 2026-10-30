@@ -545,6 +545,48 @@
     "en": "What time is it?",
     "t": "Который час?"
   },
+  "u7-citanie-meskam.titleEn": {
+    "en": "Sorry!",
+    "t": "Извините!"
+  },
+  "u7-citanie-meskam.read-meskam.questions": {
+    "en": [
+      "Is Emma's bus on time?",
+      "What time is it when Emma writes?",
+      "When will Emma come?",
+      "Does Emma ask to give her presentation at ten?"
+    ],
+    "t": [
+      "Автобус Эммы приходит вовремя?",
+      "Который час, когда Эмма пишет?",
+      "Когда придёт Эмма?",
+      "Эмма просит разрешения выступить с докладом в десять?"
+    ]
+  },
+  "u7-citanie-meskam.read-meskam.questions.1.options": {
+    "en": [
+      "8:45",
+      "8:15",
+      "9:45"
+    ],
+    "t": [
+      "8:45",
+      "8:15",
+      "9:45"
+    ]
+  },
+  "u7-citanie-meskam.read-meskam.questions.2.options": {
+    "en": [
+      "at 9:30",
+      "at 9:00",
+      "at 10:30"
+    ],
+    "t": [
+      "в 9:30",
+      "в 9:00",
+      "в 10:30"
+    ]
+  },
   "u7-l3.titleEn": {
     "en": "My day",
     "t": "Мой день"
@@ -1585,6 +1627,50 @@
   "u7-l5.speak-vcera-sme-boli.en": {
     "en": "We were at home yesterday.",
     "t": "Вчера мы были дома."
+  },
+  "u7-citanie-narodeniny.titleEn": {
+    "en": "Good morning, Mr Kováč!",
+    "t": "Доброе утро, пан Ковач!"
+  },
+  "u7-citanie-narodeniny.read-narodeniny.questions": {
+    "en": [
+      "Was pán Kováč at the dorm yesterday?",
+      "Who cooked?",
+      "Who bought the cake?",
+      "Does Emma wish him a happy birthday?",
+      "Does pán Kováč tell Emma how old he is?"
+    ],
+    "t": [
+      "Вчера пан Ковач был в общежитии?",
+      "Кто готовил?",
+      "Кто купил торт?",
+      "Эмма поздравляет его с днём рождения?",
+      "Пан Ковач говорит Эмме, сколько ему лет?"
+    ]
+  },
+  "u7-citanie-narodeniny.read-narodeniny.questions.1.options": {
+    "en": [
+      "his sons",
+      "his wife",
+      "pán Kováč"
+    ],
+    "t": [
+      "его сыновья",
+      "его жена",
+      "пан Ковач"
+    ]
+  },
+  "u7-citanie-narodeniny.read-narodeniny.questions.2.options": {
+    "en": [
+      "his wife",
+      "his sons",
+      "Emma"
+    ],
+    "t": [
+      "его жена",
+      "его сыновья",
+      "Эмма"
+    ]
   },
   "u7-l6.titleEn": {
     "en": "Not yet!",

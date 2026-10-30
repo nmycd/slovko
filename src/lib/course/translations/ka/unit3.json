@@ -571,6 +571,58 @@
     "en": "What's Tomáš like? He's kind.",
     "t": "როგორია ტომაში? კეთილია."
   },
+  "u3-citanie-pan-kovac.titleEn": {
+    "en": "Mr Kováč",
+    "t": "ბატონი კოვაჩი"
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.questions": {
+    "en": [
+      "Does pán Kováč work at the dorm?",
+      "What is the dorm like?",
+      "Is pán Kováč young?",
+      "Does pán Kováč speak English?",
+      "Which language do Emma and pán Kováč speak together?"
+    ],
+    "t": [
+      "ბატონი კოვაჩი საერთო საცხოვრებელში მუშაობს?",
+      "როგორია საერთო საცხოვრებელი?",
+      "ბატონი კოვაჩი ახალგაზრდაა?",
+      "ბატონი კოვაჩი ინგლისურად ლაპარაკობს?",
+      "რა ენაზე ლაპარაკობენ ერთმანეთში ემა და ბატონი კოვაჩი?"
+    ]
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.questions.1.options": {
+    "en": [
+      "big and old, but nice",
+      "small and new",
+      "big and new"
+    ],
+    "t": [
+      "დიდი და ძველი, მაგრამ ლამაზი",
+      "პატარა და ახალი",
+      "დიდი და ახალი"
+    ]
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.questions.4.options": {
+    "en": [
+      "Slovak",
+      "English",
+      "German"
+    ],
+    "t": [
+      "სლოვაკურად",
+      "ინგლისურად",
+      "გერმანულად"
+    ]
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.glosses": {
+    "en": [
+      "young"
+    ],
+    "t": [
+      "ახალგაზრდა"
+    ]
+  },
   "u3-l3.titleEn": {
     "en": "In the room",
     "t": "ოთახში"
@@ -1436,6 +1488,48 @@
   "u3-l6.speak-ktora-izba-je.en": {
     "en": "Which room is yours?",
     "t": "რომელი ოთახია შენი?"
+  },
+  "u3-citanie-nova-lampa.titleEn": {
+    "en": "The new lamp",
+    "t": "ახალი ლამპა"
+  },
+  "u3-citanie-nova-lampa.read-nova-lampa.questions": {
+    "en": [
+      "Is it morning?",
+      "Whose is the new lamp?",
+      "Whose desk is at the front?",
+      "Is Lucia's lamp new?",
+      "Is Emma cheerful at the end?"
+    ],
+    "t": [
+      "დილაა?",
+      "ვისია ახალი ლამპა?",
+      "ვისი მაგიდაა წინ?",
+      "ლუციას ლამპა ახალია?",
+      "ბოლოს ემა მხიარულია?"
+    ]
+  },
+  "u3-citanie-nova-lampa.read-nova-lampa.questions.1.options": {
+    "en": [
+      "Emma's",
+      "Lucia's",
+      "pán Kováč's"
+    ],
+    "t": [
+      "ემასი",
+      "ლუციასი",
+      "ბატონი კოვაჩისა"
+    ]
+  },
+  "u3-citanie-nova-lampa.read-nova-lampa.questions.2.options": {
+    "en": [
+      "Lucia's",
+      "Emma's"
+    ],
+    "t": [
+      "ლუციასი",
+      "ემასი"
+    ]
   },
   "u3-pisanie.titleEn": {
     "en": "Written practice",

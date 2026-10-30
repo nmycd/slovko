@@ -361,6 +361,62 @@
     "en": "Excuse me, where's the post office?",
     "t": "Перепрошую, де пошта?"
   },
+  "u4-citanie-kaviaren.titleEn": {
+    "en": "The café",
+    "t": "Кав'ярня"
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions": {
+    "en": [
+      "Which way does Emma go first?",
+      "What is on the left before Emma turns right?",
+      "What is opposite the café?",
+      "Is the café expensive?",
+      "Is Lucia at the back?"
+    ],
+    "t": [
+      "Куди Емма йде спочатку?",
+      "Що Емма бачить ліворуч, перш ніж повернути праворуч?",
+      "Що навпроти кав'ярні?",
+      "Кав'ярня дорога?",
+      "Луція сидить у глибині кав'ярні?"
+    ]
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions.0.options": {
+    "en": [
+      "left",
+      "right",
+      "straight on"
+    ],
+    "t": [
+      "ліворуч",
+      "праворуч",
+      "прямо"
+    ]
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions.1.options": {
+    "en": [
+      "the church",
+      "the post office",
+      "the bank"
+    ],
+    "t": [
+      "костел",
+      "пошта",
+      "банк"
+    ]
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions.2.options": {
+    "en": [
+      "the bank",
+      "the post office",
+      "the church"
+    ],
+    "t": [
+      "банк",
+      "пошта",
+      "костел"
+    ]
+  },
   "u4-l3.titleEn": {
     "en": "Jobs",
     "t": "Професії"
@@ -1419,6 +1475,58 @@
   "u4-l5.speak-bratislava-ma-dva.en": {
     "en": "Bratislava has two castles.",
     "t": "У Братиславі два замки."
+  },
+  "u4-citanie-som-kuchar.titleEn": {
+    "en": "I'm a cook",
+    "t": "Я кухар"
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.questions": {
+    "en": [
+      "Is the restaurant big?",
+      "Who is the other cook?",
+      "How many waiters work there?",
+      "Is Jana a student?",
+      "Is the restaurant expensive?"
+    ],
+    "t": [
+      "Ресторан великий?",
+      "Хто другий кухар?",
+      "Скільки офіціантів там працює?",
+      "Яна — студентка?",
+      "Ресторан дорогий?"
+    ]
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.questions.1.options": {
+    "en": [
+      "Peter",
+      "Ivan",
+      "Jana"
+    ],
+    "t": [
+      "Петер",
+      "Іван",
+      "Яна"
+    ]
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.questions.2.options": {
+    "en": [
+      "two",
+      "three",
+      "four"
+    ],
+    "t": [
+      "двоє",
+      "троє",
+      "четверо"
+    ]
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.glosses": {
+    "en": [
+      "restaurant"
+    ],
+    "t": [
+      "ресторан"
+    ]
   },
   "u4-l6.titleEn": {
     "en": "How much is it?",

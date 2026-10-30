@@ -681,6 +681,48 @@
     "en": "I'm paying by card.",
     "t": "ბარათით ვიხდი."
   },
+  "u5-citanie-nakup.titleEn": {
+    "en": "What we need",
+    "t": "რა გვჭირდება?"
+  },
+  "u5-citanie-nakup.read-nakup.questions": {
+    "en": [
+      "Does Emma need to buy cheese?",
+      "What does Lucia ask Emma to buy?",
+      "Do they need potatoes?",
+      "Who will buy the juice?"
+    ],
+    "t": [
+      "ემამ ყველი უნდა იყიდოს?",
+      "რა უნდა იყიდოს ემამ ლუციას თხოვნით?",
+      "კარტოფილი სჭირდებათ?",
+      "წვენს ვინ იყიდის?"
+    ]
+  },
+  "u5-citanie-nakup.read-nakup.questions.1.options": {
+    "en": [
+      "fresh bread and butter",
+      "ham and cheese",
+      "mineral water and juice"
+    ],
+    "t": [
+      "ახალი პური და კარაქი",
+      "ლორი და ყველი",
+      "მინერალური წყალი და წვენი"
+    ]
+  },
+  "u5-citanie-nakup.read-nakup.questions.3.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "Tomáš"
+    ],
+    "t": [
+      "ლუცია",
+      "ემა",
+      "ტომაში"
+    ]
+  },
   "u5-l3.titleEn": {
     "en": "Colours and clothes",
     "t": "ფერები და ტანსაცმელი"
@@ -1706,6 +1748,48 @@
   "u5-mam-rad.speak-rad-pocuvam-hudbu.en": {
     "en": "I like listening to music.",
     "t": "მუსიკის მოსმენა მომწონს."
+  },
+  "u5-citanie-darcek.titleEn": {
+    "en": "The present",
+    "t": "საჩუქარი"
+  },
+  "u5-citanie-darcek.read-darcek.questions": {
+    "en": [
+      "Does Tomáš like the blue sweater?",
+      "Does Lucia like blue?",
+      "How much is the yellow T-shirt?",
+      "Do they buy the T-shirt?",
+      "How does Tomáš pay?"
+    ],
+    "t": [
+      "ტომაშს მოსწონს ლურჯი სვიტერი?",
+      "ლუციას მოსწონს ლურჯი ფერი?",
+      "რა ღირს ყვითელი მაისური?",
+      "მაისურს ყიდულობენ?",
+      "როგორ იხდის ტომაში?"
+    ]
+  },
+  "u5-citanie-darcek.read-darcek.questions.2.options": {
+    "en": [
+      "ten euros",
+      "five euros",
+      "twenty euros"
+    ],
+    "t": [
+      "ათი ევრო",
+      "ხუთი ევრო",
+      "ოცი ევრო"
+    ]
+  },
+  "u5-citanie-darcek.read-darcek.questions.4.options": {
+    "en": [
+      "by card",
+      "in cash"
+    ],
+    "t": [
+      "ბარათით",
+      "ნაღდი ფულით"
+    ]
   },
   "u5-l5.titleEn": {
     "en": "Go, want, must",

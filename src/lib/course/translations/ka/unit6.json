@@ -377,6 +377,70 @@
     "en": "And to drink?",
     "t": "და დასალევად?"
   },
+  "u6-citanie-pan-kovac.titleEn": {
+    "en": "Pán Kováč and the waiter",
+    "t": "ბატონი კოვაჩი და ოფიციანტი"
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions": {
+    "en": [
+      "Is pán Kováč working today?",
+      "What does pán Kováč have as his main course?",
+      "What does he drink?",
+      "Is the fish good?",
+      "Is the soup hot?",
+      "Who says sorry?"
+    ],
+    "t": [
+      "ბატონი კოვაჩი დღეს მუშაობს?",
+      "რას იღებს ბატონი კოვაჩი ძირითად კერძად?",
+      "რას სვამს?",
+      "თევზი გემრიელია?",
+      "წვნიანი ცხელია?",
+      "ვინ იხდის ბოდიშს?"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions.1.options": {
+    "en": [
+      "fish and chips",
+      "soup",
+      "chicken and rice"
+    ],
+    "t": [
+      "თევზს ფრი კარტოფილით",
+      "წვნიანს",
+      "ქათამს ბრინჯით"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions.2.options": {
+    "en": [
+      "beer",
+      "tea",
+      "mineral water"
+    ],
+    "t": [
+      "ლუდს",
+      "ჩაის",
+      "მინერალურ წყალს"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions.5.options": {
+    "en": [
+      "the waiter",
+      "pán Kováč"
+    ],
+    "t": [
+      "ოფიციანტი",
+      "ბატონი კოვაჩი"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.glosses": {
+    "en": [
+      "a restaurant (reštaurácia)"
+    ],
+    "t": [
+      "რესტორანი (reštaurácia)"
+    ]
+  },
   "u6-l3.titleEn": {
     "en": "Coffee with milk",
     "t": "ყავა რძით"
@@ -1540,6 +1604,48 @@
   "u6-l5.speak-ides-so-mnou.en": {
     "en": "Are you coming with me?",
     "t": "ჩემთან ერთად წამოხვალ?"
+  },
+  "u6-citanie-pod-hradom.titleEn": {
+    "en": "The Pod hradom restaurant",
+    "t": "რესტორანი „პოდ ჰრადომ“"
+  },
+  "u6-citanie-pod-hradom.read-pod-hradom.questions": {
+    "en": [
+      "Is the restaurant in front of the church?",
+      "Is it expensive?",
+      "What does the review say about the cake?",
+      "Does the waiter speak English?",
+      "How does Mária get there with the children?"
+    ],
+    "t": [
+      "რესტორანი ეკლესიის წინაა?",
+      "რესტორანი ძვირია?",
+      "რა წერია შეფასებაში ტორტზე?",
+      "ოფიციანტი ინგლისურად ლაპარაკობს?",
+      "რით მიდის იქ მარია ბავშვებთან ერთად?"
+    ]
+  },
+  "u6-citanie-pod-hradom.read-pod-hradom.questions.2.options": {
+    "en": [
+      "It's very sweet.",
+      "It's very salty."
+    ],
+    "t": [
+      "ძალიან ტკბილია.",
+      "ძალიან მარილიანია."
+    ]
+  },
+  "u6-citanie-pod-hradom.read-pod-hradom.questions.4.options": {
+    "en": [
+      "by tram",
+      "by bus",
+      "on foot"
+    ],
+    "t": [
+      "ტრამვაით",
+      "ავტობუსით",
+      "ფეხით"
+    ]
   },
   "u6-l6.titleEn": {
     "en": "Let me take you to dinner",

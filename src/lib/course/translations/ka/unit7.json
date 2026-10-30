@@ -546,6 +546,48 @@
     "en": "What time is it?",
     "t": "რომელი საათია?"
   },
+  "u7-citanie-meskam.titleEn": {
+    "en": "Sorry!",
+    "t": "მაპატიეთ!"
+  },
+  "u7-citanie-meskam.read-meskam.questions": {
+    "en": [
+      "Is Emma's bus on time?",
+      "What time is it when Emma writes?",
+      "When will Emma come?",
+      "Does Emma ask to give her presentation at ten?"
+    ],
+    "t": [
+      "ემას ავტობუსი დროზე მოდის?",
+      "რომელი საათია, როცა ემა წერს?",
+      "როდის მოვა ემა?",
+      "ემა ითხოვს, რომ მოხსენება ათ საათზე გააკეთოს?"
+    ]
+  },
+  "u7-citanie-meskam.read-meskam.questions.1.options": {
+    "en": [
+      "8:45",
+      "8:15",
+      "9:45"
+    ],
+    "t": [
+      "8:45",
+      "8:15",
+      "9:45"
+    ]
+  },
+  "u7-citanie-meskam.read-meskam.questions.2.options": {
+    "en": [
+      "at 9:30",
+      "at 9:00",
+      "at 10:30"
+    ],
+    "t": [
+      "9:30-ზე",
+      "9:00-ზე",
+      "10:30-ზე"
+    ]
+  },
   "u7-l3.titleEn": {
     "en": "My day",
     "t": "ჩემი დღე"
@@ -1590,6 +1632,50 @@
   "u7-l5.speak-vcera-sme-boli.en": {
     "en": "We were at home yesterday.",
     "t": "გუშინ სახლში ვიყავით."
+  },
+  "u7-citanie-narodeniny.titleEn": {
+    "en": "Good morning, Mr Kováč!",
+    "t": "დილა მშვიდობისა, ბატონო კოვაჩ!"
+  },
+  "u7-citanie-narodeniny.read-narodeniny.questions": {
+    "en": [
+      "Was pán Kováč at the dorm yesterday?",
+      "Who cooked?",
+      "Who bought the cake?",
+      "Does Emma wish him a happy birthday?",
+      "Does pán Kováč tell Emma how old he is?"
+    ],
+    "t": [
+      "ბატონი კოვაჩი გუშინ საერთო საცხოვრებელში იყო?",
+      "ვინ მოამზადა საჭმელი?",
+      "ვინ იყიდა ტორტი?",
+      "ემა მას დაბადების დღეს ულოცავს?",
+      "ეუბნება ბატონი კოვაჩი ემას, რამდენი წლისაა?"
+    ]
+  },
+  "u7-citanie-narodeniny.read-narodeniny.questions.1.options": {
+    "en": [
+      "his sons",
+      "his wife",
+      "pán Kováč"
+    ],
+    "t": [
+      "მისმა ვაჟებმა",
+      "მისმა ცოლმა",
+      "ბატონმა კოვაჩმა"
+    ]
+  },
+  "u7-citanie-narodeniny.read-narodeniny.questions.2.options": {
+    "en": [
+      "his wife",
+      "his sons",
+      "Emma"
+    ],
+    "t": [
+      "მისმა ცოლმა",
+      "მისმა ვაჟებმა",
+      "ემამ"
+    ]
   },
   "u7-l6.titleEn": {
     "en": "Not yet!",

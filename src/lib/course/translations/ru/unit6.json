@@ -377,6 +377,70 @@
     "en": "And to drink?",
     "t": "А из напитков?"
   },
+  "u6-citanie-pan-kovac.titleEn": {
+    "en": "Pán Kováč and the waiter",
+    "t": "Пан Ковач и официант"
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions": {
+    "en": [
+      "Is pán Kováč working today?",
+      "What does pán Kováč have as his main course?",
+      "What does he drink?",
+      "Is the fish good?",
+      "Is the soup hot?",
+      "Who says sorry?"
+    ],
+    "t": [
+      "Пан Ковач сегодня работает?",
+      "Какое основное блюдо заказывает пан Ковач?",
+      "Что он пьёт?",
+      "Рыба вкусная?",
+      "Суп горячий?",
+      "Кто извиняется?"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions.1.options": {
+    "en": [
+      "fish and chips",
+      "soup",
+      "chicken and rice"
+    ],
+    "t": [
+      "рыбу с картошкой фри",
+      "суп",
+      "курицу с рисом"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions.2.options": {
+    "en": [
+      "beer",
+      "tea",
+      "mineral water"
+    ],
+    "t": [
+      "пиво",
+      "чай",
+      "минералку"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions.5.options": {
+    "en": [
+      "the waiter",
+      "pán Kováč"
+    ],
+    "t": [
+      "официант",
+      "пан Ковач"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.glosses": {
+    "en": [
+      "a restaurant (reštaurácia)"
+    ],
+    "t": [
+      "ресторан (reštaurácia)"
+    ]
+  },
   "u6-l3.titleEn": {
     "en": "Coffee with milk",
     "t": "Кофе с молоком"
@@ -1540,6 +1604,48 @@
   "u6-l5.speak-ides-so-mnou.en": {
     "en": "Are you coming with me?",
     "t": "Идёшь со мной?"
+  },
+  "u6-citanie-pod-hradom.titleEn": {
+    "en": "The Pod hradom restaurant",
+    "t": "Ресторан «Под градом»"
+  },
+  "u6-citanie-pod-hradom.read-pod-hradom.questions": {
+    "en": [
+      "Is the restaurant in front of the church?",
+      "Is it expensive?",
+      "What does the review say about the cake?",
+      "Does the waiter speak English?",
+      "How does Mária get there with the children?"
+    ],
+    "t": [
+      "Ресторан перед костёлом?",
+      "Он дорогой?",
+      "Что в отзыве сказано о торте?",
+      "Официант говорит по-английски?",
+      "Как Мария с детьми туда добирается?"
+    ]
+  },
+  "u6-citanie-pod-hradom.read-pod-hradom.questions.2.options": {
+    "en": [
+      "It's very sweet.",
+      "It's very salty."
+    ],
+    "t": [
+      "Он очень сладкий.",
+      "Он очень солёный."
+    ]
+  },
+  "u6-citanie-pod-hradom.read-pod-hradom.questions.4.options": {
+    "en": [
+      "by tram",
+      "by bus",
+      "on foot"
+    ],
+    "t": [
+      "на трамвае",
+      "на автобусе",
+      "пешком"
+    ]
   },
   "u6-l6.titleEn": {
     "en": "Let me take you to dinner",

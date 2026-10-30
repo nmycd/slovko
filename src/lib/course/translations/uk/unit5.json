@@ -678,6 +678,48 @@
     "en": "I'm paying by card.",
     "t": "Я плачу карткою."
   },
+  "u5-citanie-nakup.titleEn": {
+    "en": "What we need",
+    "t": "Що нам потрібно"
+  },
+  "u5-citanie-nakup.read-nakup.questions": {
+    "en": [
+      "Does Emma need to buy cheese?",
+      "What does Lucia ask Emma to buy?",
+      "Do they need potatoes?",
+      "Who will buy the juice?"
+    ],
+    "t": [
+      "Еммі треба купити сир?",
+      "Що Луція просить Емму купити?",
+      "Їм потрібна картопля?",
+      "Хто купить сік?"
+    ]
+  },
+  "u5-citanie-nakup.read-nakup.questions.1.options": {
+    "en": [
+      "fresh bread and butter",
+      "ham and cheese",
+      "mineral water and juice"
+    ],
+    "t": [
+      "свіжий хліб і масло",
+      "шинку і сир",
+      "мінералку і сік"
+    ]
+  },
+  "u5-citanie-nakup.read-nakup.questions.3.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "Tomáš"
+    ],
+    "t": [
+      "Луція",
+      "Емма",
+      "Томаш"
+    ]
+  },
   "u5-l3.titleEn": {
     "en": "Colours and clothes",
     "t": "Кольори та одяг"
@@ -1699,6 +1741,48 @@
   "u5-mam-rad.speak-rad-pocuvam-hudbu.en": {
     "en": "I like listening to music.",
     "t": "Я люблю слухати музику."
+  },
+  "u5-citanie-darcek.titleEn": {
+    "en": "The present",
+    "t": "Подарунок"
+  },
+  "u5-citanie-darcek.read-darcek.questions": {
+    "en": [
+      "Does Tomáš like the blue sweater?",
+      "Does Lucia like blue?",
+      "How much is the yellow T-shirt?",
+      "Do they buy the T-shirt?",
+      "How does Tomáš pay?"
+    ],
+    "t": [
+      "Томашеві подобається синій светр?",
+      "Луції подобається синій колір?",
+      "Скільки коштує жовта футболка?",
+      "Вони купують футболку?",
+      "Як платить Томаш?"
+    ]
+  },
+  "u5-citanie-darcek.read-darcek.questions.2.options": {
+    "en": [
+      "ten euros",
+      "five euros",
+      "twenty euros"
+    ],
+    "t": [
+      "десять євро",
+      "п'ять євро",
+      "двадцять євро"
+    ]
+  },
+  "u5-citanie-darcek.read-darcek.questions.4.options": {
+    "en": [
+      "by card",
+      "in cash"
+    ],
+    "t": [
+      "карткою",
+      "готівкою"
+    ]
   },
   "u5-l5.titleEn": {
     "en": "Go, want, must",

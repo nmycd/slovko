@@ -361,6 +361,62 @@
     "en": "Excuse me, where's the post office?",
     "t": "Kechirasiz, pochta qayerda?"
   },
+  "u4-citanie-kaviaren.titleEn": {
+    "en": "The café",
+    "t": "Kafe"
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions": {
+    "en": [
+      "Which way does Emma go first?",
+      "What is on the left before Emma turns right?",
+      "What is opposite the café?",
+      "Is the café expensive?",
+      "Is Lucia at the back?"
+    ],
+    "t": [
+      "Emma avval qaysi tomonga boradi?",
+      "Emma oʻngga burilishidan oldin chap tomonda nima bor?",
+      "Kafening roʻparasida nima bor?",
+      "Kafe qimmatmi?",
+      "Lusiya orqa tomondami?"
+    ]
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions.0.options": {
+    "en": [
+      "left",
+      "right",
+      "straight on"
+    ],
+    "t": [
+      "chapga",
+      "oʻngga",
+      "toʻgʻriga"
+    ]
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions.1.options": {
+    "en": [
+      "the church",
+      "the post office",
+      "the bank"
+    ],
+    "t": [
+      "cherkov",
+      "pochta",
+      "bank"
+    ]
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions.2.options": {
+    "en": [
+      "the bank",
+      "the post office",
+      "the church"
+    ],
+    "t": [
+      "bank",
+      "pochta",
+      "cherkov"
+    ]
+  },
   "u4-l3.titleEn": {
     "en": "Jobs",
     "t": "Kasblar"
@@ -1420,6 +1476,58 @@
   "u4-l5.speak-bratislava-ma-dva.en": {
     "en": "Bratislava has two castles.",
     "t": "Bratislavada ikkita qalʼa bor."
+  },
+  "u4-citanie-som-kuchar.titleEn": {
+    "en": "I'm a cook",
+    "t": "Men oshpazman"
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.questions": {
+    "en": [
+      "Is the restaurant big?",
+      "Who is the other cook?",
+      "How many waiters work there?",
+      "Is Jana a student?",
+      "Is the restaurant expensive?"
+    ],
+    "t": [
+      "Restoran kattami?",
+      "Ikkinchi oshpaz kim?",
+      "U yerda nechta ofitsiant ishlaydi?",
+      "Yana — talabami?",
+      "Restoran qimmatmi?"
+    ]
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.questions.1.options": {
+    "en": [
+      "Peter",
+      "Ivan",
+      "Jana"
+    ],
+    "t": [
+      "Peter",
+      "Ivan",
+      "Yana"
+    ]
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.questions.2.options": {
+    "en": [
+      "two",
+      "three",
+      "four"
+    ],
+    "t": [
+      "ikkita",
+      "uchta",
+      "toʻrtta"
+    ]
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.glosses": {
+    "en": [
+      "restaurant"
+    ],
+    "t": [
+      "restoran"
+    ]
   },
   "u4-l6.titleEn": {
     "en": "How much is it?",

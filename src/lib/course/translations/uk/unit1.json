@@ -335,6 +335,56 @@
     "en": "Thank you very much.",
     "t": "Дуже дякую."
   },
+  "u1-citanie-rano-a-vecer.titleEn": {
+    "en": "Morning and evening",
+    "t": "Ранок і вечір"
+  },
+  "u1-citanie-rano-a-vecer.read-rano-a-vecer.questions": {
+    "en": [
+      "In the morning, who says sorry?",
+      "Is pán Kováč angry?",
+      "Does Emma thank pán Kováč in the morning?",
+      "In the evening, who is about to eat?",
+      "Who says “good night” first?"
+    ],
+    "t": [
+      "Хто вранці просить вибачення?",
+      "Пан Ковач сердиться?",
+      "Вранці Емма дякує панові Ковачу?",
+      "Хто ввечері збирається їсти?",
+      "Хто перший каже «на добраніч»?"
+    ]
+  },
+  "u1-citanie-rano-a-vecer.read-rano-a-vecer.questions.0.options": {
+    "en": [
+      "Emma",
+      "pán Kováč"
+    ],
+    "t": [
+      "Емма",
+      "пан Ковач"
+    ]
+  },
+  "u1-citanie-rano-a-vecer.read-rano-a-vecer.questions.3.options": {
+    "en": [
+      "pán Kováč",
+      "Emma"
+    ],
+    "t": [
+      "пан Ковач",
+      "Емма"
+    ]
+  },
+  "u1-citanie-rano-a-vecer.read-rano-a-vecer.questions.4.options": {
+    "en": [
+      "Emma",
+      "pán Kováč"
+    ],
+    "t": [
+      "Емма",
+      "пан Ковач"
+    ]
+  },
   "u1-l3.titleEn": {
     "en": "How are you? What's your name?",
     "t": "Як справи? Як тебе звати?"
@@ -498,6 +548,60 @@
   "u1-l3.speak-tesi-ma.en": {
     "en": "Nice to meet you.",
     "t": "Приємно познайомитися."
+  },
+  "u1-citanie-ako-sa-mas.titleEn": {
+    "en": "Nice to meet you!",
+    "t": "Приємно познайомитися!"
+  },
+  "u1-citanie-ako-sa-mas.read-ako-sa-mas.questions": {
+    "en": [
+      "Who isn't doing well?",
+      "Is Lucia doing well?",
+      "Do Tomáš and Emma know each other already?",
+      "Who says “nice to meet you” first?",
+      "How is Emma?"
+    ],
+    "t": [
+      "У кого справи погано?",
+      "У Луції справи добре?",
+      "Томаш і Емма вже знайомі?",
+      "Хто перший каже «приємно познайомитися»?",
+      "Як справи в Емми?"
+    ]
+  },
+  "u1-citanie-ako-sa-mas.read-ako-sa-mas.questions.0.options": {
+    "en": [
+      "Tomáš",
+      "Lucia",
+      "Emma"
+    ],
+    "t": [
+      "у Томаша",
+      "у Луції",
+      "в Емми"
+    ]
+  },
+  "u1-citanie-ako-sa-mas.read-ako-sa-mas.questions.3.options": {
+    "en": [
+      "Tomáš",
+      "Emma"
+    ],
+    "t": [
+      "Томаш",
+      "Емма"
+    ]
+  },
+  "u1-citanie-ako-sa-mas.read-ako-sa-mas.questions.4.options": {
+    "en": [
+      "fine",
+      "great",
+      "not well"
+    ],
+    "t": [
+      "добре",
+      "чудово",
+      "погано"
+    ]
   },
   "u1-l4.titleEn": {
     "en": "Ty or vy? Informal and polite",
@@ -782,6 +886,60 @@
   "u1-l4.speak-ako-sa-volate.en": {
     "en": "What's your name? (polite)",
     "t": "Як вас звати?"
+  },
+  "u1-citanie-ahojte.titleEn": {
+    "en": "Hi, everyone!",
+    "t": "Привіт усім!"
+  },
+  "u1-citanie-ahojte.read-ahojte.questions": {
+    "en": [
+      "Are Emma and Lucia Tomáš's friends?",
+      "How is Tomáš this evening?",
+      "How much Slovak does Emma speak?",
+      "How does Emma greet pani Horváthová?",
+      "Does Tomáš already know pani Horváthová?"
+    ],
+    "t": [
+      "Емма і Луція — подруги Томаша?",
+      "Як справи в Томаша цього вечора?",
+      "Наскільки добре Емма говорить словацькою?",
+      "Як Емма вітається з пані Горватовою?",
+      "Томаш уже знайомий з пані Горватовою?"
+    ]
+  },
+  "u1-citanie-ahojte.read-ahojte.questions.1.options": {
+    "en": [
+      "great",
+      "fine",
+      "not well"
+    ],
+    "t": [
+      "чудово",
+      "добре",
+      "погано"
+    ]
+  },
+  "u1-citanie-ahojte.read-ahojte.questions.2.options": {
+    "en": [
+      "a little",
+      "very well",
+      "none"
+    ],
+    "t": [
+      "трохи",
+      "дуже добре",
+      "зовсім не говорить"
+    ]
+  },
+  "u1-citanie-ahojte.read-ahojte.questions.3.options": {
+    "en": [
+      "politely",
+      "like a friend"
+    ],
+    "t": [
+      "ввічливо",
+      "по-дружньому"
+    ]
   },
   "u1-l5.titleEn": {
     "en": "Alphabet and pronunciation",
@@ -1190,6 +1348,46 @@
   "u1-pisanie.listen-tesi-ma-aj.en": {
     "en": "Nice to meet you. — Nice to meet you, too.",
     "t": "Приємно познайомитися. — Мені теж."
+  },
+  "u1-citanie-dakujem.titleEn": {
+    "en": "Thank you very much!",
+    "t": "Дуже дякую!"
+  },
+  "u1-citanie-dakujem.read-dakujem.questions": {
+    "en": [
+      "Who is the note for?",
+      "Does Emma leave him something to eat?",
+      "Does Emma write to him the way she talks to a friend?",
+      "Who wrote the note?"
+    ],
+    "t": [
+      "Кому ця записка?",
+      "Емма залишає йому щось поїсти?",
+      "Емма звертається до нього, як до друга?",
+      "Хто написав записку?"
+    ]
+  },
+  "u1-citanie-dakujem.read-dakujem.questions.0.options": {
+    "en": [
+      "pán Kováč",
+      "Lucia",
+      "Tomáš"
+    ],
+    "t": [
+      "панові Ковачу",
+      "Луції",
+      "Томашу"
+    ]
+  },
+  "u1-citanie-dakujem.read-dakujem.questions.3.options": {
+    "en": [
+      "Emma",
+      "pán Kováč"
+    ],
+    "t": [
+      "Емма",
+      "пан Ковач"
+    ]
   },
   "u1-l6.titleEn": {
     "en": "Review",

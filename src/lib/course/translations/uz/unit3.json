@@ -570,6 +570,58 @@
     "en": "What's Tomáš like? He's kind.",
     "t": "Tomash qanday odam? U mehribon."
   },
+  "u3-citanie-pan-kovac.titleEn": {
+    "en": "Mr Kováč",
+    "t": "Janob Kovach"
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.questions": {
+    "en": [
+      "Does pán Kováč work at the dorm?",
+      "What is the dorm like?",
+      "Is pán Kováč young?",
+      "Does pán Kováč speak English?",
+      "Which language do Emma and pán Kováč speak together?"
+    ],
+    "t": [
+      "Janob Kovach yotoqxonada ishlaydimi?",
+      "Yotoqxona qanaqa?",
+      "Janob Kovach yoshmi?",
+      "Janob Kovach ingliz tilida gapiradimi?",
+      "Emma bilan janob Kovach qaysi tilda gaplashadi?"
+    ]
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.questions.1.options": {
+    "en": [
+      "big and old, but nice",
+      "small and new",
+      "big and new"
+    ],
+    "t": [
+      "katta va eski, lekin chiroyli",
+      "kichkina va yangi",
+      "katta va yangi"
+    ]
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.questions.4.options": {
+    "en": [
+      "Slovak",
+      "English",
+      "German"
+    ],
+    "t": [
+      "slovak tilida",
+      "ingliz tilida",
+      "nemis tilida"
+    ]
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.glosses": {
+    "en": [
+      "young"
+    ],
+    "t": [
+      "yosh"
+    ]
+  },
   "u3-l3.titleEn": {
     "en": "In the room",
     "t": "Xonada"
@@ -1434,6 +1486,48 @@
   "u3-l6.speak-ktora-izba-je.en": {
     "en": "Which room is yours?",
     "t": "Qaysi xona seniki?"
+  },
+  "u3-citanie-nova-lampa.titleEn": {
+    "en": "The new lamp",
+    "t": "Yangi chiroq"
+  },
+  "u3-citanie-nova-lampa.read-nova-lampa.questions": {
+    "en": [
+      "Is it morning?",
+      "Whose is the new lamp?",
+      "Whose desk is at the front?",
+      "Is Lucia's lamp new?",
+      "Is Emma cheerful at the end?"
+    ],
+    "t": [
+      "Hozir ertalabmi?",
+      "Yangi chiroq kimniki?",
+      "Oldindagi stol kimniki?",
+      "Lusiyaning chirogʻi yangimi?",
+      "Oxirida Emma quvnoqmi?"
+    ]
+  },
+  "u3-citanie-nova-lampa.read-nova-lampa.questions.1.options": {
+    "en": [
+      "Emma's",
+      "Lucia's",
+      "pán Kováč's"
+    ],
+    "t": [
+      "Emmaniki",
+      "Lusiyaniki",
+      "janob Kovachniki"
+    ]
+  },
+  "u3-citanie-nova-lampa.read-nova-lampa.questions.2.options": {
+    "en": [
+      "Lucia's",
+      "Emma's"
+    ],
+    "t": [
+      "Lusiyaniki",
+      "Emmaniki"
+    ]
   },
   "u3-pisanie.titleEn": {
     "en": "Written practice",

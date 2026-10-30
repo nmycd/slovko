@@ -775,6 +775,58 @@
     "en": "That's the university.",
     "t": "ეს უნივერსიტეტია."
   },
+  "u2-citanie-kto-je-to.titleEn": {
+    "en": "Who's that?",
+    "t": "ვინ არის ეს?"
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.questions": {
+    "en": [
+      "Where is Eva from?",
+      "Is Eva a student?",
+      "Is Giulia Emma's friend?",
+      "Where is Giulia from?",
+      "Is Martin a student?"
+    ],
+    "t": [
+      "საიდანაა ევა?",
+      "ევა სტუდენტია?",
+      "ჯულია ემას მეგობარია?",
+      "საიდანაა ჯულია?",
+      "მარტინი სტუდენტია?"
+    ]
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.questions.0.options": {
+    "en": [
+      "Poland",
+      "Italy",
+      "Slovakia"
+    ],
+    "t": [
+      "პოლონეთიდან",
+      "იტალიიდან",
+      "სლოვაკეთიდან"
+    ]
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.questions.3.options": {
+    "en": [
+      "Italy",
+      "Poland"
+    ],
+    "t": [
+      "იტალიიდან",
+      "პოლონეთიდან"
+    ]
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.glosses": {
+    "en": [
+      "my (with a feminine word: moja kamarátka)",
+      "too, also"
+    ],
+    "t": [
+      "ჩემი (მდედრობითი სქესის სიტყვასთან: moja kamarátka)",
+      "-ც, აგრეთვე"
+    ]
+  },
   "u2-l4.titleEn": {
     "en": "I study and I work",
     "t": "ვსწავლობ და ვმუშაობ"
@@ -1630,6 +1682,60 @@
     "en": "How old are you?",
     "t": "რამდენი წლის ხარ?"
   },
+  "u2-citanie-marek.titleEn": {
+    "en": "This is Marek",
+    "t": "ეს მარეკია"
+  },
+  "u2-citanie-marek.read-to-je-marek.questions": {
+    "en": [
+      "Who introduces Marek to Emma?",
+      "Does Marek greet Emma as politely as she greets him?",
+      "What does Marek think Emma is?",
+      "Is Emma a student?",
+      "How old is Marek?"
+    ],
+    "t": [
+      "ვინ გააცნო მარეკი ემას?",
+      "მარეკიც თავაზიანად მიესალმება ემას?",
+      "მარეკის აზრით, ვინ არის ემა?",
+      "ემა სტუდენტია?",
+      "რამდენი წლისაა მარეკი?"
+    ]
+  },
+  "u2-citanie-marek.read-to-je-marek.questions.0.options": {
+    "en": [
+      "Lucia",
+      "Tomáš"
+    ],
+    "t": [
+      "ლუციამ",
+      "ტომაშმა"
+    ]
+  },
+  "u2-citanie-marek.read-to-je-marek.questions.2.options": {
+    "en": [
+      "German",
+      "Irish",
+      "Slovak"
+    ],
+    "t": [
+      "გერმანელი",
+      "ირლანდიელი",
+      "სლოვაკი"
+    ]
+  },
+  "u2-citanie-marek.read-to-je-marek.questions.4.options": {
+    "en": [
+      "28",
+      "19",
+      "30"
+    ],
+    "t": [
+      "28",
+      "19",
+      "30"
+    ]
+  },
   "u2-telefon.titleEn": {
     "en": "On the phone",
     "t": "ტელეფონზე"
@@ -1782,6 +1888,60 @@
   "u2-telefon.speak-halo-tu-je.en": {
     "en": "Hello? It's Emma.",
     "t": "ალო? ემა ვარ."
+  },
+  "u2-citanie-telefon.titleEn": {
+    "en": "The phone number",
+    "t": "ტელეფონის ნომერი"
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions": {
+    "en": [
+      "Who answers the phone?",
+      "Is Emma doing well?",
+      "Whose number does Emma want?",
+      "Does Emma get the number right the first time?",
+      "What is Tomáš's number?"
+    ],
+    "t": [
+      "ვინ პასუხობს ზარს?",
+      "ემა კარგადაა?",
+      "ვისი ნომერი უნდა ემას?",
+      "ემა ნომერს პირველივე ჯერზე სწორად იმეორებს?",
+      "რა ნომერი აქვს ტომაშს?"
+    ]
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions.0.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "Tomáš"
+    ],
+    "t": [
+      "ლუცია",
+      "ემა",
+      "ტომაში"
+    ]
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions.2.options": {
+    "en": [
+      "Tomáš's",
+      "Lucia's"
+    ],
+    "t": [
+      "ტომაშის",
+      "ლუციას"
+    ]
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions.4.options": {
+    "en": [
+      "0904 12 30 15",
+      "0905 12 30 15",
+      "0904 12 13 15"
+    ],
+    "t": [
+      "0904 12 30 15",
+      "0905 12 30 15",
+      "0904 12 13 15"
+    ]
   },
   "u2-pisanie.titleEn": {
     "en": "Written practice",

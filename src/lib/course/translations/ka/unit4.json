@@ -360,6 +360,62 @@
     "en": "Excuse me, where's the post office?",
     "t": "უკაცრავად, სად არის ფოსტა?"
   },
+  "u4-citanie-kaviaren.titleEn": {
+    "en": "The café",
+    "t": "კაფე"
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions": {
+    "en": [
+      "Which way does Emma go first?",
+      "What is on the left before Emma turns right?",
+      "What is opposite the café?",
+      "Is the café expensive?",
+      "Is Lucia at the back?"
+    ],
+    "t": [
+      "ემა ჯერ საით მიდის?",
+      "რა არის მარცხნივ, სანამ ემა მარჯვნივ შეუხვევს?",
+      "რა არის კაფის მოპირდაპირე მხარეს?",
+      "კაფე ძვირია?",
+      "ლუცია უკანაა?"
+    ]
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions.0.options": {
+    "en": [
+      "left",
+      "right",
+      "straight on"
+    ],
+    "t": [
+      "მარცხნივ",
+      "მარჯვნივ",
+      "პირდაპირ"
+    ]
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions.1.options": {
+    "en": [
+      "the church",
+      "the post office",
+      "the bank"
+    ],
+    "t": [
+      "ეკლესია",
+      "ფოსტა",
+      "ბანკი"
+    ]
+  },
+  "u4-citanie-kaviaren.read-kaviaren.questions.2.options": {
+    "en": [
+      "the bank",
+      "the post office",
+      "the church"
+    ],
+    "t": [
+      "ბანკი",
+      "ფოსტა",
+      "ეკლესია"
+    ]
+  },
   "u4-l3.titleEn": {
     "en": "Jobs",
     "t": "პროფესიები"
@@ -1421,6 +1477,58 @@
   "u4-l5.speak-bratislava-ma-dva.en": {
     "en": "Bratislava has two castles.",
     "t": "ბრატისლავას ორი ციხესიმაგრე აქვს."
+  },
+  "u4-citanie-som-kuchar.titleEn": {
+    "en": "I'm a cook",
+    "t": "მზარეული ვარ"
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.questions": {
+    "en": [
+      "Is the restaurant big?",
+      "Who is the other cook?",
+      "How many waiters work there?",
+      "Is Jana a student?",
+      "Is the restaurant expensive?"
+    ],
+    "t": [
+      "რესტორანი დიდია?",
+      "ვინ არის მეორე მზარეული?",
+      "რამდენი ოფიციანტი მუშაობს იქ?",
+      "იანა სტუდენტია?",
+      "რესტორანი ძვირია?"
+    ]
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.questions.1.options": {
+    "en": [
+      "Peter",
+      "Ivan",
+      "Jana"
+    ],
+    "t": [
+      "პეტერი",
+      "ივანი",
+      "იანა"
+    ]
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.questions.2.options": {
+    "en": [
+      "two",
+      "three",
+      "four"
+    ],
+    "t": [
+      "ორი",
+      "სამი",
+      "ოთხი"
+    ]
+  },
+  "u4-citanie-som-kuchar.read-som-kuchar.glosses": {
+    "en": [
+      "restaurant"
+    ],
+    "t": [
+      "რესტორანი"
+    ]
   },
   "u4-l6.titleEn": {
     "en": "How much is it?",

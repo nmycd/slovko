@@ -774,6 +774,58 @@
     "en": "That's the university.",
     "t": "Це університет."
   },
+  "u2-citanie-kto-je-to.titleEn": {
+    "en": "Who's that?",
+    "t": "Хто це?"
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.questions": {
+    "en": [
+      "Where is Eva from?",
+      "Is Eva a student?",
+      "Is Giulia Emma's friend?",
+      "Where is Giulia from?",
+      "Is Martin a student?"
+    ],
+    "t": [
+      "Звідки Єва?",
+      "Єва — студентка?",
+      "Джулія — подруга Емми?",
+      "Звідки Джулія?",
+      "Мартін — студент?"
+    ]
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.questions.0.options": {
+    "en": [
+      "Poland",
+      "Italy",
+      "Slovakia"
+    ],
+    "t": [
+      "з Польщі",
+      "з Італії",
+      "зі Словаччини"
+    ]
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.questions.3.options": {
+    "en": [
+      "Italy",
+      "Poland"
+    ],
+    "t": [
+      "з Італії",
+      "з Польщі"
+    ]
+  },
+  "u2-citanie-kto-je-to.read-kto-je-to.glosses": {
+    "en": [
+      "my (with a feminine word: moja kamarátka)",
+      "too, also"
+    ],
+    "t": [
+      "моя (зі словом жіночого роду: moja kamarátka)",
+      "теж, також"
+    ]
+  },
   "u2-l4.titleEn": {
     "en": "I study and I work",
     "t": "Я вчуся й працюю"
@@ -1627,6 +1679,60 @@
     "en": "How old are you?",
     "t": "Скільки тобі років?"
   },
+  "u2-citanie-marek.titleEn": {
+    "en": "This is Marek",
+    "t": "Це Марек"
+  },
+  "u2-citanie-marek.read-to-je-marek.questions": {
+    "en": [
+      "Who introduces Marek to Emma?",
+      "Does Marek greet Emma as politely as she greets him?",
+      "What does Marek think Emma is?",
+      "Is Emma a student?",
+      "How old is Marek?"
+    ],
+    "t": [
+      "Хто знайомить Емму з Мареком?",
+      "Марек вітається з Еммою так само ввічливо, як вона з ним?",
+      "Ким Марек вважає Емму?",
+      "Емма — студентка?",
+      "Скільки років Марекові?"
+    ]
+  },
+  "u2-citanie-marek.read-to-je-marek.questions.0.options": {
+    "en": [
+      "Lucia",
+      "Tomáš"
+    ],
+    "t": [
+      "Луція",
+      "Томаш"
+    ]
+  },
+  "u2-citanie-marek.read-to-je-marek.questions.2.options": {
+    "en": [
+      "German",
+      "Irish",
+      "Slovak"
+    ],
+    "t": [
+      "німкенею",
+      "ірландкою",
+      "словачкою"
+    ]
+  },
+  "u2-citanie-marek.read-to-je-marek.questions.4.options": {
+    "en": [
+      "28",
+      "19",
+      "30"
+    ],
+    "t": [
+      "28",
+      "19",
+      "30"
+    ]
+  },
   "u2-telefon.titleEn": {
     "en": "On the phone",
     "t": "Телефонна розмова"
@@ -1778,6 +1884,60 @@
   "u2-telefon.speak-halo-tu-je.en": {
     "en": "Hello? It's Emma.",
     "t": "Алло? Це Емма."
+  },
+  "u2-citanie-telefon.titleEn": {
+    "en": "The phone number",
+    "t": "Номер телефону"
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions": {
+    "en": [
+      "Who answers the phone?",
+      "Is Emma doing well?",
+      "Whose number does Emma want?",
+      "Does Emma get the number right the first time?",
+      "What is Tomáš's number?"
+    ],
+    "t": [
+      "Хто бере слухавку?",
+      "В Емми справи добре?",
+      "Чий номер потрібен Еммі?",
+      "Емма з першого разу правильно повторює номер?",
+      "Який номер у Томаша?"
+    ]
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions.0.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "Tomáš"
+    ],
+    "t": [
+      "Луція",
+      "Емма",
+      "Томаш"
+    ]
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions.2.options": {
+    "en": [
+      "Tomáš's",
+      "Lucia's"
+    ],
+    "t": [
+      "Томаша",
+      "Луції"
+    ]
+  },
+  "u2-citanie-telefon.read-telefonne-cislo.questions.4.options": {
+    "en": [
+      "0904 12 30 15",
+      "0905 12 30 15",
+      "0904 12 13 15"
+    ],
+    "t": [
+      "0904 12 30 15",
+      "0905 12 30 15",
+      "0904 12 13 15"
+    ]
   },
   "u2-pisanie.titleEn": {
     "en": "Written practice",

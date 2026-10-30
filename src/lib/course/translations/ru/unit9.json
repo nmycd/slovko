@@ -763,6 +763,52 @@
     "en": "I've got a headache.",
     "t": "У меня болит голова."
   },
+  "u9-citanie-lekarka.titleEn": {
+    "en": "What's the matter?",
+    "t": "Что вас беспокоит?"
+  },
+  "u9-citanie-lekarka.read-lekarka.questions": {
+    "en": [
+      "What hurts?",
+      "Does she have a temperature?",
+      "How long does she have to stay at home?",
+      "May she talk a lot?",
+      "Does the doctor give her a prescription?",
+      "Do the students have a lecture tomorrow?"
+    ],
+    "t": [
+      "Что у неё болит?",
+      "У неё температура?",
+      "Сколько времени ей нужно быть дома?",
+      "Ей можно много говорить?",
+      "Врач даёт ей рецепт?",
+      "У студентов завтра лекция?"
+    ]
+  },
+  "u9-citanie-lekarka.read-lekarka.questions.0.options": {
+    "en": [
+      "her throat and her head",
+      "her stomach",
+      "a tooth"
+    ],
+    "t": [
+      "горло и голова",
+      "живот",
+      "зуб"
+    ]
+  },
+  "u9-citanie-lekarka.read-lekarka.questions.2.options": {
+    "en": [
+      "three days",
+      "one day",
+      "a week"
+    ],
+    "t": [
+      "три дня",
+      "один день",
+      "неделю"
+    ]
+  },
   "u9-l3.titleEn": {
     "en": "Working on a computer",
     "t": "Работа с компьютером"
@@ -914,6 +960,76 @@
   "u9-l3.speak-musim-ulozit-subor.en": {
     "en": "I have to save the file.",
     "t": "Мне нужно сохранить файл."
+  },
+  "u9-citanie-subor.titleEn": {
+    "en": "An e-mail for Tomáš",
+    "t": "Письмо Томашу"
+  },
+  "u9-citanie-subor.read-subor.questions": {
+    "en": [
+      "Is Emma's computer old?",
+      "Who sent Emma the presentation?",
+      "What happens when Emma clicks on the icon?",
+      "What does Emma have to do with the presentation?",
+      "When does Lucia need it?",
+      "Will Emma be at the dorm in the evening?"
+    ],
+    "t": [
+      "Компьютер Эммы старый?",
+      "Кто прислал Эмме презентацию?",
+      "Что происходит, когда Эмма кликает на иконку?",
+      "Что Эмме нужно сделать с презентацией?",
+      "Когда презентация нужна Луции?",
+      "Вечером Эмма будет в общежитии?"
+    ]
+  },
+  "u9-citanie-subor.read-subor.questions.1.options": {
+    "en": [
+      "Lucia",
+      "Tomáš",
+      "pani Horváthová"
+    ],
+    "t": [
+      "Луция",
+      "Томаш",
+      "госпожа Горватова"
+    ]
+  },
+  "u9-citanie-subor.read-subor.questions.2.options": {
+    "en": [
+      "nothing",
+      "the file opens",
+      "the computer prints the file"
+    ],
+    "t": [
+      "ничего",
+      "файл открывается",
+      "компьютер печатает файл"
+    ]
+  },
+  "u9-citanie-subor.read-subor.questions.3.options": {
+    "en": [
+      "save it and print it",
+      "send it to Tomáš",
+      "write it"
+    ],
+    "t": [
+      "сохранить и распечатать",
+      "отправить Томашу",
+      "написать"
+    ]
+  },
+  "u9-citanie-subor.read-subor.questions.4.options": {
+    "en": [
+      "on Monday",
+      "on Friday",
+      "this evening"
+    ],
+    "t": [
+      "в понедельник",
+      "в пятницу",
+      "сегодня вечером"
+    ]
   },
   "u9-l4.titleEn": {
     "en": "Sa or si?",

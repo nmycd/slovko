@@ -204,7 +204,7 @@ and dictations only, and memorize rounds appear nowhere else.
 ### Graded reading (tentative)
 
 > **Tentative.** A design from October 2026. A1 unit 7's end text is open to every
-> learner; A1's other texts (units 2–10), A2's twenty and B1's twenty are drafts
+> learner; A1's other texts (thirty-nine, four a unit), A2's and B1's are drafts
 > waiting for the owner's approval. Expect the rules below to change.
 
 The textbook ends most lessons with a text to read and questions about it
@@ -258,18 +258,49 @@ English. On the path it shows a page icon and "Reading". It isn't optional, unli
 the writing lesson: it counts towards the unit and the course like any lesson, so
 every learner reads (A1's can-do list asks for it).
 
-**How many, and where.** Two texts a unit: in A1 from unit 3, in A2 and B1 in every unit.
-A1's units 1 and 2 get one each only if their words carry a text: unit 2's do
-(Lucia introduces herself, at the unit's end), unit 1's don't (set phrases and no
-verbs, so a text would be a dialogue of formulas its lessons already drill). A2's storyline
-(`research/a2-plan/story.md`) has at least two events a unit to tell (the cake
-thief and the skating in u2, Marek's fall and Emma's cold in u5…). A1 has no
-storyline, only its cast's scattered facts, so an A1 unit gets one story (Lucia's
-birthday party, Emma's interview) and one everyday text of the kind A1 reads: a
-menu, a notice, a shop ad, a timetable, a short CV, a postcard. One reading lesson
-goes around the middle of the unit, after the lesson whose situation it reads (the
-menu after the restaurant lesson); the other at the end, just before the review
-lesson, which stays last.
+**How many, and where.** Reading is fun, learners feel they are doing something
+with what they learned, and it spaces out the grammar and word lessons, so a unit
+has several texts: four in an A1 unit, five in an A2 unit, six in a B1 unit,
+counting the ones already there (the owner's targets, 29 October 2026). The first
+texts came two a unit (one in A1's unit 2, none in its unit 1), one around the
+middle and one just before the review; they keep their places, and the new ones go
+between them.
+
+- **Spread through the unit**, not bunched: lessons between any two readings, the
+  first not before the unit's first lesson, the review lesson still last.
+- **A story text goes right after the lesson that holds its plot point**, never
+  before it. An everyday text goes after the lesson whose situation it reads (the
+  menu after the restaurant lesson).
+- **When the plot runs short.** A1 has no storyline, only its cast's scattered
+  facts, and A2's (`research/a2-plan/story.md`) has two or three events a unit (the
+  cake thief and the skating in u2, Marek's fall and Emma's cold in u5…). Stretch it
+  before padding it: a side character's day (pán Kováč, Martina, Veronika), a scene
+  the course showed, told by someone else in it, the days between two plot points.
+  Where it doesn't stretch, write a text less tied to the cast, in the unit's world:
+  an everyday text of the kind the level reads (A1: a menu, a notice, a shop ad, a
+  timetable, a short CV, a postcard, a message; later also letters, articles,
+  interviews, posts, programmes) or a short story about other people in the unit's
+  situation. Never invent plot the storyline doesn't have to fill a slot.
+
+**Choosing and shaping a text** (partly from how Mistrík's *Basic Slovak*, 1989, grows
+its reading; notes in `research/basic-slovak/NOTES.md`, local):
+
+- Pick the kind of text whose situation makes the unit's new form the natural way to
+  speak: the past in a message about yesterday or a letter, the future in plans or an
+  invitation, the imperative in a notice or instructions, comparison in choosing
+  between offers, numbers in a timetable or a quiz.
+- Pair a unit's texts so they recycle words: a sequel (the visit after the call that
+  set it up), a routine told again in a new tense, an event seen by someone else.
+- Grow what a text does, not its size: A1 says one thing a sentence, concrete and
+  present; A2 joins sentences with the connectors it has taught and moves in time
+  (letters home, plans, a call and then the meeting); B1 holds a text together by an
+  argument or a change, and gives every opinion a speaker (a column, a post with
+  comments, a complaint, an interview), never a faceless essay.
+- Mix kinds and sizes in a unit, and frame a dialogue with a line on who is talking,
+  where and why.
+- Gloss words that come back (the unit's later lessons or the next unit teach them) or
+  that a known root or an international form makes guessable, not one-off words.
+- Each sentence is voiced on its own, so it sounds natural heard alone.
 
 **What a text may tell.** Only what the course has shown by its place: events of
 earlier lessons and units, never one still to come, not even later in the same
@@ -291,9 +322,11 @@ settles it).
 
 **Questions that need understanding (A2, B1).** A question answered by finding the
 one sentence that holds its key word checks recognition, not reading. That suits
-A1; an A2 text should also ask, where it honestly can, about what a reader only
-knows by putting the text together (a B1 text asks mostly such questions, with
-one or two plain ones):
+A1. From A2 on, a question is never that (the owner's rule, 29 October 2026): each
+one needs what different parts of the text say, put together, as far as the level
+allows. An A2 question joins two or three sentences in one step; a B1 question may
+take a paragraph or the whole text (the point of a message, how a view changes). The
+kinds of question:
 
 - a cause told in one place and its result in another;
 - a time or an order worked out from two sentences (who got there last, how long
@@ -305,14 +338,18 @@ one or two plain ones):
   group, which star sign is told to save money);
 - a contrast between two people or two moments.
 
-One step of reasoning, from the text alone: two careful readers give the same
-answer without knowledge from outside the text and without a "probably", and each
-wrong option is wrong by the text. The difficulty is in joining or understanding,
-never in a trick of wording. Not every text has such a point: a page of ads or a
-day told in order may have none, and its questions stay plain. Keep plain
-questions in every text too, where a learner finds their footing; don't turn a
-plain question into a riddle to make it deeper. A question that joins sentences
-names them all (`sentence: [2, 6]`).
+- which of several things fits what another part says (of three flats in the ads,
+  the one for someone with a dog and little money).
+
+From the text alone: two careful readers give the same answer without knowledge
+from outside the text and without a "probably", and each wrong option is wrong by
+the text. The difficulty is in joining or understanding, never in a trick of
+wording or a riddle. So pick an A2 or B1 text that has such points to ask about: a
+day told in order still has a cause, a time worked out, a change of plan; a page of
+ads has offers to match against what someone needs. A question that joins
+sentences names them all (`sentence: [2, 6]`), and none names one sentence alone.
+The A2 and B1 texts written before this rule keep some plain questions until
+they're reworked.
 
 Extra practice can later offer the same texts again to reread, with nothing new
 to write.
@@ -326,7 +363,9 @@ The glossaries are the inventories' `glossary-LN.tsv` (stage 1; A1's in
 `research/inventory/b1/`), local only. Only their Slovak guides the
 writer: the book's English glosses never go into the course, so each meaning is
 written afresh, and the text itself is ours, never the book's. Keep the new words
-few (a handful a text), so the text stays readable.
+few (a handful a text), so the text stays readable: at least 80 % of a text's
+words are ones the course taught before it (the owner's figure). A1 has the fewest
+words to build from and leans on glosses most.
 
 Stage 3's coverage gate checks it: `npm run -s course:coverage -- u7` (A2's
 `-- a2 u7`, B1's `-- b1 u7`: `-- a2-u7` alone checks A1), part 5,
@@ -345,9 +384,12 @@ either was; a taught form adds only its usual reading (`morphology/data/homograp
 back to the old letter matcher, marked "unverified": add it to the table (`npm run -s
 morph:check -- --unknown` lists them). It flags a word that isn't taught and isn't
 glossed (one only mentioned in a note, like obedujem in u7-l3, counts as not taught),
-a glossed word the course taught in that very form (it isn't new), and a glossed word
-in no glossary up to the unit (where a word made from a glossary word counts:
-plávanie, plávať). A word taught only in another form may still be glossed: the gate
+a glossed word the course taught in that very form (it isn't new), a glossed new
+word in no glossary up to the unit (where a word made from a glossary word counts:
+plávanie, plávať), and a text where under 80 % of its words are taught before it.
+It counts distinct words of two letters or more, leaving out little ones (a, v, na,
+je, sa, to…), and prints the count on the text's line ("31 words, 28 taught
+before it"). A word taught only in another form may still be glossed: the gate
 lists it as "glossed: X (Y taught before)", and the writer decides. Fix a flag by
 rephrasing, glossing, or teaching the word first. Without the local inventory it still checks taught and glossed,
 and says it skipped the glossary. The gate can't see grammar: use only forms the
@@ -409,6 +451,31 @@ and a second reader:
 | 8 | Stáž: an internship ad (after u8-rok) | Emma má pohovor: Emma's interview |
 | 9 | Pozvánka: a conference invitation (after u9-l2) | Emma na konferencii: the conference, ill on day two |
 | 10 | Inzeráty: small ads (after u10-l2) | Cez víkend: Lucia in the paper, weekend plans |
+
+On 29 October 2026 twenty-three more were added the same way, to four a unit
+(unit 1 got its first four), each after the lesson whose words and plot it needs,
+between the older two; then two second readers and translation:
+
+| Unit | New texts (after which lesson) |
+| --- | --- |
+| 1 | Ráno a večer: Emma and pán Kováč, morning and evening (u1-l2); Teší ma!: Emma meets Tomáš (u1-l3); Ahojte!: ty with friends, vy with pani Horváthová (u1-l4); Ďakujem pekne!: Emma's note to pán Kováč (u1-pisanie) |
+| 2 | Kto je to?: who's who in a group (u2-l3); To je Marek: Lucia introduces her brother (u2-l6); Telefónne číslo: a phone call (u2-telefon) |
+| 3 | Pán Kováč: the porter on himself and the dorm (u3-aky-je); Nová lampa: the porter brings a lamp (u3-l6) |
+| 4 | Kaviareň: Lucia's message with the way to a café (u4-l2); Som kuchár: Marek's restaurant (u4-l5) |
+| 5 | Čo potrebujeme?: the party shopping list (u5-obchod); Darček: choosing Lucia's present (u5-mam-rad) |
+| 6 | Pán Kováč a čašník: pán Kováč orders lunch (u6-l2); Reštaurácia Pod hradom: a guest's review (u6-l5) |
+| 7 | Prepáčte!: Emma will be late (u7-l2); Dobré ráno, pán Kováč!: his birthday, in the past (u7-l5) |
+| 8 | Ideme na tenis?: Marek and Tomáš fix a day (u8-l2); Na technickom oddelení: Tomáš works from home on Fridays (u8-l6) |
+| 9 | Čo vás bolí?: pani Horváthová at the doctor's (u9-lekar); E-mail pre Tomáša: a file that won't open (u9-l3) |
+| 10 | Koncert na námestí: a news item (u10-l1); Milí študenti: the teacher's e-mail, plans with budem (u10-budem) |
+
+Unit 1's lessons are set phrases with hardly a verb, so its texts are short
+exchanges and a note made of them, each with a question the lessons alone don't
+answer (who apologises, who already knew whom, ty or vy). The second readers found
+no wrong Slovak and no early form; they caught questions the title or the lessons
+answered, a shopping list against u5-l1's fridge, "tiež" in a no-sentence (the course
+teaches it only in yes-sentences), a second self-introduction too close to Lucia's,
+and two readings titled like the lesson before them.
 
 **A2's texts** were written on 17 October 2026 the same way, as drafts: writers
 briefed with each unit's lessons, its story events (`story.md`), the kind of text

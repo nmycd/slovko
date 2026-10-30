@@ -184,6 +184,72 @@
     "en": "I'm reading the newspaper.",
     "t": "Gazeta oʻqiyapman."
   },
+  "u10-citanie-koncert.titleEn": {
+    "en": "A concert on the square",
+    "t": "Maydondagi konsert"
+  },
+  "u10-citanie-koncert.read-koncert.questions": {
+    "en": [
+      "When was the concert?",
+      "Who sang and danced?",
+      "Were there many people on the square?",
+      "Did students pay for the concert?",
+      "Did Eva like the concert?",
+      "Who is the concert in June for?"
+    ],
+    "t": [
+      "Konsert qachon boʻldi?",
+      "Kim qoʻshiq aytdi va raqsga tushdi?",
+      "Maydonda odam koʻp edimi?",
+      "Talabalar konsert uchun pul toʻladimi?",
+      "Konsert Evaga yoqdimi?",
+      "Iyundagi konsert kim uchun?"
+    ]
+  },
+  "u10-citanie-koncert.read-koncert.questions.0.options": {
+    "en": [
+      "on Saturday evening",
+      "on Sunday evening",
+      "on Saturday morning"
+    ],
+    "t": [
+      "shanba kuni kechqurun",
+      "yakshanba kuni kechqurun",
+      "shanba kuni ertalab"
+    ]
+  },
+  "u10-citanie-koncert.read-koncert.questions.1.options": {
+    "en": [
+      "students",
+      "teachers",
+      "children"
+    ],
+    "t": [
+      "talabalar",
+      "oʻqituvchilar",
+      "bolalar"
+    ]
+  },
+  "u10-citanie-koncert.read-koncert.questions.5.options": {
+    "en": [
+      "children",
+      "students",
+      "teachers"
+    ],
+    "t": [
+      "bolalar uchun",
+      "talabalar uchun",
+      "oʻqituvchilar uchun"
+    ]
+  },
+  "u10-citanie-koncert.read-koncert.glosses": {
+    "en": [
+      "a concert, live music"
+    ],
+    "t": [
+      "konsert, jonli musiqa"
+    ]
+  },
   "u10-l2.titleEn": {
     "en": "Weather and small ads",
     "t": "Ob-havo va eʼlonlar"
@@ -1304,6 +1370,62 @@
   "u10-budem.speak-zajtra-budem-doma.en": {
     "en": "I'll be at home tomorrow.",
     "t": "Ertaga uyda boʻlaman."
+  },
+  "u10-citanie-studenti.titleEn": {
+    "en": "Dear students",
+    "t": "Aziz talabalar"
+  },
+  "u10-citanie-studenti.read-mili-studenti.questions": {
+    "en": [
+      "What did the students write this year?",
+      "Can the students read a Slovak newspaper now?",
+      "When is the exam?",
+      "Where will pani Horváthová be on Monday and Tuesday?",
+      "Is the party before the exam?"
+    ],
+    "t": [
+      "Talabalar bu yil nimalar yozishdi?",
+      "Talabalar endi slovakcha gazeta oʻqiy oladimi?",
+      "Imtihon qachon?",
+      "Dushanba va seshanba kunlari Horvatova xonim qayerda boʻladi?",
+      "Bazm imtihondan oldinmi?"
+    ]
+  },
+  "u10-citanie-studenti.read-mili-studenti.questions.0.options": {
+    "en": [
+      "e-mails, CVs and papers",
+      "postcards and letters",
+      "articles for the newspaper"
+    ],
+    "t": [
+      "elektron xatlar, rezyumelar va referatlar",
+      "ochiq xatlar va maktublar",
+      "gazeta uchun maqolalar"
+    ]
+  },
+  "u10-citanie-studenti.read-mili-studenti.questions.2.options": {
+    "en": [
+      "on Wednesday at nine",
+      "on Monday at nine",
+      "on Wednesday at ten"
+    ],
+    "t": [
+      "chorshanba kuni soat toʻqqizda",
+      "dushanba kuni soat toʻqqizda",
+      "chorshanba kuni soat oʻnda"
+    ]
+  },
+  "u10-citanie-studenti.read-mili-studenti.questions.3.options": {
+    "en": [
+      "in her office",
+      "at home",
+      "in the café"
+    ],
+    "t": [
+      "ofisida",
+      "uyida",
+      "kafeda"
+    ]
   },
   "u10-l5.titleEn": {
     "en": "Emma reads the paper",

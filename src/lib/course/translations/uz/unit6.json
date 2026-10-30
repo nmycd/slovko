@@ -377,6 +377,70 @@
     "en": "And to drink?",
     "t": "Ichishga nima olasiz?"
   },
+  "u6-citanie-pan-kovac.titleEn": {
+    "en": "Pán Kováč and the waiter",
+    "t": "Janob Kovach va ofitsiant"
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions": {
+    "en": [
+      "Is pán Kováč working today?",
+      "What does pán Kováč have as his main course?",
+      "What does he drink?",
+      "Is the fish good?",
+      "Is the soup hot?",
+      "Who says sorry?"
+    ],
+    "t": [
+      "Janob Kovach bugun ishlayaptimi?",
+      "Janob Kovach asosiy taomga nima oladi?",
+      "U nima ichadi?",
+      "Baliq mazalimi?",
+      "Shoʻrva issiqmi?",
+      "Kim kechirim soʻraydi?"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions.1.options": {
+    "en": [
+      "fish and chips",
+      "soup",
+      "chicken and rice"
+    ],
+    "t": [
+      "baliq va kartoshka fri",
+      "shoʻrva",
+      "tovuq goʻshti va guruch"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions.2.options": {
+    "en": [
+      "beer",
+      "tea",
+      "mineral water"
+    ],
+    "t": [
+      "pivo",
+      "choy",
+      "mineral suv"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.questions.5.options": {
+    "en": [
+      "the waiter",
+      "pán Kováč"
+    ],
+    "t": [
+      "ofitsiant",
+      "janob Kovach"
+    ]
+  },
+  "u6-citanie-pan-kovac.read-pan-kovac.glosses": {
+    "en": [
+      "a restaurant (reštaurácia)"
+    ],
+    "t": [
+      "restoran (reštaurácia)"
+    ]
+  },
   "u6-l3.titleEn": {
     "en": "Coffee with milk",
     "t": "Sutli qahva"
@@ -1535,6 +1599,48 @@
   "u6-l5.speak-ides-so-mnou.en": {
     "en": "Are you coming with me?",
     "t": "Men bilan borasanmi?"
+  },
+  "u6-citanie-pod-hradom.titleEn": {
+    "en": "The Pod hradom restaurant",
+    "t": "«Pod hradom» restorani"
+  },
+  "u6-citanie-pod-hradom.read-pod-hradom.questions": {
+    "en": [
+      "Is the restaurant in front of the church?",
+      "Is it expensive?",
+      "What does the review say about the cake?",
+      "Does the waiter speak English?",
+      "How does Mária get there with the children?"
+    ],
+    "t": [
+      "Restoran cherkovning oldidami?",
+      "Restoran qimmatmi?",
+      "Sharhda tort haqida nima deyilgan?",
+      "Ofitsiant ingliz tilida gapiradimi?",
+      "Mariya bolalari bilan u yerga qanday boradi?"
+    ]
+  },
+  "u6-citanie-pod-hradom.read-pod-hradom.questions.2.options": {
+    "en": [
+      "It's very sweet.",
+      "It's very salty."
+    ],
+    "t": [
+      "Juda shirin.",
+      "Juda shoʻr."
+    ]
+  },
+  "u6-citanie-pod-hradom.read-pod-hradom.questions.4.options": {
+    "en": [
+      "by tram",
+      "by bus",
+      "on foot"
+    ],
+    "t": [
+      "tramvayda",
+      "avtobusda",
+      "piyoda"
+    ]
   },
   "u6-l6.titleEn": {
     "en": "Let me take you to dinner",

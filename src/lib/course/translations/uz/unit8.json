@@ -605,6 +605,58 @@
     "en": "I have a meeting on Monday.",
     "t": "Dushanba kuni yigʻilishim bor."
   },
+  "u8-citanie-tenis.titleEn": {
+    "en": "Shall we play tennis?",
+    "t": "Tennis oʻynaymizmi?"
+  },
+  "u8-citanie-tenis.read-tenis.questions": {
+    "en": [
+      "Does Marek work today?",
+      "What does Tomáš have this afternoon?",
+      "On which day will they play tennis?",
+      "Is Tomáš still asleep at seven in the morning?",
+      "At what time will they play?"
+    ],
+    "t": [
+      "Marek bugun ishlaydimi?",
+      "Bugun tushdan keyin Tomashda nima bor?",
+      "Ular qaysi kuni tennis oʻynashadi?",
+      "Ertalab soat yettida Tomash hali uxlab yotadimi?",
+      "Ular soat nechada oʻynashadi?"
+    ]
+  },
+  "u8-citanie-tenis.read-tenis.questions.1.options": {
+    "en": [
+      "a team meeting",
+      "an appointment with the director"
+    ],
+    "t": [
+      "hamkasblar bilan yigʻilish",
+      "direktor bilan uchrashuv"
+    ]
+  },
+  "u8-citanie-tenis.read-tenis.questions.2.options": {
+    "en": [
+      "Wednesday",
+      "Tuesday",
+      "Monday"
+    ],
+    "t": [
+      "chorshanba kuni",
+      "seshanba kuni",
+      "dushanba kuni"
+    ]
+  },
+  "u8-citanie-tenis.read-tenis.questions.4.options": {
+    "en": [
+      "at five in the afternoon",
+      "at seven in the morning"
+    ],
+    "t": [
+      "tushdan keyin soat beshda",
+      "ertalab soat yettida"
+    ]
+  },
   "u8-l3.titleEn": {
     "en": "What's the date?",
     "t": "Bugun nechanchi sana?"
@@ -2313,6 +2365,50 @@
   "u8-l6.speak-mozem-sediet-pri.en": {
     "en": "Can I sit by the window?",
     "t": "Deraza yonida oʻtirsam boʻladimi?"
+  },
+  "u8-citanie-piatok.titleEn": {
+    "en": "In the technical department",
+    "t": "Texnik boʻlimda"
+  },
+  "u8-citanie-piatok.read-piatok.questions": {
+    "en": [
+      "On which floor does Tomáš work?",
+      "Who is sitting at Tomáš's desk?",
+      "Is Tomáš at the meeting?",
+      "Is Tomáš working today?",
+      "Did the director forget that it's Friday?"
+    ],
+    "t": [
+      "Tomash qaysi qavatda ishlaydi?",
+      "Tomashning stolida kim oʻtiribdi?",
+      "Tomash yigʻilishdami?",
+      "Tomash bugun ishlayaptimi?",
+      "Direktor bugun juma ekanini unutdimi?"
+    ]
+  },
+  "u8-citanie-piatok.read-piatok.questions.0.options": {
+    "en": [
+      "the second",
+      "the first",
+      "the third"
+    ],
+    "t": [
+      "ikkinchi",
+      "birinchi",
+      "uchinchi"
+    ]
+  },
+  "u8-citanie-piatok.read-piatok.questions.1.options": {
+    "en": [
+      "nobody",
+      "the director",
+      "a colleague"
+    ],
+    "t": [
+      "hech kim",
+      "direktor",
+      "bir hamkasbi"
+    ]
   },
   "u8-mnozne.titleEn": {
     "en": "Where? The plural",

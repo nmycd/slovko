@@ -677,6 +677,48 @@
     "en": "I'm paying by card.",
     "t": "Karta bilan toʻlayman."
   },
+  "u5-citanie-nakup.titleEn": {
+    "en": "What we need",
+    "t": "Bizga nima kerak?"
+  },
+  "u5-citanie-nakup.read-nakup.questions": {
+    "en": [
+      "Does Emma need to buy cheese?",
+      "What does Lucia ask Emma to buy?",
+      "Do they need potatoes?",
+      "Who will buy the juice?"
+    ],
+    "t": [
+      "Emma pishloq sotib olishi kerakmi?",
+      "Lusiya Emmadan nima sotib olishni soʻraydi?",
+      "Ularga kartoshka kerakmi?",
+      "Sharbatni kim sotib oladi?"
+    ]
+  },
+  "u5-citanie-nakup.read-nakup.questions.1.options": {
+    "en": [
+      "fresh bread and butter",
+      "ham and cheese",
+      "mineral water and juice"
+    ],
+    "t": [
+      "yangi non va sariyogʻ",
+      "vetchina va pishloq",
+      "mineral suv va sharbat"
+    ]
+  },
+  "u5-citanie-nakup.read-nakup.questions.3.options": {
+    "en": [
+      "Lucia",
+      "Emma",
+      "Tomáš"
+    ],
+    "t": [
+      "Lusiya",
+      "Emma",
+      "Tomash"
+    ]
+  },
   "u5-l3.titleEn": {
     "en": "Colours and clothes",
     "t": "Ranglar va kiyimlar"
@@ -1695,6 +1737,48 @@
   "u5-mam-rad.speak-rad-pocuvam-hudbu.en": {
     "en": "I like listening to music.",
     "t": "Musiqa tinglashni yoqtiraman."
+  },
+  "u5-citanie-darcek.titleEn": {
+    "en": "The present",
+    "t": "Sovgʻa"
+  },
+  "u5-citanie-darcek.read-darcek.questions": {
+    "en": [
+      "Does Tomáš like the blue sweater?",
+      "Does Lucia like blue?",
+      "How much is the yellow T-shirt?",
+      "Do they buy the T-shirt?",
+      "How does Tomáš pay?"
+    ],
+    "t": [
+      "Tomashga koʻk sviter yoqadimi?",
+      "Lusiya koʻk rangni yoqtiradimi?",
+      "Sariq futbolka qancha turadi?",
+      "Ular futbolkani sotib olishadimi?",
+      "Tomash qanday toʻlaydi?"
+    ]
+  },
+  "u5-citanie-darcek.read-darcek.questions.2.options": {
+    "en": [
+      "ten euros",
+      "five euros",
+      "twenty euros"
+    ],
+    "t": [
+      "oʻn yevro",
+      "besh yevro",
+      "yigirma yevro"
+    ]
+  },
+  "u5-citanie-darcek.read-darcek.questions.4.options": {
+    "en": [
+      "by card",
+      "in cash"
+    ],
+    "t": [
+      "karta bilan",
+      "naqd pulda"
+    ]
   },
   "u5-l5.titleEn": {
     "en": "Go, want, must",

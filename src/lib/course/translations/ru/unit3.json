@@ -572,6 +572,58 @@
     "en": "What's Tomáš like? He's kind.",
     "t": "Какой Томаш? Он милый."
   },
+  "u3-citanie-pan-kovac.titleEn": {
+    "en": "Mr Kováč",
+    "t": "Пан Ковач"
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.questions": {
+    "en": [
+      "Does pán Kováč work at the dorm?",
+      "What is the dorm like?",
+      "Is pán Kováč young?",
+      "Does pán Kováč speak English?",
+      "Which language do Emma and pán Kováč speak together?"
+    ],
+    "t": [
+      "Пан Ковач работает в общежитии?",
+      "Какое общежитие?",
+      "Пан Ковач молодой?",
+      "Пан Ковач говорит по-английски?",
+      "На каком языке Эмма и пан Ковач говорят между собой?"
+    ]
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.questions.1.options": {
+    "en": [
+      "big and old, but nice",
+      "small and new",
+      "big and new"
+    ],
+    "t": [
+      "большое и старое, но красивое",
+      "маленькое и новое",
+      "большое и новое"
+    ]
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.questions.4.options": {
+    "en": [
+      "Slovak",
+      "English",
+      "German"
+    ],
+    "t": [
+      "на словацком",
+      "на английском",
+      "на немецком"
+    ]
+  },
+  "u3-citanie-pan-kovac.read-pan-kovac.glosses": {
+    "en": [
+      "young"
+    ],
+    "t": [
+      "молодой"
+    ]
+  },
   "u3-l3.titleEn": {
     "en": "In the room",
     "t": "В комнате"
@@ -1436,6 +1488,48 @@
   "u3-l6.speak-ktora-izba-je.en": {
     "en": "Which room is yours?",
     "t": "Которая комната твоя?"
+  },
+  "u3-citanie-nova-lampa.titleEn": {
+    "en": "The new lamp",
+    "t": "Новая лампа"
+  },
+  "u3-citanie-nova-lampa.read-nova-lampa.questions": {
+    "en": [
+      "Is it morning?",
+      "Whose is the new lamp?",
+      "Whose desk is at the front?",
+      "Is Lucia's lamp new?",
+      "Is Emma cheerful at the end?"
+    ],
+    "t": [
+      "Сейчас утро?",
+      "Чья новая лампа?",
+      "Чей стол впереди?",
+      "Лампа Луции новая?",
+      "В конце Эмма весёлая?"
+    ]
+  },
+  "u3-citanie-nova-lampa.read-nova-lampa.questions.1.options": {
+    "en": [
+      "Emma's",
+      "Lucia's",
+      "pán Kováč's"
+    ],
+    "t": [
+      "Эммы",
+      "Луции",
+      "пана Ковача"
+    ]
+  },
+  "u3-citanie-nova-lampa.read-nova-lampa.questions.2.options": {
+    "en": [
+      "Lucia's",
+      "Emma's"
+    ],
+    "t": [
+      "Луции",
+      "Эммы"
+    ]
   },
   "u3-pisanie.titleEn": {
     "en": "Written practice",

@@ -278,6 +278,52 @@ export const unit4: Unit = {
       ],
     },
     {
+      id: "u4-citanie-kaviaren",
+      title: "Kaviareň",
+      titleEn: "The café",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-kaviaren",
+          type: "read",
+          title: "Kaviareň",
+          text: [
+            "Ahoj, Emma! Tu je Lucia.",
+            "Kaviareň je nová a pekná.",
+            "Choď doľava, potom rovno.",
+            "Vľavo je kostol a vpravo je pošta.",
+            "Potom choď doprava.",
+            "Kaviareň je vľavo a banka je oproti.",
+            "Kaviareň je malá a nie je drahá.",
+            "Som vzadu.",
+          ],
+          questions: [
+            {
+              question: "Which way does Emma go first?",
+              options: ["left", "right", "straight on"],
+              answer: 0,
+              sentence: 2,
+            },
+            {
+              question: "What is on the left before Emma turns right?",
+              options: ["the church", "the post office", "the bank"],
+              answer: 0,
+              sentence: 3,
+            },
+            {
+              question: "What is opposite the café?",
+              options: ["the bank", "the post office", "the church"],
+              answer: 0,
+              sentence: 5,
+            },
+            { question: "Is the café expensive?", answer: false, sentence: 6 },
+            { question: "Is Lucia at the back?", answer: true, sentence: 7 },
+          ],
+        },
+      ],
+    },
+    {
       id: "u4-l3",
       title: "Profesie",
       titleEn: "Jobs",
@@ -943,6 +989,49 @@ export const unit4: Unit = {
           distractors: ["four", "museums"],
         },
         { id: "speak-bratislava-ma-dva", type: "speak", sk: "Bratislava má dva hrady.", en: "Bratislava has two castles." },
+      ],
+    },
+    {
+      id: "u4-citanie-som-kuchar",
+      title: "Som kuchár",
+      titleEn: "I'm a cook",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-som-kuchar",
+          type: "read",
+          title: "Som kuchár",
+          text: [
+            "Volám sa Marek a som kuchár.",
+            "Naša reštaurácia je malá, ale pekná.",
+            "Tu pracujú dvaja kuchári, Peter a ja.",
+            "Peter je mladý a veselý.",
+            "Tu pracujú aj dvaja čašníci, Ivan a Jana.",
+            "Jana je študentka, ako moja sestra Lucia.",
+            "Reštaurácia nie je drahá.",
+          ],
+          questions: [
+            { question: "Is the restaurant big?", answer: false, sentence: 1 },
+            {
+              question: "Who is the other cook?",
+              options: ["Peter", "Ivan", "Jana"],
+              answer: 0,
+              sentence: 2,
+            },
+            {
+              question: "How many waiters work there?",
+              options: ["two", "three", "four"],
+              answer: 0,
+              sentence: 4,
+            },
+            { question: "Is Jana a student?", answer: true, sentence: 5 },
+            { question: "Is the restaurant expensive?", answer: false, sentence: 6 },
+          ],
+          glosses: [
+            { sk: "reštaurácia", en: "restaurant" },
+          ],
+        },
       ],
     },
     {

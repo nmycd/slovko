@@ -610,6 +610,58 @@
     "en": "I have a meeting on Monday.",
     "t": "ორშაბათს თათბირი მაქვს."
   },
+  "u8-citanie-tenis.titleEn": {
+    "en": "Shall we play tennis?",
+    "t": "ჩოგბურთი ვითამაშოთ?"
+  },
+  "u8-citanie-tenis.read-tenis.questions": {
+    "en": [
+      "Does Marek work today?",
+      "What does Tomáš have this afternoon?",
+      "On which day will they play tennis?",
+      "Is Tomáš still asleep at seven in the morning?",
+      "At what time will they play?"
+    ],
+    "t": [
+      "მარეკი დღეს მუშაობს?",
+      "რა აქვს ტომაშს დღეს შუადღის შემდეგ?",
+      "რომელ დღეს ითამაშებენ ჩოგბურთს?",
+      "დილის შვიდ საათზე ტომაშს ჯერ კიდევ სძინავს?",
+      "რომელ საათზე ითამაშებენ?"
+    ]
+  },
+  "u8-citanie-tenis.read-tenis.questions.1.options": {
+    "en": [
+      "a team meeting",
+      "an appointment with the director"
+    ],
+    "t": [
+      "თათბირი კოლეგებთან",
+      "შეხვედრა დირექტორთან"
+    ]
+  },
+  "u8-citanie-tenis.read-tenis.questions.2.options": {
+    "en": [
+      "Wednesday",
+      "Tuesday",
+      "Monday"
+    ],
+    "t": [
+      "ოთხშაბათს",
+      "სამშაბათს",
+      "ორშაბათს"
+    ]
+  },
+  "u8-citanie-tenis.read-tenis.questions.4.options": {
+    "en": [
+      "at five in the afternoon",
+      "at seven in the morning"
+    ],
+    "t": [
+      "შუადღის შემდეგ ხუთ საათზე",
+      "დილის შვიდ საათზე"
+    ]
+  },
   "u8-l3.titleEn": {
     "en": "What's the date?",
     "t": "დღეს რა რიცხვია?"
@@ -2331,6 +2383,50 @@
   "u8-l6.speak-mozem-sediet-pri.en": {
     "en": "Can I sit by the window?",
     "t": "შეიძლება ფანჯარასთან დავჯდე?"
+  },
+  "u8-citanie-piatok.titleEn": {
+    "en": "In the technical department",
+    "t": "ტექნიკურ განყოფილებაში"
+  },
+  "u8-citanie-piatok.read-piatok.questions": {
+    "en": [
+      "On which floor does Tomáš work?",
+      "Who is sitting at Tomáš's desk?",
+      "Is Tomáš at the meeting?",
+      "Is Tomáš working today?",
+      "Did the director forget that it's Friday?"
+    ],
+    "t": [
+      "რომელ სართულზე მუშაობს ტომაში?",
+      "ვინ ზის ტომაშის მაგიდასთან?",
+      "ტომაში თათბირზეა?",
+      "ტომაში დღეს მუშაობს?",
+      "დირექტორს დაავიწყდა, რომ პარასკევია?"
+    ]
+  },
+  "u8-citanie-piatok.read-piatok.questions.0.options": {
+    "en": [
+      "the second",
+      "the first",
+      "the third"
+    ],
+    "t": [
+      "მესამეზე",
+      "მეორეზე",
+      "მეოთხეზე"
+    ]
+  },
+  "u8-citanie-piatok.read-piatok.questions.1.options": {
+    "en": [
+      "nobody",
+      "the director",
+      "a colleague"
+    ],
+    "t": [
+      "არავინ",
+      "დირექტორი",
+      "კოლეგა"
+    ]
   },
   "u8-mnozne.titleEn": {
     "en": "Where? The plural",
