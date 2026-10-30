@@ -561,8 +561,8 @@ leaflet. Three are dialogues:
 
 Both second readers changed no English, so the translations stood. They fixed
 Slovak that came before its lesson (a perfective present for a habit, numbers
-unit 10 teaches) and a plot detail the lessons tell otherwise. B1's texts aren't
-voiced yet.
+unit 10 teaches) and a plot detail the lessons tell otherwise. They were voiced with
+the rest of B1's audio on 27 October.
 
 On 30 October 2026 forty more were added, four a unit, to six a unit, every
 question drawing on more than one sentence (often a paragraph or the whole text):
@@ -588,6 +588,11 @@ written the morning after), and
 questions that one sentence still answered; they reworked those. The older "Sedem
 hlasov" moved its radio interview from Thursday to Wednesday, out of the 48 hours
 of election silence.
+
+The new texts of all three courses, and the older sentences changed with them, were
+voiced in one `--readings` batch per course on 30 October 2026 at the owner's request
+(A1 207 clips, A2 461, B1 751; about 65,000 characters; none failed), so every reading
+text, drafts included, now plays from its clips.
 
 Open:
 - "Listen" on phones: a browser may refuse a clip started after the one before
