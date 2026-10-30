@@ -119,9 +119,10 @@ What the Apple side needs, once the shell builds with Xcode 26:
 1. **Products** in App Store Connect, type **Non-Consumable**:
    `com.slovko.app.course.a1`, `com.slovko.app.course.a2`,
    `com.slovko.app.course.b1`, at €19.99, €39.99 and €59.99 (Apple's price
-   points; other storefronts from Apple's equalisation). B1 only once it's
-   launched (`launched` in `src/lib/course/courses.ts`, the same switch as
-   `forSale` in `src/lib/plans.ts`).
+   points; other storefronts from Apple's equalisation). The web sells a
+   course to whoever can open it (`forSale` in `src/lib/plans.ts`); the App
+   Store can only sell to everyone, so a course goes there once it's launched
+   (`launched` in `src/lib/course/courses.ts`).
 2. **RevenueCat:** one entitlement per course (`course_a1`, `course_a2`,
    `course_b1`) and one for Premium; the app user id is the Supabase user id,
    so a purchase is tied to the account.
