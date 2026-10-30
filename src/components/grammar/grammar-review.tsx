@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter, useSelectedLayoutSegment } from "next/navigation";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useApp } from "@/components/app-provider";
+import { UnlockButtons } from "@/components/checkout";
 import { ChevronDownIcon, CloseIcon, LockIcon } from "@/components/icons";
 import { GrammarView } from "@/components/lesson/exercises";
 import { VolumeSlider } from "@/components/lesson/volume-slider";
@@ -12,6 +13,7 @@ import { courseById, courseOpen, type CourseId } from "@/lib/course/courses";
 import type { GrammarExercise, LessonOutline } from "@/lib/course/types";
 import { unlockAllLessons } from "@/lib/env";
 import type { Locale } from "@/lib/i18n";
+import { forSale } from "@/lib/plans";
 
 export type GrammarCourse = {
   id: CourseId;
@@ -129,22 +131,23 @@ export function GrammarFrame({
 
 /**
  * A grammar lesson's teaching cards, one after another, without their pictures (the
- * text is what's being reviewed); a Premium unit's need Premium.
+ * text is what's being reviewed); a Premium unit's need Premium or the course.
  */
 export function GrammarCards({
   lessonId,
-  level,
+  course,
   premiumUnit,
   cards,
 }: {
   lessonId: string;
-  level: string;
+  course: CourseId;
   premiumUnit: boolean;
   /** The lesson's grammar cards in each native language. */
   cards: Record<Locale, GrammarExercise[]>;
 }) {
-  const { isPremium, locale, t } = useApp();
-  const locked = premiumUnit && !isPremium && !unlockAllLessons;
+  const { hasCourse, locale, t } = useApp();
+  const info = courseById(course);
+  const locked = premiumUnit && !hasCourse(course) && !unlockAllLessons;
   // Tester analytics: which grammar lessons are looked up again (once per visit).
   const logged = useRef<string | null>(null);
   useEffect(() => {
@@ -158,10 +161,12 @@ export function GrammarCards({
         <h1 className="flex items-center gap-2 text-2xl">
           <LockIcon size={22} className="shrink-0" /> {t("lesson.paywall.title")}
         </h1>
-        <p className="mt-2 text-muted">{t("lesson.paywall.body", { level })}</p>
-        <Link href="/pricing" className="btn btn-gold mt-5">
-          {t("lesson.paywall.button")}
-        </Link>
+        <p className="mt-2 text-muted">
+          {t(forSale(info) ? "unlock.paywall" : "lesson.paywall.body", { level: info.level })}
+        </p>
+        <div className="mt-5 max-w-sm">
+          <UnlockButtons course={course} />
+        </div>
       </div>
     );
   }
@@ -194,7 +199,7 @@ function LessonList({
   onToggle: (course: CourseId) => void;
   onToggleUnit: (key: string) => void;
 }) {
-  const { progress, isPremium, t } = useApp();
+  const { progress, hasCourse, t } = useApp();
   const listRef = useRef<HTMLDivElement>(null);
   // A long list: bring the current lesson into view inside it (not the page), unless it
   // already is, as after picking it here.
@@ -231,7 +236,7 @@ function LessonList({
                 {c.units.map((unit) => {
                   const key = `${c.id}:${unit.number}`;
                   const unitOpen = isUnitOpen(key);
-                  const canSee = !unit.premium || isPremium || unlockAllLessons;
+                  const canSee = !unit.premium || hasCourse(c.id) || unlockAllLessons;
                   return (
                     <div key={key}>
                       <button

@@ -6,6 +6,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
+import { UnlockButtons } from "@/components/checkout";
 import { CourseComingSoon } from "@/components/course-coming-soon";
 import { BoltIcon, CheckIcon, ChevronDownIcon, CloseIcon, CrownIcon, StarIcon } from "@/components/icons";
 import {
@@ -30,7 +31,7 @@ import { VolumeSlider } from "@/components/lesson/volume-slider";
 import { reportProblem, useRun, useShownClock, type ReportFrom } from "@/lib/analytics";
 import { checkBuiltAnswer, checkMemorized, checkSpelled, checkTyped, shuffle, toTiles } from "@/lib/answers";
 import { playSlovak, preloadLesson, stopSlovak, type Clip } from "@/lib/audio";
-import { courseById, courseOpen, type CourseId } from "@/lib/course/courses";
+import { courseById, courseOpen, type Course, type CourseId } from "@/lib/course/courses";
 import { fillSentence, LESSON_TILE_STYLE, readAnswer, speakableTexts, stripMarkup, tileWords } from "@/lib/course/helpers";
 import { usePlace, WordPointersContext } from "@/components/lesson/word-pointers";
 import type { Ref, TestCourseData } from "@/lib/model-test/types";
@@ -42,6 +43,7 @@ import { taughtItemIds } from "@/lib/review/items";
 import { markSeen } from "@/lib/review/store";
 import { unlockAllLessons } from "@/lib/env";
 import { dealWords, roundLetters, weightedOrder } from "@/lib/memorize-deal";
+import { forSale } from "@/lib/plans";
 import { swipeTipDone, useSwipeTip } from "@/lib/swipe-tip";
 import type { Locale, MessageKey } from "@/lib/i18n";
 
@@ -228,7 +230,7 @@ function Player({
   const [openCard, setOpenCard] = useState<Ref | null>(null);
   const wordPointers = useMemo(() => (pointers ? { data: pointers, openCard: setOpenCard } : null), [pointers]);
   const router = useRouter();
-  const { isPremium, dev, completeLesson, t, locale, progress } = useApp();
+  const { hasCourse, dev, completeLesson, t, locale, progress } = useApp();
   const course = courseById(courseId);
   // Writing practice: the memorize rounds' words are dealt afresh each time the lesson
   // starts, by weight (the same pool in every language, so a language switch keeps the deal).
@@ -246,7 +248,7 @@ function Player({
   // Looking a word up: one card, open in any unit (its word and meaning already show in the search).
   const lookUp = lookUpCard(lesson.exercises, card);
   const [phase, setPhase] = useState<Phase>(() =>
-    lookUp === null && premiumUnit && !isPremium && !unlockAllLessons ? "paywall" : "playing",
+    lookUp === null && premiumUnit && !hasCourse(courseId) && !unlockAllLessons ? "paywall" : "playing",
   );
   const stats = useRef({ right: 0, graded: 0, startedAt: 0 });
   // Played exercises by queue key, and the one being looked back at (a queue position).
@@ -332,7 +334,7 @@ function Player({
     setPhase("done");
   }
 
-  if (phase === "paywall") return <PaywallScreen path={course.path} level={course.level} />;
+  if (phase === "paywall") return <PaywallScreen course={course} />;
   if (phase === "done" && summary) {
     return (
       <DoneScreen
@@ -1160,21 +1162,21 @@ export function Stat({
   );
 }
 
-/** `path`: the course's path, to go back to; `level`: the course, which Premium unlocks. */
-function PaywallScreen({ path, level }: { path: string; level: string }) {
+/** `course`: the lesson's, which the course bought on its own or Premium unlocks. */
+function PaywallScreen({ course }: { course: Course }) {
   const { t } = useApp();
   return (
     <Screen>
       <CrownIcon size={96} className="text-gold" />
       <div>
         <h1 className="text-3xl">{t("lesson.paywall.title")}</h1>
-        <p className="mt-2 text-muted">{t("lesson.paywall.body", { level })}</p>
+        <p className="mt-2 text-muted">
+          {t(forSale(course) ? "unlock.paywall" : "lesson.paywall.body", { level: course.level })}
+        </p>
       </div>
       <div className="flex w-full flex-col gap-3">
-        <Link href="/pricing" className="btn btn-gold w-full">
-          {t("lesson.paywall.button")}
-        </Link>
-        <Link href={path} scroll={false} className="btn btn-ghost w-full">
+        <UnlockButtons course={course.id} />
+        <Link href={course.path} scroll={false} className="btn btn-ghost w-full">
           {t("lesson.backToPath")}
         </Link>
       </div>

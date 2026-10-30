@@ -6,12 +6,13 @@ import { useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, CheckIcon, CrownIcon, FlameIcon } from "@/components/icons";
 import { LanguageSelect } from "@/components/language-picker";
+import { courseById } from "@/lib/course/courses";
 import { resetProgress } from "@/lib/progress-store";
 import { resetReviewCards } from "@/lib/review/store";
 
 export function AccountPanel() {
   const router = useRouter();
-  const { ready, user, isPremium, premiumKnown, progress, streak, signOut, authEnabled, dev, t } = useApp();
+  const { ready, user, isPremium, premiumKnown, purchases, progress, streak, signOut, authEnabled, dev, t } = useApp();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -29,6 +30,8 @@ export function AccountPanel() {
   }
 
   const completed = Object.keys(progress.completed).length;
+  // Courses bought on their own (kept after Premium ends too), as their levels: "A1, A2".
+  const owned = purchases.courses.map((id) => courseById(id).level).join(", ");
 
   async function manageBilling() {
     setBusy(true);
@@ -65,11 +68,17 @@ export function AccountPanel() {
 
       <div className="card p-5">
         <h2 className="flex items-center gap-2 text-lg">
-          <CrownIcon className="text-gold" /> {t(isPremium ? "account.premium" : "account.free")}
+          <CrownIcon className="text-gold" />{" "}
+          {t(isPremium ? "account.premium" : owned ? "account.courses" : "account.free")}
         </h2>
         <p className="mt-1 text-muted">
-          {t(isPremium ? "account.premiumBody" : "account.freeBody")}
+          {isPremium
+            ? t("account.premiumBody")
+            : owned
+              ? t("account.coursesBody", { courses: owned })
+              : t("account.freeBody")}
         </p>
+        {isPremium && owned && <p className="mt-2 text-sm font-bold text-muted">{t("account.alsoOwned", { courses: owned })}</p>}
         {isPremium ? (
           <button type="button" onClick={manageBilling} disabled={busy} className="btn btn-ghost mt-4 w-full">
             {t("account.manageBilling")}

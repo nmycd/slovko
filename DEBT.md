@@ -74,17 +74,33 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 - [ ] **End the tester phase.** Every signed-in account gets dev mode and Premium in
   the app (`everyoneTests` in `src/lib/env.ts`). Set it to `false` before launch, so
   Premium again means a subscription and dev mode only the accounts flagged for it.
+  Testers keep what they bought in test mode (the owner, 2026-10-29): their
+  `course_entitlements` rows (`livemode = false`) stay valid, nothing to wipe.
+  Still open: a test-mode Premium *subscription*. Once Stripe goes live, the
+  test-mode webhook goes quiet, so its `profiles.is_premium = true` would never
+  end. Decide whether that is a test buy to keep (Premium for good) or to
+  reset at the switch (`subscriptions` rows hold the test ids).
 
 - [ ] **Leave Vercel Hobby.** Its terms forbid commercial use, so Stripe stays
   in test mode there. Move to Vercel Pro (about $20 a month) or a small droplet
   (about $6 a month, `next start` behind Caddy) before switching on live
   payments.
 - [ ] **Stripe live mode:** live keys and prices, plus a live webhook endpoint
-  and its secret, all set on the production host.
+  and its secret, all set on the production host. The single courses need live
+  one-time prices with the same lookup keys as in test mode (`course_a1`,
+  `course_a2`, `course_b1`; README, Stripe), and the endpoint the same seven
+  events as the test one (`checkout.session.completed`,
+  `checkout.session.async_payment_succeeded`, `customer.subscription.*`,
+  `charge.refunded`, `charge.dispute.closed`).
 - [ ] **Legal pages:** privacy policy (we store emails, progress, contact
   messages, spoken answers as text and tester analytics, see ANALYTICS.md; EU
   users), terms of service, and a refund and cancellation policy
-  (Stripe expects one). Link them in the footer. Decide on a cookie notice: the
+  (Stripe expects one). For single courses (the owner, 2026-10-29): refunds by
+  hand from the Stripe dashboard on request; a full refund or a lost chargeback
+  takes the course back by itself, a partial refund doesn't. EU buyers have 14
+  days to withdraw from a digital purchase unless they agree at checkout that it
+  starts at once and they lose that right: Stripe Checkout can ask for that
+  (`consent_collection` or `custom_text`) once the terms exist. Link them in the footer. Decide on a cookie notice: the
   app only uses its own functional storage today.
 
 ### Housekeeping

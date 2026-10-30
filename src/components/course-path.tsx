@@ -20,6 +20,7 @@ import { courseById, type Course, type CourseId } from "@/lib/course/courses";
 import { isRequiredLesson } from "@/lib/course/helpers";
 import type { LessonKind, UnitOutline } from "@/lib/course/types";
 import { unlockAllLessons } from "@/lib/env";
+import { forSale } from "@/lib/plans";
 import { clockStore } from "@/lib/progress-store";
 import { reviewCounts } from "@/lib/review/session";
 import { useReviewCards } from "@/lib/review/store";
@@ -97,10 +98,11 @@ function glideTo(top: number) {
 
 /** A course's path. `outlines` holds it in each native language (titleEn = the translated title). */
 export function CoursePath({ course: courseId, outlines }: { course: CourseId; outlines: Record<Locale, UnitOutline[]> }) {
-  const { ready, progress, isPremium, premiumKnown, authEnabled, authKnown, user, locale, dev, t } = useApp();
+  const { ready, progress, hasCourse, premiumKnown, authEnabled, authKnown, user, locale, dev, t } = useApp();
   const course = courseById(courseId);
-  // Which units are open depends on Premium: show the path once that's settled, not a
-  // free version first.
+  // Which units are open depends on Premium (or the course bought on its own): show the
+  // path once that's settled, not a free version first.
+  const unlocked = hasCourse(courseId);
   const shown = ready && premiumKnown;
   useKeptScroll(shown, course);
   // A lesson further on, picked by a Premium learner: the notice about order asks first.
@@ -129,11 +131,12 @@ export function CoursePath({ course: courseId, outlines }: { course: CourseId; o
   };
 
   // The first lesson not yet completed is "current"; everything after it is locked, or for
-  // Premium learners greyed but open. Writing lessons are optional, like review stops:
-  // never current, they open once reached and hold up nothing after them. So are drafts.
+  // Premium learners (and owners of the course) greyed but open. Writing lessons are
+  // optional, like review stops: never current, they open once reached and hold up nothing
+  // after them. So are drafts.
   const allLessons = outline.flatMap((u) => u.lessons);
   const firstOpen = allLessons.findIndex((l) => isRequiredLesson(l) && !progress.completed[l.id]);
-  const later: NodeState = unlockAllLessons ? "open" : isPremium ? "ahead" : "locked";
+  const later: NodeState = unlockAllLessons ? "open" : unlocked ? "ahead" : "locked";
   const stateOf = (lessonId: string): NodeState => {
     const i = allLessons.findIndex((l) => l.id === lessonId);
     if (progress.completed[lessonId]) return "done";
@@ -148,7 +151,7 @@ export function CoursePath({ course: courseId, outlines }: { course: CourseId; o
     const done = required.filter((l) => progress.completed[l.id]).length;
     return {
       unit,
-      premiumLocked: unit.premium && !isPremium && !unlockAllLessons,
+      premiumLocked: unit.premium && !unlocked && !unlockAllLessons,
       pct: required.length ? Math.round((done / required.length) * 100) : 0,
       completed: required.length > 0 && done === required.length,
     };
@@ -301,7 +304,7 @@ function UnitSection({
   onAhead: (href: string) => void;
   /** Cards waiting for word review, and where the stop after a lesson leads. */
   review: { waiting: number; hrefAfter: (lessonId: string) => string };
-  /** The unit's course, which says where its review stops start. */
+  /** The unit's course, which says where its review stops start and whether it's for sale. */
   reviewStops: Course;
   t: Translate;
 }) {
@@ -376,7 +379,9 @@ function UnitSection({
         >
           <CrownIcon className="shrink-0 text-gold" />
           <div>
-            <p className="font-semibold">{t("path.unlock")}</p>
+            <p className="font-semibold">
+              {forSale(reviewStops) ? t("path.unlockCourse", { level: reviewStops.level }) : t("path.unlock")}
+            </p>
             <p className="text-sm text-muted">
               {t("path.unlockDetail", { n: unit.lessons.length, topics: unit.topics.join(", ") })}
             </p>

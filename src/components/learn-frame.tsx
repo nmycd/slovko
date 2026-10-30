@@ -3,15 +3,17 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useApp } from "@/components/app-provider";
+import { UnlockButtons } from "@/components/checkout";
 import { Dictionary } from "@/components/dictionary";
 import { CrownIcon } from "@/components/icons";
 import { ReviewCard } from "@/components/review/review-card";
 import { courseOpen, courses, type CourseId } from "@/lib/course/courses";
+import { forSale } from "@/lib/plans";
 
 /**
  * The course tabs' frame on /learn: the tab beside a column with word review, extra
- * practice and the dictionary (and Premium on a course path with Premium units, which
- * it unlocks). The daily goal is in the header. Resources has the page to itself.
+ * practice and the dictionary (and on a course path with locked units, the ways to unlock
+ * them: the course on its own, or Premium). The daily goal is in the header. Resources has the page to itself.
  */
 export function LearnFrame({
   reviewOpensAfter,
@@ -25,7 +27,7 @@ export function LearnFrame({
   children: React.ReactNode;
 }) {
   const pathname = usePathname();
-  const { ready, progress, isPremium, premiumKnown, dev, staff, t } = useApp();
+  const { ready, progress, hasCourse, premiumKnown, dev, staff, t } = useApp();
   if (pathname === "/learn/resources") return children;
 
   // A course's path, as this viewer sees it (not a course's "coming soon" page).
@@ -109,19 +111,26 @@ export function LearnFrame({
         {reviewCard}
         {practiceCard}
         {dictionaryCard}
-        {course && premiumKnown && !isPremium && (
+        {course && premiumKnown && !hasCourse(course.id) && (
           <div className="card p-5">
             <h2 className="flex items-center gap-2">
-              <CrownIcon className="text-gold" /> {t("path.premium.title")}
+              <CrownIcon className="text-gold" />{" "}
+              {forSale(course) ? t("unlock.title", { level: course.level }) : t("path.premium.title")}
             </h2>
             <p className="mt-2 text-muted">
-              {course.freeUnits
-                ? t("path.premium.body", { from: course.freeUnits + 1, level: course.level })
-                : t("lesson.paywall.body", { level: course.level })}
+              {forSale(course)
+                ? t("unlock.path", { from: course.freeUnits + 1, level: course.level })
+                : t("path.premium.body", { from: course.freeUnits + 1, level: course.level })}
             </p>
-            <Link href="/pricing" className="btn btn-gold mt-4 w-full">
-              {t("path.premium.button")}
-            </Link>
+            <div className="mt-4">
+              {forSale(course) ? (
+                <UnlockButtons course={course.id} />
+              ) : (
+                <Link href="/pricing" className="btn btn-gold w-full">
+                  {t("path.premium.button")}
+                </Link>
+              )}
+            </div>
           </div>
         )}
       </aside>

@@ -88,7 +88,7 @@ simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 | --- | --- | --- | --- |
 | **Installing** | Add to Home Screen: the manifest ([manifest.ts](src/app/manifest.ts)), icons and Safari launch screens (`npm run app:assets`) | From the App Store; the same icon and launch screen, drawn by the same script | Site live; in the shell |
 | **Offline** | Pages, pictures and audio a learner has opened are kept ([sw.js](public/sw.js), see [Offline](#offline)) | The same service worker, which WKWebView runs only for App-Bound Domains (`WKAppBoundDomains` in Info.plist); when the site can't load at all, the shell shows its own copy of `offline.html` | Site live; in the shell (a lesson reopens with the server down; a fresh install offline gets the shell's page) |
-| **Payments** | Stripe checkout on /pricing; the customer portal on /account | In-App Purchase (StoreKit, perhaps through RevenueCat), with a server check that sets `profiles.is_premium` as the Stripe webhook does; no Stripe buttons or prices in the app. Premium bought on the web works in the app (guideline 3.1.3(b)) | Planned (RevenueCat, see Decisions) |
+| **Payments** | Stripe Checkout: Premium (a subscription) on /pricing, and single courses paid once (A1 €19.99, A2 €39.99, B1 €59.99) on /pricing, a locked lesson's paywall, locked grammar and the path's side card ([checkout.tsx](src/components/checkout.tsx)); the customer portal on /account | In-App Purchase through RevenueCat: Premium as an auto-renewing subscription, each course as a non-consumable product (see [Single courses in the App Store](#single-courses-in-the-app-store)). RevenueCat's webhook calls our server, which sets `profiles.is_premium` or writes the course's row in `course_entitlements` as the Stripe webhook does. No Stripe buttons or prices in the app. Premium and courses bought on the web work in the app (guideline 3.1.3(b)) | Web live (single courses since October 2026); app planned (RevenueCat, see Decisions) |
 | **Sign-in** | Email and password; Google through Supabase's redirect | Google refuses its sign-in page inside web views, so the app asks the phone: Sign in with Apple (required beside Google, guideline 4.8), and Google once its iOS client exists ([native-sign-in.ts](src/lib/native-sign-in.ts), the shell's SocialLogin plugin). The ID token goes to `supabase.auth.signInWithIdToken` with a hashed nonce. The web's Google button is hidden in the app; a shell without the plugin offers email only. Email and password work as on the site | Web side live (tested with a stand-in plugin); the plugin waits for Xcode 26 and the [setup](#setting-up-sign-in) |
 | **Email links** (confirm, reset) | Open the site | Open in Safari, not the app, until Universal Links are set up (an `apple-app-site-association` file on the domain) | Planned |
 | **Reminders** | None | A daily streak reminder: local notifications first (no server, no push keys), push later | Planned |
@@ -101,6 +101,42 @@ simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 | **Rotation** | Any | iPhone: portrait only; iPad: any | In the shell |
 | **Safe areas** (notch, home indicator) | The browser's bars keep the page clear | The web view insets the page (`contentInset: "automatic"`); the header and a lesson's bottom bar clear the notch and the home indicator | In the shell |
 | **Deleting the account** | By hand, on request (DEBT.md) | Apple requires deleting the account from inside the app (guideline 5.1.1(v)) | Needed before submitting |
+
+## Single courses in the App Store
+
+Since October 2026 a learner can buy one course instead of Premium (the owner's
+decisions of 2026-10-29): paid once and kept for good; it opens everything
+Premium opens in that course; Premium still opens every course; no credit
+towards Premium; a full refund or a lost chargeback takes the course back. On
+the web it's Stripe; in the app it will be Apple's, and both land in the same
+table, `course_entitlements` (migration 0009): one row per purchase, `course`,
+`source` (`stripe`, `apple` or `grant`), `external_id`, `livemode`,
+`granted_at`, `revoked_at`. The app reads only "is there a row for this
+course that isn't revoked", so an Apple purchase needs no change on the site.
+
+What the Apple side needs, once the shell builds with Xcode 26:
+
+1. **Products** in App Store Connect, type **Non-Consumable**:
+   `com.slovko.app.course.a1`, `com.slovko.app.course.a2`,
+   `com.slovko.app.course.b1`, at €19.99, €39.99 and €59.99 (Apple's price
+   points; other storefronts from Apple's equalisation). B1 only once it's
+   launched (`launched` in `src/lib/course/courses.ts`, the same switch as
+   `forSale` in `src/lib/plans.ts`).
+2. **RevenueCat:** one entitlement per course (`course_a1`, `course_a2`,
+   `course_b1`) and one for Premium; the app user id is the Supabase user id,
+   so a purchase is tied to the account.
+3. **A RevenueCat webhook route** (`/api/revenuecat/webhook`, checking its
+   authorization header): `NON_RENEWING_PURCHASE` for a course product writes
+   the row with `source = 'apple'`, `external_id` = the original transaction
+   id, `livemode` = not the sandbox; `CANCELLATION` (sent when Apple refunds a
+   one-time purchase) sets `revoked_at` and `revoke_reason = 'refund'`. Delivered twice, it grants
+   once (the unique source and external id).
+4. **Restore Purchases** in the app (Apple requires it for non-consumables).
+5. **Hide the Stripe buttons in the app** (`isApp`, with a row change above):
+   [checkout.tsx](src/components/checkout.tsx)'s `UnlockButtons` and
+   `useCheckout`, [pricing-plans.tsx](src/components/pricing-plans.tsx),
+   [account-panel.tsx](src/components/account-panel.tsx) and the Premium link
+   in [site-header.tsx](src/components/site-header.tsx).
 
 ## Offline
 
@@ -234,8 +270,10 @@ owner's to do.
    then the shell's half goes to main.
 2. On a real iPhone (Xcode signs it with the developer account): a whole
    lesson with speaking, the keyboard on typed answers, the volume.
-3. Hiding Stripe in the app.
+3. Hiding Stripe in the app (Premium and the single courses, see
+   [Single courses in the App Store](#single-courses-in-the-app-store)).
 4. Native value: reminders, haptics, saving lessons ahead for offline.
-5. RevenueCat and In-App Purchase, account deletion (for a Sign in with Apple
+5. RevenueCat and In-App Purchase (Premium and the course products),
+   account deletion (for a Sign in with Apple
    account, also revoking its Apple token, as Apple requires), legal pages.
 6. TestFlight for testers, then review.

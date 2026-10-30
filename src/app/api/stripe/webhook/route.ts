@@ -1,10 +1,13 @@
 import type Stripe from "stripe";
+import { isCourseId } from "@/lib/course/courses";
 import { ACTIVE_STATUSES, getStripe } from "@/lib/stripe";
 import { getSupabaseAdmin } from "@/lib/supabase/server";
 
 // POST /api/stripe/webhook
 // Stripe is the source of truth for premium: every subscription change is
 // mirrored into `subscriptions`, and `profiles.is_premium` is recomputed.
+// A single course bought once (lib/plans) gets a row in `course_entitlements`
+// when paid; a full refund or a lost dispute revokes it.
 export async function POST(request: Request) {
   const stripe = getStripe();
   const admin = getSupabaseAdmin();
@@ -23,12 +26,27 @@ export async function POST(request: Request) {
   }
 
   switch (event.type) {
-    case "checkout.session.completed": {
+    case "checkout.session.completed":
+    case "checkout.session.async_payment_succeeded": {
       const session = event.data.object;
       if (session.mode === "subscription" && typeof session.subscription === "string") {
         const sub = await stripe.subscriptions.retrieve(session.subscription);
         await syncSubscription(sub, session.client_reference_id);
       }
+      // A bank payment can still be on its way when checkout completes: its course is
+      // granted when it arrives (async_payment_succeeded).
+      if (session.mode === "payment" && session.payment_status !== "unpaid") await grantCourse(session);
+      break;
+    }
+    case "charge.refunded": {
+      // A partial refund keeps the course.
+      const charge = event.data.object;
+      if (charge.refunded) await revokeCourse(charge.payment_intent, "refund");
+      break;
+    }
+    case "charge.dispute.closed": {
+      const dispute = event.data.object;
+      if (dispute.status === "lost") await revokeCourse(dispute.payment_intent, "dispute");
       break;
     }
     case "customer.subscription.created":
@@ -78,5 +96,36 @@ export async function POST(request: Request) {
       .from("profiles")
       .update({ is_premium: isPremium, stripe_customer_id: customerId })
       .eq("id", userId);
+  }
+
+  async function grantCourse(session: Stripe.Checkout.Session) {
+    const userId = session.metadata?.supabase_user_id || session.client_reference_id;
+    const course = session.metadata?.course;
+    if (!userId || !course || !isCourseId(course)) {
+      console.error(`Stripe webhook: checkout ${session.id} names no user or course`);
+      return;
+    }
+    // The payment, which refunds and disputes point back to; the session when nothing was
+    // charged (a 100% promotion code).
+    const payment = typeof session.payment_intent === "string" ? session.payment_intent : session.payment_intent?.id;
+    // Delivered twice, it grants once, and never undoes a refund.
+    const { error } = await admin!.from("course_entitlements").upsert(
+      { user_id: userId, course, source: "stripe", external_id: payment ?? session.id, livemode: session.livemode },
+      { onConflict: "source,external_id", ignoreDuplicates: true },
+    );
+    if (error) throw new Error(`course_entitlements upsert failed: ${error.message}`);
+  }
+
+  /** Takes back the course a payment bought, if it bought one (Premium's payments didn't). */
+  async function revokeCourse(paymentIntent: string | Stripe.PaymentIntent | null, reason: "refund" | "dispute") {
+    const payment = typeof paymentIntent === "string" ? paymentIntent : paymentIntent?.id;
+    if (!payment) return;
+    const { error } = await admin!
+      .from("course_entitlements")
+      .update({ revoked_at: new Date().toISOString(), revoke_reason: reason })
+      .eq("source", "stripe")
+      .eq("external_id", payment)
+      .is("revoked_at", null);
+    if (error) throw new Error(`course_entitlements revoke failed: ${error.message}`);
   }
 }

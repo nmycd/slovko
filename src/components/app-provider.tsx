@@ -3,6 +3,7 @@
 import type { SupabaseClient, User } from "@supabase/supabase-js";
 import { createContext, useContext, useEffect, useState, useSyncExternalStore } from "react";
 import { connectAnalytics, disconnectAnalytics, logBacklog } from "@/lib/analytics";
+import { isCourseId, type CourseId } from "@/lib/course/courses";
 import { everyoneTests } from "@/lib/env";
 import { defaultLocale, isLocale, translator, type Locale, type Translate } from "@/lib/i18n";
 import { localeStore, savedLocale } from "@/lib/i18n/locale-store";
@@ -23,7 +24,8 @@ import { getSupabaseBrowser } from "@/lib/supabase/client";
 // the device so guests can play right away. When signed in, it is merged with
 // the account on login, and every change is written to Supabase.
 
-type Profile = { is_premium: boolean; display_name: string | null };
+/** `courses`: the courses the account bought on their own and still has (not refunded). */
+type Profile = { is_premium: boolean; display_name: string | null; courses: CourseId[] };
 
 type AppState = {
   /** False during prerender and hydration; true once device state is available. */
@@ -37,6 +39,17 @@ type AppState = {
    * Premium waits for this rather than showing the free version first.
    */
   premiumKnown: boolean;
+  /**
+   * Whether a course's Premium units are open, with all Premium gives in it (playing
+   * ahead, its grammar review): with Premium, or with the course bought on its own.
+   * Settled with `premiumKnown`.
+   */
+  hasCourse: (course: CourseId) => boolean;
+  /**
+   * What the account has paid for, leaving out the tester phase's Premium: a subscription,
+   * and courses bought on their own. The store goes by this for staff (lib/plans).
+   */
+  purchases: { premium: boolean; courses: CourseId[] };
   /**
    * Dev mode for lessons: every exercise can be opened and answered again. Set per
    * account as app_metadata.dev in Supabase (only the service role can write it), or for
@@ -104,9 +117,12 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
         // Deferred: Supabase calls inside this callback can deadlock the auth lock.
         setTimeout(async () => {
           connectAnalytics(supabase, userId);
-          const profile = await mergeAccountProgress(supabase, userId);
+          const [profile, courses] = await Promise.all([
+            mergeAccountProgress(supabase, userId),
+            ownedCourses(supabase),
+          ]);
           // Fall back to a free profile so nothing waits forever if the row is missing.
-          setProfile(profile ?? { is_premium: false, display_name: null });
+          setProfile({ is_premium: false, display_name: null, ...profile, courses });
           await syncLocale(supabase, userId, profile?.native_language);
           await connectReviewAccount(supabase, userId);
           logBacklog();
@@ -124,6 +140,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   const tester = everyoneTests && user !== null;
   const staff = user?.app_metadata?.dev === true;
   const isPremium = tester || (profile?.is_premium ?? false);
+  const purchases = { premium: profile?.is_premium ?? false, courses: profile?.courses ?? [] };
 
   const value: AppState = {
     ready,
@@ -131,6 +148,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     profile,
     isPremium,
     premiumKnown: (!supabase || sessionChecked) && (!user || profile !== null),
+    hasCourse: (course) => isPremium || purchases.courses.includes(course),
+    purchases,
     dev: tester || staff,
     staff,
     authEnabled: Boolean(supabase),
@@ -162,12 +181,11 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     },
     async refreshProfile() {
       if (!supabase || !user) return;
-      const { data } = await supabase
-        .from("profiles")
-        .select("is_premium, display_name")
-        .eq("id", user.id)
-        .single();
-      if (data) setProfile(data);
+      const [{ data }, courses] = await Promise.all([
+        supabase.from("profiles").select("is_premium, display_name").eq("id", user.id).single(),
+        ownedCourses(supabase),
+      ]);
+      if (data) setProfile({ ...data, courses });
     },
     async signOut() {
       await supabase?.auth.signOut();
@@ -191,11 +209,18 @@ async function syncLocale(supabase: SupabaseClient, userId: string, accountLocal
   if (error) console.error("Saving language failed:", error.message);
 }
 
+/** The courses the signed-in account bought on their own and still has (its rows only, by RLS). */
+async function ownedCourses(supabase: SupabaseClient): Promise<CourseId[]> {
+  const { data, error } = await supabase.from("course_entitlements").select("course").is("revoked_at", null);
+  if (error) console.error("Loading courses failed:", error.message);
+  return [...new Set((data ?? []).map((r) => r.course as string))].filter(isCourseId);
+}
+
 /** Loads the account's progress, merges it into the device's, and writes the result back. */
 async function mergeAccountProgress(
   supabase: SupabaseClient,
   userId: string,
-): Promise<(Profile & { native_language: string | null }) | null> {
+): Promise<(Omit<Profile, "courses"> & { native_language: string | null }) | null> {
   const [{ data: remote }, { data: rows }] = await Promise.all([
     supabase
       .from("profiles")

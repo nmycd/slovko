@@ -1,9 +1,19 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
+import { CheckoutBanner } from "@/components/checkout-banner";
 import { CoursePage } from "@/components/course-page";
 import { courseOutlines } from "@/lib/course";
 
 export const metadata: Metadata = { title: "B1" };
 
 export default function B1Page() {
-  return <CoursePage course="b1" outlines={courseOutlines.b1} />;
+  return (
+    <>
+      {/* After buying the course: the banner reads ?checkout= from the URL, which is request-time data. */}
+      <Suspense>
+        <CheckoutBanner />
+      </Suspense>
+      <CoursePage course="b1" outlines={courseOutlines.b1} />
+    </>
+  );
 }

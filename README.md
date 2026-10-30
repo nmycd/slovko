@@ -5,7 +5,7 @@ syllabus order of *Krížom-krážom Slovenčina A1*; the lesson content is
 original.
 
 **Stack:** Next.js 16 (App Router, Cache Components) · Tailwind 4 · Supabase
-(auth + Postgres) · Stripe (subscriptions) · ElevenLabs (TTS + STT)
+(auth + Postgres) · Stripe (Premium subscriptions, single courses) · ElevenLabs (TTS + STT)
 
 ```bash
 npm install
@@ -86,18 +86,25 @@ the SQL editor; it takes effect at the account's next sign-in, or within the hou
 update auth.users set raw_app_meta_data = raw_app_meta_data || '{"dev": true}' where email = '…';
 ```
 
-### Stripe (Premium subscription)
+### Stripe (Premium subscription, single courses)
 
 1. Create a product "Slovko Premium" with a monthly and a yearly recurring price.
    Put the price IDs in `STRIPE_PRICE_MONTHLY` / `STRIPE_PRICE_YEARLY`, and the
    displayed amounts in `src/lib/plans.ts`.
-2. Enable the customer portal (Settings → Billing → Customer portal).
-3. Local webhooks:
+2. For each course sold on its own, a product ("Slovko A1 course") with one
+   one-time EUR price whose **lookup key** is `course_<id>` (`course_a1`,
+   `course_a2`, `course_b1`). No env vars: checkout finds the price by its key.
+   Displayed amounts are `coursePrices` in `src/lib/plans.ts`. The webhook writes
+   a row in `course_entitlements` (migration 0009) per purchase.
+3. Enable the customer portal (Settings → Billing → Customer portal).
+4. Local webhooks:
    ```bash
    stripe listen --forward-to localhost:3000/api/stripe/webhook
    ```
    Put the printed `whsec_…` in `STRIPE_WEBHOOK_SECRET`. In production, add an
-   endpoint for `checkout.session.completed` and `customer.subscription.*`.
+   endpoint for `checkout.session.completed`,
+   `checkout.session.async_payment_succeeded`, `customer.subscription.*`,
+   `charge.refunded` and `charge.dispute.closed`.
 
 ### ElevenLabs (voice)
 
@@ -134,7 +141,8 @@ created with. After verifying one, set `CONTACT_FROM_EMAIL`.
 ## Known limitations (MVP)
 
 - XP and streak are written by the client, so a determined user can
-  edit them. Premium status is only written by the Stripe webhook.
+  edit them. Premium status and bought courses are only written by the Stripe
+  webhook.
 - Premium units are gated in the UI only: any signed-in user can open a
   premium lesson's URL directly.
 - Speaking checks compare the transcript to the target phrase. Open-ended
