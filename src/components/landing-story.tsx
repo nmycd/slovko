@@ -19,10 +19,11 @@ export type StoryFrame = {
 };
 
 /**
- * Emma and her friends across the course, A1's first lesson to late A2. The last frame
- * is half hidden behind how many lessons are left. Phones and tablets swipe through one
- * strip, the next frame peeking in; wide screens show two rows of four, A1 above A2, out
- * of the page column to the window's width (as the "What's inside" pages above).
+ * Emma and her friends across the course, A1's first lesson to the end of B1. The last
+ * frame is half hidden behind how many lessons are left. Phones and tablets swipe through
+ * one strip, the next frame peeking in; wide screens show a row of four for each course,
+ * A1 at the top, out of the page column to the window's width (as the "What's inside"
+ * pages above).
  */
 export function StoryStrip({ frames, more }: { frames: StoryFrame[]; more: number }) {
   const { t } = useApp();

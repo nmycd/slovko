@@ -63,9 +63,7 @@ export const courses: Course[] = [
     prefix: "b1-",
     freeUnits: 1,
     reviewFromUnit: 1,
-    launched: false,
-    // Open to testers (every signed-in account while `everyoneTests` is on) until launch.
-    earlyAccess: "dev",
+    launched: true,
     soon: { title: "courses.b1.title", body: "courses.b1.body" },
   },
 ];

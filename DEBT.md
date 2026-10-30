@@ -247,12 +247,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   around you, shop words that sit only in an English note, clothes, the
   neighbouring countries). The owner should first confirm or reject the 49
   skips the review proposed, in `research/comparison/kk1/decisions.tsv` (local).
-- **B1 is written, not launched (October 2026).** Ten units, 270 lessons (20 of
+- **B1 launched as-is (October 2026).** Ten units, 270 lessons (20 of
   them reading) and about 3,900 exercises, written, reviewed, edited and
-  translated by AI through the one-pass pipeline (CONTENT-PIPELINE.md). It is open
-  to testers (`earlyAccess: "dev"` in `src/lib/course/courses.ts`, since
-  2026-10-27), not launched: everyone signed in can play it while `everyoneTests`
-  is on. What's open:
+  translated by AI through the one-pass pipeline (CONTENT-PIPELINE.md). Open to
+  testers from 2026-10-27 and to everyone from 2026-10-29 (`launched: true` in
+  `src/lib/course/courses.ts`): unit 1 free, units 2–10 with Premium or the B1
+  course. What's open:
   - **The 20 reading texts are drafts,** two a unit, waiting for the owner's
     approval.
   - **Pictures and audio are made** (2026-10-27): 340 new pictures (about $17.46)

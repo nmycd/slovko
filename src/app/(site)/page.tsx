@@ -18,8 +18,9 @@ import { lessonIllustrations } from "@/lib/course/illustrations";
 import { locales, type Locale, type MessageKey } from "@/lib/i18n";
 import { reviewItemId } from "@/lib/review/items";
 
-// The story strip: Emma and her friends from A1's first lesson to late A2, each frame a
-// lesson picture with that exercise's Slovak. The last one is shown half hidden.
+// The story strip: Emma and her friends from A1's first lesson to the end of B1, four
+// frames a course, each a lesson picture with that exercise's Slovak. The last one is
+// shown half hidden.
 const story: { key: string; caption: MessageKey }[] = [
   { key: "u1-l1#ahoj", caption: "landing.story.ahoj" },
   { key: "u3-l1#byvam-na-internate", caption: "landing.story.internat" },
@@ -29,6 +30,10 @@ const story: { key: string; caption: MessageKey }[] = [
   { key: "a2-u3-stedry-vecer#kapor", caption: "landing.story.kapor" },
   { key: "a2-u5-l9#srdce", caption: "landing.story.srdce" },
   { key: "a2-u10-l4#neviem-ci-tu", caption: "landing.story.zostanem" },
+  { key: "b1-u1-l17#ozveme-sa-vam", caption: "landing.story.pohovor" },
+  { key: "b1-u2-l13#susedia-nas-vytopili", caption: "landing.story.vytopili" },
+  { key: "b1-u8-l1#bicykel-je-prec", caption: "landing.story.bicykel" },
+  { key: "b1-u10-l18#zostavam-tu-este-rok", caption: "landing.story.zostavam" },
 ];
 
 /** A teaching card's picture and Slovak, with its place in the course. Fails the build if it's gone. */
