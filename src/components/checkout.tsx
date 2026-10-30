@@ -45,13 +45,13 @@ export function useCheckout() {
 
 /**
  * The ways into a course's Premium units, for its paywalls and its path's side card: the
- * course on its own, once it's for sale (lib/plans), or Premium, which opens every course.
+ * course on its own (to whoever can open it, lib/plans), or Premium, which opens every course.
  */
 export function UnlockButtons({ course }: { course: CourseId }) {
-  const { authEnabled, t } = useApp();
+  const { authEnabled, dev, staff, t } = useApp();
   const { busy, error, start } = useCheckout();
   const info = courseById(course);
-  if (!forSale(info)) {
+  if (!forSale(info, { dev, staff })) {
     return (
       <Link href="/pricing" className="btn btn-gold w-full">
         {t("lesson.paywall.button")}

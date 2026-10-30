@@ -20,7 +20,6 @@ import { courseById, type Course, type CourseId } from "@/lib/course/courses";
 import { isRequiredLesson } from "@/lib/course/helpers";
 import type { LessonKind, UnitOutline } from "@/lib/course/types";
 import { unlockAllLessons } from "@/lib/env";
-import { forSale } from "@/lib/plans";
 import { clockStore } from "@/lib/progress-store";
 import { reviewCounts } from "@/lib/review/session";
 import { useReviewCards } from "@/lib/review/store";
@@ -304,7 +303,7 @@ function UnitSection({
   onAhead: (href: string) => void;
   /** Cards waiting for word review, and where the stop after a lesson leads. */
   review: { waiting: number; hrefAfter: (lessonId: string) => string };
-  /** The unit's course, which says where its review stops start and whether it's for sale. */
+  /** The unit's course, which says where its review stops start. */
   reviewStops: Course;
   t: Translate;
 }) {
@@ -379,9 +378,8 @@ function UnitSection({
         >
           <CrownIcon className="shrink-0 text-gold" />
           <div>
-            <p className="font-semibold">
-              {forSale(reviewStops) ? t("path.unlockCourse", { level: reviewStops.level }) : t("path.unlock")}
-            </p>
+            {/* The path shows only to those who can open its course, so the course is on sale to them (lib/plans). */}
+            <p className="font-semibold">{t("path.unlockCourse", { level: reviewStops.level })}</p>
             <p className="text-sm text-muted">
               {t("path.unlockDetail", { n: unit.lessons.length, topics: unit.topics.join(", ") })}
             </p>

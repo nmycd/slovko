@@ -1,5 +1,5 @@
 import { courseById, isCourseId } from "@/lib/course/courses";
-import { siteUrl } from "@/lib/env";
+import { everyoneTests, siteUrl } from "@/lib/env";
 import { forSale, type PlanId } from "@/lib/plans";
 import { coursePriceId, getStripe, priceIdFor } from "@/lib/stripe";
 import { getCurrentUser, getSupabaseAdmin } from "@/lib/supabase/server";
@@ -18,7 +18,9 @@ export async function POST(request: Request) {
 
   const body = (await request.json().catch(() => ({}))) as { plan?: PlanId; course?: string };
   const course = body.course !== undefined && isCourseId(body.course) ? courseById(body.course) : null;
-  if (body.course !== undefined && !(course && forSale(course))) {
+  // The viewer as the app sees them (app-provider): a course is sold to whoever can open it.
+  const staff = user.app_metadata?.dev === true;
+  if (body.course !== undefined && !(course && forSale(course, { dev: everyoneTests || staff, staff }))) {
     return Response.json({ error: "That course isn't for sale" }, { status: 400 });
   }
   const price = course ? await coursePriceId(stripe, course.id) : priceIdFor(body.plan === "yearly" ? "yearly" : "monthly");

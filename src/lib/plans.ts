@@ -1,4 +1,4 @@
-import { courseById, courses, type Course, type CourseId } from "@/lib/course/courses";
+import { courseById, courseOpen, courses, type Course, type CourseId, type Viewer } from "@/lib/course/courses";
 import type { MessageKey } from "@/lib/i18n";
 
 // Displayed prices. Keep these in sync with the Prices in your Stripe
@@ -19,23 +19,25 @@ export type PlanId = keyof typeof plans;
  */
 export const coursePrices: Record<CourseId, string> = { a1: "€19.99", a2: "€39.99", b1: "€59.99" };
 
-/** Whether a course can be bought on its own: once it's launched. */
-export function forSale(course: Course): boolean {
-  return course.launched;
+/**
+ * Whether a viewer can buy a course on its own: whenever they can open it, so a course
+ * before its launch only by its early access (`courseOpen`, lib/course/courses).
+ */
+export function forSale(course: Course, viewer: Viewer): boolean {
+  return courseOpen(course, viewer);
 }
 
-/** The courses on sale on their own, in order. */
-export const coursesForSale = courses.filter(forSale);
-
-/** What Premium gives: A1's later units, every later course once it's launched, and the rest. */
-export const premiumPerks: { key: MessageKey; vars?: Record<string, string> }[] = [
-  { key: "pricing.perk1" },
-  ...courses
-    .filter((c) => c.id !== "a1" && c.launched)
-    .map((c) => ({ key: "pricing.perkCourse" as const, vars: { level: c.level } })),
-  { key: "pricing.perk2" },
-  { key: "pricing.perk3" },
-];
+/** What Premium gives a viewer: A1's later units, every later course they can open, and the rest. */
+export function premiumPerks(viewer: Viewer): { key: MessageKey; vars?: Record<string, string> }[] {
+  return [
+    { key: "pricing.perk1" },
+    ...courses
+      .filter((c) => c.id !== "a1" && courseOpen(c, viewer))
+      .map((c) => ({ key: "pricing.perkCourse" as const, vars: { level: c.level } })),
+    { key: "pricing.perk2" },
+    { key: "pricing.perk3" },
+  ];
+}
 
 /** A1's free units. */
 export const FREE_UNIT_COUNT = courseById("a1").freeUnits;

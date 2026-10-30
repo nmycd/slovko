@@ -145,7 +145,7 @@ export function GrammarCards({
   /** The lesson's grammar cards in each native language. */
   cards: Record<Locale, GrammarExercise[]>;
 }) {
-  const { hasCourse, locale, t } = useApp();
+  const { hasCourse, dev, staff, locale, t } = useApp();
   const info = courseById(course);
   const locked = premiumUnit && !hasCourse(course) && !unlockAllLessons;
   // Tester analytics: which grammar lessons are looked up again (once per visit).
@@ -162,7 +162,7 @@ export function GrammarCards({
           <LockIcon size={22} className="shrink-0" /> {t("lesson.paywall.title")}
         </h1>
         <p className="mt-2 text-muted">
-          {t(forSale(info) ? "unlock.paywall" : "lesson.paywall.body", { level: info.level })}
+          {t(forSale(info, { dev, staff }) ? "unlock.paywall" : "lesson.paywall.body", { level: info.level })}
         </p>
         <div className="mt-5 max-w-sm">
           <UnlockButtons course={course} />

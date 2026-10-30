@@ -1164,14 +1164,14 @@ export function Stat({
 
 /** `course`: the lesson's, which the course bought on its own or Premium unlocks. */
 function PaywallScreen({ course }: { course: Course }) {
-  const { t } = useApp();
+  const { dev, staff, t } = useApp();
   return (
     <Screen>
       <CrownIcon size={96} className="text-gold" />
       <div>
         <h1 className="text-3xl">{t("lesson.paywall.title")}</h1>
         <p className="mt-2 text-muted">
-          {t(forSale(course) ? "unlock.paywall" : "lesson.paywall.body", { level: course.level })}
+          {t(forSale(course, { dev, staff }) ? "unlock.paywall" : "lesson.paywall.body", { level: course.level })}
         </p>
       </div>
       <div className="flex w-full flex-col gap-3">

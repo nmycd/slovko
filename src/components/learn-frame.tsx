@@ -8,7 +8,6 @@ import { Dictionary } from "@/components/dictionary";
 import { CrownIcon } from "@/components/icons";
 import { ReviewCard } from "@/components/review/review-card";
 import { courseOpen, courses, type CourseId } from "@/lib/course/courses";
-import { forSale } from "@/lib/plans";
 
 /**
  * The course tabs' frame on /learn: the tab beside a column with word review, extra
@@ -111,25 +110,17 @@ export function LearnFrame({
         {reviewCard}
         {practiceCard}
         {dictionaryCard}
+        {/* `course` is open to this viewer, so it's on sale to them too (lib/plans). */}
         {course && premiumKnown && !hasCourse(course.id) && (
           <div className="card p-5">
             <h2 className="flex items-center gap-2">
-              <CrownIcon className="text-gold" />{" "}
-              {forSale(course) ? t("unlock.title", { level: course.level }) : t("path.premium.title")}
+              <CrownIcon className="text-gold" /> {t("unlock.title", { level: course.level })}
             </h2>
             <p className="mt-2 text-muted">
-              {forSale(course)
-                ? t("unlock.path", { from: course.freeUnits + 1, level: course.level })
-                : t("path.premium.body", { from: course.freeUnits + 1, level: course.level })}
+              {t("unlock.path", { from: course.freeUnits + 1, level: course.level })}
             </p>
             <div className="mt-4">
-              {forSale(course) ? (
-                <UnlockButtons course={course.id} />
-              ) : (
-                <Link href="/pricing" className="btn btn-gold w-full">
-                  {t("path.premium.button")}
-                </Link>
-              )}
+              <UnlockButtons course={course.id} />
             </div>
           </div>
         )}
