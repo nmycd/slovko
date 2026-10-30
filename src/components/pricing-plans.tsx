@@ -2,7 +2,7 @@
 
 import { useApp } from "@/components/app-provider";
 import { useCheckout } from "@/components/checkout";
-import { CheckIcon, CrownIcon } from "@/components/icons";
+import { CheckIcon, MortarboardIcon } from "@/components/icons";
 import { courses, type CourseId } from "@/lib/course/courses";
 import { everyoneTests } from "@/lib/env";
 import { coursePrices, forSale, FREE_UNIT_COUNT, plans, premiumPerks, type PlanId } from "@/lib/plans";
@@ -22,7 +22,7 @@ export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
       <div className="text-center">
-        <CrownIcon size={56} className="mx-auto text-gold" />
+        <MortarboardIcon size={56} className="mx-auto text-gold" />
         <h1 className="mt-3 text-4xl">Slovko Premium</h1>
         <p className="mt-2 text-lg text-muted">
           {t("pricing.subtitle", { n: FREE_UNIT_COUNT })}

@@ -3,7 +3,7 @@
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useEffectEvent, useState } from "react";
 import { useApp } from "@/components/app-provider";
-import { CloseIcon, CrownIcon } from "@/components/icons";
+import { CloseIcon, MortarboardIcon } from "@/components/icons";
 import { courseById, isCourseId } from "@/lib/course/courses";
 
 const MAX_CHECKS = 15; // every 2 s, so ~30 s
@@ -47,7 +47,7 @@ export function CheckoutBanner() {
         role="status"
         className="animate-pop flex items-start gap-4 rounded-2xl border border-ok bg-ok-soft p-5 text-ok-dark"
       >
-        <CrownIcon size={32} className="shrink-0 text-gold" />
+        <MortarboardIcon size={32} className="shrink-0 text-gold" />
         <div className="flex-1">
           <p className="text-lg font-semibold">
             {status !== "done"

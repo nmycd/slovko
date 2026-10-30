@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useApp } from "@/components/app-provider";
-import { CrownIcon } from "@/components/icons";
+import { MortarboardIcon } from "@/components/icons";
 import { Logo } from "@/components/logo";
 import { StatsBar } from "@/components/stats-bar";
 
@@ -27,7 +27,7 @@ export function SiteHeader() {
               href="/pricing"
               className="hidden items-center gap-1 text-sm font-semibold text-gold sm:flex"
             >
-              <CrownIcon size={18} /> {t("nav.premium")}
+              <MortarboardIcon size={18} /> {t("nav.premium")}
             </Link>
           )}
           {authEnabled &&

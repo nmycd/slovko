@@ -8,7 +8,7 @@ import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
 import { UnlockButtons } from "@/components/checkout";
 import { CourseComingSoon } from "@/components/course-coming-soon";
-import { BoltIcon, CheckIcon, ChevronDownIcon, CloseIcon, CrownIcon, StarIcon } from "@/components/icons";
+import { BoltIcon, CheckIcon, ChevronDownIcon, CloseIcon, MortarboardIcon, StarIcon } from "@/components/icons";
 import {
   BuildView,
   ChoiceView,
@@ -1167,7 +1167,7 @@ function PaywallScreen({ course }: { course: Course }) {
   const { dev, staff, t } = useApp();
   return (
     <Screen>
-      <CrownIcon size={96} className="text-gold" />
+      <MortarboardIcon size={96} className="text-gold" />
       <div>
         <h1 className="text-3xl">{t("lesson.paywall.title")}</h1>
         <p className="mt-2 text-muted">

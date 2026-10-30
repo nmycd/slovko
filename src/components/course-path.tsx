@@ -8,8 +8,8 @@ import {
   BookIcon,
   CheckIcon,
   ChevronDownIcon,
-  CrownIcon,
   LockIcon,
+  MortarboardIcon,
   PencilIcon,
   RepeatIcon,
   RewindIcon,
@@ -376,7 +376,7 @@ function UnitSection({
           href="/pricing"
           className="mt-6 flex items-center gap-3 rounded-2xl border border-border p-5 hover:bg-surface"
         >
-          <CrownIcon className="shrink-0 text-gold" />
+          <MortarboardIcon className="shrink-0 text-gold" />
           <div>
             {/* The path shows only to those who can open its course, so the course is on sale to them (lib/plans). */}
             <p className="font-semibold">{t("path.unlockCourse", { level: reviewStops.level })}</p>

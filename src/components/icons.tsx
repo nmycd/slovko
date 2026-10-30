@@ -125,10 +125,14 @@ export function StarIcon(props: IconProps) {
   );
 }
 
-export function CrownIcon(props: IconProps) {
+// Premium's mark: a mortarboard, with its tassel.
+export function MortarboardIcon(props: IconProps) {
   return (
     <svg {...svg(props)}>
-      <path fill="currentColor" d="M3 7.5 7.5 11 12 4l4.5 7L21 7.5 19 18H5L3 7.5ZM5 19.5h14V21H5v-1.5Z" />
+      <path
+        fill="currentColor"
+        d="M12 3.5 1 9l11 5.5L23 9 12 3.5ZM5.5 12.2v4.3c0 1.9 2.9 3.5 6.5 3.5s6.5-1.6 6.5-3.5v-4.3L12 15.5l-6.5-3.3ZM20.2 9.6h1.2v6.6h-1.2v-6.6ZM19.8 16.2h2l.5 2.8h-3l.5-2.8Z"
+      />
     </svg>
   );
 }

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useApp } from "@/components/app-provider";
-import { BoltIcon, CheckIcon, CrownIcon, FlameIcon } from "@/components/icons";
+import { BoltIcon, CheckIcon, FlameIcon, MortarboardIcon } from "@/components/icons";
 import { LanguageSelect } from "@/components/language-picker";
 import { courseById } from "@/lib/course/courses";
 import { resetProgress } from "@/lib/progress-store";
@@ -68,7 +68,7 @@ export function AccountPanel() {
 
       <div className="card p-5">
         <h2 className="flex items-center gap-2 text-lg">
-          <CrownIcon className="text-gold" />{" "}
+          <MortarboardIcon className="text-gold" />{" "}
           {t(isPremium ? "account.premium" : owned ? "account.courses" : "account.free")}
         </h2>
         <p className="mt-1 text-muted">

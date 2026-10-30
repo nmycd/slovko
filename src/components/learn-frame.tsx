@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useApp } from "@/components/app-provider";
 import { UnlockButtons } from "@/components/checkout";
 import { Dictionary } from "@/components/dictionary";
-import { CrownIcon } from "@/components/icons";
+import { MortarboardIcon } from "@/components/icons";
 import { ReviewCard } from "@/components/review/review-card";
 import { courseOpen, courses, type CourseId } from "@/lib/course/courses";
 
@@ -114,7 +114,7 @@ export function LearnFrame({
         {course && premiumKnown && !hasCourse(course.id) && (
           <div className="card p-5">
             <h2 className="flex items-center gap-2">
-              <CrownIcon className="text-gold" /> {t("unlock.title", { level: course.level })}
+              <MortarboardIcon className="text-gold" /> {t("unlock.title", { level: course.level })}
             </h2>
             <p className="mt-2 text-muted">
               {t("unlock.path", { from: course.freeUnits + 1, level: course.level })}
