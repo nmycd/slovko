@@ -2078,44 +2078,44 @@
   },
   "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions": {
     "en": [
-      "Where was ujo Pavol waiting for Emma and Lucia?",
-      "Is All Saints' Day kept like this in Ireland too?",
-      "Where did they take the apples?",
+      "What had Emma never seen before?",
+      "Did Emma pick apples before her evening at the cemetery?",
       "Was Samko disappointed by Emma's answer?",
+      "How does the young family next door to ujo Pavol differ from Emma?",
       "Why wouldn't Emma like to live in the village?",
-      "What does Emma want to know from Tomáš?"
+      "Who is waiting to hear from Tomáš about the bank?"
     ],
     "t": [
-      "Где дядя Павол ждал Эмму и Луцию?",
-      "В Ирландии этот праздник отмечают так же?",
-      "Куда отнесли яблоки?",
+      "Что Эмма увидела впервые в жизни?",
+      "Эмма собирала яблоки ещё до вечера на кладбище?",
       "Самко расстроился из-за ответа Эммы?",
+      "Чем молодая семья по соседству с дядей Паволом отличается от Эммы?",
       "Почему Эмма не хотела бы жить в деревне?",
-      "Что Эмма хочет узнать у Томаша?"
+      "Кто ждёт от Томаша новостей о банке?"
     ]
   },
   "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.0.options": {
     "en": [
-      "at the station in Žilina",
-      "at the bus stop in the village",
-      "at the cemetery"
+      "a cemetery full of candles, and people talking quietly",
+      "a cemetery full of candles, and people singing loudly",
+      "a dark cemetery, and people talking quietly"
     ],
     "t": [
-      "на вокзале в Жилине",
-      "на автобусной остановке в деревне",
-      "на кладбище"
+      "кладбище в свечах, где люди тихо разговаривают",
+      "кладбище в свечах, где люди громко поют",
+      "тёмное кладбище, где люди тихо разговаривают"
     ]
   },
-  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.2.options": {
+  "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.3.options": {
     "en": [
-      "to the cellar",
-      "to the kitchen",
-      "to the neighbours"
+      "They live in the village now; Emma wouldn't want to.",
+      "They want to leave the village; Emma would like to live there.",
+      "They live in Bratislava; Emma would like a house in a village."
     ],
     "t": [
-      "в погреб",
-      "на кухню",
-      "к соседям"
+      "Они теперь живут в деревне; Эмма бы не хотела.",
+      "Они хотят уехать из деревни; Эмма хотела бы там жить.",
+      "Они живут в Братиславе; Эмма хотела бы дом в деревне."
     ]
   },
   "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.4.options": {
@@ -2132,14 +2132,14 @@
   },
   "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.questions.5.options": {
     "en": [
-      "whether the bank has answered about his mortgage",
-      "whether he liked the weekend in the village",
-      "whether he would like a cat"
+      "Emma and Lucia",
+      "only Emma",
+      "only Lucia"
     ],
     "t": [
-      "ответил ли банк насчёт его ипотеки",
-      "понравились ли ему выходные в деревне",
-      "хотел бы он кошку"
+      "Эмма и Луция",
+      "только Эмма",
+      "только Луция"
     ]
   },
   "b1-u2-citanie-vikend-na-dedine.read-vikend-na-dedine.glosses": {
@@ -5305,68 +5305,42 @@
   },
   "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions": {
     "en": [
-      "Something breaks in Tomáš's new flat. Who pays for the repair?",
-      "Are Veronika and Marek saving up for a holiday together?",
-      "Where are half of Veronika's books for now?",
-      "Why does Emma think renting is better?",
-      "Does Lucia agree with Emma about renting?",
-      "What is the article's conclusion?"
+      "What has moving in with Marek meant for Veronika?",
+      "Does Lucia pay more each month for her flat than Tomáš will pay on his mortgage?",
+      "When something breaks, who pays for the repair?",
+      "Would Lucia and Tomáš both rather own a home than rent one?",
+      "Does Lucia agree with Emma about renting?"
     ],
     "t": [
-      "В новой квартире Томаша что-то сломалось. Кто заплатит за ремонт?",
-      "Вероника и Марек вместе копят на отпуск?",
-      "Где пока что половина книг Вероники?",
-      "Почему Эмма считает, что снимать лучше?",
-      "Луция согласна с Эммой насчёт аренды?",
-      "Какой вывод делает статья?"
+      "Что для Вероники изменил переезд к Мареку?",
+      "Платит ли Луция за квартиру в месяц больше, чем Томаш будет платить по ипотеке?",
+      "Кто платит за ремонт, когда что-то ломается?",
+      "Предпочли бы и Луция, и Томаш иметь своё жильё, а не снимать?",
+      "Луция согласна с Эммой насчёт аренды?"
     ]
   },
   "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.0.options": {
     "en": [
-      "Tomáš himself",
-      "the bank",
-      "pán Mráz"
+      "She got her deposit back, but her books don't all fit.",
+      "She lost her deposit, but her books all fit.",
+      "She still pays for her old flat too."
     ],
     "t": [
-      "сам Томаш",
-      "банк",
-      "пан Мраз"
+      "Ей вернули залог, но не все её книги помещаются.",
+      "Она потеряла залог, но все её книги помещаются.",
+      "Она до сих пор платит и за старую квартиру."
     ]
   },
   "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.2.options": {
     "en": [
-      "in boxes in the cellar",
-      "in her old flat",
-      "at Emma and Lucia's"
+      "Tomáš pays himself; the girls' landlady paid for theirs.",
+      "Tomáš's bank pays; the girls paid for theirs themselves.",
+      "Tomáš and the girls both pay themselves."
     ],
     "t": [
-      "в коробках в подвале",
-      "в её старой квартире",
-      "у Эммы и Луции"
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.3.options": {
-    "en": [
-      "She doesn't know yet where she'll live after her studies.",
-      "She wants to live in the centre.",
-      "Mortgages are only for families."
-    ],
-    "t": [
-      "Она ещё не знает, где будет жить после учёбы.",
-      "Она хочет жить в центре.",
-      "Ипотека — только для семей."
-    ]
-  },
-  "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.questions.5.options": {
-    "en": [
-      "There's no one right answer: it depends on your priorities.",
-      "Buying is always better than renting.",
-      "Renting is always better than buying."
-    ],
-    "t": [
-      "Единственно правильного ответа нет: всё зависит от ваших приоритетов.",
-      "Купить всегда лучше, чем снимать.",
-      "Снимать всегда лучше, чем покупать."
+      "Томаш платит сам; за ремонт у девушек заплатила хозяйка квартиры.",
+      "За Томаша платит банк; девушки заплатили за свой ремонт сами.",
+      "И Томаш, и девушки платят за ремонт сами."
     ]
   },
   "b1-u2-citanie-kupit-ci-prenajat.read-kupit-ci-prenajat.glosses": {

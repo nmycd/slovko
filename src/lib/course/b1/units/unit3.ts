@@ -2120,7 +2120,6 @@ export const unit3: Unit = {
             "Lucia Šimková",
           ],
           questions: [
-            { question: "Did pani Bednárová come to the party?", answer: false, sentence: 2 },
             {
               question: "Why did Tomáš go home before the others?",
               options: [
@@ -2131,12 +2130,10 @@ export const unit3: Unit = {
               answer: 0,
               sentence: [7, 8],
             },
-            { question: "Was pani Bednárová asleep before she came to the door?", answer: true, sentence: 12 },
             {
-              question: "What would the girls have done if they'd known she was asleep?",
-              options: ["turned the music down earlier", "not invited her at all", "had the party in a bar"],
-              answer: 0,
-              sentence: 13,
+              question: "Was Tomáš still at the party when pani Bednárová came to the door?",
+              answer: false,
+              sentence: [8, 9, 10],
             },
             {
               question: "Who apologised to whom, and how?",
@@ -2149,10 +2146,15 @@ export const unit3: Unit = {
               sentence: [14, 16],
             },
             {
-              question: "Who is the advice at the end of the article for?",
-              options: ["students who live in rented flats", "landladies and landlords", "people who don't like parties"],
+              question: "Had pani Bednárová forgiven the girls by the time she answered Emma's letter?",
+              answer: true,
+              sentence: [17, 18, 19],
+            },
+            {
+              question: "Which tip at the end comes from something that went well for the girls?",
+              options: ["apologise, best by letter", "turn the music down after ten", "don't dance with a glass of red wine"],
               answer: 0,
-              sentence: 23,
+              sentence: [6, 11, 16, 17, 25, 26],
             },
           ],
           glosses: [{ sk: "zobudila", en: "woke (her) up (zobudiť: budiť done once)" }],
@@ -4367,40 +4369,26 @@ export const unit3: Unit = {
           ],
           questions: [
             {
-              question: "Why does Emma write pani Bednárová a letter, not an e-mail?",
-              options: ["Pani Bednárová has no e-mail.", "Emma has no internet in Dublin.", "A letter is more polite."],
-              answer: 0,
-              sentence: 1,
-            },
-            {
-              question: "Why would Emma's mum like a recipe from pani Bednárová?",
+              question: "How does Christmas in Emma's family compare with a Slovak one?",
               options: [
-                "She liked the Christmas biscuits Emma brought.",
-                "She wants to bake something for the dog.",
-                "Pani Bednárová offered it in her note.",
+                "a different day and food, but the family together",
+                "the same day and food, but the family apart",
+                "the same day, different food, and the family together",
               ],
               answer: 0,
-              sentence: [3, 4],
+              sentence: [6, 7, 8],
             },
+            { question: "Was Emma's mum as happy about the dog at first as Sarah was?", answer: false, sentence: [10, 11] },
+            { question: "Does Emma's mum now like both pani Bednárová's biscuits and the new dog?", answer: true, sentence: [4, 13] },
             {
-              question: "How did Emma's mum feel about the dog?",
-              options: [
-                "Worried at first, desperate after the first night, fond of it now.",
-                "Thrilled at first, and desperate now.",
-                "Desperate at first, and she still doesn't like it.",
-              ],
+              question: "Which of Emma's brother and sister got the present they wanted?",
+              options: ["only Sarah", "only Liam", "both of them", "neither of them"],
               answer: 0,
-              sentence: [11, 12, 13],
+              sentence: [9, 10, 14],
             },
-            { question: "Did Liam get the present he wanted?", answer: false, sentence: 14 },
-            { question: "According to Emma, is English simpler than Slovak when it comes to ty and vy?", answer: true, sentence: 17 },
             {
-              question: "Emma says ty to Mr Hudák now. Why will she still say vy to pani Bednárová?",
-              options: [
-                "It's the older person who suggests saying ty.",
-                "Pani Bednárová is her landlady, not a friend.",
-                "She says ty only to people at work.",
-              ],
+              question: "Which of Mr Hudák and pani Bednárová does Emma now speak to informally?",
+              options: ["only Mr Hudák", "only pani Bednárová", "both of them"],
               answer: 0,
               sentence: [16, 18],
             },

@@ -1528,32 +1528,18 @@
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions": {
     "en": [
-      "Which animals does Sarah like best?",
+      "Did Liam wait for the lion longer than Sarah took photos of the monkeys?",
       "Why did Liam go to the giraffes and the elephants?",
-      "Why did Liam change his mind about the circus?",
-      "Where did they sit at the circus?",
-      "Did Liam enjoy the circus in the end?",
-      "Does Sarah want to go home without a dog?"
+      "How did Liam feel about the circus, first and at the end?",
+      "Did both children enjoy the circus?",
+      "How long after the circus do Liam and Sarah go home?"
     ],
     "t": [
-      "Які тварини Сарі подобаються найбільше?",
+      "Ліам чекав на лева довше, ніж Сара фотографувала мавп?",
       "Чому Ліам пішов до жираф і слонів?",
-      "Чому Ліам передумав щодо цирку?",
-      "Де вони сиділи в цирку?",
-      "Зрештою Ліамові сподобався цирк?",
-      "Сара хоче їхати додому без собаки?"
-    ]
-  },
-  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.0.options": {
-    "en": [
-      "monkeys",
-      "lions",
-      "elephants"
-    ],
-    "t": [
-      "мавпи",
-      "леви",
-      "слони"
+      "Що Ліам думав про цирк спочатку і наприкінці?",
+      "Обом дітям сподобалося в цирку?",
+      "Через скільки часу після цирку Ліам і Сара їдуть додому?"
     ]
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.1.options": {
@@ -1568,24 +1554,26 @@
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.2.options": {
     "en": [
-      "This circus has no animals.",
-      "There were no tickets for Saturday."
+      "He didn't want to go, but found it exciting.",
+      "He didn't want to go, and found it boring.",
+      "He wanted to go, and found it exciting."
     ],
     "t": [
-      "У цьому цирку немає тварин.",
-      "На суботу не було квитків."
+      "Він не хотів іти, але цирк його захопив.",
+      "Він не хотів іти, і в цирку йому було нудно.",
+      "Він хотів іти, і цирк його захопив."
     ]
   },
-  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.3.options": {
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.4.options": {
     "en": [
-      "right at the front",
-      "right at the back",
-      "in the middle"
+      "the next day",
+      "two days later",
+      "a week later"
     ],
     "t": [
-      "зовсім спереду",
-      "зовсім ззаду",
-      "посередині"
+      "наступного дня",
+      "через два дні",
+      "через тиждень"
     ]
   },
   "a2-u9-l7.titleEn": {
@@ -4518,30 +4506,28 @@
     "en": [
       "When did Marek bake the cake?",
       "How long after everything was ready did Veronika arrive?",
-      "Did Lucia stay for dinner?",
-      "Did Veronika have two pieces of cake?",
-      "What did Veronika answer Marek?",
-      "Why did Marek phone Grandma Helena on Saturday?"
+      "Did Lucia leave before Veronika arrived?",
+      "Does Veronika want more Friday evenings like this one?",
+      "Did Marek phone Grandma Helena on the day after the dinner?"
     ],
     "t": [
       "Коли Марек спік пиріг?",
       "Через скільки часу після того, як усе було готове, прийшла Вероніка?",
-      "Луція залишилася на вечерю?",
-      "Вероніка з'їла два шматки пирога?",
-      "Що Вероніка відповіла Марекові?",
-      "Навіщо Марек подзвонив бабусі Гелені в суботу?"
+      "Луція пішла до того, як прийшла Вероніка?",
+      "Вероніка хоче ще таких п'ятничних вечорів, як цей?",
+      "Марек подзвонив бабусі Гелені наступного дня після вечері?"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.0.options": {
     "en": [
-      "on Thursday evening",
-      "on Friday morning",
-      "on Saturday morning"
+      "the evening before the dinner",
+      "the morning of the dinner",
+      "two days before the dinner"
     ],
     "t": [
-      "у четвер увечері",
-      "у п'ятницю вранці",
-      "у суботу вранці"
+      "увечері, за день до вечері",
+      "уранці в день вечері",
+      "за два дні до вечері"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.1.options": {
@@ -4554,30 +4540,6 @@
       "через півтори години",
       "через пів години",
       "через дві години"
-    ]
-  },
-  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.4.options": {
-    "en": [
-      "Yes, but he must cook for her every Friday.",
-      "No.",
-      "That she would think about it."
-    ],
-    "t": [
-      "Так, але він мусить щоп'ятниці готувати їй вечерю.",
-      "Ні.",
-      "Що вона подумає."
-    ]
-  },
-  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.5.options": {
-    "en": [
-      "to tell her the cake from her recipe was excellent",
-      "to ask how to bake the cake",
-      "to tell her that Veronika hadn't come"
-    ],
-    "t": [
-      "щоб сказати, що пиріг за її рецептом був чудовий",
-      "щоб запитати, як спекти пиріг",
-      "щоб сказати, що Вероніка не прийшла"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.glosses": {

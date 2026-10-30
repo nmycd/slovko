@@ -2000,56 +2000,42 @@
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions": {
     "en": [
-      "Did they have to pay for the map?",
-      "Who asked the others to wait?",
-      "Did Lucia spend a long time taking photos of the waterfalls?",
-      "How many bowls of soup did Marek eat at the hut?",
-      "Why couldn't Tomáš find his phone at the hut?",
-      "Did they get back to the guesthouse in the morning?"
+      "Did they pay for what they got at the information centre?",
+      "Did Marek ask the others to wait because he was slower than them?",
+      "How long after getting up did they reach the hut?",
+      "How long after they reached the hut did they get back to the guesthouse?",
+      "Did Lucia's photos in the evening show the waterfalls?"
     ],
     "t": [
-      "რუკაში ფულის გადახდა მოუწიათ?",
-      "ვინ სთხოვა დანარჩენებს, რომ დალოდებოდნენ?",
-      "ლუცია დიდხანს იღებდა ჩანჩქერების ფოტოებს?",
-      "რამდენი თეფში წვნიანი შეჭამა მარეკმა ქოხში?",
-      "რატომ ვერ იპოვა ტომაშმა ქოხში თავისი ტელეფონი?",
-      "საოჯახო სასტუმროში დილით დაბრუნდნენ?"
+      "რაც საინფორმაციო ცენტრში მიიღეს, იმაში ფული გადაიხადეს?",
+      "მარეკმა დანარჩენებს დალოდება იმიტომ სთხოვა, რომ მათზე ნელა მიდიოდა?",
+      "ადგომიდან რამდენ ხანში მივიდნენ მთის ქოხთან?",
+      "ქოხთან მისვლიდან რამდენ ხანში დაბრუნდნენ საოჯახო სასტუმროში?",
+      "საღამოს ლუციას ნაჩვენებ ფოტოებზე ჩანჩქერები იყო?"
     ]
   },
-  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.1.options": {
+  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.2.options": {
     "en": [
-      "Marek",
-      "Lucia",
-      "Tomáš"
+      "seven hours",
+      "six hours",
+      "five hours"
     ],
     "t": [
-      "მარეკმა",
-      "ლუციამ",
-      "ტომაშმა"
+      "შვიდ საათში",
+      "ექვს საათში",
+      "ხუთ საათში"
     ]
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.3.options": {
     "en": [
-      "one",
-      "two",
-      "three"
+      "five hours",
+      "six hours",
+      "one hour"
     ],
     "t": [
-      "ერთი",
-      "ორი",
-      "სამი"
-    ]
-  },
-  "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.questions.4.options": {
-    "en": [
-      "It was at the guesthouse.",
-      "Marek had it.",
-      "It was in the forest."
-    ],
-    "t": [
-      "საოჯახო სასტუმროში იყო.",
-      "მარეკს ჰქონდა.",
-      "ტყეში იყო."
+      "ხუთ საათში",
+      "ექვს საათში",
+      "ერთ საათში"
     ]
   },
   "a2-u7-citanie-sobota-v-tatrach.read-sobota-v-tatrach.glosses": {
@@ -3667,34 +3653,20 @@
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions": {
     "en": [
       "Were Emma and her friends surprised to see Lucia's parents?",
-      "What did Emma buy for Mr Kováč in Poland?",
-      "Does Mr Kováč already have that stamp?",
+      "Did Emma buy Mr Kováč's stamp on the day of the hike?",
       "On which day did Emma get lost?",
-      "Who found Emma when she got lost?",
+      "Is Emma the only one who has got lost in Banská Štiavnica?",
       "What does Mr Kováč understand at the end?"
     ],
     "t": [
       "ემა და მისი მეგობრები გაოცდნენ, როცა ლუციას მშობლები დაინახეს?",
-      "რა უყიდა ემამ ბატონ კოვაჩს პოლონეთში?",
-      "ბატონ კოვაჩს ეს მარკა უკვე აქვს?",
+      "ემამ ბატონ კოვაჩისთვის მარკა ლაშქრობის დღეს იყიდა?",
       "რომელ დღეს აებნა ემას გზა?",
-      "ვინ იპოვა ემა, როცა გზა აებნა?",
+      "ბანსკა შტიავნიცაში გზა მხოლოდ ემას აბნევია?",
       "ბოლოს რას ხვდება ბატონი კოვაჩი?"
     ]
   },
-  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.1.options": {
-    "en": [
-      "a postcard",
-      "a map",
-      "a stamp"
-    ],
-    "t": [
-      "ღია ბარათი",
-      "რუკა",
-      "მარკა"
-    ]
-  },
-  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.3.options": {
+  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.2.options": {
     "en": [
       "on Monday",
       "on Sunday",
@@ -3707,18 +3679,6 @@
     ]
   },
   "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.4.options": {
-    "en": [
-      "Marek",
-      "Lucia",
-      "Tomáš"
-    ],
-    "t": [
-      "მარეკმა",
-      "ლუციამ",
-      "ტომაშმა"
-    ]
-  },
-  "a2-u7-citanie-ako-bolo-na-vylete.read-ako-bolo-na-vylete.questions.5.options": {
     "en": [
       "that Marek likes Veronika",
       "that Veronika is ill",

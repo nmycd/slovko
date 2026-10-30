@@ -2760,30 +2760,18 @@
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
     "en": [
-      "Did Martina get the job after her first interview?",
-      "How long did Martina wait at the job centre on Monday?",
+      "Does Martina want to do in radio the same kind of work that Lucia does?",
+      "Did it take Martina a whole week to get registered at the job centre?",
       "Why couldn't Martina register on Monday?",
-      "Is Martina confident that she'll find a job?",
-      "According to Martina, what does a student job give you?"
+      "Which of these has Martina not done yet?",
+      "How does Martina feel about her situation?"
     ],
     "t": [
-      "მარტინამ პირველი გასაუბრების შემდეგ სამსახური მიიღო?",
-      "ორშაბათს რამდენ ხანს ელოდა მარტინა დასაქმების სამსახურში?",
+      "მარტინას რადიოში იმავე სამუშაოს კეთება უნდა, რასაც ლუცია აკეთებს?",
+      "მარტინას დასაქმების სამსახურში აღრიცხვაზე დადგომას მთელი კვირა დასჭირდა?",
       "რატომ ვერ დადგა მარტინა ორშაბათს აღრიცხვაზე?",
-      "დარწმუნებულია მარტინა, რომ სამსახურს იპოვის?",
-      "მარტინას აზრით, რას აძლევს სტუდენტს დროებითი სამუშაო?"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
-    "en": [
-      "almost two hours",
-      "about ten minutes",
-      "the whole day"
-    ],
-    "t": [
-      "თითქმის ორი საათი",
-      "დაახლოებით ათი წუთი",
-      "მთელი დღე"
+      "აქედან რა ჯერ არ გაუკეთებია მარტინას?",
+      "რას გრძნობს მარტინა თავის მდგომარეობასთან დაკავშირებით?"
     ]
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
@@ -2798,16 +2786,28 @@
       "დასაქმების სამსახური დაკეტილი იყო."
     ]
   },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.3.options": {
     "en": [
-      "money and experience",
-      "money, but no experience",
-      "neither money nor experience"
+      "had a work contract",
+      "had a job interview",
+      "sent out CVs"
     ],
     "t": [
-      "ფულსაც და გამოცდილებასაც",
-      "ფულს, მაგრამ არა გამოცდილებას",
-      "არც ფულს, არც გამოცდილებას"
+      "შრომითი ხელშეკრულების გაფორმება",
+      "სამუშაო გასაუბრების გავლა",
+      "რეზიუმეების დაგზავნა"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+    "en": [
+      "glad of her diploma, and sure she'll manage",
+      "glad of her diploma, but afraid for the future",
+      "sorry she studied, and afraid for the future"
+    ],
+    "t": [
+      "დიპლომი უხარია და დარწმუნებულია, რომ თავს გაართმევს",
+      "დიპლომი უხარია, მაგრამ მომავლის ეშინია",
+      "ნანობს, რომ ისწავლა, და მომავლის ეშინია"
     ]
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
@@ -5128,35 +5128,35 @@
   },
   "b1-u1-citanie-email-martine.read-email-martine.questions": {
     "en": [
-      "How much did Emma change in Martina's cover letter?",
-      "Was Emma the only woman Mr Hudák invited for an interview?",
-      "Was Emma nervous before her interview?",
+      "Why does Emma say Martina's cover letter was really good?",
       "How long did Emma wait for Mr Hudák's answer after her interview?",
-      "Who waited longer at an office?",
-      "Does Emma already know when Martina's interview is?"
+      "Did Emma sign her contract on the day Mr Hudák called her?",
+      "How much will Emma earn in a week?",
+      "Did Emma get everything done at the foreign police in less time than Martina waited at the job centre?",
+      "What does Emma expect Martina's interview to have in common with her own?"
     ],
     "t": [
-      "რამდენი რამ შეცვალა ემამ მარტინას სამოტივაციო წერილში?",
-      "ემა ერთადერთი ქალი იყო, ვინც ბატონმა ჰუდაკმა გასაუბრებაზე დაიბარა?",
-      "ღელავდა ემა გასაუბრების წინ?",
+      "რატომ ამბობს ემა, რომ მარტინას სამოტივაციო წერილი მართლა კარგი იყო?",
       "გასაუბრების შემდეგ რამდენ ხანს ელოდა ემა ბატონ ჰუდაკის პასუხს?",
-      "ვინ ელოდა უფრო დიდხანს დაწესებულებაში?",
-      "ემამ უკვე იცის, როდის აქვს მარტინას გასაუბრება?"
+      "ემამ ხელშეკრულებას ხელი იმავე დღეს მოაწერა, როცა ბატონმა ჰუდაკმა დაურეკა?",
+      "რამდენს გამოიმუშავებს ემა კვირაში?",
+      "ემამ უცხოელთა პოლიციაში ყველაფერი უფრო მალე მოაგვარა, ვიდრე მარტინა დასაქმების სამსახურში ელოდა?",
+      "ემას აზრით, რა ექნება საერთო მარტინას გასაუბრებას მის გასაუბრებასთან?"
     ]
   },
   "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
     "en": [
-      "only two words",
-      "almost all of it",
-      "nothing at all"
+      "It got Martina invited to an interview.",
+      "Emma had rewritten most of it.",
+      "It got Martina a job in radio."
     ],
     "t": [
-      "მხოლოდ ორი სიტყვა",
-      "თითქმის ყველაფერი",
-      "საერთოდ არაფერი"
+      "მისი წყალობით მარტინა გასაუბრებაზე დაიბარეს.",
+      "ემამ მისი უმეტესი ნაწილი გადაწერა.",
+      "მისი წყალობით მარტინამ რადიოში სამსახური მიიღო."
     ]
   },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
+  "b1-u1-citanie-email-martine.read-email-martine.questions.1.options": {
     "en": [
       "about a day",
       "until Friday",
@@ -5168,16 +5168,28 @@
       "მთელი კვირა"
     ]
   },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
+  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
     "en": [
-      "Martina, at the job centre",
-      "Emma, at the foreign police",
-      "Neither: they waited just as long"
+      "160 euros",
+      "80 euros",
+      "200 euros"
     ],
     "t": [
-      "მარტინა, დასაქმების სამსახურში",
-      "ემა, უცხოელთა პოლიციაში",
-      "არც ერთი: ორივე ერთნაირ ხანს ელოდა"
+      "160 ევროს",
+      "80 ევროს",
+      "200 ევროს"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.5.options": {
+    "en": [
+      "nerves before it, but it goes well",
+      "no nerves, and it goes well",
+      "nerves before it, and it goes badly"
+    ],
+    "t": [
+      "წინასწარ ინერვიულებს, მაგრამ კარგად ჩაივლის",
+      "არ ინერვიულებს და კარგად ჩაივლის",
+      "წინასწარ ინერვიულებს და ცუდად ჩაივლის"
     ]
   },
   "b1-u1-citanie-email-martine.read-email-martine.glosses": {

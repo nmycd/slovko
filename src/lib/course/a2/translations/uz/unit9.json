@@ -1530,32 +1530,18 @@
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions": {
     "en": [
-      "Which animals does Sarah like best?",
+      "Did Liam wait for the lion longer than Sarah took photos of the monkeys?",
       "Why did Liam go to the giraffes and the elephants?",
-      "Why did Liam change his mind about the circus?",
-      "Where did they sit at the circus?",
-      "Did Liam enjoy the circus in the end?",
-      "Does Sarah want to go home without a dog?"
+      "How did Liam feel about the circus, first and at the end?",
+      "Did both children enjoy the circus?",
+      "How long after the circus do Liam and Sarah go home?"
     ],
     "t": [
-      "Sara qaysi hayvonlarni eng yaxshi koʻradi?",
+      "Liam sherni Sara maymunlarni suratga olgan vaqtdan uzoqroq kutdimi?",
       "Nega Liam jirafalar va fillar oldiga ketdi?",
-      "Nega Liam sirk haqidagi fikrini oʻzgartirdi?",
-      "Sirkda ular qayerda oʻtirishdi?",
-      "Oxir-oqibat sirk Liamga yoqdimi?",
-      "Sara uyga itsiz ketmoqchimi?"
-    ]
-  },
-  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.0.options": {
-    "en": [
-      "monkeys",
-      "lions",
-      "elephants"
-    ],
-    "t": [
-      "maymunlarni",
-      "sherlarni",
-      "fillarni"
+      "Liam sirkka avvaliga va oxirida qanday munosabatda boʻldi?",
+      "Sirk ikkala bolaga ham yoqdimi?",
+      "Sirkdan qancha vaqt keyin Liam bilan Sara uyga ketishadi?"
     ]
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.1.options": {
@@ -1570,24 +1556,26 @@
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.2.options": {
     "en": [
-      "This circus has no animals.",
-      "There were no tickets for Saturday."
+      "He didn't want to go, but found it exciting.",
+      "He didn't want to go, and found it boring.",
+      "He wanted to go, and found it exciting."
     ],
     "t": [
-      "Bu sirkda hayvonlar yoʻq.",
-      "Shanba kuniga chipta qolmagan edi."
+      "Bormoqchi emas edi, lekin sirk unga hayajonli tuyuldi.",
+      "Bormoqchi emas edi va sirk unga zerikarli tuyuldi.",
+      "Bormoqchi edi va sirk unga hayajonli tuyuldi."
     ]
   },
-  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.3.options": {
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.4.options": {
     "en": [
-      "right at the front",
-      "right at the back",
-      "in the middle"
+      "the next day",
+      "two days later",
+      "a week later"
     ],
     "t": [
-      "eng oldinda",
-      "eng orqada",
-      "oʻrtada"
+      "ertasi kuni",
+      "ikki kundan keyin",
+      "bir haftadan keyin"
     ]
   },
   "a2-u9-l7.titleEn": {
@@ -4523,30 +4511,28 @@
     "en": [
       "When did Marek bake the cake?",
       "How long after everything was ready did Veronika arrive?",
-      "Did Lucia stay for dinner?",
-      "Did Veronika have two pieces of cake?",
-      "What did Veronika answer Marek?",
-      "Why did Marek phone Grandma Helena on Saturday?"
+      "Did Lucia leave before Veronika arrived?",
+      "Does Veronika want more Friday evenings like this one?",
+      "Did Marek phone Grandma Helena on the day after the dinner?"
     ],
     "t": [
       "Marek pirogni qachon pishirdi?",
       "Hammasi tayyor boʻlganidan qancha vaqt keyin Veronika keldi?",
-      "Lusiya kechki ovqatga qoldimi?",
-      "Veronika ikki boʻlak pirog yedimi?",
-      "Veronika Marekka nima deb javob berdi?",
-      "Nega Marek shanba kuni Helena buviga qoʻngʻiroq qildi?"
+      "Lusiya Veronika kelishidan oldin ketdimi?",
+      "Veronika bunday juma oqshomlari yana boʻlishini xohlaydimi?",
+      "Marek Helena buviga kechki ovqatning ertasiga qoʻngʻiroq qildimi?"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.0.options": {
     "en": [
-      "on Thursday evening",
-      "on Friday morning",
-      "on Saturday morning"
+      "the evening before the dinner",
+      "the morning of the dinner",
+      "two days before the dinner"
     ],
     "t": [
-      "payshanba kuni kechqurun",
-      "juma kuni ertalab",
-      "shanba kuni ertalab"
+      "kechki ovqatdan oldingi oqshom",
+      "kechki ovqat kuni ertalab",
+      "kechki ovqatdan ikki kun oldin"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.1.options": {
@@ -4559,30 +4545,6 @@
       "bir yarim soat",
       "yarim soat",
       "ikki soat"
-    ]
-  },
-  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.4.options": {
-    "en": [
-      "Yes, but he must cook for her every Friday.",
-      "No.",
-      "That she would think about it."
-    ],
-    "t": [
-      "Ha, lekin Marek har juma unga kechki ovqat pishirib berishi kerak.",
-      "Yoʻq.",
-      "Oʻylab koʻrishini aytdi."
-    ]
-  },
-  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.5.options": {
-    "en": [
-      "to tell her the cake from her recipe was excellent",
-      "to ask how to bake the cake",
-      "to tell her that Veronika hadn't come"
-    ],
-    "t": [
-      "uning retsepti boʻyicha pishirilgan pirog juda mazali boʻlganini aytish uchun",
-      "pirogni qanday pishirishni soʻrash uchun",
-      "Veronika kelmaganini aytish uchun"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.glosses": {

@@ -2179,35 +2179,31 @@
   },
   "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions": {
     "en": [
-      "Who slept on the train?",
-      "Was it Emma's first time in Žilina?",
+      "Which of the girls had never been to Žilina before?",
       "Who gave the girls warm tea?",
-      "What does the text say about Grandma's cake?",
-      "Is Lucia more cheerful at the dorm than at home?",
-      "Where did Emma sleep?"
+      "Did Emma meet Grandma Helena before Lucia's mum?",
+      "Did Emma like Grandma Helena's cake?"
     ],
     "t": [
-      "Кто спал в поезде?",
-      "Эмма была в Жилине впервые?",
+      "Которая из девушек раньше ни разу не была в Жилине?",
       "Кто дал девушкам тёплый чай?",
-      "Что в тексте сказано о бабушкином пироге?",
-      "В общежитии Луция веселее, чем дома?",
-      "Где спала Эмма?"
+      "Эмма познакомилась с бабушкой Геленой раньше, чем с мамой Луции?",
+      "Эмме понравился пирог бабушки Гелены?"
     ]
   },
   "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.0.options": {
     "en": [
-      "Lucia",
-      "Emma",
+      "only Emma",
+      "only Lucia",
       "both of them"
     ],
     "t": [
-      "Луция",
-      "Эмма",
+      "только Эмма",
+      "только Луция",
       "обе"
     ]
   },
-  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.2.options": {
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.1.options": {
     "en": [
       "Lucia's mum",
       "Grandma Helena",
@@ -2217,30 +2213,6 @@
       "мама Луции",
       "бабушка Гелена",
       "Луция"
-    ]
-  },
-  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.3.options": {
-    "en": [
-      "It was better than the cakes in Bratislava.",
-      "It wasn't as good as the cakes in Bratislava.",
-      "It was just like the cakes in Bratislava."
-    ],
-    "t": [
-      "Он был лучше, чем пироги в Братиславе.",
-      "Он был не такой вкусный, как пироги в Братиславе.",
-      "Он был точно такой же, как пироги в Братиславе."
-    ]
-  },
-  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.5.options": {
-    "en": [
-      "in a small room upstairs",
-      "in a big room upstairs",
-      "in a small room downstairs"
-    ],
-    "t": [
-      "в маленькой комнате наверху",
-      "в большой комнате наверху",
-      "в маленькой комнате внизу"
     ]
   },
   "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.glosses": {
@@ -4476,68 +4448,40 @@
   },
   "a2-u3-citanie-email.read-email-tomasovi.questions": {
     "en": [
-      "Whose phone call made Lucia glad?",
-      "Where did they decorate the Christmas tree?",
-      "What did Emma get for Christmas?",
-      "Does Emma miss her family a little?",
-      "What did Samko drink on New Year's Eve?",
-      "Was Tomáš with them on New Year's Eve?"
+      "Did Lucia's mum help decorate the Christmas tree?",
+      "In which room was Emma's present?",
+      "Which of these happened on New Year's Eve?",
+      "Was Samko with them at midnight?"
     ],
     "t": [
-      "Чей звонок обрадовал Луцию?",
-      "Где они наряжали ёлку?",
-      "Что Эмме подарили на Рождество?",
-      "Эмма немного скучает по семье?",
-      "Что пил Самко в новогоднюю ночь?",
-      "Томаш был с ними в новогоднюю ночь?"
-    ]
-  },
-  "a2-u3-citanie-email.read-email-tomasovi.questions.0.options": {
-    "en": [
-      "Tomáš's",
-      "Emma's mum's",
-      "Uncle Pavol's"
-    ],
-    "t": [
-      "Томаша",
-      "мамы Эммы",
-      "дяди Павола"
+      "Мама Луции помогала наряжать ёлку?",
+      "В какой комнате лежал подарок для Эммы?",
+      "Что из этого случилось в новогоднюю ночь?",
+      "Самко был с ними в полночь?"
     ]
   },
   "a2-u3-citanie-email.read-email-tomasovi.questions.1.options": {
     "en": [
       "in the living room",
       "in the kitchen",
-      "in the garden"
+      "in Lucia's room"
     ],
     "t": [
       "в гостиной",
       "на кухне",
-      "в саду"
+      "в комнате Луции"
     ]
   },
   "a2-u3-citanie-email.read-email-tomasovi.questions.2.options": {
     "en": [
-      "a green scarf",
-      "a red scarf",
-      "warm slippers"
+      "Uncle Pavol told jokes.",
+      "Emma got a green scarf.",
+      "Emma and Lucia decorated the tree."
     ],
     "t": [
-      "зелёный шарф",
-      "красный шарф",
-      "тёплые тапочки"
-    ]
-  },
-  "a2-u3-citanie-email.read-email-tomasovi.questions.4.options": {
-    "en": [
-      "juice",
-      "champagne",
-      "tea"
-    ],
-    "t": [
-      "сок",
-      "шампанское",
-      "чай"
+      "Дядя Павол рассказывал анекдоты.",
+      "Эмма получила зелёный шарф.",
+      "Эмма и Луция наряжали ёлку."
     ]
   },
   "a2-u3-citanie-email.read-email-tomasovi.glosses": {

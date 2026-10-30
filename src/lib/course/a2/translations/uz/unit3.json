@@ -2183,35 +2183,31 @@
   },
   "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions": {
     "en": [
-      "Who slept on the train?",
-      "Was it Emma's first time in Žilina?",
+      "Which of the girls had never been to Žilina before?",
       "Who gave the girls warm tea?",
-      "What does the text say about Grandma's cake?",
-      "Is Lucia more cheerful at the dorm than at home?",
-      "Where did Emma sleep?"
+      "Did Emma meet Grandma Helena before Lucia's mum?",
+      "Did Emma like Grandma Helena's cake?"
     ],
     "t": [
-      "Poyezdda kim uxladi?",
-      "Emma Jilinada birinchi marta boʻldimi?",
+      "Qizlardan qaysi biri avval Jilinada hech boʻlmagan edi?",
       "Qizlarga kim issiq choy berdi?",
-      "Matnda buvining pirogi haqida nima deyilgan?",
-      "Lusiya yotoqxonada uydagidan quvnoqroqmi?",
-      "Emma qayerda uxladi?"
+      "Emma Helena buvini Lusiyaning onasidan oldin koʻrdimi?",
+      "Helena buvining pirogi Emmaga yoqdimi?"
     ]
   },
   "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.0.options": {
     "en": [
-      "Lucia",
-      "Emma",
+      "only Emma",
+      "only Lucia",
       "both of them"
     ],
     "t": [
-      "Lusiya",
-      "Emma",
+      "faqat Emma",
+      "faqat Lusiya",
       "ikkalasi ham"
     ]
   },
-  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.2.options": {
+  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.1.options": {
     "en": [
       "Lucia's mum",
       "Grandma Helena",
@@ -2221,30 +2217,6 @@
       "Lusiyaning onasi",
       "Helena buvi",
       "Lusiya"
-    ]
-  },
-  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.3.options": {
-    "en": [
-      "It was better than the cakes in Bratislava.",
-      "It wasn't as good as the cakes in Bratislava.",
-      "It was just like the cakes in Bratislava."
-    ],
-    "t": [
-      "U Bratislavadagi piroglardan mazaliroq edi.",
-      "U Bratislavadagi piroglarchalik mazali emas edi.",
-      "U xuddi Bratislavadagi piroglardek edi."
-    ]
-  },
-  "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.questions.5.options": {
-    "en": [
-      "in a small room upstairs",
-      "in a big room upstairs",
-      "in a small room downstairs"
-    ],
-    "t": [
-      "yuqoridagi kichkina xonada",
-      "yuqoridagi katta xonada",
-      "pastdagi kichkina xonada"
     ]
   },
   "a2-u3-citanie-prvy-vecer.read-prvy-vecer-v-ziline.glosses": {
@@ -4481,68 +4453,40 @@
   },
   "a2-u3-citanie-email.read-email-tomasovi.questions": {
     "en": [
-      "Whose phone call made Lucia glad?",
-      "Where did they decorate the Christmas tree?",
-      "What did Emma get for Christmas?",
-      "Does Emma miss her family a little?",
-      "What did Samko drink on New Year's Eve?",
-      "Was Tomáš with them on New Year's Eve?"
+      "Did Lucia's mum help decorate the Christmas tree?",
+      "In which room was Emma's present?",
+      "Which of these happened on New Year's Eve?",
+      "Was Samko with them at midnight?"
     ],
     "t": [
-      "Lusiya kimning qoʻngʻirogʻidan xursand boʻldi?",
-      "Ular Rojdestvo archasini qayerda bezashdi?",
-      "Emma Rojdestvoga qanday sovgʻa oldi?",
-      "Emma oilasini biroz sogʻinyaptimi?",
-      "Yangi yil kechasida Samko nima ichdi?",
-      "Yangi yil kechasida Tomash ular bilan birga boʻldimi?"
-    ]
-  },
-  "a2-u3-citanie-email.read-email-tomasovi.questions.0.options": {
-    "en": [
-      "Tomáš's",
-      "Emma's mum's",
-      "Uncle Pavol's"
-    ],
-    "t": [
-      "Tomashning",
-      "Emmaning onasining",
-      "Pavol togʻaning"
+      "Lusiyaning onasi Rojdestvo archasini bezashga yordam berdimi?",
+      "Emmaning sovgʻasi qaysi xonada edi?",
+      "Bulardan qaysi biri Yangi yil kechasida boʻldi?",
+      "Yarim tunda Samko ular bilan birga edimi?"
     ]
   },
   "a2-u3-citanie-email.read-email-tomasovi.questions.1.options": {
     "en": [
       "in the living room",
       "in the kitchen",
-      "in the garden"
+      "in Lucia's room"
     ],
     "t": [
       "mehmonxonada",
       "oshxonada",
-      "bogʻda"
+      "Lusiyaning xonasida"
     ]
   },
   "a2-u3-citanie-email.read-email-tomasovi.questions.2.options": {
     "en": [
-      "a green scarf",
-      "a red scarf",
-      "warm slippers"
+      "Uncle Pavol told jokes.",
+      "Emma got a green scarf.",
+      "Emma and Lucia decorated the tree."
     ],
     "t": [
-      "yashil sharf",
-      "qizil sharf",
-      "issiq shippak"
-    ]
-  },
-  "a2-u3-citanie-email.read-email-tomasovi.questions.4.options": {
-    "en": [
-      "juice",
-      "champagne",
-      "tea"
-    ],
-    "t": [
-      "sharbat",
-      "shampan",
-      "choy"
+      "Pavol togʻa latifalar aytib berdi.",
+      "Emma yashil sharf oldi.",
+      "Emma bilan Lusiya archani bezashdi."
     ]
   },
   "a2-u3-citanie-email.read-email-tomasovi.glosses": {

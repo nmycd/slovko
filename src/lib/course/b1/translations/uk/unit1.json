@@ -2762,30 +2762,18 @@
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
     "en": [
-      "Did Martina get the job after her first interview?",
-      "How long did Martina wait at the job centre on Monday?",
+      "Does Martina want to do in radio the same kind of work that Lucia does?",
+      "Did it take Martina a whole week to get registered at the job centre?",
       "Why couldn't Martina register on Monday?",
-      "Is Martina confident that she'll find a job?",
-      "According to Martina, what does a student job give you?"
+      "Which of these has Martina not done yet?",
+      "How does Martina feel about her situation?"
     ],
     "t": [
-      "Мартіна отримала роботу після першої співбесіди?",
-      "Скільки Мартіна чекала в центрі зайнятості в понеділок?",
+      "Мартіна хоче мати на радіо таку саму роботу, як у Луції?",
+      "Мартіні знадобився цілий тиждень, щоб стати на облік у центрі зайнятості?",
       "Чому Мартіна не змогла стати на облік у понеділок?",
-      "Мартіна впевнена, що знайде роботу?",
-      "Що, за словами Мартіни, дає підробіток?"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
-    "en": [
-      "almost two hours",
-      "about ten minutes",
-      "the whole day"
-    ],
-    "t": [
-      "майже дві години",
-      "хвилин десять",
-      "цілий день"
+      "Що з цього Мартіна ще не робила?",
+      "Як Мартіна ставиться до свого становища?"
     ]
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
@@ -2800,16 +2788,28 @@
       "Центр зайнятості був зачинений."
     ]
   },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.3.options": {
     "en": [
-      "money and experience",
-      "money, but no experience",
-      "neither money nor experience"
+      "had a work contract",
+      "had a job interview",
+      "sent out CVs"
     ],
     "t": [
-      "гроші й досвід",
-      "гроші, але не досвід",
-      "ні грошей, ні досвіду"
+      "підписувала трудовий договір",
+      "ходила на співбесіду",
+      "надсилала резюме"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+    "en": [
+      "glad of her diploma, and sure she'll manage",
+      "glad of her diploma, but afraid for the future",
+      "sorry she studied, and afraid for the future"
+    ],
+    "t": [
+      "рада дипломові й упевнена, що впорається",
+      "рада дипломові, але боїться за майбутнє",
+      "шкодує, що вчилася, і боїться за майбутнє"
     ]
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
@@ -5135,35 +5135,35 @@
   },
   "b1-u1-citanie-email-martine.read-email-martine.questions": {
     "en": [
-      "How much did Emma change in Martina's cover letter?",
-      "Was Emma the only woman Mr Hudák invited for an interview?",
-      "Was Emma nervous before her interview?",
+      "Why does Emma say Martina's cover letter was really good?",
       "How long did Emma wait for Mr Hudák's answer after her interview?",
-      "Who waited longer at an office?",
-      "Does Emma already know when Martina's interview is?"
+      "Did Emma sign her contract on the day Mr Hudák called her?",
+      "How much will Emma earn in a week?",
+      "Did Emma get everything done at the foreign police in less time than Martina waited at the job centre?",
+      "What does Emma expect Martina's interview to have in common with her own?"
     ],
     "t": [
-      "Скільки Емма змінила в мотиваційному листі Мартіни?",
-      "Емма була єдиною жінкою, яку пан Гудак запросив на співбесіду?",
-      "Емма нервувала перед співбесідою?",
+      "Чому Емма каже, що мотиваційний лист Мартіни був справді добрий?",
       "Скільки Емма чекала на відповідь пана Гудака після співбесіди?",
-      "Хто довше чекав в установі?",
-      "Емма вже знає, коли в Мартіни співбесіда?"
+      "Емма підписала договір того самого дня, коли їй подзвонив пан Гудак?",
+      "Скільки Емма заробить за тиждень?",
+      "Емма залагодила все в поліції у справах іноземців швидше, ніж Мартіна чекала в центрі зайнятості?",
+      "Що, на думку Емми, співбесіда Мартіни матиме спільного з її власною?"
     ]
   },
   "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
     "en": [
-      "only two words",
-      "almost all of it",
-      "nothing at all"
+      "It got Martina invited to an interview.",
+      "Emma had rewritten most of it.",
+      "It got Martina a job in radio."
     ],
     "t": [
-      "лише два слова",
-      "майже все",
-      "зовсім нічого"
+      "Завдяки йому Мартіну запросили на співбесіду.",
+      "Емма переписала більшу його частину.",
+      "Завдяки йому Мартіна отримала роботу на радіо."
     ]
   },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
+  "b1-u1-citanie-email-martine.read-email-martine.questions.1.options": {
     "en": [
       "about a day",
       "until Friday",
@@ -5175,16 +5175,28 @@
       "цілий тиждень"
     ]
   },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
+  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
     "en": [
-      "Martina, at the job centre",
-      "Emma, at the foreign police",
-      "Neither: they waited just as long"
+      "160 euros",
+      "80 euros",
+      "200 euros"
     ],
     "t": [
-      "Мартіна, у центрі зайнятості",
-      "Емма, у поліції у справах іноземців",
-      "Ніхто: вони чекали однаково довго"
+      "160 євро",
+      "80 євро",
+      "200 євро"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.5.options": {
+    "en": [
+      "nerves before it, but it goes well",
+      "no nerves, and it goes well",
+      "nerves before it, and it goes badly"
+    ],
+    "t": [
+      "хвилювання перед нею, але все мине добре",
+      "жодного хвилювання, і все мине добре",
+      "хвилювання перед нею, і все мине погано"
     ]
   },
   "b1-u1-citanie-email-martine.read-email-martine.glosses": {

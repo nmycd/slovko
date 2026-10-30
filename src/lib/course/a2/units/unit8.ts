@@ -1355,21 +1355,20 @@ export const unit8: Unit = {
               answer: 0,
               sentence: [1, 2],
             },
-            { question: "Did Emma help Tomáš put up the tent?", answer: true, sentence: 3 },
-            { question: "Did Emma answer the reporter in English?", answer: false, sentence: 8 },
+            { question: "Did Emma help Tomáš put up the tent in the afternoon?", answer: false, sentence: [2, 3] },
             {
               question: "How did the weather change on Saturday?",
-              options: ["sunny in the morning, a storm in the afternoon", "rainy in the morning, sunny in the afternoon", "sunny all day"],
+              options: ["sunny in the morning, a storm in the afternoon", "rainy in the morning, a storm in the afternoon", "sunny in the morning and in the afternoon"],
               answer: 0,
-              sentence: [5, 10],
+              sentence: [5, 9, 10],
             },
+            { question: "Did Emma go to the main tent more than once on Saturday?", answer: true, sentence: [6, 11] },
             {
               question: "How did Tomáš take the news about the concert?",
               options: ["He was very disappointed.", "He was glad.", "He didn't care."],
               answer: 0,
               sentence: [13, 14, 15],
             },
-            { question: "Was it wet inside the tent that night?", answer: false, sentence: 16 },
           ],
           glosses: [
             { sk: "hrdá", en: "proud (of a woman)" },
@@ -2543,15 +2542,9 @@ export const unit8: Unit = {
             "Tomáš",
           ],
           questions: [
-            { question: "Is Lucia bored?", answer: true, sentence: 2 },
-            {
-              question: "Where does Marek have the dice and counters?",
-              options: ["in the car", "in his rucksack", "in the main tent"],
-              answer: 1,
-              sentence: 5,
-            },
             { question: "Who has to buy the coffee?", options: ["Marek", "Emma", "Lucia"], answer: 0, sentence: [6, 9, 10] },
-            { question: "Will Marek go for coffee while it's raining?", answer: false, sentence: 11 },
+            { question: "Is it still boring in the tent when Emma writes to her mum?", answer: false, sentence: [2, 13] },
+            { question: "Do Emma and Marek go for coffee straight after the game?", answer: false, sentence: [11, 13] },
             { question: "Did Emma send her mum a message before her phone died?", answer: true, sentence: [13, 14] },
             {
               question: "Why does Tomáš say Emma has time for another game?",

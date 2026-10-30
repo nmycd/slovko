@@ -1324,68 +1324,40 @@
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.questions": {
     "en": [
-      "Where did Emma grow up?",
-      "Is Emma in her first year at university?",
-      "Where did Emma work last summer?",
-      "Who in the team knows when the Slovak Republic was founded?",
-      "Does Emma's team have ten points after the first round?",
-      "When does Martina talk to Emma?"
+      "Did Emma spend last summer in the town where she grew up?",
+      "How many people are in Emma's team, counting Emma?",
+      "How are Daniel and Kristína different, as Emma describes them?",
+      "Does Lucia know when the Slovak Republic was founded?"
     ],
     "t": [
-      "სად გაიზარდა ემა?",
-      "ემა უნივერსიტეტში პირველ კურსზეა?",
-      "სად მუშაობდა ემა გასულ ზაფხულს?",
-      "გუნდში ვინ იცის, როდის შეიქმნა სლოვაკეთის რესპუბლიკა?",
-      "პირველი რაუნდის შემდეგ ემას გუნდს ათი ქულა აქვს?",
-      "როდის ესაუბრება მარტინა ემას?"
+      "ემამ გასული ზაფხული იმ ქალაქში გაატარა, სადაც გაიზარდა?",
+      "რამდენი ადამიანია ემას გუნდში, თვითონ ემას ჩათვლით?",
+      "ემას აღწერით, რით განსხვავდებიან დანიელი და კრისტინა?",
+      "ლუციამ იცის, როდის შეიქმნა სლოვაკეთის რესპუბლიკა?"
     ]
   },
-  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.0.options": {
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.1.options": {
     "en": [
-      "in Dublin",
-      "in Bratislava",
-      "in Munich"
+      "four",
+      "three",
+      "five"
     ],
     "t": [
-      "დუბლინში",
-      "ბრატისლავაში",
-      "მიუნხენში"
+      "ოთხი",
+      "სამი",
+      "ხუთი"
     ]
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.2.options": {
     "en": [
-      "in a café in Dublin",
-      "in a restaurant in Bratislava",
-      "at the university"
+      "Daniel is funny, Kristína is quiet.",
+      "Daniel is quiet, Kristína is funny.",
+      "Daniel is clever, Kristína is lazy."
     ],
     "t": [
-      "დუბლინში, კაფეში",
-      "ბრატისლავაში, რესტორანში",
-      "უნივერსიტეტში"
-    ]
-  },
-  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.3.options": {
-    "en": [
-      "only Kristína",
-      "only Daniel",
-      "Emma and Lucia"
-    ],
-    "t": [
-      "მხოლოდ კრისტინამ",
-      "მხოლოდ დანიელმა",
-      "ემამ და ლუციამ"
-    ]
-  },
-  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.5.options": {
-    "en": [
-      "between the first and the second round",
-      "before the quiz begins",
-      "after the last round"
-    ],
-    "t": [
-      "პირველ და მეორე რაუნდს შორის",
-      "ვიქტორინის დაწყებამდე",
-      "ბოლო რაუნდის შემდეგ"
+      "დანიელი იუმორიანია, კრისტინა — წყნარი.",
+      "დანიელი წყნარია, კრისტინა — იუმორიანი.",
+      "დანიელი ჭკვიანია, კრისტინა — ზარმაცი."
     ]
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.glosses": {
@@ -4023,47 +3995,33 @@
   },
   "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions": {
     "en": [
-      "How many teams were there at the quiz?",
-      "Was the first round difficult?",
-      "Who knew the answer to the question about football?",
-      "Did Emma's team win the quiz?",
+      "Was the last round as easy as the first?",
+      "Did Kristína know the answers to the questions about castles?",
+      "How many teams did the Stars beat?",
       "Why does Daniel call Kristína the team's star?",
-      "What did the four friends have in the café?"
+      "Was the café near the place where the quiz was?"
     ],
     "t": [
-      "რამდენი გუნდი იყო ვიქტორინაზე?",
-      "პირველი რაუნდი რთული იყო?",
-      "ფეხბურთზე კითხვის პასუხი ვინ იცოდა?",
-      "ემას გუნდმა ვიქტორინა მოიგო?",
+      "ბოლო რაუნდი ისეთივე ადვილი იყო, როგორც პირველი?",
+      "კრისტინამ იცოდა ციხესიმაგრეებზე კითხვების პასუხები?",
+      "რამდენი გუნდი დაამარცხეს „ვარსკვლავებმა“?",
       "რატომ უწოდებს დანიელი კრისტინას გუნდის ვარსკვლავს?",
-      "რა დალიეს ოთხმა მეგობარმა კაფეში?"
-    ]
-  },
-  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.0.options": {
-    "en": [
-      "six",
-      "four",
-      "ten"
-    ],
-    "t": [
-      "ექვსი",
-      "ოთხი",
-      "ათი"
+      "კაფე იმ ადგილთან ახლოს იყო, სადაც ვიქტორინა ჩატარდა?"
     ]
   },
   "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.2.options": {
     "en": [
-      "Daniel",
-      "Kristína",
-      "Emma"
+      "five",
+      "six",
+      "four"
     ],
     "t": [
-      "დანიელმა",
-      "კრისტინამ",
-      "ემამ"
+      "ხუთი",
+      "ექვსი",
+      "ოთხი"
     ]
   },
-  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.4.options": {
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.3.options": {
     "en": [
       "She knew the answers to the hard questions.",
       "She told jokes in the break.",
@@ -4073,18 +4031,6 @@
       "რთული კითხვების პასუხები იცოდა.",
       "შესვენებაზე ანეკდოტებს ჰყვებოდა.",
       "ფეხბურთზე კითხვის პასუხი იცოდა."
-    ]
-  },
-  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.5.options": {
-    "en": [
-      "hot chocolate",
-      "coffee with milk",
-      "tea with lemon"
-    ],
-    "t": [
-      "ცხელი შოკოლადი",
-      "ყავა რძით",
-      "ჩაი ლიმონით"
     ]
   },
   "a2-u1-citanie-kviz.read-kviz-o-slovensku.glosses": {

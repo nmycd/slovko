@@ -1782,35 +1782,33 @@
   },
   "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions": {
     "en": [
-      "Why did Marek trust the e-shop?",
-      "Did Veronika have doubts about the e-shop before Marek paid?",
+      "When did the e-shop ask Marek for another hundred euros?",
       "Why didn't Marek pay the extra hundred euros?",
-      "What has Marek heard since about the good reviews?",
-      "Is it certain that Marek will get his money back?",
-      "Why does Marek write this post?"
+      "Was the e-shop still on the internet when Marek's bank blocked his card?",
+      "Does Marek now have either his money back or the coffee machine?",
+      "How has Marek's view of Veronika's doubts about the e-shop changed?"
     ],
     "t": [
-      "Почему Марек поверил интернет-магазину?",
-      "Сомневалась ли Вероника в интернет-магазине ещё до того, как Марек заплатил?",
+      "Когда интернет-магазин потребовал у Марека ещё сто евро?",
       "Почему Марек не стал платить ещё сто евро?",
-      "Что Марек узнал потом о хороших отзывах?",
-      "Точно ли Марек получит деньги обратно?",
-      "Зачем Марек пишет этот пост?"
+      "Работал ли ещё интернет-магазин, когда банк заблокировал Мареку карту?",
+      "Получил ли Марек к этому времени деньги обратно или кофемашину?",
+      "Как изменилось отношение Марека к сомнениям Вероники насчёт интернет-магазина?"
     ]
   },
   "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.0.options": {
     "en": [
-      "Its website looked professional and had lots of good reviews.",
-      "It was the only shop that sold that coffee machine.",
-      "It promised to deliver the machine the next day."
+      "More than two weeks after he paid",
+      "Three days after he paid",
+      "On the day he paid"
     ],
     "t": [
-      "Сайт выглядел профессионально, и у него было много хороших отзывов.",
-      "Только этот магазин продавал такую кофемашину.",
-      "Магазин обещал доставить кофемашину на следующий день."
+      "Больше чем через две недели после оплаты",
+      "Через три дня после оплаты",
+      "В день оплаты"
     ]
   },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.2.options": {
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.1.options": {
     "en": [
       "Veronika told him it was a scam.",
       "The bank had already blocked his card.",
@@ -1822,28 +1820,16 @@
       "Интернет-магазин уже исчез."
     ]
   },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.3.options": {
+  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.4.options": {
     "en": [
-      "People from the e-shop had written them.",
-      "Veronika had written them.",
-      "They were about a different coffee machine."
+      "He didn't listen to her at first; now he says she was right.",
+      "He listened to her at first, and he still says she was right.",
+      "He didn't listen to her at first, and he still thinks she was wrong."
     ],
     "t": [
-      "Их написали люди из интернет-магазина.",
-      "Их написала Вероника.",
-      "Они были о другой кофемашине."
-    ]
-  },
-  "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.questions.5.options": {
-    "en": [
-      "To warn other people about offers that are too cheap.",
-      "To sell the coffee machine he bought online.",
-      "To say that Veronika was wrong."
-    ],
-    "t": [
-      "Чтобы предупредить других о слишком дешёвых предложениях.",
-      "Чтобы продать кофемашину, которую он купил в интернете.",
-      "Чтобы сказать, что Вероника была неправа."
+      "Сначала он её не слушал, а теперь говорит, что она была права.",
+      "Сначала он её послушал и до сих пор говорит, что она была права.",
+      "Сначала он её не слушал и до сих пор считает, что она ошибалась."
     ]
   },
   "b1-u8-citanie-za-polovicu-ceny.read-za-polovicu-ceny.glosses": {
@@ -4659,68 +4645,68 @@
   },
   "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions": {
     "en": [
-      "How did the police arrange to meet the man?",
-      "Does the man admit that he stole the bikes?",
-      "How many bikes have the police given back to their owners so far?",
-      "How did the owner quoted in the article feel before she got her bike back?",
-      "Who is the end of the article for?",
-      "Can owners go to any police station they like?"
+      "Why did the police detain the man on the spot?",
+      "Where did the police catch the man, and where were the stolen bikes?",
+      "Do the police believe the man's story about where the bikes came from?",
+      "Have the police given back fewer than half of the bikes they found?",
+      "How did things turn out for the owner the article quotes?",
+      "You find your stolen bike in the photos on the police website. What should you do?"
     ],
     "t": [
-      "Как полиция договорилась о встрече с мужчиной?",
-      "Признаёт ли мужчина, что украл велосипеды?",
-      "Сколько велосипедов полиция уже вернула владельцам?",
-      "Что чувствовала владелица, чьи слова приводятся в статье, пока ей не вернули велосипед?",
-      "Для кого написан конец статьи?",
-      "Могут ли владельцы прийти в любое отделение полиции?"
+      "Почему полиция задержала мужчину прямо на месте?",
+      "Где полиция задержала мужчину и где были украденные велосипеды?",
+      "Верит ли полиция рассказу мужчины о том, откуда у него велосипеды?",
+      "Вернула ли полиция владельцам меньше половины найденных велосипедов?",
+      "Чем всё закончилось для владелицы, чьи слова приводятся в статье?",
+      "Вы нашли свой украденный велосипед на фотографиях на сайте полиции. Что нужно сделать?"
     ]
   },
   "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.0.options": {
     "en": [
-      "An officer wrote to him that he wanted to buy a bike.",
-      "The witness asked him to come to Petržalka.",
-      "An officer phoned him and said he was from the police."
+      "He came with a stolen bike and looked as a witness had said.",
+      "He came without a bike, but he looked as a witness had said.",
+      "He came with a stolen bike and told them he had stolen it."
     ],
     "t": [
-      "Полицейский написал ему, что хочет купить велосипед.",
-      "Свидетельница попросила его прийти в Петржалку.",
-      "Полицейский позвонил ему и сказал, что он из полиции."
+      "Он пришёл с украденным велосипедом и выглядел так, как описала свидетельница.",
+      "Он пришёл без велосипеда, но выглядел так, как описала свидетельница.",
+      "Он пришёл с украденным велосипедом и сам сказал, что украл его."
     ]
   },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.2.options": {
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.1.options": {
     "en": [
-      "twelve",
-      "more than thirty",
-      "none yet"
+      "caught in Petržalka; bikes in his garage in Dúbravka",
+      "caught in Dúbravka; bikes in his garage in Petržalka",
+      "caught in Karlova Ves; bikes in his cellar there"
     ],
     "t": [
-      "двенадцать",
-      "больше тридцати",
-      "пока ни одного"
-    ]
-  },
-  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.3.options": {
-    "en": [
-      "She had given up hope of seeing it again.",
-      "She was sure the police would find it.",
-      "She didn't know her bike had been stolen."
-    ],
-    "t": [
-      "Она уже не надеялась его увидеть.",
-      "Она была уверена, что полиция его найдёт.",
-      "Она не знала, что её велосипед украли."
+      "задержали в Петржалке; велосипеды — в его гараже в Дубравке",
+      "задержали в Дубравке; велосипеды — в его гараже в Петржалке",
+      "задержали в районе Карлова-Вес; велосипеды — в его подвале там же"
     ]
   },
   "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.4.options": {
     "en": [
-      "People whose bikes were stolen in recent months",
-      "People who want to buy a cheap bike online",
-      "The witness who described the man"
+      "She had given up hope, but she got her bike back, and it works.",
+      "She was sure she'd get it back, and she did: it works.",
+      "She had given up hope, and the bike came back, but it doesn't work."
     ],
     "t": [
-      "Для тех, у кого в последние месяцы украли велосипед",
-      "Для тех, кто хочет купить дешёвый велосипед в интернете",
-      "Для свидетельницы, которая описала мужчину"
+      "Она уже не надеялась, но велосипед ей вернули, и он работает.",
+      "Она была уверена, что его вернут, и его вернули: он работает.",
+      "Она уже не надеялась; велосипед вернули, но он не работает."
+    ]
+  },
+  "b1-u8-citanie-bicykle-sa-vracaju.read-bicykle-sa-vracaju.questions.5.options": {
+    "en": [
+      "Go to a police station and take your documents.",
+      "Wait for the police to bring it, with your documents ready.",
+      "Go to a police station; you needn't take anything."
+    ],
+    "t": [
+      "Прийти в отделение полиции и взять с собой документы.",
+      "Ждать, пока полиция его привезёт, приготовив документы.",
+      "Прийти в отделение полиции; ничего брать с собой не нужно."
     ]
   },
   "b1-u8-l20.titleEn": {

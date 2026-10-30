@@ -1806,21 +1806,14 @@ export const unit4: Unit = {
             null,
           ],
           questions: [
-            { question: "What colour is Emma's suitcase?", options: ["red", "blue", "black"], answer: 0, sentence: 1 },
-            { question: "Has Emma got her passport?", answer: true, sentence: 4 },
-            {
-              question: "Who gave Emma honey and Christmas wafers for her mum?",
-              options: ["Grandma Helena", "Lucia", "Lucia's mum"],
-              answer: 0,
-              sentence: 6,
-            },
             {
               question: "Why does Emma have to get up at four?",
               options: ["Her plane leaves at seven in the morning.", "She's taking the bus to the airport.", "Lucia is driving her to the airport."],
               answer: 0,
               sentence: [8, 9],
             },
-            { question: "Is Emma going by taxi because it's cheaper?", answer: false, sentence: [11, 12] },
+            { question: "Will Emma get to the airport faster than by bus?", answer: true, sentence: [11, 12] },
+            { question: "Is Emma surprised that it may rain in Dublin?", answer: false, sentence: [13, 14] },
             {
               question: "When will Emma be in Dublin?",
               options: ["from Thursday to Monday", "from Wednesday to Sunday", "from Thursday to Sunday"],
@@ -3218,12 +3211,11 @@ export const unit4: Unit = {
             "Lucia jej uvarila čaj a Emma jej všetko povedala.",
           ],
           questions: [
-            { question: "Was Emma's flight cancelled?", answer: false, sentence: 1 },
             {
-              question: "Why was the lost suitcase bad news for Lucia?",
-              options: ["Emma's presents for her were in it.", "It was Lucia's suitcase."],
+              question: "Why did Emma wait two hours in the waiting hall?",
+              options: ["Her plane was late.", "Her flight was cancelled.", "Her suitcase was lost."],
               answer: 0,
-              sentence: 4,
+              sentence: [1, 2],
             },
             {
               question: "Why did Emma have to take a taxi?",
@@ -3232,13 +3224,13 @@ export const unit4: Unit = {
               sentence: [5, 6],
             },
             {
-              question: "How much did the taxi cost?",
-              options: ["forty euros", "twelve euros", "twenty euros"],
+              question: "What was the taxi ride like?",
+              options: ["very expensive, with a nice driver", "cheap, with a nice driver", "very expensive, with an unfriendly driver"],
               answer: 0,
-              sentence: 7,
+              sentence: [7, 8],
             },
-            { question: "Did Emma understand the taxi driver?", answer: false, sentence: 8 },
-            { question: "Was Mr Kováč asleep when Emma got back?", answer: true, sentence: 9 },
+            { question: "Did Emma get to the dorm about an hour after she landed in Bratislava?", answer: true, sentence: [3, 9] },
+            { question: "Did Lucia make Emma tea when Emma got in that night?", answer: false, sentence: [9, 10, 11] },
           ],
           glosses: [{ sk: "čakacej", en: "waiting (čakacia hala = a waiting hall)" }],
         },

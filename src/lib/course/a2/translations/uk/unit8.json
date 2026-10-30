@@ -1865,19 +1865,17 @@
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions": {
     "en": [
       "Why did Tomáš arrive so late?",
-      "Did Emma help Tomáš put up the tent?",
-      "Did Emma answer the reporter in English?",
+      "Did Emma help Tomáš put up the tent in the afternoon?",
       "How did the weather change on Saturday?",
-      "How did Tomáš take the news about the concert?",
-      "Was it wet inside the tent that night?"
+      "Did Emma go to the main tent more than once on Saturday?",
+      "How did Tomáš take the news about the concert?"
     ],
     "t": [
       "Чому Томаш приїхав так пізно?",
-      "Емма допомогла Томашеві поставити намет?",
-      "Емма відповіла репортерці англійською?",
+      "Емма допомагала Томашеві ставити намет після обіду?",
       "Як змінилася погода в суботу?",
-      "Як Томаш сприйняв новину про концерт?",
-      "Уночі в наметі було мокро?"
+      "Емма в суботу ходила до головного намету більше ніж один раз?",
+      "Як Томаш сприйняв новину про концерт?"
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.0.options": {
@@ -1892,16 +1890,16 @@
       "Він їхав поїздом."
     ]
   },
-  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.3.options": {
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.2.options": {
     "en": [
       "sunny in the morning, a storm in the afternoon",
-      "rainy in the morning, sunny in the afternoon",
-      "sunny all day"
+      "rainy in the morning, a storm in the afternoon",
+      "sunny in the morning and in the afternoon"
     ],
     "t": [
-      "уранці сонячно, а після обіду гроза",
-      "уранці дощ, а після обіду сонячно",
-      "сонячно цілий день"
+      "уранці сонячно, після обіду гроза",
+      "уранці дощ, після обіду гроза",
+      "сонячно і вранці, і після обіду"
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.4.options": {
@@ -3377,35 +3375,21 @@
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions": {
     "en": [
-      "Is Lucia bored?",
-      "Where does Marek have the dice and counters?",
       "Who has to buy the coffee?",
-      "Will Marek go for coffee while it's raining?",
+      "Is it still boring in the tent when Emma writes to her mum?",
+      "Do Emma and Marek go for coffee straight after the game?",
       "Did Emma send her mum a message before her phone died?",
       "Why does Tomáš say Emma has time for another game?"
     ],
     "t": [
-      "Луції нудно?",
-      "Де в Марека кубик і фішки?",
       "Хто має купити каву?",
-      "Марек піде на каву, поки йде дощ?",
+      "Коли Емма пише мамі, у наметі все ще нудно?",
+      "Емма й Марек ідуть на каву одразу після гри?",
       "Емма написала мамі до того, як розрядився телефон?",
       "Чому Томаш каже, що в Емми є час на ще одну гру?"
     ]
   },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.1.options": {
-    "en": [
-      "in the car",
-      "in his rucksack",
-      "in the main tent"
-    ],
-    "t": [
-      "в машині",
-      "у рюкзаку",
-      "у головному наметі"
-    ]
-  },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.2.options": {
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.0.options": {
     "en": [
       "Marek",
       "Emma",
@@ -3417,7 +3401,7 @@
       "Луція"
     ]
   },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.5.options": {
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.4.options": {
     "en": [
       "Her phone is dead.",
       "It has stopped raining.",

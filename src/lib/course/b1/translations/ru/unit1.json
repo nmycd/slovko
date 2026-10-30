@@ -2767,30 +2767,18 @@
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
     "en": [
-      "Did Martina get the job after her first interview?",
-      "How long did Martina wait at the job centre on Monday?",
+      "Does Martina want to do in radio the same kind of work that Lucia does?",
+      "Did it take Martina a whole week to get registered at the job centre?",
       "Why couldn't Martina register on Monday?",
-      "Is Martina confident that she'll find a job?",
-      "According to Martina, what does a student job give you?"
+      "Which of these has Martina not done yet?",
+      "How does Martina feel about her situation?"
     ],
     "t": [
-      "Получила ли Мартина работу после первого собеседования?",
-      "Сколько Мартина ждала в центре занятости в понедельник?",
+      "Хочет ли Мартина заниматься на радио той же работой, что и Луция?",
+      "Понадобилась ли Мартине целая неделя, чтобы встать на учёт в центре занятости?",
       "Почему Мартина не смогла встать на учёт в понедельник?",
-      "Уверена ли Мартина, что найдёт работу?",
-      "Что, по словам Мартины, даёт подработка?"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
-    "en": [
-      "almost two hours",
-      "about ten minutes",
-      "the whole day"
-    ],
-    "t": [
-      "почти два часа",
-      "минут десять",
-      "весь день"
+      "Чего из этого Мартина ещё ни разу не делала?",
+      "Как Мартина относится к своему положению?"
     ]
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
@@ -2805,16 +2793,28 @@
       "Центр занятости был закрыт."
     ]
   },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.3.options": {
     "en": [
-      "money and experience",
-      "money, but no experience",
-      "neither money nor experience"
+      "had a work contract",
+      "had a job interview",
+      "sent out CVs"
     ],
     "t": [
-      "деньги и опыт",
-      "деньги, но не опыт",
-      "ни денег, ни опыта"
+      "работала по трудовому договору",
+      "ходила на собеседование",
+      "рассылала резюме"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+    "en": [
+      "glad of her diploma, and sure she'll manage",
+      "glad of her diploma, but afraid for the future",
+      "sorry she studied, and afraid for the future"
+    ],
+    "t": [
+      "рада диплому и уверена, что справится",
+      "рада диплому, но боится будущего",
+      "жалеет, что училась, и боится будущего"
     ]
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
@@ -5141,35 +5141,35 @@
   },
   "b1-u1-citanie-email-martine.read-email-martine.questions": {
     "en": [
-      "How much did Emma change in Martina's cover letter?",
-      "Was Emma the only woman Mr Hudák invited for an interview?",
-      "Was Emma nervous before her interview?",
+      "Why does Emma say Martina's cover letter was really good?",
       "How long did Emma wait for Mr Hudák's answer after her interview?",
-      "Who waited longer at an office?",
-      "Does Emma already know when Martina's interview is?"
+      "Did Emma sign her contract on the day Mr Hudák called her?",
+      "How much will Emma earn in a week?",
+      "Did Emma get everything done at the foreign police in less time than Martina waited at the job centre?",
+      "What does Emma expect Martina's interview to have in common with her own?"
     ],
     "t": [
-      "Сколько Эмма исправила в мотивационном письме Мартины?",
-      "Была ли Эмма единственной женщиной, которую пан Гудак пригласил на собеседование?",
-      "Волновалась ли Эмма перед собеседованием?",
+      "Почему Эмма пишет, что мотивационное письмо Мартины и правда было хорошим?",
       "Сколько Эмма ждала ответа пана Гудака после собеседования?",
-      "Кто дольше ждал в учреждении?",
-      "Знает ли Эмма уже, когда у Мартины собеседование?"
+      "Подписала ли Эмма договор в тот день, когда ей позвонил пан Гудак?",
+      "Сколько Эмма будет зарабатывать в неделю?",
+      "Справилась ли Эмма со всеми делами в полиции по делам иностранцев быстрее, чем Мартина прождала в центре занятости?",
+      "Чем, по мнению Эммы, собеседование Мартины будет похоже на её собственное?"
     ]
   },
   "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
     "en": [
-      "only two words",
-      "almost all of it",
-      "nothing at all"
+      "It got Martina invited to an interview.",
+      "Emma had rewritten most of it.",
+      "It got Martina a job in radio."
     ],
     "t": [
-      "всего два слова",
-      "почти всё",
-      "ничего"
+      "Благодаря ему Мартину пригласили на собеседование.",
+      "Эмма переписала почти всё письмо.",
+      "Благодаря ему Мартина получила работу на радио."
     ]
   },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
+  "b1-u1-citanie-email-martine.read-email-martine.questions.1.options": {
     "en": [
       "about a day",
       "until Friday",
@@ -5181,16 +5181,28 @@
       "целую неделю"
     ]
   },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
+  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
     "en": [
-      "Martina, at the job centre",
-      "Emma, at the foreign police",
-      "Neither: they waited just as long"
+      "160 euros",
+      "80 euros",
+      "200 euros"
     ],
     "t": [
-      "Мартина, в центре занятости",
-      "Эмма, в полиции по делам иностранцев",
-      "Никто: они ждали одинаково"
+      "160 евро",
+      "80 евро",
+      "200 евро"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.5.options": {
+    "en": [
+      "nerves before it, but it goes well",
+      "no nerves, and it goes well",
+      "nerves before it, and it goes badly"
+    ],
+    "t": [
+      "волнение перед ним, но всё пройдёт хорошо",
+      "никакого волнения, и всё пройдёт хорошо",
+      "волнение перед ним, и всё пройдёт плохо"
     ]
   },
   "b1-u1-citanie-email-martine.read-email-martine.glosses": {

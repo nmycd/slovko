@@ -2293,12 +2293,15 @@ export const unit1: Unit = {
             "Lucia",
           ],
           questions: [
-            { question: "Did Martina get the job after her first interview?", answer: false, sentence: 8 },
             {
-              question: "How long did Martina wait at the job centre on Monday?",
-              options: ["almost two hours", "about ten minutes", "the whole day"],
-              answer: 0,
-              sentence: 11,
+              question: "Does Martina want to do in radio the same kind of work that Lucia does?",
+              answer: true,
+              sentence: [2, 6],
+            },
+            {
+              question: "Did it take Martina a whole week to get registered at the job centre?",
+              answer: false,
+              sentence: [10, 14],
             },
             {
               question: "Why couldn't Martina register on Monday?",
@@ -2310,12 +2313,21 @@ export const unit1: Unit = {
               answer: 0,
               sentence: [13, 14],
             },
-            { question: "Is Martina confident that she'll find a job?", answer: true, sentence: [18, 19] },
             {
-              question: "According to Martina, what does a student job give you?",
-              options: ["money and experience", "money, but no experience", "neither money nor experience"],
+              question: "Which of these has Martina not done yet?",
+              options: ["had a work contract", "had a job interview", "sent out CVs"],
               answer: 0,
-              sentence: 22,
+              sentence: [7, 8, 16],
+            },
+            {
+              question: "How does Martina feel about her situation?",
+              options: [
+                "glad of her diploma, and sure she'll manage",
+                "glad of her diploma, but afraid for the future",
+                "sorry she studied, and afraid for the future",
+              ],
+              answer: 0,
+              sentence: [4, 18, 19],
             },
           ],
           glosses: [
@@ -4034,26 +4046,43 @@ export const unit1: Unit = {
           ],
           questions: [
             {
-              question: "How much did Emma change in Martina's cover letter?",
-              options: ["only two words", "almost all of it", "nothing at all"],
+              question: "Why does Emma say Martina's cover letter was really good?",
+              options: [
+                "It got Martina invited to an interview.",
+                "Emma had rewritten most of it.",
+                "It got Martina a job in radio.",
+              ],
               answer: 0,
-              sentence: 1,
+              sentence: [0, 1],
             },
-            { question: "Was Emma the only woman Mr Hudák invited for an interview?", answer: false, sentence: 4 },
-            { question: "Was Emma nervous before her interview?", answer: true, sentence: [5, 6] },
             {
               question: "How long did Emma wait for Mr Hudák's answer after her interview?",
               options: ["about a day", "until Friday", "a whole week"],
               answer: 0,
               sentence: [5, 8],
             },
+            { question: "Did Emma sign her contract on the day Mr Hudák called her?", answer: false, sentence: [8, 9] },
             {
-              question: "Who waited longer at an office?",
-              options: ["Martina, at the job centre", "Emma, at the foreign police", "Neither: they waited just as long"],
+              question: "How much will Emma earn in a week?",
+              options: ["160 euros", "80 euros", "200 euros"],
               answer: 0,
-              sentence: 12,
+              sentence: [3, 10],
             },
-            { question: "Does Emma already know when Martina's interview is?", answer: false, sentence: 15 },
+            {
+              question: "Did Emma get everything done at the foreign police in less time than Martina waited at the job centre?",
+              answer: true,
+              sentence: [12, 13],
+            },
+            {
+              question: "What does Emma expect Martina's interview to have in common with her own?",
+              options: [
+                "nerves before it, but it goes well",
+                "no nerves, and it goes well",
+                "nerves before it, and it goes badly",
+              ],
+              answer: 0,
+              sentence: [5, 6, 16],
+            },
           ],
           glosses: [
             { sk: "rodičovskej", en: "parental (na rodičovskej dovolenke = on parental leave)" },

@@ -1263,32 +1263,30 @@
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions": {
     "en": [
-      "Could Emma hire skates at the rink?",
-      "What did Lucia do at the rink?",
+      "Who went to the rink with Emma?",
+      "Did Emma get her bruise by falling on the ice?",
       "How did Emma's skating go?",
-      "About how long were Emma and Tomáš at the rink before the café?",
-      "What did the three of them have in the café afterwards?",
-      "Did Emma give up skating after her fall?"
+      "Were Emma and Tomáš at the rink for less than an hour?",
+      "How long after this time does Emma want to go skating again?"
     ],
     "t": [
-      "ემას შეეძლო საციგურაო მოედანზე ციგურების ქირით აღება?",
-      "რას აკეთებდა ლუცია საციგურაო მოედანზე?",
+      "ვინ წავიდა ემასთან ერთად საციგურაო მოედანზე?",
+      "ემას სილურჯე ყინულზე დაცემისგან დარჩა?",
       "როგორ გამოუვიდა ემას ციგურაობა?",
-      "დაახლოებით რამდენ ხანს იყვნენ ემა და ტომაში საციგურაო მოედანზე კაფეში წასვლამდე?",
-      "მერე კაფეში რა დალიეს სამივემ?",
-      "დაცემის შემდეგ ემამ ციგურაობაზე ხელი აიღო?"
+      "ემა და ტომაში საციგურაო მოედანზე ერთ საათზე ნაკლები იყვნენ?",
+      "ამის შემდეგ რამდენ ხანში უნდა ემას ისევ ციგურაობაზე წასვლა?"
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.1.options": {
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.0.options": {
     "en": [
-      "She took photos.",
-      "She skated with Tomáš.",
-      "She fell twice."
+      "Tomáš and Lucia",
+      "only Tomáš",
+      "only Lucia"
     ],
     "t": [
-      "ფოტოებს იღებდა.",
-      "ტომაშთან ერთად ციგურაობდა.",
-      "ორჯერ დაეცა."
+      "ტომაში და ლუცია",
+      "მხოლოდ ტომაში",
+      "მხოლოდ ლუცია"
     ]
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.2.options": {
@@ -1303,28 +1301,16 @@
       "სულ ეცემოდა და საერთოდ ვერ იციგურავა."
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.3.options": {
-    "en": [
-      "about two hours",
-      "about one hour",
-      "about four hours"
-    ],
-    "t": [
-      "დაახლოებით ორი საათი",
-      "დაახლოებით ერთი საათი",
-      "დაახლოებით ოთხი საათი"
-    ]
-  },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.4.options": {
     "en": [
-      "hot tea",
-      "hot chocolate",
-      "cold beer"
+      "a week",
+      "a day",
+      "a month"
     ],
     "t": [
-      "ცხელი ჩაი",
-      "ცხელი შოკოლადი",
-      "ცივი ლუდი"
+      "ერთ კვირაში",
+      "ერთ დღეში",
+      "ერთ თვეში"
     ]
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.glosses": {
@@ -3655,35 +3641,21 @@
   },
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions": {
     "en": [
-      "What kind of cake did Marek leave at the porter's desk?",
       "How long was Mr Kováč away?",
-      "Was Lucia in her room at six?",
       "Was Emma in the dorm between six and seven?",
-      "According to Mr Kováč, what was the brown thing on the dog's head?",
-      "According to Mr Kováč, who will bake Lucia a new cake on Sunday?"
+      "Did Emma see the dog after the cake had disappeared?",
+      "Where does the young man Emma saw live?",
+      "How does Mr Kováč react in the end?"
     ],
     "t": [
-      "როგორი ტორტი დატოვა მარეკმა რეცეფციაზე?",
       "რამდენ ხანს იყო ბატონი კოვაჩი წასული?",
-      "ექვს საათზე ლუცია თავის ოთახში იყო?",
       "ემა ექვსიდან შვიდ საათამდე საერთო საცხოვრებელში იყო?",
-      "ბატონი კოვაჩის აზრით, რა იყო ძაღლის თავზე ყავისფერი?",
-      "ბატონი კოვაჩის თქმით, კვირას ლუციას ახალ ტორტს ვინ გამოუცხობს?"
+      "ემამ ძაღლი ტორტის გაქრობის შემდეგ დაინახა?",
+      "სად ცხოვრობს ახალგაზრდა კაცი, რომელიც ემამ დაინახა?",
+      "ბოლოს როგორ რეაგირებს ბატონი კოვაჩი?"
     ]
   },
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.0.options": {
-    "en": [
-      "a big chocolate cake",
-      "a small fruit cake",
-      "a cheesecake"
-    ],
-    "t": [
-      "დიდი შოკოლადის ტორტი",
-      "პატარა ხილის ტორტი",
-      "ჩიზქეიქი"
-    ]
-  },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.1.options": {
     "en": [
       "about an hour",
       "about ten minutes",
@@ -3695,28 +3667,28 @@
       "მთელი საღამო"
     ]
   },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.4.options": {
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.3.options": {
     "en": [
-      "the cake",
-      "brown fur",
-      "the empty box"
+      "on the second floor",
+      "on the third floor",
+      "on the first floor"
     ],
     "t": [
-      "ტორტი",
-      "ყავისფერი ბეწვი",
-      "ცარიელი ყუთი"
+      "მესამე სართულზე",
+      "მეოთხე სართულზე",
+      "მეორე სართულზე"
     ]
   },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.5.options": {
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.4.options": {
     "en": [
-      "Filip",
-      "Marek",
-      "Mr Kováč"
+      "He isn't angry, but Filip must bake a new cake.",
+      "He is angry, and Filip must bake a new cake.",
+      "He isn't angry, and Filip doesn't have to do anything."
     ],
     "t": [
-      "ფილიპი",
-      "მარეკი",
-      "ბატონი კოვაჩი"
+      "არ ბრაზობს, მაგრამ ფილიპმა ახალი ტორტი უნდა გამოაცხოს.",
+      "ბრაზობს, და ფილიპმა ახალი ტორტი უნდა გამოაცხოს.",
+      "არ ბრაზობს, და ფილიპს არაფრის გაკეთება არ უწევს."
     ]
   },
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.glosses": {

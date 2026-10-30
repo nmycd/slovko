@@ -1264,32 +1264,30 @@
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions": {
     "en": [
-      "Could Emma hire skates at the rink?",
-      "What did Lucia do at the rink?",
+      "Who went to the rink with Emma?",
+      "Did Emma get her bruise by falling on the ice?",
       "How did Emma's skating go?",
-      "About how long were Emma and Tomáš at the rink before the café?",
-      "What did the three of them have in the café afterwards?",
-      "Did Emma give up skating after her fall?"
+      "Were Emma and Tomáš at the rink for less than an hour?",
+      "How long after this time does Emma want to go skating again?"
     ],
     "t": [
-      "Emma muz maydonida konki ijaraga ola oldimi?",
-      "Lusiya muz maydonida nima qildi?",
+      "Emma bilan muz maydoniga kim bordi?",
+      "Emmaning koʻkarishi muzda yiqilganidan paydo boʻldimi?",
       "Emmaning konkida uchishi qanday oʻtdi?",
-      "Kafega borishdan oldin Emma bilan Tomash muz maydonida taxminan qancha vaqt boʻlishdi?",
-      "Keyin uchalasi kafeda nima ichishdi?",
-      "Yiqilgandan keyin Emma konkida uchishni tashlab qoʻydimi?"
+      "Emma bilan Tomash muz maydonida bir soatdan kam boʻlishdimi?",
+      "Bu safardan keyin qancha vaqt oʻtgach, Emma yana konkida uchgani bormoqchi?"
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.1.options": {
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.0.options": {
     "en": [
-      "She took photos.",
-      "She skated with Tomáš.",
-      "She fell twice."
+      "Tomáš and Lucia",
+      "only Tomáš",
+      "only Lucia"
     ],
     "t": [
-      "Suratga oldi.",
-      "Tomash bilan konkida uchdi.",
-      "Ikki marta yiqildi."
+      "Tomash va Lusiya",
+      "faqat Tomash",
+      "faqat Lusiya"
     ]
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.2.options": {
@@ -1304,28 +1302,16 @@
       "Tinmay yiqilaverdi va umuman ucha olmadi."
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.3.options": {
-    "en": [
-      "about two hours",
-      "about one hour",
-      "about four hours"
-    ],
-    "t": [
-      "taxminan ikki soat",
-      "taxminan bir soat",
-      "taxminan toʻrt soat"
-    ]
-  },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.4.options": {
     "en": [
-      "hot tea",
-      "hot chocolate",
-      "cold beer"
+      "a week",
+      "a day",
+      "a month"
     ],
     "t": [
-      "issiq choy",
-      "issiq shokolad",
-      "sovuq pivo"
+      "bir hafta",
+      "bir kun",
+      "bir oy"
     ]
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.glosses": {
@@ -3663,35 +3649,21 @@
   },
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions": {
     "en": [
-      "What kind of cake did Marek leave at the porter's desk?",
       "How long was Mr Kováč away?",
-      "Was Lucia in her room at six?",
       "Was Emma in the dorm between six and seven?",
-      "According to Mr Kováč, what was the brown thing on the dog's head?",
-      "According to Mr Kováč, who will bake Lucia a new cake on Sunday?"
+      "Did Emma see the dog after the cake had disappeared?",
+      "Where does the young man Emma saw live?",
+      "How does Mr Kováč react in the end?"
     ],
     "t": [
-      "Marek qorovulxonada qanaqa tort qoldirdi?",
       "Janob Kovach qancha vaqt joyida boʻlmadi?",
-      "Soat oltida Lusiya xonasida edimi?",
       "Soat oltidan yettigacha Emma yotoqxonada edimi?",
-      "Janob Kovachning aytishicha, itning boshidagi jigarrang narsa nima edi?",
-      "Janob Kovachning aytishicha, yakshanba kuni Lusiyaga yangi tortni kim pishiradi?"
+      "Emma itni tort yoʻqolganidan keyin koʻrdimi?",
+      "Emma koʻrgan yigit qayerda yashaydi?",
+      "Oxirida janob Kovach qanday yoʻl tutadi?"
     ]
   },
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.0.options": {
-    "en": [
-      "a big chocolate cake",
-      "a small fruit cake",
-      "a cheesecake"
-    ],
-    "t": [
-      "katta shokoladli tort",
-      "kichkina mevali tort",
-      "chizkeyk"
-    ]
-  },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.1.options": {
     "en": [
       "about an hour",
       "about ten minutes",
@@ -3703,28 +3675,28 @@
       "butun oqshom"
     ]
   },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.4.options": {
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.3.options": {
     "en": [
-      "the cake",
-      "brown fur",
-      "the empty box"
+      "on the second floor",
+      "on the third floor",
+      "on the first floor"
     ],
     "t": [
-      "tort",
-      "jigarrang jun",
-      "boʻsh quti"
+      "ikkinchi qavatda",
+      "uchinchi qavatda",
+      "birinchi qavatda"
     ]
   },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.5.options": {
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.4.options": {
     "en": [
-      "Filip",
-      "Marek",
-      "Mr Kováč"
+      "He isn't angry, but Filip must bake a new cake.",
+      "He is angry, and Filip must bake a new cake.",
+      "He isn't angry, and Filip doesn't have to do anything."
     ],
     "t": [
-      "Filip",
-      "Marek",
-      "janob Kovach"
+      "Uning jahli chiqmaydi, lekin Filip yangi tort pishirishi kerak.",
+      "Uning jahli chiqadi va Filip yangi tort pishirishi kerak.",
+      "Uning jahli chiqmaydi va Filip hech narsa qilishi shart emas."
     ]
   },
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.glosses": {

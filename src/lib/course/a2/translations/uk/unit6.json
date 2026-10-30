@@ -1580,68 +1580,56 @@
   },
   "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions": {
     "en": [
-      "Who was the first call for?",
-      "Was Mr Hudák free when Mrs Kollárová called?",
-      "What was the man who phoned looking for?",
-      "Who will Tomáš call straight away?",
-      "Was Petra pleased with Emma's work?",
+      "Was the first call for Tomáš's boss?",
+      "How long after Emma got to the reception desk is Mrs Kollárová going to call back?",
+      "Was the second call for someone at the company?",
+      "Who said they would phone Mr Hudák?",
       "How did Emma feel during the day?"
     ],
     "t": [
-      "Для кого був перший дзвінок?",
-      "Пан Гудак був вільний, коли дзвонила пані Колларова?",
-      "Що шукав чоловік, який подзвонив?",
-      "Кому Томаш одразу подзвонить?",
-      "Петра була задоволена роботою Емми?",
+      "Перший дзвінок був для начальника Томаша?",
+      "Через скільки часу після того, як Емма прийшла на рецепцію, пані Колларова має передзвонити?",
+      "Другий дзвінок був для когось із фірми?",
+      "Хто сказав, що подзвонить панові Гудаку?",
       "Як Емма почувалася протягом дня?"
     ]
   },
-  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.0.options": {
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.1.options": {
     "en": [
-      "Mr Hudák",
-      "Tomáš",
-      "Petra"
+      "six hours",
+      "three hours",
+      "four hours"
     ],
     "t": [
-      "для пана Гудака",
-      "для Томаша",
-      "для Петри"
-    ]
-  },
-  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.2.options": {
-    "en": [
-      "a restaurant",
-      "Mr Hudák",
-      "Tomáš"
-    ],
-    "t": [
-      "ресторан",
-      "пана Гудака",
-      "Томаша"
+      "через шість годин",
+      "через три години",
+      "через чотири години"
     ]
   },
   "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.3.options": {
     "en": [
-      "Mr Hudák",
-      "Emma",
-      "Petra"
+      "Mrs Kollárová and Tomáš",
+      "only Mrs Kollárová",
+      "only Tomáš",
+      "Mrs Kollárová and the man with the wrong number"
     ],
     "t": [
-      "панові Гудаку",
-      "Еммі",
-      "Петрі"
+      "пані Колларова й Томаш",
+      "тільки пані Колларова",
+      "тільки Томаш",
+      "пані Колларова й чоловік, що помилився номером"
     ]
   },
-  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.5.options": {
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.4.options": {
     "en": [
-      "a little nervous in the morning, tired but happy in the evening",
-      "happy in the morning, nervous in the evening",
-      "tired all day"
+      "a little nervous in the morning, happy in the evening",
+      "a little nervous in the morning, sad in the evening",
+      "calm in the morning, happy in the evening"
     ],
     "t": [
-      "уранці трохи хвилювалася, а ввечері була втомлена, але щаслива",
-      "уранці була щаслива, а ввечері хвилювалася",
-      "увесь день була втомлена"
+      "уранці трохи нервувала, увечері була щаслива",
+      "уранці трохи нервувала, увечері була сумна",
+      "уранці була спокійна, увечері була щаслива"
     ]
   },
   "a2-u6-citanie-prvy-den.read-moj-prvy-den.glosses": {
@@ -4028,68 +4016,40 @@
   },
   "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions": {
     "en": [
-      "Where does Lucia want to meet?",
-      "Can Tomáš come at six?",
-      "Does Marek have a check-up at the hospital on Thursday morning?",
-      "What time do they agree to meet?",
-      "Why is Emma late?",
-      "Who is already at the café when Emma writes?"
+      "Who suggests the time they agree on?",
+      "What time does Emma expect to get to the café?",
+      "Is Emma late because she had to send an e-mail?",
+      "Are all four friends at the café at seven, as they agreed?"
     ],
     "t": [
-      "Де Луція хоче зустрітися?",
-      "Томаш може прийти о шостій?",
-      "У Марека в четвер уранці огляд у лікарні?",
-      "О котрій вони домовилися зустрітися?",
-      "Чому Емма запізнюється?",
-      "Хто вже в кав'ярні, коли Емма пише?"
+      "Хто пропонує час, на який вони домовляються?",
+      "О котрій Емма розраховує прийти до кав'ярні?",
+      "Емма запізнюється, бо мусила надіслати імейл?",
+      "Усі четверо друзів у кав'ярні о сьомій, як домовлялися?"
     ]
   },
   "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.0.options": {
     "en": [
-      "in a café near the university",
-      "at the dorm",
-      "at Tomáš's company"
+      "Tomáš",
+      "Lucia",
+      "Marek"
     ],
     "t": [
-      "у кав'ярні біля університету",
-      "у гуртожитку",
-      "у фірмі Томаша"
+      "Томаш",
+      "Луція",
+      "Марек"
     ]
   },
-  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.3.options": {
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.1.options": {
     "en": [
+      "at ten past seven",
       "at seven",
-      "at six",
-      "at ten past seven"
+      "at ten past six"
     ],
     "t": [
+      "о сьомій десять",
       "о сьомій",
-      "о шостій",
-      "о сьомій десять"
-    ]
-  },
-  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.4.options": {
-    "en": [
-      "Mr Hudák wanted one more e-mail from her",
-      "she missed the tram",
-      "she was at the doctor's"
-    ],
-    "t": [
-      "пан Гудак хотів, щоб вона надіслала ще один лист",
-      "вона спізнилася на трамвай",
-      "вона була в лікаря"
-    ]
-  },
-  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.5.options": {
-    "en": [
-      "Lucia and Tomáš",
-      "Marek and Tomáš",
-      "only Marek"
-    ],
-    "t": [
-      "Луція й Томаш",
-      "Марек і Томаш",
-      "тільки Марек"
+      "о шостій десять"
     ]
   },
   "a2-u6-citanie-stretneme-sa.read-stretneme-sa.glosses": {

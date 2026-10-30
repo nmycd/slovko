@@ -3361,66 +3361,40 @@
   "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions": {
     "en": [
       "Was Emma pleased to find the sink full?",
-      "Where did Lucia stand in the vote on the horoscope?",
-      "Had the neighbours heard noise from the girls' kitchen in the night?",
-      "Emma suggested taking turns with the washing-up. What did the girls agree on in the end?",
-      "What does Daniel make of Lucia's confession about the horoscope?",
+      "When did Emma suggest taking turns with the washing-up?",
+      "Under the new rules, does Emma do the washing-up when Lucia cooks after ten?",
+      "After Lucia's confession, does Daniel still want what he wanted at the meeting?",
       "Who does Emma's comment suggest ate the last doughnut?"
     ],
     "t": [
       "Rakovina toʻla ekanini koʻrib Emma xursand boʻldimi?",
-      "Horoskop boʻyicha ovoz berishda Lusiya qaysi tomonda edi?",
-      "Qoʻshnilar kechasi qizlarning oshxonasidan shovqin eshitishganmi?",
-      "Emma idish yuvishni navbatma-navbat qilishni taklif qildi. Oxir-oqibat qizlar nimada kelishishdi?",
-      "Lusiyaning horoskop haqidagi iqroriga Daniel qanday qaraydi?",
+      "Emma idish yuvishni navbatma-navbat qilishni qachon taklif qildi?",
+      "Yangi qoidalarga koʻra, Lusiya soat oʻndan keyin ovqat pishirsa, idishni Emma yuvadimi?",
+      "Lusiyaning iqroridan keyin Daniel yigʻilishda xohlagan narsasini hali ham xohlaydimi?",
       "Emmaning izohiga koʻra, oxirgi ponchikni kim yegan?"
     ]
   },
   "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.1.options": {
     "en": [
-      "Neither for nor against: she writes it herself.",
-      "For dropping it, like Daniel.",
-      "Against dropping it, like Kristína."
+      "on Sunday evening, after pani Bednárová's visit",
+      "on Sunday morning, at the full sink",
+      "on Saturday night, after Lucia's dinner"
     ],
     "t": [
-      "Na yoqlab, na qarshi: horoskopni oʻzi yozadi.",
-      "Olib tashlash tarafdori, Daniel kabi.",
-      "Olib tashlashga qarshi, Kristina kabi."
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.3.options": {
-    "en": [
-      "Emma does the washing-up and Lucia cleans the bathroom.",
-      "They take turns with the washing-up.",
-      "Lucia does the washing-up and Emma cleans the bathroom."
-    ],
-    "t": [
-      "Emma idish yuvadi, Lusiya esa hammomni tozalaydi.",
-      "Idishlarni navbatma-navbat yuvishadi.",
-      "Lusiya idish yuvadi, Emma esa hammomni tozalaydi."
+      "yakshanba kechqurun, Bednarova xonim kelib ketgach",
+      "yakshanba ertalab, toʻla rakovina oldida",
+      "shanba kechasi, Lusiyaning kechki ovqatidan keyin"
     ]
   },
   "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.4.options": {
     "en": [
-      "It's one more reason to drop it.",
-      "It's a reason to keep it.",
-      "He'd like to write it himself."
-    ],
-    "t": [
-      "Bu uni olib tashlash uchun yana bir sabab.",
-      "Bu uni saqlab qolish uchun sabab.",
-      "U horoskopni oʻzi yozmoqchi."
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.5.options": {
-    "en": [
-      "Lucia",
-      "Emma",
+      "the writer of the post",
+      "Emma herself",
       "pani Bednárová"
     ],
     "t": [
-      "Lusiya",
-      "Emma",
+      "postni yozgan odam",
+      "Emmaning oʻzi",
       "Bednarova xonim"
     ]
   },
@@ -5710,44 +5684,56 @@
   },
   "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions": {
     "en": [
-      "Why is Emma surprised that Tomáš was nervous?",
-      "Does Emma think of Tomáš as a patient man?",
-      "Did Bara arrive on time?",
-      "What didn't they talk about?",
+      "What surprises Emma in Tomáš's story of the date?",
+      "Did Tomáš wait half an hour only because he came early?",
+      "What did Tomáš and Bara talk about?",
       "Are Tomáš's evenings still as quiet as on his first Sunday in Rača?",
+      "How long after their blind date will Tomáš and Bara play chess in person?",
       "Why are they going to play chess in person on Saturday?"
     ],
     "t": [
-      "Tomash hayajonlangani Emmani nega ajablantiradi?",
-      "Emma Tomashni sabrli odam deb biladimi?",
-      "Bara oʻz vaqtida keldimi?",
-      "Ular nima haqida gaplashishmadi?",
+      "Tomashning uchrashuv haqidagi hikoyasida Emmani nima ajablantiradi?",
+      "Tomash faqat erta kelgani uchun yarim soat kutdimi?",
+      "Tomash bilan Bara nima haqida gaplashishdi?",
       "Tomashning kechqurunlari hali ham Rachadagi birinchi yakshanbasidagidek jimjitmi?",
+      "Birinchi uchrashuvdan qancha vaqt oʻtib Tomash bilan Bara yuzma-yuz shaxmat oʻynashadi?",
       "Nega ular shanba kuni yuzma-yuz shaxmat oʻynashmoqchi?"
     ]
   },
   "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.0.options": {
     "en": [
-      "He was a real leader at the team-building weekend.",
-      "He had already seen Bara's photo.",
-      "He and Bara had already met in person."
+      "He was nervous, and he waited half an hour.",
+      "He was calm, and he came late.",
+      "He was nervous, and he came late."
     ],
     "t": [
-      "Teambuildingda u haqiqiy yetakchi edi.",
-      "U Baraning suratini oldin koʻrgan edi.",
-      "U Bara bilan oldin yuzma-yuz uchrashgan edi."
+      "Hayajonlangan va yarim soat kutgan.",
+      "Xotirjam boʻlgan va kech kelgan.",
+      "Hayajonlangan va kech kelgan."
     ]
   },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.3.options": {
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.2.options": {
     "en": [
-      "chess",
-      "the theatre",
-      "Tomáš's new flat"
+      "the theatre and his flat, not chess",
+      "chess and the theatre, not his flat",
+      "chess and his flat, not the theatre"
     ],
     "t": [
-      "shaxmat",
-      "teatr",
-      "Tomashning yangi kvartirasi"
+      "teatr va uning kvartirasi haqida, shaxmat haqida emas",
+      "shaxmat va teatr haqida, uning kvartirasi haqida emas",
+      "shaxmat va uning kvartirasi haqida, teatr haqida emas"
+    ]
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.4.options": {
+    "en": [
+      "a week",
+      "two days",
+      "a month"
+    ],
+    "t": [
+      "bir hafta",
+      "ikki kun",
+      "bir oy"
     ]
   },
   "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.5.options": {

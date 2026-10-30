@@ -2602,18 +2602,18 @@
     "en": [
       "Tomáš had told everyone to bring walking boots, water and a jacket. Which of them did Bara bring?",
       "Bara said she wasn't thirsty. Did that turn out to be true?",
-      "Did Bara fall asleep on the drive home?",
+      "Why was Bara so cold at the top?",
       "Why has Bara got a red nose?",
-      "Does Bara want to go hiking again?",
-      "Who wasn't on the hike?"
+      "Will Bara wear different shoes on the next hike?",
+      "Why does Marek tell Bara to bring her own water next time?"
     ],
     "t": [
       "Томаш просил всех взять походные ботинки, воду и куртку. Что из этого взяла Бара?",
       "Бара сказала, что пить ей не хочется. Это оказалось правдой?",
-      "Бара уснула по дороге домой?",
+      "Почему Баре было так холодно на вершине?",
       "Почему у Бары красный нос?",
-      "Хочет ли Бара снова пойти в поход?",
-      "Кого не было в походе?"
+      "Пойдёт ли Бара в следующий поход в другой обуви?",
+      "Почему Марек советует Баре в следующий раз взять свою воду?"
     ]
   },
   "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.0.options": {
@@ -2626,6 +2626,18 @@
       "Ничего.",
       "Только воду.",
       "Только куртку."
+    ]
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.2.options": {
+    "en": [
+      "It rained, and she had no jacket.",
+      "It rained, and her jacket was too thin.",
+      "It snowed, and she had no jacket."
+    ],
+    "t": [
+      "Шёл дождь, а куртки у неё не было.",
+      "Шёл дождь, а куртка у неё была слишком тонкая.",
+      "Шёл снег, а куртки у неё не было."
     ]
   },
   "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.3.options": {
@@ -2642,14 +2654,14 @@
   },
   "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.5.options": {
     "en": [
-      "Lucia",
-      "Marek",
-      "Emma"
+      "On the hike he had to give her his.",
+      "On the hike Emma had to give her hers.",
+      "On the hike she lost her own."
     ],
     "t": [
-      "Луции",
-      "Марека",
-      "Эммы"
+      "В походе ему пришлось отдать ей свою.",
+      "В походе Эмме пришлось отдать ей свою.",
+      "В походе она потеряла свою."
     ]
   },
   "b1-u5-l11.titleEn": {
@@ -5825,47 +5837,35 @@
   },
   "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions": {
     "en": [
-      "Did the pool open later in the week, as reception kept saying it would?",
-      "Why didn't they move to a quieter room?",
-      "Why isn't the missed connection the travel agency's fault?",
+      "Which of the catalogue's promises came true?",
+      "Was Marek right that travel agencies never give anything back?",
       "Did the agency pay back more than the massages had cost them?",
       "What did Marek think of the complaint?",
       "Does Veronika's advice about photos come from her own complaint?"
     ],
     "t": [
-      "Открылся ли бассейн позже на неделе, как всё время обещали на ресепшене?",
-      "Почему они не переехали в номер потише?",
-      "Почему опоздание на пересадку — не вина турагентства?",
+      "Что из обещанного в каталоге оказалось правдой?",
+      "Был ли Марек прав, что турагентства никогда ничего не возвращают?",
       "Вернуло ли турагентство больше, чем они заплатили за массажи?",
       "Что Марек думал о жалобе?",
       "Совет Вероники насчёт фотографий — из её собственного опыта с жалобой?"
     ]
   },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.1.options": {
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.0.options": {
     "en": [
-      "Reception said no other room was free.",
-      "They didn't ask for one.",
-      "The quieter rooms cost extra."
+      "none of them",
+      "only the pool",
+      "only the massages",
+      "only the peace and quiet"
     ],
     "t": [
-      "На ресепшене сказали, что других свободных номеров нет.",
-      "Они об этом не просили.",
-      "Номера потише стоили дороже."
+      "ничего",
+      "только бассейн",
+      "только массажи",
+      "только тишина"
     ]
   },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.2.options": {
-    "en": [
-      "They had arranged the journey themselves.",
-      "The travel agency had booked the train for them.",
-      "They caught the connection in the end."
-    ],
-    "t": [
-      "Дорогу они организовали сами.",
-      "Поезд им забронировало турагентство.",
-      "В итоге они успели на пересадку."
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.4.options": {
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.3.options": {
     "en": [
       "That it was pointless; now he says it was his idea.",
       "That it was his idea from the start.",

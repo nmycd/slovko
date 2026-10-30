@@ -1854,19 +1854,17 @@
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions": {
     "en": [
       "Why did Tomáš arrive so late?",
-      "Did Emma help Tomáš put up the tent?",
-      "Did Emma answer the reporter in English?",
+      "Did Emma help Tomáš put up the tent in the afternoon?",
       "How did the weather change on Saturday?",
-      "How did Tomáš take the news about the concert?",
-      "Was it wet inside the tent that night?"
+      "Did Emma go to the main tent more than once on Saturday?",
+      "How did Tomáš take the news about the concert?"
     ],
     "t": [
       "რატომ ჩამოვიდა ტომაში ასე გვიან?",
-      "ემა ტომაშს კარვის გაშლაში დაეხმარა?",
-      "ემამ რეპორტიორს ინგლისურად უპასუხა?",
+      "ემა ტომაშს კარვის გაშლაში შუადღის შემდეგ დაეხმარა?",
       "როგორ შეიცვალა ამინდი შაბათს?",
-      "როგორ მიიღო ტომაშმა ამბავი კონცერტის შესახებ?",
-      "იმ ღამით კარავში სველი იყო?"
+      "შაბათს ემა მთავარ კარავში ერთზე მეტჯერ იყო?",
+      "როგორ მიიღო ტომაშმა ამბავი კონცერტის შესახებ?"
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.0.options": {
@@ -1881,16 +1879,16 @@
       "მატარებლით ჩამოვიდა."
     ]
   },
-  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.3.options": {
+  "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.2.options": {
     "en": [
       "sunny in the morning, a storm in the afternoon",
-      "rainy in the morning, sunny in the afternoon",
-      "sunny all day"
+      "rainy in the morning, a storm in the afternoon",
+      "sunny in the morning and in the afternoon"
     ],
     "t": [
       "დილით მზიანი ამინდი იყო, შუადღის შემდეგ — ჭექა-ქუხილი",
-      "დილით წვიმდა, შუადღის შემდეგ მზიანი ამინდი იყო",
-      "მთელი დღე მზიანი ამინდი იყო"
+      "დილით წვიმდა, შუადღის შემდეგ — ჭექა-ქუხილი",
+      "დილითაც და შუადღის შემდეგაც მზიანი ამინდი იყო"
     ]
   },
   "a2-u8-citanie-piatok-a-sobota.read-piatok-a-sobota.questions.4.options": {
@@ -3357,35 +3355,21 @@
   },
   "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions": {
     "en": [
-      "Is Lucia bored?",
-      "Where does Marek have the dice and counters?",
       "Who has to buy the coffee?",
-      "Will Marek go for coffee while it's raining?",
+      "Is it still boring in the tent when Emma writes to her mum?",
+      "Do Emma and Marek go for coffee straight after the game?",
       "Did Emma send her mum a message before her phone died?",
       "Why does Tomáš say Emma has time for another game?"
     ],
     "t": [
-      "ლუციას მოსწყინდა?",
-      "სად აქვს მარეკს კამათელი და ფიგურები?",
       "ვინ უნდა იყიდოს ყავა?",
-      "მარეკი ყავაზე წავა, სანამ წვიმს?",
+      "როცა ემა დედას წერს, კარავში ისევ მოსაწყენია?",
+      "ემა და მარეკი თამაშის შემდეგ მაშინვე მიდიან ყავაზე?",
       "ემამ დედას ესემესი გაუგზავნა, სანამ ტელეფონი დაუჯდებოდა?",
       "რატომ ამბობს ტომაში, რომ ემას კიდევ ერთი თამაშისთვის აქვს დრო?"
     ]
   },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.1.options": {
-    "en": [
-      "in the car",
-      "in his rucksack",
-      "in the main tent"
-    ],
-    "t": [
-      "მანქანაში",
-      "თავის ზურგჩანთაში",
-      "მთავარ კარავში"
-    ]
-  },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.2.options": {
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.0.options": {
     "en": [
       "Marek",
       "Emma",
@@ -3397,7 +3381,7 @@
       "ლუციამ"
     ]
   },
-  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.5.options": {
+  "a2-u8-citanie-nedela-v-stane.read-nedela-v-stane.questions.4.options": {
     "en": [
       "Her phone is dead.",
       "It has stopped raining.",

@@ -3361,66 +3361,40 @@
   "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions": {
     "en": [
       "Was Emma pleased to find the sink full?",
-      "Where did Lucia stand in the vote on the horoscope?",
-      "Had the neighbours heard noise from the girls' kitchen in the night?",
-      "Emma suggested taking turns with the washing-up. What did the girls agree on in the end?",
-      "What does Daniel make of Lucia's confession about the horoscope?",
+      "When did Emma suggest taking turns with the washing-up?",
+      "Under the new rules, does Emma do the washing-up when Lucia cooks after ten?",
+      "After Lucia's confession, does Daniel still want what he wanted at the meeting?",
       "Who does Emma's comment suggest ate the last doughnut?"
     ],
     "t": [
       "Эмма обрадовалась, что раковина полная?",
-      "Как Луция голосовала по поводу гороскопа?",
-      "Соседи ночью слышали шум из кухни девушек?",
-      "Эмма предложила мыть посуду по очереди. О чём девушки договорились в итоге?",
-      "Что Даниэль думает о признании Луции насчёт гороскопа?",
+      "Когда Эмма предложила мыть посуду по очереди?",
+      "По новым правилам, моет ли Эмма посуду, когда Луция готовит после десяти?",
+      "Хочет ли Даниэль после признания Луции того же, чего хотел на совещании?",
       "Кто, судя по комментарию Эммы, съел последний пончик?"
     ]
   },
   "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.1.options": {
     "en": [
-      "Neither for nor against: she writes it herself.",
-      "For dropping it, like Daniel.",
-      "Against dropping it, like Kristína."
+      "on Sunday evening, after pani Bednárová's visit",
+      "on Sunday morning, at the full sink",
+      "on Saturday night, after Lucia's dinner"
     ],
     "t": [
-      "Ни за, ни против: она сама его пишет.",
-      "За то, чтобы его убрать, как Даниэль.",
-      "Против того, чтобы его убрать, как Кристина."
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.3.options": {
-    "en": [
-      "Emma does the washing-up and Lucia cleans the bathroom.",
-      "They take turns with the washing-up.",
-      "Lucia does the washing-up and Emma cleans the bathroom."
-    ],
-    "t": [
-      "Эмма моет посуду, а Луция убирает ванную.",
-      "Они моют посуду по очереди.",
-      "Луция моет посуду, а Эмма убирает ванную."
+      "в воскресенье вечером, после визита госпожи Беднаровой",
+      "в воскресенье утром, у полной раковины",
+      "в субботу ночью, после ужина Луции"
     ]
   },
   "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.4.options": {
     "en": [
-      "It's one more reason to drop it.",
-      "It's a reason to keep it.",
-      "He'd like to write it himself."
-    ],
-    "t": [
-      "Это ещё одна причина его убрать.",
-      "Это причина его оставить.",
-      "Он хотел бы писать его сам."
-    ]
-  },
-  "b1-u4-citanie-drez-horoskop-a-sisky.read-drez-horoskop-a-sisky.questions.5.options": {
-    "en": [
-      "Lucia",
-      "Emma",
+      "the writer of the post",
+      "Emma herself",
       "pani Bednárová"
     ],
     "t": [
-      "Луция",
-      "Эмма",
+      "автор поста",
+      "сама Эмма",
       "госпожа Беднарова"
     ]
   },
@@ -5707,44 +5681,56 @@
   },
   "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions": {
     "en": [
-      "Why is Emma surprised that Tomáš was nervous?",
-      "Does Emma think of Tomáš as a patient man?",
-      "Did Bara arrive on time?",
-      "What didn't they talk about?",
+      "What surprises Emma in Tomáš's story of the date?",
+      "Did Tomáš wait half an hour only because he came early?",
+      "What did Tomáš and Bara talk about?",
       "Are Tomáš's evenings still as quiet as on his first Sunday in Rača?",
+      "How long after their blind date will Tomáš and Bara play chess in person?",
       "Why are they going to play chess in person on Saturday?"
     ],
     "t": [
-      "Почему Эмму удивляет, что Томаш нервничал?",
-      "Считает ли Эмма Томаша терпеливым человеком?",
-      "Бара пришла вовремя?",
-      "О чём они не говорили?",
+      "Что удивляет Эмму в рассказе Томаша о свидании?",
+      "Томаш ждал полчаса только потому, что пришёл раньше?",
+      "О чём говорили Томаш и Бара?",
       "Вечера Томаша всё ещё такие же тихие, как в его первое воскресенье в Раче?",
+      "Через какое время после свидания вслепую Томаш и Бара сыграют в шахматы вживую?",
       "Почему в субботу они будут играть в шахматы вживую?"
     ]
   },
   "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.0.options": {
     "en": [
-      "He was a real leader at the team-building weekend.",
-      "He had already seen Bara's photo.",
-      "He and Bara had already met in person."
+      "He was nervous, and he waited half an hour.",
+      "He was calm, and he came late.",
+      "He was nervous, and he came late."
     ],
     "t": [
-      "На тимбилдинге он был настоящим лидером.",
-      "Он уже видел фото Бары.",
-      "Они с Барой уже встречались вживую."
+      "Он нервничал и ждал полчаса.",
+      "Он был спокоен и опоздал.",
+      "Он нервничал и опоздал."
     ]
   },
-  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.3.options": {
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.2.options": {
     "en": [
-      "chess",
-      "the theatre",
-      "Tomáš's new flat"
+      "the theatre and his flat, not chess",
+      "chess and the theatre, not his flat",
+      "chess and his flat, not the theatre"
     ],
     "t": [
-      "о шахматах",
-      "о театре",
-      "о новой квартире Томаша"
+      "о театре и его квартире, не о шахматах",
+      "о шахматах и театре, не о его квартире",
+      "о шахматах и его квартире, не о театре"
+    ]
+  },
+  "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.4.options": {
+    "en": [
+      "a week",
+      "two days",
+      "a month"
+    ],
+    "t": [
+      "через неделю",
+      "через два дня",
+      "через месяц"
     ]
   },
   "b1-u4-citanie-konecne-nazivo.read-konecne-nazivo.questions.5.options": {

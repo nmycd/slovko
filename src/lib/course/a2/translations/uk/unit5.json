@@ -1118,47 +1118,31 @@
   },
   "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions": {
     "en": [
-      "When did Tomáš phone Emma?",
-      "Did Emma say yes to Tomáš's invitation?",
-      "Why did Lucia make Emma tea with honey?",
-      "Did Emma have the flu?",
-      "Who paid for what at the pharmacy?",
-      "Did Emma go to bed early that evening?"
+      "Did Emma feel better the morning after Lucia's tea?",
+      "What did Emma do on the day Tomáš wanted to go skating?",
+      "Is Emma's check-up on a Wednesday?",
+      "Who paid for what at the pharmacy?"
     ],
     "t": [
-      "Коли Томаш подзвонив Еммі?",
-      "Емма погодилася на запрошення Томаша?",
-      "Чому Луція заварила Еммі чай з медом?",
-      "В Емми був грип?",
-      "Хто за що заплатив в аптеці?",
-      "Того вечора Емма рано лягла спати?"
+      "Уранці після Луціїного чаю Емма почувалася краще?",
+      "Що робила Емма того дня, коли Томаш хотів піти на ковзанку?",
+      "Емма має прийти на повторний огляд у середу?",
+      "Хто за що заплатив в аптеці?"
     ]
   },
-  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.0.options": {
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.1.options": {
     "en": [
-      "on Tuesday evening",
-      "on Wednesday morning",
-      "on Saturday"
+      "She went to the doctor.",
+      "She went skating with him.",
+      "She stayed in bed all day."
     ],
     "t": [
-      "у вівторок увечері",
-      "у середу вранці",
-      "у суботу"
+      "Вона ходила до лікарки.",
+      "Вона каталася з ним на ковзанах.",
+      "Вона весь день лежала в ліжку."
     ]
   },
-  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.2.options": {
-    "en": [
-      "Lucia's grandma says it helps.",
-      "The doctor told her to.",
-      "Tomáš told her to."
-    ],
-    "t": [
-      "Бабуся Луції каже, що він допомагає.",
-      "Їй так сказала лікарка.",
-      "Їй так сказав Томаш."
-    ]
-  },
-  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.4.options": {
+  "a2-u5-citanie-caj-s-medom.read-caj-s-medom.questions.3.options": {
     "en": [
       "Emma paid for the antibiotics, Lucia for the vitamins.",
       "Lucia paid for everything.",
@@ -5238,47 +5222,33 @@
   },
   "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions": {
     "en": [
-      "What did Emma and Lucia buy for Marek?",
-      "Does Marek's arm still hurt?",
-      "Will Marek be back at work in March?",
-      "When is Marek's check-up at the hospital?",
+      "How do Emma and Marek see all his free time?",
+      "Is Marek's check-up less than a week after the girls' visit?",
       "What is Lucia hinting at about Marek?",
-      "Is Emma afraid of the dentist?"
+      "Who is in pain now, Marek or Emma?",
+      "Does Marek take Emma's fear of the dentist seriously?"
     ],
     "t": [
-      "Що Емма й Луція купили Марекові?",
-      "У Марека ще болить рука?",
-      "У березні Марек уже вийде на роботу?",
-      "Коли в Марека огляд у лікарні?",
+      "Що думають Емма й Марек про весь його вільний час?",
+      "Огляд у Марека буде менш ніж через тиждень після візиту дівчат?",
       "На що Луція натякає щодо Марека?",
-      "Емма боїться стоматолога?"
+      "У кого тепер щось болить — у Марека чи в Емми?",
+      "Марек серйозно сприймає те, що Емма боїться стоматолога?"
     ]
   },
   "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.0.options": {
     "en": [
-      "soup, apples and juice",
-      "a cake and flowers",
-      "medicine and vitamins"
+      "Emma sees it as a good thing, Marek doesn't.",
+      "Marek sees it as a good thing, Emma doesn't.",
+      "They both see it as a good thing."
     ],
     "t": [
-      "суп, яблука й сік",
-      "торт і квіти",
-      "ліки й вітаміни"
+      "Емма вважає, що це добре, Марек — ні.",
+      "Марек вважає, що це добре, Емма — ні.",
+      "Обоє вважають, що це добре."
     ]
   },
-  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.3.options": {
-    "en": [
-      "on Wednesday",
-      "on Saturday",
-      "in April"
-    ],
-    "t": [
-      "у середу",
-      "у суботу",
-      "у квітні"
-    ]
-  },
-  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.4.options": {
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.2.options": {
     "en": [
       "He likes Veronika.",
       "He doesn't want to work any more.",
@@ -5288,6 +5258,18 @@
       "Йому подобається Вероніка.",
       "Він більше не хоче працювати.",
       "Він забагато говорить про роботу."
+    ]
+  },
+  "a2-u5-citanie-navsteva.read-navsteva-u-mareka.questions.3.options": {
+    "en": [
+      "only Emma",
+      "only Marek",
+      "both of them"
+    ],
+    "t": [
+      "тільки в Емми",
+      "тільки в Марека",
+      "в обох"
     ]
   },
   "a2-u5-citanie-navsteva.read-navsteva-u-mareka.glosses": {

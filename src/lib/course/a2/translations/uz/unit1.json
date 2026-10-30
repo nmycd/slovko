@@ -1322,68 +1322,40 @@
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.questions": {
     "en": [
-      "Where did Emma grow up?",
-      "Is Emma in her first year at university?",
-      "Where did Emma work last summer?",
-      "Who in the team knows when the Slovak Republic was founded?",
-      "Does Emma's team have ten points after the first round?",
-      "When does Martina talk to Emma?"
+      "Did Emma spend last summer in the town where she grew up?",
+      "How many people are in Emma's team, counting Emma?",
+      "How are Daniel and Kristína different, as Emma describes them?",
+      "Does Lucia know when the Slovak Republic was founded?"
     ],
     "t": [
-      "Emma qayerda oʻsgan?",
-      "Emma universitetda birinchi kursda oʻqiydimi?",
-      "Oʻtgan yozda Emma qayerda ishladi?",
-      "Jamoada Slovakiya Respublikasi qachon tashkil topganini kim biladi?",
-      "Birinchi turdan keyin Emmaning jamoasida oʻn ball bormi?",
-      "Martina Emma bilan qachon suhbatlashadi?"
+      "Emma oʻtgan yozni oʻzi oʻsgan shaharda oʻtkazdimi?",
+      "Emmani ham qoʻshib hisoblaganda, uning jamoasida necha kishi bor?",
+      "Emmaning taʼrifiga koʻra, Daniel bilan Kristina bir-biridan nimasi bilan farq qiladi?",
+      "Lusiya Slovakiya Respublikasi qachon tashkil topganini biladimi?"
     ]
   },
-  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.0.options": {
+  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.1.options": {
     "en": [
-      "in Dublin",
-      "in Bratislava",
-      "in Munich"
+      "four",
+      "three",
+      "five"
     ],
     "t": [
-      "Dublinda",
-      "Bratislavada",
-      "Myunxenda"
+      "toʻrt kishi",
+      "uch kishi",
+      "besh kishi"
     ]
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.2.options": {
     "en": [
-      "in a café in Dublin",
-      "in a restaurant in Bratislava",
-      "at the university"
+      "Daniel is funny, Kristína is quiet.",
+      "Daniel is quiet, Kristína is funny.",
+      "Daniel is clever, Kristína is lazy."
     ],
     "t": [
-      "Dublindagi kafeda",
-      "Bratislavadagi restoranda",
-      "universitetda"
-    ]
-  },
-  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.3.options": {
-    "en": [
-      "only Kristína",
-      "only Daniel",
-      "Emma and Lucia"
-    ],
-    "t": [
-      "faqat Kristina",
-      "faqat Daniel",
-      "Emma va Lusiya"
-    ]
-  },
-  "a2-u1-citanie-na-prestavke.read-na-prestavke.questions.5.options": {
-    "en": [
-      "between the first and the second round",
-      "before the quiz begins",
-      "after the last round"
-    ],
-    "t": [
-      "birinchi va ikkinchi tur oraligʻida",
-      "viktorina boshlanishidan oldin",
-      "oxirgi turdan keyin"
+      "Daniel hazilkash, Kristina kamgap.",
+      "Daniel kamgap, Kristina hazilkash.",
+      "Daniel aqlli, Kristina dangasa."
     ]
   },
   "a2-u1-citanie-na-prestavke.read-na-prestavke.glosses": {
@@ -4021,47 +3993,33 @@
   },
   "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions": {
     "en": [
-      "How many teams were there at the quiz?",
-      "Was the first round difficult?",
-      "Who knew the answer to the question about football?",
-      "Did Emma's team win the quiz?",
+      "Was the last round as easy as the first?",
+      "Did Kristína know the answers to the questions about castles?",
+      "How many teams did the Stars beat?",
       "Why does Daniel call Kristína the team's star?",
-      "What did the four friends have in the café?"
+      "Was the café near the place where the quiz was?"
     ],
     "t": [
-      "Viktorinada nechta jamoa bor edi?",
-      "Birinchi tur qiyin boʻldimi?",
-      "Futbol haqidagi savolning javobini kim bilardi?",
-      "Emmaning jamoasi viktorinada gʻolib boʻldimi?",
+      "Oxirgi tur birinchisi kabi oson boʻldimi?",
+      "Kristina qalʼalar haqidagi savollarning javoblarini bilarmidi?",
+      "«Yulduzlar» nechta jamoani yengdi?",
       "Nega Daniel Kristinani jamoaning yulduzi deb ataydi?",
-      "Toʻrt doʻst kafeda nima ichishdi?"
-    ]
-  },
-  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.0.options": {
-    "en": [
-      "six",
-      "four",
-      "ten"
-    ],
-    "t": [
-      "oltita",
-      "toʻrtta",
-      "oʻnta"
+      "Kafe viktorina boʻlgan joyga yaqin edimi?"
     ]
   },
   "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.2.options": {
     "en": [
-      "Daniel",
-      "Kristína",
-      "Emma"
+      "five",
+      "six",
+      "four"
     ],
     "t": [
-      "Daniel",
-      "Kristina",
-      "Emma"
+      "beshta",
+      "oltita",
+      "toʻrtta"
     ]
   },
-  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.4.options": {
+  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.3.options": {
     "en": [
       "She knew the answers to the hard questions.",
       "She told jokes in the break.",
@@ -4071,18 +4029,6 @@
       "U qiyin savollarning javoblarini bilardi.",
       "U tanaffusda latifalar aytib berdi.",
       "U futbol haqidagi savolning javobini bilardi."
-    ]
-  },
-  "a2-u1-citanie-kviz.read-kviz-o-slovensku.questions.5.options": {
-    "en": [
-      "hot chocolate",
-      "coffee with milk",
-      "tea with lemon"
-    ],
-    "t": [
-      "issiq shokolad",
-      "sutli qahva",
-      "limonli choy"
     ]
   },
   "a2-u1-citanie-kviz.read-kviz-o-slovensku.glosses": {

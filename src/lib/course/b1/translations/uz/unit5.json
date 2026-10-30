@@ -2599,18 +2599,18 @@
     "en": [
       "Tomáš had told everyone to bring walking boots, water and a jacket. Which of them did Bara bring?",
       "Bara said she wasn't thirsty. Did that turn out to be true?",
-      "Did Bara fall asleep on the drive home?",
+      "Why was Bara so cold at the top?",
       "Why has Bara got a red nose?",
-      "Does Bara want to go hiking again?",
-      "Who wasn't on the hike?"
+      "Will Bara wear different shoes on the next hike?",
+      "Why does Marek tell Bara to bring her own water next time?"
     ],
     "t": [
       "Tomash hammaga turistik botinka, suv va kurtka olishni aytgan edi. Bara ulardan qaysi birini oldi?",
       "Bara chanqamaganini aytdi. Bu rost chiqdimi?",
-      "Uyga qaytishda Bara mashinada uxlab qoldimi?",
+      "Nega choʻqqida Bara qattiq sovqotdi?",
       "Baraning burni nega qizarib ketgan?",
-      "Bara yana piyoda sayrga chiqmoqchimi?",
-      "Kim piyoda sayrda boʻlmagan?"
+      "Keyingi piyoda sayrda Bara boshqa poyabzal kiyadimi?",
+      "Nega Marek Baraga keyingi safar oʻz suvini olishni aytadi?"
     ]
   },
   "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.0.options": {
@@ -2623,6 +2623,18 @@
       "Hech birini.",
       "Faqat suvni.",
       "Faqat kurtkani."
+    ]
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.2.options": {
+    "en": [
+      "It rained, and she had no jacket.",
+      "It rained, and her jacket was too thin.",
+      "It snowed, and she had no jacket."
+    ],
+    "t": [
+      "Yomgʻir yogʻdi, uning esa kurtkasi yoʻq edi.",
+      "Yomgʻir yogʻdi, kurtkasi esa juda yupqa edi.",
+      "Qor yogʻdi, uning esa kurtkasi yoʻq edi."
     ]
   },
   "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.3.options": {
@@ -2639,14 +2651,14 @@
   },
   "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.5.options": {
     "en": [
-      "Lucia",
-      "Marek",
-      "Emma"
+      "On the hike he had to give her his.",
+      "On the hike Emma had to give her hers.",
+      "On the hike she lost her own."
     ],
     "t": [
-      "Lusiya",
-      "Marek",
-      "Emma"
+      "Sayrda u Baraga oʻz suvini berishga majbur boʻldi.",
+      "Sayrda Emma Baraga oʻz suvini berishga majbur boʻldi.",
+      "Sayrda Bara oʻz suvini yoʻqotib qoʻydi."
     ]
   },
   "b1-u5-l11.titleEn": {
@@ -5822,47 +5834,35 @@
   },
   "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions": {
     "en": [
-      "Did the pool open later in the week, as reception kept saying it would?",
-      "Why didn't they move to a quieter room?",
-      "Why isn't the missed connection the travel agency's fault?",
+      "Which of the catalogue's promises came true?",
+      "Was Marek right that travel agencies never give anything back?",
       "Did the agency pay back more than the massages had cost them?",
       "What did Marek think of the complaint?",
       "Does Veronika's advice about photos come from her own complaint?"
     ],
     "t": [
-      "Qabulxonada har kuni aytishganidek, basseyn haftaning keyingi kunlarida ochildimi?",
-      "Nega ular tinchroq xonaga koʻchishmadi?",
-      "Nega keyingi poyezdga ulgurmay qolishlari sayohat agentligining aybi emas?",
+      "Katalogdagi vaʼdalardan qaysi biri amalga oshdi?",
+      "Sayohat agentliklari hech qachon hech narsani qaytarmaydi, degan Marek haq boʻlib chiqdimi?",
       "Agentlik massajlar uchun toʻlangan puldan koʻproq pul qaytardimi?",
       "Marek shikoyat haqida qanday fikrda edi?",
       "Veronikaning suratlar haqidagi maslahati oʻz shikoyati tajribasidan kelib chiqqanmi?"
     ]
   },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.1.options": {
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.0.options": {
     "en": [
-      "Reception said no other room was free.",
-      "They didn't ask for one.",
-      "The quieter rooms cost extra."
+      "none of them",
+      "only the pool",
+      "only the massages",
+      "only the peace and quiet"
     ],
     "t": [
-      "Qabulxonada boshqa boʻsh xona yoʻqligini aytishdi.",
-      "Ular boshqa xona soʻrashmadi.",
-      "Tinchroq xonalar qoʻshimcha pullik edi."
+      "hech biri",
+      "faqat basseyn",
+      "faqat massajlar",
+      "faqat tinchlik-osoyishtalik"
     ]
   },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.2.options": {
-    "en": [
-      "They had arranged the journey themselves.",
-      "The travel agency had booked the train for them.",
-      "They caught the connection in the end."
-    ],
-    "t": [
-      "Yoʻlni oʻzlari hal qilgan edi.",
-      "Poyezdni ular uchun sayohat agentligi band qilgan edi.",
-      "Oxir-oqibat keyingi poyezdga ulgurishdi."
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.4.options": {
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.3.options": {
     "en": [
       "That it was pointless; now he says it was his idea.",
       "That it was his idea from the start.",

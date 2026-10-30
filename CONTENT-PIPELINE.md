@@ -349,8 +349,8 @@ wording or a riddle. So pick an A2 or B1 text that has such points to ask about:
 day told in order still has a cause, a time worked out, a change of plan; a page of
 ads has offers to match against what someone needs. A question that joins
 sentences names them all (`sentence: [2, 6]`), and none names one sentence alone.
-The A2 and B1 texts written before this rule keep some plain questions until
-they're reworked.
+The forty A2 and B1 texts written before this rule were reworked to it on 30
+October 2026 (A2's and B1's texts, below).
 
 Extra practice can later offer the same texts again to reread, with nothing new
 to write.
@@ -510,7 +510,12 @@ need understanding": about two or three a text now join sentences, the horoscope
 fewest. A blind solver, given the texts and shuffled options without the key,
 answered all 120 as the key does; the questions it found disputable were fixed (a
 call that read as two calls, a text message not said to be sent, a win count that
-didn't rule out the other player, two times counted from different moments). The
+didn't rule out the other player, two times counted from different moments). On
+30 October 2026 a third pass brought them under the stricter rule: 68 of their 120
+questions had still named one sentence, and some that named two were a lookup all
+the same (a dialogue's question line and the answer line that alone answers it).
+23 stayed word for word; the rest were rewritten, or dropped where the text offered
+no honest join, leaving 95, four to six a text. The
 owner reads them in dev mode; approved texts lose `draft`. A1's and A2's reading
 texts were voiced in one `--readings` batch the same day (475 clips, about 18,000
 characters), drafts included.
@@ -563,6 +568,18 @@ Both second readers changed no English, so the translations stood. They fixed
 Slovak that came before its lesson (a perfective present for a habit, numbers
 unit 10 teaches) and a plot detail the lessons tell otherwise. They were voiced with
 the rest of B1's audio on 27 October.
+
+On 30 October 2026 their questions were reworked to "Questions that need
+understanding", like A2's older twenty: 46 of 118 had named one sentence; 28 stayed
+word for word, and every text now has five or six that draw on a paragraph or the
+whole text, at least one on its point or on a change across it (107 in all). Blind
+solvers, given the forty reworked texts and shuffled options without the key,
+answered every question they saw as the key does, twice over for the texts changed
+after the first pass. What they still found to be one sentence's lookup (a reason told in
+the very next line, a feeling named where it is shown), a time read from a month
+with no year, a narrator the text never names, and options that overstated the text
+were rewritten. A cause in one sentence and its result in the next ("preto") stays:
+it is the first kind of joining above.
 
 On 30 October 2026 forty more were added, four a unit, to six a unit, every
 question drawing on more than one sentence (often a paragraph or the whole text):

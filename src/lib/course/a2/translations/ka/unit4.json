@@ -2351,47 +2351,19 @@
   },
   "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions": {
     "en": [
-      "What colour is Emma's suitcase?",
-      "Has Emma got her passport?",
-      "Who gave Emma honey and Christmas wafers for her mum?",
       "Why does Emma have to get up at four?",
-      "Is Emma going by taxi because it's cheaper?",
+      "Will Emma get to the airport faster than by bus?",
+      "Is Emma surprised that it may rain in Dublin?",
       "When will Emma be in Dublin?"
     ],
     "t": [
-      "რა ფერისაა ემას ჩემოდანი?",
-      "ემას პასპორტი თან აქვს?",
-      "ვინ მისცა ემას თაფლი და საშობაო ვაფლები დედამისისთვის?",
       "რატომ უნდა ადგეს ემა ოთხ საათზე?",
-      "ემა ტაქსით იმიტომ მიდის, რომ ასე უფრო იაფია?",
+      "ემა აეროპორტში უფრო სწრაფად მივა, ვიდრე ავტობუსით?",
+      "ემას უკვირს, რომ დუბლინში შეიძლება წვიმდეს?",
       "როდის იქნება ემა დუბლინში?"
     ]
   },
   "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.0.options": {
-    "en": [
-      "red",
-      "blue",
-      "black"
-    ],
-    "t": [
-      "წითელი",
-      "ლურჯი",
-      "შავი"
-    ]
-  },
-  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.2.options": {
-    "en": [
-      "Grandma Helena",
-      "Lucia",
-      "Lucia's mum"
-    ],
-    "t": [
-      "ბებია ჰელენამ",
-      "ლუციამ",
-      "ლუციას დედამ"
-    ]
-  },
-  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.3.options": {
     "en": [
       "Her plane leaves at seven in the morning.",
       "She's taking the bus to the airport.",
@@ -2403,7 +2375,7 @@
       "აეროპორტში ლუციას მიჰყავს."
     ]
   },
-  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.5.options": {
+  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.3.options": {
     "en": [
       "from Thursday to Monday",
       "from Wednesday to Sunday",
@@ -4245,33 +4217,33 @@
   },
   "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions": {
     "en": [
-      "Was Emma's flight cancelled?",
-      "Why was the lost suitcase bad news for Lucia?",
+      "Why did Emma wait two hours in the waiting hall?",
       "Why did Emma have to take a taxi?",
-      "How much did the taxi cost?",
-      "Did Emma understand the taxi driver?",
-      "Was Mr Kováč asleep when Emma got back?"
+      "What was the taxi ride like?",
+      "Did Emma get to the dorm about an hour after she landed in Bratislava?",
+      "Did Lucia make Emma tea when Emma got in that night?"
     ],
     "t": [
-      "ემას რეისი გაუქმდა?",
-      "რატომ იყო დაკარგული ჩემოდანი ლუციასთვის ცუდი ამბავი?",
+      "რატომ ელოდა ემა მოსაცდელ დარბაზში ორი საათი?",
       "რატომ მოუწია ემას ტაქსით წასვლა?",
-      "რა ღირდა ტაქსი?",
-      "ემა ტაქსის მძღოლს უგებდა?",
-      "ბატონ კოვაჩს ეძინა, როცა ემა დაბრუნდა?"
+      "როგორი იყო ტაქსით მგზავრობა?",
+      "ემა ბრატისლავაში დაფრენიდან დაახლოებით ერთი საათის შემდეგ მივიდა საერთო საცხოვრებელში?",
+      "როცა ემა იმ ღამით დაბრუნდა, ლუციამ მას ჩაი გაუკეთა?"
+    ]
+  },
+  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.0.options": {
+    "en": [
+      "Her plane was late.",
+      "Her flight was cancelled.",
+      "Her suitcase was lost."
+    ],
+    "t": [
+      "მისმა თვითმფრინავმა დააგვიანა.",
+      "მისი რეისი გაუქმდა.",
+      "მისი ჩემოდანი დაიკარგა."
     ]
   },
   "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.1.options": {
-    "en": [
-      "Emma's presents for her were in it.",
-      "It was Lucia's suitcase."
-    ],
-    "t": [
-      "მასში ემას საჩუქრები იყო ლუციასთვის.",
-      "ეს ლუციას ჩემოდანი იყო."
-    ]
-  },
-  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.2.options": {
     "en": [
       "Her plane was late, so she missed the last bus.",
       "Her suitcase was too heavy for the bus.",
@@ -4283,16 +4255,16 @@
       "ლუციამ სთხოვა."
     ]
   },
-  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.3.options": {
+  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.2.options": {
     "en": [
-      "forty euros",
-      "twelve euros",
-      "twenty euros"
+      "very expensive, with a nice driver",
+      "cheap, with a nice driver",
+      "very expensive, with an unfriendly driver"
     ],
     "t": [
-      "ორმოცი ევრო",
-      "თორმეტი ევრო",
-      "ოცი ევრო"
+      "ძალიან ძვირი, მძღოლი — სასიამოვნო",
+      "იაფი, მძღოლი — სასიამოვნო",
+      "ძალიან ძვირი, მძღოლი — არამეგობრული"
     ]
   },
   "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.glosses": {

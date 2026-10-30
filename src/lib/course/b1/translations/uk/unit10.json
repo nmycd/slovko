@@ -3761,19 +3761,17 @@
   "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions": {
     "en": [
       "Why does Emma say Lucia was a little bit right?",
-      "Did Emma's dad wear his own jacket in the ice cave?",
-      "What did Liam and Sarah do while their parents looked at the chateau's collection?",
-      "What did Emma's dad buy at the fair?",
-      "At the Šimkos', did Emma's dad try only the plum brandy?",
-      "Was the ice cave Tomáš's idea?"
+      "Why did Emma's dad end up in Liam's jacket in the ice cave?",
+      "What made Emma's dad buy a fujara?",
+      "Did the Walshes spend time with the Šimkos more than once?",
+      "Did the cold in the ice cave spoil it for Emma's dad?"
     ],
     "t": [
       "Чому Емма каже, що Луція трохи мала рацію?",
-      "Еммин тато був у льодовій печері у своїй куртці?",
-      "Що робили Ліам і Сара, поки батьки оглядали колекцію в замку?",
-      "Що Еммин тато купив на ярмарку?",
-      "Еммин тато скуштував у Шимків лише сливовицю?",
-      "Льодову печеру запропонував Томаш?"
+      "Чому Еммин тато в льодовій печері опинився в Ліамовій куртці?",
+      "Що спонукало Емминого тата купити фуяру?",
+      "Волші проводили час із Шимками більше ніж один раз?",
+      "Холод у льодовій печері зіпсував Емминому татові враження?"
     ]
   },
   "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.0.options": {
@@ -3788,28 +3786,26 @@
       "Усій родині нудно в замках."
     ]
   },
-  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.2.options": {
+  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.1.options": {
     "en": [
-      "They spent the afternoon at the zoo.",
-      "They looked at the paintings and the clocks too.",
-      "They went back to the ice cave."
+      "He hadn't believed the guide about the cold.",
+      "He had forgotten his own jacket at the guesthouse.",
+      "The guide had told him he wouldn't need one."
     ],
     "t": [
-      "Вони провели пообіддя в зоопарку.",
-      "Вони теж дивилися картини й годинники.",
-      "Вони повернулися до льодової печери."
+      "Він не повірив гідові, що там холодно.",
+      "Він забув свою куртку в пансіоні.",
+      "Гід сказав йому, що куртка не знадобиться."
     ]
   },
-  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.3.options": {
+  "b1-u10-citanie-walshovci-na-slovensku.read-walshovci-na-slovensku.questions.2.options": {
     "en": [
-      "A fujara, though he can't play it.",
-      "A fujara, because he plays it well.",
-      "Nothing: he only listened to the fujara."
+      "what Lucia's dad said about it",
+      "he wanted to play it at the festival"
     ],
     "t": [
-      "Фуяру, хоча грати на ній не вміє.",
-      "Фуяру, бо добре на ній грає.",
-      "Нічого: він лише слухав фуяру."
+      "те, що про неї сказав тато Луції",
+      "бажання зіграти на ній на фестивалі"
     ]
   },
   "b1-u10-l15.titleEn": {
@@ -6645,23 +6641,35 @@
   },
   "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions": {
     "en": [
+      "What does Emma say about Slovak holidays, then and now?",
       "Why did babka Helena tell Emma about Christmas Eve?",
-      "Does Emma know who ate the last doughnut?",
-      "Was Easter the first time Emma went to ujo Pavol's village?",
-      "Why did Samko and his friends whip Emma and pour water on her?",
-      "What do the neighbours in Dublin think of Emma's dad's fujara?",
-      "Will Emma and Lucia live in the same flat next year?"
+      "Did Emma spend Easter in a different village from the one she went to on the first of November?",
+      "Was Emma's dad at the event Emma liked best this year?",
+      "Do the neighbours in Dublin enjoy Emma's dad's fujara?",
+      "What lets Emma stay another year, and where will she live?"
     ],
     "t": [
+      "Що Емма каже про словацькі свята — як було тоді і як тепер?",
       "Чому бабуся Гелена розповідала Еммі про Святвечір?",
-      "Емма знає, хто з'їв останній пончик?",
-      "Великдень був першим разом, коли Емма поїхала в село дядька Павола?",
-      "Чому Самко і його друзі шмагали Емму лозою й обливали водою?",
-      "Що думають сусіди в Дубліні про фуяру Емминого тата?",
-      "Емма й Луція житимуть наступного року в тій самій квартирі?"
+      "На Великдень Емма була в іншому селі, ніж те, куди вона їздила першого листопада?",
+      "Еммин тато був на тій події, яка цього року сподобалася Еммі найбільше?",
+      "Сусідам у Дубліні подобається фуяра Емминого тата?",
+      "Що дає Еммі змогу залишитися ще на рік і де вона житиме?"
     ]
   },
   "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.0.options": {
+    "en": [
+      "She knew none when she came; this year she has seen almost all of them.",
+      "She knew them all when she came; this year she has seen almost all of them.",
+      "She knew none when she came; this year she has seen only one."
+    ],
+    "t": [
+      "Коли приїхала, не знала жодного; цього року побачила майже всі.",
+      "Коли приїхала, знала їх усі; цього року побачила майже всі.",
+      "Коли приїхала, не знала жодного; цього року побачила лише одне."
+    ]
+  },
+  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.1.options": {
     "en": [
       "Emma spent this Christmas at home in Dublin.",
       "Emma spent Christmas Eve with babka Helena.",
@@ -6673,28 +6681,16 @@
       "Бабуся Гелена провела це Різдво в Дубліні."
     ]
   },
-  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.3.options": {
+  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.5.options": {
     "en": [
-      "So that she'd be healthy all year.",
-      "Because she hadn't given them any eggs.",
-      "To thank her for the chocolate she had given them."
+      "A full-time job; in the flat she shares with Lucia",
+      "A full-time job; in a room in a student dorm",
+      "Another year of study; in the flat she shares with Lucia"
     ],
     "t": [
-      "Щоб вона була здорова весь рік.",
-      "Бо вона не дала їм писанок.",
-      "Щоб подякувати їй за шоколад, який вона їм дала."
-    ]
-  },
-  "b1-u10-citanie-moj-slovensky-rok.read-moj-slovensky-rok.questions.4.options": {
-    "en": [
-      "They'd like him to stop playing it.",
-      "They'd like to learn to play it too.",
-      "They haven't heard it yet."
-    ],
-    "t": [
-      "Вони хотіли б, щоб він перестав грати.",
-      "Вони теж хотіли б навчитися грати.",
-      "Вони її ще не чули."
+      "Робота на повну ставку; у квартирі, яку вона ділить із Луцією",
+      "Робота на повну ставку; у кімнаті в студентському гуртожитку",
+      "Ще рік навчання; у квартирі, яку вона ділить із Луцією"
     ]
   },
   "b1-u10-l26.titleEn": {

@@ -1322,35 +1322,21 @@
   },
   "b1-u6-citanie-prvy-email.read-prvy-email.questions": {
     "en": [
-      "When did the rent reach pani Bednárová's account?",
-      "Now that the rent has come early, has pani Bednárová stopped worrying about her money in the bank?",
-      "Why is a repairman coming to the girls' flat?",
-      "Who will pay for the repair, and how?",
+      "Why is a repairman coming for Emma's washing machine?",
+      "Does Emma need to be at home for the repair, or pay for it?",
       "Is the recipe in the attachment meant for Emma's mum?",
+      "How is pani Bednárová getting on with e-mail and internet banking?",
       "What does pani Bednárová's husband think about e-mail?"
     ],
     "t": [
-      "როდის ჩაირიცხა ქირა ქალბატონ ბედნაროვას ანგარიშზე?",
-      "ქირა ადრე ჩაირიცხა. შეწყვიტა ამის შემდეგ ქალბატონმა ბედნაროვამ ბანკში თავის ფულზე ნერვიულობა?",
-      "რატომ მოდის ხელოსანი გოგოების ბინაში?",
-      "ვინ გადაიხდის შეკეთების ფულს და როგორ?",
+      "რატომ მოდის ხელოსანი ემას სარეცხი მანქანის გამო?",
+      "შეკეთებისთვის ემას სახლში ყოფნა ან ფულის გადახდა მოუწევს?",
       "დანართში გაგზავნილი რეცეპტი ემას დედისთვისაა?",
+      "როგორ ართმევს თავს ქალბატონი ბედნაროვა მეილსა და ინტერნეტბანკს?",
       "რას ფიქრობს ქალბატონ ბედნაროვას ქმარი მეილზე?"
     ]
   },
   "b1-u6-citanie-prvy-email.read-prvy-email.questions.0.options": {
-    "en": [
-      "On the 3rd, before the day Emma had given her.",
-      "On the 5th, just as Emma had said.",
-      "It hasn't arrived yet."
-    ],
-    "t": [
-      "3 რიცხვში, იმ დღეზე ადრე, რომელიც ემამ უთხრა.",
-      "5 რიცხვში, ზუსტად ისე, როგორც ემამ თქვა.",
-      "ჯერ არ ჩარიცხულა."
-    ]
-  },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.2.options": {
     "en": [
       "Pán Bednár looked at the washing machine, but this time he couldn't fix it.",
       "Pán Bednár hasn't had time to look at the washing machine.",
@@ -1364,17 +1350,17 @@
   },
   "b1-u6-citanie-prvy-email.read-prvy-email.questions.3.options": {
     "en": [
-      "Pani Bednárová, in cash.",
-      "Pani Bednárová, by bank transfer.",
-      "Emma and Lucia, by bank transfer."
+      "She does it on her own now, but isn't sure of it yet.",
+      "She still needs Emma to do it for her.",
+      "She does it on her own now and is quite sure of it."
     ],
     "t": [
-      "ქალბატონი ბედნაროვა, ნაღდით.",
-      "ქალბატონი ბედნაროვა, საბანკო გადარიცხვით.",
-      "ემა და ლუცია, საბანკო გადარიცხვით."
+      "ახლა თვითონ აკეთებს, მაგრამ ჯერ თავდაჯერებული არ არის.",
+      "ისევ ემა სჭირდება, რომ მის მაგივრად გააკეთოს.",
+      "ახლა თვითონ აკეთებს და სრულიად თავდაჯერებულია."
     ]
   },
-  "b1-u6-citanie-prvy-email.read-prvy-email.questions.5.options": {
+  "b1-u6-citanie-prvy-email.read-prvy-email.questions.4.options": {
     "en": [
       "He said he didn't need it, but now he'd like an account too.",
       "He has wanted an account of his own for a long time.",
@@ -6102,22 +6088,22 @@
   "b1-u6-citanie-co-dalej.read-co-dalej.questions": {
     "en": [
       "Did Emma take the contract because she had no other choice?",
+      "Will Emma take her state exams before she starts working full time?",
       "In what order did things happen for Marek?",
-      "What is Marek ready to do without that Emma said she needed?",
-      "Will Emma and Lucia be able to walk to the bistro?",
+      "Emma says she needs something that Marek is ready to do without. What is it?",
       "How has Veronika's attitude to the bistro changed?",
-      "Which of the two does Lucia think made the better choice?"
+      "Why does Lucia write about Emma and Marek?"
     ],
     "t": [
       "ემამ ხელშეკრულება იმიტომ აირჩია, რომ სხვა გზა არ ჰქონდა?",
+      "ემა სახელმწიფო გამოცდებს სრულ განაკვეთზე მუშაობის დაწყებამდე ჩააბარებს?",
       "რა თანმიმდევრობით მოხდა ყველაფერი მარეკთან?",
-      "ემამ თქვა, რომ ერთი რამ სჭირდება. მარეკი მზადაა, ამის გარეშე იყოს. რა არის ეს?",
-      "შეძლებენ ემა და ლუცია ბისტრომდე ფეხით მისვლას?",
+      "ემა ამბობს, რომ ერთი რამ სჭირდება, მარეკი კი მზადაა, ამის გარეშე იყოს. რა არის ეს?",
       "როგორ შეიცვალა ვერონიკას დამოკიდებულება ბისტროსადმი?",
-      "ლუციას აზრით, ორიდან რომელმა გააკეთა უკეთესი არჩევანი?"
+      "რატომ წერს ლუცია ემასა და მარეკზე?"
     ]
   },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.1.options": {
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.2.options": {
     "en": [
       "the business plan, then the loan, then his notice",
       "his notice, then the business plan, then the loan",
@@ -6129,40 +6115,40 @@
       "ჯერ სესხი, მერე ბიზნესგეგმა, მერე სამსახურიდან წასვლა"
     ]
   },
-  "b1-u6-citanie-co-dalej.read-co-dalej.questions.2.options": {
+  "b1-u6-citanie-co-dalej.read-co-dalej.questions.3.options": {
     "en": [
-      "Security: a salary every month and paid holidays.",
-      "Freedom to set his own working hours.",
-      "Help with the business plan."
+      "the security of a salary every month",
+      "the freedom to set her own hours",
+      "help with a business plan"
     ],
     "t": [
-      "სტაბილურობა: ყოველთვიური ხელფასი და ანაზღაურებადი შვებულება.",
-      "სამუშაო საათების თვითონ დადგენის თავისუფლება.",
-      "დახმარება ბიზნესგეგმაში."
+      "ყოველთვიური ხელფასის სტაბილურობა",
+      "სამუშაო საათების თვითონ დადგენის თავისუფლება",
+      "დახმარება ბიზნესგეგმაში"
     ]
   },
   "b1-u6-citanie-co-dalej.read-co-dalej.questions.4.options": {
     "en": [
-      "She had doubts at first; now she has accepted it and tries out recipes with Marek.",
-      "She was thrilled at first; now she has doubts.",
-      "She had doubts at first, and she still won't hear of it."
+      "She had doubts at first, but now she accepts it.",
+      "She was thrilled at first, but now she has doubts.",
+      "She had doubts at first, and she still has them."
     ],
     "t": [
-      "თავიდან ეჭვი ეპარებოდა; ახლა შეეგუა და მარეკთან ერთად რეცეპტებს სცდის.",
-      "თავიდან აღფრთოვანებული იყო; ახლა ეჭვი ეპარება.",
-      "თავიდან ეჭვი ეპარებოდა და ახლაც მოსმენა არ უნდა."
+      "თავიდან ეჭვი ეპარებოდა, ახლა კი შეეგუა.",
+      "თავიდან აღფრთოვანებული იყო, ახლა კი ეჭვი ეპარება.",
+      "თავიდან ეჭვი ეპარებოდა და ახლაც ეპარება."
     ]
   },
   "b1-u6-citanie-co-dalej.read-co-dalej.questions.5.options": {
     "en": [
-      "Both of them: each knows what they need.",
-      "Emma, because she'll have security.",
-      "Marek, because he'll be his own boss."
+      "They chose differently, and her readers face the same choice.",
+      "They chose the same way, and she thinks her readers should too.",
+      "Marek chose better, and she wants her readers to do the same."
     ],
     "t": [
-      "ორივემ: თითოეულმა იცის, რა სჭირდება.",
-      "ემამ, რადგან სტაბილურობა ექნება.",
-      "მარეკმა, რადგან თავისი თავის ბატონ-პატრონი იქნება."
+      "სხვადასხვა არჩევანი გააკეთეს, მის მკითხველებს კი იგივე არჩევანი ელით.",
+      "ერთნაირი არჩევანი გააკეთეს და ფიქრობს, რომ მკითხველებმაც ასე უნდა გააკეთონ.",
+      "მარეკმა უკეთესი არჩევანი გააკეთა და უნდა, რომ მკითხველებმაც ასე გააკეთონ."
     ]
   },
   "b1-u6-citanie-co-dalej.read-co-dalej.glosses": {

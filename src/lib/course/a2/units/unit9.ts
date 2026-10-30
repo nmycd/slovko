@@ -1070,12 +1070,7 @@ export const unit9: Unit = {
             "Emma",
           ],
           questions: [
-            {
-              question: "Which animals does Sarah like best?",
-              options: ["monkeys", "lions", "elephants"],
-              answer: 0,
-              sentence: [1, 3],
-            },
+            { question: "Did Liam wait for the lion longer than Sarah took photos of the monkeys?", answer: false, sentence: [3, 4, 5] },
             {
               question: "Why did Liam go to the giraffes and the elephants?",
               options: ["He waited for the lion, but it was asleep.", "He didn't want to see the lion."],
@@ -1083,19 +1078,18 @@ export const unit9: Unit = {
               sentence: [4, 5],
             },
             {
-              question: "Why did Liam change his mind about the circus?",
-              options: ["This circus has no animals.", "There were no tickets for Saturday."],
+              question: "How did Liam feel about the circus, first and at the end?",
+              options: ["He didn't want to go, but found it exciting.", "He didn't want to go, and found it boring.", "He wanted to go, and found it exciting."],
               answer: 0,
-              sentence: [7, 8],
+              sentence: [7, 12],
             },
+            { question: "Did both children enjoy the circus?", answer: true, sentence: [11, 12] },
             {
-              question: "Where did they sit at the circus?",
-              options: ["right at the front", "right at the back", "in the middle"],
+              question: "How long after the circus do Liam and Sarah go home?",
+              options: ["the next day", "two days later", "a week later"],
               answer: 0,
-              sentence: 10,
+              sentence: [9, 14],
             },
-            { question: "Did Liam enjoy the circus in the end?", answer: true, sentence: [7, 12] },
-            { question: "Does Sarah want to go home without a dog?", answer: false, sentence: 14 },
           ],
         },
       ],
@@ -3225,9 +3219,9 @@ export const unit9: Unit = {
           questions: [
             {
               question: "When did Marek bake the cake?",
-              options: ["on Thursday evening", "on Friday morning", "on Saturday morning"],
+              options: ["the evening before the dinner", "the morning of the dinner", "two days before the dinner"],
               answer: 0,
-              sentence: 3,
+              sentence: [1, 3],
             },
             {
               question: "How long after everything was ready did Veronika arrive?",
@@ -3235,20 +3229,9 @@ export const unit9: Unit = {
               answer: 0,
               sentence: [6, 8],
             },
-            { question: "Did Lucia stay for dinner?", answer: false, sentence: 10 },
-            { question: "Did Veronika have two pieces of cake?", answer: true, sentence: 12 },
-            {
-              question: "What did Veronika answer Marek?",
-              options: ["Yes, but he must cook for her every Friday.", "No.", "That she would think about it."],
-              answer: 0,
-              sentence: [15, 16],
-            },
-            {
-              question: "Why did Marek phone Grandma Helena on Saturday?",
-              options: ["to tell her the cake from her recipe was excellent", "to ask how to bake the cake", "to tell her that Veronika hadn't come"],
-              answer: 0,
-              sentence: [2, 17],
-            },
+            { question: "Did Lucia leave before Veronika arrived?", answer: false, sentence: [8, 10] },
+            { question: "Does Veronika want more Friday evenings like this one?", answer: true, sentence: [1, 16] },
+            { question: "Did Marek phone Grandma Helena on the day after the dinner?", answer: true, sentence: [1, 17] },
           ],
           glosses: [
             { sk: "chladničky", en: "(into the) fridge" },

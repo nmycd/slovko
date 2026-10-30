@@ -1530,32 +1530,18 @@
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions": {
     "en": [
-      "Which animals does Sarah like best?",
+      "Did Liam wait for the lion longer than Sarah took photos of the monkeys?",
       "Why did Liam go to the giraffes and the elephants?",
-      "Why did Liam change his mind about the circus?",
-      "Where did they sit at the circus?",
-      "Did Liam enjoy the circus in the end?",
-      "Does Sarah want to go home without a dog?"
+      "How did Liam feel about the circus, first and at the end?",
+      "Did both children enjoy the circus?",
+      "How long after the circus do Liam and Sarah go home?"
     ],
     "t": [
-      "რომელი ცხოველები უყვარს სარას ყველაზე მეტად?",
+      "ლიამი ლომს უფრო დიდხანს ელოდა, ვიდრე სარა მაიმუნებს უღებდა ფოტოებს?",
       "რატომ წავიდა ლიამი ჟირაფებთან და სპილოებთან?",
-      "რატომ შეიცვალა ლიამმა აზრი ცირკზე?",
-      "ცირკში სად ისხდნენ?",
-      "ბოლოს ლიამს ცირკი მოეწონა?",
-      "სარას უნდა სახლში ძაღლის გარეშე წასვლა?"
-    ]
-  },
-  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.0.options": {
-    "en": [
-      "monkeys",
-      "lions",
-      "elephants"
-    ],
-    "t": [
-      "მაიმუნები",
-      "ლომები",
-      "სპილოები"
+      "რას ფიქრობდა ლიამი ცირკზე თავიდან და ბოლოს?",
+      "ორივე ბავშვს მოეწონა ცირკი?",
+      "ცირკის შემდეგ როდის მიდიან ლიამი და სარა სახლში?"
     ]
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.1.options": {
@@ -1570,24 +1556,26 @@
   },
   "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.2.options": {
     "en": [
-      "This circus has no animals.",
-      "There were no tickets for Saturday."
+      "He didn't want to go, but found it exciting.",
+      "He didn't want to go, and found it boring.",
+      "He wanted to go, and found it exciting."
     ],
     "t": [
-      "ამ ცირკში ცხოველები არ არიან.",
-      "შაბათისთვის ბილეთები აღარ იყო."
+      "წასვლა არ უნდოდა, მაგრამ ამაღელვებელი აღმოჩნდა.",
+      "წასვლა არ უნდოდა და მოსაწყენი აღმოჩნდა.",
+      "წასვლა უნდოდა და ამაღელვებელი აღმოჩნდა."
     ]
   },
-  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.3.options": {
+  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.questions.4.options": {
     "en": [
-      "right at the front",
-      "right at the back",
-      "in the middle"
+      "the next day",
+      "two days later",
+      "a week later"
     ],
     "t": [
-      "სულ წინ",
-      "სულ უკან",
-      "შუაში"
+      "მეორე დღეს",
+      "ორი დღის შემდეგ",
+      "ერთი კვირის შემდეგ"
     ]
   },
   "a2-u9-l7.titleEn": {
@@ -4519,30 +4507,28 @@
     "en": [
       "When did Marek bake the cake?",
       "How long after everything was ready did Veronika arrive?",
-      "Did Lucia stay for dinner?",
-      "Did Veronika have two pieces of cake?",
-      "What did Veronika answer Marek?",
-      "Why did Marek phone Grandma Helena on Saturday?"
+      "Did Lucia leave before Veronika arrived?",
+      "Does Veronika want more Friday evenings like this one?",
+      "Did Marek phone Grandma Helena on the day after the dinner?"
     ],
     "t": [
       "როდის გამოაცხო მარეკმა ნამცხვარი?",
       "როცა ყველაფერი მზად იყო, რამდენი ხნის შემდეგ მოვიდა ვერონიკა?",
-      "ლუცია ვახშამზე დარჩა?",
-      "ვერონიკამ ორი ნაჭერი ნამცხვარი შეჭამა?",
-      "რა უპასუხა ვერონიკამ მარეკს?",
-      "რატომ დაურეკა მარეკმა შაბათს ბებია ჰელენას?"
+      "ლუცია ვერონიკას მოსვლამდე წავიდა?",
+      "ვერონიკას უნდა, რომ ასეთი პარასკევის საღამოები კიდევ იყოს?",
+      "მარეკმა ბებია ჰელენას ვახშმის მეორე დღეს დაურეკა?"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.0.options": {
     "en": [
-      "on Thursday evening",
-      "on Friday morning",
-      "on Saturday morning"
+      "the evening before the dinner",
+      "the morning of the dinner",
+      "two days before the dinner"
     ],
     "t": [
-      "ხუთშაბათს საღამოს",
-      "პარასკევს დილით",
-      "შაბათს დილით"
+      "ვახშმის წინა საღამოს",
+      "ვახშმის დღეს, დილით",
+      "ვახშამამდე ორი დღით ადრე"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.1.options": {
@@ -4555,30 +4541,6 @@
       "საათნახევრის შემდეგ",
       "ნახევარი საათის შემდეგ",
       "ორი საათის შემდეგ"
-    ]
-  },
-  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.4.options": {
-    "en": [
-      "Yes, but he must cook for her every Friday.",
-      "No.",
-      "That she would think about it."
-    ],
-    "t": [
-      "კი, მაგრამ ყოველ პარასკევს მისთვის ვახშამი უნდა მოამზადოს.",
-      "არა.",
-      "რომ ამაზე დაფიქრდება."
-    ]
-  },
-  "a2-u9-citanie-vecera.read-vecera-u-mareka.questions.5.options": {
-    "en": [
-      "to tell her the cake from her recipe was excellent",
-      "to ask how to bake the cake",
-      "to tell her that Veronika hadn't come"
-    ],
-    "t": [
-      "უნდოდა ეთქვა, რომ მისი რეცეპტით გამომცხვარი ნამცხვარი ძალიან გემრიელი იყო",
-      "უნდოდა ეკითხა, როგორ გამოეცხო ნამცხვარი",
-      "უნდოდა ეთქვა, რომ ვერონიკა არ მოვიდა"
     ]
   },
   "a2-u9-citanie-vecera.read-vecera-u-mareka.glosses": {

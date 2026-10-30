@@ -2747,23 +2747,21 @@
   },
   "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions": {
     "en": [
-      "Did pani Bednárová come to the party?",
       "Why did Tomáš go home before the others?",
-      "Was pani Bednárová asleep before she came to the door?",
-      "What would the girls have done if they'd known she was asleep?",
+      "Was Tomáš still at the party when pani Bednárová came to the door?",
       "Who apologised to whom, and how?",
-      "Who is the advice at the end of the article for?"
+      "Had pani Bednárová forgiven the girls by the time she answered Emma's letter?",
+      "Which tip at the end comes from something that went well for the girls?"
     ],
     "t": [
-      "Bednarova xonim bazmga keldimi?",
       "Nega Tomash boshqalardan oldin uyiga ketdi?",
-      "Bednarova xonim eshik oldiga kelishidan oldin uxlayotgan edimi?",
-      "Qizlar uning uxlayotganini bilganlarida nima qilgan boʻlardi?",
+      "Bednarova xonim eshik oldiga kelganida Tomash hali bazmda edimi?",
       "Kim kimdan va qanday uzr soʻradi?",
-      "Maqola oxiridagi maslahat kimlar uchun?"
+      "Emmaning xatiga javob yozganida Bednarova xonim qizlarni kechirgan edimi?",
+      "Oxiridagi qaysi maslahat qizlarda yaxshi natija bergan ishdan kelib chiqqan?"
     ]
   },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.1.options": {
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.0.options": {
     "en": [
       "Lucia said something to him that she shouldn't have.",
       "Pani Bednárová sent the guests home.",
@@ -2775,19 +2773,7 @@
       "Bazm tugagan edi."
     ]
   },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.3.options": {
-    "en": [
-      "turned the music down earlier",
-      "not invited her at all",
-      "had the party in a bar"
-    ],
-    "t": [
-      "musiqani ertaroq pasaytirgan boʻlardi",
-      "uni umuman taklif qilmagan boʻlardi",
-      "bazmni barda oʻtkazgan boʻlardi"
-    ]
-  },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.4.options": {
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.2.options": {
     "en": [
       "Lucia texted Tomáš, and Emma wrote pani Bednárová a letter.",
       "Tomáš texted Lucia, and Lucia wrote pani Bednárová a letter.",
@@ -2799,16 +2785,16 @@
       "Lusiya Tomashga xat yozdi, Emma esa Bednarova xonimga SMS yozdi."
     ]
   },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.5.options": {
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.4.options": {
     "en": [
-      "students who live in rented flats",
-      "landladies and landlords",
-      "people who don't like parties"
+      "apologise, best by letter",
+      "turn the music down after ten",
+      "don't dance with a glass of red wine"
     ],
     "t": [
-      "ijaradagi kvartiralarda yashaydigan talabalar",
-      "uy egalari",
-      "bazmni yoqtirmaydigan odamlar"
+      "uzr soʻrang, yaxshisi xat bilan",
+      "soat oʻndan keyin musiqani pasaytiring",
+      "qoʻlingizda qizil vino bilan raqsga tushmang"
     ]
   },
   "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.glosses": {
@@ -6005,68 +5991,56 @@
   },
   "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions": {
     "en": [
-      "Why does Emma write pani Bednárová a letter, not an e-mail?",
-      "Why would Emma's mum like a recipe from pani Bednárová?",
-      "How did Emma's mum feel about the dog?",
-      "Did Liam get the present he wanted?",
-      "According to Emma, is English simpler than Slovak when it comes to ty and vy?",
-      "Emma says ty to Mr Hudák now. Why will she still say vy to pani Bednárová?"
+      "How does Christmas in Emma's family compare with a Slovak one?",
+      "Was Emma's mum as happy about the dog at first as Sarah was?",
+      "Does Emma's mum now like both pani Bednárová's biscuits and the new dog?",
+      "Which of Emma's brother and sister got the present they wanted?",
+      "Which of Mr Hudák and pani Bednárová does Emma now speak to informally?"
     ],
     "t": [
-      "Nega Emma Bednarova xonimga elektron xat emas, oddiy xat yozadi?",
-      "Nega Emmaning oyisi Bednarova xonimdan retsept olishni xohlaydi?",
-      "Emmaning oyisi itga qanday munosabatda boʻldi?",
-      "Liam xohlagan sovgʻasini oldimi?",
-      "Emmaning fikricha, ty va vy masalasida ingliz tili slovak tilidan soddaroqmi?",
-      "Emma endi janob Hudakka ty deydi. Nega u Bednarova xonimga baribir vy deydi?"
+      "Emmaning oilasidagi Rojdestvo slovaklarnikidan nimasi bilan farq qiladi?",
+      "Avvaliga Emmaning oyisi ham itdan Sara kabi xursand boʻldimi?",
+      "Emmaning oyisiga endi Bednarova xonimning pechenyesi ham, yangi it ham yoqadimi?",
+      "Emmaning ukasi va singlisidan qaysi biri xohlagan sovgʻasini oldi?",
+      "Emma endi janob Hudak va Bednarova xonimdan qaysi biri bilan «sen» deb gaplashadi?"
     ]
   },
   "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.0.options": {
     "en": [
-      "Pani Bednárová has no e-mail.",
-      "Emma has no internet in Dublin.",
-      "A letter is more polite."
+      "a different day and food, but the family together",
+      "the same day and food, but the family apart",
+      "the same day, different food, and the family together"
     ],
     "t": [
-      "Bednarova xonimning elektron pochtasi yoʻq.",
-      "Emmaning Dublinda interneti yoʻq.",
-      "Xat xushmuomalaroq."
+      "kuni va taomi boshqa, lekin oila birga",
+      "kuni va taomi bir xil, lekin oila alohida",
+      "kuni bir xil, taomi boshqa va oila birga"
     ]
   },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.1.options": {
+  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.3.options": {
     "en": [
-      "She liked the Christmas biscuits Emma brought.",
-      "She wants to bake something for the dog.",
-      "Pani Bednárová offered it in her note."
+      "only Sarah",
+      "only Liam",
+      "both of them",
+      "neither of them"
     ],
     "t": [
-      "Emma olib kelgan Rojdestvo pechenyesi unga yoqdi.",
-      "U it uchun biror narsa pishirmoqchi.",
-      "Bednarova xonim buni oʻz xatida taklif qilgan."
+      "faqat Sara",
+      "faqat Liam",
+      "ikkalasi ham",
+      "hech biri"
     ]
   },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.2.options": {
+  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.4.options": {
     "en": [
-      "Worried at first, desperate after the first night, fond of it now.",
-      "Thrilled at first, and desperate now.",
-      "Desperate at first, and she still doesn't like it."
+      "only Mr Hudák",
+      "only pani Bednárová",
+      "both of them"
     ],
     "t": [
-      "Avval xavotirda edi, birinchi kechadan keyin nima qilishini bilmay qoldi, endi uni yaxshi koʻradi.",
-      "Avval behad xursand edi, endi esa nima qilishini bilmaydi.",
-      "Avval nima qilishini bilmay qoldi va hali ham uni yoqtirmaydi."
-    ]
-  },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.5.options": {
-    "en": [
-      "It's the older person who suggests saying ty.",
-      "Pani Bednárová is her landlady, not a friend.",
-      "She says ty only to people at work."
-    ],
-    "t": [
-      "Sensirashni yoshi kattarogʻi taklif qiladi.",
-      "Bednarova xonim — uning doʻsti emas, uy egasi.",
-      "U faqat ishxonadagilarga ty deydi."
+      "faqat janob Hudak bilan",
+      "faqat Bednarova xonim bilan",
+      "ikkalasi bilan ham"
     ]
   },
   "b1-u3-opakovanie.titleEn": {

@@ -1199,22 +1199,7 @@ export const unit6: Unit = {
           ],
           questions: [
             {
-              question: "When did the rent reach pani Bednárová's account?",
-              options: [
-                "On the 3rd, before the day Emma had given her.",
-                "On the 5th, just as Emma had said.",
-                "It hasn't arrived yet.",
-              ],
-              answer: 0,
-              sentence: 6,
-            },
-            {
-              question: "Now that the rent has come early, has pani Bednárová stopped worrying about her money in the bank?",
-              answer: false,
-              sentence: [6, 7],
-            },
-            {
-              question: "Why is a repairman coming to the girls' flat?",
+              question: "Why is a repairman coming for Emma's washing machine?",
               options: [
                 "Pán Bednár looked at the washing machine, but this time he couldn't fix it.",
                 "Pán Bednár hasn't had time to look at the washing machine.",
@@ -1223,13 +1208,18 @@ export const unit6: Unit = {
               answer: 0,
               sentence: [9, 10],
             },
-            {
-              question: "Who will pay for the repair, and how?",
-              options: ["Pani Bednárová, in cash.", "Pani Bednárová, by bank transfer.", "Emma and Lucia, by bank transfer."],
-              answer: 0,
-              sentence: 12,
-            },
+            { question: "Does Emma need to be at home for the repair, or pay for it?", answer: false, sentence: [10, 11, 12] },
             { question: "Is the recipe in the attachment meant for Emma's mum?", answer: true, sentence: [13, 14] },
+            {
+              question: "How is pani Bednárová getting on with e-mail and internet banking?",
+              options: [
+                "She does it on her own now, but isn't sure of it yet.",
+                "She still needs Emma to do it for her.",
+                "She does it on her own now and is quite sure of it.",
+              ],
+              answer: 0,
+              sentence: [1, 5, 7, 15],
+            },
             {
               question: "What does pani Bednárová's husband think about e-mail?",
               options: [
@@ -4430,6 +4420,7 @@ export const unit6: Unit = {
           ],
           questions: [
             { question: "Did Emma take the contract because she had no other choice?", answer: false, sentence: [5, 6] },
+            { question: "Will Emma take her state exams before she starts working full time?", answer: true, sentence: [4, 8] },
             {
               question: "In what order did things happen for Marek?",
               options: [
@@ -4441,35 +4432,30 @@ export const unit6: Unit = {
               sentence: [13, 15, 16],
             },
             {
-              question: "What is Marek ready to do without that Emma said she needed?",
-              options: [
-                "Security: a salary every month and paid holidays.",
-                "Freedom to set his own working hours.",
-                "Help with the business plan.",
-              ],
+              question: "Emma says she needs something that Marek is ready to do without. What is it?",
+              options: ["the security of a salary every month", "the freedom to set her own hours", "help with a business plan"],
               answer: 0,
               sentence: [7, 18],
             },
-            { question: "Will Emma and Lucia be able to walk to the bistro?", answer: true, sentence: 19 },
             {
               question: "How has Veronika's attitude to the bistro changed?",
               options: [
-                "She had doubts at first; now she has accepted it and tries out recipes with Marek.",
-                "She was thrilled at first; now she has doubts.",
-                "She had doubts at first, and she still won't hear of it.",
+                "She had doubts at first, but now she accepts it.",
+                "She was thrilled at first, but now she has doubts.",
+                "She had doubts at first, and she still has them.",
               ],
               answer: 0,
               sentence: [12, 20],
             },
             {
-              question: "Which of the two does Lucia think made the better choice?",
+              question: "Why does Lucia write about Emma and Marek?",
               options: [
-                "Both of them: each knows what they need.",
-                "Emma, because she'll have security.",
-                "Marek, because he'll be his own boss.",
+                "They chose differently, and her readers face the same choice.",
+                "They chose the same way, and she thinks her readers should too.",
+                "Marek chose better, and she wants her readers to do the same.",
               ],
               answer: 0,
-              sentence: 22,
+              sentence: [0, 2, 22, 23],
             },
           ],
           glosses: [{ sk: "rozbehne", en: "will get going, will start doing well (rozbehnúť sa, of a business)" }],

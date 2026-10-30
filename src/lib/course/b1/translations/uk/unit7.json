@@ -2319,17 +2319,17 @@
   "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions": {
     "en": [
       "When did Marek get to the gallery?",
-      "Where is babka Helena in her portrait?",
-      "Why did pán Kováč's face seem familiar to the young student?",
+      "Was babka Helena's portrait taken in Bratislava?",
       "Modern art means nothing to babka Helena. Did she like any of the young painter's paintings?",
-      "Can you see the exhibition on a Monday?"
+      "Who in the article wants to do what the young painter does?",
+      "Why does the magazine write about the opening?"
     ],
     "t": [
       "Коли Марек прийшов до галереї?",
-      "Де бабуся Гелена на своєму портреті?",
-      "Чому обличчя пана Ковача здалося молодій студентці знайомим?",
+      "Портрет бабусі Гелени знімали в Братиславі?",
       "Сучасне мистецтво бабусі Гелені нічого не каже. Їй сподобалася якась картина молодого художника?",
-      "Виставку можна подивитися в понеділок?"
+      "Хто в статті хоче займатися тим самим, що й молодий художник?",
+      "Навіщо журнал пише про вернісаж?"
     ]
   },
   "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.0.options": {
@@ -2344,28 +2344,28 @@
       "о пів на сьому"
     ]
   },
-  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.1.options": {
+  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.3.options": {
     "en": [
-      "In her kitchen, with a big spoon in her hand.",
-      "In her garden, with a book in her hand.",
-      "In front of the gallery."
+      "Samko",
+      "babka Helena",
+      "the young student"
     ],
     "t": [
-      "У своїй кухні, з великою ложкою в руці.",
-      "У своєму саду, з книжкою в руці.",
-      "Перед галереєю."
+      "Самко",
+      "бабуся Гелена",
+      "молода студентка"
     ]
   },
-  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.2.options": {
+  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.4.options": {
     "en": [
-      "She had lived in the dorm where he worked as the porter.",
-      "He had been her teacher in her first year.",
-      "He had been the porter at the gallery."
+      "To invite readers to a colleague's exhibition that is still on.",
+      "To tell readers about a colleague's exhibition that has closed.",
+      "To invite readers to a young painter's first exhibition."
     ],
     "t": [
-      "Вона жила в гуртожитку, де він працював вахтером.",
-      "Він був її викладачем на першому курсі.",
-      "Він був вахтером у галереї."
+      "Щоб запросити читачів на виставку колеги, яка ще триває.",
+      "Щоб розповісти читачам про виставку колеги, яка вже закрилася.",
+      "Щоб запросити читачів на першу виставку молодого художника."
     ]
   },
   "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.glosses": {
@@ -5441,56 +5441,54 @@
   },
   "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions": {
     "en": [
-      "Who was nervous before the premiere?",
-      "Who drank the glass of champagne that Tomáš bought for Bara?",
+      "How did the premiere go for Bara?",
       "How did Tomáš's view of ballet change?",
-      "Does Bara think you need formal clothes for the theatre?",
-      "According to Bara, is a student ticket at her theatre cheaper than a cinema ticket?",
+      "What does Bara say about what to wear to the theatre?",
+      "Does Bara agree that theatre tickets are too expensive for young people?",
       "Will Bara's theatre do something that the young people in Lucia's poll suggested?"
     ],
     "t": [
-      "Хто нервував перед прем'єрою?",
-      "Хто випив келих шампанського, який Томаш купив для Бари?",
+      "Як пройшла прем'єра для Бари?",
       "Як змінилося ставлення Томаша до балету?",
-      "Бара вважає, що до театру потрібен святковий одяг?",
-      "Студентський квиток у театрі Бари, за її словами, дешевший за квиток у кіно?",
+      "Що Бара каже про те, що вдягнути до театру?",
+      "Бара погоджується, що квитки до театру для молоді задорогі?",
       "Театр Бари зробить щось із того, що запропонувала молодь в опитуванні Луції?"
     ]
   },
   "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.0.options": {
     "en": [
-      "Bara, but not the dancers.",
-      "The dancers, but not Bara.",
-      "Both Bara and the dancers."
+      "She was nervous before it, but it went very well.",
+      "She was calm before it, and it went very well.",
+      "She was nervous before it, and the audience didn't like it."
     ],
     "t": [
-      "Бара, але не танцівники.",
-      "Танцівники, але не Бара.",
-      "І Бара, і танцівники."
+      "Перед нею вона нервувала, але все вийшло дуже добре.",
+      "Перед нею вона була спокійна, і все вийшло дуже добре.",
+      "Перед нею вона нервувала, і глядачам не сподобалося."
     ]
   },
   "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.1.options": {
     "en": [
-      "Tomáš himself, because Bara doesn't drink before the second act.",
-      "Lucia, because Bara doesn't drink before the second act.",
-      "Bara, because she was nervous before the second act."
+      "He said ballet bored him, but then he wanted to see more.",
+      "He looked forward to it, but then the show bored him.",
+      "He said ballet bored him, and the show bored him too."
     ],
     "t": [
-      "Сам Томаш, бо Бара не п'є перед другою дією.",
-      "Луція, бо Бара не п'є перед другою дією.",
-      "Бара, бо нервувала перед другою дією."
+      "Казав, що балет йому нецікавий, а потім захотів побачити ще.",
+      "Він чекав на балет із нетерпінням, але потім вистава йому набридла.",
+      "Казав, що балет йому нецікавий, і вистава йому теж набридла."
     ]
   },
   "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.2.options": {
     "en": [
-      "Before the show he said it bored him; the next day he asked about the next premiere.",
-      "He looked forward to it, but the show bored him.",
-      "It bored him before the show, and it still bores him."
+      "Something elegant is enough, and T-shirts were fine at the premiere.",
+      "Dress as for a wedding; T-shirts aren't welcome.",
+      "Wear black, as the orchestra does, even in summer."
     ],
     "t": [
-      "Перед виставою казав, що балет йому нецікавий, а наступного дня спитав про наступну прем'єру.",
-      "Він чекав на балет із нетерпінням, але вистава йому набридла.",
-      "Балет був йому нецікавий до вистави і нецікавий досі."
+      "Досить чогось елегантного; футболки на прем'єрі нікому не заважали.",
+      "Одягтися як на весілля; футболки там недоречні.",
+      "Вдягати чорне, як оркестр, навіть улітку."
     ]
   },
   "b1-u7-l26.titleEn": {

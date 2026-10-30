@@ -1917,68 +1917,56 @@
   },
   "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions": {
     "en": [
-      "Tomáš is an Aries. Will he get some good news on Monday?",
-      "Emma is a Taurus. What should she be careful with next week?",
-      "Lucia is a Cancer. Does her horoscope tell her to work more?",
-      "Who will Leos meet on Saturday?",
-      "Which sign will have a lot of work next week?",
+      "Tomáš is an Aries and Lucia a Cancer. Whose horoscope tells them to rest more?",
+      "Which two signs are told how their week at work will go?",
+      "Is Taurus the only sign told to be careful with money?",
+      "Are Leos and Aquarians both told something about a friend?",
       "Which two signs get advice about Friday?"
     ],
     "t": [
-      "ტომაში ვერძია. ორშაბათს კარგ ამბავს მიიღებს?",
-      "ემა კუროა. მომავალ კვირას რას უნდა გაუფრთხილდეს?",
-      "ლუცია კირჩხიბია. ჰოროსკოპი ურჩევს, რომ მეტი იმუშაოს?",
-      "ვის შეხვდებიან ლომები შაბათს?",
-      "რომელ ნიშანს ექნება მომავალ კვირას ბევრი საქმე?",
+      "ტომაში ვერძია, ლუცია კი — კირჩხიბი. ვისი ჰოროსკოპი ურჩევს მეტ დასვენებას?",
+      "რომელ ორ ნიშანს ეუბნება ჰოროსკოპი, როგორი კვირა ექნებათ სამსახურში?",
+      "მხოლოდ კუროს ურჩევს ჰოროსკოპი, რომ ფულს გაუფრთხილდეს?",
+      "ლომებსაც და მერწყულებსაც ეუბნება ჰოროსკოპი რამეს მეგობრის შესახებ?",
       "რომელი ორი ნიშანი იღებს რჩევას პარასკევთან დაკავშირებით?"
+    ]
+  },
+  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.0.options": {
+    "en": [
+      "only Lucia's",
+      "only Tomáš's",
+      "both of theirs",
+      "neither"
+    ],
+    "t": [
+      "მხოლოდ ლუციასი",
+      "მხოლოდ ტომაშისა",
+      "ორივესი",
+      "არცერთისა"
     ]
   },
   "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.1.options": {
     "en": [
-      "money",
-      "sweet talk",
-      "coffee"
+      "Aries and Scorpio",
+      "Aries and Leo",
+      "Scorpio and Pisces"
     ],
     "t": [
-      "ფულს",
-      "ტკბილ სიტყვებს",
-      "ყავას"
-    ]
-  },
-  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.3.options": {
-    "en": [
-      "an old friend",
-      "their family",
-      "a new friend"
-    ],
-    "t": [
-      "ძველ მეგობარს",
-      "თავიანთ ოჯახს",
-      "ახალ მეგობარს"
+      "ვერძსა და მორიელს",
+      "ვერძსა და ლომს",
+      "მორიელსა და თევზებს"
     ]
   },
   "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.4.options": {
     "en": [
-      "Scorpio",
-      "Aries",
-      "Libra"
-    ],
-    "t": [
-      "მორიელს",
-      "ვერძს",
-      "სასწორს"
-    ]
-  },
-  "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.questions.5.options": {
-    "en": [
       "Sagittarius and Pisces",
-      "Aries and Leo",
-      "Scorpio and Libra"
+      "Sagittarius and Aries",
+      "Pisces and Leo"
     ],
     "t": [
       "მშვილდოსანი და თევზები",
-      "ვერძი და ლომი",
-      "მორიელი და სასწორი"
+      "მშვილდოსანი და ვერძი",
+      "თევზები და ლომი"
     ]
   },
   "a2-u10-citanie-horoskop.read-horoskop-na-buduci-tyzden.glosses": {
@@ -3106,17 +3094,17 @@
   "a2-u10-citanie-stare-fotky.read-stare-fotky.questions": {
     "en": [
       "How have things changed between Emma and Mr Kováč?",
-      "Was Emma's bruise gone the next day?",
-      "At Christmas, did Lucia's dad eat three pieces of carp?",
-      "What good came of Marek's broken arm?",
+      "Did Emma spend Christmas with Lucia's family?",
+      "Which two photos show someone who got hurt?",
+      "Did Marek meet Veronika before he broke his arm?",
       "Why did Emma decide to stay another year?",
       "When will Emma and Lucia sign the contract?"
     ],
     "t": [
       "როგორ შეიცვალა ემასა და ბატონ კოვაჩს შორის ურთიერთობა?",
-      "მეორე დღეს ემას სილურჯე უკვე გამქრალი იყო?",
-      "შობაზე ლუციას მამამ კობრის სამი ნაჭერი შეჭამა?",
-      "რა კარგი მოჰყვა მარეკის მოტეხილ ხელს?",
+      "ემამ შობა ლუციას ოჯახთან ერთად გაატარა?",
+      "რომელი ორი ფოტო აჩვენებს ვინმეს, ვინც დაშავდა?",
+      "მარეკმა ვერონიკა ხელის მოტეხვამდე გაიცნო?",
       "რატომ გადაწყვიტა ემამ კიდევ ერთი წლით დარჩენა?",
       "როდის მოაწერენ ემა და ლუცია ხელს ხელშეკრულებას?"
     ]
@@ -3133,16 +3121,16 @@
       "ისევ ვერ უგებს."
     ]
   },
-  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.3.options": {
+  "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.2.options": {
     "en": [
-      "He met Veronika.",
-      "He met Liam and Sarah.",
-      "He went to Žilina for Christmas."
+      "the ice rink and Marek in plaster",
+      "the ice rink and the festival",
+      "Christmas and Marek in plaster"
     ],
     "t": [
-      "ვერონიკა გაიცნო.",
-      "ლიამი და სარა გაიცნო.",
-      "შობაზე ჟილინაში წავიდა."
+      "საციგურაო მოედანი და მარეკი თაბაშირიანი ხელით",
+      "საციგურაო მოედანი და ფესტივალი",
+      "შობა და მარეკი თაბაშირიანი ხელით"
     ]
   },
   "a2-u10-citanie-stare-fotky.read-stare-fotky.questions.4.options": {

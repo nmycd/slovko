@@ -2306,17 +2306,17 @@
   "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions": {
     "en": [
       "When did Marek get to the gallery?",
-      "Where is babka Helena in her portrait?",
-      "Why did pán Kováč's face seem familiar to the young student?",
+      "Was babka Helena's portrait taken in Bratislava?",
       "Modern art means nothing to babka Helena. Did she like any of the young painter's paintings?",
-      "Can you see the exhibition on a Monday?"
+      "Who in the article wants to do what the young painter does?",
+      "Why does the magazine write about the opening?"
     ],
     "t": [
       "Marek galereyaga qachon yetib keldi?",
-      "Helena buvi portretida qayerda turibdi?",
-      "Nega janob Kovachning yuzi yosh talaba qizga tanish tuyuldi?",
+      "Helena buvining portreti Bratislavada suratga olinganmi?",
       "Zamonaviy sanʼat Helena buviga hech narsa anglatmaydi. Yosh rassomning rasmlaridan birortasi unga yoqdimi?",
-      "Koʻrgazmani dushanba kuni koʻrish mumkinmi?"
+      "Maqolada kim yosh rassom qiladigan ishni qilishni xohlaydi?",
+      "Nega jurnal koʻrgazma ochilishi haqida yozadi?"
     ]
   },
   "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.0.options": {
@@ -2331,28 +2331,28 @@
       "soat olti yarimda"
     ]
   },
-  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.1.options": {
+  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.3.options": {
     "en": [
-      "In her kitchen, with a big spoon in her hand.",
-      "In her garden, with a book in her hand.",
-      "In front of the gallery."
+      "Samko",
+      "babka Helena",
+      "the young student"
     ],
     "t": [
-      "Oshxonasida, qoʻlida katta qoshiq bilan.",
-      "Bogʻida, qoʻlida kitob bilan.",
-      "Galereya oldida."
+      "Samko",
+      "Helena buvi",
+      "yosh talaba qiz"
     ]
   },
-  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.2.options": {
+  "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.questions.4.options": {
     "en": [
-      "She had lived in the dorm where he worked as the porter.",
-      "He had been her teacher in her first year.",
-      "He had been the porter at the gallery."
+      "To invite readers to a colleague's exhibition that is still on.",
+      "To tell readers about a colleague's exhibition that has closed.",
+      "To invite readers to a young painter's first exhibition."
     ],
     "t": [
-      "U janob Kovach qorovul boʻlib ishlagan yotoqxonada yashagan.",
-      "U birinchi kursda uning oʻqituvchisi boʻlgan.",
-      "U galereyada qorovul boʻlib ishlagan."
+      "Oʻquvchilarni hamkasbining hali davom etayotgan koʻrgazmasiga taklif qilish uchun.",
+      "Oʻquvchilarga hamkasbining yopilgan koʻrgazmasi haqida aytib berish uchun.",
+      "Oʻquvchilarni yosh rassomning birinchi koʻrgazmasiga taklif qilish uchun."
     ]
   },
   "b1-u7-citanie-ludia-ktorych-pozname.read-ludia-ktorych-pozname.glosses": {
@@ -5413,56 +5413,54 @@
   },
   "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions": {
     "en": [
-      "Who was nervous before the premiere?",
-      "Who drank the glass of champagne that Tomáš bought for Bara?",
+      "How did the premiere go for Bara?",
       "How did Tomáš's view of ballet change?",
-      "Does Bara think you need formal clothes for the theatre?",
-      "According to Bara, is a student ticket at her theatre cheaper than a cinema ticket?",
+      "What does Bara say about what to wear to the theatre?",
+      "Does Bara agree that theatre tickets are too expensive for young people?",
       "Will Bara's theatre do something that the young people in Lucia's poll suggested?"
     ],
     "t": [
-      "Premyeradan oldin kim hayajonlangan edi?",
-      "Tomash Bara uchun olgan bir qadah shampanni kim ichdi?",
+      "Bara uchun premyera qanday oʻtdi?",
       "Tomashning baletga munosabati qanday oʻzgardi?",
-      "Bara teatrga rasmiy kiyim kerak deb hisoblaydimi?",
-      "Baraning aytishicha, uning teatrida talaba chiptasi kino chiptasidan arzonmi?",
+      "Bara teatrga nima kiyish haqida nima deydi?",
+      "Teatr chiptalari yoshlar uchun juda qimmat, degan fikrga Bara qoʻshiladimi?",
       "Baraning teatri Lusiyaning soʻrovnomasidagi yoshlar taklif qilgan narsani qiladimi?"
     ]
   },
   "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.0.options": {
     "en": [
-      "Bara, but not the dancers.",
-      "The dancers, but not Bara.",
-      "Both Bara and the dancers."
+      "She was nervous before it, but it went very well.",
+      "She was calm before it, and it went very well.",
+      "She was nervous before it, and the audience didn't like it."
     ],
     "t": [
-      "Bara, lekin raqqoslar emas.",
-      "Raqqoslar, lekin Bara emas.",
-      "Bara ham, raqqoslar ham."
+      "Oldin hayajonlangan edi, lekin premyera juda yaxshi oʻtdi.",
+      "Oldin xotirjam edi va premyera juda yaxshi oʻtdi.",
+      "Oldin hayajonlangan edi va premyera tomoshabinlarga yoqmadi."
     ]
   },
   "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.1.options": {
     "en": [
-      "Tomáš himself, because Bara doesn't drink before the second act.",
-      "Lucia, because Bara doesn't drink before the second act.",
-      "Bara, because she was nervous before the second act."
+      "He said ballet bored him, but then he wanted to see more.",
+      "He looked forward to it, but then the show bored him.",
+      "He said ballet bored him, and the show bored him too."
     ],
     "t": [
-      "Tomashning oʻzi, chunki Bara ikkinchi aktdan oldin ichmaydi.",
-      "Lusiya, chunki Bara ikkinchi aktdan oldin ichmaydi.",
-      "Bara, chunki u ikkinchi aktdan oldin hayajonlangan edi."
+      "Balet uni zeriktirishini aytgan edi, lekin keyin yana koʻrishni xohladi.",
+      "U baletni intiqlik bilan kutgan edi, lekin keyin spektakl uni zeriktirdi.",
+      "Balet uni zeriktirishini aytgan edi va spektakl ham uni zeriktirdi."
     ]
   },
   "b1-u7-citanie-pred-javiskom.read-pred-javiskom.questions.2.options": {
     "en": [
-      "Before the show he said it bored him; the next day he asked about the next premiere.",
-      "He looked forward to it, but the show bored him.",
-      "It bored him before the show, and it still bores him."
+      "Something elegant is enough, and T-shirts were fine at the premiere.",
+      "Dress as for a wedding; T-shirts aren't welcome.",
+      "Wear black, as the orchestra does, even in summer."
     ],
     "t": [
-      "Spektakldan oldin balet uni zeriktirishini aytdi; ertasi kuni esa keyingi premyera haqida soʻradi.",
-      "U baletni intiqlik bilan kutdi, lekin spektakl uni zeriktirdi.",
-      "Spektakldan oldin ham balet uni zeriktirardi, hozir ham shunday."
+      "Biror nafis narsa kifoya, premyerada futbolkadagilar ham bemalol oʻtirdi.",
+      "Toʻyga borgandek kiyining; futbolkada kelish yaxshi emas.",
+      "Orkestr kabi qora kiyining, hatto yozda ham."
     ]
   },
   "b1-u7-l26.titleEn": {

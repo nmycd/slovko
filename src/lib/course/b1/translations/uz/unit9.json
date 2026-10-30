@@ -2797,68 +2797,54 @@
   },
   "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions": {
     "en": [
-      "How do the children get to school now?",
-      "Why do young families need fast internet, according to ujo Pavol?",
-      "Will people from the village have to pay for a place at the market?",
-      "What will the market change for the village?",
-      "What does ujo Pavol say about promises?",
-      "Does ujo Pavol want the voters to come to the meeting with questions?"
+      "What will the pavement change for the children?",
+      "Which of his plans does ujo Pavol give as help for young families?",
+      "Whom will the Saturday market help, as ujo Pavol describes it?",
+      "Is ujo Pavol careful about what he promises because the village has little money?",
+      "Does ujo Pavol promise to do whatever the voters ask for at the meeting?"
     ],
     "t": [
-      "Bolalar hozir maktabga qanday boradi?",
-      "Pavol togʻaning fikricha, yosh oilalarga tez internet nega kerak?",
-      "Qishloq aholisi bozordagi joy uchun pul toʻlashi kerakmi?",
-      "Bozor qishloq uchun nimani oʻzgartiradi?",
-      "Pavol togʻa vaʼdalar haqida nima deydi?",
-      "Pavol togʻa saylovchilar uchrashuvga savollar bilan kelishini xohlaydimi?"
+      "Piyodalar yoʻlagi bolalar uchun nimani oʻzgartiradi?",
+      "Pavol togʻa oʻz rejalaridan qaysilarini yosh oilalarga yordam sifatida keltiradi?",
+      "Pavol togʻaning taʼrifiga koʻra, shanba bozori kimga foyda keltiradi?",
+      "Pavol togʻa qishloqning puli kamligi uchun vaʼda berishda ehtiyotkorlik qilyaptimi?",
+      "Pavol togʻa saylovchilar uchrashuvda nima soʻrashsa, hammasini qilishga vaʼda beradimi?"
     ]
   },
   "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.0.options": {
     "en": [
-      "On foot, along a road with a lot of cars",
-      "On foot, along an old pavement",
-      "By car: their parents drive them"
+      "They'll still walk, but not on the road with the cars.",
+      "They'll walk to school instead of going by car.",
+      "Nothing new: there has been a pavement for years."
     ],
     "t": [
-      "Piyoda, mashinalar koʻp yuradigan yoʻl boʻylab",
-      "Piyoda, eski piyodalar yoʻlagi boʻylab",
-      "Mashinada: ularni ota-onalari olib boradi"
+      "Ular baribir piyoda yuradi, lekin mashinalar yuradigan yoʻldan emas.",
+      "Ular maktabga mashinada emas, piyoda boradi.",
+      "Hech narsa: piyodalar yoʻlagi yillardan beri bor."
     ]
   },
   "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.1.options": {
     "en": [
-      "Many parents now work from home.",
-      "Their children walk to school.",
-      "They sell vegetables at the market."
+      "The pavement and fast internet",
+      "Fast internet and the Saturday market",
+      "The Saturday market and lower taxes"
     ],
     "t": [
-      "Hozir koʻp ota-onalar uydan turib ishlaydi.",
-      "Ularning bolalari maktabga piyoda boradi.",
-      "Ular bozorda sabzavot sotadi."
+      "Piyodalar yoʻlagi va tez internet",
+      "Tez internet va shanba bozori",
+      "Shanba bozori va soliqlarni kamaytirish"
     ]
   },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.3.options": {
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.2.options": {
     "en": [
-      "People won't have to go to Žilina for all their shopping.",
-      "The village will earn money for its budget from the stalls.",
-      "Farmers from Žilina will come to sell their vegetables."
+      "villagers who sell and villagers who buy",
+      "villagers who sell, and the village budget",
+      "farmers from Žilina, and villagers who buy"
     ],
     "t": [
-      "Odamlar har bir xarid uchun Jilinaga borishlari shart boʻlmaydi.",
-      "Qishloq rastalardan byudjetiga pul ishlaydi.",
-      "Jilinadan fermerlar sabzavot sotgani keladi."
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.4.options": {
-    "en": [
-      "He doesn't want to promise things he can't keep.",
-      "He'll promise whatever the voters ask for at the meeting.",
-      "He promises to lower taxes."
-    ],
-    "t": [
-      "U bajara olmaydigan narsalarni vaʼda qilishni istamaydi.",
-      "U uchrashuvda saylovchilar nima soʻrasa, shuni vaʼda qiladi.",
-      "U soliqlarni kamaytirishni vaʼda qiladi."
+      "sotadigan va sotib oladigan qishloqdoshlarga",
+      "sotadigan qishloqdoshlarga va qishloq byudjetiga",
+      "jilinalik fermerlarga va sotib oladigan qishloqdoshlarga"
     ]
   },
   "b1-u9-citanie-vazeni-volici.read-vazeni-volici.glosses": {
@@ -4438,18 +4424,16 @@
   "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions": {
     "en": [
       "Why did Emma and teta Mirka have to go back home on Saturday morning?",
-      "How did ujo Pavol take his win?",
-      "Did pán Mikula congratulate ujo Pavol?",
-      "If eight of the people who voted for ujo Pavol had stayed at home, would he still have won?",
-      "What does Emma find strange?",
+      "Did the candidate who lost to ujo Pavol come to congratulate him?",
+      "Would ujo Pavol still have won if eight of his voters had done what Rasťo does at elections?",
+      "Why couldn't Emma vote, and why doesn't Rasťo?",
       "Why did Emma talk about the village election at the seminar?"
     ],
     "t": [
       "Nega Emma va Mirka yanga shanba kuni ertalab uyga qaytishlari kerak boʻldi?",
-      "Pavol togʻa gʻalabasini qanday qabul qildi?",
-      "Janob Mikula Pavol togʻani tabrikladimi?",
-      "Agar Pavol togʻaga ovoz berganlardan sakkiz kishi uyda qolganida, u baribir yutgan boʻlarmidi?",
-      "Emmaga nima gʻalati tuyuladi?",
+      "Pavol togʻaga yutqazgan nomzod uni tabriklagani keldimi?",
+      "Agar Pavol togʻaga ovoz berganlardan sakkiz kishi saylovda Rastyo kabi yoʻl tutganida, u baribir yutgan boʻlarmidi?",
+      "Nega Emma ovoz bera olmadi, Rastyo esa nega ovoz bermaydi?",
       "Nega Emma seminarda qishloqdagi saylov haqida gapirdi?"
     ]
   },
@@ -4465,31 +4449,19 @@
       "Emma ham ovoz bermoqchi edi va unga kartasi kerak edi."
     ]
   },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.1.options": {
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.3.options": {
     "en": [
-      "Calmly: he was already thinking about the pavement.",
-      "He cried with joy.",
-      "He couldn't believe it and didn't say a word."
+      "Emma doesn't live in the village; Rasťo doesn't care who wins.",
+      "Emma doesn't live in the village; Rasťo isn't allowed to vote.",
+      "Emma had forgotten her identity card; Rasťo doesn't care who wins."
     ],
     "t": [
-      "Xotirjam: u allaqachon piyodalar yoʻlagi haqida oʻylayotgan edi.",
-      "U xursandligidan yigʻladi.",
-      "U ishonolmadi va bir ogʻiz ham gapirmadi."
+      "Emma bu qishloqda yashamaydi; Rastyoga kim yutishining farqi yoʻq.",
+      "Emma bu qishloqda yashamaydi; Rastyoga ovoz berishga ruxsat yoʻq.",
+      "Emma ID-kartasini unutib qoldirgan edi; Rastyoga kim yutishining farqi yoʻq."
     ]
   },
   "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.4.options": {
-    "en": [
-      "Rasťo can vote but doesn't, and she'd like to vote but can't.",
-      "Rasťo wanted to know who had won.",
-      "Rasťo would like to vote but isn't allowed to."
-    ],
-    "t": [
-      "Rastyo ovoz bera oladi, lekin bermaydi, Emma esa ovoz berishni xohlaydi, lekin bera olmaydi.",
-      "Rastyo kim yutganini bilmoqchi edi.",
-      "Rastyo ovoz berishni xohlaydi, lekin unga ruxsat yoʻq."
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.5.options": {
     "en": [
       "A student asked why she's interested in elections she can't vote in.",
       "Pani Horváthová asked her how her weekend had been.",

@@ -1267,32 +1267,30 @@
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions": {
     "en": [
-      "Could Emma hire skates at the rink?",
-      "What did Lucia do at the rink?",
+      "Who went to the rink with Emma?",
+      "Did Emma get her bruise by falling on the ice?",
       "How did Emma's skating go?",
-      "About how long were Emma and Tomáš at the rink before the café?",
-      "What did the three of them have in the café afterwards?",
-      "Did Emma give up skating after her fall?"
+      "Were Emma and Tomáš at the rink for less than an hour?",
+      "How long after this time does Emma want to go skating again?"
     ],
     "t": [
-      "Емма могла взяти ковзани напрокат на ковзанці?",
-      "Що робила Луція на ковзанці?",
+      "Хто ходив на ковзанку з Еммою?",
+      "Емма набила синець, коли впала на льоду?",
       "Як Емма каталася на ковзанах?",
-      "Приблизно скільки часу Емма й Томаш були на ковзанці до кав'ярні?",
-      "Що всі троє замовили потім у кав'ярні?",
-      "Після падіння Емма вирішила більше не кататися?"
+      "Емма й Томаш були на ковзанці менше години?",
+      "Через скільки часу Емма хоче знову піти кататися на ковзанах?"
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.1.options": {
+  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.0.options": {
     "en": [
-      "She took photos.",
-      "She skated with Tomáš.",
-      "She fell twice."
+      "Tomáš and Lucia",
+      "only Tomáš",
+      "only Lucia"
     ],
     "t": [
-      "Фотографувала.",
-      "Каталася з Томашем.",
-      "Двічі впала."
+      "Томаш і Луція",
+      "тільки Томаш",
+      "тільки Луція"
     ]
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.2.options": {
@@ -1307,28 +1305,16 @@
       "Увесь час падала й зовсім не змогла кататися."
     ]
   },
-  "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.3.options": {
-    "en": [
-      "about two hours",
-      "about one hour",
-      "about four hours"
-    ],
-    "t": [
-      "близько двох годин",
-      "близько години",
-      "близько чотирьох годин"
-    ]
-  },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.questions.4.options": {
     "en": [
-      "hot tea",
-      "hot chocolate",
-      "cold beer"
+      "a week",
+      "a day",
+      "a month"
     ],
     "t": [
-      "гарячий чай",
-      "гарячий шоколад",
-      "холодне пиво"
+      "через тиждень",
+      "через день",
+      "через місяць"
     ]
   },
   "a2-u2-citanie-na-stadione.read-na-zimnom-stadione.glosses": {
@@ -3672,35 +3658,21 @@
   },
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions": {
     "en": [
-      "What kind of cake did Marek leave at the porter's desk?",
       "How long was Mr Kováč away?",
-      "Was Lucia in her room at six?",
       "Was Emma in the dorm between six and seven?",
-      "According to Mr Kováč, what was the brown thing on the dog's head?",
-      "According to Mr Kováč, who will bake Lucia a new cake on Sunday?"
+      "Did Emma see the dog after the cake had disappeared?",
+      "Where does the young man Emma saw live?",
+      "How does Mr Kováč react in the end?"
     ],
     "t": [
-      "Який торт Марек залишив на вахті?",
       "Як довго пана Ковача не було на вахті?",
-      "О шостій Луція була у своїй кімнаті?",
       "Між шостою і сьомою Емма була в гуртожитку?",
-      "Що, на думку пана Ковача, було коричневим на голові собаки?",
-      "Хто, за словами пана Ковача, спече Луції новий торт у неділю?"
+      "Емма побачила собаку вже після того, як зник торт?",
+      "Де живе молодий чоловік, якого бачила Емма?",
+      "Як зрештою реагує пан Ковач?"
     ]
   },
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.0.options": {
-    "en": [
-      "a big chocolate cake",
-      "a small fruit cake",
-      "a cheesecake"
-    ],
-    "t": [
-      "великий шоколадний торт",
-      "маленький фруктовий торт",
-      "чізкейк"
-    ]
-  },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.1.options": {
     "en": [
       "about an hour",
       "about ten minutes",
@@ -3712,28 +3684,28 @@
       "увесь вечір"
     ]
   },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.4.options": {
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.3.options": {
     "en": [
-      "the cake",
-      "brown fur",
-      "the empty box"
+      "on the second floor",
+      "on the third floor",
+      "on the first floor"
     ],
     "t": [
-      "торт",
-      "коричнева шерсть",
-      "порожня коробка"
+      "на третьому поверсі",
+      "на четвертому поверсі",
+      "на другому поверсі"
     ]
   },
-  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.5.options": {
+  "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.questions.4.options": {
     "en": [
-      "Filip",
-      "Marek",
-      "Mr Kováč"
+      "He isn't angry, but Filip must bake a new cake.",
+      "He is angry, and Filip must bake a new cake.",
+      "He isn't angry, and Filip doesn't have to do anything."
     ],
     "t": [
-      "Філіп",
-      "Марек",
-      "пан Ковач"
+      "Він не сердиться, але Філіп має спекти новий торт.",
+      "Він сердиться, і Філіп має спекти новий торт.",
+      "Він не сердиться, і Філіпові нічого не треба робити."
     ]
   },
   "a2-u2-citanie-prazdna-krabica.read-prazdna-krabica.glosses": {

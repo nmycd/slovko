@@ -2751,23 +2751,21 @@
   },
   "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions": {
     "en": [
-      "Did pani Bednárová come to the party?",
       "Why did Tomáš go home before the others?",
-      "Was pani Bednárová asleep before she came to the door?",
-      "What would the girls have done if they'd known she was asleep?",
+      "Was Tomáš still at the party when pani Bednárová came to the door?",
       "Who apologised to whom, and how?",
-      "Who is the advice at the end of the article for?"
+      "Had pani Bednárová forgiven the girls by the time she answered Emma's letter?",
+      "Which tip at the end comes from something that went well for the girls?"
     ],
     "t": [
-      "მოვიდა ქალბატონი ბედნაროვა წვეულებაზე?",
       "რატომ წავიდა ტომაში სახლში სხვებზე ადრე?",
-      "ეძინა ქალბატონ ბედნაროვას, სანამ კართან მოვიდოდა?",
-      "რას გააკეთებდნენ გოგოები, რომ სცოდნოდათ, რომ მას ეძინა?",
+      "ტომაში ჯერ კიდევ წვეულებაზე იყო, როცა ქალბატონი ბედნაროვა კართან მოვიდა?",
       "ვინ ვის მოუხადა ბოდიში და როგორ?",
-      "ვისთვისაა რჩევა სტატიის ბოლოს?"
+      "როცა ქალბატონმა ბედნაროვამ ემას წერილს უპასუხა, გოგოებისთვის უკვე ეპატიებინა?",
+      "ბოლოს მოცემული რჩევებიდან რომელი ეფუძნება იმას, რაც გოგოებს კარგად გამოუვიდათ?"
     ]
   },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.1.options": {
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.0.options": {
     "en": [
       "Lucia said something to him that she shouldn't have.",
       "Pani Bednárová sent the guests home.",
@@ -2779,19 +2777,7 @@
       "წვეულება დამთავრდა."
     ]
   },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.3.options": {
-    "en": [
-      "turned the music down earlier",
-      "not invited her at all",
-      "had the party in a bar"
-    ],
-    "t": [
-      "მუსიკას უფრო ადრე დაუწევდნენ ხმას",
-      "საერთოდ არ დაპატიჟებდნენ",
-      "წვეულებას ბარში მოაწყობდნენ"
-    ]
-  },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.4.options": {
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.2.options": {
     "en": [
       "Lucia texted Tomáš, and Emma wrote pani Bednárová a letter.",
       "Tomáš texted Lucia, and Lucia wrote pani Bednárová a letter.",
@@ -2803,16 +2789,16 @@
       "ლუციამ ტომაშს წერილი მისწერა, ემამ კი ქალბატონ ბედნაროვას ესემესი."
     ]
   },
-  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.5.options": {
+  "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.questions.4.options": {
     "en": [
-      "students who live in rented flats",
-      "landladies and landlords",
-      "people who don't like parties"
+      "apologise, best by letter",
+      "turn the music down after ten",
+      "don't dance with a glass of red wine"
     ],
     "t": [
-      "ნაქირავებ ბინებში მცხოვრები სტუდენტებისთვის",
-      "ბინის გამქირავებლებისთვის",
-      "ადამიანებისთვის, რომლებსაც წვეულებები არ უყვართ"
+      "ბოდიში მოიხადეთ, ჯობს — წერილით",
+      "ათი საათის შემდეგ მუსიკას ხმას დაუწიეთ",
+      "წითელი ღვინის ჭიქით ხელში ნუ იცეკვებთ"
     ]
   },
   "b1-u3-citanie-nas-prvy-vecierok.read-nas-prvy-vecierok.glosses": {
@@ -6010,68 +5996,56 @@
   },
   "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions": {
     "en": [
-      "Why does Emma write pani Bednárová a letter, not an e-mail?",
-      "Why would Emma's mum like a recipe from pani Bednárová?",
-      "How did Emma's mum feel about the dog?",
-      "Did Liam get the present he wanted?",
-      "According to Emma, is English simpler than Slovak when it comes to ty and vy?",
-      "Emma says ty to Mr Hudák now. Why will she still say vy to pani Bednárová?"
+      "How does Christmas in Emma's family compare with a Slovak one?",
+      "Was Emma's mum as happy about the dog at first as Sarah was?",
+      "Does Emma's mum now like both pani Bednárová's biscuits and the new dog?",
+      "Which of Emma's brother and sister got the present they wanted?",
+      "Which of Mr Hudák and pani Bednárová does Emma now speak to informally?"
     ],
     "t": [
-      "რატომ წერს ემა ქალბატონ ბედნაროვას წერილს და არა მეილს?",
-      "რატომ სურს ემას დედას ქალბატონ ბედნაროვასგან რეცეპტი?",
-      "როგორ შეხვდა ემას დედა ძაღლს?",
-      "მიიღო ლიამმა ის საჩუქარი, რომელიც უნდოდა?",
-      "ემას აზრით, შენობით და თქვენობით მიმართვის მხრივ ინგლისური სლოვაკურზე მარტივია?",
-      "ემა ბატონ ჰუდაკს ახლა შენობით მიმართავს. რატომ მიმართავს ქალბატონ ბედნაროვას ისევ თქვენობით?"
+      "როგორია ემას ოჯახის შობა სლოვაკურთან შედარებით?",
+      "თავიდან ემას დედას ძაღლი ისევე გაუხარდა, როგორც სარას?",
+      "ემას დედას ახლა მოსწონს ქალბატონ ბედნაროვას ნამცხვრებიც და ახალი ძაღლიც?",
+      "ემას ძმიდან და დიდან რომელმა მიიღო ის საჩუქარი, რომელიც უნდოდა?",
+      "ბატონ ჰუდაკსა და ქალბატონ ბედნაროვას შორის ვის მიმართავს ემა ახლა შენობით?"
     ]
   },
   "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.0.options": {
     "en": [
-      "Pani Bednárová has no e-mail.",
-      "Emma has no internet in Dublin.",
-      "A letter is more polite."
+      "a different day and food, but the family together",
+      "the same day and food, but the family apart",
+      "the same day, different food, and the family together"
     ],
     "t": [
-      "ქალბატონ ბედნაროვას მეილი არ აქვს.",
-      "ემას დუბლინში ინტერნეტი არ აქვს.",
-      "წერილი უფრო თავაზიანია."
+      "სხვა დღე და სხვა საჭმელი, მაგრამ ოჯახი ერთადაა",
+      "იგივე დღე და საჭმელი, მაგრამ ოჯახი ცალ-ცალკეა",
+      "იგივე დღე, სხვა საჭმელი და ოჯახი ერთადაა"
     ]
   },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.1.options": {
+  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.3.options": {
     "en": [
-      "She liked the Christmas biscuits Emma brought.",
-      "She wants to bake something for the dog.",
-      "Pani Bednárová offered it in her note."
+      "only Sarah",
+      "only Liam",
+      "both of them",
+      "neither of them"
     ],
     "t": [
-      "მოეწონა საშობაო ნამცხვრები, რომლებიც ემამ ჩაიტანა.",
-      "ძაღლისთვის რამის გამოცხობა უნდა.",
-      "ქალბატონმა ბედნაროვამ თავის ბარათში შესთავაზა."
+      "მხოლოდ სარამ",
+      "მხოლოდ ლიამმა",
+      "ორივემ",
+      "არცერთმა"
     ]
   },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.2.options": {
+  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.4.options": {
     "en": [
-      "Worried at first, desperate after the first night, fond of it now.",
-      "Thrilled at first, and desperate now.",
-      "Desperate at first, and she still doesn't like it."
+      "only Mr Hudák",
+      "only pani Bednárová",
+      "both of them"
     ],
     "t": [
-      "თავიდან შეშფოთებული იყო, პირველი ღამის შემდეგ სასოწარკვეთილი, ახლა კი უყვარს.",
-      "თავიდან აღფრთოვანებული იყო, ახლა კი სასოწარკვეთილია.",
-      "თავიდან სასოწარკვეთილი იყო და ახლაც არ მოსწონს."
-    ]
-  },
-  "b1-u3-citanie-list-z-dublinu.read-list-z-dublinu.questions.5.options": {
-    "en": [
-      "It's the older person who suggests saying ty.",
-      "Pani Bednárová is her landlady, not a friend.",
-      "She says ty only to people at work."
-    ],
-    "t": [
-      "შენობით მიმართვას ასაკით უფროსი სთავაზობს.",
-      "ქალბატონი ბედნაროვა მისი გამქირავებელია და არა მეგობარი.",
-      "შენობით მხოლოდ სამსახურში მიმართავს ხალხს."
+      "მხოლოდ ბატონ ჰუდაკს",
+      "მხოლოდ ქალბატონ ბედნაროვას",
+      "ორივეს"
     ]
   },
   "b1-u3-opakovanie.titleEn": {

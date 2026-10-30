@@ -2354,47 +2354,19 @@
   },
   "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions": {
     "en": [
-      "What colour is Emma's suitcase?",
-      "Has Emma got her passport?",
-      "Who gave Emma honey and Christmas wafers for her mum?",
       "Why does Emma have to get up at four?",
-      "Is Emma going by taxi because it's cheaper?",
+      "Will Emma get to the airport faster than by bus?",
+      "Is Emma surprised that it may rain in Dublin?",
       "When will Emma be in Dublin?"
     ],
     "t": [
-      "Какого цвета чемодан Эммы?",
-      "Паспорт у Эммы есть?",
-      "Кто дал Эмме мёд и облатки для её мамы?",
       "Почему Эмме нужно вставать в четыре?",
-      "Эмма поедет на такси, потому что так дешевле?",
+      "Эмма доберётся до аэропорта быстрее, чем на автобусе?",
+      "Эмму удивляет, что в Дублине может пойти дождь?",
       "Когда Эмма будет в Дублине?"
     ]
   },
   "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.0.options": {
-    "en": [
-      "red",
-      "blue",
-      "black"
-    ],
-    "t": [
-      "красного",
-      "синего",
-      "чёрного"
-    ]
-  },
-  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.2.options": {
-    "en": [
-      "Grandma Helena",
-      "Lucia",
-      "Lucia's mum"
-    ],
-    "t": [
-      "бабушка Гелена",
-      "Луция",
-      "мама Луции"
-    ]
-  },
-  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.3.options": {
     "en": [
       "Her plane leaves at seven in the morning.",
       "She's taking the bus to the airport.",
@@ -2406,7 +2378,7 @@
       "Луция отвезёт её в аэропорт."
     ]
   },
-  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.5.options": {
+  "a2-u4-citanie-zajtra-letim.read-zajtra-letim-domov.questions.3.options": {
     "en": [
       "from Thursday to Monday",
       "from Wednesday to Sunday",
@@ -4252,33 +4224,33 @@
   },
   "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions": {
     "en": [
-      "Was Emma's flight cancelled?",
-      "Why was the lost suitcase bad news for Lucia?",
+      "Why did Emma wait two hours in the waiting hall?",
       "Why did Emma have to take a taxi?",
-      "How much did the taxi cost?",
-      "Did Emma understand the taxi driver?",
-      "Was Mr Kováč asleep when Emma got back?"
+      "What was the taxi ride like?",
+      "Did Emma get to the dorm about an hour after she landed in Bratislava?",
+      "Did Lucia make Emma tea when Emma got in that night?"
     ],
     "t": [
-      "Рейс Эммы отменили?",
-      "Почему пропавший чемодан — плохая новость для Луции?",
+      "Почему Эмма два часа ждала в зале ожидания?",
       "Почему Эмме пришлось ехать на такси?",
-      "Сколько стоило такси?",
-      "Эмма поняла таксиста?",
-      "Пан Ковач уже спал, когда Эмма вернулась?"
+      "Какая была поездка на такси?",
+      "Эмма добралась до общежития примерно через час после того, как прилетела в Братиславу?",
+      "Луция заварила Эмме чай, когда та вернулась ночью?"
+    ]
+  },
+  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.0.options": {
+    "en": [
+      "Her plane was late.",
+      "Her flight was cancelled.",
+      "Her suitcase was lost."
+    ],
+    "t": [
+      "Её самолёт опоздал.",
+      "Её рейс отменили.",
+      "Её чемодан потерялся."
     ]
   },
   "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.1.options": {
-    "en": [
-      "Emma's presents for her were in it.",
-      "It was Lucia's suitcase."
-    ],
-    "t": [
-      "В нём были подарки от Эммы для неё.",
-      "Это был чемодан Луции."
-    ]
-  },
-  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.2.options": {
     "en": [
       "Her plane was late, so she missed the last bus.",
       "Her suitcase was too heavy for the bus.",
@@ -4290,16 +4262,16 @@
       "Так попросила Луция."
     ]
   },
-  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.3.options": {
+  "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.questions.2.options": {
     "en": [
-      "forty euros",
-      "twelve euros",
-      "twenty euros"
+      "very expensive, with a nice driver",
+      "cheap, with a nice driver",
+      "very expensive, with an unfriendly driver"
     ],
     "t": [
-      "сорок евро",
-      "двенадцать евро",
-      "двадцать евро"
+      "очень дорогая, с милым таксистом",
+      "дешёвая, с милым таксистом",
+      "очень дорогая, с неприветливым таксистом"
     ]
   },
   "a2-u4-citanie-dlha-cesta.read-dlha-cesta-domov.glosses": {

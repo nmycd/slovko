@@ -2797,68 +2797,54 @@
   },
   "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions": {
     "en": [
-      "How do the children get to school now?",
-      "Why do young families need fast internet, according to ujo Pavol?",
-      "Will people from the village have to pay for a place at the market?",
-      "What will the market change for the village?",
-      "What does ujo Pavol say about promises?",
-      "Does ujo Pavol want the voters to come to the meeting with questions?"
+      "What will the pavement change for the children?",
+      "Which of his plans does ujo Pavol give as help for young families?",
+      "Whom will the Saturday market help, as ujo Pavol describes it?",
+      "Is ujo Pavol careful about what he promises because the village has little money?",
+      "Does ujo Pavol promise to do whatever the voters ask for at the meeting?"
     ],
     "t": [
-      "Як діти зараз добираються до школи?",
-      "Навіщо, на думку дядька Павола, молодим сім'ям швидкий інтернет?",
-      "Людям із села доведеться платити за місце на ринку?",
-      "Що ринок змінить для села?",
-      "Що дядько Павол каже про обіцянки?",
-      "Дядько Павол хоче, щоб виборці прийшли на зустріч із запитаннями?"
+      "Що тротуар змінить для дітей?",
+      "Що зі своїх планів дядько Павол подає як допомогу молодим сім'ям?",
+      "Кому, за словами дядька Павола, допоможе суботній ринок?",
+      "Дядько Павол обережний з обіцянками, бо в села мало грошей?",
+      "Дядько Павол обіцяє зробити все, про що виборці попросять на зустрічі?"
     ]
   },
   "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.0.options": {
     "en": [
-      "On foot, along a road with a lot of cars",
-      "On foot, along an old pavement",
-      "By car: their parents drive them"
+      "They'll still walk, but not on the road with the cars.",
+      "They'll walk to school instead of going by car.",
+      "Nothing new: there has been a pavement for years."
     ],
     "t": [
-      "Пішки, дорогою, де їздить багато машин",
-      "Пішки, старим тротуаром",
-      "Машиною: їх возять батьки"
+      "Вони й далі ходитимуть пішки, але не дорогою, де їздять машини.",
+      "Вони ходитимуть до школи пішки, а не їздитимуть машиною.",
+      "Нічого нового: тротуар там є вже багато років."
     ]
   },
   "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.1.options": {
     "en": [
-      "Many parents now work from home.",
-      "Their children walk to school.",
-      "They sell vegetables at the market."
+      "The pavement and fast internet",
+      "Fast internet and the Saturday market",
+      "The Saturday market and lower taxes"
     ],
     "t": [
-      "Багато батьків тепер працюють з дому.",
-      "Їхні діти ходять до школи пішки.",
-      "Вони продають овочі на ринку."
+      "Тротуар і швидкий інтернет",
+      "Швидкий інтернет і суботній ринок",
+      "Суботній ринок і нижчі податки"
     ]
   },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.3.options": {
+  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.2.options": {
     "en": [
-      "People won't have to go to Žilina for all their shopping.",
-      "The village will earn money for its budget from the stalls.",
-      "Farmers from Žilina will come to sell their vegetables."
+      "villagers who sell and villagers who buy",
+      "villagers who sell, and the village budget",
+      "farmers from Žilina, and villagers who buy"
     ],
     "t": [
-      "Людям не доведеться їздити до Жиліни по всі покупки.",
-      "Село заробить до бюджету гроші за торгові місця.",
-      "Фермери з Жиліни приїжджатимуть продавати свої овочі."
-    ]
-  },
-  "b1-u9-citanie-vazeni-volici.read-vazeni-volici.questions.4.options": {
-    "en": [
-      "He doesn't want to promise things he can't keep.",
-      "He'll promise whatever the voters ask for at the meeting.",
-      "He promises to lower taxes."
-    ],
-    "t": [
-      "Він не хоче обіцяти того, чого не зможе виконати.",
-      "Він пообіцяє все, про що виборці попросять на зустрічі.",
-      "Він обіцяє знизити податки."
+      "мешканцям села, які продають, і тим, які купують",
+      "мешканцям села, які продають, і сільському бюджету",
+      "фермерам із Жиліни і мешканцям села, які купують"
     ]
   },
   "b1-u9-citanie-vazeni-volici.read-vazeni-volici.glosses": {
@@ -4439,18 +4425,16 @@
   "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions": {
     "en": [
       "Why did Emma and teta Mirka have to go back home on Saturday morning?",
-      "How did ujo Pavol take his win?",
-      "Did pán Mikula congratulate ujo Pavol?",
-      "If eight of the people who voted for ujo Pavol had stayed at home, would he still have won?",
-      "What does Emma find strange?",
+      "Did the candidate who lost to ujo Pavol come to congratulate him?",
+      "Would ujo Pavol still have won if eight of his voters had done what Rasťo does at elections?",
+      "Why couldn't Emma vote, and why doesn't Rasťo?",
       "Why did Emma talk about the village election at the seminar?"
     ],
     "t": [
       "Чому в суботу вранці Еммі й тітці Мірці довелося повернутися додому?",
-      "Як дядько Павол сприйняв свою перемогу?",
-      "Пан Мікула привітав дядька Павола?",
-      "Якби восьмеро з тих, хто голосував за дядька Павола, залишилися вдома, чи переміг би він однаково?",
-      "Що Еммі здається дивним?",
+      "Кандидат, який програв дядькові Паволу, прийшов його привітати?",
+      "Дядько Павол однаково переміг би, якби восьмеро його виборців вчинили на виборах так, як Растьо?",
+      "Чому Емма не могла голосувати і чому не голосує Растьо?",
       "Чому Емма розповіла на семінарі про вибори в селі?"
     ]
   },
@@ -4466,31 +4450,19 @@
       "Емма теж хотіла проголосувати, і їй потрібне було посвідчення."
     ]
   },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.1.options": {
+  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.3.options": {
     "en": [
-      "Calmly: he was already thinking about the pavement.",
-      "He cried with joy.",
-      "He couldn't believe it and didn't say a word."
+      "Emma doesn't live in the village; Rasťo doesn't care who wins.",
+      "Emma doesn't live in the village; Rasťo isn't allowed to vote.",
+      "Emma had forgotten her identity card; Rasťo doesn't care who wins."
     ],
     "t": [
-      "Спокійно: він уже думав про тротуар.",
-      "Він плакав від радості.",
-      "Він не міг у це повірити й не сказав ні слова."
+      "Емма не живе в тому селі; Растьові байдуже, хто переможе.",
+      "Емма не живе в тому селі; Растьові не можна голосувати.",
+      "Емма забула посвідчення особи; Растьові байдуже, хто переможе."
     ]
   },
   "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.4.options": {
-    "en": [
-      "Rasťo can vote but doesn't, and she'd like to vote but can't.",
-      "Rasťo wanted to know who had won.",
-      "Rasťo would like to vote but isn't allowed to."
-    ],
-    "t": [
-      "Растьо може голосувати, але не ходить, а вона хотіла б, але не може.",
-      "Растьо хотів знати, хто переміг.",
-      "Растьо хотів би голосувати, але йому не можна."
-    ]
-  },
-  "b1-u9-citanie-sedem-hlasov.read-sedem-hlasov.questions.5.options": {
     "en": [
       "A student asked why she's interested in elections she can't vote in.",
       "Pani Horváthová asked her how her weekend had been.",

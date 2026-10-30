@@ -1580,68 +1580,56 @@
   },
   "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions": {
     "en": [
-      "Who was the first call for?",
-      "Was Mr Hudák free when Mrs Kollárová called?",
-      "What was the man who phoned looking for?",
-      "Who will Tomáš call straight away?",
-      "Was Petra pleased with Emma's work?",
+      "Was the first call for Tomáš's boss?",
+      "How long after Emma got to the reception desk is Mrs Kollárová going to call back?",
+      "Was the second call for someone at the company?",
+      "Who said they would phone Mr Hudák?",
       "How did Emma feel during the day?"
     ],
     "t": [
-      "ვისთვის იყო პირველი ზარი?",
-      "ბატონი ჰუდაკი თავისუფალი იყო, როცა ქალბატონმა კოლაროვამ დარეკა?",
-      "რას ეძებდა კაცი, რომელმაც დარეკა?",
-      "ვის დაურეკავს ტომაში მაშინვე?",
-      "პეტრა კმაყოფილი იყო ემას მუშაობით?",
+      "პირველი ზარი ტომაშის უფროსისთვის იყო?",
+      "ემას რეცეფციაზე მისვლიდან რამდენ ხანში აპირებს ქალბატონი კოლაროვა ხელახლა დარეკვას?",
+      "მეორე ზარი ფირმის რომელიმე თანამშრომლისთვის იყო?",
+      "ვინ თქვა, რომ ბატონ ჰუდაკს დაურეკავდა?",
       "როგორ გრძნობდა ემა თავს დღის განმავლობაში?"
     ]
   },
-  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.0.options": {
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.1.options": {
     "en": [
-      "Mr Hudák",
-      "Tomáš",
-      "Petra"
+      "six hours",
+      "three hours",
+      "four hours"
     ],
     "t": [
-      "ბატონი ჰუდაკისთვის",
-      "ტომაშისთვის",
-      "პეტრასთვის"
-    ]
-  },
-  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.2.options": {
-    "en": [
-      "a restaurant",
-      "Mr Hudák",
-      "Tomáš"
-    ],
-    "t": [
-      "რესტორანს",
-      "ბატონ ჰუდაკს",
-      "ტომაშს"
+      "ექვს საათში",
+      "სამ საათში",
+      "ოთხ საათში"
     ]
   },
   "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.3.options": {
     "en": [
-      "Mr Hudák",
-      "Emma",
-      "Petra"
+      "Mrs Kollárová and Tomáš",
+      "only Mrs Kollárová",
+      "only Tomáš",
+      "Mrs Kollárová and the man with the wrong number"
     ],
     "t": [
-      "ბატონ ჰუდაკს",
-      "ემას",
-      "პეტრას"
+      "ქალბატონმა კოლაროვამ და ტომაშმა",
+      "მხოლოდ ქალბატონმა კოლაროვამ",
+      "მხოლოდ ტომაშმა",
+      "ქალბატონმა კოლაროვამ და კაცმა, რომელსაც ნომერი შეეშალა"
     ]
   },
-  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.5.options": {
+  "a2-u6-citanie-prvy-den.read-moj-prvy-den.questions.4.options": {
     "en": [
-      "a little nervous in the morning, tired but happy in the evening",
-      "happy in the morning, nervous in the evening",
-      "tired all day"
+      "a little nervous in the morning, happy in the evening",
+      "a little nervous in the morning, sad in the evening",
+      "calm in the morning, happy in the evening"
     ],
     "t": [
-      "დილით ცოტა ნერვიულობდა, საღამოს დაღლილი, მაგრამ ბედნიერი იყო",
-      "დილით ბედნიერი იყო, საღამოს — ნერვიული",
-      "მთელი დღე დაღლილი იყო"
+      "დილით ცოტა ნერვიული, საღამოს — ბედნიერი",
+      "დილით ცოტა ნერვიული, საღამოს — მოწყენილი",
+      "დილით მშვიდი, საღამოს — ბედნიერი"
     ]
   },
   "a2-u6-citanie-prvy-den.read-moj-prvy-den.glosses": {
@@ -4027,68 +4015,40 @@
   },
   "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions": {
     "en": [
-      "Where does Lucia want to meet?",
-      "Can Tomáš come at six?",
-      "Does Marek have a check-up at the hospital on Thursday morning?",
-      "What time do they agree to meet?",
-      "Why is Emma late?",
-      "Who is already at the café when Emma writes?"
+      "Who suggests the time they agree on?",
+      "What time does Emma expect to get to the café?",
+      "Is Emma late because she had to send an e-mail?",
+      "Are all four friends at the café at seven, as they agreed?"
     ],
     "t": [
-      "სად უნდა ლუციას შეხვედრა?",
-      "ტომაშს ექვს საათზე მოსვლა შეუძლია?",
-      "ხუთშაბათს დილით მარეკს საავადმყოფოში საკონტროლო ვიზიტი აქვს?",
-      "რომელ საათზე თანხმდებიან შეხვედრაზე?",
-      "რატომ აგვიანებს ემა?",
-      "ვინ არის უკვე კაფეში, როცა ემა წერს?"
+      "ვინ სთავაზობს იმ დროს, რომელზეც თანხმდებიან?",
+      "ემას აზრით, რომელ საათზე მივა კაფეში?",
+      "ემა იმიტომ აგვიანებს, რომ მეილის გაგზავნა მოუწია?",
+      "შვიდ საათზე, როგორც შეთანხმდნენ, ოთხივე მეგობარი კაფეშია?"
     ]
   },
   "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.0.options": {
     "en": [
-      "in a café near the university",
-      "at the dorm",
-      "at Tomáš's company"
+      "Tomáš",
+      "Lucia",
+      "Marek"
     ],
     "t": [
-      "უნივერსიტეტთან ახლოს, კაფეში",
-      "საერთო საცხოვრებელში",
-      "ტომაშის ფირმაში"
+      "ტომაში",
+      "ლუცია",
+      "მარეკი"
     ]
   },
-  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.3.options": {
+  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.1.options": {
     "en": [
+      "at ten past seven",
       "at seven",
-      "at six",
-      "at ten past seven"
+      "at ten past six"
     ],
     "t": [
+      "შვიდ საათსა და ათ წუთზე",
       "შვიდ საათზე",
-      "ექვს საათზე",
-      "შვიდ საათსა და ათ წუთზე"
-    ]
-  },
-  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.4.options": {
-    "en": [
-      "Mr Hudák wanted one more e-mail from her",
-      "she missed the tram",
-      "she was at the doctor's"
-    ],
-    "t": [
-      "ბატონ ჰუდაკს მისგან კიდევ ერთი მეილი უნდოდა",
-      "ტრამვაიზე დააგვიანდა",
-      "ექიმთან იყო"
-    ]
-  },
-  "a2-u6-citanie-stretneme-sa.read-stretneme-sa.questions.5.options": {
-    "en": [
-      "Lucia and Tomáš",
-      "Marek and Tomáš",
-      "only Marek"
-    ],
-    "t": [
-      "ლუცია და ტომაში",
-      "მარეკი და ტომაში",
-      "მხოლოდ მარეკი"
+      "ექვს საათსა და ათ წუთზე"
     ]
   },
   "a2-u6-citanie-stretneme-sa.read-stretneme-sa.glosses": {

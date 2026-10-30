@@ -2601,18 +2601,18 @@
     "en": [
       "Tomáš had told everyone to bring walking boots, water and a jacket. Which of them did Bara bring?",
       "Bara said she wasn't thirsty. Did that turn out to be true?",
-      "Did Bara fall asleep on the drive home?",
+      "Why was Bara so cold at the top?",
       "Why has Bara got a red nose?",
-      "Does Bara want to go hiking again?",
-      "Who wasn't on the hike?"
+      "Will Bara wear different shoes on the next hike?",
+      "Why does Marek tell Bara to bring her own water next time?"
     ],
     "t": [
       "ტომაშმა ყველას უთხრა, სალაშქრო ფეხსაცმელი, წყალი და ქურთუკი წამოეღოთ. ამათგან რა წამოიღო ბარამ?",
       "ბარამ თქვა, რომ არ სწყურია. მართალი აღმოჩნდა?",
-      "ჩაეძინა ბარას მანქანაში სახლისკენ მიმავალ გზაზე?",
+      "რატომ შესცივდა ბარას მწვერვალზე ასე ძალიან?",
       "რატომ აქვს ბარას წითელი ცხვირი?",
-      "უნდა ბარას კიდევ ლაშქრობაზე წასვლა?",
-      "ვინ არ იყო ლაშქრობაზე?"
+      "შემდეგ ლაშქრობაზე ბარას სხვა ფეხსაცმელი ეცმევა?",
+      "რატომ ეუბნება მარეკი ბარას, რომ შემდეგ ჯერზე საკუთარი წყალი წამოიღოს?"
     ]
   },
   "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.0.options": {
@@ -2625,6 +2625,18 @@
       "არაფერი.",
       "მხოლოდ წყალი.",
       "მხოლოდ ქურთუკი."
+    ]
+  },
+  "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.2.options": {
+    "en": [
+      "It rained, and she had no jacket.",
+      "It rained, and her jacket was too thin.",
+      "It snowed, and she had no jacket."
+    ],
+    "t": [
+      "წვიმდა, ქურთუკი კი არ ჰქონდა.",
+      "წვიმდა, ქურთუკი კი ძალიან თხელი ჰქონდა.",
+      "თოვდა, ქურთუკი კი არ ჰქონდა."
     ]
   },
   "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.3.options": {
@@ -2641,14 +2653,14 @@
   },
   "b1-u5-citanie-sobota-na-chlebe.read-sobota-na-chlebe.questions.5.options": {
     "en": [
-      "Lucia",
-      "Marek",
-      "Emma"
+      "On the hike he had to give her his.",
+      "On the hike Emma had to give her hers.",
+      "On the hike she lost her own."
     ],
     "t": [
-      "ლუცია",
-      "მარეკი",
-      "ემა"
+      "ლაშქრობაზე მას მოუწია ბარასთვის თავისი წყლის მიცემა.",
+      "ლაშქრობაზე ემას მოუწია ბარასთვის თავისი წყლის მიცემა.",
+      "ლაშქრობაზე ბარამ თავისი წყალი დაკარგა."
     ]
   },
   "b1-u5-l11.titleEn": {
@@ -5825,47 +5837,35 @@
   },
   "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions": {
     "en": [
-      "Did the pool open later in the week, as reception kept saying it would?",
-      "Why didn't they move to a quieter room?",
-      "Why isn't the missed connection the travel agency's fault?",
+      "Which of the catalogue's promises came true?",
+      "Was Marek right that travel agencies never give anything back?",
       "Did the agency pay back more than the massages had cost them?",
       "What did Marek think of the complaint?",
       "Does Veronika's advice about photos come from her own complaint?"
     ],
     "t": [
-      "გაიხსნა აუზი მოგვიანებით, იმავე კვირაში, როგორც რეცეფციაზე სულ ამბობდნენ?",
-      "რატომ არ გადავიდნენ უფრო წყნარ ოთახში?",
-      "რატომ არ არის სააგენტოს ბრალი, რომ შემდეგ მატარებელს ვერ მიუსწრეს?",
+      "კატალოგის დაპირებებიდან რომელი შესრულდა?",
+      "მართალი იყო მარეკი, რომ ტურისტული სააგენტოები არასდროს არაფერს აბრუნებენ?",
       "დაუბრუნა სააგენტომ იმაზე მეტი, ვიდრე მასაჟში გადაიხადეს?",
       "რას ფიქრობდა მარეკი საჩივარზე?",
       "ფოტოებზე ვერონიკას რჩევა მისივე საჩივრის გამოცდილებიდან მოდის?"
     ]
   },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.1.options": {
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.0.options": {
     "en": [
-      "Reception said no other room was free.",
-      "They didn't ask for one.",
-      "The quieter rooms cost extra."
+      "none of them",
+      "only the pool",
+      "only the massages",
+      "only the peace and quiet"
     ],
     "t": [
-      "რეცეფციაზე უთხრეს, რომ სხვა ოთახი თავისუფალი არ იყო.",
-      "არ უთხოვიათ.",
-      "უფრო წყნარ ოთახებში დამატებით უნდა გადაეხადათ."
+      "არცერთი",
+      "მხოლოდ აუზი",
+      "მხოლოდ მასაჟები",
+      "მხოლოდ სიწყნარე"
     ]
   },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.2.options": {
-    "en": [
-      "They had arranged the journey themselves.",
-      "The travel agency had booked the train for them.",
-      "They caught the connection in the end."
-    ],
-    "t": [
-      "მგზავრობა თვითონ მოაგვარეს.",
-      "ტურისტულმა სააგენტომ მათთვის მატარებლის ბილეთები დაჯავშნა.",
-      "ბოლოს მაინც მიუსწრეს შემდეგ მატარებელს."
-    ]
-  },
-  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.4.options": {
+  "b1-u5-citanie-ako-to-dopadlo.read-ako-to-dopadlo.questions.3.options": {
     "en": [
       "That it was pointless; now he says it was his idea.",
       "That it was his idea from the start.",

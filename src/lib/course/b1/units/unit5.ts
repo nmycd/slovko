@@ -2038,7 +2038,16 @@ export const unit5: Unit = {
               sentence: [2, 4, 5],
             },
             { question: "Bara said she wasn't thirsty. Did that turn out to be true?", answer: false, sentence: [5, 10] },
-            { question: "Did Bara fall asleep on the drive home?", answer: true, sentence: 15 },
+            {
+              question: "Why was Bara so cold at the top?",
+              options: [
+                "It rained, and she had no jacket.",
+                "It rained, and her jacket was too thin.",
+                "It snowed, and she had no jacket.",
+              ],
+              answer: 0,
+              sentence: [5, 11, 12],
+            },
             {
               question: "Why has Bara got a red nose?",
               options: [
@@ -2049,12 +2058,16 @@ export const unit5: Unit = {
               answer: 0,
               sentence: [6, 19],
             },
-            { question: "Does Bara want to go hiking again?", answer: true, sentence: [16, 20] },
+            { question: "Will Bara wear different shoes on the next hike?", answer: true, sentence: [4, 20] },
             {
-              question: "Who wasn't on the hike?",
-              options: ["Lucia", "Marek", "Emma"],
+              question: "Why does Marek tell Bara to bring her own water next time?",
+              options: [
+                "On the hike he had to give her his.",
+                "On the hike Emma had to give her hers.",
+                "On the hike she lost her own.",
+              ],
               answer: 0,
-              sentence: [0, 22],
+              sentence: [10, 21],
             },
           ],
           glosses: [
@@ -4434,23 +4447,13 @@ export const unit5: Unit = {
             "Pozdravuje vás Veronika",
           ],
           questions: [
-            { question: "Did the pool open later in the week, as reception kept saying it would?", answer: false, sentence: [3, 4] },
             {
-              question: "Why didn't they move to a quieter room?",
-              options: ["Reception said no other room was free.", "They didn't ask for one.", "The quieter rooms cost extra."],
+              question: "Which of the catalogue's promises came true?",
+              options: ["none of them", "only the pool", "only the massages", "only the peace and quiet"],
               answer: 0,
-              sentence: 6,
+              sentence: [2, 3, 5, 7],
             },
-            {
-              question: "Why isn't the missed connection the travel agency's fault?",
-              options: [
-                "They had arranged the journey themselves.",
-                "The travel agency had booked the train for them.",
-                "They caught the connection in the end.",
-              ],
-              answer: 0,
-              sentence: [9, 10],
-            },
+            { question: "Was Marek right that travel agencies never give anything back?", answer: false, sentence: [11, 14] },
             { question: "Did the agency pay back more than the massages had cost them?", answer: true, sentence: [7, 15] },
             {
               question: "What did Marek think of the complaint?",

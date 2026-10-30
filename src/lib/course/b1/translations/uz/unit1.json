@@ -2755,30 +2755,18 @@
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions": {
     "en": [
-      "Did Martina get the job after her first interview?",
-      "How long did Martina wait at the job centre on Monday?",
+      "Does Martina want to do in radio the same kind of work that Lucia does?",
+      "Did it take Martina a whole week to get registered at the job centre?",
       "Why couldn't Martina register on Monday?",
-      "Is Martina confident that she'll find a job?",
-      "According to Martina, what does a student job give you?"
+      "Which of these has Martina not done yet?",
+      "How does Martina feel about her situation?"
     ],
     "t": [
-      "Martina birinchi ish suhbatidan keyin ishga qabul qilindimi?",
-      "Dushanba kuni Martina bandlik markazida qancha kutdi?",
+      "Martina radioda Lusiyanikidek ish qilmoqchimi?",
+      "Martinaga bandlik markazida roʻyxatdan oʻtish uchun butun bir hafta kerak boʻldimi?",
       "Nega Martina dushanba kuni roʻyxatdan oʻta olmadi?",
-      "Martina ish topishiga ishonadimi?",
-      "Martinaning fikricha, oʻqish davridagi vaqtinchalik ish nima beradi?"
-    ]
-  },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.1.options": {
-    "en": [
-      "almost two hours",
-      "about ten minutes",
-      "the whole day"
-    ],
-    "t": [
-      "qariyb ikki soat",
-      "taxminan oʻn daqiqa",
-      "kun boʻyi"
+      "Martina quyidagilardan qaysi birini hali qilmagan?",
+      "Martina oʻz ahvoliga qanday qaraydi?"
     ]
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.2.options": {
@@ -2793,16 +2781,28 @@
       "Bandlik markazi yopiq edi."
     ]
   },
-  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.3.options": {
     "en": [
-      "money and experience",
-      "money, but no experience",
-      "neither money nor experience"
+      "had a work contract",
+      "had a job interview",
+      "sent out CVs"
     ],
     "t": [
-      "pul ham, tajriba ham",
-      "pul, lekin tajriba emas",
-      "na pul, na tajriba"
+      "mehnat shartnomasi bilan ishlash",
+      "ish suhbatiga borish",
+      "rezyume yuborish"
+    ]
+  },
+  "b1-u1-citanie-co-po-promocii.read-co-po-promocii.questions.4.options": {
+    "en": [
+      "glad of her diploma, and sure she'll manage",
+      "glad of her diploma, but afraid for the future",
+      "sorry she studied, and afraid for the future"
+    ],
+    "t": [
+      "diplomidan xursand va uddalashiga ishonadi",
+      "diplomidan xursand, lekin kelajakdan qoʻrqadi",
+      "oʻqiganiga afsuslanadi va kelajakdan qoʻrqadi"
     ]
   },
   "b1-u1-citanie-co-po-promocii.read-co-po-promocii.glosses": {
@@ -5119,35 +5119,35 @@
   },
   "b1-u1-citanie-email-martine.read-email-martine.questions": {
     "en": [
-      "How much did Emma change in Martina's cover letter?",
-      "Was Emma the only woman Mr Hudák invited for an interview?",
-      "Was Emma nervous before her interview?",
+      "Why does Emma say Martina's cover letter was really good?",
       "How long did Emma wait for Mr Hudák's answer after her interview?",
-      "Who waited longer at an office?",
-      "Does Emma already know when Martina's interview is?"
+      "Did Emma sign her contract on the day Mr Hudák called her?",
+      "How much will Emma earn in a week?",
+      "Did Emma get everything done at the foreign police in less time than Martina waited at the job centre?",
+      "What does Emma expect Martina's interview to have in common with her own?"
     ],
     "t": [
-      "Emma Martinaning motivatsion xatida qanchasini oʻzgartirdi?",
-      "Janob Hudak ish suhbatiga taklif qilgan yagona ayol Emma edimi?",
-      "Ish suhbatidan oldin Emma hayajonlanganmidi?",
+      "Nega Emma Martinaning motivatsion xati rostdan ham yaxshi boʻlgan, deydi?",
       "Ish suhbatidan keyin Emma janob Hudakning javobini qancha kutdi?",
-      "Idorada kim koʻproq kutdi?",
-      "Emma Martinaning ish suhbati qachon ekanini allaqachon biladimi?"
+      "Emma shartnomani janob Hudak unga qoʻngʻiroq qilgan kuni imzoladimi?",
+      "Emma bir haftada qancha pul ishlaydi?",
+      "Emma chet elliklar politsiyasida barcha ishlarini Martina bandlik markazida kutgan vaqtdan tezroq hal qildimi?",
+      "Emmaning fikricha, Martinaning ish suhbati uning oʻz suhbatiga nimasi bilan oʻxshash boʻladi?"
     ]
   },
   "b1-u1-citanie-email-martine.read-email-martine.questions.0.options": {
     "en": [
-      "only two words",
-      "almost all of it",
-      "nothing at all"
+      "It got Martina invited to an interview.",
+      "Emma had rewritten most of it.",
+      "It got Martina a job in radio."
     ],
     "t": [
-      "faqat ikki soʻzni",
-      "deyarli hammasini",
-      "hech narsani"
+      "U tufayli Martinani ish suhbatiga taklif qilishdi.",
+      "Emma uning koʻp qismini qayta yozgan edi.",
+      "U tufayli Martina radioda ishga joylashdi."
     ]
   },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
+  "b1-u1-citanie-email-martine.read-email-martine.questions.1.options": {
     "en": [
       "about a day",
       "until Friday",
@@ -5159,16 +5159,28 @@
       "butun bir hafta"
     ]
   },
-  "b1-u1-citanie-email-martine.read-email-martine.questions.4.options": {
+  "b1-u1-citanie-email-martine.read-email-martine.questions.3.options": {
     "en": [
-      "Martina, at the job centre",
-      "Emma, at the foreign police",
-      "Neither: they waited just as long"
+      "160 euros",
+      "80 euros",
+      "200 euros"
     ],
     "t": [
-      "Martina, bandlik markazida",
-      "Emma, chet elliklar politsiyasida",
-      "Hech biri: ikkalasi bir xil kutdi"
+      "160 yevro",
+      "80 yevro",
+      "200 yevro"
+    ]
+  },
+  "b1-u1-citanie-email-martine.read-email-martine.questions.5.options": {
+    "en": [
+      "nerves before it, but it goes well",
+      "no nerves, and it goes well",
+      "nerves before it, and it goes badly"
+    ],
+    "t": [
+      "oldin hayajon, lekin yaxshi oʻtadi",
+      "hayajonsiz va yaxshi oʻtadi",
+      "oldin hayajon va yomon oʻtadi"
     ]
   },
   "b1-u1-citanie-email-martine.read-email-martine.glosses": {

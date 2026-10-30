@@ -1796,19 +1796,27 @@ export const unit2: Unit = {
           ],
           questions: [
             {
-              question: "Where was ujo Pavol waiting for Emma and Lucia?",
-              options: ["at the station in Žilina", "at the bus stop in the village", "at the cemetery"],
+              question: "What had Emma never seen before?",
+              options: [
+                "a cemetery full of candles, and people talking quietly",
+                "a cemetery full of candles, and people singing loudly",
+                "a dark cemetery, and people talking quietly",
+              ],
               answer: 0,
-              sentence: 3,
+              sentence: [4, 5, 6],
             },
-            { question: "Is All Saints' Day kept like this in Ireland too?", answer: false, sentence: 6 },
-            {
-              question: "Where did they take the apples?",
-              options: ["to the cellar", "to the kitchen", "to the neighbours"],
-              answer: 0,
-              sentence: 8,
-            },
+            { question: "Did Emma pick apples before her evening at the cemetery?", answer: false, sentence: [4, 7, 8] },
             { question: "Was Samko disappointed by Emma's answer?", answer: true, sentence: [12, 13] },
+            {
+              question: "How does the young family next door to ujo Pavol differ from Emma?",
+              options: [
+                "They live in the village now; Emma wouldn't want to.",
+                "They want to leave the village; Emma would like to live there.",
+                "They live in Bratislava; Emma would like a house in a village.",
+              ],
+              answer: 0,
+              sentence: [14, 15, 17],
+            },
             {
               question: "Why wouldn't Emma like to live in the village?",
               options: [
@@ -1820,14 +1828,10 @@ export const unit2: Unit = {
               sentence: [17, 18],
             },
             {
-              question: "What does Emma want to know from Tomáš?",
-              options: [
-                "whether the bank has answered about his mortgage",
-                "whether he liked the weekend in the village",
-                "whether he would like a cat",
-              ],
+              question: "Who is waiting to hear from Tomáš about the bank?",
+              options: ["Emma and Lucia", "only Emma", "only Lucia"],
               answer: 0,
-              sentence: 19,
+              sentence: [19, 20],
             },
           ],
           glosses: [
@@ -4209,39 +4213,28 @@ export const unit2: Unit = {
           ],
           questions: [
             {
-              question: "Something breaks in Tomáš's new flat. Who pays for the repair?",
-              options: ["Tomáš himself", "the bank", "pán Mráz"],
-              answer: 0,
-              sentence: 10,
-            },
-            { question: "Are Veronika and Marek saving up for a holiday together?", answer: true, sentence: 13 },
-            {
-              question: "Where are half of Veronika's books for now?",
-              options: ["in boxes in the cellar", "in her old flat", "at Emma and Lucia's"],
-              answer: 0,
-              sentence: [14, 15],
-            },
-            {
-              question: "Why does Emma think renting is better?",
+              question: "What has moving in with Marek meant for Veronika?",
               options: [
-                "She doesn't know yet where she'll live after her studies.",
-                "She wants to live in the centre.",
-                "Mortgages are only for families.",
+                "She got her deposit back, but her books don't all fit.",
+                "She lost her deposit, but her books all fit.",
+                "She still pays for her old flat too.",
               ],
               answer: 0,
-              sentence: 20,
+              sentence: [12, 14, 15],
             },
+            { question: "Does Lucia pay more each month for her flat than Tomáš will pay on his mortgage?", answer: false, sentence: [7, 18] },
+            {
+              question: "When something breaks, who pays for the repair?",
+              options: [
+                "Tomáš pays himself; the girls' landlady paid for theirs.",
+                "Tomáš's bank pays; the girls paid for theirs themselves.",
+                "Tomáš and the girls both pay themselves.",
+              ],
+              answer: 0,
+              sentence: [10, 19],
+            },
+            { question: "Would Lucia and Tomáš both rather own a home than rent one?", answer: true, sentence: [9, 21] },
             { question: "Does Lucia agree with Emma about renting?", answer: false, sentence: [20, 21] },
-            {
-              question: "What is the article's conclusion?",
-              options: [
-                "There's no one right answer: it depends on your priorities.",
-                "Buying is always better than renting.",
-                "Renting is always better than buying.",
-              ],
-              answer: 0,
-              sentence: 24,
-            },
           ],
           glosses: [
             { sk: "sám", en: "himself, on his own" },
