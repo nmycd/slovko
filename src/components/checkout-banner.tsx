@@ -5,12 +5,15 @@ import { useEffect, useEffectEvent, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { CloseIcon, MortarboardIcon } from "@/components/icons";
 import { courseById, isCourseId } from "@/lib/course/courses";
+import type { MessageKey } from "@/lib/i18n";
+import { bundleById } from "@/lib/plans";
 
 const MAX_CHECKS = 15; // every 2 s, so ~30 s
 
 /**
  * Shown on a course path when Stripe Checkout redirects back with ?checkout=success:
- * after Premium (on /learn), or after one course (on its path, with &course=a2).
+ * after Premium (on /learn), after one course (on its path, with &course=a2), or after a
+ * bundle (on its first course's path, with &bundle=a1-a2).
  */
 export function CheckoutBanner() {
   const router = useRouter();
@@ -21,8 +24,10 @@ export function CheckoutBanner() {
   const visible = params.get("checkout") === "success";
   const courseParam = params.get("course");
   const course = courseParam && isCourseId(courseParam) ? courseById(courseParam) : null;
+  const bundle = bundleById(params.get("bundle") ?? "");
+  const bought = bundle ? bundle.courses : course ? [course.id] : [];
   // What was paid for, not the tester phase's Premium, which every tester has already.
-  const granted = course ? purchases.premium || purchases.courses.includes(course.id) : purchases.premium;
+  const granted = purchases.premium || (bought.length > 0 && bought.every((id) => purchases.courses.includes(id)));
 
   const recheck = useEffectEvent(async () => {
     await refreshProfile();
@@ -40,7 +45,24 @@ export function CheckoutBanner() {
   if (!visible || !ready) return null;
 
   const status = granted ? "done" : checks >= MAX_CHECKS ? "slow" : "pending";
-  const level = { level: course?.level ?? "" };
+  // The banner's lines for a bundle, one course, or Premium.
+  const text: Record<"title" | typeof status, MessageKey> & { vars?: Record<string, string> } = bundle
+    ? {
+        title: "checkout.bundle.done.title",
+        done: "checkout.bundle.done.body",
+        pending: "checkout.bundle.pending",
+        slow: "checkout.bundle.slow",
+        vars: { levels: bundle.courses.map((id) => courseById(id).level).join(" + ") },
+      }
+    : course
+      ? {
+          title: "checkout.course.done.title",
+          done: "checkout.course.done.body",
+          pending: "checkout.course.pending",
+          slow: "checkout.course.slow",
+          vars: { level: course.level },
+        }
+      : { title: "checkout.done.title", done: "checkout.done.body", pending: "checkout.pending", slow: "checkout.slow" };
   return (
     <div className="mx-auto max-w-5xl px-4 pt-6">
       <div
@@ -50,24 +72,9 @@ export function CheckoutBanner() {
         <MortarboardIcon size={32} className="shrink-0 text-gold" />
         <div className="flex-1">
           <p className="text-lg font-semibold">
-            {status !== "done"
-              ? t("checkout.received")
-              : course
-                ? t("checkout.course.done.title", level)
-                : t("checkout.done.title")}
+            {status === "done" ? t(text.title, text.vars) : t("checkout.received")}
           </p>
-          <p className="font-semibold">
-            {course
-              ? t(
-                  status === "done"
-                    ? "checkout.course.done.body"
-                    : status === "pending"
-                      ? "checkout.course.pending"
-                      : "checkout.course.slow",
-                  level,
-                )
-              : t(status === "done" ? "checkout.done.body" : status === "pending" ? "checkout.pending" : "checkout.slow")}
-          </p>
+          <p className="font-semibold">{t(text[status], text.vars)}</p>
         </div>
         <button
           type="button"

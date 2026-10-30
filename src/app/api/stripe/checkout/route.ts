@@ -1,12 +1,13 @@
-import { courseById, isCourseId } from "@/lib/course/courses";
+import { courseById, isCourseId, type CourseId } from "@/lib/course/courses";
 import { everyoneTests, siteUrl } from "@/lib/env";
-import { forSale, type PlanId } from "@/lib/plans";
-import { coursePriceId, getStripe, priceIdFor } from "@/lib/stripe";
+import { bundleById, forSale, type PlanId } from "@/lib/plans";
+import { getStripe, oneTimePriceId, priceIdFor } from "@/lib/stripe";
 import { getCurrentUser, getSupabaseAdmin } from "@/lib/supabase/server";
 
 // POST /api/stripe/checkout { plan: "monthly" | "yearly" } → { url }: Premium, a subscription.
 // POST /api/stripe/checkout { course: "a1" | "a2" | "b1" } → { url }: one course, paid once
 // (lib/plans); the webhook grants it.
+// POST /api/stripe/checkout { bundle: "a1-a2" } → { url }: its courses in one payment.
 export async function POST(request: Request) {
   const stripe = getStripe();
   const admin = getSupabaseAdmin();
@@ -16,14 +17,24 @@ export async function POST(request: Request) {
   const user = await getCurrentUser();
   if (!user) return Response.json({ error: "Sign in first" }, { status: 401 });
 
-  const body = (await request.json().catch(() => ({}))) as { plan?: PlanId; course?: string };
-  const course = body.course !== undefined && isCourseId(body.course) ? courseById(body.course) : null;
+  const body = (await request.json().catch(() => ({}))) as { plan?: PlanId; course?: string; bundle?: string };
+  const bundle = body.bundle !== undefined ? bundleById(body.bundle) : undefined;
+  // What a one-time payment buys: one course, or a bundle's courses.
+  const buying: CourseId[] | null =
+    body.bundle !== undefined
+      ? bundle ? [...bundle.courses] : []
+      : body.course !== undefined
+        ? isCourseId(body.course) ? [body.course] : []
+        : null;
   // The viewer as the app sees them (app-provider): a course is sold to whoever can open it.
   const staff = user.app_metadata?.dev === true;
-  if (body.course !== undefined && !(course && forSale(course, { dev: everyoneTests || staff, staff }))) {
-    return Response.json({ error: "That course isn't for sale" }, { status: 400 });
+  const viewer = { dev: everyoneTests || staff, staff };
+  if (buying && !(buying.length && buying.every((id) => forSale(courseById(id), viewer)))) {
+    return Response.json({ error: "That isn't for sale" }, { status: 400 });
   }
-  const price = course ? await coursePriceId(stripe, course.id) : priceIdFor(body.plan === "yearly" ? "yearly" : "monthly");
+  const price = !buying
+    ? priceIdFor(body.plan === "yearly" ? "yearly" : "monthly")
+    : await oneTimePriceId(stripe, bundle ? { bundle } : { course: buying[0] });
   if (!price) return Response.json({ error: "Price not configured" }, { status: 503 });
 
   // Reuse the user's Stripe customer so all their payments live in one place.
@@ -32,8 +43,9 @@ export async function POST(request: Request) {
     .select("stripe_customer_id, is_premium")
     .eq("id", user.id)
     .single();
-  if (course) {
-    // Premium already opens every course, and a course is bought once.
+  if (buying) {
+    // Premium already opens every course, and a course is bought once (a bundle only
+    // while none of its courses is owned).
     if (profile?.is_premium) {
       return Response.json({ error: "Premium already includes every course" }, { status: 409 });
     }
@@ -41,7 +53,7 @@ export async function POST(request: Request) {
       .from("course_entitlements")
       .select("id")
       .eq("user_id", user.id)
-      .eq("course", course.id)
+      .in("course", buying)
       .is("revoked_at", null)
       .limit(1);
     if (error) return Response.json({ error: "Couldn't check your courses" }, { status: 500 });
@@ -58,18 +70,21 @@ export async function POST(request: Request) {
   }
 
   const base = siteUrl(request);
-  if (course) {
-    const metadata = { supabase_user_id: user.id, course: course.id };
+  if (buying) {
+    // On the session for the grant, on the payment for refunds and disputes. `courses`:
+    // every course it buys; `course` stays for a single course's sessions made before bundles.
+    const metadata = { supabase_user_id: user.id, courses: buying.join(","), ...(bundle && { bundle: bundle.id }) };
+    // Back to the first course's path, whose banner waits for the purchase.
+    const back = bundle ? `bundle=${bundle.id}` : `course=${buying[0]}`;
     const session = await stripe.checkout.sessions.create({
       mode: "payment",
       customer,
       client_reference_id: user.id,
       line_items: [{ price, quantity: 1 }],
-      // On the session for the grant, on the payment for refunds and disputes.
       metadata,
       payment_intent_data: { metadata },
       allow_promotion_codes: true,
-      success_url: `${base}${course.path}?checkout=success&course=${course.id}`,
+      success_url: `${base}${courseById(buying[0]).path}?checkout=success&${back}`,
       cancel_url: `${base}/pricing`,
     });
     return Response.json({ url: session.url });

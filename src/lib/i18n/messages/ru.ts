@@ -124,6 +124,10 @@ export const ru: Messages = {
   "checkout.course.done.body": "Все его разделы открыты навсегда. Спасибо, что поддерживаете Slovko.",
   "checkout.course.pending": "Открываем курс {level}…",
   "checkout.course.slow": "Курс {level} открывается дольше обычного. Обновите страницу через минуту — ваш платёж в безопасности.",
+  "checkout.bundle.done.title": "{levels} — ваши!",
+  "checkout.bundle.done.body": "Все их разделы открыты навсегда. Спасибо, что поддерживаете Slovko.",
+  "checkout.bundle.pending": "Открываем {levels}…",
+  "checkout.bundle.slow": "{levels} открываются дольше обычного. Обновите страницу через минуту — ваш платёж в безопасности.",
   "common.dismiss": "Закрыть",
   "common.error": "Что-то пошло не так.",
 
@@ -296,6 +300,9 @@ export const ru: Messages = {
   "pricing.coursesLink": "Или купите один курс — от {price}",
   "pricing.courses.premiumTitle": "Все курсы — в вашем Premium",
   "pricing.included": "Входит в ваш Premium",
+  "pricing.bundle.title": "{levels} вместе",
+  "pricing.bundle.instead": "вместо {price}",
+  "pricing.bundle.buy": "Купить оба",
 
   "contact.title": "Напишите нам",
   "contact.intro":

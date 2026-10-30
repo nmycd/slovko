@@ -130,6 +130,10 @@ export const uz: Messages = {
   "checkout.course.done.body": "Uning barcha boʻlimlari butunlay ochildi. Slovkoni qoʻllab-quvvatlaganingiz uchun rahmat.",
   "checkout.course.pending": "{level} kursi ochilmoqda…",
   "checkout.course.slow": "{level} kursi odatdagidan uzoqroq ochilmoqda. Bir daqiqadan soʻng sahifani yangilang; toʻlovingiz xavfsiz.",
+  "checkout.bundle.done.title": "{levels} endi sizniki!",
+  "checkout.bundle.done.body": "Ularning barcha boʻlimlari butunlay ochildi. Slovkoni qoʻllab-quvvatlaganingiz uchun rahmat.",
+  "checkout.bundle.pending": "{levels} ochilmoqda…",
+  "checkout.bundle.slow": "{levels} odatdagidan uzoqroq ochilmoqda. Bir daqiqadan soʻng sahifani yangilang; toʻlovingiz xavfsiz.",
   "common.dismiss": "Yopish",
   "common.error": "Nimadir xato ketdi.",
 
@@ -306,6 +310,9 @@ export const uz: Messages = {
   "pricing.coursesLink": "Yoki bitta kursni sotib oling — {price} dan",
   "pricing.courses.premiumTitle": "Barcha kurslar Premiumingizda",
   "pricing.included": "Premiumingizga kiritilgan",
+  "pricing.bundle.title": "{levels} birga",
+  "pricing.bundle.instead": "{price} oʻrniga",
+  "pricing.bundle.buy": "Ikkalasini sotib olish",
 
   // Contact
   "contact.title": "Biz bilan bogʻlaning",

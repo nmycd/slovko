@@ -88,7 +88,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 - [ ] **Stripe live mode:** live keys and prices, plus a live webhook endpoint
   and its secret, all set on the production host. The single courses need live
   one-time prices with the same lookup keys as in test mode (`course_a1`,
-  `course_a2`, `course_b1`; README, Stripe), and the endpoint the same seven
+  `course_a2`, `course_b1`, and the A1 + A2 bundle's `bundle_a1_a2`; README,
+  Stripe), and the endpoint the same seven
   events as the test one (`checkout.session.completed`,
   `checkout.session.async_payment_succeeded`, `customer.subscription.*`,
   `charge.refunded`, `charge.dispute.closed`).

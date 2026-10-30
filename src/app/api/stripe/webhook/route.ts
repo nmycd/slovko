@@ -6,8 +6,9 @@ import { getSupabaseAdmin } from "@/lib/supabase/server";
 // POST /api/stripe/webhook
 // Stripe is the source of truth for premium: every subscription change is
 // mirrored into `subscriptions`, and `profiles.is_premium` is recomputed.
-// A single course bought once (lib/plans) gets a row in `course_entitlements`
-// when paid; a full refund or a lost dispute revokes it.
+// A single course or a bundle bought once (lib/plans) gets a row in
+// `course_entitlements` for each of its courses when paid; a full refund or a lost
+// dispute revokes them.
 export async function POST(request: Request) {
   const stripe = getStripe();
   const admin = getSupabaseAdmin();
@@ -100,8 +101,10 @@ export async function POST(request: Request) {
 
   async function grantCourse(session: Stripe.Checkout.Session) {
     const userId = session.metadata?.supabase_user_id || session.client_reference_id;
-    const course = session.metadata?.course;
-    if (!userId || !course || !isCourseId(course)) {
+    // `courses`: every course it buys ("a1,a2" for a bundle); `course` on sessions made
+    // before bundles.
+    const courses = (session.metadata?.courses ?? session.metadata?.course ?? "").split(",");
+    if (!userId || !courses.every(isCourseId)) {
       console.error(`Stripe webhook: checkout ${session.id} names no user or course`);
       return;
     }
@@ -110,13 +113,19 @@ export async function POST(request: Request) {
     const payment = typeof session.payment_intent === "string" ? session.payment_intent : session.payment_intent?.id;
     // Delivered twice, it grants once, and never undoes a refund.
     const { error } = await admin!.from("course_entitlements").upsert(
-      { user_id: userId, course, source: "stripe", external_id: payment ?? session.id, livemode: session.livemode },
-      { onConflict: "source,external_id", ignoreDuplicates: true },
+      courses.map((course) => ({
+        user_id: userId,
+        course,
+        source: "stripe",
+        external_id: payment ?? session.id,
+        livemode: session.livemode,
+      })),
+      { onConflict: "source,external_id,course", ignoreDuplicates: true },
     );
     if (error) throw new Error(`course_entitlements upsert failed: ${error.message}`);
   }
 
-  /** Takes back the course a payment bought, if it bought one (Premium's payments didn't). */
+  /** Takes back the courses a payment bought, if it bought any (Premium's payments didn't). */
   async function revokeCourse(paymentIntent: string | Stripe.PaymentIntent | null, reason: "refund" | "dispute") {
     const payment = typeof paymentIntent === "string" ? paymentIntent : paymentIntent?.id;
     if (!payment) return;

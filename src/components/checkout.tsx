@@ -5,25 +5,25 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { courseById, type CourseId } from "@/lib/course/courses";
-import { coursePrices, forSale, type PlanId } from "@/lib/plans";
+import { coursePrices, forSale, type BundleId, type PlanId } from "@/lib/plans";
 
 /**
- * Starts a Stripe Checkout for Premium (`{ plan }`) or one course (`{ course }`), and
- * sends the browser there. Signed-out visitors go to sign-in first and come back.
- * `busy`: the plan or course on its way to Stripe.
+ * Starts a Stripe Checkout for Premium (`{ plan }`), one course (`{ course }`) or a bundle
+ * (`{ bundle }`), and sends the browser there. Signed-out visitors go to sign-in first and
+ * come back. `busy`: the plan, course or bundle on its way to Stripe.
  */
 export function useCheckout() {
   const router = useRouter();
   const { user, t } = useApp();
-  const [busy, setBusy] = useState<PlanId | CourseId | null>(null);
+  const [busy, setBusy] = useState<PlanId | CourseId | BundleId | null>(null);
   const [error, setError] = useState<string | null>(null);
 
-  async function start(what: { plan: PlanId } | { course: CourseId }) {
+  async function start(what: { plan: PlanId } | { course: CourseId } | { bundle: BundleId }) {
     if (!user) {
       router.push(`/login?next=${encodeURIComponent(window.location.pathname)}`);
       return;
     }
-    setBusy("plan" in what ? what.plan : what.course);
+    setBusy("plan" in what ? what.plan : "course" in what ? what.course : what.bundle);
     setError(null);
     const data = await fetch("/api/stripe/checkout", {
       method: "POST",

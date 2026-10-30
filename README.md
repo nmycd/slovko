@@ -95,7 +95,10 @@ update auth.users set raw_app_meta_data = raw_app_meta_data || '{"dev": true}' w
    one-time EUR price whose **lookup key** is `course_<id>` (`course_a1`,
    `course_a2`, `course_b1`). No env vars: checkout finds the price by its key.
    Displayed amounts are `coursePrices` in `src/lib/plans.ts`. The webhook writes
-   a row in `course_entitlements` (migration 0009) per purchase.
+   a row in `course_entitlements` (migration 0009) per purchase. A bundle (A1
+   and A2 together, `bundles` in `src/lib/plans.ts`) is one more product, whose
+   price's lookup key is `bundle_<courses>` (`bundle_a1_a2`); its payment
+   writes a row for each course (migration 0010).
 3. Enable the customer portal (Settings → Billing → Customer portal).
 4. Local webhooks:
    ```bash

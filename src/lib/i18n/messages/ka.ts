@@ -130,6 +130,10 @@ export const ka: Messages = {
   "checkout.course.done.body": "მისი ყველა თავი სამუდამოდ გახსნილია. გმადლობთ, რომ Slovko-ს მხარს უჭერთ.",
   "checkout.course.pending": "{level} კურსს ვხსნით…",
   "checkout.course.slow": "{level} კურსის გახსნას ჩვეულებრივზე მეტი დრო სჭირდება. განაახლეთ გვერდი ერთ წუთში — თქვენი გადახდა დაცულია.",
+  "checkout.bundle.done.title": "{levels} თქვენია!",
+  "checkout.bundle.done.body": "მათი ყველა თავი სამუდამოდ გახსნილია. გმადლობთ, რომ Slovko-ს მხარს უჭერთ.",
+  "checkout.bundle.pending": "ვხსნით: {levels}…",
+  "checkout.bundle.slow": "გახსნას ჩვეულებრივზე მეტი დრო სჭირდება ({levels}). განაახლეთ გვერდი ერთ წუთში — თქვენი გადახდა დაცულია.",
   "common.dismiss": "დახურვა",
   "common.error": "რაღაც შეცდომა მოხდა.",
 
@@ -306,6 +310,9 @@ export const ka: Messages = {
   "pricing.coursesLink": "ან იყიდეთ ერთი კურსი — {price}-დან",
   "pricing.courses.premiumTitle": "ყველა კურსი თქვენს Premium-შია",
   "pricing.included": "შედის თქვენს Premium-ში",
+  "pricing.bundle.title": "{levels} ერთად",
+  "pricing.bundle.instead": "{price}-ის ნაცვლად",
+  "pricing.bundle.buy": "ორივეს ყიდვა",
 
   // Contact
   "contact.title": "მოგვწერეთ",

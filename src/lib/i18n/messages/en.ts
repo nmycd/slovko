@@ -130,6 +130,10 @@ export const en = {
   "checkout.course.done.body": "All its units are open, for good. Thanks for supporting Slovko.",
   "checkout.course.pending": "Unlocking the {level} course…",
   "checkout.course.slow": "The {level} course is taking longer than usual to unlock. Refresh in a minute; your payment is safe.",
+  "checkout.bundle.done.title": "{levels} are yours!",
+  "checkout.bundle.done.body": "All their units are open, for good. Thanks for supporting Slovko.",
+  "checkout.bundle.pending": "Unlocking {levels}…",
+  "checkout.bundle.slow": "{levels} are taking longer than usual to unlock. Refresh in a minute; your payment is safe.",
   "common.dismiss": "Dismiss",
   "common.error": "Something went wrong.",
 
@@ -307,6 +311,9 @@ export const en = {
   "pricing.coursesLink": "Or buy one course, from {price}",
   "pricing.courses.premiumTitle": "Every course is in your Premium",
   "pricing.included": "Included in your Premium",
+  "pricing.bundle.title": "{levels} together",
+  "pricing.bundle.instead": "instead of {price}",
+  "pricing.bundle.buy": "Buy both",
 
   // Contact
   "contact.title": "Contact us",

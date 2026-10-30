@@ -27,6 +27,22 @@ export function forSale(course: Course, viewer: Viewer): boolean {
   return courseOpen(course, viewer);
 }
 
+/**
+ * Courses sold together for less, paid once like a single course: one payment, a row in
+ * `course_entitlements` for each course. Stripe's Price has the lookup key
+ * `bundle_<courses>` (`bundle_a1_a2`); `instead`: what the courses cost one by one.
+ */
+export const bundles = [
+  { id: "a1-a2", courses: ["a1", "a2"], price: "€49.99", instead: "€59.98" },
+] as const satisfies { id: string; courses: readonly CourseId[]; price: string; instead: string }[];
+
+export type Bundle = (typeof bundles)[number];
+export type BundleId = Bundle["id"];
+
+export function bundleById(id: string): Bundle | undefined {
+  return bundles.find((b) => b.id === id);
+}
+
 /** What Premium gives a viewer: A1's later units, every later course they can open, and the rest. */
 export function premiumPerks(viewer: Viewer): { key: MessageKey; vars?: Record<string, string> }[] {
   return [

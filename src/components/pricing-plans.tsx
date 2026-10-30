@@ -3,9 +3,9 @@
 import { useApp } from "@/components/app-provider";
 import { useCheckout } from "@/components/checkout";
 import { CheckIcon, MortarboardIcon } from "@/components/icons";
-import { courses, type CourseId } from "@/lib/course/courses";
+import { courseById, courses, type Course, type CourseId } from "@/lib/course/courses";
 import { everyoneTests } from "@/lib/env";
-import { coursePrices, forSale, FREE_UNIT_COUNT, plans, premiumPerks, type PlanId } from "@/lib/plans";
+import { bundles, coursePrices, forSale, FREE_UNIT_COUNT, plans, premiumPerks, type PlanId } from "@/lib/plans";
 
 /** Premium's plans, then every course on its own. `lockedLessons`: each course's lessons behind Premium. */
 export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId, number> }) {
@@ -18,6 +18,51 @@ export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId
   // launch to its early access only (lib/plans).
   const viewer = { dev, staff };
   const onSale = courses.filter((c) => forSale(c, viewer));
+  // A1 and A2 together for less, while both are on sale and neither is owned.
+  const bundle = bundles[0];
+  const bundled = courses.filter((c) => (bundle.courses as readonly CourseId[]).includes(c.id));
+  const bundleOffered =
+    !premium && bundled.every((c) => onSale.includes(c) && !purchases.courses.includes(c.id));
+
+  function courseCard(course: Course) {
+    const owned = purchases.courses.includes(course.id);
+    const sold = onSale.includes(course);
+    return (
+      <div key={course.id} className={`card flex flex-col p-4 sm:p-6 ${sold ? "" : "opacity-70"}`}>
+        <h3 className="text-xl">{t("pricing.course", { level: course.level })}</h3>
+        <p className="text-sm font-bold text-muted">{t(`courses.${course.id}`)}</p>
+        <p className="mt-3">
+          <span className="text-3xl font-semibold">{coursePrices[course.id]}</span>
+          <span className="text-muted"> {t("pricing.once")}</span>
+        </p>
+        <p className="mt-1 text-sm font-bold text-muted">
+          {t("pricing.courseNote", { from: course.freeUnits + 1, n: lockedLessons[course.id] })}
+        </p>
+        <div className="mt-auto pt-6">
+          {!sold ? (
+            <p className="btn btn-ghost pointer-events-none w-full text-muted">{t("path.comingSoon")}</p>
+          ) : owned || premium ? (
+            <p className="btn btn-ghost pointer-events-none w-full gap-2 px-3 text-center text-ok">
+              <CheckIcon size={20} className="shrink-0" /> {t(owned ? "pricing.owned" : "pricing.included")}
+            </p>
+          ) : (
+            <button
+              type="button"
+              disabled={busy !== null || !authEnabled}
+              onClick={() => start({ course: course.id })}
+              className="btn btn-ghost w-full px-3 text-center"
+            >
+              {busy === course.id
+                ? t("pricing.redirecting")
+                : user
+                  ? t("pricing.buy", { level: course.level })
+                  : t("pricing.signInToBuy")}
+            </button>
+          )}
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="mx-auto max-w-3xl px-4 py-12">
@@ -89,46 +134,36 @@ export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId
             {t(premium ? "pricing.courses.premiumTitle" : "pricing.courses.title")}
           </h2>
           {!premium && <p className="mx-auto mt-2 max-w-md text-center text-muted">{t("pricing.courses.body")}</p>}
-          <div className="mt-6 grid gap-4 sm:grid-cols-[repeat(auto-fit,minmax(13rem,1fr))]">
-            {courses.map((course) => {
-              const owned = purchases.courses.includes(course.id);
-              const sold = onSale.includes(course);
-              return (
-                <div key={course.id} className={`card flex flex-col p-6 ${sold ? "" : "opacity-70"}`}>
-                  <h3 className="text-xl">{t("pricing.course", { level: course.level })}</h3>
-                  <p className="text-sm font-bold text-muted">{t(`courses.${course.id}`)}</p>
-                  <p className="mt-3">
-                    <span className="text-3xl font-semibold">{coursePrices[course.id]}</span>
-                    <span className="text-muted"> {t("pricing.once")}</span>
+          <div className="mt-6 grid items-start gap-4 sm:grid-cols-3">
+            {/* A1 and A2 side by side, phones too, with the bundle under a brace that spans them. */}
+            <div className="sm:col-span-2">
+              <div className="grid grid-cols-2 gap-3 sm:gap-4">{bundled.map(courseCard)}</div>
+              {bundleOffered && (
+                <div className="text-center">
+                  <Underbrace className="mx-4 mt-3 text-gold" />
+                  <p className="mt-2 font-semibold">
+                    {t("pricing.bundle.title", { levels: bundle.courses.map((id) => courseById(id).level).join(" + ") })}
                   </p>
-                  <p className="mt-1 text-sm font-bold text-muted">
-                    {t("pricing.courseNote", { from: course.freeUnits + 1, n: lockedLessons[course.id] })}
+                  <p>
+                    <span className="text-3xl font-semibold">{bundle.price}</span>{" "}
+                    <span className="text-muted">{t("pricing.bundle.instead", { price: bundle.instead })}</span>
                   </p>
-                  <div className="mt-auto pt-6">
-                    {!sold ? (
-                      <p className="btn btn-ghost pointer-events-none w-full text-muted">{t("path.comingSoon")}</p>
-                    ) : owned || premium ? (
-                      <p className="btn btn-ghost pointer-events-none w-full gap-2 text-ok">
-                        <CheckIcon size={20} className="shrink-0" /> {t(owned ? "pricing.owned" : "pricing.included")}
-                      </p>
-                    ) : (
-                      <button
-                        type="button"
-                        disabled={busy !== null || !authEnabled}
-                        onClick={() => start({ course: course.id })}
-                        className="btn btn-ghost w-full"
-                      >
-                        {busy === course.id
-                          ? t("pricing.redirecting")
-                          : user
-                            ? t("pricing.buy", { level: course.level })
-                            : t("pricing.signInToBuy")}
-                      </button>
-                    )}
-                  </div>
+                  <button
+                    type="button"
+                    disabled={busy !== null || !authEnabled}
+                    onClick={() => start({ bundle: bundle.id })}
+                    className="btn btn-gold mt-3 w-full sm:w-auto sm:px-10"
+                  >
+                    {busy === bundle.id
+                      ? t("pricing.redirecting")
+                      : user
+                        ? t("pricing.bundle.buy")
+                        : t("pricing.signInToBuy")}
+                  </button>
                 </div>
-              );
-            })}
+              )}
+            </div>
+            {courses.filter((c) => !bundled.includes(c)).map(courseCard)}
           </div>
         </section>
       )}
@@ -145,6 +180,30 @@ export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId
           4242). Testers see &ldquo;You&apos;re Premium&rdquo; instead.
         </p>
       )}
+    </div>
+  );
+}
+
+/**
+ * A curly brace lying on its side, tip down, as under a sum: fixed-size ends and tip,
+ * with lines between them that stretch to the width given.
+ */
+function Underbrace({ className = "" }: { className?: string }) {
+  const stroke = { fill: "none", stroke: "currentColor", strokeWidth: 2, strokeLinecap: "round" } as const;
+  const line = <span className="mt-[7px] h-[2px] flex-1 bg-current" />;
+  return (
+    <div aria-hidden className={`flex h-4 items-start ${className}`}>
+      <svg viewBox="0 0 10 16" className="h-4 w-2.5 shrink-0 overflow-visible">
+        <path d="M1 0C1 5 3 8 10 8" {...stroke} />
+      </svg>
+      {line}
+      <svg viewBox="0 0 20 16" className="h-4 w-5 shrink-0 overflow-visible">
+        <path d="M0 8c6 0 10 1.5 10 7C10 9.5 14 8 20 8" {...stroke} />
+      </svg>
+      {line}
+      <svg viewBox="0 0 10 16" className="h-4 w-2.5 shrink-0 overflow-visible">
+        <path d="M0 8c7 0 9-3 9-8" {...stroke} />
+      </svg>
     </div>
   );
 }
