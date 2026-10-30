@@ -559,6 +559,48 @@
     "en": "That's a pity!",
     "t": "Как жаль!"
   },
+  "a2-u2-citanie-telefonat.titleEn": {
+    "en": "Are you free on Saturday?",
+    "t": "Ты свободна в субботу?"
+  },
+  "a2-u2-citanie-telefonat.read-telefonat.questions": {
+    "en": [
+      "Will Emma study on Saturday before she goes to the pool?",
+      "When will Emma and Tomáš meet on Saturday?",
+      "Who is Emma going to the pool with?",
+      "Is Tomáš glad that Lucia isn't coming?"
+    ],
+    "t": [
+      "В субботу Эмма будет заниматься, прежде чем пойти в бассейн?",
+      "Когда Эмма и Томаш встретятся в субботу?",
+      "С кем Эмма идёт в бассейн?",
+      "Томаш рад, что Луция не пойдёт?"
+    ]
+  },
+  "a2-u2-citanie-telefonat.read-telefonat.questions.1.options": {
+    "en": [
+      "at three",
+      "at ten",
+      "in the evening"
+    ],
+    "t": [
+      "в три",
+      "в десять",
+      "вечером"
+    ]
+  },
+  "a2-u2-citanie-telefonat.read-telefonat.questions.2.options": {
+    "en": [
+      "Tomáš and his friends",
+      "only Tomáš",
+      "Tomáš and Lucia"
+    ],
+    "t": [
+      "с Томашем и его друзьями",
+      "только с Томашем",
+      "с Томашем и Луцией"
+    ]
+  },
   "a2-u2-l4.titleEn": {
     "en": "Liking and not liking",
     "t": "Люблю и не люблю"
@@ -1870,6 +1912,56 @@
     "en": "We're going on a trip!",
     "t": "Мы отправляемся в поездку!"
   },
+  "a2-u2-citanie-vikend-v-meste.titleEn": {
+    "en": "A weekend in town",
+    "t": "Выходные в городе"
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.questions": {
+    "en": [
+      "What can you do on Sunday at nine in the morning?",
+      "Can you skate on Saturday afternoon and still go to the concert?",
+      "Does a student pay eight euros for the zoo?",
+      "A student wants to spend no money on Saturday. Where can she go?"
+    ],
+    "t": [
+      "Что можно сделать в воскресенье в девять утра?",
+      "Можно в субботу после обеда покататься на коньках и успеть на концерт?",
+      "Студент платит за зоопарк восемь евро?",
+      "Студентка не хочет в субботу тратить деньги. Куда она может пойти?"
+    ]
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.questions.0.options": {
+    "en": [
+      "visit the zoo",
+      "see the exhibition",
+      "skate at the ice rink"
+    ],
+    "t": [
+      "сходить в зоопарк",
+      "посмотреть выставку",
+      "покататься на катке"
+    ]
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.questions.3.options": {
+    "en": [
+      "to the concert",
+      "to the exhibition",
+      "to the zoo"
+    ],
+    "t": [
+      "на концерт",
+      "на выставку",
+      "в зоопарк"
+    ]
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.glosses": {
+    "en": [
+      "to hire, to borrow (with si)"
+    ],
+    "t": [
+      "взять напрокат, на время (с si)"
+    ]
+  },
   "a2-u2-l9.titleEn": {
     "en": "Take, start, look, spend",
     "t": "Брать, начать, посмотреть, потратить"
@@ -2691,6 +2783,56 @@
   "a2-u2-l11.speak-prinesiem-svoju-hru.en": {
     "en": "I'll bring my game.",
     "t": "Я принесу свою игру."
+  },
+  "a2-u2-citanie-na-vratnici.titleEn": {
+    "en": "An evening at the porter's desk",
+    "t": "Вечер на вахте"
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.questions": {
+    "en": [
+      "Why did Emma say it was unbelievable?",
+      "Do Emma and Mr Kováč both collect postcards now?",
+      "Did Mr Kováč get a new stamp yesterday?",
+      "Why can Mr Kováč bring Emma old postcards?"
+    ],
+    "t": [
+      "Почему Эмма сказала, что это невероятно?",
+      "Теперь и Эмма, и пан Ковач собирают открытки?",
+      "Вчера пан Ковач получил новую марку?",
+      "Почему пан Ковач может принести Эмме старые открытки?"
+    ]
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.questions.0.options": {
+    "en": [
+      "Mr Kováč has 5000 stamps.",
+      "Mr Kováč has collected postcards for forty years.",
+      "Mr Kováč had a postcard from Dublin."
+    ],
+    "t": [
+      "У пана Ковача 5000 марок.",
+      "Пан Ковач собирает открытки уже сорок лет.",
+      "У пана Ковача была открытка из Дублина."
+    ]
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.questions.3.options": {
+    "en": [
+      "He used to collect postcards.",
+      "Emma gave them to him yesterday.",
+      "He still collects postcards."
+    ],
+    "t": [
+      "Когда-то он собирал открытки.",
+      "Эмма дала их ему вчера.",
+      "Он до сих пор собирает открытки."
+    ]
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.glosses": {
+    "en": [
+      "once, in the past"
+    ],
+    "t": [
+      "когда-то, раньше"
+    ]
   },
   "a2-u2-l12.titleEn": {
     "en": "Where's the cake?",

@@ -933,6 +933,62 @@
     "en": "How about going to the concert?",
     "t": "კონცერტზე ხომ არ წავიდეთ?"
   },
+  "a2-u8-citanie-mail-od-lucie.titleEn": {
+    "en": "An e-mail from Lucia",
+    "t": "მეილი ლუციასგან"
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions": {
+    "en": [
+      "When will they put up the tent?",
+      "If everything goes to plan, will Tomáš be at the festival for the first concert?",
+      "Emma wants to learn the guitar. When and where can she?",
+      "Is the concert Tomáš is looking forward to on Friday?",
+      "Why should Emma also take warm things?"
+    ],
+    "t": [
+      "როდის გაშლიან კარავს?",
+      "თუ ყველაფერი გეგმის მიხედვით წავა, პირველი კონცერტისთვის ტომაში ფესტივალზე იქნება?",
+      "ემას გიტარაზე დაკვრის სწავლა უნდა. როდის და სად შეუძლია?",
+      "კონცერტი, რომელსაც ტომაში მოუთმენლად ელის, პარასკევსაა?",
+      "რატომ უნდა წაიღოს ემამ თბილი ტანსაცმელიც?"
+    ]
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions.0.options": {
+    "en": [
+      "on Friday evening, when Tomáš comes",
+      "on Friday afternoon, when Emma and Lucia arrive",
+      "on Saturday morning"
+    ],
+    "t": [
+      "პარასკევს საღამოს, როცა ტომაში მოვა",
+      "პარასკევს ნაშუადღევს, როცა ემა და ლუცია ჩავლენ",
+      "შაბათს დილით"
+    ]
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions.2.options": {
+    "en": [
+      "on Saturday morning, in the main tent",
+      "on Friday evening, on the main stage",
+      "on Saturday evening, on the main stage"
+    ],
+    "t": [
+      "შაბათს დილით, მთავარ კარავში",
+      "პარასკევს საღამოს, მთავარ სცენაზე",
+      "შაბათს საღამოს, მთავარ სცენაზე"
+    ]
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions.4.options": {
+    "en": [
+      "It will be only eight degrees at night.",
+      "It will rain on Friday.",
+      "Lucia has no sleeping bag to lend her."
+    ],
+    "t": [
+      "ღამით მხოლოდ რვა გრადუსი იქნება.",
+      "პარასკევს იწვიმებს.",
+      "ლუციას არ აქვს საძილე ტომარა, რომ ათხოვოს."
+    ]
+  },
   "a2-u8-l5.titleEn": {
     "en": "Did you like the concert?",
     "t": "კონცერტი მოგეწონა?"
@@ -2271,6 +2327,72 @@
     "en": "Can I try it on?",
     "t": "შეიძლება მოვიზომო?"
   },
+  "a2-u8-citanie-gumene-cizmy.titleEn": {
+    "en": "Rubber boots",
+    "t": "რეზინის ჩექმები"
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions": {
+    "en": [
+      "Why did Emma need other shoes that morning?",
+      "Did Emma get to the shop before it opened?",
+      "Did Emma buy the first boots she tried on?",
+      "How much did Emma's new boots cost?",
+      "Why were Emma's feet dry, although it was raining?"
+    ],
+    "t": [
+      "რატომ დასჭირდა ემას იმ დილით სხვა ფეხსაცმელი?",
+      "ემა მაღაზიასთან მის გახსნამდე მივიდა?",
+      "ემამ ის ჩექმები იყიდა, რომლებიც პირველად მოიზომა?",
+      "რა ღირდა ემას ახალი ჩექმები?",
+      "რატომ ჰქონდა ემას მშრალი ფეხები, თუმცა წვიმდა?"
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions.0.options": {
+    "en": [
+      "Her trainers were wet, and she had no rubber boots.",
+      "Her rubber boots were wet, and she had no trainers.",
+      "Lucia had taken her trainers."
+    ],
+    "t": [
+      "კედები სველი ჰქონდა, რეზინის ჩექმები კი არ ჰქონდა.",
+      "რეზინის ჩექმები სველი ჰქონდა, კედები კი არ ჰქონდა.",
+      "კედები ლუციამ წაიღო."
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions.3.options": {
+    "en": [
+      "twenty euros",
+      "thirty euros",
+      "ten euros"
+    ],
+    "t": [
+      "ოცი ევრო",
+      "ოცდაათი ევრო",
+      "ათი ევრო"
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions.4.options": {
+    "en": [
+      "She had her new rubber boots on.",
+      "It had stopped raining.",
+      "She was wearing Lucia's boots."
+    ],
+    "t": [
+      "ახალი რეზინის ჩექმები ეცვა.",
+      "წვიმამ გადაიღო.",
+      "ლუციას ჩექმები ეცვა."
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.glosses": {
+    "en": [
+      "wet",
+      "dry"
+    ],
+    "t": [
+      "სველი",
+      "მშრალი"
+    ]
+  },
   "a2-u8-l10.titleEn": {
     "en": "Weather around Slovakia",
     "t": "ამინდი სლოვაკეთში"
@@ -2957,6 +3079,62 @@
   "a2-u8-l12.speak-keby-neprsalo-boli.en": {
     "en": "If it weren't raining, we'd be outside.",
     "t": "რომ არ წვიმდეს, გარეთ ვიქნებოდით."
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.titleEn": {
+    "en": "An interview with the singer",
+    "t": "ინტერვიუ მომღერალთან"
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions": {
+    "en": [
+      "When was the band's concert cancelled, compared with this interview?",
+      "Is what people at the festival say about the singer true?",
+      "Was it the rain or the wind that stopped the band playing on Saturday?",
+      "Did the fans' messages cheer the band up?",
+      "The reporter has heard that the band will play today. What does the singer say?"
+    ],
+    "t": [
+      "ამ ინტერვიუსთან შედარებით როდის გააუქმეს ჯგუფის კონცერტი?",
+      "მართალია, რასაც ფესტივალზე მომღერალზე ამბობენ?",
+      "შაბათს ჯგუფს დაკვრაში წვიმამ შეუშალა ხელი თუ ქარმა?",
+      "ფანების შეტყობინებებმა ჯგუფს გუნება გამოუკეთა?",
+      "რეპორტიორს გაუგია, რომ ჯგუფი დღეს დაუკრავს. რას ამბობს მომღერალი?"
+    ]
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions.0.options": {
+    "en": [
+      "the evening before",
+      "the same morning",
+      "a week before"
+    ],
+    "t": [
+      "წინა საღამოს",
+      "იმავე დილას",
+      "ერთი კვირით ადრე"
+    ]
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions.2.options": {
+    "en": [
+      "Only the wind: they would have played in the rain.",
+      "Only the rain: they would have played in the wind.",
+      "Both the rain and the wind."
+    ],
+    "t": [
+      "მხოლოდ ქარმა: წვიმაშიც დაუკრავდნენ.",
+      "მხოლოდ წვიმამ: ქარშიც დაუკრავდნენ.",
+      "წვიმამაც და ქარმაც."
+    ]
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions.4.options": {
+    "en": [
+      "No: this evening they're playing in Košice.",
+      "Yes: this evening on the main stage.",
+      "Yes, but only if it doesn't rain."
+    ],
+    "t": [
+      "არა: ამ საღამოს კოშიცეში უკრავენ.",
+      "კი: ამ საღამოს მთავარ სცენაზე.",
+      "კი, ოღონდ თუ არ იწვიმა."
+    ]
   },
   "a2-u8-l13.titleEn": {
     "en": "Messages from the festival",

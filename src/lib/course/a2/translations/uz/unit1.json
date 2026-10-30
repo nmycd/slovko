@@ -558,6 +558,70 @@
     "en": "Please introduce yourselves.",
     "t": "Iltimos, oʻzingizni tanishtiring."
   },
+  "a2-u1-citanie-nova-spoluziacka.titleEn": {
+    "en": "A new classmate",
+    "t": "Yangi kursdosh"
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions": {
+    "en": [
+      "Emma is Kristína's classmate in one of her classes. On which day is that class?",
+      "Has Kristína been at the university as long as Emma?",
+      "Is the quiz the day after Kristína's seminar?",
+      "At first Kristína didn't want to go to the quiz. What has changed?",
+      "When will Kristína call her mum?"
+    ],
+    "t": [
+      "Emma Kristina bilan bitta mashgʻulotda birga oʻqiydi. Bu mashgʻulot qaysi kuni boʻladi?",
+      "Kristina universitetda Emmachalik uzoq vaqtdan beri oʻqiydimi?",
+      "Viktorina Kristinaning seminaridan keyingi kuni boʻladimi?",
+      "Avvaliga Kristina viktorinaga borishni istamadi. Nima oʻzgardi?",
+      "Kristina onasiga qachon qoʻngʻiroq qiladi?"
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions.0.options": {
+    "en": [
+      "on Wednesday",
+      "on Monday",
+      "on Thursday"
+    ],
+    "t": [
+      "chorshanba kuni",
+      "dushanba kuni",
+      "payshanba kuni"
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions.3.options": {
+    "en": [
+      "She now knows someone else in the team.",
+      "The quiz is now on Friday.",
+      "Emma isn't in the team any more."
+    ],
+    "t": [
+      "Endi u jamoada yana bir kishini taniydi.",
+      "Endi viktorina juma kuni boʻladi.",
+      "Emma endi jamoada emas."
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions.4.options": {
+    "en": [
+      "the day after the quiz",
+      "on the evening of the quiz",
+      "the day before the quiz"
+    ],
+    "t": [
+      "viktorinadan keyingi kuni",
+      "viktorina kuni kechqurun",
+      "viktorinadan bir kun oldin"
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.glosses": {
+    "en": [
+      "didn't know (anyone)"
+    ],
+    "t": [
+      "(hech kimni) tanimasdim"
+    ]
+  },
   "a2-u1-l3.titleEn": {
     "en": "Who's who?",
     "t": "Kim kim?"
@@ -2510,6 +2574,56 @@
     "en": "Daniel is a city person.",
     "t": "Daniel — shaharlik odam."
   },
+  "a2-u1-citanie-druhe-kolo.titleEn": {
+    "en": "The second round",
+    "t": "Ikkinchi tur"
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.questions": {
+    "en": [
+      "Is the town in the picture Lucia's home town?",
+      "Does anyone in the team except Daniel know the answer about football?",
+      "Who writes down the answer about football?",
+      "How many points do the Stars get in the second round?"
+    ],
+    "t": [
+      "Rasmdagi shahar Lusiyaning ona shahrimi?",
+      "Jamoada Danieldan boshqa kimdir futbol haqidagi savolning javobini biladimi?",
+      "Futbol haqidagi javobni kim yozib qoʻyadi?",
+      "Ikkinchi turda «Yulduzlar» nechta ball oladi?"
+    ]
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.questions.2.options": {
+    "en": [
+      "Emma",
+      "Daniel",
+      "Kristína"
+    ],
+    "t": [
+      "Emma",
+      "Daniel",
+      "Kristina"
+    ]
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.questions.3.options": {
+    "en": [
+      "five",
+      "fifteen",
+      "ten"
+    ],
+    "t": [
+      "beshta",
+      "oʻn beshta",
+      "oʻnta"
+    ]
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.glosses": {
+    "en": [
+      "on paper"
+    ],
+    "t": [
+      "qogʻozda"
+    ]
+  },
   "a2-u1-l10.titleEn": {
     "en": "Short after long",
     "t": "Choʻziqdan keyin qisqa"
@@ -3306,6 +3420,56 @@
   "a2-u1-l12.speak-prepacte-co-to.en": {
     "en": "Sorry, what does that mean?",
     "t": "Kechirasiz, bu nimani anglatadi?"
+  },
+  "a2-u1-citanie-anketa.titleEn": {
+    "en": "Do you watch quiz shows?",
+    "t": "Viktorina koʻrsatuvlarini koʻrasizmi?"
+  },
+  "a2-u1-citanie-anketa.read-anketa.questions": {
+    "en": [
+      "How do quiz shows help Emma?",
+      "Are quiz shows on in Emma and Lucia's room in the evenings?",
+      "Who in the poll doesn't watch quiz shows?",
+      "Does the person who hosts the university quiz watch quiz shows on TV?"
+    ],
+    "t": [
+      "Viktorina koʻrsatuvlari Emmaga qanday yordam beradi?",
+      "Kechqurunlari Emma va Lusiyaning xonasida viktorina koʻrsatuvlari koʻriladimi?",
+      "Soʻrovnomada kim viktorina koʻrsatuvlarini koʻrmaydi?",
+      "Universitetdagi viktorinani olib boradigan kishi televizorda viktorina koʻrsatuvlarini koʻradimi?"
+    ]
+  },
+  "a2-u1-citanie-anketa.read-anketa.questions.0.options": {
+    "en": [
+      "The presenters speak slowly, so she learns Slovak.",
+      "The presenters speak fast, so she practises listening.",
+      "They don't: she plays football in the evening."
+    ],
+    "t": [
+      "Boshlovchilar sekin gapiradi: slovak tilini oʻrganishga qulay.",
+      "Boshlovchilar tez gapiradi: tinglab tushunishni mashq qilishga qulay.",
+      "Yordam bermaydi: u kechqurunlari futbol oʻynaydi."
+    ]
+  },
+  "a2-u1-citanie-anketa.read-anketa.questions.2.options": {
+    "en": [
+      "Daniel, Lucia and Mrs Horváthová",
+      "only Daniel",
+      "Daniel and Emma"
+    ],
+    "t": [
+      "Daniel, Lusiya va Horvatova xonim",
+      "faqat Daniel",
+      "Daniel va Emma"
+    ]
+  },
+  "a2-u1-citanie-anketa.read-anketa.glosses": {
+    "en": [
+      "student radio station (zo študentského rádia, from the student radio)"
+    ],
+    "t": [
+      "talabalar radiosi (zo študentského rádia — talabalar radiosidan)"
+    ]
   },
   "a2-u1-l13.titleEn": {
     "en": "Hard and soft adjectives",

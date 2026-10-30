@@ -923,6 +923,48 @@
     "en": "Can we have a look at the flat?",
     "t": "Можна нам подивитися квартиру?"
   },
+  "a2-u10-citanie-byvanie.titleEn": {
+    "en": "Housing for students",
+    "t": "Житло для студентів"
+  },
+  "a2-u10-citanie-byvanie.read-byvanie-pre-studentov.questions": {
+    "en": [
+      "Which ad fits what Emma and Lucia are looking for?",
+      "Why does the owner of the flat near the university want quiet there after ten?",
+      "With the bills, is the flat near the university cheaper than the big new flat?",
+      "Could someone with a dog rent the big new flat?"
+    ],
+    "t": [
+      "Яке оголошення відповідає тому, що шукають Емма й Луція?",
+      "Чому власник квартири біля університету хоче, щоб після десятої там було тихо?",
+      "Разом із комунальними квартира біля університету дешевша, ніж велика нова?",
+      "Людина із собакою могла б винайняти велику нову квартиру?"
+    ]
+  },
+  "a2-u10-citanie-byvanie.read-byvanie-pre-studentov.questions.0.options": {
+    "en": [
+      "the flat near the university",
+      "the big new flat",
+      "the room in the centre"
+    ],
+    "t": [
+      "квартира біля університету",
+      "велика нова квартира",
+      "кімната в центрі"
+    ]
+  },
+  "a2-u10-citanie-byvanie.read-byvanie-pre-studentov.questions.1.options": {
+    "en": [
+      "The owner lives two floors below it.",
+      "The owner lives in the flat too.",
+      "The owner lives far away."
+    ],
+    "t": [
+      "Власник живе на два поверхи нижче.",
+      "Власник теж живе в цій квартирі.",
+      "Власник живе далеко."
+    ]
+  },
   "a2-u10-l6.titleEn": {
     "en": "A hard day at work",
     "t": "Важкий день на роботі"
@@ -2284,6 +2326,58 @@
     "en": "What's your opinion?",
     "t": "Яка ваша думка?"
   },
+  "a2-u10-citanie-dva-nazory.titleEn": {
+    "en": "Two women, two opinions",
+    "t": "Дві жінки — дві думки"
+  },
+  "a2-u10-citanie-dva-nazory.read-dve-zeny-dva-nazory.questions": {
+    "en": [
+      "Has family always come first for Mrs Horváthová?",
+      "Who puts career first today?",
+      "Why was Mrs Horváthová's son often at his grandma's?",
+      "Why does Veronika have little time even now?",
+      "Do the two women agree about what young people should do?"
+    ],
+    "t": [
+      "Для пані Горватової родина завжди була на першому місці?",
+      "Для кого сьогодні кар'єра на першому місці?",
+      "Чому син пані Горватової часто бував у бабусі?",
+      "Чому у Вероніки мало часу навіть зараз?",
+      "Ці дві жінки згодні щодо того, що варто робити молодим людям?"
+    ]
+  },
+  "a2-u10-citanie-dva-nazory.read-dve-zeny-dva-nazory.questions.1.options": {
+    "en": [
+      "Veronika",
+      "Mrs Horváthová",
+      "both of them"
+    ],
+    "t": [
+      "для Вероніки",
+      "для пані Горватової",
+      "для обох"
+    ]
+  },
+  "a2-u10-citanie-dva-nazory.read-dve-zeny-dva-nazory.questions.2.options": {
+    "en": [
+      "She was back at work.",
+      "She was on maternity leave."
+    ],
+    "t": [
+      "Вона повернулася на роботу.",
+      "Вона була в декретній відпустці."
+    ]
+  },
+  "a2-u10-citanie-dva-nazory.read-dve-zeny-dva-nazory.questions.3.options": {
+    "en": [
+      "She often works nights at the hospital.",
+      "She looks after her children."
+    ],
+    "t": [
+      "Вона часто працює в лікарні вночі.",
+      "Вона доглядає своїх дітей."
+    ]
+  },
   "a2-u10-l12.titleEn": {
     "en": "The poll results",
     "t": "Результати опитування"
@@ -2743,6 +2837,70 @@
   "a2-u10-l13.speak-zostanem-tu-este.en": {
     "en": "I'll stay here one more year.",
     "t": "Я залишуся тут ще на рік."
+  },
+  "a2-u10-citanie-irka.titleEn": {
+    "en": "An Irishwoman in Bratislava",
+    "t": "Ірландка в Братиславі"
+  },
+  "a2-u10-citanie-irka.read-irka-v-bratislave.questions": {
+    "en": [
+      "Is Emma still studying the same subject she began in Dublin?",
+      "Who asks Emma every Sunday when she's coming home?",
+      "What can Emma answer to the question she's asked every Sunday?",
+      "Will Emma stay in Dublin after Christmas?",
+      "Who is the friend Emma will rent a flat with?"
+    ],
+    "t": [
+      "Емма й далі вивчає те, що почала вивчати в Дубліні?",
+      "Хто щонеділі питає Емму, коли вона приїде додому?",
+      "Що Емма може відповісти на питання, яке їй ставлять щонеділі?",
+      "Емма залишиться в Дубліні після Різдва?",
+      "Хто та подруга, з якою Емма винайме квартиру?"
+    ]
+  },
+  "a2-u10-citanie-irka.read-irka-v-bratislave.questions.1.options": {
+    "en": [
+      "her little sister",
+      "her mum",
+      "Lucia"
+    ],
+    "t": [
+      "її маленька сестра",
+      "її мама",
+      "Луція"
+    ]
+  },
+  "a2-u10-citanie-irka.read-irka-v-bratislave.questions.2.options": {
+    "en": [
+      "“At Christmas.”",
+      "“In January.”",
+      "“Never, I'm staying in Bratislava.”"
+    ],
+    "t": [
+      "«На Різдво».",
+      "«У січні».",
+      "«Ніколи, я залишаюся в Братиславі»."
+    ]
+  },
+  "a2-u10-citanie-irka.read-irka-v-bratislave.questions.4.options": {
+    "en": [
+      "Lucia, who wrote the article",
+      "her sister Sarah",
+      "a friend from work"
+    ],
+    "t": [
+      "Луція, яка написала статтю",
+      "її сестра Сара",
+      "подруга з роботи"
+    ]
+  },
+  "a2-u10-citanie-irka.read-irka-v-bratislave.glosses": {
+    "en": [
+      "especially, most of all"
+    ],
+    "t": [
+      "особливо, найбільше"
+    ]
   },
   "a2-u10-spomienky.titleEn": {
     "en": "Do you remember?",

@@ -922,6 +922,48 @@
     "en": "Can we have a look at the flat?",
     "t": "შეგვიძლია, ბინა ვნახოთ?"
   },
+  "a2-u10-citanie-byvanie.titleEn": {
+    "en": "Housing for students",
+    "t": "საცხოვრებელი სტუდენტებისთვის"
+  },
+  "a2-u10-citanie-byvanie.read-byvanie-pre-studentov.questions": {
+    "en": [
+      "Which ad fits what Emma and Lucia are looking for?",
+      "Why does the owner of the flat near the university want quiet there after ten?",
+      "With the bills, is the flat near the university cheaper than the big new flat?",
+      "Could someone with a dog rent the big new flat?"
+    ],
+    "t": [
+      "რომელი განცხადება შეესაბამება იმას, რასაც ემა და ლუცია ეძებენ?",
+      "რატომ უნდა უნივერსიტეტთან ახლოს მდებარე ბინის მეპატრონეს, რომ ათის შემდეგ იქ სიჩუმე იყოს?",
+      "კომუნალური გადასახადების ჩათვლით უნივერსიტეტთან ახლოს მდებარე ბინა დიდ ახალ ბინაზე იაფია?",
+      "ძაღლის პატრონს შეუძლია დიდი ახალი ბინის დაქირავება?"
+    ]
+  },
+  "a2-u10-citanie-byvanie.read-byvanie-pre-studentov.questions.0.options": {
+    "en": [
+      "the flat near the university",
+      "the big new flat",
+      "the room in the centre"
+    ],
+    "t": [
+      "ბინა უნივერსიტეტთან ახლოს",
+      "დიდი ახალი ბინა",
+      "ოთახი ცენტრში"
+    ]
+  },
+  "a2-u10-citanie-byvanie.read-byvanie-pre-studentov.questions.1.options": {
+    "en": [
+      "The owner lives two floors below it.",
+      "The owner lives in the flat too.",
+      "The owner lives far away."
+    ],
+    "t": [
+      "მეპატრონე ორი სართულით ქვემოთ ცხოვრობს.",
+      "მეპატრონეც იმავე ბინაში ცხოვრობს.",
+      "მეპატრონე შორს ცხოვრობს."
+    ]
+  },
   "a2-u10-l6.titleEn": {
     "en": "A hard day at work",
     "t": "მძიმე დღე სამსახურში"
@@ -2285,6 +2327,58 @@
     "en": "What's your opinion?",
     "t": "რა აზრის ხართ?"
   },
+  "a2-u10-citanie-dva-nazory.titleEn": {
+    "en": "Two women, two opinions",
+    "t": "ორი ქალი, ორი აზრი"
+  },
+  "a2-u10-citanie-dva-nazory.read-dve-zeny-dva-nazory.questions": {
+    "en": [
+      "Has family always come first for Mrs Horváthová?",
+      "Who puts career first today?",
+      "Why was Mrs Horváthová's son often at his grandma's?",
+      "Why does Veronika have little time even now?",
+      "Do the two women agree about what young people should do?"
+    ],
+    "t": [
+      "ქალბატონი ჰორვატოვასთვის ოჯახი ყოველთვის პირველ ადგილზე იყო?",
+      "დღეს ვინ აყენებს კარიერას პირველ ადგილზე?",
+      "რატომ იყო ქალბატონი ჰორვატოვას ვაჟი ხშირად ბებიასთან?",
+      "რატომ აქვს ვერონიკას ახლაც ცოტა დრო?",
+      "ორივე ქალი ერთნაირად ფიქრობს იმაზე, რა უნდა აკეთონ ახალგაზრდებმა?"
+    ]
+  },
+  "a2-u10-citanie-dva-nazory.read-dve-zeny-dva-nazory.questions.1.options": {
+    "en": [
+      "Veronika",
+      "Mrs Horváthová",
+      "both of them"
+    ],
+    "t": [
+      "ვერონიკა",
+      "ქალბატონი ჰორვატოვა",
+      "ორივე"
+    ]
+  },
+  "a2-u10-citanie-dva-nazory.read-dve-zeny-dva-nazory.questions.2.options": {
+    "en": [
+      "She was back at work.",
+      "She was on maternity leave."
+    ],
+    "t": [
+      "სამსახურში დაბრუნდა.",
+      "დეკრეტულ შვებულებაში იყო."
+    ]
+  },
+  "a2-u10-citanie-dva-nazory.read-dve-zeny-dva-nazory.questions.3.options": {
+    "en": [
+      "She often works nights at the hospital.",
+      "She looks after her children."
+    ],
+    "t": [
+      "საავადმყოფოში ხშირად ღამითაც მუშაობს.",
+      "შვილებს უვლის."
+    ]
+  },
   "a2-u10-l12.titleEn": {
     "en": "The poll results",
     "t": "გამოკითხვის შედეგები"
@@ -2744,6 +2838,70 @@
   "a2-u10-l13.speak-zostanem-tu-este.en": {
     "en": "I'll stay here one more year.",
     "t": "აქ კიდევ ერთი წლით დავრჩები."
+  },
+  "a2-u10-citanie-irka.titleEn": {
+    "en": "An Irishwoman in Bratislava",
+    "t": "ირლანდიელი გოგონა ბრატისლავაში"
+  },
+  "a2-u10-citanie-irka.read-irka-v-bratislave.questions": {
+    "en": [
+      "Is Emma still studying the same subject she began in Dublin?",
+      "Who asks Emma every Sunday when she's coming home?",
+      "What can Emma answer to the question she's asked every Sunday?",
+      "Will Emma stay in Dublin after Christmas?",
+      "Who is the friend Emma will rent a flat with?"
+    ],
+    "t": [
+      "ემა ახლაც იმავე საგანს სწავლობს, რომლის სწავლაც დუბლინში დაიწყო?",
+      "ყოველ კვირას ვინ ეკითხება ემას, როდის ჩამოვა სახლში?",
+      "რა შეუძლია უპასუხოს ემამ კითხვას, რომელსაც ყოველ კვირას უსვამენ?",
+      "შობის შემდეგ ემა დუბლინში დარჩება?",
+      "ვინ არის მეგობარი, რომელთან ერთადაც ემა ბინას იქირავებს?"
+    ]
+  },
+  "a2-u10-citanie-irka.read-irka-v-bratislave.questions.1.options": {
+    "en": [
+      "her little sister",
+      "her mum",
+      "Lucia"
+    ],
+    "t": [
+      "დაიკო",
+      "დედა",
+      "ლუცია"
+    ]
+  },
+  "a2-u10-citanie-irka.read-irka-v-bratislave.questions.2.options": {
+    "en": [
+      "“At Christmas.”",
+      "“In January.”",
+      "“Never, I'm staying in Bratislava.”"
+    ],
+    "t": [
+      "„შობაზე.“",
+      "„იანვარში.“",
+      "„არასდროს, ბრატისლავაში ვრჩები.“"
+    ]
+  },
+  "a2-u10-citanie-irka.read-irka-v-bratislave.questions.4.options": {
+    "en": [
+      "Lucia, who wrote the article",
+      "her sister Sarah",
+      "a friend from work"
+    ],
+    "t": [
+      "ლუცია, რომელმაც ეს სტატია დაწერა",
+      "მისი დაიკო სარა",
+      "სამსახურის მეგობარი"
+    ]
+  },
+  "a2-u10-citanie-irka.read-irka-v-bratislave.glosses": {
+    "en": [
+      "especially, most of all"
+    ],
+    "t": [
+      "განსაკუთრებით"
+    ]
   },
   "a2-u10-spomienky.titleEn": {
     "en": "Do you remember?",

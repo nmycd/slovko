@@ -1378,6 +1378,72 @@
     "en": "That's the best present!",
     "t": "ეს საუკეთესო საჩუქარია!"
   },
+  "a2-u3-citanie-na-nakupe.titleEn": {
+    "en": "Out shopping",
+    "t": "საყიდლებზე"
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions": {
+    "en": [
+      "Why does Lucia want to exchange the sweater?",
+      "How much does the bigger sweater cost?",
+      "Do they buy Grandma the scarf she wants?",
+      "Why do they take the brown slippers?",
+      "Is Lucia glad that Emma is coming to Žilina for Christmas?"
+    ],
+    "t": [
+      "რატომ უნდა ლუციას სვიტერის გაცვლა?",
+      "რა ღირს უფრო დიდი სვიტერი?",
+      "ბებიას იმ შარფს ყიდულობენ, რომელიც მას უნდა?",
+      "რატომ ყიდულობენ ყავისფერ ჩუსტებს?",
+      "ლუციას უხარია, რომ ემა შობაზე ჟილინაში ჩადის?"
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.0.options": {
+    "en": [
+      "It's too small for her dad.",
+      "It's too big for her dad.",
+      "It's too expensive."
+    ],
+    "t": [
+      "მამისთვის ძალიან პატარაა.",
+      "მამისთვის ძალიან დიდია.",
+      "ძალიან ძვირია."
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.1.options": {
+    "en": [
+      "forty euros",
+      "thirty euros",
+      "twenty euros"
+    ],
+    "t": [
+      "ორმოცი ევრო",
+      "ოცდაათი ევრო",
+      "ოცი ევრო"
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.3.options": {
+    "en": [
+      "The smaller ones only come in brown.",
+      "Emma likes the brown ones better.",
+      "The blue ones are too small."
+    ],
+    "t": [
+      "უფრო პატარა ზომა მხოლოდ ყავისფერია.",
+      "ემას ყავისფერი უფრო მოსწონს.",
+      "ლურჯი ძალიან პატარაა."
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.glosses": {
+    "en": [
+      "Christmas (vianočné darčeky, Christmas presents)",
+      "it doesn't matter, that's fine"
+    ],
+    "t": [
+      "საშობაო (vianočné darčeky — საშობაო საჩუქრები)",
+      "არაუშავს, მნიშვნელობა არ აქვს"
+    ]
+  },
   "a2-u3-komu.titleEn": {
     "en": "To whom? The dative",
     "t": "ვის? Datív (მიცემითი ბრუნვა)"
@@ -2877,6 +2943,70 @@
     "en": "Merry Christmas!",
     "t": "გილოცავთ შობას!"
   },
+  "a2-u3-citanie-list.titleEn": {
+    "en": "A letter to baby Jesus",
+    "t": "წერილი პატარა იესოს"
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions": {
+    "en": [
+      "Was Samko good the whole year?",
+      "Who was cross about the lamp?",
+      "Why does Samko want new skates?",
+      "Is his mum's phone more than eight years old?",
+      "Why doesn't Samko ask for anything for his dad?"
+    ],
+    "t": [
+      "სამკო მთელი წელი კარგად იქცეოდა?",
+      "ლამპის გამო ვინ გაბრაზდა?",
+      "რატომ უნდა სამკოს ახალი ციგურები?",
+      "დედამისის ტელეფონი რვა წელზე უფრო ძველია?",
+      "რატომ არაფერს ითხოვს სამკო მამისთვის?"
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.1.options": {
+    "en": [
+      "his mum",
+      "his dad",
+      "both his parents"
+    ],
+    "t": [
+      "დედამისი",
+      "მამამისი",
+      "ორივე მშობელი"
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.2.options": {
+    "en": [
+      "His old ones are too small: he has grown.",
+      "He has never had any skates.",
+      "He wants to give them to his mum."
+    ],
+    "t": [
+      "ძველი ციგურები უკვე პატარა აქვს: გაიზარდა.",
+      "ციგურები არასდროს ჰქონია.",
+      "დედისთვის აჩუქება უნდა."
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.4.options": {
+    "en": [
+      "His dad says he has everything.",
+      "His dad was cross with him.",
+      "His dad wants a new phone."
+    ],
+    "t": [
+      "მამა ამბობს, რომ ყველაფერი აქვს.",
+      "მამა მასზე გაბრაზებული იყო.",
+      "მამას ახალი ტელეფონი უნდა."
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.glosses": {
+    "en": [
+      "promised (sľúbil som, I promised)"
+    ],
+    "t": [
+      "დაჰპირდა (sľúbil som — დავპირდი)"
+    ]
+  },
   "a2-u3-paci-sa.titleEn": {
     "en": "Three ways to like",
     "t": "„მომწონს“ სამნაირად"
@@ -3562,6 +3692,84 @@
   "a2-u3-pocity.speak-som-velmi-stastna.en": {
     "en": "I'm very happy! (a woman speaking)",
     "t": "ძალიან ბედნიერი ვარ! (ამბობს ქალი)"
+  },
+  "a2-u3-citanie-telefonat.titleEn": {
+    "en": "Merry Christmas, Mum!",
+    "t": "გილოცავ შობას, დედა!"
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions": {
+    "en": [
+      "When Emma phones, is it later in Dublin than where she is?",
+      "Did Emma open her presents before the children in Dublin opened theirs?",
+      "Why does Emma's mum say Lucia's family are very kind people?",
+      "When is the big Christmas meal in Dublin, and when was it where Emma is?",
+      "How does Emma feel, spending Christmas away from home?",
+      "Who does Emma talk to after her mum?"
+    ],
+    "t": [
+      "როცა ემა რეკავს, დუბლინში უფრო გვიანია, ვიდრე იქ, სადაც ის არის?",
+      "ემამ თავისი საჩუქრები დუბლინელ ბავშვებზე ადრე გახსნა?",
+      "რატომ ამბობს ემას დედა, რომ ლუციას ოჯახი ძალიან კეთილი ხალხია?",
+      "როდისაა დუბლინში დიდი საშობაო სუფრა და როდის იყო იქ, სადაც ემაა?",
+      "როგორ გრძნობს თავს ემა, რომელიც შობას სახლიდან შორს ატარებს?",
+      "დედის შემდეგ ვის ელაპარაკება ემა?"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.2.options": {
+    "en": [
+      "They gave Emma a present.",
+      "They cooked a big lunch for Emma.",
+      "They phoned her in Dublin."
+    ],
+    "t": [
+      "ემას საჩუქარი აჩუქეს.",
+      "ემას დიდი სადილი მოუმზადეს.",
+      "მას დუბლინში დაურეკეს."
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.3.options": {
+    "en": [
+      "lunch today in Dublin, dinner yesterday where Emma is",
+      "dinner yesterday in both places",
+      "lunch today in both places"
+    ],
+    "t": [
+      "დუბლინში დღეს სადილად, ემასთან გუშინ ვახშმად",
+      "ორივე ადგილას გუშინ ვახშმად",
+      "ორივე ადგილას დღეს სადილად"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.4.options": {
+    "en": [
+      "She's having a very good time, but she misses her family.",
+      "She's having a very good time and misses no one.",
+      "She isn't having a good time, and she misses her family."
+    ],
+    "t": [
+      "ძალიან კარგად არის, მაგრამ ოჯახი ენატრება.",
+      "ძალიან კარგად არის და არავინ ენატრება.",
+      "კარგად არ არის და ოჯახი ენატრება."
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.5.options": {
+    "en": [
+      "her brother Liam",
+      "her sister",
+      "Lucia's mum"
+    ],
+    "t": [
+      "ძმას, ლიამს",
+      "დას",
+      "ლუციას დედას"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.glosses": {
+    "en": [
+      "festive, for a special day"
+    ],
+    "t": [
+      "სადღესასწაულო, საზეიმო"
+    ]
   },
   "a2-u3-k-ujovi.titleEn": {
     "en": "To uncle's, thanks to Grandma",

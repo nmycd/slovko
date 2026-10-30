@@ -554,6 +554,62 @@
     "en": "One moment, I'll put you through.",
     "t": "Bir daqiqa, sizni ulayman."
   },
+  "a2-u6-citanie-telefonat-z-vlaku.titleEn": {
+    "en": "A call from the train",
+    "t": "Poyezddan qoʻngʻiroq"
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions": {
+    "en": [
+      "Will Tomáš be at the office on Emma's first day?",
+      "Will Emma spend her first morning with Petra?",
+      "After they are cut off, how do they speak again?",
+      "Why can't Emma get through to Tomáš?",
+      "What does Tomáš think of the trip?"
+    ],
+    "t": [
+      "Emmaning firmadagi birinchi kunida Tomash ofisda boʻladimi?",
+      "Birinchi kuni ertalab Emma Petra bilan birga boʻladimi?",
+      "Aloqa uzilib qolgandan keyin ular qanday qilib yana gaplashadi?",
+      "Nega Emma Tomash bilan bogʻlana olmaydi?",
+      "Tomash sayohat haqida qanday fikrda?"
+    ]
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions.2.options": {
+    "en": [
+      "Tomáš calls Emma again",
+      "Emma calls Tomáš and gets through",
+      "They don't speak again that evening"
+    ],
+    "t": [
+      "Tomash Emmaga qayta qoʻngʻiroq qiladi",
+      "Emma Tomashga qoʻngʻiroq qiladi va aloqa tiklanadi",
+      "Oʻsha oqshom ular boshqa gaplashmaydi"
+    ]
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions.3.options": {
+    "en": [
+      "The signal on the train is weak",
+      "Tomáš is talking to someone else",
+      "Emma has the wrong number"
+    ],
+    "t": [
+      "Poyezdda signal kuchsiz",
+      "Tomash boshqa odam bilan gaplashyapti",
+      "Emma notoʻgʻri raqamni teryapti"
+    ]
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions.4.options": {
+    "en": [
+      "He likes the idea, but he isn't sure he has time",
+      "He can't come: he has too much work in May",
+      "He likes it and says yes at once"
+    ],
+    "t": [
+      "Fikr unga yoqadi, lekin vaqti boʻlishiga ishonchi yoʻq",
+      "Bora olmaydi: mayda ishi juda koʻp",
+      "Unga yoqadi va darhol rozi boʻladi"
+    ]
+  },
   "a2-u6-l4.titleEn": {
     "en": "Taking a message",
     "t": "Xabar qabul qilish"
@@ -2705,6 +2761,62 @@
     "en": "Come at seven!",
     "t": "Soat yettida kel!"
   },
+  "a2-u6-citanie-mail-od-petry.titleEn": {
+    "en": "An e-mail from Petra",
+    "t": "Petradan elektron xat"
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions": {
+    "en": [
+      "How long will Emma be alone at reception?",
+      "Does Mr Hudák's meeting end at the time Petra gets in?",
+      "Can Emma put a caller through to Mr Hudák at half past nine?",
+      "When should Emma give Mr Hudák his messages?",
+      "How should Emma get in touch with Petra if there's a problem, and why?"
+    ],
+    "t": [
+      "Emma qabulxonada qancha vaqt yolgʻiz boʻladi?",
+      "Janob Hudakning yigʻilishi Petra ishga keladigan paytda tugaydimi?",
+      "Soat toʻqqiz yarimda Emma qoʻngʻiroq qilgan kishini janob Hudakka ulay oladimi?",
+      "Emma janob Hudakka xabarlarini qachon berishi kerak?",
+      "Muammo boʻlsa, Emma Petra bilan qanday bogʻlanishi kerak va nega?"
+    ]
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions.0.options": {
+    "en": [
+      "one hour",
+      "all morning",
+      "until the afternoon"
+    ],
+    "t": [
+      "bir soat",
+      "butun ertalab",
+      "tushdan keyingacha"
+    ]
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions.3.options": {
+    "en": [
+      "after ten",
+      "before nine",
+      "at half past nine"
+    ],
+    "t": [
+      "soat oʻndan keyin",
+      "soat toʻqqizdan oldin",
+      "soat toʻqqiz yarimda"
+    ]
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions.4.options": {
+    "en": [
+      "by text, because Petra can't talk on the phone at the dentist's",
+      "by phone, because Petra can't read texts at the dentist's",
+      "through Tomáš, because Petra is in the meeting"
+    ],
+    "t": [
+      "SMS orqali, chunki tish shifokorida Petra telefonda gaplasha olmaydi",
+      "telefon orqali, chunki tish shifokorida Petra SMS oʻqiy olmaydi",
+      "Tomash orqali, chunki Petra yigʻilishda"
+    ]
+  },
   "a2-u6-l13.titleEn": {
     "en": "Irregular imperatives",
     "t": "Buyruq mayli: istisnolar"
@@ -3503,6 +3615,48 @@
   "a2-u6-l15.speak-kolko-stoji-znamka.en": {
     "en": "How much is a stamp to Ireland?",
     "t": "Irlandiyaga marka qancha turadi?"
+  },
+  "a2-u6-citanie-list-do-dublinu.titleEn": {
+    "en": "A letter to Dublin",
+    "t": "Dublinga xat"
+  },
+  "a2-u6-citanie-list-do-dublinu.read-list-do-dublinu.questions": {
+    "en": [
+      "Does Mr Hudák follow his own advice about working late?",
+      "Why did Emma spend an hour at reception without Petra?",
+      "When Emma didn't know something, did she do what Mr Hudák had advised on the first day?",
+      "What happened with Tomáš and the trip?"
+    ],
+    "t": [
+      "Janob Hudak kechgacha ishlash haqidagi oʻz maslahatiga oʻzi amal qiladimi?",
+      "Nega Emma bir soat qabulxonada Petrasiz qoldi?",
+      "Emma biror narsani bilmaganida janob Hudak birinchi kuni maslahat bergandek qildimi?",
+      "Sayohatga kelsak, Tomash bilan nima boʻldi?"
+    ]
+  },
+  "a2-u6-citanie-list-do-dublinu.read-list-do-dublinu.questions.1.options": {
+    "en": [
+      "Petra was at the dentist's",
+      "Petra was in a meeting",
+      "Petra was ill at home"
+    ],
+    "t": [
+      "Petra tish shifokorida edi",
+      "Petra yigʻilishda edi",
+      "Petra kasal boʻlib uyda edi"
+    ]
+  },
+  "a2-u6-citanie-list-do-dublinu.read-list-do-dublinu.questions.3.options": {
+    "en": [
+      "At first he wasn't sure, but now he's coming",
+      "He said yes straight away",
+      "He can't come, he has too much work"
+    ],
+    "t": [
+      "Avvaliga ikkilandi, endi esa boradi",
+      "Darhol rozi boʻldi",
+      "Bora olmaydi, ishi juda koʻp"
+    ]
   },
   "a2-u6-l16.titleEn": {
     "en": "Two pronouns together",

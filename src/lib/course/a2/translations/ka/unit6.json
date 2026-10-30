@@ -554,6 +554,62 @@
     "en": "One moment, I'll put you through.",
     "t": "ერთი წუთით, დაგაკავშირებთ."
   },
+  "a2-u6-citanie-telefonat-z-vlaku.titleEn": {
+    "en": "A call from the train",
+    "t": "ზარი მატარებლიდან"
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions": {
+    "en": [
+      "Will Tomáš be at the office on Emma's first day?",
+      "Will Emma spend her first morning with Petra?",
+      "After they are cut off, how do they speak again?",
+      "Why can't Emma get through to Tomáš?",
+      "What does Tomáš think of the trip?"
+    ],
+    "t": [
+      "ემას ფირმაში პირველ დღეს ტომაში ოფისში იქნება?",
+      "პირველ დილას ემა პეტრასთან ერთად გაატარებს?",
+      "კავშირი რომ გაწყდება, როგორ ახერხებენ ისევ ლაპარაკს?",
+      "რატომ ვერ უკავშირდება ემა ტომაშს?",
+      "რას ფიქრობს ტომაში მოგზაურობაზე?"
+    ]
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions.2.options": {
+    "en": [
+      "Tomáš calls Emma again",
+      "Emma calls Tomáš and gets through",
+      "They don't speak again that evening"
+    ],
+    "t": [
+      "ტომაში ემას ისევ ურეკავს",
+      "ემა ტომაშს ურეკავს და უკავშირდება",
+      "იმ საღამოს აღარ ლაპარაკობენ"
+    ]
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions.3.options": {
+    "en": [
+      "The signal on the train is weak",
+      "Tomáš is talking to someone else",
+      "Emma has the wrong number"
+    ],
+    "t": [
+      "მატარებელში სიგნალი სუსტია",
+      "ტომაში სხვას ელაპარაკება",
+      "ემა არასწორ ნომერს რეკავს"
+    ]
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions.4.options": {
+    "en": [
+      "He likes the idea, but he isn't sure he has time",
+      "He can't come: he has too much work in May",
+      "He likes it and says yes at once"
+    ],
+    "t": [
+      "იდეა მოსწონს, მაგრამ არ იცის, ექნება თუ არა დრო",
+      "ვერ წავა: მაისში ძალიან ბევრი საქმე აქვს",
+      "მოსწონს და მაშინვე თანხმდება"
+    ]
+  },
   "a2-u6-l4.titleEn": {
     "en": "Taking a message",
     "t": "შეტყობინების მიღება"
@@ -2705,6 +2761,62 @@
     "en": "Come at seven!",
     "t": "შვიდზე მოდი!"
   },
+  "a2-u6-citanie-mail-od-petry.titleEn": {
+    "en": "An e-mail from Petra",
+    "t": "მეილი პეტრასგან"
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions": {
+    "en": [
+      "How long will Emma be alone at reception?",
+      "Does Mr Hudák's meeting end at the time Petra gets in?",
+      "Can Emma put a caller through to Mr Hudák at half past nine?",
+      "When should Emma give Mr Hudák his messages?",
+      "How should Emma get in touch with Petra if there's a problem, and why?"
+    ],
+    "t": [
+      "რამდენ ხანს იქნება ემა რეცეფციაზე მარტო?",
+      "ბატონი ჰუდაკის თათბირი მაშინ მთავრდება, როცა პეტრა სამსახურში მოდის?",
+      "ცხრა საათსა და ოცდაათ წუთზე შეუძლია ემას დამრეკი ბატონ ჰუდაკს დააკავშიროს?",
+      "როდის უნდა გადასცეს ემამ ბატონ ჰუდაკს შეტყობინებები?",
+      "პრობლემის შემთხვევაში როგორ უნდა დაუკავშირდეს ემა პეტრას და რატომ?"
+    ]
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions.0.options": {
+    "en": [
+      "one hour",
+      "all morning",
+      "until the afternoon"
+    ],
+    "t": [
+      "ერთი საათი",
+      "მთელი დილა",
+      "ნაშუადღევამდე"
+    ]
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions.3.options": {
+    "en": [
+      "after ten",
+      "before nine",
+      "at half past nine"
+    ],
+    "t": [
+      "ათის შემდეგ",
+      "ცხრამდე",
+      "ცხრა საათსა და ოცდაათ წუთზე"
+    ]
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions.4.options": {
+    "en": [
+      "by text, because Petra can't talk on the phone at the dentist's",
+      "by phone, because Petra can't read texts at the dentist's",
+      "through Tomáš, because Petra is in the meeting"
+    ],
+    "t": [
+      "ესემესით, რადგან კბილის ექიმთან პეტრა ტელეფონზე ვერ ილაპარაკებს",
+      "ტელეფონით, რადგან კბილის ექიმთან პეტრა ესემესებს ვერ წაიკითხავს",
+      "ტომაშის მეშვეობით, რადგან პეტრა თათბირზეა"
+    ]
+  },
   "a2-u6-l13.titleEn": {
     "en": "Irregular imperatives",
     "t": "არაწესიერი ბრძანებითი ფორმები"
@@ -3502,6 +3614,48 @@
   "a2-u6-l15.speak-kolko-stoji-znamka.en": {
     "en": "How much is a stamp to Ireland?",
     "t": "რა ღირს მარკა ირლანდიაში გასაგზავნად?"
+  },
+  "a2-u6-citanie-list-do-dublinu.titleEn": {
+    "en": "A letter to Dublin",
+    "t": "წერილი დუბლინში"
+  },
+  "a2-u6-citanie-list-do-dublinu.read-list-do-dublinu.questions": {
+    "en": [
+      "Does Mr Hudák follow his own advice about working late?",
+      "Why did Emma spend an hour at reception without Petra?",
+      "When Emma didn't know something, did she do what Mr Hudák had advised on the first day?",
+      "What happened with Tomáš and the trip?"
+    ],
+    "t": [
+      "ბატონი ჰუდაკი გვიანობამდე მუშაობაზე საკუთარ რჩევას თვითონ მისდევს?",
+      "რატომ გაატარა ემამ ერთი საათი რეცეფციაზე პეტრას გარეშე?",
+      "როცა ემამ რაღაც არ იცოდა, ისე მოიქცა, როგორც ბატონმა ჰუდაკმა პირველ დღეს ურჩია?",
+      "მოგზაურობასთან დაკავშირებით რა მოხდა ტომაშთან?"
+    ]
+  },
+  "a2-u6-citanie-list-do-dublinu.read-list-do-dublinu.questions.1.options": {
+    "en": [
+      "Petra was at the dentist's",
+      "Petra was in a meeting",
+      "Petra was ill at home"
+    ],
+    "t": [
+      "პეტრა კბილის ექიმთან იყო",
+      "პეტრა თათბირზე იყო",
+      "პეტრა ავად იყო და სახლში იწვა"
+    ]
+  },
+  "a2-u6-citanie-list-do-dublinu.read-list-do-dublinu.questions.3.options": {
+    "en": [
+      "At first he wasn't sure, but now he's coming",
+      "He said yes straight away",
+      "He can't come, he has too much work"
+    ],
+    "t": [
+      "თავიდან არ იცოდა, ახლა კი მოდის",
+      "მაშინვე დათანხმდა",
+      "ვერ მოდის, ძალიან ბევრი საქმე აქვს"
+    ]
   },
   "a2-u6-l16.titleEn": {
     "en": "Two pronouns together",

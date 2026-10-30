@@ -557,6 +557,70 @@
     "en": "Please introduce yourselves.",
     "t": "Пожалуйста, представьтесь."
   },
+  "a2-u1-citanie-nova-spoluziacka.titleEn": {
+    "en": "A new classmate",
+    "t": "Новая однокурсница"
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions": {
+    "en": [
+      "Emma is Kristína's classmate in one of her classes. On which day is that class?",
+      "Has Kristína been at the university as long as Emma?",
+      "Is the quiz the day after Kristína's seminar?",
+      "At first Kristína didn't want to go to the quiz. What has changed?",
+      "When will Kristína call her mum?"
+    ],
+    "t": [
+      "Эмма ходит с Кристиной на одно из занятий. В какой день это занятие?",
+      "Кристина учится в университете столько же, сколько Эмма?",
+      "Викторина будет на следующий день после семинара Кристины?",
+      "Сначала Кристина не хотела идти на викторину. Что изменилось?",
+      "Когда Кристина позвонит маме?"
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions.0.options": {
+    "en": [
+      "on Wednesday",
+      "on Monday",
+      "on Thursday"
+    ],
+    "t": [
+      "в среду",
+      "в понедельник",
+      "в четверг"
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions.3.options": {
+    "en": [
+      "She now knows someone else in the team.",
+      "The quiz is now on Friday.",
+      "Emma isn't in the team any more."
+    ],
+    "t": [
+      "Теперь она знает в команде ещё кого-то.",
+      "Викторина теперь в пятницу.",
+      "Эммы больше нет в команде."
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions.4.options": {
+    "en": [
+      "the day after the quiz",
+      "on the evening of the quiz",
+      "the day before the quiz"
+    ],
+    "t": [
+      "на следующий день после викторины",
+      "вечером в день викторины",
+      "за день до викторины"
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.glosses": {
+    "en": [
+      "didn't know (anyone)"
+    ],
+    "t": [
+      "не знала (никого)"
+    ]
+  },
   "a2-u1-l3.titleEn": {
     "en": "Who's who?",
     "t": "Кто есть кто?"
@@ -2511,6 +2575,56 @@
     "en": "Daniel is a city person.",
     "t": "Даниэль — типичный горожанин."
   },
+  "a2-u1-citanie-druhe-kolo.titleEn": {
+    "en": "The second round",
+    "t": "Второй раунд"
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.questions": {
+    "en": [
+      "Is the town in the picture Lucia's home town?",
+      "Does anyone in the team except Daniel know the answer about football?",
+      "Who writes down the answer about football?",
+      "How many points do the Stars get in the second round?"
+    ],
+    "t": [
+      "Город на картинке — родной город Луции?",
+      "Кто-нибудь в команде, кроме Даниэля, знает ответ на вопрос о футболе?",
+      "Кто записывает ответ на вопрос о футболе?",
+      "Сколько очков «Звёзды» получают во втором раунде?"
+    ]
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.questions.2.options": {
+    "en": [
+      "Emma",
+      "Daniel",
+      "Kristína"
+    ],
+    "t": [
+      "Эмма",
+      "Даниэль",
+      "Кристина"
+    ]
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.questions.3.options": {
+    "en": [
+      "five",
+      "fifteen",
+      "ten"
+    ],
+    "t": [
+      "пять",
+      "пятнадцать",
+      "десять"
+    ]
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.glosses": {
+    "en": [
+      "on paper"
+    ],
+    "t": [
+      "на бумаге"
+    ]
+  },
   "a2-u1-l10.titleEn": {
     "en": "Short after long",
     "t": "После долгого — краткий"
@@ -3307,6 +3421,56 @@
   "a2-u1-l12.speak-prepacte-co-to.en": {
     "en": "Sorry, what does that mean?",
     "t": "Извините, что это значит?"
+  },
+  "a2-u1-citanie-anketa.titleEn": {
+    "en": "Do you watch quiz shows?",
+    "t": "Вы смотрите телевикторины?"
+  },
+  "a2-u1-citanie-anketa.read-anketa.questions": {
+    "en": [
+      "How do quiz shows help Emma?",
+      "Are quiz shows on in Emma and Lucia's room in the evenings?",
+      "Who in the poll doesn't watch quiz shows?",
+      "Does the person who hosts the university quiz watch quiz shows on TV?"
+    ],
+    "t": [
+      "Чем телевикторины помогают Эмме?",
+      "По вечерам в комнате Эммы и Луции идут телевикторины?",
+      "Кто из опрошенных не смотрит телевикторины?",
+      "Тот, кто ведёт викторину в университете, смотрит викторины по телевизору?"
+    ]
+  },
+  "a2-u1-citanie-anketa.read-anketa.questions.0.options": {
+    "en": [
+      "The presenters speak slowly, so she learns Slovak.",
+      "The presenters speak fast, so she practises listening.",
+      "They don't: she plays football in the evening."
+    ],
+    "t": [
+      "Ведущие говорят медленно, и она учит словацкий.",
+      "Ведущие говорят быстро, и она учится понимать на слух.",
+      "Ничем: по вечерам она играет в футбол."
+    ]
+  },
+  "a2-u1-citanie-anketa.read-anketa.questions.2.options": {
+    "en": [
+      "Daniel, Lucia and Mrs Horváthová",
+      "only Daniel",
+      "Daniel and Emma"
+    ],
+    "t": [
+      "Даниэль, Луция и госпожа Горватова",
+      "только Даниэль",
+      "Даниэль и Эмма"
+    ]
+  },
+  "a2-u1-citanie-anketa.read-anketa.glosses": {
+    "en": [
+      "student radio station (zo študentského rádia, from the student radio)"
+    ],
+    "t": [
+      "студенческое радио (zo študentského rádia = со студенческого радио)"
+    ]
   },
   "a2-u1-l13.titleEn": {
     "en": "Hard and soft adjectives",

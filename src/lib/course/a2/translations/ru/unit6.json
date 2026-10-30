@@ -554,6 +554,62 @@
     "en": "One moment, I'll put you through.",
     "t": "Минутку, я вас соединю."
   },
+  "a2-u6-citanie-telefonat-z-vlaku.titleEn": {
+    "en": "A call from the train",
+    "t": "Звонок из поезда"
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions": {
+    "en": [
+      "Will Tomáš be at the office on Emma's first day?",
+      "Will Emma spend her first morning with Petra?",
+      "After they are cut off, how do they speak again?",
+      "Why can't Emma get through to Tomáš?",
+      "What does Tomáš think of the trip?"
+    ],
+    "t": [
+      "Томаш будет в офисе в первый рабочий день Эммы?",
+      "Первое утро Эмма проведёт с Петрой?",
+      "Как они снова связываются после того, как их разъединило?",
+      "Почему Эмма не может дозвониться Томашу?",
+      "Что Томаш думает о поездке?"
+    ]
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions.2.options": {
+    "en": [
+      "Tomáš calls Emma again",
+      "Emma calls Tomáš and gets through",
+      "They don't speak again that evening"
+    ],
+    "t": [
+      "Томаш снова звонит Эмме",
+      "Эмма звонит Томашу и дозванивается",
+      "В этот вечер они больше не разговаривают"
+    ]
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions.3.options": {
+    "en": [
+      "The signal on the train is weak",
+      "Tomáš is talking to someone else",
+      "Emma has the wrong number"
+    ],
+    "t": [
+      "В поезде слабый сигнал",
+      "Томаш разговаривает с кем-то другим",
+      "Эмма набирает не тот номер"
+    ]
+  },
+  "a2-u6-citanie-telefonat-z-vlaku.read-telefonat-z-vlaku.questions.4.options": {
+    "en": [
+      "He likes the idea, but he isn't sure he has time",
+      "He can't come: he has too much work in May",
+      "He likes it and says yes at once"
+    ],
+    "t": [
+      "Идея ему нравится, но он не уверен, что будет время",
+      "Он не может поехать: в мае у него слишком много работы",
+      "Идея ему нравится, и он сразу соглашается"
+    ]
+  },
   "a2-u6-l4.titleEn": {
     "en": "Taking a message",
     "t": "Что-нибудь передать?"
@@ -2704,6 +2760,62 @@
     "en": "Come at seven!",
     "t": "Приходи в семь!"
   },
+  "a2-u6-citanie-mail-od-petry.titleEn": {
+    "en": "An e-mail from Petra",
+    "t": "Письмо от Петры"
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions": {
+    "en": [
+      "How long will Emma be alone at reception?",
+      "Does Mr Hudák's meeting end at the time Petra gets in?",
+      "Can Emma put a caller through to Mr Hudák at half past nine?",
+      "When should Emma give Mr Hudák his messages?",
+      "How should Emma get in touch with Petra if there's a problem, and why?"
+    ],
+    "t": [
+      "Сколько времени Эмма будет одна на ресепшене?",
+      "Совещание пана Гудака заканчивается тогда, когда приходит Петра?",
+      "В половине десятого Эмма может соединить звонящего с паном Гудаком?",
+      "Когда Эмма должна передать пану Гудаку сообщения?",
+      "Как Эмме связаться с Петрой, если будет проблема, и почему?"
+    ]
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions.0.options": {
+    "en": [
+      "one hour",
+      "all morning",
+      "until the afternoon"
+    ],
+    "t": [
+      "один час",
+      "всё утро",
+      "до второй половины дня"
+    ]
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions.3.options": {
+    "en": [
+      "after ten",
+      "before nine",
+      "at half past nine"
+    ],
+    "t": [
+      "после десяти",
+      "до девяти",
+      "в половине десятого"
+    ]
+  },
+  "a2-u6-citanie-mail-od-petry.read-mail-od-petry.questions.4.options": {
+    "en": [
+      "by text, because Petra can't talk on the phone at the dentist's",
+      "by phone, because Petra can't read texts at the dentist's",
+      "through Tomáš, because Petra is in the meeting"
+    ],
+    "t": [
+      "эсэмэской, потому что у стоматолога Петра не может говорить по телефону",
+      "звонком, потому что у стоматолога Петра не может читать эсэмэски",
+      "через Томаша, потому что Петра на совещании"
+    ]
+  },
   "a2-u6-l13.titleEn": {
     "en": "Irregular imperatives",
     "t": "Особые повелительные формы"
@@ -3503,6 +3615,48 @@
   "a2-u6-l15.speak-kolko-stoji-znamka.en": {
     "en": "How much is a stamp to Ireland?",
     "t": "Сколько стоит марка в Ирландию?"
+  },
+  "a2-u6-citanie-list-do-dublinu.titleEn": {
+    "en": "A letter to Dublin",
+    "t": "Письмо в Дублин"
+  },
+  "a2-u6-citanie-list-do-dublinu.read-list-do-dublinu.questions": {
+    "en": [
+      "Does Mr Hudák follow his own advice about working late?",
+      "Why did Emma spend an hour at reception without Petra?",
+      "When Emma didn't know something, did she do what Mr Hudák had advised on the first day?",
+      "What happened with Tomáš and the trip?"
+    ],
+    "t": [
+      "Пан Гудак сам следует своему совету насчёт работы допоздна?",
+      "Почему Эмма час была на ресепшене без Петры?",
+      "Когда Эмма чего-то не знала, она сделала то, что пан Гудак советовал в первый день?",
+      "Что в итоге с Томашем и поездкой?"
+    ]
+  },
+  "a2-u6-citanie-list-do-dublinu.read-list-do-dublinu.questions.1.options": {
+    "en": [
+      "Petra was at the dentist's",
+      "Petra was in a meeting",
+      "Petra was ill at home"
+    ],
+    "t": [
+      "Петра была у стоматолога",
+      "Петра была на совещании",
+      "Петра болела дома"
+    ]
+  },
+  "a2-u6-citanie-list-do-dublinu.read-list-do-dublinu.questions.3.options": {
+    "en": [
+      "At first he wasn't sure, but now he's coming",
+      "He said yes straight away",
+      "He can't come, he has too much work"
+    ],
+    "t": [
+      "Сначала он не был уверен, а теперь едет с ними",
+      "Он сразу согласился",
+      "Он не может поехать, у него слишком много работы"
+    ]
   },
   "a2-u6-l16.titleEn": {
     "en": "Two pronouns together",

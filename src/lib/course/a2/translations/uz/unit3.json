@@ -1374,6 +1374,72 @@
     "en": "That's the best present!",
     "t": "Bu eng yaxshi sovgʻa!"
   },
+  "a2-u3-citanie-na-nakupe.titleEn": {
+    "en": "Out shopping",
+    "t": "Xaridda"
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions": {
+    "en": [
+      "Why does Lucia want to exchange the sweater?",
+      "How much does the bigger sweater cost?",
+      "Do they buy Grandma the scarf she wants?",
+      "Why do they take the brown slippers?",
+      "Is Lucia glad that Emma is coming to Žilina for Christmas?"
+    ],
+    "t": [
+      "Nega Lusiya sviterni almashtirmoqchi?",
+      "Kattaroq sviter qancha turadi?",
+      "Ular buviga u xohlagan sharfni olishadimi?",
+      "Nega ular jigarrang shippakni olishadi?",
+      "Emma Rojdestvoda Jilinaga borayotganidan Lusiya xursandmi?"
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.0.options": {
+    "en": [
+      "It's too small for her dad.",
+      "It's too big for her dad.",
+      "It's too expensive."
+    ],
+    "t": [
+      "Dadasiga juda kichik.",
+      "Dadasiga juda katta.",
+      "Juda qimmat."
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.1.options": {
+    "en": [
+      "forty euros",
+      "thirty euros",
+      "twenty euros"
+    ],
+    "t": [
+      "qirq yevro",
+      "oʻttiz yevro",
+      "yigirma yevro"
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.3.options": {
+    "en": [
+      "The smaller ones only come in brown.",
+      "Emma likes the brown ones better.",
+      "The blue ones are too small."
+    ],
+    "t": [
+      "Kichikroqlari faqat jigarrang rangda bor.",
+      "Emmaga jigarranglari koʻproq yoqadi.",
+      "Koʻk rangdagilari juda kichik."
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.glosses": {
+    "en": [
+      "Christmas (vianočné darčeky, Christmas presents)",
+      "it doesn't matter, that's fine"
+    ],
+    "t": [
+      "Rojdestvo (vianočné darčeky — Rojdestvo sovgʻalari)",
+      "farqi yoʻq, mayli"
+    ]
+  },
   "a2-u3-komu.titleEn": {
     "en": "To whom? The dative",
     "t": "Kimga? Datív"
@@ -2872,6 +2938,70 @@
     "en": "Merry Christmas!",
     "t": "Rojdestvo muborak!"
   },
+  "a2-u3-citanie-list.titleEn": {
+    "en": "A letter to baby Jesus",
+    "t": "Chaqaloq Isoga xat"
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions": {
+    "en": [
+      "Was Samko good the whole year?",
+      "Who was cross about the lamp?",
+      "Why does Samko want new skates?",
+      "Is his mum's phone more than eight years old?",
+      "Why doesn't Samko ask for anything for his dad?"
+    ],
+    "t": [
+      "Samko yil boʻyi yaxshi bola boʻldimi?",
+      "Chiroq tufayli kim jahl qildi?",
+      "Nega Samko yangi konki xohlaydi?",
+      "Oyisining telefoni sakkiz yildan eskimi?",
+      "Nega Samko dadasi uchun hech narsa soʻramaydi?"
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.1.options": {
+    "en": [
+      "his mum",
+      "his dad",
+      "both his parents"
+    ],
+    "t": [
+      "oyisi",
+      "dadasi",
+      "ota-onasining ikkalasi ham"
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.2.options": {
+    "en": [
+      "His old ones are too small: he has grown.",
+      "He has never had any skates.",
+      "He wants to give them to his mum."
+    ],
+    "t": [
+      "Eskilari kichik boʻlib qoldi: u boʻyi oʻsdi.",
+      "Unda hech qachon konki boʻlmagan.",
+      "U ularni oyisiga sovgʻa qilmoqchi."
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.4.options": {
+    "en": [
+      "His dad says he has everything.",
+      "His dad was cross with him.",
+      "His dad wants a new phone."
+    ],
+    "t": [
+      "Dadasi «hamma narsam bor» deydi.",
+      "Dadasining undan jahli chiqqan edi.",
+      "Dadasi yangi telefon xohlaydi."
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.glosses": {
+    "en": [
+      "promised (sľúbil som, I promised)"
+    ],
+    "t": [
+      "vaʼda berdi (sľúbil som — vaʼda berdim)"
+    ]
+  },
   "a2-u3-paci-sa.titleEn": {
     "en": "Three ways to like",
     "t": "Yoqtirishning uch usuli"
@@ -3556,6 +3686,84 @@
   "a2-u3-pocity.speak-som-velmi-stastna.en": {
     "en": "I'm very happy! (a woman speaking)",
     "t": "Men juda baxtliman! (ayol gapiryapti)"
+  },
+  "a2-u3-citanie-telefonat.titleEn": {
+    "en": "Merry Christmas, Mum!",
+    "t": "Rojdestvo muborak, oyi!"
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions": {
+    "en": [
+      "When Emma phones, is it later in Dublin than where she is?",
+      "Did Emma open her presents before the children in Dublin opened theirs?",
+      "Why does Emma's mum say Lucia's family are very kind people?",
+      "When is the big Christmas meal in Dublin, and when was it where Emma is?",
+      "How does Emma feel, spending Christmas away from home?",
+      "Who does Emma talk to after her mum?"
+    ],
+    "t": [
+      "Emma qoʻngʻiroq qilganda Dublinda vaqt u turgan joydagidan kechroqmi?",
+      "Emma oʻz sovgʻalarini Dublindagi bolalardan oldin ochdimi?",
+      "Nega Emmaning onasi Lusiyaning oilasini juda mehribon odamlar deydi?",
+      "Dublinda katta Rojdestvo ziyofati qachon boʻladi, Emma turgan joyda esa qachon boʻldi?",
+      "Rojdestvoni uydan uzoqda oʻtkazayotgan Emma oʻzini qanday his qilyapti?",
+      "Onasidan keyin Emma kim bilan gaplashadi?"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.2.options": {
+    "en": [
+      "They gave Emma a present.",
+      "They cooked a big lunch for Emma.",
+      "They phoned her in Dublin."
+    ],
+    "t": [
+      "Ular Emmaga sovgʻa berishdi.",
+      "Ular Emmaga katta tushlik pishirishdi.",
+      "Ular unga Dublinga qoʻngʻiroq qilishdi."
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.3.options": {
+    "en": [
+      "lunch today in Dublin, dinner yesterday where Emma is",
+      "dinner yesterday in both places",
+      "lunch today in both places"
+    ],
+    "t": [
+      "Dublinda bugun tushlikda, Emma turgan joyda kecha kechki ovqatda",
+      "ikkala joyda ham kecha kechki ovqatda",
+      "ikkala joyda ham bugun tushlikda"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.4.options": {
+    "en": [
+      "She's having a very good time, but she misses her family.",
+      "She's having a very good time and misses no one.",
+      "She isn't having a good time, and she misses her family."
+    ],
+    "t": [
+      "Unga bu yerda juda yaxshi, lekin oilasini sogʻinyapti.",
+      "Unga bu yerda juda yaxshi va u hech kimni sogʻinmayapti.",
+      "Unga bu yerda yaxshi emas va u oilasini sogʻinyapti."
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.5.options": {
+    "en": [
+      "her brother Liam",
+      "her sister",
+      "Lucia's mum"
+    ],
+    "t": [
+      "ukasi Liam bilan",
+      "singlisi bilan",
+      "Lusiyaning onasi bilan"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.glosses": {
+    "en": [
+      "festive, for a special day"
+    ],
+    "t": [
+      "bayramona, alohida kun uchun"
+    ]
   },
   "a2-u3-k-ujovi.titleEn": {
     "en": "To uncle's, thanks to Grandma",

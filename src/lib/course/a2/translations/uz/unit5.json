@@ -1526,6 +1526,62 @@
       "hamshira"
     ]
   },
+  "a2-u5-citanie-vola-tomas.titleEn": {
+    "en": "Tomáš calling",
+    "t": "Tomash qoʻngʻiroq qilyapti"
+  },
+  "a2-u5-citanie-vola-tomas.read-vola-tomas.questions": {
+    "en": [
+      "How long after Marek's fall does Tomáš phone Lucia?",
+      "Why did Marek fall, as Tomáš tells it?",
+      "Will Marek be back at work on Monday?",
+      "What changes about tomorrow's lunch?",
+      "Is Lucia at the hospital at six?"
+    ],
+    "t": [
+      "Marek yiqilganidan qancha vaqt keyin Tomash Lusiyaga qoʻngʻiroq qiladi?",
+      "Tomashning aytishicha, Marek nega yiqildi?",
+      "Marek dushanba kuni ishga qaytadimi?",
+      "Ertangi tushlikda nima oʻzgaradi?",
+      "Soat oltida Lusiya kasalxonadami?"
+    ]
+  },
+  "a2-u5-citanie-vola-tomas.read-vola-tomas.questions.0.options": {
+    "en": [
+      "three hours",
+      "two hours",
+      "five hours"
+    ],
+    "t": [
+      "uch soat",
+      "ikki soat",
+      "besh soat"
+    ]
+  },
+  "a2-u5-citanie-vola-tomas.read-vola-tomas.questions.1.options": {
+    "en": [
+      "He was going too fast: he always wanted to be faster than Tomáš.",
+      "The snow was bad.",
+      "He was going slowly and didn't see Tomáš."
+    ],
+    "t": [
+      "Juda tez ketayotgan edi: u doim Tomashdan tezroq boʻlishni xohlardi.",
+      "Qor yomon edi.",
+      "Sekin ketayotgan edi va Tomashni koʻrmadi."
+    ]
+  },
+  "a2-u5-citanie-vola-tomas.read-vola-tomas.questions.3.options": {
+    "en": [
+      "Lucia will cook it, not Marek.",
+      "Marek will cook it with one hand.",
+      "Tomáš will cook it, not Lucia."
+    ],
+    "t": [
+      "Uni Marek emas, Lusiya pishiradi.",
+      "Marek uni bir qoʻli bilan pishiradi.",
+      "Uni Lusiya emas, Tomash pishiradi."
+    ]
+  },
   "a2-u5-l9.titleEn": {
     "en": "The human body",
     "t": "Inson tanasi"
@@ -2888,6 +2944,68 @@
     "t": [
       "nonli",
       "pishloqsiz"
+    ]
+  },
+  "a2-u5-citanie-list-od-babky.titleEn": {
+    "en": "A letter from Grandma",
+    "t": "Buvidan xat"
+  },
+  "a2-u5-citanie-list-od-babky.read-list-od-babky.questions": {
+    "en": [
+      "Was Grandma's arm in plaster for longer than Marek's will be?",
+      "Why does Grandma tell Marek about her own broken arm?",
+      "What does Grandma want Marek to do every day, and why?",
+      "Is the honey that Grandma will send meant for Marek's tea?",
+      "Why does Grandma ask Marek to come to Žilina?"
+    ],
+    "t": [
+      "Buvining qoʻli gipsda Marekning qoʻlidan uzoqroq turganmi?",
+      "Nega buvi Marekka oʻzining singan qoʻli haqida yozadi?",
+      "Buvi Marek har kuni nima qilishini xohlaydi va nega?",
+      "Buvi yuboradigan asal Marekning choyi uchunmi?",
+      "Nega buvi Marekni Jilinaga taklif qiladi?"
+    ]
+  },
+  "a2-u5-citanie-list-od-babky.read-list-od-babky.questions.1.options": {
+    "en": [
+      "To show him that his arm will be fine again.",
+      "Because her arm hurts again now.",
+      "Because she fell off her bike last week."
+    ],
+    "t": [
+      "Unga qoʻli yana tuzalib ketishini koʻrsatish uchun.",
+      "Chunki hozir oʻzining qoʻli yana ogʻriyapti.",
+      "Chunki oʻtgan hafta velosipeddan yiqilgan."
+    ]
+  },
+  "a2-u5-citanie-list-od-babky.read-list-od-babky.questions.2.options": {
+    "en": [
+      "Go for a walk: she thinks it helps more than tablets.",
+      "Take his tablets: she thinks they help more than a walk.",
+      "Stay at home: she thinks walks don't help."
+    ],
+    "t": [
+      "Sayrga chiqishini: uning fikricha, sayr tabletkalardan koʻra koʻproq yordam beradi.",
+      "Tabletkalarini ichishini: uning fikricha, ular sayrdan koʻra koʻproq yordam beradi.",
+      "Uyda oʻtirishini: uning fikricha, sayr yordam bermaydi."
+    ]
+  },
+  "a2-u5-citanie-list-od-babky.read-list-od-babky.questions.4.options": {
+    "en": [
+      "He can't cook now, and she would cook for him.",
+      "She can't cook any more, and he would cook for her."
+    ],
+    "t": [
+      "Marek hozir ovqat pishira olmaydi, buvi esa unga pishirib berardi.",
+      "Buvi endi ovqat pishira olmaydi, Marek esa unga pishirib berardi."
+    ]
+  },
+  "a2-u5-citanie-list-od-babky.read-list-od-babky.glosses": {
+    "en": [
+      "every (každý deň, every day)"
+    ],
+    "t": [
+      "har (každý deň — har kuni)"
     ]
   },
   "a2-u5-l14.titleEn": {
@@ -4462,6 +4580,48 @@
     "t": [
       "yozda",
       "kam"
+    ]
+  },
+  "a2-u5-citanie-pre-pacientov.titleEn": {
+    "en": "For patients",
+    "t": "Bemorlar uchun"
+  },
+  "a2-u5-citanie-pre-pacientov.read-pre-pacientov.questions": {
+    "en": [
+      "Could Emma see her own doctor on the same day next week?",
+      "Where can this surgery's patients see a doctor next Tuesday?",
+      "It's Saturday morning and a patient has a high temperature. Where can he see a doctor?",
+      "On weekdays, is the pharmacy next to the post office open later than the surgery?"
+    ],
+    "t": [
+      "Kelasi hafta xuddi shu kuni Emma oʻz shifokori qabuliga kira oladimi?",
+      "Kelasi seshanba kuni bu shifokorning bemorlari qayerda qabulga kira oladi?",
+      "Shanba kuni ertalab bir bemorning isitmasi baland. U qayerda shifokorga koʻrina oladi?",
+      "Ish kunlari pochta yonidagi dorixona shifokor qabulidan koʻra kechroq ishlaydimi?"
+    ]
+  },
+  "a2-u5-citanie-pre-pacientov.read-pre-pacientov.questions.1.options": {
+    "en": [
+      "on the second floor, with another doctor",
+      "here, with their own doctor",
+      "only at A&E in the hospital"
+    ],
+    "t": [
+      "ikkinchi qavatda, boshqa shifokorda",
+      "shu yerda, oʻz shifokorida",
+      "faqat kasalxonaning shoshilinch yordam boʻlimida"
+    ]
+  },
+  "a2-u5-citanie-pre-pacientov.read-pre-pacientov.questions.2.options": {
+    "en": [
+      "at A&E in the hospital",
+      "here, if he comes before three",
+      "in the small waiting room next to the lift"
+    ],
+    "t": [
+      "kasalxonaning shoshilinch yordam boʻlimida",
+      "shu yerda, agar soat uchgacha kelsa",
+      "lift yonidagi kichik kutish xonasida"
     ]
   },
   "a2-u5-zamena.titleEn": {

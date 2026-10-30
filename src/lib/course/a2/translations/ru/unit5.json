@@ -1525,6 +1525,62 @@
       "медсестра"
     ]
   },
+  "a2-u5-citanie-vola-tomas.titleEn": {
+    "en": "Tomáš calling",
+    "t": "Звонит Томаш"
+  },
+  "a2-u5-citanie-vola-tomas.read-vola-tomas.questions": {
+    "en": [
+      "How long after Marek's fall does Tomáš phone Lucia?",
+      "Why did Marek fall, as Tomáš tells it?",
+      "Will Marek be back at work on Monday?",
+      "What changes about tomorrow's lunch?",
+      "Is Lucia at the hospital at six?"
+    ],
+    "t": [
+      "Через сколько времени после падения Марека Томаш звонит Луции?",
+      "Почему Марек упал, по словам Томаша?",
+      "Марек выйдет на работу в понедельник?",
+      "Что меняется с завтрашним обедом?",
+      "В шесть Луция в больнице?"
+    ]
+  },
+  "a2-u5-citanie-vola-tomas.read-vola-tomas.questions.0.options": {
+    "en": [
+      "three hours",
+      "two hours",
+      "five hours"
+    ],
+    "t": [
+      "через три часа",
+      "через два часа",
+      "через пять часов"
+    ]
+  },
+  "a2-u5-citanie-vola-tomas.read-vola-tomas.questions.1.options": {
+    "en": [
+      "He was going too fast: he always wanted to be faster than Tomáš.",
+      "The snow was bad.",
+      "He was going slowly and didn't see Tomáš."
+    ],
+    "t": [
+      "Он ехал слишком быстро: всегда хотел быть быстрее Томаша.",
+      "Снег был плохой.",
+      "Он ехал медленно и не увидел Томаша."
+    ]
+  },
+  "a2-u5-citanie-vola-tomas.read-vola-tomas.questions.3.options": {
+    "en": [
+      "Lucia will cook it, not Marek.",
+      "Marek will cook it with one hand.",
+      "Tomáš will cook it, not Lucia."
+    ],
+    "t": [
+      "Его приготовит Луция, а не Марек.",
+      "Марек приготовит его одной рукой.",
+      "Его приготовит Томаш, а не Луция."
+    ]
+  },
   "a2-u5-l9.titleEn": {
     "en": "The human body",
     "t": "Тело человека"
@@ -2885,6 +2941,68 @@
     "t": [
       "с",
       "сыра"
+    ]
+  },
+  "a2-u5-citanie-list-od-babky.titleEn": {
+    "en": "A letter from Grandma",
+    "t": "Письмо от бабушки"
+  },
+  "a2-u5-citanie-list-od-babky.read-list-od-babky.questions": {
+    "en": [
+      "Was Grandma's arm in plaster for longer than Marek's will be?",
+      "Why does Grandma tell Marek about her own broken arm?",
+      "What does Grandma want Marek to do every day, and why?",
+      "Is the honey that Grandma will send meant for Marek's tea?",
+      "Why does Grandma ask Marek to come to Žilina?"
+    ],
+    "t": [
+      "Бабушкина рука была в гипсе дольше, чем будет рука Марека?",
+      "Почему бабушка рассказывает Мареку, как сама сломала руку?",
+      "Что бабушка советует Мареку делать каждый день и почему?",
+      "Мёд, который пришлёт бабушка, — это Мареку к чаю?",
+      "Почему бабушка зовёт Марека в Жилину?"
+    ]
+  },
+  "a2-u5-citanie-list-od-babky.read-list-od-babky.questions.1.options": {
+    "en": [
+      "To show him that his arm will be fine again.",
+      "Because her arm hurts again now.",
+      "Because she fell off her bike last week."
+    ],
+    "t": [
+      "Чтобы показать, что с его рукой снова всё будет хорошо.",
+      "Потому что у неё теперь снова болит рука.",
+      "Потому что на прошлой неделе она упала с велосипеда."
+    ]
+  },
+  "a2-u5-citanie-list-od-babky.read-list-od-babky.questions.2.options": {
+    "en": [
+      "Go for a walk: she thinks it helps more than tablets.",
+      "Take his tablets: she thinks they help more than a walk.",
+      "Stay at home: she thinks walks don't help."
+    ],
+    "t": [
+      "Гулять: она считает, что прогулка помогает больше, чем таблетки.",
+      "Пить таблетки: она считает, что они помогают больше, чем прогулка.",
+      "Сидеть дома: она считает, что прогулки не помогают."
+    ]
+  },
+  "a2-u5-citanie-list-od-babky.read-list-od-babky.questions.4.options": {
+    "en": [
+      "He can't cook now, and she would cook for him.",
+      "She can't cook any more, and he would cook for her."
+    ],
+    "t": [
+      "Он сейчас не может готовить, а она готовила бы для него.",
+      "Она больше не может готовить, а он готовил бы для неё."
+    ]
+  },
+  "a2-u5-citanie-list-od-babky.read-list-od-babky.glosses": {
+    "en": [
+      "every (každý deň, every day)"
+    ],
+    "t": [
+      "каждый (každý deň = каждый день)"
     ]
   },
   "a2-u5-l14.titleEn": {
@@ -4459,6 +4577,48 @@
     "t": [
       "летом",
       "мало"
+    ]
+  },
+  "a2-u5-citanie-pre-pacientov.titleEn": {
+    "en": "For patients",
+    "t": "Для пациентов"
+  },
+  "a2-u5-citanie-pre-pacientov.read-pre-pacientov.questions": {
+    "en": [
+      "Could Emma see her own doctor on the same day next week?",
+      "Where can this surgery's patients see a doctor next Tuesday?",
+      "It's Saturday morning and a patient has a high temperature. Where can he see a doctor?",
+      "On weekdays, is the pharmacy next to the post office open later than the surgery?"
+    ],
+    "t": [
+      "На следующей неделе в этот же день Эмма могла бы попасть к своему врачу?",
+      "Где пациенты этого кабинета могут попасть к врачу в следующий вторник?",
+      "Субботнее утро, у пациента высокая температура. Где он может попасть к врачу?",
+      "В будни аптека у почты закрывается позже, чем кабинет врача?"
+    ]
+  },
+  "a2-u5-citanie-pre-pacientov.read-pre-pacientov.questions.1.options": {
+    "en": [
+      "on the second floor, with another doctor",
+      "here, with their own doctor",
+      "only at A&E in the hospital"
+    ],
+    "t": [
+      "на третьем этаже, у другого врача",
+      "здесь, у своего врача",
+      "только в приёмном покое больницы"
+    ]
+  },
+  "a2-u5-citanie-pre-pacientov.read-pre-pacientov.questions.2.options": {
+    "en": [
+      "at A&E in the hospital",
+      "here, if he comes before three",
+      "in the small waiting room next to the lift"
+    ],
+    "t": [
+      "в приёмном покое больницы",
+      "здесь, если придёт до трёх",
+      "в маленькой приёмной у лифта"
     ]
   },
   "a2-u5-zamena.titleEn": {

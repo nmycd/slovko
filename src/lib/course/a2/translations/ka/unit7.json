@@ -874,6 +874,62 @@
     "en": "Well, you've managed it!",
     "t": "აბა, ეს კი გამოგივიდათ!"
   },
+  "a2-u7-citanie-vecer-v-ziline.titleEn": {
+    "en": "An evening in Žilina",
+    "t": "საღამო ჟილინაში"
+  },
+  "a2-u7-citanie-vecer-v-ziline.read-vecer-v-ziline.questions": {
+    "en": [
+      "Was Lucia surprised to see her parents at the castle?",
+      "When did the friends' tour of the castle start?",
+      "How long did Lucia's parents wait in front of the castle?",
+      "Was Lucia's dad calm while they waited?",
+      "Why is Grandma going to bake another cake?"
+    ],
+    "t": [
+      "ლუცია გაოცდა, როცა ციხესიმაგრესთან მშობლები დაინახა?",
+      "როდის დაიწყო მეგობრების ექსკურსია ციხესიმაგრეში?",
+      "რამდენ ხანს ელოდნენ ლუციას მშობლები ციხესიმაგრის წინ?",
+      "ლოდინისას ლუციას მამა მშვიდად იყო?",
+      "რატომ აპირებს ბებია კიდევ ერთი ნამცხვრის გამოცხობას?"
+    ]
+  },
+  "a2-u7-citanie-vecer-v-ziline.read-vecer-v-ziline.questions.1.options": {
+    "en": [
+      "at three",
+      "at two",
+      "at half past three"
+    ],
+    "t": [
+      "სამ საათზე",
+      "ორ საათზე",
+      "სამ საათსა და ოცდაათ წუთზე"
+    ]
+  },
+  "a2-u7-citanie-vecer-v-ziline.read-vecer-v-ziline.questions.2.options": {
+    "en": [
+      "an hour",
+      "half an hour",
+      "an hour and a half"
+    ],
+    "t": [
+      "ერთი საათი",
+      "ნახევარი საათი",
+      "საათნახევარი"
+    ]
+  },
+  "a2-u7-citanie-vecer-v-ziline.read-vecer-v-ziline.questions.4.options": {
+    "en": [
+      "Marek ate the whole first one in the car.",
+      "Lucia's parents forgot to give the first one to the friends.",
+      "Lucia's dad ate the first one while he waited."
+    ],
+    "t": [
+      "პირველი ნამცხვარი მარეკმა მანქანაში მთლიანად შეჭამა.",
+      "ლუციას მშობლებს დაავიწყდათ პირველის მეგობრებისთვის მიცემა.",
+      "პირველი ლუციას მამამ შეჭამა ლოდინისას."
+    ]
+  },
   "a2-u7-l5.titleEn": {
     "en": "Every time, or just once?",
     "t": "ყოველთვის თუ ერთხელ?"
@@ -2511,6 +2567,70 @@
     "en": "I have a favour to ask.",
     "t": "ერთი თხოვნა მაქვს."
   },
+  "a2-u7-citanie-sobota-v-penzione.titleEn": {
+    "en": "Mrs Sokolová's Saturday",
+    "t": "ქალბატონი სოკოლოვას შაბათი"
+  },
+  "a2-u7-citanie-sobota-v-penzione.read-sobota-v-penzione.questions": {
+    "en": [
+      "What was different about the four young guests?",
+      "Whose phone did Mrs Sokolová find?",
+      "Can the four stay at the guesthouse on Monday night?",
+      "After saying no to Emma, did Mrs Sokolová still do something for the four?",
+      "What time will Mrs Sokolová get up on Sunday?"
+    ],
+    "t": [
+      "რით განსხვავდებოდნენ ოთხი ახალგაზრდა სტუმარი?",
+      "ვისი ტელეფონი იპოვა ქალბატონმა სოკოლოვამ?",
+      "შეუძლიათ ოთხივეს ორშაბათ ღამეს საოჯახო სასტუმროში დარჩენა?",
+      "ემასთვის უარის თქმის შემდეგ ქალბატონმა სოკოლოვამ მაინც გააკეთა რამე ოთხივესთვის?",
+      "კვირას რომელ საათზე ადგება ქალბატონი სოკოლოვა?"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-penzione.read-sobota-v-penzione.questions.0.options": {
+    "en": [
+      "They wanted breakfast early, but guests usually sleep late at the weekend.",
+      "They slept late, like most guests at the weekend.",
+      "They didn't want any breakfast."
+    ],
+    "t": [
+      "ადრე უნდოდათ საუზმე, სტუმრებს კი შაბათ-კვირას ჩვეულებრივ დიდხანს სძინავთ.",
+      "დიდხანს ეძინათ, როგორც სტუმრების უმეტესობას შაბათ-კვირას.",
+      "საუზმე საერთოდ არ უნდოდათ."
+    ]
+  },
+  "a2-u7-citanie-sobota-v-penzione.read-sobota-v-penzione.questions.1.options": {
+    "en": [
+      "Tomáš's",
+      "her own",
+      "Emma's"
+    ],
+    "t": [
+      "ტომაშისა",
+      "საკუთარი",
+      "ემასი"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-penzione.read-sobota-v-penzione.questions.4.options": {
+    "en": [
+      "at six",
+      "at five",
+      "at seven"
+    ],
+    "t": [
+      "ექვს საათზე",
+      "ხუთ საათზე",
+      "შვიდ საათზე"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-penzione.read-sobota-v-penzione.glosses": {
+    "en": [
+      "guests"
+    ],
+    "t": [
+      "სტუმრები"
+    ]
+  },
   "a2-u7-l12.titleEn": {
     "en": "Changing money",
     "t": "ფულის გადაცვლა"
@@ -3227,6 +3347,62 @@
   "a2-u7-l15.speak-majte-sa-pekne.en": {
     "en": "Take care!",
     "t": "კარგად იყავით!"
+  },
+  "a2-u7-citanie-pohladnica-pre-samka.titleEn": {
+    "en": "A postcard for Samko",
+    "t": "ღია ბარათი სამკოს"
+  },
+  "a2-u7-citanie-pohladnica-pre-samka.read-pohladnica-pre-samka.questions": {
+    "en": [
+      "Was the hike easy for Marek?",
+      "On which day is Lucia writing the card?",
+      "Where was it warm, and where was it cold?",
+      "Did Emma go to see the old streets on her own?",
+      "Why is Marek leaving the café?"
+    ],
+    "t": [
+      "ლაშქრობა მარეკისთვის ადვილი იყო?",
+      "რომელ დღეს წერს ლუცია ღია ბარათს?",
+      "სად იყო თბილა და სად ციოდა?",
+      "ემა ძველი ქუჩების სანახავად მარტო წავიდა?",
+      "რატომ გადის მარეკი კაფედან?"
+    ]
+  },
+  "a2-u7-citanie-pohladnica-pre-samka.read-pohladnica-pre-samka.questions.1.options": {
+    "en": [
+      "on Monday",
+      "on Sunday",
+      "on Saturday"
+    ],
+    "t": [
+      "ორშაბათს",
+      "კვირას",
+      "შაბათს"
+    ]
+  },
+  "a2-u7-citanie-pohladnica-pre-samka.read-pohladnica-pre-samka.questions.2.options": {
+    "en": [
+      "warm at the swimming pool, cold in the cave",
+      "warm in the cave, cold at the swimming pool",
+      "cold at the swimming pool and in the cave"
+    ],
+    "t": [
+      "აუზზე თბილოდა, მღვიმეში ციოდა",
+      "მღვიმეში თბილოდა, აუზზე ციოდა",
+      "აუზზეც ციოდა და მღვიმეშიც"
+    ]
+  },
+  "a2-u7-citanie-pohladnica-pre-samka.read-pohladnica-pre-samka.questions.4.options": {
+    "en": [
+      "Emma has got lost, and he's going to look for her.",
+      "Emma has called to say she's waiting at the mine.",
+      "He's going ahead to the mine before the others."
+    ],
+    "t": [
+      "ემას გზა აებნა და მარეკი მის მოსაძებნად მიდის.",
+      "ემამ დარეკა და თქვა, რომ მაღაროსთან ელოდება.",
+      "სხვებზე ადრე მიდის მაღაროსთან."
+    ]
   },
   "a2-u7-l16.titleEn": {
     "en": "When, while, once",

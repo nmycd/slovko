@@ -497,6 +497,68 @@ export const unit1: Unit = {
         { id: "speak-prosim-predstavte-sa", type: "speak", sk: "Prosím, predstavte sa.", en: "Please introduce yourselves." },
       ],
     },
+    // Graded reading (draft): Kristína's e-mail to her mum in the days before the quiz.
+    // Knows only l1–l2: not yet Daniel, her waitress year or what she's like.
+    {
+      id: "a2-u1-citanie-nova-spoluziacka",
+      title: "Nová spolužiačka",
+      titleEn: "A new classmate",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-nova-spoluziacka",
+          type: "read",
+          title: "Nová spolužiačka",
+          text: [
+            "Ahoj, mama!",
+            "Som v Bratislave už týždeň a mám sa dobre.",
+            "Tento semester mám päť predmetov.",
+            "V pondelok mám prednášku a v stredu seminár.",
+            "Na seminári mám novú spolužiačku, Emmu.",
+            "Je z Írska, ale hovorí po slovensky veľmi dobre.",
+            "Študuje tiež ekonómiu a je v druhom ročníku.",
+            "Vo štvrtok večer je na univerzite kvíz o Slovensku.",
+            "Emma ma pozvala do tímu.",
+            "Najprv som nechcela ísť, pretože som tam nikoho nepoznala.",
+            "Ale včera mi Emma predstavila kamarátku Luciu.",
+            "Lucia je tiež v tíme a je veľmi milá.",
+            "A teraz sa na kvíz teším!",
+            "V piatok ti zavolám.",
+            "Kristína",
+          ],
+          questions: [
+            {
+              question: "Emma is Kristína's classmate in one of her classes. On which day is that class?",
+              options: ["on Wednesday", "on Monday", "on Thursday"],
+              answer: 0,
+              sentence: [3, 4],
+            },
+            { question: "Has Kristína been at the university as long as Emma?", answer: false, sentence: [1, 6] },
+            { question: "Is the quiz the day after Kristína's seminar?", answer: true, sentence: [3, 7] },
+            {
+              question: "At first Kristína didn't want to go to the quiz. What has changed?",
+              options: [
+                "She now knows someone else in the team.",
+                "The quiz is now on Friday.",
+                "Emma isn't in the team any more.",
+              ],
+              answer: 0,
+              sentence: [9, 10, 11],
+            },
+            {
+              question: "When will Kristína call her mum?",
+              options: ["the day after the quiz", "on the evening of the quiz", "the day before the quiz"],
+              answer: 0,
+              sentence: [7, 13],
+            },
+          ],
+          glosses: [
+            { sk: "nepoznala", en: "didn't know (anyone)" },
+          ],
+        },
+      ],
+    },
     {
       id: "a2-u1-l3",
       title: "Kto je kto?",
@@ -1821,6 +1883,58 @@ export const unit1: Unit = {
         { id: "speak-daniel-je-mestsky", type: "speak", sk: "Daniel je mestský typ.", en: "Daniel is a city person." },
       ],
     },
+    // Graded reading (draft): the quiz's second round at the Stars' table (l9's "Pst!
+    // Kristína číta otázku"; the end text's football question only Daniel knew). Knows
+    // l1–l9: nothing of the last round or who wins.
+    {
+      id: "a2-u1-citanie-druhe-kolo",
+      title: "Druhé kolo",
+      titleEn: "The second round",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-druhe-kolo",
+          type: "read",
+          title: "Druhé kolo",
+          text: [
+            "Po prvom kole majú Hviezdy desať bodov.",
+            "V druhom kole majú tímy otázky na papieri.",
+            "Kristína ich číta veľmi ticho a Emma píše odpovede.",
+            "Prvá otázka: Ktoré mesto je na obraze?",
+            "Lucia, nie je to tvoje mesto?",
+            "Áno, je to Žilina!",
+            "Druhá otázka je o futbale a to ja neviem.",
+            "My s Luciou tiež nie.",
+            "Ja to viem!",
+            "Pst, Daniel! Ticho!",
+            "Tím za nami počúva.",
+            "Potom Daniel hovorí odpoveď veľmi ticho.",
+            "Po druhom kole majú Hviezdy pätnásť bodov.",
+          ],
+          speakers: [null, null, null, "Kristína", "Emma", "Lucia", "Kristína", "Emma", "Daniel", "Lucia", "Lucia", null, null],
+          questions: [
+            { question: "Is the town in the picture Lucia's home town?", answer: true, sentence: [3, 4, 5] },
+            { question: "Does anyone in the team except Daniel know the answer about football?", answer: false, sentence: [6, 7, 8] },
+            {
+              question: "Who writes down the answer about football?",
+              options: ["Emma", "Daniel", "Kristína"],
+              answer: 0,
+              sentence: [2, 11],
+            },
+            {
+              question: "How many points do the Stars get in the second round?",
+              options: ["five", "fifteen", "ten"],
+              answer: 0,
+              sentence: [0, 12],
+            },
+          ],
+          glosses: [
+            { sk: "na papieri", en: "on paper" },
+          ],
+        },
+      ],
+    },
     {
       id: "a2-u1-l10",
       title: "Krátko po dlhom",
@@ -2347,6 +2461,59 @@ export const unit1: Unit = {
           ],
         },
         { id: "speak-prepacte-co-to", type: "speak", sk: "Prepáčte, čo to znamená?", en: "Sorry, what does that mean?" },
+      ],
+    },
+    // Graded reading (draft): Martina's poll for the student radio on TV quiz shows (l12),
+    // answers in the first person. Knows l1–l12: nothing of the last round or who wins.
+    {
+      id: "a2-u1-citanie-anketa",
+      title: "Pozeráte kvízové relácie?",
+      titleEn: "Do you watch quiz shows?",
+      kind: "reading",
+      draft: true,
+      exercises: [
+        {
+          id: "read-anketa",
+          type: "read",
+          title: "Pozeráte kvízové relácie?",
+          text: [
+            "Martina zo študentského rádia má otázku: Pozeráte kvízové relácie?",
+            "Áno, pozerám ich vždy večer.",
+            "Moderátori v nich hovoria pomaly.",
+            "To je dobré, pretože sa učím slovenčinu.",
+            "Nie, podľa mňa sú nudné.",
+            "Ja mám rád futbal.",
+            "Ja ich nepozerám, ale poznám ich všetky.",
+            "Emma ich pozerá v našej izbe!",
+            "Nie, nepozerám ich.",
+            "Kvízy mám rada len na univerzite, kde ich moderujem ja!",
+            "A čo si myslíte vy?",
+          ],
+          speakers: [null, "Emma", "Emma", "Emma", "Daniel", "Daniel", "Lucia", "Lucia", "Pani Horváthová", "Pani Horváthová", null],
+          questions: [
+            {
+              question: "How do quiz shows help Emma?",
+              options: [
+                "The presenters speak slowly, so she learns Slovak.",
+                "The presenters speak fast, so she practises listening.",
+                "They don't: she plays football in the evening.",
+              ],
+              answer: 0,
+              sentence: [2, 3],
+            },
+            { question: "Are quiz shows on in Emma and Lucia's room in the evenings?", answer: true, sentence: [1, 7] },
+            {
+              question: "Who in the poll doesn't watch quiz shows?",
+              options: ["Daniel, Lucia and Mrs Horváthová", "only Daniel", "Daniel and Emma"],
+              answer: 0,
+              sentence: [4, 6, 8],
+            },
+            { question: "Does the person who hosts the university quiz watch quiz shows on TV?", answer: false, sentence: [8, 9] },
+          ],
+          glosses: [
+            { sk: "študentského rádia", en: "student radio station (zo študentského rádia, from the student radio)" },
+          ],
+        },
       ],
     },
     {

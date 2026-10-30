@@ -935,6 +935,62 @@
     "en": "How about going to the concert?",
     "t": "Konsertga borsak-chi?"
   },
+  "a2-u8-citanie-mail-od-lucie.titleEn": {
+    "en": "An e-mail from Lucia",
+    "t": "Lusiyadan elektron xat"
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions": {
+    "en": [
+      "When will they put up the tent?",
+      "If everything goes to plan, will Tomáš be at the festival for the first concert?",
+      "Emma wants to learn the guitar. When and where can she?",
+      "Is the concert Tomáš is looking forward to on Friday?",
+      "Why should Emma also take warm things?"
+    ],
+    "t": [
+      "Ular chodirni qachon tikishadi?",
+      "Hammasi reja boʻyicha ketsa, birinchi konsert paytida Tomash festivalda boʻladimi?",
+      "Emma gitara chalishni oʻrganmoqchi. Buni qachon va qayerda qila oladi?",
+      "Tomash intiqlik bilan kutayotgan konsert juma kunimi?",
+      "Nega Emma issiq kiyimlar ham olishi kerak?"
+    ]
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions.0.options": {
+    "en": [
+      "on Friday evening, when Tomáš comes",
+      "on Friday afternoon, when Emma and Lucia arrive",
+      "on Saturday morning"
+    ],
+    "t": [
+      "juma kuni kechqurun, Tomash kelganda",
+      "juma kuni tushdan keyin, Emma bilan Lusiya yetib kelganda",
+      "shanba kuni ertalab"
+    ]
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions.2.options": {
+    "en": [
+      "on Saturday morning, in the main tent",
+      "on Friday evening, on the main stage",
+      "on Saturday evening, on the main stage"
+    ],
+    "t": [
+      "shanba kuni ertalab, asosiy chodirda",
+      "juma kuni kechqurun, asosiy sahnada",
+      "shanba kuni kechqurun, asosiy sahnada"
+    ]
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions.4.options": {
+    "en": [
+      "It will be only eight degrees at night.",
+      "It will rain on Friday.",
+      "Lucia has no sleeping bag to lend her."
+    ],
+    "t": [
+      "Kechasi atigi sakkiz daraja boʻladi.",
+      "Juma kuni yomgʻir yogʻadi.",
+      "Lusiyada unga berib turadigan uyqu xaltasi yoʻq."
+    ]
+  },
   "a2-u8-l5.titleEn": {
     "en": "Did you like the concert?",
     "t": "Konsert senga yoqdimi?"
@@ -2274,6 +2330,72 @@
     "en": "Can I try it on?",
     "t": "Kiyib koʻrsam boʻladimi?"
   },
+  "a2-u8-citanie-gumene-cizmy.titleEn": {
+    "en": "Rubber boots",
+    "t": "Rezina etik"
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions": {
+    "en": [
+      "Why did Emma need other shoes that morning?",
+      "Did Emma get to the shop before it opened?",
+      "Did Emma buy the first boots she tried on?",
+      "How much did Emma's new boots cost?",
+      "Why were Emma's feet dry, although it was raining?"
+    ],
+    "t": [
+      "Nega oʻsha kuni ertalab Emmaga boshqa poyabzal kerak boʻldi?",
+      "Emma doʻkonga u ochilishidan oldin keldimi?",
+      "Emma birinchi kiyib koʻrgan etikni sotib oldimi?",
+      "Emmaning yangi etigi necha pul turdi?",
+      "Yomgʻir yogʻayotgan boʻlsa ham, nega Emmaning oyoqlari quruq edi?"
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions.0.options": {
+    "en": [
+      "Her trainers were wet, and she had no rubber boots.",
+      "Her rubber boots were wet, and she had no trainers.",
+      "Lucia had taken her trainers."
+    ],
+    "t": [
+      "Krossovkasi hoʻl edi, rezina etigi esa yoʻq edi.",
+      "Rezina etigi hoʻl edi, krossovkasi esa yoʻq edi.",
+      "Krossovkasini Lusiya olib ketgan edi."
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions.3.options": {
+    "en": [
+      "twenty euros",
+      "thirty euros",
+      "ten euros"
+    ],
+    "t": [
+      "yigirma yevro",
+      "oʻttiz yevro",
+      "oʻn yevro"
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions.4.options": {
+    "en": [
+      "She had her new rubber boots on.",
+      "It had stopped raining.",
+      "She was wearing Lucia's boots."
+    ],
+    "t": [
+      "Oyogʻida yangi rezina etigi bor edi.",
+      "Yomgʻir toʻxtagan edi.",
+      "U Lusiyaning etigini kiygan edi."
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.glosses": {
+    "en": [
+      "wet",
+      "dry"
+    ],
+    "t": [
+      "hoʻl",
+      "quruq"
+    ]
+  },
   "a2-u8-l10.titleEn": {
     "en": "Weather around Slovakia",
     "t": "Slovakiyada ob-havo"
@@ -2961,6 +3083,62 @@
   "a2-u8-l12.speak-keby-neprsalo-boli.en": {
     "en": "If it weren't raining, we'd be outside.",
     "t": "Yomgʻir yogʻmaganida, tashqarida boʻlardik."
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.titleEn": {
+    "en": "An interview with the singer",
+    "t": "Qoʻshiqchi bilan suhbat"
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions": {
+    "en": [
+      "When was the band's concert cancelled, compared with this interview?",
+      "Is what people at the festival say about the singer true?",
+      "Was it the rain or the wind that stopped the band playing on Saturday?",
+      "Did the fans' messages cheer the band up?",
+      "The reporter has heard that the band will play today. What does the singer say?"
+    ],
+    "t": [
+      "Bu suhbatga nisbatan guruhning konserti qachon bekor qilingan?",
+      "Festivalda qoʻshiqchi haqida aytilayotgan gaplar rostmi?",
+      "Shanba kuni guruhga chiqish qilishga yomgʻir xalaqit berdimi yoki shamol?",
+      "Muxlislarning xabarlari guruhning kayfiyatini koʻtardimi?",
+      "Muxbir guruh bugun chiqish qilishini eshitgan. Qoʻshiqchi nima deydi?"
+    ]
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions.0.options": {
+    "en": [
+      "the evening before",
+      "the same morning",
+      "a week before"
+    ],
+    "t": [
+      "bir kun oldin kechqurun",
+      "oʻsha kuni ertalab",
+      "bir hafta oldin"
+    ]
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions.2.options": {
+    "en": [
+      "Only the wind: they would have played in the rain.",
+      "Only the rain: they would have played in the wind.",
+      "Both the rain and the wind."
+    ],
+    "t": [
+      "Faqat shamol: yomgʻirda ham chalgan boʻlishardi.",
+      "Faqat yomgʻir: shamolda ham chalgan boʻlishardi.",
+      "Ham yomgʻir, ham shamol."
+    ]
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions.4.options": {
+    "en": [
+      "No: this evening they're playing in Košice.",
+      "Yes: this evening on the main stage.",
+      "Yes, but only if it doesn't rain."
+    ],
+    "t": [
+      "Yoʻq: bugun kechqurun ular Koshitseda chiqish qiladi.",
+      "Ha: bugun kechqurun asosiy sahnada.",
+      "Ha, lekin faqat yomgʻir yogʻmasa."
+    ]
   },
   "a2-u8-l13.titleEn": {
     "en": "Messages from the festival",

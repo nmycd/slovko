@@ -1368,6 +1368,72 @@
     "en": "That's the best present!",
     "t": "Це найкращий подарунок!"
   },
+  "a2-u3-citanie-na-nakupe.titleEn": {
+    "en": "Out shopping",
+    "t": "За покупками"
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions": {
+    "en": [
+      "Why does Lucia want to exchange the sweater?",
+      "How much does the bigger sweater cost?",
+      "Do they buy Grandma the scarf she wants?",
+      "Why do they take the brown slippers?",
+      "Is Lucia glad that Emma is coming to Žilina for Christmas?"
+    ],
+    "t": [
+      "Чому Луція хоче обміняти светр?",
+      "Скільки коштує більший светр?",
+      "Вони купують бабусі шарф, який вона хоче?",
+      "Чому вони беруть коричневі капці?",
+      "Луція рада, що Емма їде на Різдво до Жиліни?"
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.0.options": {
+    "en": [
+      "It's too small for her dad.",
+      "It's too big for her dad.",
+      "It's too expensive."
+    ],
+    "t": [
+      "Він замалий для її тата.",
+      "Він завеликий для її тата.",
+      "Він задорогий."
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.1.options": {
+    "en": [
+      "forty euros",
+      "thirty euros",
+      "twenty euros"
+    ],
+    "t": [
+      "сорок євро",
+      "тридцять євро",
+      "двадцять євро"
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.3.options": {
+    "en": [
+      "The smaller ones only come in brown.",
+      "Emma likes the brown ones better.",
+      "The blue ones are too small."
+    ],
+    "t": [
+      "Менші є тільки коричневі.",
+      "Еммі більше подобаються коричневі.",
+      "Сині замалі."
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.glosses": {
+    "en": [
+      "Christmas (vianočné darčeky, Christmas presents)",
+      "it doesn't matter, that's fine"
+    ],
+    "t": [
+      "різдвяний (vianočné darčeky = різдвяні подарунки)",
+      "нічого страшного, не має значення"
+    ]
+  },
   "a2-u3-komu.titleEn": {
     "en": "To whom? The dative",
     "t": "Кому? Давальний відмінок"
@@ -2863,6 +2929,70 @@
     "en": "Merry Christmas!",
     "t": "Веселого Різдва!"
   },
+  "a2-u3-citanie-list.titleEn": {
+    "en": "A letter to baby Jesus",
+    "t": "Лист Ісусикові"
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions": {
+    "en": [
+      "Was Samko good the whole year?",
+      "Who was cross about the lamp?",
+      "Why does Samko want new skates?",
+      "Is his mum's phone more than eight years old?",
+      "Why doesn't Samko ask for anything for his dad?"
+    ],
+    "t": [
+      "Самко був чемним увесь рік?",
+      "Хто сердився через лампу?",
+      "Чому Самко хоче нові ковзани?",
+      "Маминому телефону більше восьми років?",
+      "Чому Самко нічого не просить для тата?"
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.1.options": {
+    "en": [
+      "his mum",
+      "his dad",
+      "both his parents"
+    ],
+    "t": [
+      "мама",
+      "тато",
+      "і мама, і тато"
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.2.options": {
+    "en": [
+      "His old ones are too small: he has grown.",
+      "He has never had any skates.",
+      "He wants to give them to his mum."
+    ],
+    "t": [
+      "Старі вже замалі: він підріс.",
+      "У нього ніколи не було ковзанів.",
+      "Він хоче подарувати їх мамі."
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.4.options": {
+    "en": [
+      "His dad says he has everything.",
+      "His dad was cross with him.",
+      "His dad wants a new phone."
+    ],
+    "t": [
+      "Тато каже, що в нього все є.",
+      "Тато на нього сердився.",
+      "Тато хоче новий телефон."
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.glosses": {
+    "en": [
+      "promised (sľúbil som, I promised)"
+    ],
+    "t": [
+      "пообіцяв (sľúbil som = я пообіцяв)"
+    ]
+  },
   "a2-u3-paci-sa.titleEn": {
     "en": "Three ways to like",
     "t": "Любити, подобатися, смакувати"
@@ -3546,6 +3676,84 @@
   "a2-u3-pocity.speak-som-velmi-stastna.en": {
     "en": "I'm very happy! (a woman speaking)",
     "t": "Я дуже щаслива!"
+  },
+  "a2-u3-citanie-telefonat.titleEn": {
+    "en": "Merry Christmas, Mum!",
+    "t": "Веселого Різдва, мамо!"
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions": {
+    "en": [
+      "When Emma phones, is it later in Dublin than where she is?",
+      "Did Emma open her presents before the children in Dublin opened theirs?",
+      "Why does Emma's mum say Lucia's family are very kind people?",
+      "When is the big Christmas meal in Dublin, and when was it where Emma is?",
+      "How does Emma feel, spending Christmas away from home?",
+      "Who does Emma talk to after her mum?"
+    ],
+    "t": [
+      "Коли Емма дзвонить, у Дубліні пізніше, ніж там, де вона?",
+      "Емма відкрила свої подарунки раніше, ніж діти в Дубліні — свої?",
+      "Чому мама Емми каже, що родина Луції — дуже милі люди?",
+      "Коли велике святкове застілля в Дубліні, а коли воно було там, де Емма?",
+      "Як почувається Емма, коли святкує Різдво далеко від дому?",
+      "З ким Емма розмовляє після мами?"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.2.options": {
+    "en": [
+      "They gave Emma a present.",
+      "They cooked a big lunch for Emma.",
+      "They phoned her in Dublin."
+    ],
+    "t": [
+      "Вони зробили Еммі подарунок.",
+      "Вони приготували для Емми великий обід.",
+      "Вони подзвонили їй у Дублін."
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.3.options": {
+    "en": [
+      "lunch today in Dublin, dinner yesterday where Emma is",
+      "dinner yesterday in both places",
+      "lunch today in both places"
+    ],
+    "t": [
+      "у Дубліні обід сьогодні, а там, де Емма, вечеря була вчора",
+      "в обох місцях вечеря була вчора",
+      "в обох місцях обід сьогодні"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.4.options": {
+    "en": [
+      "She's having a very good time, but she misses her family.",
+      "She's having a very good time and misses no one.",
+      "She isn't having a good time, and she misses her family."
+    ],
+    "t": [
+      "Їй тут дуже добре, але вона сумує за родиною.",
+      "Їй тут дуже добре, і вона ні за ким не сумує.",
+      "Їй тут погано, і вона сумує за родиною."
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.5.options": {
+    "en": [
+      "her brother Liam",
+      "her sister",
+      "Lucia's mum"
+    ],
+    "t": [
+      "з братом Ліамом",
+      "із сестрою",
+      "з мамою Луції"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.glosses": {
+    "en": [
+      "festive, for a special day"
+    ],
+    "t": [
+      "святковий, урочистий"
+    ]
   },
   "a2-u3-k-ujovi.titleEn": {
     "en": "To uncle's, thanks to Grandma",

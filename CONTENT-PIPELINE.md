@@ -204,8 +204,9 @@ and dictations only, and memorize rounds appear nowhere else.
 ### Graded reading (tentative)
 
 > **Tentative.** A design from October 2026. A1 unit 7's end text is open to every
-> learner; A1's other texts (thirty-nine, four a unit), A2's and B1's are drafts
-> waiting for the owner's approval. Expect the rules below to change.
+> learner; A1's other texts (thirty-nine, four a unit), A2's (fifty, five a unit)
+> and B1's are drafts waiting for the owner's approval. Expect the rules below to
+> change.
 
 The textbook ends most lessons with a text to read and questions about it
 ("Čítajte a odpovedajte": A1 lesson 7 has a singer's day and ten yes/no items).
@@ -513,6 +514,30 @@ didn't rule out the other player, two times counted from different moments). The
 owner reads them in dev mode; approved texts lose `draft`. A1's and A2's reading
 texts were voiced in one `--readings` batch the same day (475 clips, about 18,000
 characters), drafts included.
+
+On 29 and 30 October 2026 thirty more were added, three a unit, to five a unit,
+under the stricter question rule (every question joins two or three sentences):
+
+| Unit | New texts (after which lesson) |
+| --- | --- |
+| 1 | Nová spolužiačka: Kristína's e-mail to her mum (l2); Druhé kolo: the team's table in round two (l9); Pozeráte kvízové relácie?: Martina's radio poll (l12) |
+| 2 | Máš v sobotu čas?: a call that moves a plan (l3); Víkend v meste: a weekend poster (l8); Večer na vrátnici: pán Kováč's stamps (l11) |
+| 3 | Na nákupe: Christmas shopping (najlepsi); List Ježiškovi: Samko's letter (stedry-vecer); Veselé Vianoce, mama!: Emma's call home (pocity) |
+| 4 | Sme späť: Lucia's e-mail to her mum (l5); Tomášov týždeň: his commute from Košice (l12); Ahoj z Dublinu!: a call from Dublin (l16) |
+| 5 | Volá Tomáš: Marek's fall, by phone (l8); List od babky: babka Helena's letter (l13); Pre pacientov: the surgery's notice (l17) |
+| 6 | Telefonát z vlaku: Tomáš calls before Emma's first day (l3); Mail od Petry: covering reception (l12); List do Dublinu: Emma's letter home (l15) |
+| 7 | Večer v Žiline: the castle surprise, told at home (l4); Sobota pani Sokolovej: the guesthouse's day (l11); Pohľadnica pre Samka: Lucia's postcard (l15) |
+| 8 | Mail od Lucie: what to pack (l4); Gumené čižmy: after the storm (l9); Rozhovor so speváčkou: a radio interview (l12) |
+| 9 | Pohľadnica z Bratislavy: Sarah's postcard (l3); Recept od babky: the cake recipe (l11); Je všetko pripravené?: Marek and Lucia's chat (l14) |
+| 10 | Bývanie pre študentov: flat ads, one of them B1's flat (l5); Dve ženy, dva názory: a survey (l11); Írka v Bratislave: Lucia's article on Emma (l13) |
+
+Unit 5's lessons 1–6 tell one story that its tea text tells whole, so its new texts
+are all in the second half. The second readers found no wrong Slovak; they caught
+forms before their lesson (svoj, an imperative, "Sarah" before u9), questions one
+sentence answered or that leaned on a "probably", a time that clashed with Tomáš's
+train in another text, and present-tense frames slipping into the past. Two older
+texts lost the gate's last flags: "Okolo jedenástej" (an hour no lesson teaches) is
+"Potom", and the clowns no longer "žartovali" (untaught, in no glossary).
 
 **B1's texts** were written on 23 October 2026 the same way, as drafts, two a unit,
 then read by a second reader (one for units 1–5, one for 6–10) and translated.

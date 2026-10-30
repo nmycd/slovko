@@ -879,6 +879,62 @@
     "en": "Well, you've managed it!",
     "t": "Ну, это вам удалось!"
   },
+  "a2-u7-citanie-vecer-v-ziline.titleEn": {
+    "en": "An evening in Žilina",
+    "t": "Вечер в Жилине"
+  },
+  "a2-u7-citanie-vecer-v-ziline.read-vecer-v-ziline.questions": {
+    "en": [
+      "Was Lucia surprised to see her parents at the castle?",
+      "When did the friends' tour of the castle start?",
+      "How long did Lucia's parents wait in front of the castle?",
+      "Was Lucia's dad calm while they waited?",
+      "Why is Grandma going to bake another cake?"
+    ],
+    "t": [
+      "Луция удивилась, когда увидела родителей у замка?",
+      "Когда началась экскурсия друзей по замку?",
+      "Сколько времени родители Луции ждали перед замком?",
+      "Папа Луции был спокоен, пока они ждали?",
+      "Почему бабушка испечёт ещё один пирог?"
+    ]
+  },
+  "a2-u7-citanie-vecer-v-ziline.read-vecer-v-ziline.questions.1.options": {
+    "en": [
+      "at three",
+      "at two",
+      "at half past three"
+    ],
+    "t": [
+      "в три",
+      "в два",
+      "в половине четвёртого"
+    ]
+  },
+  "a2-u7-citanie-vecer-v-ziline.read-vecer-v-ziline.questions.2.options": {
+    "en": [
+      "an hour",
+      "half an hour",
+      "an hour and a half"
+    ],
+    "t": [
+      "час",
+      "полчаса",
+      "полтора часа"
+    ]
+  },
+  "a2-u7-citanie-vecer-v-ziline.read-vecer-v-ziline.questions.4.options": {
+    "en": [
+      "Marek ate the whole first one in the car.",
+      "Lucia's parents forgot to give the first one to the friends.",
+      "Lucia's dad ate the first one while he waited."
+    ],
+    "t": [
+      "Марек съел весь первый в машине.",
+      "Родители Луции забыли отдать первый друзьям.",
+      "Папа Луции съел первый, пока ждал."
+    ]
+  },
   "a2-u7-l5.titleEn": {
     "en": "Every time, or just once?",
     "t": "Всегда или один раз?"
@@ -2520,6 +2576,70 @@
     "en": "I have a favour to ask.",
     "t": "У меня к вам просьба."
   },
+  "a2-u7-citanie-sobota-v-penzione.titleEn": {
+    "en": "Mrs Sokolová's Saturday",
+    "t": "Суббота госпожи Соколовой"
+  },
+  "a2-u7-citanie-sobota-v-penzione.read-sobota-v-penzione.questions": {
+    "en": [
+      "What was different about the four young guests?",
+      "Whose phone did Mrs Sokolová find?",
+      "Can the four stay at the guesthouse on Monday night?",
+      "After saying no to Emma, did Mrs Sokolová still do something for the four?",
+      "What time will Mrs Sokolová get up on Sunday?"
+    ],
+    "t": [
+      "Чем отличались четверо молодых гостей?",
+      "Чей телефон нашла госпожа Соколова?",
+      "Эти четверо могут переночевать в пансионе в понедельник?",
+      "Отказав Эмме, госпожа Соколова всё же что-то сделала для этих четверых?",
+      "Во сколько госпожа Соколова встанет в воскресенье?"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-penzione.read-sobota-v-penzione.questions.0.options": {
+    "en": [
+      "They wanted breakfast early, but guests usually sleep late at the weekend.",
+      "They slept late, like most guests at the weekend.",
+      "They didn't want any breakfast."
+    ],
+    "t": [
+      "Они хотели завтракать рано, а гости в выходные обычно долго спят.",
+      "Они долго спали, как большинство гостей в выходные.",
+      "Они вообще не хотели завтракать."
+    ]
+  },
+  "a2-u7-citanie-sobota-v-penzione.read-sobota-v-penzione.questions.1.options": {
+    "en": [
+      "Tomáš's",
+      "her own",
+      "Emma's"
+    ],
+    "t": [
+      "Томаша",
+      "свой",
+      "Эммы"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-penzione.read-sobota-v-penzione.questions.4.options": {
+    "en": [
+      "at six",
+      "at five",
+      "at seven"
+    ],
+    "t": [
+      "в шесть",
+      "в пять",
+      "в семь"
+    ]
+  },
+  "a2-u7-citanie-sobota-v-penzione.read-sobota-v-penzione.glosses": {
+    "en": [
+      "guests"
+    ],
+    "t": [
+      "гости"
+    ]
+  },
   "a2-u7-l12.titleEn": {
     "en": "Changing money",
     "t": "Обмен денег"
@@ -3240,6 +3360,62 @@
   "a2-u7-l15.speak-majte-sa-pekne.en": {
     "en": "Take care!",
     "t": "Всего хорошего!"
+  },
+  "a2-u7-citanie-pohladnica-pre-samka.titleEn": {
+    "en": "A postcard for Samko",
+    "t": "Открытка для Самко"
+  },
+  "a2-u7-citanie-pohladnica-pre-samka.read-pohladnica-pre-samka.questions": {
+    "en": [
+      "Was the hike easy for Marek?",
+      "On which day is Lucia writing the card?",
+      "Where was it warm, and where was it cold?",
+      "Did Emma go to see the old streets on her own?",
+      "Why is Marek leaving the café?"
+    ],
+    "t": [
+      "Мареку было легко в походе?",
+      "В какой день Луция пишет открытку?",
+      "Где было тепло, а где холодно?",
+      "Эмма пошла смотреть старые улицы одна?",
+      "Почему Марек уходит из кафе?"
+    ]
+  },
+  "a2-u7-citanie-pohladnica-pre-samka.read-pohladnica-pre-samka.questions.1.options": {
+    "en": [
+      "on Monday",
+      "on Sunday",
+      "on Saturday"
+    ],
+    "t": [
+      "в понедельник",
+      "в воскресенье",
+      "в субботу"
+    ]
+  },
+  "a2-u7-citanie-pohladnica-pre-samka.read-pohladnica-pre-samka.questions.2.options": {
+    "en": [
+      "warm at the swimming pool, cold in the cave",
+      "warm in the cave, cold at the swimming pool",
+      "cold at the swimming pool and in the cave"
+    ],
+    "t": [
+      "тепло в бассейне, холодно в пещере",
+      "тепло в пещере, холодно в бассейне",
+      "холодно и в бассейне, и в пещере"
+    ]
+  },
+  "a2-u7-citanie-pohladnica-pre-samka.read-pohladnica-pre-samka.questions.4.options": {
+    "en": [
+      "Emma has got lost, and he's going to look for her.",
+      "Emma has called to say she's waiting at the mine.",
+      "He's going ahead to the mine before the others."
+    ],
+    "t": [
+      "Эмма заблудилась, и он идёт её искать.",
+      "Эмма позвонила и сказала, что ждёт у шахты.",
+      "Он идёт к шахте раньше остальных."
+    ]
   },
   "a2-u7-l16.titleEn": {
     "en": "When, while, once",

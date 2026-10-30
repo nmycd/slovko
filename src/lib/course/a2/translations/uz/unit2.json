@@ -559,6 +559,48 @@
     "en": "That's a pity!",
     "t": "Afsus!"
   },
+  "a2-u2-citanie-telefonat.titleEn": {
+    "en": "Are you free on Saturday?",
+    "t": "Shanba kuni boʻshmisan?"
+  },
+  "a2-u2-citanie-telefonat.read-telefonat.questions": {
+    "en": [
+      "Will Emma study on Saturday before she goes to the pool?",
+      "When will Emma and Tomáš meet on Saturday?",
+      "Who is Emma going to the pool with?",
+      "Is Tomáš glad that Lucia isn't coming?"
+    ],
+    "t": [
+      "Shanba kuni Emma basseynga borishdan oldin dars qiladimi?",
+      "Shanba kuni Emma bilan Tomash qachon uchrashadi?",
+      "Emma basseynga kim bilan boradi?",
+      "Lusiya bormasligidan Tomash xursandmi?"
+    ]
+  },
+  "a2-u2-citanie-telefonat.read-telefonat.questions.1.options": {
+    "en": [
+      "at three",
+      "at ten",
+      "in the evening"
+    ],
+    "t": [
+      "soat uchda",
+      "soat oʻnda",
+      "kechqurun"
+    ]
+  },
+  "a2-u2-citanie-telefonat.read-telefonat.questions.2.options": {
+    "en": [
+      "Tomáš and his friends",
+      "only Tomáš",
+      "Tomáš and Lucia"
+    ],
+    "t": [
+      "Tomash va uning doʻstlari bilan",
+      "faqat Tomash bilan",
+      "Tomash va Lusiya bilan"
+    ]
+  },
   "a2-u2-l4.titleEn": {
     "en": "Liking and not liking",
     "t": "Yoqtirish va yoqtirmaslik"
@@ -1872,6 +1914,56 @@
     "en": "We're going on a trip!",
     "t": "Sayohatga boramiz!"
   },
+  "a2-u2-citanie-vikend-v-meste.titleEn": {
+    "en": "A weekend in town",
+    "t": "Shaharda dam olish kunlari"
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.questions": {
+    "en": [
+      "What can you do on Sunday at nine in the morning?",
+      "Can you skate on Saturday afternoon and still go to the concert?",
+      "Does a student pay eight euros for the zoo?",
+      "A student wants to spend no money on Saturday. Where can she go?"
+    ],
+    "t": [
+      "Yakshanba kuni ertalab soat toʻqqizda nima qilish mumkin?",
+      "Shanba kuni tushdan keyin konkida uchib, keyin konsertga ham borsa boʻladimi?",
+      "Talaba hayvonot bogʻi uchun sakkiz yevro toʻlaydimi?",
+      "Bir talaba shanba kuni umuman pul sarflamoqchi emas. U qayerga borishi mumkin?"
+    ]
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.questions.0.options": {
+    "en": [
+      "visit the zoo",
+      "see the exhibition",
+      "skate at the ice rink"
+    ],
+    "t": [
+      "hayvonot bogʻiga borish",
+      "koʻrgazmani koʻrish",
+      "muz maydonida konkida uchish"
+    ]
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.questions.3.options": {
+    "en": [
+      "to the concert",
+      "to the exhibition",
+      "to the zoo"
+    ],
+    "t": [
+      "konsertga",
+      "koʻrgazmaga",
+      "hayvonot bogʻiga"
+    ]
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.glosses": {
+    "en": [
+      "to hire, to borrow (with si)"
+    ],
+    "t": [
+      "ijaraga olmoq, vaqtincha olmoq (si bilan)"
+    ]
+  },
   "a2-u2-l9.titleEn": {
     "en": "Take, start, look, spend",
     "t": "Olmoq, boshlamoq, qaramoq, sarflamoq"
@@ -2694,6 +2786,56 @@
   "a2-u2-l11.speak-prinesiem-svoju-hru.en": {
     "en": "I'll bring my game.",
     "t": "Oʻyinimni olib kelaman."
+  },
+  "a2-u2-citanie-na-vratnici.titleEn": {
+    "en": "An evening at the porter's desk",
+    "t": "Qorovulxonada bir oqshom"
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.questions": {
+    "en": [
+      "Why did Emma say it was unbelievable?",
+      "Do Emma and Mr Kováč both collect postcards now?",
+      "Did Mr Kováč get a new stamp yesterday?",
+      "Why can Mr Kováč bring Emma old postcards?"
+    ],
+    "t": [
+      "Nega Emma «aql bovar qilmaydi» dedi?",
+      "Hozir Emma ham, janob Kovach ham ochiq xat toʻplaydimi?",
+      "Kecha janob Kovachda yangi marka paydo boʻldimi?",
+      "Nega janob Kovach Emmaga eski ochiq xatlar olib kela oladi?"
+    ]
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.questions.0.options": {
+    "en": [
+      "Mr Kováč has 5000 stamps.",
+      "Mr Kováč has collected postcards for forty years.",
+      "Mr Kováč had a postcard from Dublin."
+    ],
+    "t": [
+      "Janob Kovachda 5000 ta marka bor.",
+      "Janob Kovach qirq yildan beri ochiq xat toʻplaydi.",
+      "Janob Kovachda Dublindan kelgan ochiq xat bor edi."
+    ]
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.questions.3.options": {
+    "en": [
+      "He used to collect postcards.",
+      "Emma gave them to him yesterday.",
+      "He still collects postcards."
+    ],
+    "t": [
+      "U ilgari ochiq xat toʻplagan.",
+      "Ularni kecha unga Emma bergan.",
+      "U hali ham ochiq xat toʻplaydi."
+    ]
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.glosses": {
+    "en": [
+      "once, in the past"
+    ],
+    "t": [
+      "bir vaqtlar, ilgari"
+    ]
   },
   "a2-u2-l12.titleEn": {
     "en": "Where's the cake?",

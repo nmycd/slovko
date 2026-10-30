@@ -1369,6 +1369,72 @@
     "en": "That's the best present!",
     "t": "Это лучший подарок!"
   },
+  "a2-u3-citanie-na-nakupe.titleEn": {
+    "en": "Out shopping",
+    "t": "За покупками"
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions": {
+    "en": [
+      "Why does Lucia want to exchange the sweater?",
+      "How much does the bigger sweater cost?",
+      "Do they buy Grandma the scarf she wants?",
+      "Why do they take the brown slippers?",
+      "Is Lucia glad that Emma is coming to Žilina for Christmas?"
+    ],
+    "t": [
+      "Почему Луция хочет обменять свитер?",
+      "Сколько стоит свитер большего размера?",
+      "Они покупают бабушке шарф, который она хочет?",
+      "Почему они берут коричневые тапочки?",
+      "Луция рада, что Эмма едет на Рождество в Жилину?"
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.0.options": {
+    "en": [
+      "It's too small for her dad.",
+      "It's too big for her dad.",
+      "It's too expensive."
+    ],
+    "t": [
+      "Он слишком мал для её папы.",
+      "Он слишком велик для её папы.",
+      "Он слишком дорогой."
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.1.options": {
+    "en": [
+      "forty euros",
+      "thirty euros",
+      "twenty euros"
+    ],
+    "t": [
+      "сорок евро",
+      "тридцать евро",
+      "двадцать евро"
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.questions.3.options": {
+    "en": [
+      "The smaller ones only come in brown.",
+      "Emma likes the brown ones better.",
+      "The blue ones are too small."
+    ],
+    "t": [
+      "Поменьше есть только коричневые.",
+      "Эмме больше нравятся коричневые.",
+      "Синие слишком маленькие."
+    ]
+  },
+  "a2-u3-citanie-na-nakupe.read-na-nakupe.glosses": {
+    "en": [
+      "Christmas (vianočné darčeky, Christmas presents)",
+      "it doesn't matter, that's fine"
+    ],
+    "t": [
+      "рождественский (vianočné darčeky = рождественские подарки)",
+      "ничего страшного, неважно"
+    ]
+  },
   "a2-u3-komu.titleEn": {
     "en": "To whom? The dative",
     "t": "Кому? Дательный падеж"
@@ -2868,6 +2934,70 @@
     "en": "Merry Christmas!",
     "t": "С Рождеством!"
   },
+  "a2-u3-citanie-list.titleEn": {
+    "en": "A letter to baby Jesus",
+    "t": "Письмо младенцу Иисусу"
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions": {
+    "en": [
+      "Was Samko good the whole year?",
+      "Who was cross about the lamp?",
+      "Why does Samko want new skates?",
+      "Is his mum's phone more than eight years old?",
+      "Why doesn't Samko ask for anything for his dad?"
+    ],
+    "t": [
+      "Самко хорошо себя вёл весь год?",
+      "Кто рассердился из-за лампы?",
+      "Почему Самко хочет новые коньки?",
+      "Маминому телефону больше восьми лет?",
+      "Почему Самко ничего не просит для папы?"
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.1.options": {
+    "en": [
+      "his mum",
+      "his dad",
+      "both his parents"
+    ],
+    "t": [
+      "мама",
+      "папа",
+      "и мама, и папа"
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.2.options": {
+    "en": [
+      "His old ones are too small: he has grown.",
+      "He has never had any skates.",
+      "He wants to give them to his mum."
+    ],
+    "t": [
+      "Старые уже малы: он вырос.",
+      "У него никогда не было коньков.",
+      "Он хочет подарить их маме."
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.questions.4.options": {
+    "en": [
+      "His dad says he has everything.",
+      "His dad was cross with him.",
+      "His dad wants a new phone."
+    ],
+    "t": [
+      "Папа говорит, что у него всё есть.",
+      "Папа на него сердился.",
+      "Папа хочет новый телефон."
+    ]
+  },
+  "a2-u3-citanie-list.read-list-jeziskovi.glosses": {
+    "en": [
+      "promised (sľúbil som, I promised)"
+    ],
+    "t": [
+      "пообещал (sľúbil som = я пообещал)"
+    ]
+  },
   "a2-u3-paci-sa.titleEn": {
     "en": "Three ways to like",
     "t": "Три способа сказать «нравится»"
@@ -3552,6 +3682,84 @@
   "a2-u3-pocity.speak-som-velmi-stastna.en": {
     "en": "I'm very happy! (a woman speaking)",
     "t": "Я очень счастлива! (говорит женщина)"
+  },
+  "a2-u3-citanie-telefonat.titleEn": {
+    "en": "Merry Christmas, Mum!",
+    "t": "С Рождеством, мама!"
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions": {
+    "en": [
+      "When Emma phones, is it later in Dublin than where she is?",
+      "Did Emma open her presents before the children in Dublin opened theirs?",
+      "Why does Emma's mum say Lucia's family are very kind people?",
+      "When is the big Christmas meal in Dublin, and when was it where Emma is?",
+      "How does Emma feel, spending Christmas away from home?",
+      "Who does Emma talk to after her mum?"
+    ],
+    "t": [
+      "Когда Эмма звонит, в Дублине позже, чем там, где она?",
+      "Эмма открыла свои подарки раньше, чем дети в Дублине — свои?",
+      "Почему мама Эммы говорит, что семья Луции — очень милые люди?",
+      "Когда большое праздничное застолье в Дублине, а когда оно было там, где Эмма?",
+      "Как Эмма себя чувствует, встречая Рождество вдали от дома?",
+      "С кем Эмма говорит после мамы?"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.2.options": {
+    "en": [
+      "They gave Emma a present.",
+      "They cooked a big lunch for Emma.",
+      "They phoned her in Dublin."
+    ],
+    "t": [
+      "Они сделали Эмме подарок.",
+      "Они приготовили для Эммы большой обед.",
+      "Они позвонили ей в Дублин."
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.3.options": {
+    "en": [
+      "lunch today in Dublin, dinner yesterday where Emma is",
+      "dinner yesterday in both places",
+      "lunch today in both places"
+    ],
+    "t": [
+      "в Дублине обед сегодня, а там, где Эмма, ужин был вчера",
+      "в обоих местах ужин был вчера",
+      "в обоих местах обед сегодня"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.4.options": {
+    "en": [
+      "She's having a very good time, but she misses her family.",
+      "She's having a very good time and misses no one.",
+      "She isn't having a good time, and she misses her family."
+    ],
+    "t": [
+      "Ей здесь очень хорошо, но она скучает по семье.",
+      "Ей здесь очень хорошо, и она ни по кому не скучает.",
+      "Ей здесь плохо, и она скучает по семье."
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.questions.5.options": {
+    "en": [
+      "her brother Liam",
+      "her sister",
+      "Lucia's mum"
+    ],
+    "t": [
+      "с братом Лиамом",
+      "с сестрой",
+      "с мамой Луции"
+    ]
+  },
+  "a2-u3-citanie-telefonat.read-vesele-vianoce-mama.glosses": {
+    "en": [
+      "festive, for a special day"
+    ],
+    "t": [
+      "праздничный, торжественный"
+    ]
   },
   "a2-u3-k-ujovi.titleEn": {
     "en": "To uncle's, thanks to Grandma",

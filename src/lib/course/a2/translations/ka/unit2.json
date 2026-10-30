@@ -558,6 +558,48 @@
     "en": "That's a pity!",
     "t": "რა სამწუხაროა!"
   },
+  "a2-u2-citanie-telefonat.titleEn": {
+    "en": "Are you free on Saturday?",
+    "t": "შაბათს თავისუფალი ხარ?"
+  },
+  "a2-u2-citanie-telefonat.read-telefonat.questions": {
+    "en": [
+      "Will Emma study on Saturday before she goes to the pool?",
+      "When will Emma and Tomáš meet on Saturday?",
+      "Who is Emma going to the pool with?",
+      "Is Tomáš glad that Lucia isn't coming?"
+    ],
+    "t": [
+      "შაბათს ემა აუზზე წასვლამდე იმეცადინებს?",
+      "შაბათს როდის შეხვდებიან ემა და ტომაში ერთმანეთს?",
+      "ვისთან ერთად მიდის ემა აუზზე?",
+      "ტომაშს უხარია, რომ ლუცია არ მოდის?"
+    ]
+  },
+  "a2-u2-citanie-telefonat.read-telefonat.questions.1.options": {
+    "en": [
+      "at three",
+      "at ten",
+      "in the evening"
+    ],
+    "t": [
+      "სამ საათზე",
+      "ათ საათზე",
+      "საღამოს"
+    ]
+  },
+  "a2-u2-citanie-telefonat.read-telefonat.questions.2.options": {
+    "en": [
+      "Tomáš and his friends",
+      "only Tomáš",
+      "Tomáš and Lucia"
+    ],
+    "t": [
+      "ტომაშთან და მის მეგობრებთან",
+      "მხოლოდ ტომაშთან",
+      "ტომაშთან და ლუციასთან"
+    ]
+  },
   "a2-u2-l4.titleEn": {
     "en": "Liking and not liking",
     "t": "მიყვარს, არ მიყვარს"
@@ -1868,6 +1910,56 @@
     "en": "We're going on a trip!",
     "t": "მოგზაურობაში მივდივართ!"
   },
+  "a2-u2-citanie-vikend-v-meste.titleEn": {
+    "en": "A weekend in town",
+    "t": "შაბათ-კვირა ქალაქში"
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.questions": {
+    "en": [
+      "What can you do on Sunday at nine in the morning?",
+      "Can you skate on Saturday afternoon and still go to the concert?",
+      "Does a student pay eight euros for the zoo?",
+      "A student wants to spend no money on Saturday. Where can she go?"
+    ],
+    "t": [
+      "რისი გაკეთება შეიძლება კვირას, დილის ცხრა საათზე?",
+      "შაბათს ნაშუადღევს ციგურაობის შემდეგ კონცერტზე მისწრება შეიძლება?",
+      "სტუდენტი ზოოპარკში რვა ევროს იხდის?",
+      "სტუდენტს შაბათს ფულის დახარჯვა საერთოდ არ სურს. სად შეუძლია წასვლა?"
+    ]
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.questions.0.options": {
+    "en": [
+      "visit the zoo",
+      "see the exhibition",
+      "skate at the ice rink"
+    ],
+    "t": [
+      "ზოოპარკში წასვლა",
+      "გამოფენის ნახვა",
+      "საციგურაო მოედანზე ციგურაობა"
+    ]
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.questions.3.options": {
+    "en": [
+      "to the concert",
+      "to the exhibition",
+      "to the zoo"
+    ],
+    "t": [
+      "კონცერტზე",
+      "გამოფენაზე",
+      "ზოოპარკში"
+    ]
+  },
+  "a2-u2-citanie-vikend-v-meste.read-vikend-v-meste.glosses": {
+    "en": [
+      "to hire, to borrow (with si)"
+    ],
+    "t": [
+      "ქირით აღება, სესხება (si-სთან ერთად)"
+    ]
+  },
   "a2-u2-l9.titleEn": {
     "en": "Take, start, look, spend",
     "t": "აღება, დაწყება, ყურება, დახარჯვა"
@@ -2688,6 +2780,56 @@
   "a2-u2-l11.speak-prinesiem-svoju-hru.en": {
     "en": "I'll bring my game.",
     "t": "ჩემს თამაშს მოვიტან."
+  },
+  "a2-u2-citanie-na-vratnici.titleEn": {
+    "en": "An evening at the porter's desk",
+    "t": "საღამო რეცეფციაზე"
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.questions": {
+    "en": [
+      "Why did Emma say it was unbelievable?",
+      "Do Emma and Mr Kováč both collect postcards now?",
+      "Did Mr Kováč get a new stamp yesterday?",
+      "Why can Mr Kováč bring Emma old postcards?"
+    ],
+    "t": [
+      "რატომ თქვა ემამ, რომ ეს წარმოუდგენელია?",
+      "ახლა ემაც და ბატონი კოვაჩიც ღია ბარათებს აგროვებენ?",
+      "გუშინ ბატონ კოვაჩს ახალი მარკა შეემატა?",
+      "რატომ შეუძლია ბატონ კოვაჩს ემას ძველი ღია ბარათები მოუტანოს?"
+    ]
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.questions.0.options": {
+    "en": [
+      "Mr Kováč has 5000 stamps.",
+      "Mr Kováč has collected postcards for forty years.",
+      "Mr Kováč had a postcard from Dublin."
+    ],
+    "t": [
+      "ბატონ კოვაჩს 5000 მარკა აქვს.",
+      "ბატონი კოვაჩი ორმოცი წელია ღია ბარათებს აგროვებს.",
+      "ბატონ კოვაჩს დუბლინიდან ღია ბარათი ჰქონდა."
+    ]
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.questions.3.options": {
+    "en": [
+      "He used to collect postcards.",
+      "Emma gave them to him yesterday.",
+      "He still collects postcards."
+    ],
+    "t": [
+      "ადრე ღია ბარათებს აგროვებდა.",
+      "გუშინ ემამ მისცა.",
+      "ახლაც აგროვებს ღია ბარათებს."
+    ]
+  },
+  "a2-u2-citanie-na-vratnici.read-vecer-na-vratnici.glosses": {
+    "en": [
+      "once, in the past"
+    ],
+    "t": [
+      "ოდესღაც, ადრე"
+    ]
   },
   "a2-u2-l12.titleEn": {
     "en": "Where's the cake?",

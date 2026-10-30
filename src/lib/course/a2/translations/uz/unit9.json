@@ -751,6 +751,46 @@
     "en": "There are two elephants at the zoo.",
     "t": "Hayvonot bogʻida ikkita fil bor."
   },
+  "a2-u9-citanie-pohladnica.titleEn": {
+    "en": "A postcard from Bratislava",
+    "t": "Bratislavadan ochiq xat"
+  },
+  "a2-u9-citanie-pohladnica.read-pohladnica-z-bratislavy.questions": {
+    "en": [
+      "Did they go to the zoo on Friday?",
+      "Which animals do Sarah and Liam like best?",
+      "Why does Sarah say she'll take a dog out every morning and every evening?",
+      "Does Liam agree that he promised to help with the dog?"
+    ],
+    "t": [
+      "Ular hayvonot bogʻiga juma kuni borishdimi?",
+      "Sara va Liam qaysi hayvonlarni hammadan yaxshi koʻradi?",
+      "Nega Sara itni har kuni ertalab va kechqurun sayrga olib chiqishini aytyapti?",
+      "Liam it bilan yordam berishga vaʼda berganiga qoʻshiladimi?"
+    ]
+  },
+  "a2-u9-citanie-pohladnica.read-pohladnica-z-bratislavy.questions.1.options": {
+    "en": [
+      "Sarah monkeys, Liam giraffes",
+      "Sarah giraffes, Liam monkeys",
+      "both of them giraffes"
+    ],
+    "t": [
+      "Sara maymunlarni, Liam jirafalarni",
+      "Sara jirafalarni, Liam maymunlarni",
+      "ikkalasi ham jirafalarni"
+    ]
+  },
+  "a2-u9-citanie-pohladnica.read-pohladnica-z-bratislavy.questions.2.options": {
+    "en": [
+      "Emma says a dog is a lot of work.",
+      "They already have a dog at home."
+    ],
+    "t": [
+      "Emmaning aytishicha, it bilan ish koʻp.",
+      "Ularning uyida allaqachon it bor."
+    ]
+  },
   "a2-u9-l4.titleEn": {
     "en": "Shall we go to the circus?",
     "t": "Sirkka boramizmi?"
@@ -1548,14 +1588,6 @@
       "eng oldinda",
       "eng orqada",
       "oʻrtada"
-    ]
-  },
-  "a2-u9-citanie-zoo-a-cirkus.read-v-zoo-a-v-cirkuse.glosses": {
-    "en": [
-      "were joking, telling jokes"
-    ],
-    "t": [
-      "hazillashishdi, hazil qilishdi"
     ]
   },
   "a2-u9-l7.titleEn": {
@@ -2619,6 +2651,66 @@
     "en": "Finally, decorate it with whipped cream.",
     "t": "Oxirida uni koʻpirtirilgan qaymoq bilan beza."
   },
+  "a2-u9-citanie-recept-od-babky.titleEn": {
+    "en": "A recipe from Grandma",
+    "t": "Buvidan retsept"
+  },
+  "a2-u9-citanie-recept-od-babky.read-recept-od-babky.questions": {
+    "en": [
+      "Does the flour go in before the eggs are whisked?",
+      "Do the strawberries go into the oven with the cake mixture?",
+      "When does the whipped cream go on?",
+      "Why does Grandma always bake this cake the day before?",
+      "Why does Grandma want to know who the cake is for?"
+    ],
+    "t": [
+      "Un tuxum koʻpirtirilishidan oldin qoʻshiladimi?",
+      "Qulupnay xamir bilan birga duxovkaga kiradimi?",
+      "Koʻpirtirilgan qaymoq qachon qoʻyiladi?",
+      "Nega buvi bu pirogni doim bir kun oldin pishiradi?",
+      "Nega buvi pirog kim uchun ekanini bilmoqchi?"
+    ]
+  },
+  "a2-u9-citanie-recept-od-babky.read-recept-od-babky.questions.2.options": {
+    "en": [
+      "after the cake has cooled down",
+      "before the cake goes into the oven",
+      "while the cake is still hot"
+    ],
+    "t": [
+      "pirog sovigandan keyin",
+      "pirog duxovkaga kirishidan oldin",
+      "pirog hali issiqligida"
+    ]
+  },
+  "a2-u9-citanie-recept-od-babky.read-recept-od-babky.questions.3.options": {
+    "en": [
+      "It's best the next day, when it's cold.",
+      "It's best warm, straight from the oven."
+    ],
+    "t": [
+      "U ertasi kuni, sovuq holida eng mazali boʻladi.",
+      "U issiqligida, duxovkadan endi chiqqanda eng mazali boʻladi."
+    ]
+  },
+  "a2-u9-citanie-recept-od-babky.read-recept-od-babky.questions.4.options": {
+    "en": [
+      "Marek has never asked her for a recipe before.",
+      "Marek asks her for recipes every week."
+    ],
+    "t": [
+      "Marek undan ilgari hech qachon retsept soʻramagan.",
+      "Marek undan har hafta retsept soʻraydi."
+    ]
+  },
+  "a2-u9-citanie-recept-od-babky.read-recept-od-babky.glosses": {
+    "en": [
+      "strawberry (made with strawberries)"
+    ],
+    "t": [
+      "qulupnayli (qulupnaydan qilingan)"
+    ]
+  },
   "a2-u9-l12.titleEn": {
     "en": "An invitation to dinner",
     "t": "Kechki ovqatga taklif"
@@ -3597,6 +3689,70 @@
   "a2-u9-l14.speak-vsetko-je-pripravene.en": {
     "en": "Everything is ready!",
     "t": "Hammasi tayyor!"
+  },
+  "a2-u9-citanie-pripravene.titleEn": {
+    "en": "Is everything ready?",
+    "t": "Hammasi tayyormi?"
+  },
+  "a2-u9-citanie-pripravene.read-je-vsetko-pripravene.questions": {
+    "en": [
+      "Did Marek bake the cake on Friday?",
+      "Where does Lucia tell Marek to put the champagne?",
+      "Will Lucia come two hours before Veronika?",
+      "What will Lucia do at Marek's?",
+      "How does Marek feel?"
+    ],
+    "t": [
+      "Marek pirogni juma kuni pishirdimi?",
+      "Lusiya Marekka shampanni qayerga qoʻyishni aytadi?",
+      "Lusiya Veronikadan ikki soat oldin keladimi?",
+      "Lusiya Marekning uyida nima qiladi?",
+      "Marek oʻzini qanday his qilyapti?"
+    ]
+  },
+  "a2-u9-citanie-pripravene.read-je-vsetko-pripravene.questions.1.options": {
+    "en": [
+      "in the fridge, next to the cake",
+      "on the table",
+      "next to the dirty dishes"
+    ],
+    "t": [
+      "muzlatgichga, pirogning yoniga",
+      "stol ustiga",
+      "yuvilmagan idishlar yoniga"
+    ]
+  },
+  "a2-u9-citanie-pripravene.read-je-vsetko-pripravene.questions.3.options": {
+    "en": [
+      "lay the table",
+      "wash the dishes",
+      "bake the cake"
+    ],
+    "t": [
+      "dasturxon tuzaydi",
+      "idish yuvadi",
+      "pirog pishiradi"
+    ]
+  },
+  "a2-u9-citanie-pripravene.read-je-vsetko-pripravene.questions.4.options": {
+    "en": [
+      "nervous: he keeps asking the same thing",
+      "sure that everything will go well",
+      "angry with Lucia"
+    ],
+    "t": [
+      "hayajonda: bir narsani qayta-qayta soʻrayapti",
+      "hammasi yaxshi oʻtishiga ishonchi komil",
+      "Lusiyadan jahli chiqqan"
+    ]
+  },
+  "a2-u9-citanie-pripravene.read-je-vsetko-pripravene.glosses": {
+    "en": [
+      "(in the) fridge"
+    ],
+    "t": [
+      "muzlatgich(da)"
+    ]
   },
   "a2-u9-l15.titleEn": {
     "en": "Are you ready?",

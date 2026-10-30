@@ -558,6 +558,70 @@
     "en": "Please introduce yourselves.",
     "t": "გთხოვთ, გაგვაცანით თავი."
   },
+  "a2-u1-citanie-nova-spoluziacka.titleEn": {
+    "en": "A new classmate",
+    "t": "ახალი თანაკურსელი"
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions": {
+    "en": [
+      "Emma is Kristína's classmate in one of her classes. On which day is that class?",
+      "Has Kristína been at the university as long as Emma?",
+      "Is the quiz the day after Kristína's seminar?",
+      "At first Kristína didn't want to go to the quiz. What has changed?",
+      "When will Kristína call her mum?"
+    ],
+    "t": [
+      "ემა და კრისტინა ერთ-ერთ მეცადინეობაზე ერთად სწავლობენ. რომელ დღესაა ეს მეცადინეობა?",
+      "კრისტინა უნივერსიტეტში იმდენი ხანია სწავლობს, რამდენიც ემა?",
+      "ვიქტორინა კრისტინას სემინარის მეორე დღესაა?",
+      "თავიდან კრისტინას ვიქტორინაზე წასვლა არ უნდოდა. რა შეიცვალა?",
+      "როდის დაურეკავს კრისტინა დედას?"
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions.0.options": {
+    "en": [
+      "on Wednesday",
+      "on Monday",
+      "on Thursday"
+    ],
+    "t": [
+      "ოთხშაბათს",
+      "ორშაბათს",
+      "ხუთშაბათს"
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions.3.options": {
+    "en": [
+      "She now knows someone else in the team.",
+      "The quiz is now on Friday.",
+      "Emma isn't in the team any more."
+    ],
+    "t": [
+      "ახლა გუნდში კიდევ ერთ ადამიანს იცნობს.",
+      "ვიქტორინა ახლა პარასკევსაა.",
+      "ემა გუნდში აღარ არის."
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.questions.4.options": {
+    "en": [
+      "the day after the quiz",
+      "on the evening of the quiz",
+      "the day before the quiz"
+    ],
+    "t": [
+      "ვიქტორინის მეორე დღეს",
+      "ვიქტორინის დღეს, საღამოს",
+      "ვიქტორინამდე ერთი დღით ადრე"
+    ]
+  },
+  "a2-u1-citanie-nova-spoluziacka.read-nova-spoluziacka.glosses": {
+    "en": [
+      "didn't know (anyone)"
+    ],
+    "t": [
+      "არავის ვიცნობდი"
+    ]
+  },
   "a2-u1-l3.titleEn": {
     "en": "Who's who?",
     "t": "ვინ ვინ არის?"
@@ -2512,6 +2576,56 @@
     "en": "Daniel is a city person.",
     "t": "დანიელი ქალაქელი ტიპია."
   },
+  "a2-u1-citanie-druhe-kolo.titleEn": {
+    "en": "The second round",
+    "t": "მეორე რაუნდი"
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.questions": {
+    "en": [
+      "Is the town in the picture Lucia's home town?",
+      "Does anyone in the team except Daniel know the answer about football?",
+      "Who writes down the answer about football?",
+      "How many points do the Stars get in the second round?"
+    ],
+    "t": [
+      "სურათზე გამოსახული ქალაქი ლუციას მშობლიური ქალაქია?",
+      "დანიელის გარდა გუნდში ვინმემ იცის ფეხბურთზე კითხვის პასუხი?",
+      "ფეხბურთზე კითხვის პასუხს ვინ წერს?",
+      "მეორე რაუნდში რამდენი ქულა მოაგროვეს „ვარსკვლავებმა“?"
+    ]
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.questions.2.options": {
+    "en": [
+      "Emma",
+      "Daniel",
+      "Kristína"
+    ],
+    "t": [
+      "ემა",
+      "დანიელი",
+      "კრისტინა"
+    ]
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.questions.3.options": {
+    "en": [
+      "five",
+      "fifteen",
+      "ten"
+    ],
+    "t": [
+      "ხუთი",
+      "თხუთმეტი",
+      "ათი"
+    ]
+  },
+  "a2-u1-citanie-druhe-kolo.read-druhe-kolo.glosses": {
+    "en": [
+      "on paper"
+    ],
+    "t": [
+      "ქაღალდზე"
+    ]
+  },
   "a2-u1-l10.titleEn": {
     "en": "Short after long",
     "t": "გრძელის შემდეგ მოკლე"
@@ -3307,6 +3421,56 @@
   "a2-u1-l12.speak-prepacte-co-to.en": {
     "en": "Sorry, what does that mean?",
     "t": "უკაცრავად, ეს რას ნიშნავს?"
+  },
+  "a2-u1-citanie-anketa.titleEn": {
+    "en": "Do you watch quiz shows?",
+    "t": "სატელევიზიო ვიქტორინებს უყურებთ?"
+  },
+  "a2-u1-citanie-anketa.read-anketa.questions": {
+    "en": [
+      "How do quiz shows help Emma?",
+      "Are quiz shows on in Emma and Lucia's room in the evenings?",
+      "Who in the poll doesn't watch quiz shows?",
+      "Does the person who hosts the university quiz watch quiz shows on TV?"
+    ],
+    "t": [
+      "როგორ ეხმარება ემას სატელევიზიო ვიქტორინები?",
+      "საღამოობით ემასა და ლუციას ოთახში სატელევიზიო ვიქტორინები ირთვება?",
+      "გამოკითხვაში ვინ არ უყურებს სატელევიზიო ვიქტორინებს?",
+      "ვინც უნივერსიტეტის ვიქტორინას უძღვება, ის ტელევიზორში ვიქტორინებს უყურებს?"
+    ]
+  },
+  "a2-u1-citanie-anketa.read-anketa.questions.0.options": {
+    "en": [
+      "The presenters speak slowly, so she learns Slovak.",
+      "The presenters speak fast, so she practises listening.",
+      "They don't: she plays football in the evening."
+    ],
+    "t": [
+      "წამყვანები ნელა ლაპარაკობენ, ასე რომ, სლოვაკურს სწავლობს.",
+      "წამყვანები სწრაფად ლაპარაკობენ, ასე რომ, მოსმენაში ვარჯიშობს.",
+      "არ ეხმარება: საღამოობით ფეხბურთს თამაშობს."
+    ]
+  },
+  "a2-u1-citanie-anketa.read-anketa.questions.2.options": {
+    "en": [
+      "Daniel, Lucia and Mrs Horváthová",
+      "only Daniel",
+      "Daniel and Emma"
+    ],
+    "t": [
+      "დანიელი, ლუცია და ქალბატონი ჰორვატოვა",
+      "მხოლოდ დანიელი",
+      "დანიელი და ემა"
+    ]
+  },
+  "a2-u1-citanie-anketa.read-anketa.glosses": {
+    "en": [
+      "student radio station (zo študentského rádia, from the student radio)"
+    ],
+    "t": [
+      "სტუდენტური რადიო (zo študentského rádia — სტუდენტური რადიოდან)"
+    ]
   },
   "a2-u1-l13.titleEn": {
     "en": "Hard and soft adjectives",

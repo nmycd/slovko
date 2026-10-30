@@ -982,6 +982,54 @@
     "en": "To the main station, please.",
     "t": "На главный вокзал, пожалуйста."
   },
+  "a2-u4-citanie-sme-spat.titleEn": {
+    "en": "We're back",
+    "t": "Мы вернулись"
+  },
+  "a2-u4-citanie-sme-spat.read-sme-spat.questions": {
+    "en": [
+      "Why did Emma pay for the taxi?",
+      "Did the fine cost more than the taxi?",
+      "Does Lucia think her card is in her room at the dorm?",
+      "What does Lucia ask her mum to do, and why?"
+    ],
+    "t": [
+      "Почему за такси заплатила Эмма?",
+      "Штраф стоил больше, чем такси?",
+      "Луция думает, что студенческий лежит в её комнате в общежитии?",
+      "О чём Луция просит маму и почему?"
+    ]
+  },
+  "a2-u4-citanie-sme-spat.read-sme-spat.questions.0.options": {
+    "en": [
+      "Lucia's money had all gone on the fine.",
+      "Lucia had left her money in Žilina.",
+      "The driver wanted cash, and only Emma had some."
+    ],
+    "t": [
+      "Все деньги Луции ушли на штраф.",
+      "Луция оставила деньги в Жилине.",
+      "Водитель хотел наличные, а они были только у Эммы."
+    ]
+  },
+  "a2-u4-citanie-sme-spat.read-sme-spat.questions.3.options": {
+    "en": [
+      "To send her the card: she needs it for an exam on Tuesday.",
+      "To send her money: the fine took all of hers."
+    ],
+    "t": [
+      "Прислать ей студенческий: он нужен ей на экзамен во вторник.",
+      "Прислать ей денег: штраф забрал все её деньги."
+    ]
+  },
+  "a2-u4-citanie-sme-spat.read-sme-spat.glosses": {
+    "en": [
+      "heavy"
+    ],
+    "t": [
+      "тяжёлые"
+    ]
+  },
   "a2-u4-l6.titleEn": {
     "en": "A plane ticket",
     "t": "Авиабилет"
@@ -2888,6 +2936,60 @@
     "en": "Most days I work from home.",
     "t": "Чаще всего я работаю из дома."
   },
+  "a2-u4-citanie-tomasov-tyzden.titleEn": {
+    "en": "Tomáš's week",
+    "t": "Неделя Томаша"
+  },
+  "a2-u4-citanie-tomasov-tyzden.read-tomasov-tyzden.questions": {
+    "en": [
+      "On a usual Tuesday, how many hours does Tomáš spend on the train?",
+      "What does Tomáš do on the train?",
+      "Is this Friday different from Tomáš's usual Friday?",
+      "Is the trip from Bratislava to Vienna longer than Tomáš's trip to Bratislava?",
+      "Why doesn't Tomáš go home on Thursday evening this week?"
+    ],
+    "t": [
+      "Сколько часов Томаш проводит в поезде в обычный вторник?",
+      "Что Томаш делает в поезде?",
+      "Эта пятница отличается от обычной пятницы Томаша?",
+      "Дорога из Братиславы в Вену длиннее, чем дорога Томаша в Братиславу?",
+      "Почему на этой неделе Томаш в четверг вечером не едет домой?"
+    ]
+  },
+  "a2-u4-citanie-tomasov-tyzden.read-tomasov-tyzden.questions.0.options": {
+    "en": [
+      "ten",
+      "five",
+      "seven"
+    ],
+    "t": [
+      "десять",
+      "пять",
+      "семь"
+    ]
+  },
+  "a2-u4-citanie-tomasov-tyzden.read-tomasov-tyzden.questions.1.options": {
+    "en": [
+      "He works in the morning, but not in the evening.",
+      "He works in the evening, but not in the morning.",
+      "He works both ways."
+    ],
+    "t": [
+      "Работает утром, но не вечером.",
+      "Работает вечером, но не утром.",
+      "Работает и туда, и обратно."
+    ]
+  },
+  "a2-u4-citanie-tomasov-tyzden.read-tomasov-tyzden.questions.4.options": {
+    "en": [
+      "He goes to Vienna on Friday, and it's near Bratislava.",
+      "He has to be in his office in Bratislava on Friday."
+    ],
+    "t": [
+      "В пятницу он едет в Вену, а Вена недалеко от Братиславы.",
+      "В пятницу ему надо быть в своём офисе в Братиславе."
+    ]
+  },
   "a2-u4-l13.titleEn": {
     "en": "Because, or so?",
     "t": "Потому что или поэтому?"
@@ -3864,6 +3966,50 @@
   "a2-u4-l16.speak-keby-som-mala.en": {
     "en": "If I had time, I'd come.",
     "t": "Если бы у меня было время, я бы пришла."
+  },
+  "a2-u4-citanie-z-dublinu.titleEn": {
+    "en": "Hello from Dublin!",
+    "t": "Привет из Дублина!"
+  },
+  "a2-u4-citanie-z-dublinu.read-ahoj-z-dublinu.questions": {
+    "en": [
+      "Lucia guesses what the weather is like in Dublin. Is she right?",
+      "Would Emma like to stay in Dublin longer than Monday?",
+      "Emma would show Lucia all of Dublin. What does Lucia say to that?",
+      "Does Emma say no to Lucia's offer for Monday?",
+      "When does Emma expect to be back at the dorm on Monday?"
+    ],
+    "t": [
+      "Луция предполагает, какая в Дублине погода. Она угадала?",
+      "Эмма хотела бы остаться в Дублине дольше, чем до понедельника?",
+      "Эмма показала бы Луции весь Дублин. Что на это говорит Луция?",
+      "Эмма отказывается от того, что Луция предлагает на понедельник?",
+      "Когда Эмма рассчитывает быть в общежитии в понедельник?"
+    ]
+  },
+  "a2-u4-citanie-z-dublinu.read-ahoj-z-dublinu.questions.2.options": {
+    "en": [
+      "She'd love to come, but she has no money.",
+      "She doesn't want to go to Dublin.",
+      "She has the money, but no time."
+    ],
+    "t": [
+      "Она с радостью приехала бы, но у неё нет денег.",
+      "Она не хочет ехать в Дублин.",
+      "Деньги у неё есть, но нет времени."
+    ]
+  },
+  "a2-u4-citanie-z-dublinu.read-ahoj-z-dublinu.questions.4.options": {
+    "en": [
+      "late in the evening, after ten",
+      "in the afternoon",
+      "in the morning"
+    ],
+    "t": [
+      "поздно вечером, после десяти",
+      "днём",
+      "утром"
+    ]
   },
   "a2-u4-l17.titleEn": {
     "en": "Bad luck on the way",

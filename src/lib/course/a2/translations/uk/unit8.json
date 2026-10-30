@@ -940,6 +940,62 @@
     "en": "How about going to the concert?",
     "t": "А що, якби ми пішли на концерт?"
   },
+  "a2-u8-citanie-mail-od-lucie.titleEn": {
+    "en": "An e-mail from Lucia",
+    "t": "Лист від Луції"
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions": {
+    "en": [
+      "When will they put up the tent?",
+      "If everything goes to plan, will Tomáš be at the festival for the first concert?",
+      "Emma wants to learn the guitar. When and where can she?",
+      "Is the concert Tomáš is looking forward to on Friday?",
+      "Why should Emma also take warm things?"
+    ],
+    "t": [
+      "Коли вони поставлять намет?",
+      "Якщо все піде за планом, Томаш устигне на фестиваль до першого концерту?",
+      "Емма хоче вчитися грати на гітарі. Коли і де вона може це робити?",
+      "Концерт, на який дуже чекає Томаш, буде в п'ятницю?",
+      "Чому Еммі варто взяти й теплі речі?"
+    ]
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions.0.options": {
+    "en": [
+      "on Friday evening, when Tomáš comes",
+      "on Friday afternoon, when Emma and Lucia arrive",
+      "on Saturday morning"
+    ],
+    "t": [
+      "у п'ятницю ввечері, коли приїде Томаш",
+      "у п'ятницю після обіду, коли приїдуть Емма й Луція",
+      "у суботу вранці"
+    ]
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions.2.options": {
+    "en": [
+      "on Saturday morning, in the main tent",
+      "on Friday evening, on the main stage",
+      "on Saturday evening, on the main stage"
+    ],
+    "t": [
+      "у суботу вранці, у головному наметі",
+      "у п'ятницю ввечері, на головній сцені",
+      "у суботу ввечері, на головній сцені"
+    ]
+  },
+  "a2-u8-citanie-mail-od-lucie.read-mail-od-lucie.questions.4.options": {
+    "en": [
+      "It will be only eight degrees at night.",
+      "It will rain on Friday.",
+      "Lucia has no sleeping bag to lend her."
+    ],
+    "t": [
+      "Уночі буде лише вісім градусів.",
+      "У п'ятницю буде дощ.",
+      "Луція не має спальника, щоб їй позичити."
+    ]
+  },
   "a2-u8-l5.titleEn": {
     "en": "Did you like the concert?",
     "t": "Тобі сподобався концерт?"
@@ -2285,6 +2341,72 @@
     "en": "Can I try it on?",
     "t": "Можна це приміряти?"
   },
+  "a2-u8-citanie-gumene-cizmy.titleEn": {
+    "en": "Rubber boots",
+    "t": "Гумові чоботи"
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions": {
+    "en": [
+      "Why did Emma need other shoes that morning?",
+      "Did Emma get to the shop before it opened?",
+      "Did Emma buy the first boots she tried on?",
+      "How much did Emma's new boots cost?",
+      "Why were Emma's feet dry, although it was raining?"
+    ],
+    "t": [
+      "Чому того ранку Еммі було потрібне інше взуття?",
+      "Емма прийшла до магазину раніше, ніж він відчинився?",
+      "Емма купила ті чоботи, які приміряла першими?",
+      "Скільки коштували нові чоботи Емми?",
+      "Чому в Емми ноги були сухі, хоч ішов дощ?"
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions.0.options": {
+    "en": [
+      "Her trainers were wet, and she had no rubber boots.",
+      "Her rubber boots were wet, and she had no trainers.",
+      "Lucia had taken her trainers."
+    ],
+    "t": [
+      "Її кросівки були мокрі, а гумових чобіт вона не мала.",
+      "Її гумові чоботи були мокрі, а кросівок вона не мала.",
+      "Луція взяла її кросівки."
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions.3.options": {
+    "en": [
+      "twenty euros",
+      "thirty euros",
+      "ten euros"
+    ],
+    "t": [
+      "двадцять євро",
+      "тридцять євро",
+      "десять євро"
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.questions.4.options": {
+    "en": [
+      "She had her new rubber boots on.",
+      "It had stopped raining.",
+      "She was wearing Lucia's boots."
+    ],
+    "t": [
+      "На ній були нові гумові чоботи.",
+      "Дощ уже перестав.",
+      "Вона була в чоботях Луції."
+    ]
+  },
+  "a2-u8-citanie-gumene-cizmy.read-gumene-cizmy.glosses": {
+    "en": [
+      "wet",
+      "dry"
+    ],
+    "t": [
+      "мокрі",
+      "сухі"
+    ]
+  },
   "a2-u8-l10.titleEn": {
     "en": "Weather around Slovakia",
     "t": "Погода в Словаччині"
@@ -2976,6 +3098,62 @@
   "a2-u8-l12.speak-keby-neprsalo-boli.en": {
     "en": "If it weren't raining, we'd be outside.",
     "t": "Якби не дощ, ми були б надворі."
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.titleEn": {
+    "en": "An interview with the singer",
+    "t": "Інтерв'ю зі співачкою"
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions": {
+    "en": [
+      "When was the band's concert cancelled, compared with this interview?",
+      "Is what people at the festival say about the singer true?",
+      "Was it the rain or the wind that stopped the band playing on Saturday?",
+      "Did the fans' messages cheer the band up?",
+      "The reporter has heard that the band will play today. What does the singer say?"
+    ],
+    "t": [
+      "Коли скасували концерт гурту, якщо рахувати від цього інтерв'ю?",
+      "Те, що на фестивалі кажуть про співачку, — правда?",
+      "Що завадило гуртові грати в суботу — дощ чи вітер?",
+      "Повідомлення від фанатів підбадьорили гурт?",
+      "Репортерка чула, що гурт сьогодні гратиме. Що відповідає співачка?"
+    ]
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions.0.options": {
+    "en": [
+      "the evening before",
+      "the same morning",
+      "a week before"
+    ],
+    "t": [
+      "напередодні ввечері",
+      "того ж ранку",
+      "за тиждень до того"
+    ]
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions.2.options": {
+    "en": [
+      "Only the wind: they would have played in the rain.",
+      "Only the rain: they would have played in the wind.",
+      "Both the rain and the wind."
+    ],
+    "t": [
+      "Тільки вітер: під дощем вони б грали.",
+      "Тільки дощ: при вітрі вони б грали.",
+      "І дощ, і вітер."
+    ]
+  },
+  "a2-u8-citanie-rozhovor-so-spevackou.read-rozhovor-so-spevackou.questions.4.options": {
+    "en": [
+      "No: this evening they're playing in Košice.",
+      "Yes: this evening on the main stage.",
+      "Yes, but only if it doesn't rain."
+    ],
+    "t": [
+      "Ні: сьогодні ввечері вони грають у Кошицях.",
+      "Так: сьогодні ввечері на головній сцені.",
+      "Так, але тільки якщо не буде дощу."
+    ]
   },
   "a2-u8-l13.titleEn": {
     "en": "Messages from the festival",
