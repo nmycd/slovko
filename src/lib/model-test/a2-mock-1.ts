@@ -242,9 +242,9 @@ export const a2Mock1: ModelTest = {
       taskEn: "Where would you see these signs?",
       items: [
         { sign: ["ODLETY", "PRÍLETY"], options: ["na letisku", "v hoteli", "v knižnici"], answer: 0, nudge: "Planes leave and land." },
-        { sign: ["Lieky bez receptu", "a vitamíny"], options: ["na pošte", "v lekárni", "v kine"], answer: 1 },
+        { sign: ["Lieky bez receptu", "a vitamíny"], options: ["na pošte", "v lekárni", "v kine"], answer: 1, nudge: "Where do you buy medicine?" },
         { sign: ["Zvieratám", "nedávajte jesť!"], options: ["v reštaurácii", "v kuchyni", "v zoo"], answer: 2, nudge: "Who mustn't be fed?" },
-        { sign: ["Kľúč od izby, prosím,", "nechajte na recepcii."], options: ["v škole", "v penzióne", "v obchode"], answer: 1 },
+        { sign: ["Kľúč od izby, prosím,", "nechajte na recepcii."], options: ["v škole", "v penzióne", "v obchode"], answer: 1, nudge: "You have a room there, and its key." },
         { sign: ["Posledná prehliadka", "o 16.00"], options: ["na hrade", "v lekárni", "na pošte"], answer: 0, nudge: "Where do guides take people round?" },
       ],
     },

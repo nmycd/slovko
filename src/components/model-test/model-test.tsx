@@ -81,8 +81,12 @@ type Ctx = {
   state: TestState;
   /** An exam part not handed in yet: no hints, links or rules, and recordings play twice at most. */
   exam: boolean;
+  /** A mock exam (a test in parts): its hints never rule out an option. */
+  mock: boolean;
   setAnswer: (key: string, value: string | number) => void;
   toggleHint: (key: string) => void;
+  /** A hint that acts rather than shows (a text's sentence flashed): counted as used. */
+  markHint: (key: string) => void;
   openCard: (ref: Ref) => void;
   /** A text box took the focus (or lost it: null), for the accent keys. */
   onGapFocus: (gap: Focused | null) => void;
@@ -218,8 +222,10 @@ function TestBody({ test, course }: { test: ModelTest; course: TestPageData }) {
     glosses,
     state,
     exam,
+    mock: !!parts,
     setAnswer: (key, value) => setState((s) => ({ ...s, answers: { ...s.answers, [key]: value } })),
     toggleHint: (key) => setState((s) => ({ ...s, hints: { ...s.hints, [key]: !s.hints[key] } })),
+    markHint: (key) => setState((s) => ({ ...s, hints: { ...s.hints, [key]: true } })),
     openCard: setCard,
     onGapFocus: setGap,
     played: (key) => setState((s) => ({ ...s, plays: { ...s.plays, [key]: (s.plays?.[key] ?? 0) + 1 } })),
@@ -848,18 +854,21 @@ function Item({
   verdict,
   solution,
   rule,
+  onHint,
   children,
 }: {
   n: number | null;
   /** The hint's key, when the item has one. */
   hintKey?: string;
+  /** What the hint does instead of showing something (each press): counted as used under `hintKey`. */
+  onHint?: () => void;
   checked: boolean;
   verdict?: Verdict;
   solution?: string;
   rule?: Ref;
   children: React.ReactNode;
 }) {
-  const { state, toggleHint, exam } = useTest();
+  const { state, toggleHint, markHint, exam } = useTest();
   const { t } = useApp();
   const example = n === null;
   return (
@@ -890,7 +899,19 @@ function Item({
             {verdict === "wrong" ? <CloseIcon size={18} /> : <CheckIcon size={18} />}
           </span>
         ) : (
-          hintKey && !checked && !example && !exam && <HintButton on={!!state.hints[hintKey]} onToggle={() => toggleHint(hintKey)} />
+          hintKey &&
+          !checked &&
+          !example &&
+          !exam && (
+            <HintButton
+              on={!onHint && !!state.hints[hintKey]}
+              onToggle={() => {
+                if (!onHint) return toggleHint(hintKey);
+                markHint(hintKey);
+                onHint();
+              }}
+            />
+          )
         )}
       </div>
     </li>
@@ -1200,10 +1221,13 @@ function MarkedText({
   marks,
   header,
   speakers,
+  flash = [],
   signature = false,
 }: {
   sentences: string[];
   marks: { sentence: number; n: number | null }[];
+  /** Sentences lit up for a moment (a hint showing where the answer is). */
+  flash?: number[];
   header?: [string, string][];
   /** A dialogue: who says each sentence (null: the narrator's); a new speaker starts a line. */
   speakers?: (string | null)[];
@@ -1215,7 +1239,12 @@ function MarkedText({
     const here = marks.filter((m) => m.sentence === i);
     return (
       <Fragment key={i}>
-        <span className={here.length ? "rounded-sm bg-gold/20 box-decoration-clone" : ""}>
+        <span
+          data-sentence={i}
+          className={`rounded-sm box-decoration-clone transition-colors duration-500 ${
+            flash.includes(i) ? "bg-gold/50" : here.length ? "bg-gold/20" : ""
+          }`}
+        >
           <SlovakText text={text} />
           {here.length > 0 && (
             <sup className="ml-0.5 font-sans text-xs font-bold text-[var(--gold-dark)]">{here.map((m) => m.n).join(", ")}</sup>
@@ -1325,6 +1354,7 @@ function ChoiceItemView({
   checked,
   odd = false,
   labels = "ABCD",
+  onHint,
   children,
 }: {
   sectionId: string;
@@ -1334,19 +1364,24 @@ function ChoiceItemView({
   checked: boolean;
   odd?: boolean;
   labels?: string;
+  /** What the hint does (a text's sentence flashed), besides showing the nudge. */
+  onHint?: () => void;
   children?: React.ReactNode;
 }) {
-  const { state, setAnswer } = useTest();
+  const { state, setAnswer, mock } = useTest();
   const key = `${sectionId}:${index}`;
   const chosen = item.example ? item.answer : state.answers[key];
   const hint = !!state.hints[key] && !checked;
-  // The option a hint rules out: the first wrong one not picked.
-  const ruledOut = item.options.findIndex((_, i) => i !== item.answer && i !== chosen);
+  // The one-page test's hint without a nudge rules out an option (the first wrong one not
+  // picked); a mock's never does, so it has a nudge or an `onHint`, or no hint at all.
+  const ruleOut = !mock && !item.nudge && !onHint;
+  const ruledOut = ruleOut ? item.options.findIndex((_, i) => i !== item.answer && i !== chosen) : -1;
   const graded = checked && !item.example;
   return (
     <Item
       n={n}
-      hintKey={key}
+      hintKey={ruleOut || item.nudge || onHint ? key : undefined}
+      onHint={onHint}
       checked={checked}
       verdict={chosen === item.answer ? "right" : "wrong"}
       solution={item.options[item.answer]}
@@ -1364,9 +1399,9 @@ function ChoiceItemView({
           <button
             key={option}
             type="button"
-            disabled={checked || !!item.example || (hint && !item.nudge && i === ruledOut)}
+            disabled={checked || !!item.example || (hint && i === ruledOut)}
             onClick={() => setAnswer(key, i)}
-            data-state={choiceState(i === chosen, i === item.answer, graded, hint && !item.nudge && i === ruledOut)}
+            data-state={choiceState(i === chosen, i === item.answer, graded, hint && i === ruledOut)}
             className="tile flex items-center gap-3 px-3 py-2 text-left"
           >
             <span className="text-sm font-bold opacity-60">{odd ? `${labels[i].toLowerCase()})` : labels[i]}</span>
@@ -1580,21 +1615,60 @@ function ChoiceBody({ section, checked }: { section: Of<"choice">; checked: bool
 
 // ---- A text and questions on it (an e-mail, a dialogue)
 
+/** How long a hint lights up the sentence that answers, once it's in view. */
+const FLASH_MS = 1200;
+
 function ReadBody({ section, checked }: { section: Of<"read">; checked: boolean }) {
   const { state } = useTest();
   const nums = numbering(section.items, (i) => !!i.example);
-  // Sentences to point at: a question's whose hint is on, or that was missed.
-  const marks = section.items.flatMap((item, i) => {
-    const key = `${section.id}:${i}`;
-    const missed = checked && !item.example && state.answers[key] !== item.answer;
-    return (state.hints[key] && !checked) || missed ? [{ sentence: item.sentence, n: nums[i] }] : [];
-  });
+  // Checked: the sentences that answer the questions missed, marked with their numbers.
+  const marks = section.items.flatMap((item, i) =>
+    checked && !item.example && state.answers[`${section.id}:${i}`] !== item.answer ? [{ sentence: item.sentence, n: nums[i] }] : [],
+  );
+  // A hint brings the answering sentence into view and lights it up for a moment.
+  const text = useRef<HTMLDivElement>(null);
+  const [flash, setFlash] = useState<number[]>([]);
+  useEffect(() => {
+    if (!flash.length) return;
+    const timer = setTimeout(() => setFlash([]), FLASH_MS);
+    return () => clearTimeout(timer);
+  }, [flash]);
+  const show = (sentence: number) => {
+    const el = text.current?.querySelector<HTMLElement>(`[data-sentence="${sentence}"]`);
+    if (!el) return;
+    const head = document.querySelector<HTMLElement>("[data-test-header]")?.offsetHeight ?? 0;
+    const box = el.getBoundingClientRect();
+    const inView = box.top >= head && box.bottom <= window.innerHeight;
+    if (inView) return setFlash([sentence]);
+    const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "center" });
+    // Lit once the scroll has brought it in.
+    setTimeout(() => setFlash([sentence]), still ? 0 : 450);
+  };
   return (
     <>
-      <MarkedText sentences={section.text} marks={marks} header={section.header} speakers={section.speakers} signature={!!section.header} />
+      <div ref={text}>
+        <MarkedText
+          sentences={section.text}
+          marks={marks}
+          flash={flash}
+          header={section.header}
+          speakers={section.speakers}
+          signature={!!section.header}
+        />
+      </div>
       <ol className="mt-4">
         {section.items.map((item, i) => (
-          <ChoiceItemView key={i} sectionId={section.id} item={item} index={i} n={nums[i]} checked={checked} labels="ABC">
+          <ChoiceItemView
+            key={i}
+            sectionId={section.id}
+            item={item}
+            index={i}
+            n={nums[i]}
+            checked={checked}
+            labels="ABC"
+            onHint={() => show(item.sentence)}
+          >
             {item.stem && (
               <p lang="sk" className="font-serif text-lg">
                 <SlovakText text={item.stem} />

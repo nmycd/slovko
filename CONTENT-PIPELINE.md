@@ -1082,7 +1082,10 @@ is in `src/lib/model-test/` (data and lookups) and `src/components/model-test/`
    its hints and "See the rule" open that card. The exam's solved example is
    `example: true`. A typed gap lists every form it accepts (`answers`; `anyOrder`
    for a list in any order, `loose` where spaces don't count); a choice may carry
-   an English `nudge`, else its hint rules out a wrong option.
+   an English `nudge`, else, in the one-page test, its hint rules out a wrong option.
+   A mock exam's hints never rule out an option (the owner, 2026-11-03): a question
+   on a text brings the sentence that answers (`sentence`) into view and lights it up
+   for a moment; any other choice needs a `nudge` to have a hint at all.
 4. **Every word taught or glossed.** Links are automatic: a word opens the first
    card that teaches it, in that form or another (the word table,
    [WORD-FORMS.md](src/lib/course/WORD-FORMS.md)), and a phrase taught on an intro
