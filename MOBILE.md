@@ -97,6 +97,7 @@ simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 | **Audio** | Browser autoplay rules; the volume slider where the page may set the volume | Clips play without a tap. The simulator shows the volume slider; check on a phone, where iOS leaves the volume to the buttons | In the shell |
 | **Links to other sites** | Open in the browser | Open in Safari (Capacitor's default for other hosts) | Planned |
 | **Updating** | Always the latest | The web part always the latest; below `MIN_SHELL`, "please update" | Live (never shown yet) |
+| **Site header and footer** | On every page | Left off the app's own screens, so far sign-in, which shows the logo and the language choice itself ([app-screens.ts](src/lib/app-screens.ts)) | Live |
 | **Start page** | Whatever was opened; the installed site starts on /learn | Always /learn | In the shell |
 | **Rotation** | Any | iPhone: portrait only; iPad: any | In the shell |
 | **Safe areas** (notch, home indicator) | The browser's bars keep the page clear | The web view insets the page (`contentInset: "automatic"`); the header and a lesson's bottom bar clear the notch and the home indicator | In the shell |

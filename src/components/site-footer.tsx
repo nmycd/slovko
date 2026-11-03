@@ -3,9 +3,11 @@
 import Link from "next/link";
 import { useApp } from "@/components/app-provider";
 import { LanguageSelect } from "@/components/language-picker";
+import { useBareInApp } from "@/lib/app-screens";
 
 export function SiteFooter() {
   const { t } = useApp();
+  if (useBareInApp()) return null;
   return (
     <footer className="border-t-2 border-border">
       {/* Copyright, contact link and language picker: left, centre and right on wider screens. */}

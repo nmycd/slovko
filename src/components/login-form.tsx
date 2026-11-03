@@ -4,7 +4,8 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { useState, useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
 import { AppleIcon } from "@/components/icons";
-import { LanguageCards } from "@/components/language-picker";
+import { LanguageCards, LanguageSelect } from "@/components/language-picker";
+import { Logo } from "@/components/logo";
 import { nativeProviders, signInNatively, type NativeProvider } from "@/lib/native-sign-in";
 import { isApp } from "@/lib/platform";
 import { safeNext } from "@/lib/redirect";
@@ -109,6 +110,12 @@ export function LoginForm() {
 
   return (
     <div>
+      {/* The app shows sign-in without the site's header and footer (lib/app-screens). */}
+      {inApp && (
+        <div className="mb-10 flex justify-center">
+          <Logo href="/learn" />
+        </div>
+      )}
       <h1 className="text-center text-3xl">
         {t(mode === "signup" ? "login.title.signUp" : fromLesson ? "login.title.fromLesson" : "login.title.signIn")}
       </h1>
@@ -213,6 +220,12 @@ export function LoginForm() {
           {t(mode === "signin" ? "login.toSignUp" : "login.toSignIn")}
         </button>
       </p>
+      {inApp && (
+        <label className="mt-10 flex items-center justify-center gap-2 text-sm text-muted">
+          <span>{t("footer.language")}</span>
+          <LanguageSelect small />
+        </label>
+      )}
     </div>
   );
 }

@@ -6,11 +6,13 @@ import { useApp } from "@/components/app-provider";
 import { MortarboardIcon } from "@/components/icons";
 import { Logo } from "@/components/logo";
 import { StatsBar } from "@/components/stats-bar";
+import { useBareInApp } from "@/lib/app-screens";
 
 export function SiteHeader() {
   const pathname = usePathname();
   const { user, authEnabled, isPremium, premiumKnown, t } = useApp();
   const onLanding = pathname === "/";
+  if (useBareInApp()) return null;
 
   return (
     <header className="sticky top-0 z-20 border-b-2 border-border bg-bg/90 backdrop-blur">
