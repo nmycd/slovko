@@ -19,6 +19,26 @@ export function FlameIcon(props: IconProps) {
   );
 }
 
+// The app's Learn and Profile tabs (app-tab-bar.tsx).
+export function HomeIcon(props: IconProps) {
+  return (
+    <svg {...svg(props)}>
+      <path
+        fill="currentColor"
+        d="M11.3 3.3a1 1 0 0 1 1.4 0l8.5 8a1 1 0 0 1-1.4 1.4l-.8-.7V19a2 2 0 0 1-2 2h-3.5v-5.5h-3V21H7a2 2 0 0 1-2-2v-7l-.8.7a1 1 0 0 1-1.4-1.4l8.5-8Z"
+      />
+    </svg>
+  );
+}
+
+export function UserIcon(props: IconProps) {
+  return (
+    <svg {...svg(props)}>
+      <path fill="currentColor" d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.5-8 5.5V21h16v-1.5c0-3-3.6-5.5-8-5.5Z" />
+    </svg>
+  );
+}
+
 // Apple's logo, for Sign in with Apple (its guidelines ask for it on the button).
 export function AppleIcon(props: IconProps) {
   return (

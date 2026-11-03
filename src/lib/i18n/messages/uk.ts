@@ -8,6 +8,10 @@ export const uk: Messages = {
   "stats.xp": "Усього XP",
   "footer.language": "Ваша мова",
   "footer.contact": "Зв'язатися з нами",
+  "tabs.learn": "Навчання",
+  "tabs.review": "Повторення",
+  "tabs.practice": "Практика",
+  "tabs.profile": "Профіль",
 
   "landing.title": "Вивчайте словацьку.",
   "landing.subtitle":

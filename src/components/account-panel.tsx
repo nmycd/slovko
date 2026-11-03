@@ -6,6 +6,7 @@ import { useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, CheckIcon, FlameIcon, MortarboardIcon } from "@/components/icons";
 import { LanguageSelect } from "@/components/language-picker";
+import { useInApp } from "@/lib/app-screens";
 import { courseById } from "@/lib/course/courses";
 import { resetProgress } from "@/lib/progress-store";
 import { resetReviewCards } from "@/lib/review/store";
@@ -13,6 +14,7 @@ import { resetReviewCards } from "@/lib/review/store";
 export function AccountPanel() {
   const router = useRouter();
   const { ready, user, isPremium, premiumKnown, purchases, progress, streak, signOut, authEnabled, dev, t } = useApp();
+  const inApp = useInApp();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -105,7 +107,7 @@ export function AccountPanel() {
         type="button"
         onClick={async () => {
           await signOut();
-          router.push("/");
+          router.push(inApp ? "/login" : "/");
         }}
         className="btn btn-ghost w-full"
       >

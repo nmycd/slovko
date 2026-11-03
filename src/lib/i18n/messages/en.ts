@@ -11,6 +11,12 @@ export const en = {
   "footer.language": "Your language",
   "footer.contact": "Contact us",
 
+  // The app's bottom tabs (MOBILE.md)
+  "tabs.learn": "Learn",
+  "tabs.review": "Review",
+  "tabs.practice": "Practice",
+  "tabs.profile": "Profile",
+
   // Landing page
   "landing.title": "Learn Slovak.",
   "landing.subtitle":

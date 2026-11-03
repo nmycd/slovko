@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef } from "react";
 import { useApp } from "@/components/app-provider";
+import { useInApp } from "@/lib/app-screens";
 import { courses } from "@/lib/course/courses";
 import type { MessageKey } from "@/lib/i18n";
 
@@ -19,6 +20,7 @@ const others: Tab[] = [
 export function CourseTabs() {
   const pathname = usePathname();
   const { t } = useApp();
+  const inApp = useInApp();
   const list = useRef<HTMLUListElement>(null);
   const tabs: Tab[] = [
     // The courses (lib/course/courses): "soon" until launched, though early access
@@ -34,6 +36,9 @@ export function CourseTabs() {
       list.current.scrollLeft = current.offsetLeft - list.current.clientWidth / 2 + current.offsetWidth / 2;
     }
   }, [pathname]);
+
+  // The app's Review and Practice tabs are screens of their own, not a course's.
+  if (inApp && (pathname === "/learn/review" || pathname === "/learn/practice")) return null;
 
   return (
     <nav aria-label={t("courses.label")} className="border-b border-border">

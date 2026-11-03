@@ -10,6 +10,10 @@ export const uz: Messages = {
   "stats.xp": "Jami XP",
   "footer.language": "Tilingiz",
   "footer.contact": "Biz bilan bogʻlanish",
+  "tabs.learn": "Oʻrganish",
+  "tabs.review": "Takrorlash",
+  "tabs.practice": "Mashqlar",
+  "tabs.profile": "Profil",
 
   // Landing page
   "landing.title": "Slovak tilini oʻrganing.",

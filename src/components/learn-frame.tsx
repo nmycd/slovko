@@ -6,6 +6,7 @@ import { useApp } from "@/components/app-provider";
 import { UnlockButtons } from "@/components/checkout";
 import { Dictionary } from "@/components/dictionary";
 import { MortarboardIcon } from "@/components/icons";
+import { useInApp } from "@/lib/app-screens";
 import { ReviewCard } from "@/components/review/review-card";
 import { courseOpen, courses, type CourseId } from "@/lib/course/courses";
 
@@ -27,6 +28,7 @@ export function LearnFrame({
 }) {
   const pathname = usePathname();
   const { ready, progress, hasCourse, premiumKnown, dev, staff, t } = useApp();
+  const inApp = useInApp();
   if (pathname === "/learn/resources") return children;
 
   // A course's path, as this viewer sees it (not a course's "coming soon" page).
@@ -99,6 +101,19 @@ export function LearnFrame({
       </ul>
     </div>
   );
+  // The app gives review, practice and the dictionary tabs of their own (app-tab-bar): a
+  // path stands alone, and the Practice tab is the practice card and the dictionary.
+  if (inApp) {
+    return pathname === "/learn/practice" ? (
+      <div className="mx-auto max-w-xl space-y-4 px-4 py-6">
+        {practiceCard}
+        {dictionaryCard}
+      </div>
+    ) : (
+      <div className="mx-auto max-w-5xl px-4 py-8">{children}</div>
+    );
+  }
+
   // Narrow screens have no side column: review, practice and the dictionary lead a course path
   // (long) and follow the other tabs' short text.
   const inline = (className: string) =>

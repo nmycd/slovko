@@ -10,6 +10,10 @@ export const ka: Messages = {
   "stats.xp": "სულ XP",
   "footer.language": "თქვენი ენა",
   "footer.contact": "დაგვიკავშირდით",
+  "tabs.learn": "სწავლა",
+  "tabs.review": "გამეორება",
+  "tabs.practice": "პრაქტიკა",
+  "tabs.profile": "პროფილი",
 
   // Landing page
   "landing.title": "ისწავლეთ სლოვაკური.",
