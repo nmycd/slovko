@@ -89,7 +89,7 @@ simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 | **Installing** | Add to Home Screen: the manifest ([manifest.ts](src/app/manifest.ts)), icons and Safari launch screens (`npm run app:assets`) | From the App Store; the same icon and launch screen, drawn by the same script | Site live; in the shell |
 | **Offline** | Pages, pictures and audio a learner has opened are kept ([sw.js](public/sw.js), see [Offline](#offline)) | The same service worker, which WKWebView runs only for App-Bound Domains (`WKAppBoundDomains` in Info.plist); when the site can't load at all, the shell shows its own copy of `offline.html` | Site live; in the shell (a lesson reopens with the server down; a fresh install offline gets the shell's page) |
 | **Payments** | Stripe Checkout: Premium (a subscription) on /pricing, and single courses paid once (A1 €19.99, A2 €39.99, B1 €59.99, or A1 and A2 together for €49.99) on /pricing, a locked lesson's paywall, locked grammar and the path's side card ([checkout.tsx](src/components/checkout.tsx)); the customer portal on /account | In-App Purchase through RevenueCat: Premium as an auto-renewing subscription, each course as a non-consumable product (see [Single courses in the App Store](#single-courses-in-the-app-store)). RevenueCat's webhook calls our server, which sets `profiles.is_premium` or writes the course's row in `course_entitlements` as the Stripe webhook does. No Stripe buttons or prices in the app. Premium and courses bought on the web work in the app (guideline 3.1.3(b)) | Web live (single courses since October 2026); app planned (RevenueCat, see Decisions) |
-| **Sign-in** | Email and password; Google through Supabase's redirect | Google refuses its sign-in page inside web views, so the app asks the phone: Sign in with Apple (required beside Google, guideline 4.8), and Google once its iOS client exists ([native-sign-in.ts](src/lib/native-sign-in.ts), the shell's SocialLogin plugin). The ID token goes to `supabase.auth.signInWithIdToken` with a hashed nonce. The web's Google button is hidden in the app; a shell without the plugin offers email only. Email and password work as on the site | Web side live (tested with a stand-in plugin); the plugin waits for Xcode 26 and the [setup](#setting-up-sign-in) |
+| **Sign-in** | Email and password; Apple and Google through Supabase's redirect | Google refuses its sign-in page inside web views, so the app asks the phone: Sign in with Apple (required beside Google, guideline 4.8), and Google once its iOS client exists ([native-sign-in.ts](src/lib/native-sign-in.ts), the shell's SocialLogin plugin). The ID token goes to `supabase.auth.signInWithIdToken` with a hashed nonce. The web's Google button is hidden in the app; a shell without the plugin offers email only. Email and password work as on the site | Web side live (tested with a stand-in plugin); the plugin waits for Xcode 26 and the [setup](#setting-up-sign-in) |
 | **Email links** (confirm, reset) | Open the site | Open in Safari, not the app, until Universal Links are set up (an `apple-app-site-association` file on the domain) | Planned |
 | **Reminders** | None | A daily streak reminder: local notifications first (no server, no push keys), push later | Planned |
 | **Haptics** | None | A tap on right and wrong answers | Planned |
@@ -229,27 +229,51 @@ Taken by the owner on 2026-10-27:
 
 ## Setting up sign-in
 
-The web side is live; the shell's half (the SocialLogin plugin,
-`@capgo/capacitor-social-login`, its Sign in with Apple entitlement, and
-`SlovkoApp/2`) waits on the branch `claude/mobile-app-ce9c0e` until it builds
-with Xcode 26. What the owner sets up, in any order:
+The site offers Sign in with Apple beside Google; the app's half (the
+SocialLogin plugin, `@capgo/capacitor-social-login`, its Sign in with Apple
+entitlement, and `SlovkoApp/2`) waits on the branch `claude/mobile-app-ce9c0e`
+until it builds with Xcode 26. What the owner sets up (the Supabase project is
+`vjcabyqwiylgclxyjxkj`):
 
-1. **Apple** (developer.apple.com → Certificates, Identifiers & Profiles →
-   Identifiers → +): an App ID, explicit, `com.slovko.app`, with **Sign In with
-   Apple** ticked. This registers the bundle id for good. (Xcode can do the
-   same when it first signs the app with your team.)
-2. **Supabase** (Authentication → Sign In / Providers → Apple): enable it and
-   put `com.slovko.app` under Client IDs. The secret key fields are for Sign in
-   with Apple on the web and can stay empty.
-3. **Google Cloud** (the project that holds the web OAuth client Supabase
+1. **Apple, the App ID** (developer.apple.com → Certificates, Identifiers &
+   Profiles → Identifiers → + → App IDs): explicit, `com.slovko.app`, with
+   **Sign In with Apple** ticked (as a primary App ID; no server-to-server
+   endpoint, Supabase has none). This registers the bundle id for good.
+2. **Apple, the Services ID** (Identifiers → + → Services IDs): identifier
+   `com.slovko.app.web`, description "Slovko web". Tick Sign In with Apple →
+   Configure: primary App ID `com.slovko.app`; domain
+   `vjcabyqwiylgclxyjxkj.supabase.co`; return URL
+   `https://vjcabyqwiylgclxyjxkj.supabase.co/auth/v1/callback`. Apple sends the
+   learner back to Supabase, which sends them on to the site.
+3. **Apple, the key** (Keys → +): tick Sign In with Apple, configure it with
+   `com.slovko.app`, register, and download `AuthKey_….p8`. Apple lets you
+   download it once: keep it safe (a password manager, not the repo). Note its
+   Key ID, and your Team ID (top right of the developer site).
+4. **The client secret:** on Supabase's Apple guide
+   (supabase.com/docs/guides/auth/social-login/auth-apple), its generator (in
+   Chrome or Firefox, not Safari) turns the `.p8`, Key ID, Team ID and the
+   Services ID into a secret, in the browser. **It lasts six months** (DEBT.md
+   holds the date): make a new one from the same `.p8` before then, or web
+   sign-in with Apple stops working. The app's sign-in doesn't use it.
+5. **Supabase** (Authentication → Sign In / Providers → Apple): enable it.
+   Client IDs: `com.slovko.app.web,com.slovko.app`, the Services ID first (the
+   web uses the first; the app accepts any). Paste the secret. The site's
+   `/auth/callback` is already in Redirect URLs, for Google.
+6. **Google Cloud** (the project that holds the web OAuth client Supabase
    uses → APIs & Services → Credentials → Create credentials → OAuth client
    ID): type **iOS**, bundle ID `com.slovko.app`. Its client ID (ending in
    `.apps.googleusercontent.com`) isn't secret: it goes into
    `GOOGLE_IOS_CLIENT_ID` in [native-sign-in.ts](src/lib/native-sign-in.ts)
    and, reversed, into the shell's URL schemes (`npm run -s app:check` says
    which).
-4. **Supabase** (Providers → Google): add that iOS client ID to Client IDs,
+7. **Supabase** (Providers → Google): add that iOS client ID to Client IDs,
    after the web one, comma-separated. Leave "Skip nonce checks" off.
+
+Apple gives a learner's name only at their first sign-in, and through the web
+not at all; Slovko doesn't need it. With "Hide My Email", Apple gives a relay
+address: mail from Slovko reaches it only once Slovko's sending domain is
+registered under Sign in with Apple for Email Communication (later, with the
+domain).
 
 Then, with Xcode 26: build, and sign in with Apple and Google in the simulator
 (signed into an Apple ID in its Settings) or on a phone. Signing in is the

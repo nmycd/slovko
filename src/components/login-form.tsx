@@ -89,8 +89,9 @@ export function LoginForm() {
     }
   }
 
-  async function google() {
-    await supabase?.auth.signInWithOAuth({ provider: "google", options: { redirectTo: redirectTo() } });
+  // On the web, Apple and Google sign in through Supabase's redirect.
+  async function webSignIn(provider: "apple" | "google") {
+    await supabase?.auth.signInWithOAuth({ provider, options: { redirectTo: redirectTo() } });
   }
 
   async function signInWith(provider: NativeProvider) {
@@ -188,9 +189,15 @@ export function LoginForm() {
           ))}
         </div>
       ) : (
-        <button type="button" onClick={google} className="btn btn-ghost w-full">
-          {t("login.google")}
-        </button>
+        <div className="space-y-3">
+          <button type="button" onClick={() => void webSignIn("apple")} className="btn btn-apple w-full">
+            <AppleIcon size={18} />
+            {t("login.apple")}
+          </button>
+          <button type="button" onClick={() => void webSignIn("google")} className="btn btn-ghost w-full">
+            {t("login.google")}
+          </button>
+        </div>
       )}
 
       <p className="mt-8 text-center text-muted">

@@ -49,9 +49,10 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   uploads only from Xcode 26 since April 2026, and the Xcode 15.4 this Mac
   (macOS 14.0) got runs the bare shell but compiles no native plugin, so app
   sign-in waits on it too.
-- [ ] **Sign-in setup** for the app: an App ID with Sign in with Apple, Apple and
-  the Google iOS client in Supabase, an iOS OAuth client in Google Cloud.
-  Steps: MOBILE.md, "Setting up sign-in".
+- [ ] **Sign-in setup** for Sign in with Apple (site and app) and Google in the
+  app: an App ID and a Services ID with Sign in with Apple, a signing key and
+  its client secret, Apple and the Google iOS client in Supabase, an iOS OAuth
+  client in Google Cloud. Steps: MOBILE.md, "Setting up sign-in".
 - [ ] **RevenueCat account** and the Premium products in App Store Connect, when
   payments in the app are next.
 
