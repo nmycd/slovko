@@ -2,8 +2,9 @@
 // word the page shows is linked to the card that teaches it, inside a linked phrase, or
 // glossed. Names and little words without a card are left as they are.
 //
-//   npm run -s model-test:check             # the A2 test
-//   npm run -s model-test:check -- --links  # also every link: phrase or word → card
+//   npm run -s model-test:check                  # the A2 test
+//   npm run -s model-test:check -- a2-mock-1     # another test, by id (src/lib/model-test/tests.ts)
+//   npm run -s model-test:check -- --links       # also every link: phrase or word → card
 //
 // Answer options aren't checked: the page links and glosses nothing in them. Whether every
 // word is in the word table is morph:check's job (it reads the test too). Also: every task's
@@ -13,14 +14,13 @@ import { stripDiacritics } from "../src/lib/answers";
 import { stripMarkup } from "../src/lib/course/helpers";
 import { littleWords } from "../src/lib/course/little-words";
 import { properNames } from "../src/lib/course/names";
-import { a2Test } from "../src/lib/model-test/a2";
 import { untranslated } from "../src/lib/model-test/instructions";
-import { testCourseData, wordsOf } from "../src/lib/model-test/resolve";
+import { heard, testCourseData, wordsOf } from "../src/lib/model-test/resolve";
+import { modelTests } from "../src/lib/model-test/tests";
 import type { ModelTest, Ref } from "../src/lib/model-test/types";
 
-const tests: Record<string, ModelTest> = { a2: a2Test };
 const args = process.argv.slice(2);
-const test = tests[args.find((a) => a in tests) ?? "a2"];
+const test = modelTests[args.find((a) => a in modelTests) ?? "a2"];
 const data = testCourseData(test);
 
 /** The Slovak the page shows with links and glosses (SlovakText): not options, base words or values. */
@@ -57,6 +57,26 @@ function shownTexts(t: ModelTest): { section: string; text: string }[] {
         break;
       case "choice":
         for (const i of s.items) add(i.stem, ...(i.sign ?? []));
+        break;
+      // A recording's lines show (linked and glossed) once its task is checked.
+      case "read":
+        add(...s.text);
+        for (const i of s.items) add(i.stem);
+        break;
+      case "listen-match":
+        add(...s.options.map((o) => o.text), ...s.items.flatMap((i) => heard(i.recording)));
+        break;
+      case "listen-gaps":
+        for (const c of s.clips) add(...heard(c.recording), ...c.items.flatMap((i) => [i.sentence, i.before, i.after]));
+        break;
+      case "listen-choice":
+        for (const i of s.items) add(...heard(i.recording), i.stem);
+        break;
+      case "listen-truth":
+        add(...heard(s.recording), ...s.items.map((i) => i.sk));
+        break;
+      case "write":
+        add(...(s.mail?.text ?? []), ...s.prompts, s.start, ...s.model);
         break;
     }
   }
@@ -106,7 +126,14 @@ console.log(
 );
 for (const [word, section] of bare) console.log(`  ${word.padEnd(18)} (task ${section}): gloss it, or point it at a card (pointers)`);
 
-const missing = untranslated(test.sections.flatMap((s) => [s.taskEn, ...(s.kind === "compare" ? [s.note] : [])]));
+const missing = untranslated([
+  ...(test.parts ?? []).map((p) => p.titleEn),
+  ...test.sections.flatMap((s) => [
+    s.taskEn,
+    ...(s.kind === "compare" ? [s.note] : []),
+    ...(s.kind === "write" ? s.criteria.map((c) => c.en) : []),
+  ]),
+]);
 if (missing.length) console.log(`\nInstructions not translated into every language (instructions.ts):`);
 for (const en of missing) console.log(`  ${en}`);
 process.exit(bare.size || missing.length ? 1 : 0);

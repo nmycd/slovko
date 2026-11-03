@@ -9,6 +9,7 @@
 //                                         # (old voice/model, removed phrases)
 //   npm run generate:audio -- --course a2 # the A2 course's audio (A1's without it)
 //   npm run generate:audio -- --readings  # only the reading texts, drafts too (no tiles or words)
+//   npm run generate:audio -- --tests     # only the model tests' recordings, each line in its voice
 //   npm run generate:audio -- --budget 100000
 //                                         # stop at this many characters: phrases first, in
 //                                         # course order, then tiles and words with what's left
@@ -72,6 +73,7 @@ async function main() {
   const course = files.course.id;
   const { isElevenLabsConfigured, ttsModel, voiceId, withRetries } = await import("../src/lib/elevenlabs");
   const cache = await import("../src/lib/tts-cache");
+  const { testLineVoices, voiceIdOf } = await import("../src/lib/model-test/lines");
   const { generateTiles } = await import("./tile-audio");
   const { generateWords } = await import("./word-audio");
 
@@ -81,9 +83,43 @@ async function main() {
   const phrases = [...(readings ? courseReadings : courseSpeakable)[course]];
   const cached = await cache.listCachedPaths();
   const missing = phrasesStep ? phrases.filter((text) => !cached.has(cache.ttsCachePath(text))) : [];
-  // Every course's, so pruning never takes another course's clips, nor a draft text's.
-  const wanted = new Set([...speakableSet, ...draftReadingSet].map(cache.ttsCachePath));
+  // Every course's, so pruning never takes another course's clips, nor a draft text's, nor a
+  // model test's recordings (in each of their voices).
+  const wanted = new Set([
+    ...[...speakableSet, ...draftReadingSet].map((text) => cache.ttsCachePath(text)),
+    ...[...testLineVoices].flatMap(([text, voices]) => [...voices].map((v) => cache.ttsCachePath(text, voiceIdOf(v)))),
+  ]);
   const unused = [...cached].filter((path) => !wanted.has(path));
+
+  // --tests: only the model tests' recordings, each line in its voice (src/lib/model-test/lines.ts).
+  if (args.has("--tests")) {
+    const lines = [...testLineVoices].flatMap(([text, voices]) => [...voices].map((v) => ({ text, voice: voiceIdOf(v) })));
+    const todo = lines.filter((l) => !cached.has(cache.ttsCachePath(l.text, l.voice)));
+    const cap = value("--budget") ? Number(value("--budget")) : Infinity;
+    let spent = 0;
+    const batch = todo.filter((l) => (spent + l.text.length <= cap ? ((spent += l.text.length), true) : false));
+    console.log(`model tests · ${lines.length} lines · ${lines.length - todo.length} cached · ${todo.length} missing`);
+    console.log(`characters to generate: ${spent.toLocaleString("en")}${batch.length < todo.length ? ` (${todo.length - batch.length} left past the budget)` : ""}`);
+    if (dryRun) return;
+    if (!process.env.ELEVENLABS_VOICE_ID) throw new Error("Set ELEVENLABS_VOICE_ID to the chosen Slovak voice before generating.");
+    let made = 0;
+    let lost = 0;
+    const queue = [...batch];
+    const work = async () => {
+      for (let line = queue.shift(); line; line = queue.shift()) {
+        try {
+          await withRetries(() => cache.generateAndCache(line.text, line.voice));
+          console.log(`[${String(++made).padStart(4)}/${batch.length}] ${line.voice === voiceId ? "" : "(2) "}${line.text}`);
+        } catch (err) {
+          lost++;
+          console.error(`✗ ${line.text}: ${(err as Error).message}`);
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: CONCURRENCY }, work));
+    console.log(`\ngenerated ${made}, failed ${lost}`);
+    return;
+  }
   const characters = missing.reduce((n, text) => n + text.length, 0);
 
   // --budget caps the whole run: the missing phrases in course order, so the earliest units

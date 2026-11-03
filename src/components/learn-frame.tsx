@@ -80,6 +80,21 @@ export function LearnFrame({
             </Link>
           </li>
         )}
+        {/* The first mock exam in the official format, a draft for testers (DEBT.md, "Model test"). */}
+        {dev && (
+          <li>
+            <Link
+              href="/test/a2-mock-1"
+              className="flex items-center gap-3 px-5 py-1.5 font-semibold text-text transition-colors hover:bg-surface"
+            >
+              <span className="size-1.5 shrink-0 rounded-full bg-current" />
+              A2 mock exam 1
+              <span className="rounded-full bg-gold/25 px-2 py-0.5 text-[0.65rem] tracking-wide text-[var(--gold-dark)] uppercase">
+                Draft
+              </span>
+            </Link>
+          </li>
+        )}
       </ul>
     </div>
   );

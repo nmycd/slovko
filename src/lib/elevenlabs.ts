@@ -6,6 +6,9 @@ export const ttsModel = process.env.ELEVENLABS_TTS_MODEL ?? "eleven_multilingual
 export const sttModel = process.env.ELEVENLABS_STT_MODEL ?? "scribe_v2";
 // Pick a voice that sounds natural in Slovak from the ElevenLabs Voice Library.
 export const voiceId = process.env.ELEVENLABS_VOICE_ID ?? "JBFqnCBsd6RMkjVDRZzb";
+// The second voice, a woman's, for the other side of a dialogue in a model test's recordings
+// (the owner's pick, 2026-11-03).
+export const secondVoiceId = process.env.ELEVENLABS_SECOND_VOICE_ID ?? "kLhAstPcnnPxqzk6gS5i";
 
 export function isElevenLabsConfigured(): boolean {
   return Boolean(process.env.ELEVENLABS_API_KEY);
@@ -41,9 +44,9 @@ function speechRequest(text: string, extra: object = {}): RequestInit {
   };
 }
 
-/** Slovak text → MP3 bytes. */
-export async function synthesize(text: string): Promise<ArrayBuffer> {
-  const res = await fetch(`${API}/text-to-speech/${voiceId}?output_format=mp3_44100_128`, speechRequest(text));
+/** Slovak text → MP3 bytes, in the course's voice or another (`voice`, an ElevenLabs voice id). */
+export async function synthesize(text: string, voice = voiceId): Promise<ArrayBuffer> {
+  const res = await fetch(`${API}/text-to-speech/${voice}?output_format=mp3_44100_128`, speechRequest(text));
   if (!res.ok) throw new ElevenLabsError(`TTS failed: ${await res.text()}`, res.status);
   return res.arrayBuffer();
 }

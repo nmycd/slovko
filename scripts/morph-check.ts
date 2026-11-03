@@ -21,7 +21,7 @@ import { levels } from "../src/lib/course/levels";
 import type { Level } from "../src/lib/course/levels/types";
 import type { Exercise } from "../src/lib/course/types";
 import { analyze, homographOrder, ignored, lexemesOf } from "../src/lib/course/morphology";
-import { a2Test } from "../src/lib/model-test/a2";
+import { modelTests } from "../src/lib/model-test/tests";
 import { slovakTexts } from "../src/lib/model-test/resolve";
 import { properNames } from "../src/lib/course/names";
 import { strip, tokens, vocabTexts } from "./course-text";
@@ -201,10 +201,11 @@ function coverage() {
     }
   }
   if (!levelArg && unit === undefined) {
-    for (const text of slovakTexts(a2Test)) {
-      noteNames(text);
-      for (const token of tokens(text)) if (!all.has(token)) all.set(token, { count: 1, where: "test/a2", unit: 0, level: "test" });
-    }
+    for (const test of Object.values(modelTests))
+      for (const text of slovakTexts(test)) {
+        noteNames(text);
+        for (const token of tokens(text)) if (!all.has(token)) all.set(token, { count: 1, where: `test/${test.id}`, unit: 0, level: "test" });
+      }
   }
 
   const skip = (form: string) => ignored(form);

@@ -7,8 +7,9 @@ import { properNames } from "@/lib/course/names";
 import { littleWords } from "@/lib/course/little-words";
 import { analyze, lemmasOf, type Analysis } from "@/lib/course/morphology";
 import { stripDiacritics } from "@/lib/answers";
+import { stripMarkup } from "@/lib/course/helpers";
 import { locales, type Locale } from "@/lib/i18n/locales";
-import type { ModelTest, Ref, TestCard, TestCourseData } from "./types";
+import type { LocaleCard, ModelTest, Recording, Ref, TestCard, TestCourseData, TestPageData, Voice } from "./types";
 import { sectionRules } from "./grade";
 import { littleWordCards } from "./little-word-cards";
 
@@ -47,9 +48,45 @@ export function slovakTexts(test: ModelTest): string[] {
       case "choice":
         for (const i of s.items) out.push(i.stem ?? "", ...(i.sign ?? []), ...i.options);
         break;
+      case "read":
+        out.push(...(s.header ?? []).map(([, v]) => v), ...s.text);
+        for (const i of s.items) out.push(i.stem ?? "", ...i.options);
+        break;
+      case "listen-match":
+        out.push(...s.options.map((o) => o.text), ...s.items.flatMap((i) => heard(i.recording)));
+        break;
+      case "listen-gaps":
+        for (const c of s.clips) out.push(...heard(c.recording), ...c.items.flatMap((i) => [i.sentence ?? "", i.before, i.after]));
+        break;
+      case "listen-choice":
+        for (const i of s.items) out.push(...heard(i.recording), i.stem ?? "", ...i.options);
+        break;
+      case "listen-truth":
+        out.push(...heard(s.recording), ...s.items.map((i) => i.sk));
+        break;
+      case "write":
+        out.push(...(s.mail ? [...s.mail.header.map(([, v]) => v), ...s.mail.text] : []), ...s.prompts, s.start ?? "", ...s.model);
+        break;
     }
   }
   return out.map((t) => t.replace(/__/g, "")).filter(Boolean);
+}
+
+/** What a recording says, line by line. */
+export const heard = (recording: Recording): string[] => recording.map((l) => l.sk);
+
+/** Every line a test's recordings say, with its voice: what `generate:audio --tests` voices and /api/tts serves. */
+export function testLines(test: ModelTest): { sk: string; voice: Voice }[] {
+  const recordings = test.sections.flatMap((s) =>
+    s.kind === "listen-match" || s.kind === "listen-choice"
+      ? s.items.map((i) => i.recording)
+      : s.kind === "listen-gaps"
+        ? s.clips.map((c) => c.recording)
+        : s.kind === "listen-truth"
+          ? [s.recording]
+          : [],
+  );
+  return recordings.flat().map((l) => ({ sk: l.sk, voice: l.voice ?? "main" }));
 }
 
 /** The words of a text, lowercase, with the sentence position each starts at (to tell names). */
@@ -298,3 +335,48 @@ export function testCourseData(test: ModelTest): TestCourseData {
     refs: test.sections.flatMap(sectionRules),
   });
 }
+
+/** A test's course data, worked out once per server process (the course doesn't change while it runs). */
+const resolved = new Map<string, TestCourseData>();
+const fullData = (test: ModelTest) => {
+  let data = resolved.get(test.id);
+  if (!data) resolved.set(test.id, (data = testCourseData(test)));
+  return data;
+};
+
+/** What a test's page gets: the links, where each card is taught, the rules' cards, the pictures to describe. */
+export function testPageData(test: ModelTest): TestPageData {
+  const { cards, words, phrases } = fullData(test);
+  const rules = new Set(test.sections.flatMap(sectionRules));
+  const pictures: TestPageData["pictures"] = {};
+  for (const s of test.sections) {
+    if (s.kind !== "write" || !s.picture) continue;
+    const [lessonId, id] = s.picture.split("#");
+    const picture = lessonIllustrations(lessonId)[id];
+    if (picture) pictures[s.picture] = picture;
+  }
+  return {
+    cards: Object.fromEntries(Object.entries(cards).filter(([ref]) => rules.has(ref))),
+    places: Object.fromEntries(Object.entries(cards).map(([ref, c]) => [ref, c.place])),
+    words,
+    phrases,
+    pictures,
+  };
+}
+
+/** A card a test points at, in one native language, or null when the test doesn't point at it. */
+export function testCard(test: ModelTest, ref: Ref, locale: Locale): LocaleCard | null {
+  const found = fullData(test).cards[ref];
+  return found ? { place: found.place, card: found.card[locale], ...(found.picture && { picture: found.picture }) } : null;
+}
+
+/** What each card a test points at teaches, in one native language: "ochutnať · to taste", or a grammar card's title. */
+export function testLabels(test: ModelTest, locale: Locale): Record<Ref, string> {
+  return Object.fromEntries(
+    Object.entries(fullData(test).cards).map(([ref, { card }]) => {
+      const c = card[locale];
+      return [ref, c.type === "intro" ? `${stripMarkup(c.sk)} · ${stripMarkup(c.en)}` : c.title];
+    }),
+  );
+}
+

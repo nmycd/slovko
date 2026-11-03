@@ -20,11 +20,15 @@ export type Gloss = { sk: string; en: string };
  */
 export type Gap = { answers: string[]; anyOrder?: string[][]; loose?: boolean };
 
-/** A sentence with a gap: `cue` (a person, in brackets) and `base` (the word to change) stand before it. */
+/**
+ * A sentence with a gap: `cue` (a person, in brackets) and `base` (the word to change) stand
+ * before it; in a dialogue, `who` says the line, named at its start.
+ */
 export type GapItem = Gap & {
   before: string;
   after: string;
   cue?: string;
+  who?: string;
   base?: string;
   /** For a question about an underlined part: the sentence asked about. */
   sentence?: string;
@@ -65,9 +69,38 @@ export type FormField = Gap & { label: string; sentence: number; given?: true; r
 /** Right (0), wrong (1) or not in the text (2), and the sentence that settles it, or comes nearest. */
 export type TruthItem = { sk: string; answer: 0 | 1 | 2; sentence: number };
 
+/**
+ * Who says a line of a recording: the course's own voice, or the second voice (a woman's,
+ * for the other side of a dialogue).
+ */
+export type Voice = "main" | "second";
+
+/** A line of a recording: what's said, the name the transcript gives its speaker (none for an announcement), and the voice. */
+export type Line = { sk: string; who?: string; voice?: Voice };
+
+/**
+ * What a listening item plays, line after line. Its text is hidden until the task is
+ * checked; in exam mode it plays at most twice.
+ */
+export type Recording = Line[];
+
+/** A recording and a label to match it with (a letter of `options`). */
+export type MatchClip = { recording: Recording; answer: string; example?: true };
+
+/** A short recording and the questions on it, each answered with a word or a number typed in its gap. */
+export type GapClip = { letter: string; recording: Recording; items: GapItem[] };
+
+/** A statement about a recording: true (0) or false (1), and the line that settles it. */
+export type HeardItem = { sk: string; answer: 0 | 1; line: number; example?: true };
+
+/** A writing task's points, each a thing to check in your own text (in English, translated by `instruction`). */
+export type Criterion = { en: string; points: number };
+
 type SectionBase = {
-  /** The exam's number: "I", "XII.A". */
+  /** The exam's number: "I", "XII.A"; unique in the test (a test in parts: "R1", "L1", "W1"). */
   id: string;
+  /** The number the exam shows, when it isn't `id` ("1" for "R1"). */
+  label?: string;
   /** The task in Slovak, as the exam puts it, and in English. */
   task: string;
   taskEn: string;
@@ -89,14 +122,66 @@ export type Section = SectionBase &
     | { kind: "pick"; items: PickItem[] }
     | { kind: "truth"; header: [string, string][]; text: string[]; items: TruthItem[] }
     | { kind: "choice"; items: ChoiceItem[] }
+    /** A text (an e-mail: `header`; a dialogue: `speakers`), and questions on it with one answer each. */
+    | {
+        kind: "read";
+        header?: [string, string][];
+        text: string[];
+        speakers?: (string | null)[];
+        items: (ChoiceItem & { sentence: number })[];
+      }
+    /** Recordings, each matched to one of `options` (more options than recordings). */
+    | { kind: "listen-match"; options: { letter: string; text: string }[]; items: MatchClip[] }
+    /** Recordings, and questions on each answered by typing a word or a number. */
+    | { kind: "listen-gaps"; clips: GapClip[] }
+    /** Short recordings, each with the line that fits after it. */
+    | { kind: "listen-choice"; items: (ChoiceItem & { recording: Recording })[] }
+    /** One recording, and statements on it, true or false. */
+    | { kind: "listen-truth"; recording: Recording; items: HeardItem[] }
+    /**
+     * Write a text: describe a picture, or answer an e-mail. Marked by the learner against
+     * `criteria` (their points add up to the task's), with `model` to compare: no machine
+     * marks it.
+     */
+    | {
+        kind: "write";
+        /** Words, at least and at most. */
+        words: [number, number];
+        /** A course picture to describe ("lessonId#exerciseId", as in illustrations.json). */
+        picture?: string;
+        /** The e-mail to answer: its header and text. */
+        mail?: { header: [string, string][]; text: string[] };
+        /** The questions or points the text must answer, in Slovak. */
+        prompts: string[];
+        /** How the answer starts, written in already ("Na obrázku"). */
+        start?: string;
+        criteria: Criterion[];
+        /** A model answer, a sentence per item. */
+        model: string[];
+      }
   );
+
+/** A part of an exam with its own time: "Čítanie s porozumením a gramatika", 30 minutes. */
+export type Part = {
+  id: string;
+  /** As the exam heads it, in Slovak, and in English. */
+  title: string;
+  titleEn: string;
+  minutes: number;
+  /** Its sections, by id, in order. */
+  sections: string[];
+};
 
 export type ModelTest = {
   id: string;
   level: string;
   title: string;
-  /** Minutes the exam gives the written part. */
+  /** Minutes the exam gives the written part (a test in `parts`: their sum). */
   minutes: number;
+  /** An exam in timed parts, each on a page of its own (and in exam mode, timed). Without them, one page. */
+  parts?: Part[];
+  /** Not approved yet: dev-mode accounts only, marked Draft. */
+  draft?: boolean;
   sections: Section[];
   /**
    * Words the automatic look-up gets wrong: a token (lowercase, as written) and the card
@@ -124,4 +209,25 @@ export type TestCourseData = {
   words: Record<string, Ref>;
   /** Phrases the course teaches, as the test writes them (lowercase words, longest first): one link each. */
   phrases: { words: string[]; ref: Ref }[];
+};
+
+/** Where a card is taught (TestCard's `place`). */
+export type CardPlace = TestCard["place"];
+
+/** A card in one native language, as /api/test-card serves it when the page opens it. */
+export type LocaleCard = { place: CardPlace; card: IntroExercise | GrammarExercise; picture?: Illustration };
+
+/**
+ * What a test's page gets from the server, light: the words and phrases that link, where
+ * each card is taught, and only the cards its tasks' rules name in full (their titles are
+ * on the page). Every other card, and the labels the words show on hover, come from
+ * /api/test-card in the learner's language when needed.
+ */
+export type TestPageData = Omit<TestCourseData, "cards"> & {
+  /** The cards of the tasks' rules, in every native language. */
+  cards: Record<Ref, TestCard>;
+  /** Where every card a word or phrase points at is taught. */
+  places: Record<Ref, CardPlace>;
+  /** The pictures writing tasks describe, by their key ("lessonId#exerciseId"). */
+  pictures: Record<string, Illustration>;
 };

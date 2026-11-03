@@ -9,6 +9,7 @@ import {
   WORD_CLIPS,
 } from "@/lib/course";
 import { isElevenLabsConfigured } from "@/lib/elevenlabs";
+import { testLineVoices, voiceIdOf } from "@/lib/model-test/lines";
 import {
   generateAndCache,
   liveGenerationEnabled,
@@ -23,6 +24,7 @@ import {
 //   `v` only busts browser caches when the clips are made again)
 // GET /api/tts?text=je&in=…&style=a  (dev mode: the tile in one of `tileStyles`, no fallback)
 // GET /api/tts?text=ma&v=1  (a single word: its clip from a take of words said one at a time)
+// GET /api/tts?text=…&voice=second  (a line of a model test's recording, in the second voice)
 // Only course phrases are accepted, and a tile only in its own exercise; a draft reading
 // text only from the cache (`generate:audio --readings` fills it). Audio comes
 // from the Supabase Storage cache (filled ahead of time by `npm run generate:audio`); a
@@ -49,6 +51,15 @@ export async function GET(request: Request) {
     const clip = LESSON_TILE_STYLE && (await readCached(tileCachePath(exercise, ex.answers[0], text, LESSON_TILE_STYLE)));
     // Kept a week, not forever: a sentence that changes keeps its URL.
     if (clip) return audio(clip, "public, max-age=604800");
+  }
+
+  // A line of a model test's recording, in its voice: only from the cache, like a draft reading.
+  const voices = exercise === null ? testLineVoices.get(text) : undefined;
+  if (voices) {
+    const voice = params.get("voice") === "second" ? "second" : "main";
+    if (!voices.has(voice)) return Response.json({ error: "Unknown phrase" }, { status: 400 });
+    const clip = await readCachedAudio(text, voiceIdOf(voice));
+    return clip ? audio(clip, "public, max-age=31536000, immutable") : Response.json({ error: "Audio not available" }, { status: 503 });
   }
 
   if (!speakableSet.has(text)) {

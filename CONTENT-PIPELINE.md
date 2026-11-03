@@ -1048,9 +1048,10 @@ Then commit and push to `main`: Vercel deploys it. Commits are authored as
 
 ## Model tests (experiment)
 
-> **Experiment.** One test so far, `/test/a2` (October 2026), for dev-mode accounts
-> only; DEBT.md says how to undo it. If the owner keeps it, this becomes a stage
-> after a level's units. Expect the steps to change.
+> **Experiment.** `/test/a2` (October 2026), a one-page practice test, and the mock
+> exams in the official format (from November 2026: `/test/a2-mock-1`, a draft), for
+> dev-mode accounts only; DEBT.md says how to undo them. If the owner keeps them, this
+> becomes a stage after a level's units. Expect the steps to change.
 
 A long practice test at the end of a level, shaped like the written part of a real
 exam: the exam's tasks in its order, with the course's hints, every rule one click
@@ -1066,9 +1067,14 @@ is in `src/lib/model-test/` (data and lookups) and `src/components/model-test/`
 2. **A section per task** ([types.ts](src/lib/model-test/types.ts)): the exam's
    number (I … XII.B) and points, the task in Slovak as an exam words it plus the
    English (`task`, `taskEn`), and a short English `name` for the list of tasks
-   beside the page. Its `kind` is one of ten (notices, questions, form, story,
-   gaps, odd, compare, pick, truth, choice); a task of a new kind needs its view
-   in `model-test.tsx` and its scoring in `grade.ts`.
+   beside the page (a test in parts numbers tasks per part: id "R1", `label` "1").
+   Its `kind` is one of sixteen: notices, questions, form, story, gaps, odd,
+   compare, pick, truth, choice; `read` (a text or dialogue with questions);
+   `listen-match`, `listen-gaps`, `listen-choice`, `listen-truth` (recordings:
+   lines, each with its speaker and voice); `write` (a picture or an e-mail, marked
+   by the learner against `criteria`, with a `model` answer). A task of a new kind
+   needs its view in `model-test.tsx`, its scoring in `grade.ts`, and its Slovak in
+   `slovakTexts` (resolve.ts) and the check script.
 3. **The items, our own**, in the test's file (A2:
    [a2.ts](src/lib/model-test/a2.ts)). Slovko's cast and storyline (A2:
    `research/a2-plan/story.md`), and only the level's grammar and words, in the
@@ -1095,10 +1101,12 @@ is in `src/lib/model-test/` (data and lookups) and `src/components/model-test/`
 
    Read the list of links: a word on a card for another sense (platíte on
    "Platí!", agreed) is a `pointers` entry.
-5. **The page**: a route per test (A2:
-   [src/app/test/a2/page.tsx](src/app/test/a2/page.tsx)), linked from the
-   practice card's dev-only row in `learn-frame.tsx`; add the test to
-   `scripts/model-test-check.ts`. Note it in DEBT.md beside the A2 test.
+5. **The page**: register the test in
+   [tests.ts](src/lib/model-test/tests.ts); `/test/<id>`
+   ([src/app/test/[id]/page.tsx](src/app/test/[id]/page.tsx)) serves it, and the
+   checks read it (`model-test:check -- <id>`). Link it from the practice card's
+   dev-only rows in `learn-frame.tsx`; note it in DEBT.md. `draft: true` keeps it to
+   dev-mode accounts; without it, whoever has the course (bought, or Premium) opens it.
 6. **Check it on a production build.** Lessons and the test need an account where
    Supabase is set up, so build a copy of the repo with an empty
    `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (guest mode) and, in that copy only,
@@ -1111,6 +1119,35 @@ is in `src/lib/model-test/` (data and lookups) and `src/components/model-test/`
 
 A change to the course can take a test's word off its card (an intro card removed
 or moved) or give it one: `npm run -s model-test:check` after it.
+
+### Mock exams
+
+A mock copies an official exam's **format only**: its parts, task kinds, item counts,
+points and times, written down in our own words as a format sheet (A2:
+`research/test-prep/a2-format-sheet.md`, local). Writers get the format sheet, never
+the official papers or the notes on them (`official-test-materials/`,
+`research/test-prep/`). Every text, scenario, recording and item is new.
+
+- **Parts** (`parts` on the test): each on a page of its own. The page asks once how
+  to take the test: **practice** (each task checked on its own, hints, word links and
+  rules, no clock) or **exam** (each part starts its clock; no hints, links or rules
+  until the part is handed in, at the end or when time is up; glosses stay; a
+  recording plays twice at most). Handed in, a part shows like a checked practice part.
+- **Recordings** are lines with a speaker (`who`) and a voice: the course's, or
+  `voice: "second"`, the owner's second voice (a woman's,
+  `ELEVENLABS_SECOND_VOICE_ID`, default in `elevenlabs.ts`). /api/tts serves a test's
+  lines from the cache only (src/lib/model-test/lines.ts), so until they're voiced
+  the browser's voice reads them. Voicing them costs money: ask the owner, then
+  `npm run generate:audio -- --tests --dry-run` for the characters and
+  `npm run generate:audio -- --tests --budget <n>`. `--prune` keeps them.
+- **Writing** is marked by the learner: the criteria (English, through
+  `instructions.ts` like the tasks, with their points) and a model answer of the
+  right length in taught words. No machine marks it yet (an LLM grader is a later
+  pilot). A writing task's picture is an existing course picture (`picture`:
+  "lessonId#exerciseId"), so a mock costs no pictures.
+- **Light page**: the page carries where each card is taught and the rules' cards;
+  every other card, and the words' hover labels, come from `/api/test-card` in the
+  learner's language when needed.
 
 ## Automatic
 

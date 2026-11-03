@@ -1,6 +1,6 @@
 // Grading a model test. Client-safe: the page grades as the learner checks each task.
 import { stripDiacritics } from "@/lib/answers";
-import type { Gap, Ref, Section } from "./types";
+import type { Gap, GapItem, Ref, Section } from "./types";
 
 /** A typed answer or a chosen option ("D", or an index), by item key. */
 export type Answers = Record<string, string | number>;
@@ -85,21 +85,54 @@ export function sectionUnits(section: Section): Unit[] {
     case "choice":
     case "pick":
     case "truth":
+    case "read":
+    case "listen-match":
+    case "listen-choice":
+    case "listen-truth":
       return section.items.flatMap((item, i) =>
         "example" in item && item.example ? [] : [{ key: key(i), verdict: (a: Answers) => picked(a[key(i)] === item.answer) }],
       );
+    case "listen-gaps":
+      return clipItems(section).flatMap((item, i) =>
+        item.example ? [] : [{ key: key(i), verdict: (a: Answers) => gradeGap(a[key(i)], item) }],
+      );
+    case "write":
+      // Marked by the learner, criterion by criterion (`criterionKey`), not here.
+      return [];
   }
 }
 
-/** Points right of the section's points. */
+/** A listening task's questions, every clip's in order: their keys are `${id}:${index}` in this list. */
+export const clipItems = (section: Extract<Section, { kind: "listen-gaps" }>): GapItem[] => section.clips.flatMap((c) => c.items);
+
+/** Where a writing task keeps a criterion the learner ticked ("1"), and their text. */
+export const criterionKey = (section: Section, i: number) => `${section.id}:c${i}`;
+export const textKey = (section: Section) => `${section.id}:text`;
+
+/** Points right of the section's points: a writing task's, the points of the criteria the learner ticked. */
 export function sectionScore(section: Section, answers: Answers): { right: number; total: number } {
+  if (section.kind === "write") {
+    const total = section.criteria.reduce((n, c) => n + c.points, 0);
+    const right = section.criteria.reduce((n, c, i) => n + (answers[criterionKey(section, i)] ? c.points : 0), 0);
+    return { right, total };
+  }
   const units = sectionUnits(section);
   return { right: units.filter((u) => u.verdict(answers) !== "wrong").length, total: units.length };
 }
 
+/** The words of a text, as a word counter counts them (numbers too). */
+export const wordCount = (text: string) => (text.match(/[\p{L}\p{N}]+(?:[-'’][\p{L}\p{N}]+)*/gu) ?? []).length;
+
 /** The grammar cards a section's items test (not its examples'), each once, in order. */
 export function sectionRules(section: Section): Ref[] {
-  const items = section.kind === "form" ? section.fields : section.items;
+  const items =
+    section.kind === "form"
+      ? section.fields
+      : section.kind === "listen-gaps"
+        ? clipItems(section)
+        : section.kind === "write"
+          ? []
+          : section.items;
   return [
     ...new Set(
       items.flatMap((item) => {

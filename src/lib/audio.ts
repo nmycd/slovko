@@ -10,16 +10,19 @@ import { createStore } from "@/lib/store";
 /**
  * A clip to play: a course phrase, or a word tile `in` its exercise
  * ("u3-l1#build-kde-je"), which plays the word as cut from that exercise's sentence;
- * in dev mode, in one of the `style`s compared.
+ * in dev mode, in one of the `style`s compared. Or a line of a model test's recording in
+ * the second voice (a woman's).
  */
-export type Clip = string | { text: string; in: string; style?: TileStyle };
+export type Clip = string | { text: string; in: string; style?: TileStyle } | { text: string; voice: "second" };
 
 const query = (clip: Clip) =>
   typeof clip === "string"
     ? // A single word's clip may be made again: its version keeps browsers from holding an old one.
       `text=${encodeURIComponent(clip)}` + (isBareWord(clip) ? `&v=${WORD_CLIPS_VERSION}` : "")
-    : `text=${encodeURIComponent(clip.text)}&in=${encodeURIComponent(clip.in)}&v=${TILE_CLIPS_VERSION}` +
-      (clip.style ? `&style=${clip.style}` : "");
+    : "voice" in clip
+      ? `text=${encodeURIComponent(clip.text)}&voice=${clip.voice}`
+      : `text=${encodeURIComponent(clip.text)}&in=${encodeURIComponent(clip.in)}&v=${TILE_CLIPS_VERSION}` +
+        (clip.style ? `&style=${clip.style}` : "");
 
 /** Object URLs of loaded clips, by query. */
 const urls = new Map<string, Promise<string | null>>();
@@ -186,7 +189,7 @@ export async function playSlovak(clip: Clip, { slow = false } = {}) {
     }
   }
   // A style compared in dev mode has no stand-in: the browser's voice would pass for it.
-  if (typeof clip !== "string" && clip.style) return ended();
+  if (typeof clip !== "string" && "style" in clip && clip.style) return ended();
   if (playId === generation) speakWithBrowser(text, slow, ended);
 }
 

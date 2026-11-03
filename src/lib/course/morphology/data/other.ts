@@ -76,6 +76,7 @@ devätnásť numeral
 dvanásť numeral
 dvadsať numeral
 dvadsaťpäť numeral
+dvadsaťosem numeral
 dvesto numeral
 dvetisíc numeral
 ešte particle

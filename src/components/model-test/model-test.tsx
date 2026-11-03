@@ -7,26 +7,50 @@ import { useApp } from "@/components/app-provider";
 import { BookIcon, CheckIcon, CloseIcon, EyeIcon, EyeOffIcon } from "@/components/icons";
 import { Ghost, GlossWord, glossRuns } from "@/components/lesson/exercises";
 import { Step } from "@/components/lesson/lesson-player";
+import { playSlovak, stopSlovak, useSlovakPlaying, type Clip } from "@/lib/audio";
 import { stripMarkup } from "@/lib/course/helpers";
-import { gradeGap, sectionRules, sectionScore, sectionUnits, type Answers, type Verdict } from "@/lib/model-test/grade";
+import { isCourseId } from "@/lib/course/courses";
+import {
+  clipItems,
+  criterionKey,
+  gradeGap,
+  sectionRules,
+  sectionScore,
+  sectionUnits,
+  textKey,
+  wordCount,
+  type Answers,
+  type Verdict,
+} from "@/lib/model-test/grade";
 import { instruction } from "@/lib/model-test/instructions";
 import type {
   ChoiceItem,
   Gap,
   GapItem,
   Gloss,
+  Line,
+  LocaleCard,
   ModelTest,
+  Part,
+  Recording,
   Ref,
   Section,
-  TestCourseData,
+  TestPageData,
 } from "@/lib/model-test/types";
 
-// A model test (an experiment, dev mode only; see DEBT.md): every task of an exam's
-// written part on one long page. Each task is checked on its own, or the whole test at
-// the end. Hints: a typed answer's word blocks (the writing exercises' Ghost), an option
-// ruled out, the sentence that answers, a nudge. Grammar cards open over the page from a
-// task's rules and from a checked item; a word the course teaches opens the card that
-// teaches it; a word it doesn't is highlighted with its meaning (as in graded reading).
+// A model test (an experiment, dev mode only; see DEBT.md): an exam's written part, task by
+// task. A test in parts (the mock exams) shows a part at a time, in one of two modes:
+// practice, where each task is checked on its own and hints, word links and rules help;
+// or exam, where each part runs against its clock with none of that (glosses stay, and a
+// recording plays twice at most) until it's handed in, and then shows like a checked
+// practice part. Hints: a typed answer's word blocks (the writing exercises' Ghost), an
+// option ruled out, the sentence that answers, a nudge. Grammar cards open over the page
+// from a task's rules and from a checked item; a word the course teaches opens the card
+// that teaches it (fetched when opened); a word it doesn't is highlighted with its
+// meaning (as in graded reading). A writing task is marked by the learner, criterion by
+// criterion, against a model answer.
+
+type Mode = "practice" | "exam";
 
 type TestState = {
   answers: Answers;
@@ -34,19 +58,36 @@ type TestState = {
   checked: Record<string, boolean>;
   /** Hints shown, by item key (false once hidden again: it still counts as used). */
   hints: Record<string, boolean>;
+  /** A test in parts: practice or exam, once chosen. */
+  mode?: Mode;
+  /** The part on screen, by id. */
+  part?: string;
+  /** When each part's time started (exam mode), in ms since 1970. */
+  started?: Record<string, number>;
+  /** How often each recording was played, by its item key. */
+  plays?: Record<string, number>;
 };
 
 const EMPTY: TestState = { answers: {}, checked: {}, hints: {} };
 
+/** A text box with the focus, for the accent keys. */
+type Focused = { key: string; input: HTMLInputElement | HTMLTextAreaElement };
+
 type Ctx = {
-  course: TestCourseData;
+  course: TestPageData;
+  /** What each card teaches, in the learner's language ("ochutnať · to taste"), once loaded. */
+  labels: Record<Ref, string>;
   glosses: Gloss[];
   state: TestState;
+  /** An exam part not handed in yet: no hints, links or rules, and recordings play twice at most. */
+  exam: boolean;
   setAnswer: (key: string, value: string | number) => void;
   toggleHint: (key: string) => void;
   openCard: (ref: Ref) => void;
   /** A text box took the focus (or lost it: null), for the accent keys. */
-  onGapFocus: (gap: { key: string; input: HTMLInputElement } | null) => void;
+  onGapFocus: (gap: Focused | null) => void;
+  /** A recording started playing. */
+  played: (key: string) => void;
 };
 
 const TestContext = createContext<Ctx | null>(null);
@@ -72,25 +113,31 @@ const FRAME = "mx-auto max-w-3xl px-4";
 const BODY =
   "mx-auto flex max-w-3xl gap-3 px-4 min-[52rem]:grid min-[52rem]:max-w-none min-[52rem]:grid-cols-[1fr_minmax(0,48rem)_1fr] min-[52rem]:gap-0 min-[52rem]:px-0";
 
-/** How many of a section's items have an answer (a set of three, its first). */
+/** How many of a section's items have an answer (a set of three, its first; a writing task, its text). */
 function answeredCount(section: Section, answers: Answers): number {
+  if (section.kind === "write") return wordCount(String(answers[textKey(section)] ?? "")) > 0 ? 1 : 0;
   return sectionUnits(section).filter((u) => {
     const a = answers[u.key] ?? answers[`${u.key}:0`];
     return a !== undefined && a !== "";
   }).length;
 }
 
-/** The test page: only dev-mode accounts (every tester during the tester phase) see it. */
-export function ModelTestPage({ test, course }: { test: ModelTest; course: TestCourseData }) {
-  const { ready, authKnown, dev } = useApp();
+/**
+ * The test page. A draft only for dev-mode accounts (every tester during the tester
+ * phase); a finished test also for whoever has its course (bought, or with Premium).
+ */
+export function ModelTestPage({ test, course }: { test: ModelTest; course: TestPageData }) {
+  const { ready, authKnown, dev, hasCourse, t } = useApp();
   if (!ready || !authKnown) return <div className="min-h-dvh" />;
-  if (!dev) {
+  const level = test.level.toLowerCase();
+  const open = dev || (!test.draft && isCourseId(level) && hasCourse(level));
+  if (!open) {
     return (
       <div className="mx-auto max-w-xl px-4 py-24 text-center">
-        <h1 className="text-2xl">Not available</h1>
-        <p className="mt-2 text-muted">This test is an experiment that only testers can open.</p>
-        <Link href="/learn" className="btn btn-ok mt-6">
-          Back to the course
+        <h1 className="text-2xl">{t(test.draft ? "test.closed.title" : "test.locked.title")}</h1>
+        <p className="mt-2 text-muted">{t(test.draft ? "test.closed.body" : "test.locked.body", { level: test.level })}</p>
+        <Link href={test.draft ? "/learn" : "/pricing"} className="btn btn-ok mt-6">
+          {t(test.draft ? "test.closed.back" : "test.locked.cta")}
         </Link>
       </div>
     );
@@ -98,7 +145,11 @@ export function ModelTestPage({ test, course }: { test: ModelTest; course: TestC
   return <TestBody test={test} course={course} />;
 }
 
-function TestBody({ test, course }: { test: ModelTest; course: TestCourseData }) {
+/** A part's tasks all checked: handed in (exam mode), or done (practice). */
+const handedIn = (part: Part, state: TestState) => part.sections.every((id) => state.checked[id]);
+
+function TestBody({ test, course }: { test: ModelTest; course: TestPageData }) {
+  const { locale, t } = useApp();
   // Answers stay on this device, so a look at a card in a lesson loses nothing.
   const [state, setState] = useState<TestState>(() => {
     try {
@@ -114,19 +165,29 @@ function TestBody({ test, course }: { test: ModelTest; course: TestCourseData })
     } catch {}
   }, [state, test.id]);
 
+  // What each card teaches, in the learner's language: the words' labels on hover.
+  const [labels, setLabels] = useState<Record<Ref, string>>({});
+  useEffect(() => {
+    let live = true;
+    fetch(`/api/test-card?test=${encodeURIComponent(test.id)}&locale=${locale}`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((body: { labels?: Record<Ref, string> } | null) => live && body?.labels && setLabels(body.labels))
+      .catch(() => {});
+    return () => {
+      live = false;
+    };
+  }, [test.id, locale]);
+
   const [card, setCard] = useState<Ref | null>(null);
-  const [gap, setGap] = useState<{ key: string; input: HTMLInputElement } | null>(null);
+  const [gap, setGap] = useState<Focused | null>(null);
   const glosses = useMemo(() => test.sections.flatMap((s) => s.glosses ?? []), [test]);
 
-  const ctx: Ctx = {
-    course,
-    glosses,
-    state,
-    setAnswer: (key, value) => setState((s) => ({ ...s, answers: { ...s.answers, [key]: value } })),
-    toggleHint: (key) => setState((s) => ({ ...s, hints: { ...s.hints, [key]: !s.hints[key] } })),
-    openCard: setCard,
-    onGapFocus: setGap,
-  };
+  const parts = test.parts;
+  const part = parts ? (parts.find((p) => p.id === state.part) ?? parts[0]) : undefined;
+  const mode: Mode | undefined = parts ? state.mode : "practice";
+  // The part whose clock runs: started in exam mode, not handed in.
+  const running = mode === "exam" ? parts?.find((p) => state.started?.[p.id] && !handedIn(p, state)) : undefined;
+  const exam = mode === "exam" && !!part && !handedIn(part, state);
 
   const check = (ids: string[]) =>
     setState((s) => ({ ...s, checked: { ...s.checked, ...Object.fromEntries(ids.map((id) => [id, true])) } }));
@@ -134,71 +195,292 @@ function TestBody({ test, course }: { test: ModelTest; course: TestCourseData })
     setState((s) => {
       const mine = (key: string) => key.startsWith(`${section.id}:`);
       const keep = <T,>(record: Record<string, T>) => Object.fromEntries(Object.entries(record).filter(([k]) => !mine(k)));
-      return { answers: keep(s.answers), hints: keep(s.hints), checked: { ...s.checked, [section.id]: false } };
+      return { ...s, answers: keep(s.answers), hints: keep(s.hints), checked: { ...s.checked, [section.id]: false } };
     });
+  const showPart = (id: string) => {
+    setState((s) => ({ ...s, part: id }));
+    window.scrollTo({ top: 0 });
+  };
 
-  const scores = test.sections.map((s) => ({ section: s, ...sectionScore(s, state.answers), checked: !!state.checked[s.id] }));
-  const right = scores.filter((s) => s.checked).reduce((n, s) => n + s.right, 0);
-  const total = scores.reduce((n, s) => n + s.total, 0);
+  // Time's up: the running part is handed in as it stands.
+  const runningId = running?.id;
+  const runningEnd = running && state.started![running.id] + running.minutes * 60_000;
+  useEffect(() => {
+    if (!runningId || !runningEnd) return;
+    const ids = parts!.find((p) => p.id === runningId)!.sections;
+    const timer = setTimeout(() => check(ids), Math.max(0, runningEnd - Date.now()));
+    return () => clearTimeout(timer);
+  }, [runningId, runningEnd, parts]);
+
+  const ctx: Ctx = {
+    course,
+    labels,
+    glosses,
+    state,
+    exam,
+    setAnswer: (key, value) => setState((s) => ({ ...s, answers: { ...s.answers, [key]: value } })),
+    toggleHint: (key) => setState((s) => ({ ...s, hints: { ...s.hints, [key]: !s.hints[key] } })),
+    openCard: setCard,
+    onGapFocus: setGap,
+    played: (key) => setState((s) => ({ ...s, plays: { ...s.plays, [key]: (s.plays?.[key] ?? 0) + 1 } })),
+  };
+
+  const shown = part ? test.sections.filter((s) => part.sections.includes(s.id)) : test.sections;
+  const score = (sections: Section[]) =>
+    sections.map((s) => ({ section: s, ...sectionScore(s, state.answers), checked: !!state.checked[s.id] }));
+  const scores = score(shown);
+  const all = score(test.sections);
+  const right = all.filter((s) => s.checked).reduce((n, s) => n + s.right, 0);
+  const total = all.reduce((n, s) => n + s.total, 0);
   const hintsUsed = Object.keys(state.hints).length;
+  const started = !part || mode === "practice" || !!state.started?.[part.id];
+  const next = part && parts![parts!.indexOf(part) + 1];
 
   return (
     <TestContext.Provider value={ctx}>
       <div className="min-h-dvh pb-28">
         <header data-test-header className="sticky top-0 z-30 border-b border-border bg-bg">
           <div className={`flex items-center gap-3 pt-3 pb-2 ${FRAME}`}>
-            <Link href="/learn/a2" aria-label="Close" className="shrink-0 text-muted hover:text-text">
+            <Link href={`/learn/${test.level.toLowerCase()}`} aria-label={t("test.close")} className="shrink-0 text-muted hover:text-text">
               <CloseIcon size={28} />
             </Link>
             <div className="min-w-0 flex-1">
               <p className="flex items-center gap-2 text-xs font-semibold text-muted">
-                Slovak {test.level} · model test
+                {t(parts ? "test.kicker.mock" : "test.kicker", { level: test.level })}
                 <span className="rounded-full bg-gold/25 px-2 py-0.5 text-[0.7rem] tracking-wide text-[var(--gold-dark)] uppercase">
-                  Experiment
+                  {t(test.draft ? "test.draft" : "test.experiment")}
                 </span>
               </p>
               <p className="truncate font-serif text-lg leading-tight">{test.title}</p>
             </div>
+            {runningEnd && <Countdown end={runningEnd} />}
           </div>
-          {/* Full, as at the end of a lesson: the test's own progress is in the list of tasks. */}
-          <div className={`pb-3 ${FRAME}`}>
-            <div className="h-2.5 overflow-hidden rounded-full bg-locked">
-              <div className="h-full w-full rounded-full bg-lichen" />
+          {parts && mode ? (
+            <PartTabs parts={parts} current={part!} state={state} locked={running} onPick={showPart} />
+          ) : (
+            // Full, as at the end of a lesson: the test's own progress is in the list of tasks.
+            <div className={`pb-3 ${FRAME}`}>
+              <div className="h-2.5 overflow-hidden rounded-full bg-locked">
+                <div className="h-full w-full rounded-full bg-lichen" />
+              </div>
             </div>
-          </div>
+          )}
         </header>
 
-        <div className={BODY}>
-          <aside className="w-11 shrink-0 min-[52rem]:col-start-1 min-[52rem]:row-start-1 min-[52rem]:justify-self-center xl:w-52">
-            <TaskRail scores={scores} answers={state.answers} right={right} total={total} />
-          </aside>
-          <main className="min-w-0 flex-1 min-[52rem]:col-start-2 min-[52rem]:row-start-1 min-[52rem]:px-4">
-            <Intro test={test} hintsUsed={hintsUsed} />
-            {test.sections.map((section) => (
-              <SectionCard
-                key={section.id}
-                section={section}
-                checked={!!state.checked[section.id]}
-                onCheck={() => check([section.id])}
-                onRetry={() => retry(section)}
-              />
-            ))}
-            <Summary
-              scores={scores}
-              right={right}
-              total={total}
-              hintsUsed={hintsUsed}
-              onCheckAll={() => check(test.sections.map((s) => s.id))}
-              onReset={() => {
-                if (window.confirm("Clear every answer and start again?")) setState(EMPTY);
-              }}
+        {parts && !mode ? (
+          <div className={FRAME}>
+            <ModeChooser test={test} onPick={(m) => setState((s) => ({ ...s, mode: m, part: parts[0].id }))} />
+          </div>
+        ) : !started ? (
+          <div className={FRAME}>
+            <PartStart
+              part={part!}
+              onStart={() => setState((s) => ({ ...s, started: { ...s.started, [part!.id]: Date.now() } }))}
             />
-          </main>
-        </div>
+          </div>
+        ) : (
+          <div className={BODY}>
+            <aside className="w-11 shrink-0 min-[52rem]:col-start-1 min-[52rem]:row-start-1 min-[52rem]:justify-self-center xl:w-52">
+              <TaskRail scores={scores} answers={state.answers} right={right} total={total} />
+            </aside>
+            <main className="min-w-0 flex-1 min-[52rem]:col-start-2 min-[52rem]:row-start-1 min-[52rem]:px-4">
+              {part ? <PartIntro part={part} mode={mode!} hintsUsed={hintsUsed} /> : <Intro test={test} hintsUsed={hintsUsed} />}
+              {shown.map((section) => (
+                <SectionCard
+                  key={section.id}
+                  section={section}
+                  checked={!!state.checked[section.id]}
+                  onCheck={() => check([section.id])}
+                  onRetry={() => retry(section)}
+                />
+              ))}
+              {part && exam && <HandIn part={part} scores={scores} onHandIn={() => check(part.sections)} />}
+              {part && next && !exam && (
+                <div className="mt-10 flex justify-end">
+                  <button type="button" onClick={() => showPart(next.id)} className="btn btn-ok" disabled={!!running && running !== next}>
+                    {t("test.nextPart", { title: next.title })}
+                  </button>
+                </div>
+              )}
+              <Summary
+                test={test}
+                scores={all}
+                right={right}
+                total={total}
+                hintsUsed={hintsUsed}
+                onCheckAll={mode === "practice" ? () => check(shown.map((s) => s.id)) : undefined}
+                onReset={() => {
+                  if (window.confirm(t("test.resetConfirm"))) setState(EMPTY);
+                }}
+              />
+            </main>
+          </div>
+        )}
       </div>
       {gap && <AccentKeys gap={gap} />}
-      {card && <CardSheet cardRef={card} onClose={() => setCard(null)} />}
+      {card && <CardSheet testId={test.id} cardRef={card} onClose={() => setCard(null)} />}
     </TestContext.Provider>
+  );
+}
+
+/** The time a running part has left, counting down to `end` (ms since 1970). */
+function Countdown({ end }: { end: number }) {
+  const { t } = useApp();
+  const [now, setNow] = useState(() => Date.now());
+  useEffect(() => {
+    const timer = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(timer);
+  }, []);
+  const left = Math.max(0, Math.ceil((end - now) / 1000));
+  const clock = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, "0")}`;
+  return (
+    <p
+      role="timer"
+      aria-label={t("test.timeLeft", { time: clock })}
+      className={`shrink-0 rounded-lg px-2.5 py-1 font-mono text-lg font-semibold tabular-nums ${
+        left < 300 ? "bg-bad-soft text-bad-dark" : "bg-surface text-text"
+      }`}
+    >
+      {clock}
+    </p>
+  );
+}
+
+/** The parts as tabs under the header; while one runs (exam mode), the others wait. */
+function PartTabs({
+  parts,
+  current,
+  state,
+  locked,
+  onPick,
+}: {
+  parts: Part[];
+  current: Part;
+  state: TestState;
+  locked?: Part;
+  onPick: (id: string) => void;
+}) {
+  const { t, locale } = useApp();
+  return (
+    <nav aria-label={t("test.parts")} className={`flex gap-1 overflow-x-auto pb-2 [scrollbar-width:none] ${FRAME}`}>
+      {parts.map((p, i) => {
+        const done = handedIn(p, state);
+        return (
+          <button
+            key={p.id}
+            type="button"
+            aria-current={p === current ? "page" : undefined}
+            disabled={!!locked && locked !== p}
+            onClick={() => onPick(p.id)}
+            className={`shrink-0 rounded-lg px-3 py-1.5 text-left text-sm transition-colors disabled:opacity-40 ${
+              p === current ? "bg-brand-soft font-semibold text-brand" : "text-muted hover:bg-surface"
+            }`}
+          >
+            <span className="mr-1.5 font-bold">{i + 1}</span>
+            {instruction(p.titleEn, locale)}
+            <span className="ml-1.5 text-xs">{done ? "✓" : t("test.minutes", { n: p.minutes })}</span>
+          </button>
+        );
+      })}
+    </nav>
+  );
+}
+
+/** A test in parts, before it starts: what it is, and the two ways to take it. */
+function ModeChooser({ test, onPick }: { test: ModelTest; onPick: (mode: Mode) => void }) {
+  const { t, locale } = useApp();
+  const parts = test.parts!;
+  const points = (p: Part) =>
+    test.sections.filter((s) => p.sections.includes(s.id)).reduce((n, s) => n + sectionScore(s, {}).total, 0);
+  return (
+    <section className="card mt-6 p-5 sm:p-6">
+      <h1 className="text-2xl sm:text-3xl">{test.title}</h1>
+      <p className="mt-2 text-muted">{t("test.mock.about", { level: test.level, minutes: test.minutes })}</p>
+      <ol className="mt-4 space-y-1.5">
+        {parts.map((p, i) => (
+          <li key={p.id} className="flex items-baseline gap-3">
+            <span className="w-5 shrink-0 text-right font-semibold text-muted">{i + 1}.</span>
+            <span className="min-w-0 flex-1">
+              <span lang="sk" className="font-serif text-lg">
+                {p.title}
+              </span>
+              <span className="ml-2 text-sm text-muted">{instruction(p.titleEn, locale)}</span>
+            </span>
+            <span className="shrink-0 text-sm text-muted">
+              {t("test.minutes", { n: p.minutes })} · {t("test.points", { n: points(p) })}
+            </span>
+          </li>
+        ))}
+      </ol>
+      <div className="mt-6 grid gap-3 sm:grid-cols-2">
+        <button type="button" onClick={() => onPick("practice")} className="tile flex flex-col items-start gap-1 p-4 text-left">
+          <span className="font-semibold">{t("test.mode.practice")}</span>
+          <span className="text-sm text-muted">{t("test.mode.practiceBody")}</span>
+        </button>
+        <button type="button" onClick={() => onPick("exam")} className="tile flex flex-col items-start gap-1 p-4 text-left">
+          <span className="font-semibold">{t("test.mode.exam")}</span>
+          <span className="text-sm text-muted">{t("test.mode.examBody")}</span>
+        </button>
+      </div>
+      <p className="mt-4 text-xs text-muted">{t("test.mock.ours")}</p>
+    </section>
+  );
+}
+
+/** An exam part before its clock starts. */
+function PartStart({ part, onStart }: { part: Part; onStart: () => void }) {
+  const { t, locale } = useApp();
+  return (
+    <section className="card mt-6 p-5 text-center sm:p-6">
+      <p lang="sk" className="font-serif text-2xl">
+        {part.title}
+      </p>
+      <p className="mt-1 text-muted">{instruction(part.titleEn, locale)}</p>
+      <p className="mt-4">{t("test.part.startBody", { n: part.minutes })}</p>
+      <button type="button" onClick={onStart} className="btn btn-ok mt-6">
+        {t("test.part.start", { n: part.minutes })}
+      </button>
+    </section>
+  );
+}
+
+/** A part's heading over its tasks, and in practice mode what the page's marks mean. */
+function PartIntro({ part, mode, hintsUsed }: { part: Part; mode: Mode; hintsUsed: number }) {
+  const { t, locale } = useApp();
+  const { exam } = useTest();
+  return (
+    <section className="card mt-6 p-5 sm:p-6">
+      <h1 lang="sk" className="font-serif text-2xl sm:text-3xl">
+        {part.title}
+      </h1>
+      <p className="mt-1 text-muted">
+        {instruction(part.titleEn, locale)} · {t("test.minutes", { n: part.minutes })} ·{" "}
+        {t(mode === "exam" ? "test.mode.exam" : "test.mode.practice")}
+      </p>
+      {exam ? <p className="mt-3 text-sm">{t("test.examNote")}</p> : <Legend hintsUsed={hintsUsed} />}
+    </section>
+  );
+}
+
+/** The end of an exam part: how much is answered, and handing it in. */
+function HandIn({ part, scores, onHandIn }: { part: Part; scores: Score[]; onHandIn: () => void }) {
+  const { t } = useApp();
+  const { state } = useTest();
+  const answered = scores.reduce((n, s) => n + Math.min(answeredCount(s.section, state.answers), s.total), 0);
+  const items = scores.reduce((n, s) => n + (s.section.kind === "write" ? 1 : s.total), 0);
+  return (
+    <section className="card mt-12 flex flex-wrap items-center gap-4 p-5 sm:p-6">
+      <p className="text-muted">{t("test.answered", { n: answered, total: items })}</p>
+      <button
+        type="button"
+        onClick={() => {
+          if (answered >= items || window.confirm(t("test.handInConfirm"))) onHandIn();
+        }}
+        className="btn btn-ok ml-auto"
+      >
+        {t("test.handIn", { title: part.title })}
+      </button>
+    </section>
   );
 }
 
@@ -303,6 +585,7 @@ function useRailDot(
  * tasks (useRailDot). Below xl it's slim: the score, the track and the task numbers.
  */
 function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers: Answers; right: number; total: number }) {
+  const { t } = useApp();
   const sectionIds = scores.map((s) => s.section.id).join(" ");
   const ids = useMemo(() => [...sectionIds.split(" "), "result"], [sectionIds]);
   const list = useRef<HTMLOListElement>(null);
@@ -328,9 +611,9 @@ function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers:
     </li>
   );
   return (
-    <nav aria-label="Tasks" className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto py-4 [scrollbar-width:none] xl:py-6">
+    <nav aria-label={t("test.tasks")} className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto py-4 [scrollbar-width:none] xl:py-6">
       <div className="mb-3 pl-4 xl:pl-6">
-        <p className="hidden text-xs font-semibold tracking-wide text-muted uppercase xl:block">Skóre · Score</p>
+        <p className="hidden text-xs font-semibold tracking-wide text-muted uppercase xl:block">{t("test.score")}</p>
         <p className="leading-tight font-semibold text-brand xl:text-2xl">
           {right}
           <span className="block text-[0.65rem] font-normal text-muted xl:inline xl:text-base"> / {total}</span>
@@ -355,14 +638,20 @@ function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers:
                   <span className="bg-bad/40" style={{ flexGrow: total - right }} />
                 </>
               ),
-              section.id,
+              section.label ?? section.id,
               section.name,
               checked ? (
                 <span className={`font-semibold ${right === total ? "text-ok-dark" : ""}`}>
                   {right}/{total}
                 </span>
+              ) : section.kind === "write" ? (
+                <span className="text-muted">
+                  {t("test.wordsShort", { n: wordCount(String(answers[textKey(section)] ?? "")) })}
+                </span>
               ) : (
-                <span className="text-muted">{answered ? `${answered} of ${total}` : `${total} pts`}</span>
+                <span className="text-muted">
+                  {answered ? t("test.answeredShort", { n: answered, total }) : t("test.points", { n: total })}
+                </span>
               ),
             );
           })}
@@ -370,7 +659,7 @@ function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers:
             scores.length,
             null,
             <span className="text-muted">=</span>,
-            "Výsledok",
+            t("test.result"),
             <span className="font-semibold text-brand">
               {right}/{total}
             </span>,
@@ -382,44 +671,49 @@ function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers:
 }
 
 function Intro({ test, hintsUsed }: { test: ModelTest; hintsUsed: number }) {
+  const { t } = useApp();
   // XII.A and XII.B are one task.
   const tasks = new Set(test.sections.map((s) => s.id.split(".")[0])).size;
+  const points = test.sections.reduce((n, s) => n + sectionScore(s, {}).total, 0);
   return (
     <section className="card mt-6 p-5 sm:p-6">
       <h1 className="text-2xl sm:text-3xl">{test.title}</h1>
-      <p className="mt-2 text-muted">
-        The written part of an A2 exam, task by task: {tasks} tasks, 100 points, about {test.minutes} minutes.
-        Check each task when you&apos;re done with it, or the whole test at the end. Your answers stay on this device.
-      </p>
-      <ul className="mt-4 space-y-2 text-sm">
-        <li className="flex items-baseline gap-3">
-          <span className="shrink-0 rounded-sm bg-gold/25 px-1 font-serif text-base underline decoration-gold decoration-dotted decoration-2 underline-offset-4">
-            slovo
-          </span>
-          Not in the course yet: point at it or tap it for its meaning.
-        </li>
-        <li className="flex items-baseline gap-3">
-          <span className="shrink-0 font-serif text-base underline decoration-muted decoration-dotted underline-offset-4">slovo</span>
-          Taught in the course: tap any word to open the card that teaches it.
-        </li>
-        <li className="flex items-baseline gap-3">
-          <span className="inline-flex shrink-0 items-center gap-1 font-bold text-accent">
-            <EyeIcon size={16} /> Hint
-          </span>
-          The answer&apos;s word shapes, an option ruled out, or the sentence to read again.
-          {hintsUsed > 0 && <span className="text-muted"> ({hintsUsed} used)</span>}
-        </li>
-        <li className="flex items-baseline gap-3">
-          <span className="inline-flex shrink-0 items-center gap-1 font-bold text-brand">
-            <BookIcon size={16} /> Rule
-          </span>
-          The grammar card that teaches what a task tests.
-        </li>
-      </ul>
-      <p className="mt-4 text-xs text-muted">
-        An experiment: only testers see this page. The tasks follow a real exam&apos;s; every text and item here is our own.
-      </p>
+      <p className="mt-2 text-muted">{t("test.about", { level: test.level, tasks, points, minutes: test.minutes })}</p>
+      <Legend hintsUsed={hintsUsed} />
+      <p className="mt-4 text-xs text-muted">{t("test.ours")}</p>
     </section>
+  );
+}
+
+/** What the marks on the page mean: a glossed word, a linked word, a hint, a rule. */
+function Legend({ hintsUsed }: { hintsUsed: number }) {
+  const { t } = useApp();
+  return (
+    <ul className="mt-4 space-y-2 text-sm">
+      <li className="flex items-baseline gap-3">
+        <span className="shrink-0 rounded-sm bg-gold/25 px-1 font-serif text-base underline decoration-gold decoration-dotted decoration-2 underline-offset-4">
+          slovo
+        </span>
+        {t("test.legend.gloss")}
+      </li>
+      <li className="flex items-baseline gap-3">
+        <span className="shrink-0 font-serif text-base underline decoration-muted decoration-dotted underline-offset-4">slovo</span>
+        {t("test.legend.link")}
+      </li>
+      <li className="flex items-baseline gap-3">
+        <span className="inline-flex shrink-0 items-center gap-1 font-bold text-accent">
+          <EyeIcon size={16} /> {t("ex.hint")}
+        </span>
+        {t("test.legend.hint")}
+        {hintsUsed > 0 && <span className="text-muted"> {t("test.legend.hintsUsed", { n: hintsUsed })}</span>}
+      </li>
+      <li className="flex items-baseline gap-3">
+        <span className="inline-flex shrink-0 items-center gap-1 font-bold text-brand">
+          <BookIcon size={16} /> {t("test.rule")}
+        </span>
+        {t("test.legend.rule")}
+      </li>
+    </ul>
   );
 }
 
@@ -436,23 +730,26 @@ function SectionCard({
   onCheck: () => void;
   onRetry: () => void;
 }) {
-  const { state, course } = useTest();
-  const { locale } = useApp();
+  const { state, course, exam } = useTest();
+  const { locale, t } = useApp();
   const { right, total } = sectionScore(section, state.answers);
   const answered = answeredCount(section, state.answers);
   const rules = sectionRules(section).filter((r) => course.cards[r]);
+  const label = section.label ?? section.id;
+  const practice = state.mode !== "exam";
+  const writing = section.kind === "write";
   return (
     <section id={`task-${section.id}`} className="mt-12 scroll-mt-32">
       <div className="flex items-baseline justify-between gap-4 border-b border-border pb-2">
-        <h2 className="font-serif text-2xl">Úloha {section.id}</h2>
+        <h2 className="font-serif text-2xl">Úloha {label}</h2>
         <span className="text-sm font-semibold text-muted">
-          {checked ? `${right} / ${total}` : `${total} ${total === 1 ? "point" : "points"}`}
+          {checked ? `${right} / ${total}` : t("test.points", { n: total })}
         </span>
       </div>
       <p className="mt-3 font-serif text-lg leading-snug">{section.task}</p>
       <p className="mt-1 text-muted">{instruction(section.taskEn, locale)}</p>
       {section.kind === "compare" && <p className="mt-1 text-sm text-muted">{instruction(section.note, locale)}</p>}
-      {rules.length > 0 && (
+      {!exam && rules.length > 0 && (
         <div className="mt-3 flex flex-wrap items-center gap-2">
           {rules.map((r) => (
             <RuleChip key={r} cardRef={r} />
@@ -462,28 +759,36 @@ function SectionCard({
       <div className="mt-5">
         <SectionBody section={section} checked={checked} />
       </div>
-      <div className="mt-5 flex flex-wrap items-center gap-4">
-        {checked ? (
-          <>
-            <p className={`text-lg font-semibold ${right === total ? "text-ok-dark" : "text-text"}`}>
-              {right === total ? "All right! " : ""}
-              {right} of {total} right
-            </p>
-            <button type="button" onClick={onRetry} className="btn btn-ghost ml-auto">
-              Try again
-            </button>
-          </>
-        ) : (
-          <>
-            <p className="text-sm text-muted">
-              {answered} of {total} answered
-            </p>
-            <button type="button" onClick={onCheck} className="btn btn-ok ml-auto sm:min-w-40">
-              Check task {section.id}
-            </button>
-          </>
-        )}
-      </div>
+      {/* In an exam part the whole part is handed in at its end; checked, it shows its score. */}
+      {(practice || checked) && (
+        <div className="mt-5 flex flex-wrap items-center gap-4">
+          {checked ? (
+            <>
+              <p className={`text-lg font-semibold ${right === total ? "text-ok-dark" : "text-text"}`}>
+                {writing
+                  ? t("test.selfMarked", { n: right, total })
+                  : `${right === total ? t("test.allRight") + " " : ""}${t("test.right", { n: right, total })}`}
+              </p>
+              {practice && (
+                <button type="button" onClick={onRetry} className="btn btn-ghost ml-auto">
+                  {t("test.again")}
+                </button>
+              )}
+            </>
+          ) : (
+            <>
+              <p className="text-sm text-muted">
+                {writing
+                  ? t("test.wordsShort", { n: wordCount(String(state.answers[textKey(section)] ?? "")) })
+                  : t("test.answered", { n: answered, total })}
+              </p>
+              <button type="button" onClick={onCheck} className="btn btn-ok ml-auto sm:min-w-40">
+                {t(writing ? "test.writeDone" : "test.check", { n: label })}
+              </button>
+            </>
+          )}
+        </div>
+      )}
     </section>
   );
 }
@@ -509,6 +814,18 @@ function SectionBody({ section, checked }: { section: Section; checked: boolean 
       return <TruthBody section={section} checked={checked} />;
     case "choice":
       return <ChoiceBody section={section} checked={checked} />;
+    case "read":
+      return <ReadBody section={section} checked={checked} />;
+    case "listen-match":
+      return <ListenMatchBody section={section} checked={checked} />;
+    case "listen-gaps":
+      return <ListenGapsBody section={section} checked={checked} />;
+    case "listen-choice":
+      return <ListenChoiceBody section={section} checked={checked} />;
+    case "listen-truth":
+      return <ListenTruthBody section={section} checked={checked} />;
+    case "write":
+      return <WriteBody section={section} checked={checked} />;
   }
 }
 
@@ -542,19 +859,20 @@ function Item({
   rule?: Ref;
   children: React.ReactNode;
 }) {
-  const { state, toggleHint } = useTest();
+  const { state, toggleHint, exam } = useTest();
+  const { t } = useApp();
   const example = n === null;
   return (
     <li className={`flex gap-3 border-t border-border py-4 first:border-t-0 ${example ? "opacity-70" : ""}`}>
       <span className="w-6 shrink-0 pt-1 text-right text-sm font-semibold text-muted sm:w-8">{example ? "" : `${n}.`}</span>
       <div className="min-w-0 flex-1">
         {example && (
-          <p className="mb-1 text-xs font-semibold tracking-wide text-muted uppercase">Príklad · Example</p>
+          <p className="mb-1 text-xs font-semibold tracking-wide text-muted uppercase">Príklad · {t("test.example")}</p>
         )}
         {children}
         {checked && !example && verdict && verdict !== "right" && (
           <p className={`mt-2 text-sm font-semibold ${verdict === "wrong" ? "text-bad-dark" : "text-[var(--gold-dark)]"}`}>
-            {verdict === "wrong" ? "Answer: " : "Mind the accents: "}
+            {t(verdict === "wrong" ? "test.answer" : "test.accents")}{" "}
             <span lang="sk" className="font-serif text-base">
               {solution}
             </span>
@@ -572,7 +890,7 @@ function Item({
             {verdict === "wrong" ? <CloseIcon size={18} /> : <CheckIcon size={18} />}
           </span>
         ) : (
-          hintKey && !checked && !example && <HintButton on={!!state.hints[hintKey]} onToggle={() => toggleHint(hintKey)} />
+          hintKey && !checked && !example && !exam && <HintButton on={!!state.hints[hintKey]} onToggle={() => toggleHint(hintKey)} />
         )}
       </div>
     </li>
@@ -881,11 +1199,14 @@ function MarkedText({
   sentences,
   marks,
   header,
+  speakers,
   signature = false,
 }: {
   sentences: string[];
   marks: { sentence: number; n: number | null }[];
   header?: [string, string][];
+  /** A dialogue: who says each sentence (null: the narrator's); a new speaker starts a line. */
+  speakers?: (string | null)[];
   /** The last sentence signs it off, on a line of its own. */
   signature?: boolean;
 }) {
@@ -915,7 +1236,26 @@ function MarkedText({
           ))}
         </dl>
       )}
-      <p>{body.map(sentence)}</p>
+      {speakers ? (
+        // A turn per change of speaker, the name before it.
+        body
+          .map((text, i) => ({ text, i }))
+          .reduce<{ who: string | null; lines: { text: string; i: number }[] }[]>((turns, line) => {
+            const who = speakers[line.i] ?? null;
+            const last = turns[turns.length - 1];
+            if (last && last.who === who) last.lines.push(line);
+            else turns.push({ who, lines: [line] });
+            return turns;
+          }, [])
+          .map((turn) => (
+            <p key={turn.lines[0].i} className="mt-1 first:mt-0">
+              {turn.who && <span className="mr-2 font-sans text-sm font-semibold text-muted">{turn.who}:</span>}
+              {turn.lines.map((l) => sentence(l.text, l.i))}
+            </p>
+          ))
+      ) : (
+        <p>{body.map(sentence)}</p>
+      )}
       {signature && <p className="mt-2">{sentence(sentences[sentences.length - 1], sentences.length - 1)}</p>}
     </div>
   );
@@ -937,6 +1277,7 @@ function GapsBody({ section, checked }: { section: Of<"story"> | Of<"gaps">; che
           <GapItemView key={key} item={item} itemKey={key} n={nums[i]} checked={checked} width={width}>
             {(gap) => (
               <p lang="sk" className="font-serif text-lg leading-loose">
+                {item.who && <span className="mr-2 font-sans text-sm font-semibold text-muted">{item.who}:</span>}
                 {item.before && <SlovakText text={item.before} />}{" "}
                 {item.cue && <span className="font-sans text-base text-muted">({item.cue}) </span>}
                 {!story && base}
@@ -1237,9 +1578,420 @@ function ChoiceBody({ section, checked }: { section: Of<"choice">; checked: bool
   );
 }
 
+// ---- A text and questions on it (an e-mail, a dialogue)
+
+function ReadBody({ section, checked }: { section: Of<"read">; checked: boolean }) {
+  const { state } = useTest();
+  const nums = numbering(section.items, (i) => !!i.example);
+  // Sentences to point at: a question's whose hint is on, or that was missed.
+  const marks = section.items.flatMap((item, i) => {
+    const key = `${section.id}:${i}`;
+    const missed = checked && !item.example && state.answers[key] !== item.answer;
+    return (state.hints[key] && !checked) || missed ? [{ sentence: item.sentence, n: nums[i] }] : [];
+  });
+  return (
+    <>
+      <MarkedText sentences={section.text} marks={marks} header={section.header} speakers={section.speakers} signature={!!section.header} />
+      <ol className="mt-4">
+        {section.items.map((item, i) => (
+          <ChoiceItemView key={i} sectionId={section.id} item={item} index={i} n={nums[i]} checked={checked} labels="ABC">
+            {item.stem && (
+              <p lang="sk" className="font-serif text-lg">
+                <SlovakText text={item.stem} />
+              </p>
+            )}
+          </ChoiceItemView>
+        ))}
+      </ol>
+    </>
+  );
+}
+
+// ---- Listening
+
+/** The pause between a recording's lines, and the times an exam lets it play. */
+const LINE_GAP_MS = 450;
+const EXAM_PLAYS = 2;
+
+/** Sent when a recording starts, so any other one playing stops. */
+const RECORDING_EVENT = "slovko:recording";
+
+const clipOf = (line: Line): Clip => (line.voice === "second" ? { text: line.sk, voice: "second" } : line.sk);
+
+/**
+ * A recording to play: its lines one after another, in their voices. In an exam part it
+ * plays twice at most; its text shows once the task is checked, the lines that settle the
+ * missed statements marked (`marks`).
+ */
+function RecordingPlayer({
+  recording,
+  playKey,
+  checked,
+  marks = [],
+}: {
+  recording: Recording;
+  playKey: string;
+  checked: boolean;
+  marks?: { line: number; n: number | null }[];
+}) {
+  const { exam, state, played } = useTest();
+  const { t } = useApp();
+  const plays = state.plays?.[playKey] ?? 0;
+  const left = exam ? Math.max(0, EXAM_PLAYS - plays) : Infinity;
+  // The line playing, as in a reading text's "Listen".
+  const [line, setLine] = useState<number | null>(null);
+  const playing = useSlovakPlaying();
+  const started = useRef(false);
+  useEffect(() => {
+    if (line === null) return;
+    started.current = false;
+    void playSlovak(clipOf(recording[line]));
+  }, [line, recording]);
+  useEffect(() => {
+    if (line === null) return;
+    if (playing) {
+      started.current = true;
+      return;
+    }
+    if (!started.current) return;
+    const next = line + 1 < recording.length ? line + 1 : null;
+    const timer = setTimeout(() => setLine(next), next === null ? 0 : LINE_GAP_MS);
+    return () => clearTimeout(timer);
+  }, [playing, line, recording.length]);
+  // Another recording starting stops this one.
+  useEffect(() => {
+    const other = (e: Event) => (e as CustomEvent<string>).detail !== playKey && setLine(null);
+    window.addEventListener(RECORDING_EVENT, other);
+    return () => window.removeEventListener(RECORDING_EVENT, other);
+  }, [playKey]);
+
+  const toggle = () => {
+    if (line !== null) {
+      stopSlovak();
+      setLine(null);
+      return;
+    }
+    if (left <= 0) return;
+    window.dispatchEvent(new CustomEvent(RECORDING_EVENT, { detail: playKey }));
+    played(playKey);
+    setLine(0);
+  };
+  return (
+    <div className="rounded-xl bg-surface p-3 sm:p-4">
+      <div className="flex flex-wrap items-center gap-3">
+        <button
+          type="button"
+          onClick={toggle}
+          disabled={line === null && left <= 0}
+          aria-pressed={line !== null}
+          className="btn btn-ok min-w-28"
+        >
+          {t(line !== null ? "test.listen.stop" : plays ? "test.listen.again" : "test.listen.play")}
+        </button>
+        <span className="text-sm text-muted">
+          {exam
+            ? t("test.listen.left", { n: left })
+            : plays
+              ? t("test.listen.played", { n: plays })
+              : t("test.listen.twice")}
+        </span>
+      </div>
+      {checked && (
+        <div lang="sk" className="mt-3 space-y-1 border-t border-border pt-3 font-serif text-lg leading-relaxed">
+          {recording.map((l, i) => {
+            const here = marks.filter((m) => m.line === i);
+            return (
+              <p key={i} className={line === i ? "text-brand" : ""}>
+                {l.who && <span className="mr-2 font-sans text-sm font-semibold text-muted">{l.who}:</span>}
+                <span className={here.length ? "rounded-sm bg-gold/20 box-decoration-clone" : ""}>
+                  <SlovakText text={l.sk} />
+                </span>
+                {here.length > 0 && (
+                  <sup className="ml-0.5 font-sans text-xs font-bold text-[var(--gold-dark)]">{here.map((m) => m.n).join(", ")}</sup>
+                )}
+              </p>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** Recordings, each matched to a label. */
+function ListenMatchBody({ section, checked }: { section: Of<"listen-match">; checked: boolean }) {
+  const { state, setAnswer } = useTest();
+  const nums = numbering(section.items, (i) => !!i.example);
+  const letters = section.options.map((o) => o.letter);
+  const option = (letter: string) => section.options.find((o) => o.letter === letter)?.text ?? "";
+  return (
+    <>
+      <ul lang="sk" className="grid gap-x-6 gap-y-1.5 rounded-xl border-[1.5px] border-border-strong p-4 font-serif sm:grid-cols-2">
+        {section.options.map((o) => (
+          <li key={o.letter} className="flex gap-2">
+            <span className="w-5 shrink-0 font-sans font-bold">{o.letter}</span>
+            <span>
+              <SlovakText text={o.text} />
+            </span>
+          </li>
+        ))}
+      </ul>
+      <ol className="mt-4">
+        {section.items.map((item, i) => {
+          const key = `${section.id}:${i}`;
+          const chosen = item.example ? item.answer : state.answers[key];
+          return (
+            <Item
+              key={key}
+              n={nums[i]}
+              checked={checked}
+              verdict={chosen === item.answer ? "right" : "wrong"}
+              solution={`${item.answer} · ${option(item.answer)}`}
+            >
+              <RecordingPlayer recording={item.recording} playKey={key} checked={checked || !!item.example} />
+              <div className="mt-2 flex flex-wrap gap-1.5">
+                {letters.map((letter) => (
+                  <button
+                    key={letter}
+                    type="button"
+                    disabled={checked || !!item.example}
+                    onClick={() => setAnswer(key, letter)}
+                    data-state={choiceState(letter === chosen, letter === item.answer, checked && !item.example)}
+                    className="tile size-9 text-sm font-bold"
+                  >
+                    {letter}
+                  </button>
+                ))}
+              </div>
+            </Item>
+          );
+        })}
+      </ol>
+    </>
+  );
+}
+
+/** Recordings, and questions on each answered with a typed word or number. */
+function ListenGapsBody({ section, checked }: { section: Of<"listen-gaps">; checked: boolean }) {
+  const items = clipItems(section);
+  const nums = numbering(items, (i) => !!i.example);
+  const width = Math.max(...items.map((i) => i.answers[0].length)) + 1;
+  // Where each clip's questions start in the section's list (their keys).
+  const firsts = section.clips.map((_, c) => section.clips.slice(0, c).reduce((n, x) => n + x.items.length, 0));
+  return (
+    <div className="space-y-8">
+      {section.clips.map((clip, c) => {
+        const first = firsts[c];
+        return (
+          <div key={clip.letter}>
+            <p lang="sk" className="mb-2 font-serif text-lg font-semibold">
+              Nahrávka {clip.letter}
+            </p>
+            <RecordingPlayer recording={clip.recording} playKey={`${section.id}:clip-${clip.letter}`} checked={checked} />
+            <ol className="mt-2">
+              {clip.items.map((item, j) => {
+                const i = first + j;
+                const key = `${section.id}:${i}`;
+                return (
+                  <GapItemView key={key} item={item} itemKey={key} n={nums[i]} checked={checked} width={width}>
+                    {(gap) => (
+                      <>
+                        {item.sentence && (
+                          <p lang="sk" className="font-serif text-lg">
+                            <SlovakText text={item.sentence} />
+                          </p>
+                        )}
+                        <p lang="sk" className="mt-1 font-serif text-lg leading-loose">
+                          {item.before && (
+                            <>
+                              <SlovakText text={item.before} />{" "}
+                            </>
+                          )}
+                          {gap}
+                          {/^[.,!?]/.test(item.after) ? "" : " "}
+                          <SlovakText text={item.after} />
+                        </p>
+                      </>
+                    )}
+                  </GapItemView>
+                );
+              })}
+            </ol>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+/** Short recordings, each with the line that fits after it. */
+function ListenChoiceBody({ section, checked }: { section: Of<"listen-choice">; checked: boolean }) {
+  const nums = numbering(section.items, (i) => !!i.example);
+  return (
+    <ol>
+      {section.items.map((item, i) => (
+        <ChoiceItemView key={i} sectionId={section.id} item={item} index={i} n={nums[i]} checked={checked} labels="ABC">
+          <RecordingPlayer recording={item.recording} playKey={`${section.id}:${i}`} checked={checked || !!item.example} />
+          {item.stem && (
+            <p lang="sk" className="mt-2 font-serif text-lg">
+              <SlovakText text={item.stem} />
+            </p>
+          )}
+        </ChoiceItemView>
+      ))}
+    </ol>
+  );
+}
+
+const HEARD = ["Správne", "Nesprávne"];
+
+/** One recording, and statements on it, true or false. */
+function ListenTruthBody({ section, checked }: { section: Of<"listen-truth">; checked: boolean }) {
+  const { state, setAnswer } = useTest();
+  const nums = numbering(section.items, (i) => !!i.example);
+  // Once checked, the lines that settle the statements missed.
+  const marks = section.items.flatMap((item, i) =>
+    checked && !item.example && state.answers[`${section.id}:${i}`] !== item.answer ? [{ line: item.line, n: nums[i] }] : [],
+  );
+  return (
+    <>
+      <RecordingPlayer recording={section.recording} playKey={`${section.id}:play`} checked={checked} marks={marks} />
+      <ol className="mt-4">
+        {section.items.map((item, i) => {
+          const key = `${section.id}:${i}`;
+          const chosen = item.example ? item.answer : state.answers[key];
+          return (
+            <Item
+              key={key}
+              n={nums[i]}
+              checked={checked}
+              verdict={chosen === item.answer ? "right" : "wrong"}
+              solution={`${"AB"[item.answer]} ${HEARD[item.answer]}`}
+            >
+              <p lang="sk" className="font-serif text-lg">
+                <SlovakText text={item.sk} />
+              </p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {HEARD.map((label, j) => (
+                  <button
+                    key={label}
+                    type="button"
+                    disabled={checked || !!item.example}
+                    onClick={() => setAnswer(key, j)}
+                    data-state={choiceState(j === chosen, j === item.answer, checked && !item.example)}
+                    className="tile px-3 py-1.5 text-sm"
+                  >
+                    <span className="mr-1.5 font-bold opacity-60">{"AB"[j]}</span>
+                    <span lang="sk">{label}</span>
+                  </button>
+                ))}
+              </div>
+            </Item>
+          );
+        })}
+      </ol>
+    </>
+  );
+}
+
+// ---- Writing
+
+/**
+ * Write a text: a picture to describe, or an e-mail to answer, the points to take up, a
+ * box with a word counter. Checked (done, or handed in), the learner marks it against the
+ * criteria, a model answer beside; in practice the criteria show from the start.
+ */
+function WriteBody({ section, checked }: { section: Of<"write">; checked: boolean }) {
+  const { state, setAnswer, onGapFocus, course, exam } = useTest();
+  const { t, locale } = useApp();
+  const key = textKey(section);
+  const saved = state.answers[key];
+  const text = saved === undefined ? (section.start ? `${section.start} ` : "") : String(saved);
+  const words = wordCount(text);
+  const [min, max] = section.words;
+  const fits = words >= min && words <= max;
+  const picture = section.picture ? course.pictures[section.picture] : undefined;
+  return (
+    <>
+      {picture && (
+        // eslint-disable-next-line @next/next/no-img-element -- a course picture, as lessons show them
+        <img
+          src={picture.src}
+          width={picture.width}
+          height={picture.height}
+          alt=""
+          className="illustration mx-auto max-h-80 w-auto rounded-xl"
+        />
+      )}
+      {section.mail && <MarkedText sentences={section.mail.text} marks={[]} header={section.mail.header} signature />}
+      <ol lang="sk" className="mt-4 list-decimal space-y-1 pl-6 font-serif text-lg">
+        {section.prompts.map((p) => (
+          <li key={p}>
+            <SlovakText text={p} />
+          </li>
+        ))}
+      </ol>
+      <textarea
+        value={text}
+        disabled={checked}
+        rows={7}
+        lang="sk"
+        spellCheck={false}
+        autoCapitalize="sentences"
+        aria-label={t("test.write.label")}
+        onChange={(e) => setAnswer(key, e.target.value)}
+        onFocus={(e) => onGapFocus({ key, input: e.currentTarget })}
+        onBlur={() => onGapFocus(null)}
+        className="mt-4 w-full rounded-xl border-2 border-border-strong bg-bg p-3 font-serif text-lg leading-relaxed outline-none focus:border-accent disabled:opacity-80"
+      />
+      <p className={`mt-1 text-sm font-semibold ${fits ? "text-ok-dark" : words > 0 ? "text-[var(--gold-dark)]" : "text-muted"}`}>
+        {t("test.write.count", { n: words, min, max })}
+      </p>
+      {(checked || !exam) && (
+        <div className="mt-5 rounded-xl border-[1.5px] border-border-strong p-4 sm:p-5">
+          <p className="font-semibold">{t(checked ? "test.write.mark" : "test.write.criteria")}</p>
+          <ul className="mt-2 space-y-1.5">
+            {section.criteria.map((c, i) => {
+              const tick = criterionKey(section, i);
+              return (
+                <li key={c.en}>
+                  <label className={`flex items-start gap-3 ${checked ? "cursor-pointer" : ""}`}>
+                    <input
+                      type="checkbox"
+                      disabled={!checked}
+                      checked={!!state.answers[tick]}
+                      onChange={(e) => setAnswer(tick, e.target.checked ? 1 : "")}
+                      className="mt-1 size-4 shrink-0 accent-[var(--brand)]"
+                    />
+                    <span className="min-w-0 flex-1">{instruction(c.en, locale)}</span>
+                    <span className="shrink-0 text-sm text-muted">{t("test.points", { n: c.points })}</span>
+                  </label>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      )}
+      {checked && (
+        <div className="mt-4">
+          <p className="mb-2 font-semibold">{t("test.write.model")}</p>
+          <div lang="sk" className="rounded-xl bg-surface p-4 font-serif text-lg leading-relaxed sm:p-5">
+            {section.model.map((m, i) => (
+              <Fragment key={i}>
+                <SlovakText text={m} />{" "}
+              </Fragment>
+            ))}
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
+
 // ------------------------------------------------------------------ the end
 
 function Summary({
+  test,
   scores,
   right,
   total,
@@ -1247,46 +1999,73 @@ function Summary({
   onCheckAll,
   onReset,
 }: {
+  test: ModelTest;
   scores: Score[];
   right: number;
   total: number;
   hintsUsed: number;
-  onCheckAll: () => void;
+  /** Check every task on the page (practice only). */
+  onCheckAll?: () => void;
   onReset: () => void;
 }) {
-  const { locale } = useApp();
+  const { locale, t } = useApp();
   const all = scores.every((s) => s.checked);
+  // A test in parts: its tasks under each part's title, with the part's points.
+  const groups = test.parts
+    ? test.parts.map((p) => ({ part: p, rows: scores.filter((s) => p.sections.includes(s.section.id)) }))
+    : [{ part: undefined, rows: scores }];
+  const writing = scores.some((s) => s.section.kind === "write");
   return (
     <section id="task-result" className="card mt-14 scroll-mt-32 p-5 sm:p-6">
       <h2 className="text-2xl">Výsledok</h2>
       <p className="mt-1 text-muted">
         {all
-          ? `${right} of ${total} points${hintsUsed ? `, with ${hintsUsed} ${hintsUsed === 1 ? "hint" : "hints"}` : ""}.`
-          : `${right} points so far, in the ${scores.filter((s) => s.checked).length} tasks checked.`}
+          ? t(hintsUsed ? "test.summary.doneHints" : "test.summary.done", { n: right, total, hints: hintsUsed })
+          : t("test.summary.sofar", { n: right, tasks: scores.filter((s) => s.checked).length })}
       </p>
       <table className="mt-4 w-full text-sm">
-        <tbody>
-          {scores.map(({ section, right, total, checked }) => (
-            <tr key={section.id} className="border-t border-border">
-              <td className="py-1.5 pr-3 font-semibold">
-                <a href={`#task-${section.id}`} className="hover:underline">
-                  {section.id}
-                </a>
-              </td>
-              <td className="py-1.5 pr-3 text-muted">{instruction(section.taskEn, locale)}</td>
-              <td className="py-1.5 text-right whitespace-nowrap">{checked ? `${right} / ${total}` : `– / ${total}`}</td>
-            </tr>
-          ))}
-        </tbody>
+        {groups.map(({ part, rows }) => (
+          <tbody key={part?.id ?? "all"}>
+            {part && (
+              <tr className="border-t-2 border-border-strong">
+                <th colSpan={2} className="pt-3 pb-1 text-left font-semibold">
+                  <span lang="sk" className="font-serif text-base">
+                    {part.title}
+                  </span>
+                </th>
+                <th className="pt-3 pb-1 text-right font-semibold whitespace-nowrap">
+                  {rows.every((r) => r.checked)
+                    ? `${rows.reduce((n, r) => n + r.right, 0)} / ${rows.reduce((n, r) => n + r.total, 0)}`
+                    : `– / ${rows.reduce((n, r) => n + r.total, 0)}`}
+                </th>
+              </tr>
+            )}
+            {rows.map(({ section, right, total, checked }) => (
+              <tr key={section.id} className="border-t border-border">
+                <td className="py-1.5 pr-3 font-semibold">
+                  <a href={`#task-${section.id}`} className="hover:underline">
+                    {section.label ?? section.id}
+                  </a>
+                </td>
+                <td className="py-1.5 pr-3 text-muted">
+                  {instruction(section.taskEn, locale)}
+                  {section.kind === "write" && <span className="ml-1">({t("test.selfMarkedShort")})</span>}
+                </td>
+                <td className="py-1.5 text-right whitespace-nowrap">{checked ? `${right} / ${total}` : `– / ${total}`}</td>
+              </tr>
+            ))}
+          </tbody>
+        ))}
       </table>
+      {test.parts && <p className="mt-3 text-xs text-muted">{t(writing ? "test.summary.passWriting" : "test.summary.pass")}</p>}
       <div className="mt-5 flex flex-wrap gap-3">
-        {!all && (
+        {!all && onCheckAll && (
           <button type="button" onClick={onCheckAll} className="btn btn-ok">
-            Check the whole test
+            {t(test.parts ? "test.checkPart" : "test.checkAll")}
           </button>
         )}
         <button type="button" onClick={onReset} className="btn btn-ghost">
-          Start again
+          {t("test.reset")}
         </button>
       </div>
     </section>
@@ -1301,10 +2080,17 @@ function Summary({
  * teaches opening the card that teaches it.
  */
 function SlovakText({ text }: { text: string }) {
-  const { glosses } = useTest();
+  const { glosses, exam } = useTest();
   return text.split("__").map((part, i) => {
+    // In an exam part words link nowhere until it's handed in; glosses stay.
     const runs = glossRuns(part, glosses).map((run, j) =>
-      run.meaning ? <GlossWord key={j} text={run.text} meaning={run.meaning} /> : <Pointed key={j} text={run.text} />,
+      run.meaning ? (
+        <GlossWord key={j} text={run.text} meaning={run.meaning} />
+      ) : exam ? (
+        <Fragment key={j}>{run.text}</Fragment>
+      ) : (
+        <Pointed key={j} text={run.text} />
+      ),
     );
     return i % 2 ? (
       <u key={i} className="decoration-2 underline-offset-4">
@@ -1341,8 +2127,8 @@ function Pointed({ text }: { text: string }) {
 function usePlace(cardRef: Ref): string {
   const { course } = useTest();
   const { t } = useApp();
-  const { level, unit, lesson } = course.cards[cardRef].place;
-  return `${level} · ${t("lesson.place", { unit, lesson })}`;
+  const place = course.places[cardRef];
+  return place ? `${place.level} · ${t("lesson.place", { unit: place.unit, lesson: place.lesson })}` : "";
 }
 
 /**
@@ -1351,13 +2137,12 @@ function usePlace(cardRef: Ref): string {
  * gaps are), so Tab goes from gap to gap.
  */
 function PointerWord({ text, cardRef }: { text: string; cardRef: Ref }) {
-  const { course, openCard } = useTest();
-  const { locale } = useApp();
+  const { labels, openCard } = useTest();
   const place = usePlace(cardRef);
   const word = useRef<HTMLSpanElement>(null);
   const [hover, setHover] = useState<"left" | "right" | null>(null);
-  const card = course.cards[cardRef].card[locale];
-  const label = card.type === "intro" ? `${stripMarkup(card.sk)} · ${stripMarkup(card.en)}` : card.title;
+  // Loaded after the page (/api/test-card); until then the place alone.
+  const label = labels[cardRef];
   return (
     <span
       ref={word}
@@ -1384,7 +2169,7 @@ function PointerWord({ text, cardRef }: { text: string; cardRef: Ref }) {
           }`}
         >
           {label}
-          <span className="mt-0.5 block text-xs font-normal opacity-75">{place}</span>
+          <span className={`block text-xs font-normal opacity-75 ${label ? "mt-0.5" : ""}`}>{place}</span>
         </span>
       )}
     </span>
@@ -1437,14 +2222,29 @@ function RuleLink({ cardRef, strong }: { cardRef: Ref; strong: boolean }) {
  * lesson's look-up view (where it's taught, the card with its picture, Return), drawn
  * by the lesson's own Step, so the test keeps its place underneath.
  */
-function CardSheet({ cardRef, onClose }: { cardRef: Ref; onClose: () => void }) {
+function CardSheet({ testId, cardRef, onClose }: { testId: string; cardRef: Ref; onClose: () => void }) {
   const { course } = useTest();
   const { locale, t } = useApp();
   const place = usePlace(cardRef);
-  const { card: cards, place: where, picture } = course.cards[cardRef];
-  const card = cards[locale];
-  // As the lesson's own look-up: a card with a picture gets the wide frame, the picture beside it.
-  const frame = picture ? "max-w-6xl px-4 lg:px-8" : "max-w-3xl px-4";
+  // A rule's card is on the page; any other comes from the server, in this language.
+  const shipped = course.cards[cardRef];
+  const [fetched, setFetched] = useState<LocaleCard | null | "failed">(null);
+  useEffect(() => {
+    if (shipped) return;
+    let live = true;
+    fetch(`/api/test-card?test=${encodeURIComponent(testId)}&locale=${locale}&ref=${encodeURIComponent(cardRef)}`)
+      .then((res) => (res.ok ? (res.json() as Promise<LocaleCard>) : Promise.reject()))
+      .then((body) => live && setFetched(body))
+      .catch(() => live && setFetched("failed"));
+    return () => {
+      live = false;
+    };
+  }, [shipped, testId, locale, cardRef]);
+  const found: LocaleCard | null = shipped
+    ? { place: shipped.place, card: shipped.card[locale], picture: shipped.picture }
+    : fetched && fetched !== "failed"
+      ? fetched
+      : null;
 
   // Enter and Escape close it, as they close a lesson's rule sheet.
   useEffect(() => {
@@ -1456,6 +2256,23 @@ function CardSheet({ cardRef, onClose }: { cardRef: Ref; onClose: () => void }) 
     window.addEventListener("keydown", onKey, { capture: true });
     return () => window.removeEventListener("keydown", onKey, { capture: true });
   }, [onClose]);
+
+  if (!found) {
+    return createPortal(
+      <div role="dialog" aria-modal="true" aria-busy={fetched !== "failed"} className="fixed inset-0 z-50 grid place-items-center bg-bg">
+        <div className="text-center">
+          <p className="text-muted">{t(fetched === "failed" ? "test.cardFailed" : "test.cardLoading")}</p>
+          <button type="button" onClick={onClose} className="btn btn-ghost mt-4">
+            {t("lesson.return")}
+          </button>
+        </div>
+      </div>,
+      document.body,
+    );
+  }
+  const { card, place: where, picture } = found;
+  // As the lesson's own look-up: a card with a picture gets the wide frame, the picture beside it.
+  const frame = picture ? "max-w-6xl px-4 lg:px-8" : "max-w-3xl px-4";
 
   return createPortal(
     <div
@@ -1500,7 +2317,7 @@ function CardSheet({ cardRef, onClose }: { cardRef: Ref; onClose: () => void }) 
 }
 
 /** Keys for the Slovak letters most keyboards lack, at the bottom while a gap has the focus; they type at the cursor. */
-function AccentKeys({ gap }: { gap: { key: string; input: HTMLInputElement } }) {
+function AccentKeys({ gap }: { gap: Focused }) {
   const { t } = useApp();
   const { setAnswer } = useTest();
   return (

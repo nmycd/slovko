@@ -37,6 +37,7 @@ domov  domov dom
 *      streda stred
 večeriam  večerať večera
 kúp       kúpiť kúpať kúpa
+kúpte     kúpiť kúpať
 slovenskom  slovenský slovensko
 maďarskom   maďarsko maďarský
 *      írsko írsky

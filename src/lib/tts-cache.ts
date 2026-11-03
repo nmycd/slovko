@@ -9,11 +9,11 @@ import { getSupabaseAdmin } from "@/lib/supabase/admin";
 
 export const TTS_BUCKET = "tts";
 
-const hash = (key: string) => createHash("sha256").update(`${voiceId}|${ttsModel}|${key}`).digest("hex");
+const hash = (key: string, voice = voiceId) => createHash("sha256").update(`${voice}|${ttsModel}|${key}`).digest("hex");
 
-/** Storage path of a phrase's clip. Changes when the voice or model changes. */
-export function ttsCachePath(text: string): string {
-  return `${hash(text)}.mp3`;
+/** Storage path of a phrase's clip (in `voice`, an ElevenLabs voice id: the course's by default). Changes when the voice or model changes. */
+export function ttsCachePath(text: string, voice = voiceId): string {
+  return `${hash(text, voice)}.mp3`;
 }
 
 /**
@@ -71,8 +71,8 @@ export async function readCached(path: string): Promise<ArrayBuffer | null> {
   return data ? data.arrayBuffer() : null;
 }
 
-export function readCachedAudio(text: string): Promise<ArrayBuffer | null> {
-  return readCached(ttsCachePath(text));
+export function readCachedAudio(text: string, voice = voiceId): Promise<ArrayBuffer | null> {
+  return readCached(ttsCachePath(text, voice));
 }
 
 export async function storeCached(path: string, bytes: ArrayBuffer | Buffer, contentType: string): Promise<void> {
@@ -82,12 +82,12 @@ export async function storeCached(path: string, bytes: ArrayBuffer | Buffer, con
   if (error) throw new Error(`TTS cache upload failed: ${error.message}`);
 }
 
-/** Generates a phrase with ElevenLabs and stores it in the cache (if configured). */
-export async function generateAndCache(text: string): Promise<ArrayBuffer> {
-  const audio = await synthesize(text);
+/** Generates a phrase with ElevenLabs (in `voice`) and stores it in the cache (if configured). */
+export async function generateAndCache(text: string, voice = voiceId): Promise<ArrayBuffer> {
+  const audio = await synthesize(text, voice);
   const storage = bucket();
   if (storage) {
-    const { error } = await storage.upload(ttsCachePath(text), audio, {
+    const { error } = await storage.upload(ttsCachePath(text, voice), audio, {
       contentType: "audio/mpeg",
       upsert: true,
     });

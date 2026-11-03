@@ -258,11 +258,19 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   it doesn't teach are glossed as in graded reading. Open: answer options (buttons)
   link and gloss nothing (voda, paradajka); the tasks' instructions are in every
   language (`instructions.ts`), the rest of the page and the glosses English only;
-  the exam's listening and speaking parts aren't here; nothing is voiced; the page carries every card it points at in all
-  five languages (about 980 KB of HTML), which should load on demand if the test stays. Files:
-  `src/app/test/a2`, `src/components/model-test`, `src/lib/model-test`, the practice
-  card's row in `learn-frame.tsx`, and three exports in `exercises.tsx`. To undo it,
-  revert its commits, all titled "Model test: …" (`git log --oneline --grep='^Model test'`).
+  the exam's listening and speaking parts aren't here. Since November 2026 the page
+  carries only where each card is taught (cards load from `/api/test-card` when
+  opened), its UI is in every language, and it also serves the **mock exams** in the
+  official format (CONTENT-PIPELINE.md, "Mock exams"): A2 mock 1 (`/test/a2-mock-1`,
+  a draft) in three timed parts with practice and exam modes, listening (lines in two
+  voices, read by the browser's voice until `generate:audio -- --tests` voices them,
+  on the owner's yes) and writing marked by the learner. Open: the mocks' recordings
+  aren't voiced; no speaking part; writing isn't machine-marked; the pass line shown
+  is a guide ("about two thirds"), not an official mark. Files: `src/app/test/[id]`,
+  `src/app/api/test-card`, `src/components/model-test`, `src/lib/model-test`, the
+  practice card's rows in `learn-frame.tsx`, three exports in `exercises.tsx`, a test
+  line branch in `/api/tts` and `generate:audio --tests`. To undo it, revert its
+  commits, all titled "Model test: …" (`git log --oneline --grep='^Model test'`).
   Making another test: CONTENT-PIPELINE.md, "Model tests".
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by

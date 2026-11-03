@@ -62,7 +62,13 @@ self.addEventListener("fetch", (event) => {
 function cacheFor(request, path) {
   if (request.mode === "navigate") return path.startsWith("/api/") || path.startsWith("/auth/") ? null : PAGES;
   if (path.startsWith("/_next/static/") || path.startsWith("/icons/")) return ASSETS;
-  if (path.startsWith("/illustrations/") || path === "/api/tts" || path === "/api/dictionary" || path === "/api/review-deck") {
+  if (
+    path.startsWith("/illustrations/") ||
+    path === "/api/tts" ||
+    path === "/api/dictionary" ||
+    path === "/api/review-deck" ||
+    path === "/api/test-card"
+  ) {
     return MEDIA;
   }
   return null;
