@@ -233,8 +233,11 @@ The site offers Sign in with Apple beside Google; the app's half (the
 SocialLogin plugin, `@capgo/capacitor-social-login`, its Sign in with Apple
 entitlement, and `SlovkoApp/2`) waits on the branch `claude/mobile-app-ce9c0e`
 until it builds with Xcode 26. What the owner sets up (the Supabase project is
-`vjcabyqwiylgclxyjxkj`). Steps 1 to 5 were done on 2026-11-03: the web's
-"Continue with Apple" reaches Apple's sign-in page. Steps 6 and 7 are open.
+`vjcabyqwiylgclxyjxkj`). Steps 1 to 6 were done on 2026-11-03: the web's
+"Continue with Apple" reaches Apple's sign-in page, and the Google iOS client
+is `974006441459-986e1qk6hmd3pfkm168c9iohl2ecm45b` (in the code and the
+shell's URL schemes). Step 7 is open. The Xcode project signs with the owner's
+team, `R4SQ9339PH`.
 
 1. **Apple, the App ID** (developer.apple.com → Certificates, Identifiers &
    Profiles → Identifiers → + → App IDs): explicit, `com.slovko.app`, with
@@ -270,6 +273,12 @@ until it builds with Xcode 26. What the owner sets up (the Supabase project is
    which).
 7. **Supabase** (Providers → Google): add that iOS client ID to Client IDs,
    after the web one, comma-separated. Leave "Skip nonce checks" off.
+8. **Google's consent screen** (Google Auth Platform → Audience): while its
+   publishing status is "Testing", only the test users listed there can sign
+   in with Google, on the site as in the app; anyone else is turned away by
+   Google. "Publish app" opens it to everyone. With only the basic scopes
+   (email, profile) Google asks for no review, though it may want a home page
+   and a privacy policy link (DEBT.md, *Legal pages*).
 
 Apple gives a learner's name only at their first sign-in, and through the web
 not at all; Slovko doesn't need it. With "Hide My Email", Apple gives a relay

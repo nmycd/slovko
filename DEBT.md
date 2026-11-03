@@ -14,6 +14,14 @@ push to `main`). After changing a Vercel environment variable, redeploy.
 
 ### High priority
 
+- [ ] **Open Google sign-in to everyone.** Google Cloud said on 2026-11-03 that
+  the project's OAuth consent screen is in "Testing": only its listed test users
+  can sign in with Google, on the site and in the app, and anyone else signing
+  up with Google is turned away. Google Auth Platform → Audience → Publish app.
+  With only email and profile, Google asks for no review, though it may want a
+  home page and a privacy policy link (see *Legal pages*). MOBILE.md, "Setting
+  up sign-in", step 8.
+
 - [ ] **Sign-up emails: set up custom SMTP in Supabase.** The built-in sender
   is meant for testing: it allows only a few auth emails an hour and often
   lands in spam. Real users signing up with email and password may never get
@@ -55,9 +63,10 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   Supabase's Apple guide (in Chrome or Firefox) and paste it in Supabase →
   Authentication → Sign In / Providers → Apple. Missed, web sign-in with Apple
   fails (the app's doesn't use it). MOBILE.md, "Setting up sign-in", step 4.
-- [ ] **Google in the app:** an iOS OAuth client in Google Cloud and its client
-  ID in Supabase (MOBILE.md, "Setting up sign-in", steps 6 and 7). Apple's side
-  was set up on 2026-11-03.
+- [ ] **Google in the app:** add the iOS OAuth client
+  (`974006441459-986e1qk6hmd3pfkm168c9iohl2ecm45b.apps.googleusercontent.com`)
+  to Client IDs in Supabase → Providers → Google, after the web one (MOBILE.md,
+  "Setting up sign-in", step 7). The rest was set up on 2026-11-03.
 - [ ] **RevenueCat account** and the Premium products in App Store Connect, when
   payments in the app are next.
 

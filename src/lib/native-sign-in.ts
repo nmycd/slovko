@@ -9,11 +9,11 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import { currentPlatform, nativePlugin } from "@/lib/platform";
 
 /**
- * The iOS OAuth client in Google Cloud (MOBILE.md, "Setting up sign-in"). Its reversed
- * form must be a URL scheme in ios/App/App/Info.plist (`npm run -s app:check`). Empty
- * until it exists: the app then offers Apple only.
+ * The iOS OAuth client in Google Cloud (MOBILE.md, "Setting up sign-in"), not a secret.
+ * Its reversed form must be a URL scheme in ios/App/App/Info.plist (`npm run -s
+ * app:check`). Empty, the app offers Apple only.
  */
-export const GOOGLE_IOS_CLIENT_ID: string = "";
+export const GOOGLE_IOS_CLIENT_ID: string = "974006441459-986e1qk6hmd3pfkm168c9iohl2ecm45b.apps.googleusercontent.com";
 
 export type NativeProvider = "apple" | "google";
 
