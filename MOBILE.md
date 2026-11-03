@@ -5,7 +5,7 @@ Slovko on phones comes two ways: the site itself, installable from the browser
 site. This page is the plan, the rules that keep the two in step, and the list
 of every way they differ. Started October 2026: the iOS shell is in `ios/` and
 runs in the simulator (Xcode 27.2 since 2026-11-03, on the iOS 17.5 simulator),
-with native sign-in; not yet on a phone or in TestFlight.
+with native sign-in. The first TestFlight build went up on 2026-11-03.
 
 ## How it's built
 
@@ -56,6 +56,31 @@ To test lessons without signing in, point the shell at a guest-mode production
 copy of the site (README.md; the simulator reaches the Mac's localhost):
 `SLOVKO_APP_URL=http://localhost:3005/lesson/u1-l1 npm run app:sync`, then
 build and run. Sync again without it before building anything for others.
+
+### TestFlight
+
+```bash
+npm run app:upload
+```
+
+It syncs the shell to the live site, archives a release build signed with the
+team, and uploads it to App Store Connect (app "Slovko", `com.slovko.app`).
+Apple processes it in 5 to 30 minutes; then App Store Connect → Apps → Slovko
+→ TestFlight hands it to testers. Testers in the App Store Connect team
+(internal) need no review; anyone else (external) waits for a short Beta App
+Review. Xcode numbers each upload's build itself; for a new version, raise
+`MARKETING_VERSION` in the Xcode project.
+
+- Archiving needs at least one registered device, for its development
+  profile. This Mac is registered (an Apple-silicon Mac counts, through a build
+  for "My Mac (Designed for iPad)" with `-allowProvisioningDeviceRegistration`,
+  2026-11-03); register the owner's iPhone once it's been connected to Xcode.
+- `ITSAppUsesNonExemptEncryption` is false in Info.plist: the app uses only
+  standard encryption (HTTPS), so App Store Connect doesn't ask about export
+  compliance for each build.
+- A web deploy reaches TestFlight builds too: only native changes (a plugin, a
+  permission, the icon, `capacitor.config.ts`) need a new upload, and a new
+  `SlovkoApp/N` if they add a plugin or permission.
 
 ## Keeping the two in step
 
