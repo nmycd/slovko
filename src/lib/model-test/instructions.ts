@@ -243,6 +243,55 @@ const INSTRUCTIONS: Record<string, Translations> = {
     uz: "70–80 soʻz, toʻliq gaplar",
     ka: "70–80 სიტყვა, სრული წინადადებები",
   },
+  // A2 mock 2 (a2-mock-2.ts): its new tasks and writing criteria (the rest it shares with mock 1).
+  "Emma is at the post office. Put the words in brackets into the right form.": {
+    uk: "Емма на пошті. Поставте слова в дужках у правильну форму.",
+    ru: "Эмма на почте. Поставьте слова в скобках в правильную форму.",
+    uz: "Emma pochtada. Qavs ichidagi soʻzlarni toʻgʻri shaklga keltiring.",
+    ka: "ემა ფოსტაშია. ფრჩხილებში მოცემული სიტყვები სწორ ფორმაში ჩასვით.",
+  },
+  "Listen to Tomáš and Emma talking. Is each sentence right (A) or wrong (B)? You'll hear the conversation twice. Sentence 0 is the example.": {
+    uk: "Прослухайте розмову Томаша й Емми. Кожне речення правильне (A) чи неправильне (B)? Розмову ви почуєте двічі. Речення 0 — приклад.",
+    ru: "Прослушайте разговор Томаша и Эммы. Каждое предложение верно (A) или неверно (B)? Разговор вы услышите дважды. Предложение 0 — пример.",
+    uz: "Tomash va Emmaning suhbatini tinglang. Har bir gap toʻgʻrimi (A) yoki notoʻgʻrimi (B)? Suhbatni ikki marta eshitasiz. 0-gap — namuna.",
+    ka: "მოისმინეთ ტომაშისა და ემას საუბარი. თითოეული წინადადება სწორია (A) თუ არასწორი (B)? საუბარს ორჯერ მოისმენთ. წინადადება 0 ნიმუშია.",
+  },
+  "Answer Tomáš's e-mail in 70–80 words, answering all his questions.": {
+    uk: "Напишіть відповідь на листа Томаша обсягом 70–80 слів, відповівши на всі його запитання.",
+    ru: "Напишите ответ на письмо Томаша в 70–80 словах, ответив на все его вопросы.",
+    uz: "Tomashning xatiga 70–80 soʻzdan iborat javob yozing va uning barcha savollariga javob bering.",
+    ka: "დაწერეთ პასუხი ტომაშის წერილზე 70–80 სიტყვით და უპასუხეთ მის ყველა კითხვას.",
+  },
+  "Greets Tomáš and signs off": {
+    uk: "Є привітання до Томаша і прощання в кінці",
+    ru: "Есть приветствие Томашу и прощание в конце",
+    uz: "Tomashga salom berilgan va oxirida xayrlashilgan",
+    ka: "ტომაშთან მისალმება და ბოლოს დამშვიდობება",
+  },
+  "Says what happened and what the doctor said": {
+    uk: "Сказано, що сталося і що сказав лікар",
+    ru: "Сказано, что случилось и что сказал врач",
+    uz: "Nima boʻlgani va shifokor nima degani aytilgan",
+    ka: "ნათქვამია, რა მოხდა და რა თქვა ექიმმა",
+  },
+  "Says whether they need anything, and what": {
+    uk: "Сказано, чи вам щось потрібно і що саме",
+    ru: "Сказано, нужно ли вам что-нибудь и что именно",
+    uz: "Sizga biror narsa kerakmi yoki yoʻqmi va aynan nima kerakligi aytilgan",
+    ka: "ნათქვამია, გჭირდებათ თუ არა რამე და კონკრეტულად რა",
+  },
+  "Says when they'll be back at work": {
+    uk: "Сказано, коли ви повернетеся на роботу",
+    ru: "Сказано, когда вы вернётесь на работу",
+    uz: "Ishga qachon qaytishingiz aytilgan",
+    ka: "ნათქვამია, როდის დაბრუნდებით სამსახურში",
+  },
+  "Says whether they'll go to the cinema on Saturday": {
+    uk: "Сказано, чи підете ви в суботу в кіно",
+    ru: "Сказано, пойдёте ли вы в субботу в кино",
+    uz: "Shanba kuni kinoteatrga borasizmi yoki yoʻqmi, aytilgan",
+    ka: "ნათქვამია, წახვალთ თუ არა შაბათს კინოში",
+  },
 };
 
 /** An instruction in the learner's language, or the English when it has no translation (yet). */

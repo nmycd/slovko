@@ -32,6 +32,7 @@ daniela      žena
 emil         chlap        emila
 eva          žena
 galanda      hrdina
+giorgi       chlap        ·          ·          Gsg=giorgiho Dsg=giorgimu Lsg=giorgim Isg=giorgim
 grasalkovič  chlap        grasalkoviča
 helena       žena
 hudák        chlap        hudáka
@@ -39,6 +40,7 @@ hudákovci    chlap        ·          ·          pl
 hviezdoslav  chlap        hviezdoslava
 jana         žena
 ježiško      chlap        ježiška    ježiškovia
+jonas        chlap        jonasa
 karol        chlap        karla
 kleopatra    žena
 kollár       chlap        kollára
