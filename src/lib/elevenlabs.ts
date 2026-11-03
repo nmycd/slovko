@@ -7,8 +7,8 @@ export const sttModel = process.env.ELEVENLABS_STT_MODEL ?? "scribe_v2";
 // Pick a voice that sounds natural in Slovak from the ElevenLabs Voice Library.
 export const voiceId = process.env.ELEVENLABS_VOICE_ID ?? "JBFqnCBsd6RMkjVDRZzb";
 // The second voice, a woman's, for the other side of a dialogue in a model test's recordings
-// (the owner's pick, 2026-11-03).
-export const secondVoiceId = process.env.ELEVENLABS_SECOND_VOICE_ID ?? "kLhAstPcnnPxqzk6gS5i";
+// (the owner's pick, 2026-11-03; corrected the same day).
+export const secondVoiceId = process.env.ELEVENLABS_SECOND_VOICE_ID ?? "9Nd358gE1qQp0pDh8FgP";
 
 export function isElevenLabsConfigured(): boolean {
   return Boolean(process.env.ELEVENLABS_API_KEY);

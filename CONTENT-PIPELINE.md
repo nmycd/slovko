@@ -1142,7 +1142,9 @@ the official papers or the notes on them (`official-test-materials/`,
   lines from the cache only (src/lib/model-test/lines.ts), so until they're voiced
   the browser's voice reads them. Voicing them costs money: ask the owner, then
   `npm run generate:audio -- --tests --dry-run` for the characters and
-  `npm run generate:audio -- --tests --budget <n>`. `--prune` keeps them.
+  `npm run generate:audio -- --tests --budget <n>`; `--test <id>` keeps one test's
+  lines and `--voice main|second` one voice's (to voice a new mock alone, or redo one
+  voice). `--prune` keeps them, and drops clips of a voice no longer used.
 - **Writing** is marked by the learner: the criteria (English, through
   `instructions.ts` like the tasks, with their points) and a model answer of the
   right length in taught words. No machine marks it yet (an LLM grader is a later

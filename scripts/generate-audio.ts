@@ -10,6 +10,7 @@
 //   npm run generate:audio -- --course a2 # the A2 course's audio (A1's without it)
 //   npm run generate:audio -- --readings  # only the reading texts, drafts too (no tiles or words)
 //   npm run generate:audio -- --tests     # only the model tests' recordings, each line in its voice
+//                                         # (--test a2-mock-1: one test's; --voice second: one voice's)
 //   npm run generate:audio -- --budget 100000
 //                                         # stop at this many characters: phrases first, in
 //                                         # course order, then tiles and words with what's left
@@ -73,7 +74,7 @@ async function main() {
   const course = files.course.id;
   const { isElevenLabsConfigured, ttsModel, voiceId, withRetries } = await import("../src/lib/elevenlabs");
   const cache = await import("../src/lib/tts-cache");
-  const { testLineVoices, voiceIdOf } = await import("../src/lib/model-test/lines");
+  const { linesOf, testLineVoices, voiceIdOf } = await import("../src/lib/model-test/lines");
   const { generateTiles } = await import("./tile-audio");
   const { generateWords } = await import("./word-audio");
 
@@ -92,8 +93,15 @@ async function main() {
   const unused = [...cached].filter((path) => !wanted.has(path));
 
   // --tests: only the model tests' recordings, each line in its voice (src/lib/model-test/lines.ts).
+  // --test <id> keeps one test's lines, --voice main|second one voice's.
   if (args.has("--tests")) {
-    const lines = [...testLineVoices].flatMap(([text, voices]) => [...voices].map((v) => ({ text, voice: voiceIdOf(v) })));
+    const test = value("--test");
+    const only = value("--voice");
+    if (only !== undefined && only !== "main" && only !== "second") throw new Error("--voice takes main or second.");
+    const lines = linesOf(test)
+      .filter((l) => only === undefined || l.voice === only)
+      .map((l) => ({ text: l.sk, voice: voiceIdOf(l.voice) }));
+    if (test && !lines.length) throw new Error(`No lines for --test ${test} (src/lib/model-test/tests.ts).`);
     const todo = lines.filter((l) => !cached.has(cache.ttsCachePath(l.text, l.voice)));
     const cap = value("--budget") ? Number(value("--budget")) : Infinity;
     let spent = 0;

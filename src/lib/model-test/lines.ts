@@ -14,5 +14,14 @@ export const testLineVoices: ReadonlyMap<string, ReadonlySet<Voice>> = (() => {
   return out;
 })();
 
+/** One test's lines (every test's without `id`), each in its voice: what `generate:audio -- --tests` voices. */
+export function linesOf(id?: string): { sk: string; voice: Voice }[] {
+  const tests = id ? [modelTests[id]].filter(Boolean) : Object.values(modelTests);
+  const seen = new Set<string>();
+  return tests
+    .flatMap(testLines)
+    .filter((l) => !seen.has(`${l.voice}|${l.sk}`) && !!seen.add(`${l.voice}|${l.sk}`));
+}
+
 /** The ElevenLabs voice id of a recording's voice. */
 export const voiceIdOf = (voice: Voice) => (voice === "second" ? secondVoiceId : voiceId);
