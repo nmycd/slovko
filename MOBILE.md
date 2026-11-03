@@ -4,8 +4,8 @@ Slovko on phones comes two ways: the site itself, installable from the browser
 (Add to Home Screen), and a store app, a thin native shell that opens the same
 site. This page is the plan, the rules that keep the two in step, and the list
 of every way they differ. Started October 2026: the iOS shell is in `ios/` and
-runs in the simulator (Xcode 15.4, iOS 17.5); not yet on a phone or in
-TestFlight.
+runs in the simulator (Xcode 27.2 since 2026-11-03, on the iOS 17.5 simulator),
+with native sign-in; not yet on a phone or in TestFlight.
 
 ## How it's built
 
@@ -35,8 +35,8 @@ Google and Apple, and audio and the microphone without the browser's limits.
 
 | File | What |
 | --- | --- |
-| [capacitor.config.ts](capacitor.config.ts) | The app id (`com.slovko.app`), the address it opens (`/learn` on the site), the shell's version in the user agent (`SlovkoApp/1`), the error page |
-| `ios/` | The Xcode project (Capacitor 8, Swift Package Manager, iOS 15 and up). `ios/App/App/Info.plist` holds the microphone prompt, App-Bound Domains, light mode and portrait on iPhone |
+| [capacitor.config.ts](capacitor.config.ts) | The app id (`com.slovko.app`), the address it opens (`/learn` on the site), the shell's version in the user agent (`SlovkoApp/2`), the error page, the sign-in plugin's providers |
+| `ios/` | The Xcode project (Capacitor 8, Swift Package Manager, iOS 15 and up, signed by team `R4SQ9339PH`). `ios/App/App/Info.plist` holds the app's name, the microphone prompt, App-Bound Domains, light mode, portrait on iPhone and Google's URL scheme; `App.entitlements` Sign in with Apple. It needs Xcode 26 or later: Capacitor 8's core is built by Swift 6.2, which older Xcodes can't read |
 | `mobile/www/` | The shell's own files, made by `npm run app:sync` (git-ignored): `offline.html`, pointed back at the site |
 | [scripts/app-sync.ts](scripts/app-sync.ts) | Writes `mobile/www`, then `cap sync ios` copies the config into the Xcode project |
 
@@ -89,7 +89,7 @@ simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 | **Installing** | Add to Home Screen: the manifest ([manifest.ts](src/app/manifest.ts)), icons and Safari launch screens (`npm run app:assets`) | From the App Store; the same icon and launch screen, drawn by the same script | Site live; in the shell |
 | **Offline** | Pages, pictures and audio a learner has opened are kept ([sw.js](public/sw.js), see [Offline](#offline)) | The same service worker, which WKWebView runs only for App-Bound Domains (`WKAppBoundDomains` in Info.plist); when the site can't load at all, the shell shows its own copy of `offline.html` | Site live; in the shell (a lesson reopens with the server down; a fresh install offline gets the shell's page) |
 | **Payments** | Stripe Checkout: Premium (a subscription) on /pricing, and single courses paid once (A1 €19.99, A2 €39.99, B1 €59.99, or A1 and A2 together for €49.99) on /pricing, a locked lesson's paywall, locked grammar and the path's side card ([checkout.tsx](src/components/checkout.tsx)), and a locked model test's link to /pricing; the customer portal on /account | In-App Purchase through RevenueCat: Premium as an auto-renewing subscription, each course as a non-consumable product (see [Single courses in the App Store](#single-courses-in-the-app-store)). RevenueCat's webhook calls our server, which sets `profiles.is_premium` or writes the course's row in `course_entitlements` as the Stripe webhook does. No Stripe buttons or prices in the app. Premium and courses bought on the web work in the app (guideline 3.1.3(b)) | Web live (single courses since October 2026); app planned (RevenueCat, see Decisions) |
-| **Sign-in** | Email and password; Apple and Google through Supabase's redirect | Google refuses its sign-in page inside web views, so the app asks the phone: Sign in with Apple (required beside Google, guideline 4.8), and Google once its iOS client exists ([native-sign-in.ts](src/lib/native-sign-in.ts), the shell's SocialLogin plugin). The ID token goes to `supabase.auth.signInWithIdToken` with a hashed nonce. The web's Google button is hidden in the app; a shell without the plugin offers email only. Email and password work as on the site | Web side live (tested with a stand-in plugin); the plugin waits for Xcode 26 and the [setup](#setting-up-sign-in) |
+| **Sign-in** | Email and password; Apple and Google through Supabase's redirect | Google refuses its sign-in page inside web views, so the app asks the phone: Sign in with Apple (required beside Google, guideline 4.8), and Google once its iOS client exists ([native-sign-in.ts](src/lib/native-sign-in.ts), the shell's SocialLogin plugin). The ID token goes to `supabase.auth.signInWithIdToken` with a hashed nonce. The web's Google button is hidden in the app; a shell without the plugin offers email only. Email and password work as on the site | In the shell: in the simulator, Apple's sheet opens (asking for an Apple ID, which the simulator lacks) and Google's sign-in page opens for "slovko"; nobody has signed in through it yet |
 | **Email links** (confirm, reset) | Open the site | Open in Safari, not the app, until Universal Links are set up (an `apple-app-site-association` file on the domain) | Planned |
 | **Reminders** | None | A daily streak reminder: local notifications first (no server, no push keys), push later | Planned |
 | **Haptics** | None | A tap on right and wrong answers | Planned |
@@ -114,7 +114,7 @@ table, `course_entitlements` (migrations 0009, 0010): one row per course a purch
 `granted_at`, `revoked_at`. The app reads only "is there a row for this
 course that isn't revoked", so an Apple purchase needs no change on the site.
 
-What the Apple side needs, once the shell builds with Xcode 26:
+What the Apple side needs:
 
 1. **Products** in App Store Connect, type **Non-Consumable**:
    `com.slovko.app.course.a1`, `com.slovko.app.course.a2`,
@@ -229,10 +229,9 @@ Taken by the owner on 2026-10-27:
 
 ## Setting up sign-in
 
-The site offers Sign in with Apple beside Google; the app's half (the
-SocialLogin plugin, `@capgo/capacitor-social-login`, its Sign in with Apple
-entitlement, and `SlovkoApp/2`) waits on the branch `claude/mobile-app-ce9c0e`
-until it builds with Xcode 26. What the owner sets up (the Supabase project is
+The site offers Sign in with Apple beside Google, and the app asks the phone
+(the SocialLogin plugin, `@capgo/capacitor-social-login`, its Sign in with
+Apple entitlement, and `SlovkoApp/2`). What the owner sets up (the Supabase project is
 `vjcabyqwiylgclxyjxkj`). Steps 1 to 7 were done on 2026-11-03: the web's
 "Continue with Apple" reaches Apple's sign-in page, and the Google iOS client
 `974006441459-986e1qk6hmd3pfkm168c9iohl2ecm45b` is in Supabase, the code and
@@ -286,27 +285,24 @@ address: mail from Slovko reaches it only once Slovko's sending domain is
 registered under Sign in with Apple for Email Communication (later, with the
 domain).
 
-Then, with Xcode 26: build, and sign in with Apple and Google in the simulator
-(signed into an Apple ID in its Settings) or on a phone. Signing in is the
-owner's to do.
+To try it: build, and sign in with Apple and Google in the simulator (signed
+into an Apple ID in its Settings app, for Apple) or on a phone. Signing in is
+the owner's to do. To open the app on the login page,
+`SLOVKO_APP_URL=https://slovko-eight.vercel.app/login npm run app:sync` before
+building, and sync again without it afterwards.
 
 ## Needs the owner
 
-- **macOS 15.6 or later, then Xcode 26.** Since April 2026 Apple accepts
-  uploads only from Xcode 26 (iOS 26 SDK), which needs macOS Sequoia 15.6 or
-  later. This Mac has macOS 14.0, so the App Store gave it Xcode 15.4, which
-  runs the bare shell in the simulator but compiles no Capacitor plugin
-  written in Swift (sign-in, haptics, reminders): Capacitor 8's core comes
-  built by Swift 6.2, whose interface Xcode 15.4's Swift 5.10 can't read.
-- **[Setting up sign-in](#setting-up-sign-in)** above.
+- **Sign in once with Apple and once with Google** in the app, to see a real
+  account come through ([Setting up sign-in](#setting-up-sign-in)).
 - **Before submitting:** a privacy policy and support URL (DEBT.md, *Legal
   pages*), App Store privacy answers (email, progress, tester analytics,
   speech sent for transcription), account deletion in the app, screenshots.
 
 ## Next steps
 
-1. With Xcode 26: the sign-in plugin builds, Apple and Google sign-in work,
-   then the shell's half goes to main.
+1. The owner's own sign-in with Apple and Google, in the simulator or on a
+   phone.
 2. On a real iPhone (Xcode signs it with the developer account): a whole
    lesson with speaking, the keyboard on typed answers, the volume.
 3. Hiding Stripe in the app (Premium and the single courses, see

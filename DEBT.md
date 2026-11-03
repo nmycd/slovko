@@ -53,10 +53,6 @@ push to `main`). After changing a Vercel environment variable, redeploy.
 The plan, the decisions (2026-10-27) and what the app does differently:
 [MOBILE.md](MOBILE.md).
 
-- [ ] **Update macOS to 15.6 or later, then install Xcode 26.** Apple accepts
-  uploads only from Xcode 26 since April 2026, and the Xcode 15.4 this Mac
-  (macOS 14.0) got runs the bare shell but compiles no native plugin, so app
-  sign-in waits on it too.
 - [ ] **Renew Apple's client secret by 2027-04-30.** Sign in with Apple on the
   site needs it, and Apple lets it last six months at most; it was made on
   2026-11-03. Make a new one from the same `AuthKey_….p8` with the generator on
