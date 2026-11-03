@@ -233,7 +233,8 @@ The site offers Sign in with Apple beside Google; the app's half (the
 SocialLogin plugin, `@capgo/capacitor-social-login`, its Sign in with Apple
 entitlement, and `SlovkoApp/2`) waits on the branch `claude/mobile-app-ce9c0e`
 until it builds with Xcode 26. What the owner sets up (the Supabase project is
-`vjcabyqwiylgclxyjxkj`):
+`vjcabyqwiylgclxyjxkj`). Steps 1 to 5 were done on 2026-11-03: the web's
+"Continue with Apple" reaches Apple's sign-in page. Steps 6 and 7 are open.
 
 1. **Apple, the App ID** (developer.apple.com → Certificates, Identifiers &
    Profiles → Identifiers → + → App IDs): explicit, `com.slovko.app`, with
@@ -252,9 +253,10 @@ until it builds with Xcode 26. What the owner sets up (the Supabase project is
 4. **The client secret:** on Supabase's Apple guide
    (supabase.com/docs/guides/auth/social-login/auth-apple), its generator (in
    Chrome or Firefox, not Safari) turns the `.p8`, Key ID, Team ID and the
-   Services ID into a secret, in the browser. **It lasts six months** (DEBT.md
-   holds the date): make a new one from the same `.p8` before then, or web
-   sign-in with Apple stops working. The app's sign-in doesn't use it.
+   Services ID into a secret, in the browser. **It lasts six months** (the
+   first was made on 2026-11-03; DEBT.md holds the renewal date): make a new
+   one from the same `.p8` before then, or web sign-in with Apple stops
+   working. The app's sign-in doesn't use it.
 5. **Supabase** (Authentication → Sign In / Providers → Apple): enable it.
    Client IDs: `com.slovko.app.web,com.slovko.app`, the Services ID first (the
    web uses the first; the app accepts any). Paste the secret. The site's

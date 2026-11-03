@@ -49,10 +49,15 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   uploads only from Xcode 26 since April 2026, and the Xcode 15.4 this Mac
   (macOS 14.0) got runs the bare shell but compiles no native plugin, so app
   sign-in waits on it too.
-- [ ] **Sign-in setup** for Sign in with Apple (site and app) and Google in the
-  app: an App ID and a Services ID with Sign in with Apple, a signing key and
-  its client secret, Apple and the Google iOS client in Supabase, an iOS OAuth
-  client in Google Cloud. Steps: MOBILE.md, "Setting up sign-in".
+- [ ] **Renew Apple's client secret by 2027-04-30.** Sign in with Apple on the
+  site needs it, and Apple lets it last six months at most; it was made on
+  2026-11-03. Make a new one from the same `AuthKey_….p8` with the generator on
+  Supabase's Apple guide (in Chrome or Firefox) and paste it in Supabase →
+  Authentication → Sign In / Providers → Apple. Missed, web sign-in with Apple
+  fails (the app's doesn't use it). MOBILE.md, "Setting up sign-in", step 4.
+- [ ] **Google in the app:** an iOS OAuth client in Google Cloud and its client
+  ID in Supabase (MOBILE.md, "Setting up sign-in", steps 6 and 7). Apple's side
+  was set up on 2026-11-03.
 - [ ] **RevenueCat account** and the Premium products in App Store Connect, when
   payments in the app are next.
 
@@ -69,6 +74,26 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 - [ ] **After the domain:** add it in Vercel; update `NEXT_PUBLIC_SITE_URL`;
   set the Supabase Auth site URL and redirect URLs; move the Stripe webhook to
   the new URL (with its new signing secret); verify the domain in Resend.
+- [ ] **If the name changes: Apple's and Google's identifiers.** What people
+  see changes freely: the app's name (`appName` in `capacitor.config.ts`, then
+  `npm run app:sync`), its App Store name, and the Services ID's description,
+  which Apple's sign-in page shows ("sign in to Slovko web"). The identifiers
+  carry "slovko" and are another matter: the bundle id `com.slovko.app` (the
+  App ID), the Services ID `com.slovko.app.web`, and the in-app products
+  `com.slovko.app.course.*` (MOBILE.md). Once the app exists in App Store
+  Connect its bundle id can never change, and a new one is a new app that
+  learners would have to download again: rename them before that, or keep them.
+  Renaming means doing MOBILE.md's "Setting up sign-in" again: a new App ID with
+  Sign in with Apple; a new Services ID (same Supabase domain and return URL);
+  the key configured for the new App ID; a new client secret (it names the
+  Services ID); both new ids in Supabase's Apple Client IDs, the Services ID
+  first; a new iOS OAuth client in Google Cloud for the new bundle id, and its
+  client ID in Supabase and in the code. In the repo: `appId` in
+  `capacitor.config.ts`, `PRODUCT_BUNDLE_IDENTIFIER` in
+  `ios/App/App.xcodeproj/project.pbxproj`, the Apple `clientId` and
+  `GOOGLE_IOS_CLIENT_ID` in `src/lib/native-sign-in.ts`, the Google URL scheme
+  in `ios/App/App/Info.plist` (`npm run -s app:check` names it), and the
+  product ids in MOBILE.md and RevenueCat.
 
 ### Before taking real money
 
