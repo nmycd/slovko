@@ -4,7 +4,14 @@
 // browser's own speech synthesis when TTS isn't configured or fails.
 
 import { useSyncExternalStore } from "react";
-import { isBareWord, isSilentTile, TILE_CLIPS_VERSION, WORD_CLIPS_VERSION, type TileStyle } from "@/lib/course/helpers";
+import {
+  isBareWord,
+  isSilentTile,
+  SECOND_VOICE_VERSION,
+  TILE_CLIPS_VERSION,
+  WORD_CLIPS_VERSION,
+  type TileStyle,
+} from "@/lib/course/helpers";
 import { createStore } from "@/lib/store";
 
 /**
@@ -20,7 +27,7 @@ const query = (clip: Clip) =>
     ? // A single word's clip may be made again: its version keeps browsers from holding an old one.
       `text=${encodeURIComponent(clip)}` + (isBareWord(clip) ? `&v=${WORD_CLIPS_VERSION}` : "")
     : "voice" in clip
-      ? `text=${encodeURIComponent(clip.text)}&voice=${clip.voice}`
+      ? `text=${encodeURIComponent(clip.text)}&voice=${clip.voice}&v=${SECOND_VOICE_VERSION}`
       : `text=${encodeURIComponent(clip.text)}&in=${encodeURIComponent(clip.in)}&v=${TILE_CLIPS_VERSION}` +
         (clip.style ? `&style=${clip.style}` : "");
 

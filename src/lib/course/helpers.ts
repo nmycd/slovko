@@ -42,6 +42,13 @@ export const WORD_CLIPS = true;
 /** The version of the single-word clips, in their URLs: bump it after making them again. */
 export const WORD_CLIPS_VERSION = 2;
 
+/**
+ * The version of the second voice's clips (a model test's women's lines), in their URLs:
+ * bump it when that voice changes, or browsers, the offline cache and Vercel's CDN keep the
+ * old ones (they're served as immutable). 2: the owner's corrected voice, 2026-11-03.
+ */
+export const SECOND_VOICE_VERSION = 2;
+
 type TileStyleSpec = {
   label: string;
   /** A word said faster than this (seconds) is slowed to it, pitch kept. */

@@ -24,7 +24,8 @@ import {
 //   `v` only busts browser caches when the clips are made again)
 // GET /api/tts?text=je&in=…&style=a  (dev mode: the tile in one of `tileStyles`, no fallback)
 // GET /api/tts?text=ma&v=1  (a single word: its clip from a take of words said one at a time)
-// GET /api/tts?text=…&voice=second  (a line of a model test's recording, in the second voice)
+// GET /api/tts?text=…&voice=second&v=2  (a line of a model test's recording, in the second
+//   voice; `v` only busts caches when that voice changes)
 // Only course phrases are accepted, and a tile only in its own exercise; a draft reading
 // text only from the cache (`generate:audio --readings` fills it). Audio comes
 // from the Supabase Storage cache (filled ahead of time by `npm run generate:audio`); a
