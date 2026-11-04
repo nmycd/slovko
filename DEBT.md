@@ -63,10 +63,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   text), review notes with a demo account's email and password (everything in
   the app needs an account), then a TestFlight build → Submit for Review. Once
   it's listed, put its link in `STORE_URLS.ios` in `src/lib/platform.ts`. That
-  one change turns on everything that points at the app: the phone card's "Get
-  the app" button, "Slovko on your phone" in the course path's side column and
-  in Profile (with a QR code), Safari's own banner, `/get-app`, and the "please
-  update" link (MOBILE.md, "Getting the app").
+  one change makes everything that points at the app lead to it: the phone
+  card's "Get the app" button, the App Store badges (under the landing page's
+  sign-in buttons, and in "Slovko on your phone" in the course path's side
+  column and in Profile, all shown already as "coming soon"), Safari's own
+  banner, `/get-app`, and the "please update" link (MOBILE.md, "Getting the
+  app").
 - [ ] **RevenueCat account** and the Premium products in App Store Connect, when
   payments in the app are next.
 

@@ -10,8 +10,9 @@ import { createStore } from "@/lib/store";
 
 // "Slovko on your phone" (MOBILE.md, "Getting the app"): a line under the landing page's
 // sign-in buttons, a card in the course path's side column that a learner can close for
-// good, and a section in Profile that stays. All wait for the app to be in a store
-// (STORE_URLS in lib/platform), and never show in the app.
+// good, and a section in Profile that stays. Until the app is in a store (STORE_URLS in
+// lib/platform), each shows as it will then, with an App Store badge that leads nowhere
+// ("Coming soon" on hover). Never in the app.
 
 const CLOSED = "slovko:app-card-closed";
 
@@ -33,35 +34,45 @@ const closedStore = createStore<boolean>(
 
 const noopSubscribe = () => () => {};
 
-/** The stores to point at: none in the app, or before the app is listed. */
-function useStores() {
-  return useInApp() ? [] : listedStores();
-}
+/** A store to point at; `url` is null while the app isn't listed there yet. */
+type Store = { platform: AppPlatform; url: string | null };
 
 /**
- * The landing page's line under its sign-in buttons: "Also on [App Store]". Shown before the
- * app is listed too (the owner's call), as a badge that leads nowhere yet.
+ * The stores to point at: none in the app; before the app is listed, the App Store without
+ * a link (shown already, the owner's call).
  */
+function useStores(): Store[] {
+  const listed = listedStores();
+  if (useInApp()) return [];
+  return listed.length ? listed : [{ platform: "ios", url: null }];
+}
+
+/** A store's link, or before the app is listed there, the same badge leading nowhere. */
+function StoreLink({ store, className }: { store: Store; className: string }) {
+  const { t } = useApp();
+  return store.url ? (
+    <a href={store.url} className={className}>
+      <StoreName platform={store.platform} />
+    </a>
+  ) : (
+    <span role="link" aria-disabled="true" title={t("nudge.soon")} className={`${className} cursor-not-allowed`}>
+      <StoreName platform={store.platform} />
+    </span>
+  );
+}
+
+/** The landing page's line under its sign-in buttons: "Also on [App Store]". */
 export function GetTheAppLinks() {
   const { t } = useApp();
-  const inApp = useInApp();
-  const listed = listedStores();
-  if (inApp) return null;
+  const stores = useStores();
+  if (!stores.length) return null;
   const pill = "inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 font-semibold text-text";
   return (
     <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm text-muted">
       {t("getApp.alsoOn")}
-      {listed.length ? (
-        listed.map(({ platform, url }) => (
-          <a key={platform} href={url} className={`${pill} hover:bg-surface`}>
-            <StoreName platform={platform} />
-          </a>
-        ))
-      ) : (
-        <span title={t("nudge.soon")} className={`${pill} cursor-default`}>
-          <StoreName platform="ios" />
-        </span>
-      )}
+      {stores.map((store) => (
+        <StoreLink key={store.platform} store={store} className={`${pill} ${store.url ? "hover:bg-surface" : ""}`} />
+      ))}
     </p>
   );
 }
@@ -90,7 +101,9 @@ export function GetTheAppCard() {
 /** Profile's section: always there for whoever looks for it. */
 export function GetTheAppSection() {
   const stores = useStores();
-  if (!stores.length) return null;
+  // Not while server-rendering, which can't tell the app (where it never shows) from a browser.
+  const hydrated = useSyncExternalStore(noopSubscribe, () => true, () => false);
+  if (!hydrated || !stores.length) return null;
   return (
     <div className="card mt-6 p-5">
       <GetTheAppBody stores={stores} />
@@ -98,7 +111,7 @@ export function GetTheAppSection() {
   );
 }
 
-function GetTheAppBody({ stores }: { stores: { platform: AppPlatform; url: string }[] }) {
+function GetTheAppBody({ stores }: { stores: Store[] }) {
   const { t } = useApp();
   // A code to scan only away from a phone: on one, the store buttons do it.
   const origin = useSyncExternalStore(noopSubscribe, () => (mobileOs() ? null : location.origin), () => null);
@@ -108,7 +121,7 @@ function GetTheAppBody({ stores }: { stores: { platform: AppPlatform; url: strin
       <p className="mt-1 text-muted">{t("getApp.body")}</p>
       {origin && (
         <div className="mt-4 flex items-center gap-4">
-          {/* Our own /get-app, which sends each phone to its store. */}
+          {/* Our own /get-app, which sends each phone to its store (to the site until then). */}
           <div
             aria-hidden
             className="size-24 shrink-0 overflow-hidden rounded-lg border border-border [&_svg]:size-full"
@@ -118,10 +131,13 @@ function GetTheAppBody({ stores }: { stores: { platform: AppPlatform; url: strin
         </div>
       )}
       <div className="mt-4 space-y-2">
-        {stores.map(({ platform, url }) => (
-          <a key={platform} href={url} className="btn btn-ghost flex w-full items-center justify-center gap-2">
-            <StoreName platform={platform} />
-          </a>
+        {stores.map((store) => (
+          <StoreLink
+            key={store.platform}
+            store={store}
+            // Unlisted, the badge keeps its look but not a button's hover.
+            className={`btn btn-ghost flex w-full items-center justify-center gap-2 ${store.url ? "" : "[--btn-hover:transparent]"}`}
+          />
         ))}
       </div>
     </>
