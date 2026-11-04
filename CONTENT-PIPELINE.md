@@ -1150,7 +1150,11 @@ is in `src/lib/model-test/` (data and lookups) and `src/components/model-test/`
 4. **Every word taught or glossed.** Links are automatic: a word opens the first
    card that teaches it, in that form or another (the word table,
    [WORD-FORMS.md](src/lib/course/WORD-FORMS.md)), and a phrase taught on an intro
-   card ("Ako sa voláš?") is one link. Little words go by a hand-made map
+   card ("Ako sa voláš?") is one link. Cards of the test's level and below come
+   first (an A1 test's word opens an A1 card, not a B1 card that has it as written),
+   and `model-test:check` fails a word that still links above the level and isn't
+   glossed (the page shows a glossed word's meaning, not its link): a word only a
+   later course teaches is glossed or left out. Little words go by a hand-made map
    (`little-word-cards.ts`). In the test's file: `glosses` for words no card
    teaches, per section, the meaning in our own words; `pointers` where the card
    found is the wrong sense or a grammar card is wanted (null for none); `names`

@@ -164,11 +164,12 @@ function teach(tier: Tier, w: string, ref: Ref) {
  * card ("chlieb a maslo"), words of a grammar card's example, and words in bold in a
  * card's note or explanation (ochutnať, in "Si hladná?"'s note: Chceš **ochutnať**
  * koláč?). Not a matching pair's: the dictionary opens the intro card before it, which
- * teaches something else.
+ * teaches something else. Only the courses up to `cap` (their places in course order).
  */
-const taughtWords = (() => {
+function buildTiers(cap: number): Tier[] {
   const tiers: Tier[] = [0, 1, 2, 3].map(() => ({ forms: new Map(), lemmas: new Map() }));
   for (const entry of dictionary) {
+    if (rankOfLesson(entry.lessonId) > cap) continue;
     const ref = `${entry.lessonId}#${entry.card}`;
     if (entry.kind === "grammar" || (entry.kind === "phrase" && lookUp(ref, "en")?.card.type !== "grammar")) continue;
     const words = entry.sk.toLocaleLowerCase("sk").match(/\p{L}+/gu) ?? [];
@@ -177,7 +178,7 @@ const taughtWords = (() => {
   }
   // Bold Slovak in an intro card's note or a grammar card's explanation: only words the
   // word table knows (not endings like **-ov**).
-  for (const course of courses)
+  for (const course of courses.slice(0, cap + 1))
     for (const unit of localizedCourses[course.id].en)
       for (const lesson of unit.lessons)
         for (const ex of lesson.exercises) {
@@ -187,7 +188,23 @@ const taughtWords = (() => {
               if (analyze(w).length) teach(tiers[3], w, `${lesson.id}#${ex.id}`);
         }
   return tiers;
-})();
+}
+
+/** A level's place in course order (A1 0, A2 1, B1 2), and a lesson's or a card's. */
+const rankOfLevel = (level: string) => courses.findIndex((c) => c.level === level);
+const rankOfLesson = (lessonId: string) => rankOfLevel(courseOf(lessonId).level);
+const rankOfRef = (ref: Ref) => rankOfLesson(ref.split("#")[0]);
+
+/** Every course's words. */
+const taughtWords = buildTiers(courses.length - 1);
+
+/** The words of the courses up to one, for a test of its level: worked out when first asked. */
+const cappedWords = new Map<number, Tier[]>();
+function wordsUpTo(cap: number): Tier[] {
+  let tiers = cappedWords.get(cap);
+  if (!tiers) cappedWords.set(cap, (tiers = buildTiers(cap)));
+  return tiers;
+}
 
 const sharedStart = (a: string, b: string) => {
   let k = 0;
@@ -201,9 +218,11 @@ const sharedStart = (a: string, b: string) => {
  * of a lemma's cards the one whose form starts most like the word, ideš for ide, then the
  * first), and only then a grammar card's example, then a card whose note has it in bold;
  * last, the card of the word it's made from (a participle's verb). A negated form is also
- * looked up without its ne-.
+ * looked up without its ne-. With a `level`, the cards of that level and below come first
+ * (an A1 test's word opens the A1 card that teaches it, not a B1 card that has it as
+ * written); a word only a later course teaches still finds that course's card.
  */
-export function teachingCard(word: string): Ref | null {
+export function teachingCard(word: string, level?: string): Ref | null {
   const readings = analyze(word);
   const forms = readings.some((r) => r.via === "neg") ? [word, word.slice(2)] : [word];
   const lemmas = [...lemmasOf(word), ...adjectiveOf(readings)];
@@ -215,11 +234,11 @@ export function teachingCard(word: string): Ref | null {
   };
   const lemma = (tier: Tier) => lemmas.map((l) => closest(tier.lemmas.get(l))).find(Boolean);
   const base = (tier: Tier) => bases.map((b) => closest(tier.lemmas.get(b))).find(Boolean);
-  const [own, phrases, examples, notes] = taughtWords;
-  return (
+  const find = ([own, phrases, examples, notes]: Tier[]) =>
     exact(own) ?? exact(phrases) ?? lemma(own) ?? lemma(phrases) ?? exact(examples) ?? lemma(examples) ??
-    exact(notes) ?? lemma(notes) ?? base(own) ?? base(phrases) ?? base(examples) ?? base(notes) ?? null
-  );
+    exact(notes) ?? lemma(notes) ?? base(own) ?? base(phrases) ?? base(examples) ?? base(notes) ?? null;
+  const cap = level === undefined ? -1 : rankOfLevel(level);
+  return (cap >= 0 && cap < courses.length - 1 ? find(wordsUpTo(cap)) : null) ?? find(taughtWords);
 }
 
 /** Nouns, verbs and names aren't little words, though the course's accent-free list takes some for one (byt for byť, má for ma). */
@@ -306,8 +325,9 @@ function phrasesStarting(word: string) {
  * The course's phrases a text says, as the text has them: its words in a row, only
  * spaces between (no comma, no sentence's end), each alike the phrase's. The longest
  * phrase at a place wins, then the one with more words the same, then the first taught.
+ * Only phrases taught up to `cap` (a place in course order), when given.
  */
-function phrasesIn(text: string): { words: string[]; ref: Ref }[] {
+function phrasesIn(text: string, cap?: number): { words: string[]; ref: Ref }[] {
   const parts = text.split(/(\p{L}+)/u); // separators at even places, words at odd ones
   const found: { words: string[]; ref: Ref }[] = [];
   for (let i = 1; i < parts.length; i += 2) {
@@ -315,7 +335,9 @@ function phrasesIn(text: string): { words: string[]; ref: Ref }[] {
     const fits = ({ words }: { words: string[] }) =>
       words.every((w, k) => at(k) !== undefined && alike(at(k)!, w) && (k === 0 || /^ +$/.test(parts[i + 2 * k - 1])));
     const same = ({ words }: { words: string[] }) => words.filter((w, k) => at(k) === w).length;
-    const best = phrasesStarting(at(0)!).filter(fits).sort((a, b) => b.words.length - a.words.length || same(b) - same(a))[0];
+    const best = phrasesStarting(at(0)!)
+      .filter((p) => (cap === undefined || rankOfRef(p.ref) <= cap) && fits(p))
+      .sort((a, b) => b.words.length - a.words.length || same(b) - same(a))[0];
     if (!best) continue;
     found.push({ words: best.words.map((_, k) => at(k)!), ref: best.ref });
     i += 2 * (best.words.length - 1);
@@ -327,17 +349,24 @@ function phrasesIn(text: string): { words: string[]; ref: Ref }[] {
  * The cards some Slovak texts point at, and which phrase or word points where: a phrase
  * the course teaches as one link, each word to the card that teaches it. Names point
  * nowhere, nor do little words without a card of their own. `pointers` overrides a
- * word's card (null: none); `refs` are cards to include besides (a test's rules).
+ * word's card (null: none); `refs` are cards to include besides (a test's rules). With a
+ * `level`, phrases come only from that level and below, and words from there first.
  */
 export function textPointers(
   texts: string[],
-  { names = [], pointers = {}, refs: extra = [] }: { names?: string[]; pointers?: Record<string, Ref | null>; refs?: Ref[] } = {},
+  {
+    names = [],
+    pointers = {},
+    refs: extra = [],
+    level,
+  }: { names?: string[]; pointers?: Record<string, Ref | null>; refs?: Ref[]; level?: string } = {},
 ): TestCourseData {
+  const cap = level === undefined ? undefined : rankOfLevel(level);
   const refs = new Set<Ref>(extra);
   const words: Record<string, Ref> = {};
   const phrases = new Map<string, { words: string[]; ref: Ref }>();
   for (const text of texts) {
-    for (const phrase of phrasesIn(text)) {
+    for (const phrase of phrasesIn(text, cap)) {
       phrases.set(phrase.words.join(" "), phrase);
       refs.add(phrase.ref);
     }
@@ -355,7 +384,7 @@ export function textPointers(
             ? littleWordCards[word]
             : isLittle(word)
               ? null
-              : teachingCard(word);
+              : teachingCard(word, level);
       if (ref) {
         words[word] = ref;
         refs.add(ref);
@@ -383,6 +412,7 @@ export function testCourseData(test: ModelTest): TestCourseData {
     names: test.names,
     pointers: test.pointers,
     refs: test.sections.flatMap(sectionRules),
+    level: test.level,
   });
 }
 

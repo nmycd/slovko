@@ -9,10 +9,12 @@
 // Answer options aren't checked: the page links and glosses nothing in them. Whether every
 // word is in the word table is morph:check's job (it reads the test too). Also: every task's
 // instructions translated (src/lib/model-test/instructions.ts), and Emma and Lucia in their
-// own voices (src/lib/course/cast.ts). Exits with code 1 when a shown word is neither linked
-// nor glossed, an instruction isn't translated, or a line is in the wrong voice.
+// own voices (src/lib/course/cast.ts), and no word linked to a card above the test's level.
+// Exits with code 1 when a shown word is neither linked nor glossed, an instruction isn't
+// translated, a word links above the level, or a line is in the wrong voice.
 import { stripDiacritics } from "../src/lib/answers";
 import { ANCHORED } from "../src/lib/course/cast";
+import { courses } from "../src/lib/course/courses";
 import { stripMarkup } from "../src/lib/course/helpers";
 import { littleWords } from "../src/lib/course/little-words";
 import { properNames } from "../src/lib/course/names";
@@ -143,10 +145,23 @@ const missing = untranslated([
 if (missing.length) console.log(`\nInstructions not translated into every language (instructions.ts):`);
 for (const en of missing) console.log(`  ${en}`);
 
+// Nothing links above the test's level: its learner may not have that course yet, and a
+// word only a later course teaches is one this level's test shouldn't ask for. Point it
+// at this level's card (pointers), or gloss it (the page shows a glossed word's meaning,
+// not its link).
+const rank = (level: string) => courses.findIndex((c) => c.level === level);
+const glossed = new Set(test.sections.flatMap((s) => s.glosses ?? []).map((g) => g.sk.toLocaleLowerCase("sk")));
+const tooHigh: [string, Ref][] = [
+  ...data.phrases.map((p): [string, Ref] => [p.words.join(" "), p.ref]),
+  ...Object.entries(data.words),
+].filter(([w, ref]) => !glossed.has(w) && rank(data.cards[ref].place.level) > rank(test.level));
+if (tooHigh.length) console.log(`\nLinked to a card above ${test.level} (point it at a card of ${test.level} or below, or gloss it):`);
+for (const [w, ref] of tooHigh) console.log(`  ${w.padEnd(18)} → ${label(ref)}`);
+
 // Emma and Lucia sound the same as in the course's dialogues (lib/course/cast).
 const miscast = recordingsOf(test)
   .flat()
   .filter((l) => l.who && l.who in ANCHORED && (l.voice ?? "main") !== ANCHORED[l.who]);
 if (miscast.length) console.log(`\nLines not in their speaker's voice (cast.ts, ANCHORED):`);
 for (const l of miscast) console.log(`  ${l.who} (${l.voice ?? "main"}, not ${ANCHORED[l.who!]}): ${l.sk}`);
-process.exit(bare.size || missing.length || miscast.length ? 1 : 0);
+process.exit(bare.size || missing.length || tooHigh.length || miscast.length ? 1 : 0);
