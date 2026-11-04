@@ -18,14 +18,16 @@ account is logged, dev-mode accounts too (the queries below leave those out).
 - **`answer_events`**: one row per answered exercise, in a lesson, a word
   review or a writing or pronunciation practice session. Which exercise
   (`exercise_id`, `exercise_type` ("fill-typed" for a fill whose form was typed
-  instead of picked), `lesson_id`, `unit`, `course`, `position` in
+  instead of picked, "read-heard" for a dialogue heard before it's read),
+  `lesson_id`, `unit`, `course`, `position` in
   the lesson), whether it was right the first time (`correct`; `retry` marks the
   second try at the end of a lesson), how the grader took it (`mark`: right,
   accents, typo, wrong; typo covers every forgiven slip: a typo, a misspelt
   name, an extra word, a near miss in speech), what the learner gave (`answer`:
   the text typed, the option picked, the sentence built), the time from the
   exercise appearing to the answer (`ms`), whether the typing hint was on
-  (`hint`, typed answers only: writing exercises and typed fills), and skips ("Can't speak now", "Can't listen
+  (`hint`, typed answers only: writing exercises and typed fills; for "read-heard",
+  whether the text was shown before checking), and skips ("Can't speak now", "Can't listen
   now": `skipped`, no grade). Memorize rounds and reading texts have a `score`
   (share of words or questions right). Word review adds the `drill` asked and
   the FSRS `rating` the answer gave the card (1 again, 2 hard, 3 good); its

@@ -25,6 +25,7 @@ import {
   ReadView,
   SpeakView,
   SpellView,
+  textShownEarly,
   type Answer,
   type Resolution,
 } from "@/components/lesson/exercises";
@@ -34,6 +35,7 @@ import { VolumeSlider } from "@/components/lesson/volume-slider";
 import { reportProblem, useRun, useShownClock, type ReportFrom } from "@/lib/analytics";
 import { checkBuiltAnswer, checkForm, checkMemorized, checkSpelled, checkTyped, shuffle, toTiles } from "@/lib/answers";
 import { playSlovak, preloadLesson, stopSlovak, type Clip } from "@/lib/audio";
+import { readingLines } from "@/lib/course/cast";
 import { courseById, courseOpen, type Course, type CourseId } from "@/lib/course/courses";
 import { fillSentence, LESSON_TILE_STYLE, readAnswer, speakableTexts, stripMarkup, tileWords } from "@/lib/course/helpers";
 import { usePlace, WordPointersContext } from "@/components/lesson/word-pointers";
@@ -128,7 +130,9 @@ function typesForm(lesson: Lesson, index: number, retry: boolean, coin: number):
 
 /** Every clip a lesson may play, in order: word tiles as cut from their own sentence, when they play those. */
 function lessonClips(lesson: Lesson): Clip[] {
-  return lesson.exercises.flatMap((ex) => {
+  return lesson.exercises.flatMap((ex): Clip[] => {
+    // A reading text's lines, each in its speaker's voice.
+    if (ex.type === "read") return readingLines(ex);
     const tiles = LESSON_TILE_STYLE ? tileWords(ex) : [];
     const key = `${lesson.id}#${ex.id}`;
     return [
@@ -339,6 +343,7 @@ function Player({
       retry: item.retry,
       ms: shownFor(),
       typed: typed(item),
+      heard: exercise.type === "read" && exercise.heard ? { shown: textShownEarly(exercise.id) } : undefined,
     });
 
   function onGraded(r: Resolution, answer: Answer, tiles: string[], order: number[]) {

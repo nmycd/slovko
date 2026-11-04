@@ -189,6 +189,8 @@ export type AnswerLog = {
   rating?: number;
   /** A fill played typed (lesson-player's `typesForm`): logged as the type "fill-typed". */
   typed?: boolean;
+  /** A reading heard first (`ReadExercise.heard`): logged as "read-heard", `hint` saying the text was shown before checking. */
+  heard?: { shown: boolean };
 };
 
 export type Run = ReturnType<typeof createRun>;
@@ -252,7 +254,7 @@ function createRun(info: RunInfo) {
         unit: from.unit ?? null,
         lesson_id: a.lessonId ?? info.lessonId ?? null,
         exercise_id: a.exercise.id,
-        exercise_type: a.typed ? `${a.exercise.type}-typed` : a.exercise.type,
+        exercise_type: a.typed ? `${a.exercise.type}-typed` : a.heard ? `${a.exercise.type}-heard` : a.exercise.type,
         position: a.position,
         retry: a.retry,
         skipped: !r,
@@ -261,7 +263,7 @@ function createRun(info: RunInfo) {
         score: r?.score ?? (r?.tally ? Math.round((r.tally.right / Math.max(r.tally.total, 1)) * 100) : null),
         answer: r && a.answer !== undefined ? answerText(a.exercise, a.answer, a.tiles ?? []) : null,
         ms: Math.max(0, Math.round(a.ms)),
-        hint: TYPED.has(a.exercise.type) || a.typed ? hintOn() : null,
+        hint: TYPED.has(a.exercise.type) || a.typed ? hintOn() : a.heard ? a.heard.shown : null,
         drill: a.drill ?? null,
         rating: a.rating ?? null,
         locale: localeStore.get(),

@@ -10,6 +10,7 @@ import * as b1 from "./b1";
 import { courseOf, courses, type Course, type CourseId } from "./courses";
 import { isBareWord, speakableTexts, stripMarkup, tileWords } from "./helpers";
 import { lessonIllustrations } from "./illustrations";
+import { readingLines, twoVoiced } from "./cast";
 import { lexicon } from "./lexicon";
 import { analyze, lemmasOf, lexemesOf } from "./morphology";
 import { addSpelling } from "./spelling";
@@ -193,12 +194,15 @@ export const localizedCourses: Record<CourseId, Record<Locale, Unit[]>> = (() =>
         const form = typedForm(`${lessonId}#${ex.id}`, ex.options, ex.answer, ex.before, recycled);
         return form ? { ...ex, form } : ex;
       };
+      // A1 and A2: a dialogue a man and a woman speak in is heard before it's read (the owner, 2026-11-03).
+      const withHearing = (ex: Exercise): Exercise =>
+        ex.type === "read" && (course.id === "a1" || course.id === "a2") && twoVoiced(ex) ? { ...ex, heard: true } : ex;
       const played = (unit: number) => (lesson: Lesson, i: number) => {
         const withSpelling = addSpelling(lesson, meaning);
         return {
           ...withSpelling,
           exercises: withSpelling.exercises.map((ex) =>
-            withForm(withGender(withRule(withTileCase(ex, names))), lesson.id, unit, i + 1),
+            withHearing(withForm(withGender(withRule(withTileCase(ex, names))), lesson.id, unit, i + 1)),
           ),
         };
       };
@@ -477,6 +481,22 @@ export const courseReadings: Record<CourseId, ReadonlySet<string>> = byCourse(
         .flatMap((l) => l.exercises.flatMap(speakableTexts)),
     ),
 );
+
+/**
+ * Each course's reading lines women say, drafts too: voiced in the second voice
+ * (`generate:audio -- --readings --voice second`), and served in it by the TTS route.
+ */
+export const courseWomenReadings: Record<CourseId, ReadonlySet<string>> = byCourse(
+  (id) =>
+    new Set(
+      localizedCourses[id].en
+        .flatMap((u) => u.lessons)
+        .filter((l) => l.kind === "reading")
+        .flatMap((l) => l.exercises.flatMap((ex) => (ex.type === "read" ? readingLines(ex) : [])))
+        .flatMap((line) => (typeof line === "string" ? [] : [stripMarkup(line.text)])),
+    ),
+);
+export const womenReadingSet: ReadonlySet<string> = union(courseWomenReadings);
 
 /**
  * Draft reading texts no played exercise says: the TTS route plays them from the cache

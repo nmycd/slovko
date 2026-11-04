@@ -9,6 +9,7 @@ import { checkMemorized, checkSpoken, shuffle, type CheckResult, type MarkedWord
 import { useHint, useReadingHint } from "@/lib/hint-pref";
 import { PointedText, useWordPointers } from "@/components/lesson/word-pointers";
 import { playSlovak, playTile, stopSlovak, useSlovakPlaying } from "@/lib/audio";
+import { readingLines } from "@/lib/course/cast";
 import { LESSON_TILE_STYLE, readAnswer, readOptionCount, stripMarkup } from "@/lib/course/helpers";
 import { properNames } from "@/lib/course/names";
 import type { MessageKey } from "@/lib/i18n";
@@ -330,6 +331,12 @@ export function FillTypedView({ exercise, answer, setAnswer, locked }: Props<Fil
   );
 }
 
+/** Heard readings whose text the learner showed before checking, by exercise id (this run of the lesson). */
+const shownEarly = new Set<string>();
+
+/** Whether the learner showed a heard reading's text before checking their answers. */
+export const textShownEarly = (exerciseId: string) => shownEarly.has(exerciseId);
+
 /** The pause between sentences when "Listen" reads a whole text. */
 const SENTENCE_GAP_MS = 350;
 
@@ -452,13 +459,15 @@ export function GlossWord({ text, meaning }: { text: string; meaning: string }) 
  * paragraph at each change of speaker, with the speaker's name before it.
  */
 export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<ReadExercise> & Shuffled) {
-  const { t, staff } = useApp();
+  const { t } = useApp();
   const { title, text, questions, glosses = [], speakers } = exercise;
-  // A prototype for staff (November 2026, research/test-prep/course-for-exams.md): a
-  // dialogue is heard first, its text hidden until the questions are checked or the
-  // learner shows it. Dev tools aren't translated.
+  // A dialogue heard first (`heard`): its text hidden until the answers are checked, or
+  // the learner shows it (noted for the answer's log: `textShownEarly`).
   const [textShown, setTextShown] = useState(false);
-  const listenFirst = staff && !!speakers && !textShown && !locked;
+  const listenFirst = !!exercise.heard && !textShown && !locked;
+  useEffect(() => {
+    shownEarly.delete(exercise.id);
+  }, [exercise.id]);
   const pointers = useWordPointers();
   const [wordHint, setWordHint] = useReadingHint();
   const pointing = pointers !== null && wordHint;
@@ -483,7 +492,8 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
   const picked = Array.isArray(answer) ? (answer as number[]) : questions.map(() => -1);
   const orders = readOrders(questions, order);
   // What "Listen" reads: the heading, then the sentences.
-  const lines = useMemo(() => (title ? [title, ...text] : text), [title, text]);
+  // Each in its speaker's voice (a woman's line in the second voice).
+  const lines = useMemo(() => readingLines({ title, text, speakers }), [title, text, speakers]);
   const first = title ? 1 : 0;
 
   // The line being read (an index in `lines`), and whether the rest follow it.
@@ -545,7 +555,7 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
 
   return (
     <div className="space-y-6">
-      <Title>{t("ex.read.title")}</Title>
+      <Title>{t(exercise.heard ? "ex.read.heardTitle" : "ex.read.title")}</Title>
       <article className="space-y-3 rounded-2xl bg-surface p-4 sm:p-5">
         <div className="flex items-center gap-3">
           <button
@@ -574,9 +584,16 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
         </div>
         {listenFirst ? (
           <div className="space-y-3 rounded-xl border-[1.5px] border-dashed border-border-strong p-4 text-base text-muted">
-            <p>Listen first: the text is hidden until you check your answers.</p>
-            <button type="button" onClick={() => setTextShown(true)} className="btn btn-soft h-10 px-4 text-sm">
-              Show the text
+            <p>{t("ex.read.heard")}</p>
+            <button
+              type="button"
+              onClick={() => {
+                shownEarly.add(exercise.id);
+                setTextShown(true);
+              }}
+              className="btn btn-soft h-10 px-4 text-sm"
+            >
+              {t("ex.read.showText")}
             </button>
           </div>
         ) : (

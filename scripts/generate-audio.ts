@@ -9,6 +9,8 @@
 //                                         # (old voice/model, removed phrases)
 //   npm run generate:audio -- --course a2 # the A2 course's audio (A1's without it)
 //   npm run generate:audio -- --readings  # only the reading texts, drafts too (no tiles or words)
+//   npm run generate:audio -- --readings --voice second
+//                                         # only women's lines of reading dialogues, in the second voice
 //   npm run generate:audio -- --tests     # only the model tests' recordings, each line in its voice
 //                                         # (--test a2-mock-1: one test's; --voice second: one voice's)
 //   npm run generate:audio -- --budget 100000
@@ -69,8 +71,17 @@ function styles() {
 }
 
 async function main() {
-  const { allLessons, courseLessons, courseReadings, courseSingleWords, courseSpeakable, draftReadingSet, speakableSet } =
-    await import("../src/lib/course");
+  const {
+    allLessons,
+    courseLessons,
+    courseReadings,
+    courseSingleWords,
+    courseSpeakable,
+    courseWomenReadings,
+    draftReadingSet,
+    speakableSet,
+    womenReadingSet,
+  } = await import("../src/lib/course");
   const course = files.course.id;
   const { isElevenLabsConfigured, ttsModel, voiceId, withRetries } = await import("../src/lib/elevenlabs");
   const cache = await import("../src/lib/tts-cache");
@@ -89,24 +100,33 @@ async function main() {
   const wanted = new Set([
     ...[...speakableSet, ...draftReadingSet].map((text) => cache.ttsCachePath(text)),
     ...[...testLineVoices].flatMap(([text, voices]) => [...voices].map((v) => cache.ttsCachePath(text, voiceIdOf(v)))),
+    ...[...womenReadingSet].map((text) => cache.ttsCachePath(text, voiceIdOf("second"))),
   ]);
   const unused = [...cached].filter((path) => !wanted.has(path));
 
   // --tests: only the model tests' recordings, each line in its voice (src/lib/model-test/lines.ts).
   // --test <id> keeps one test's lines, --voice main|second one voice's.
-  if (args.has("--tests")) {
+  // --readings --voice second: only the course's reading lines women say, in the second voice
+  // (src/lib/course/cast.ts); the course voice's clips of them stay, as their stand-ins.
+  const womenLines = readings && value("--voice") === "second";
+  if (args.has("--tests") || womenLines) {
     const test = value("--test");
     const only = value("--voice");
     if (only !== undefined && only !== "main" && only !== "second") throw new Error("--voice takes main or second.");
-    const lines = linesOf(test)
-      .filter((l) => only === undefined || l.voice === only)
-      .map((l) => ({ text: l.sk, voice: voiceIdOf(l.voice) }));
+    const lines = womenLines
+      ? [...courseWomenReadings[course]].map((text) => ({ text, voice: voiceIdOf("second") }))
+      : linesOf(test)
+          .filter((l) => only === undefined || l.voice === only)
+          .map((l) => ({ text: l.sk, voice: voiceIdOf(l.voice) }));
     if (test && !lines.length) throw new Error(`No lines for --test ${test} (src/lib/model-test/tests.ts).`);
     const todo = lines.filter((l) => !cached.has(cache.ttsCachePath(l.text, l.voice)));
     const cap = value("--budget") ? Number(value("--budget")) : Infinity;
     let spent = 0;
     const batch = todo.filter((l) => (spent + l.text.length <= cap ? ((spent += l.text.length), true) : false));
-    console.log(`model tests · ${lines.length} lines · ${lines.length - todo.length} cached · ${todo.length} missing`);
+    console.log(
+      `${womenLines ? `${files.course.level} women's reading lines` : "model tests"} · ${lines.length} lines · ` +
+        `${lines.length - todo.length} cached · ${todo.length} missing`,
+    );
     console.log(`characters to generate: ${spent.toLocaleString("en")}${batch.length < todo.length ? ` (${todo.length - batch.length} left past the budget)` : ""}`);
     if (dryRun) return;
     if (!process.env.ELEVENLABS_VOICE_ID) throw new Error("Set ELEVENLABS_VOICE_ID to the chosen Slovak voice before generating.");

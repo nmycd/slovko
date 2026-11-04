@@ -10,6 +10,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { normalize, toTiles } from "../src/lib/answers";
+import { inCast } from "../src/lib/course/cast";
 import { fillSentence, speakableTexts } from "../src/lib/course/helpers";
 import { lexicon } from "../src/lib/course/lexicon";
 import { capitalisedWords, properNames } from "../src/lib/course/names";
@@ -285,6 +286,10 @@ function checkExercise(where: string, ex: Exercise) {
       if (ex.speakers) {
         check(where, ex.speakers.length === ex.text.length, `${ex.speakers.length} speakers for ${ex.text.length} sentences`);
         for (const s of ex.speakers) if (s !== null) slovak(where, s);
+        // Each speaker's voice comes from the cast (a woman's line is said in the second voice).
+        for (const s of new Set(ex.speakers)) {
+          if (s !== null) check(where, inCast(s), `speaker "${s}" isn't in the cast (src/lib/course/cast.ts)`);
+        }
         hint(where, new Set(ex.speakers.filter((s) => s !== null)).size >= 2, "a dialogue with fewer than two speakers");
       }
       break;

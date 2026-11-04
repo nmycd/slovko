@@ -276,11 +276,15 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   its base. Logged as `exercise_type` "fill-typed". Open: no `also` list yet for another
   form that's right too (the English on screen is meant to settle it; the "fill-typed"
   rows marked wrong will show where it doesn't).
-- **Listen-first dialogues are a prototype** (November 2026), for staff accounts only
-  (`staff`, not testers): a dialogue reading starts with its text hidden ("Show the
-  text", English only, as dev tools are), waiting for the owner's calls on voices (one
-  male voice reads every line today) and on which texts. To undo, remove
-  `listenFirst` in `ReadView` (exercises.tsx).
+- **Dialogues in two voices, heard first** (November 2026). A reading dialogue's
+  women's lines play in the second voice (the mocks' woman's voice; `cast.ts` lists
+  every speaker), and in A1 and A2 a dialogue with a man and a woman among its
+  speakers (20 texts) starts with its text hidden until the answers are checked
+  ("Show the text" opens it early; logged as `exercise_type` "read-heard", `hint`
+  true when shown early). Open: two women, or two men, share a voice (the owner: no
+  second woman's voice fit for teaching), so 15 A1–A2 dialogues stay read; every
+  reading text is still a draft, so only testers hear them until the owner approves
+  them.
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by
   AI, plus editorial passes. As of October 2026: English read and fine,
