@@ -14,8 +14,9 @@ const config: CapacitorConfig = {
   // (public/offline.html, copied by `npm run app:sync`).
   webDir: "mobile/www",
   // The shell's version, which src/lib/platform.ts reads. Raise it with every shell
-  // release that adds a plugin or a permission (MOBILE.md, "Keeping the two in step").
-  appendUserAgent: "SlovkoApp/3",
+  // release that adds a plugin or a permission, or changes how the page is laid out
+  // (MOBILE.md, "Keeping the two in step").
+  appendUserAgent: "SlovkoApp/4",
   backgroundColor: "#fbf8f1",
   server: {
     url: site,
@@ -33,8 +34,9 @@ const config: CapacitorConfig = {
     // WKWebView runs service workers (offline lessons) only on App-Bound Domains:
     // the site's host is listed under WKAppBoundDomains in ios/App/App/Info.plist.
     limitsNavigationsToAppBoundDomains: true,
-    // Keeps the page clear of the notch and the home indicator until it handles safe areas itself.
-    contentInset: "automatic",
+    // The page runs under the status bar and the home indicator and keeps clear of them
+    // itself (globals.css, "data-app"), so iOS adds no insets of its own (MOBILE.md, "Safe areas").
+    contentInset: "never",
   },
 };
 

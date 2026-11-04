@@ -14,9 +14,24 @@ const SHELL_AGENT = /\bSlovkoApp\/(\d+)\b/;
 /**
  * The oldest shell the web code still works in. Raise it only when the site can no
  * longer run in older shells (it needs a plugin they lack, say); those then show
- * "please update" instead of the app.
+ * "please update" instead of the app. 4 since November 2026: from shell 4 the page keeps
+ * clear of the status bar and the home indicator itself (contentInset "never"), and
+ * older shells, on TestFlight only, would inset it twice.
  */
-export const MIN_SHELL = 1;
+export const MIN_SHELL = 4;
+
+/**
+ * Runs before the page's first paint (the root layout's first script): in the app, marks
+ * the page `data-app` for the safe areas in globals.css and lays it out under the status
+ * bar and the home indicator (viewport-fit=cover), so nothing jumps once React starts.
+ */
+export const APP_BOOT_SCRIPT = `(function () {
+  if (!new RegExp(${JSON.stringify(SHELL_AGENT.source)}).test(navigator.userAgent)) return;
+  document.documentElement.setAttribute("data-app", "");
+  document.querySelectorAll('meta[name="viewport"]').forEach(function (meta) {
+    if (meta.content.indexOf("viewport-fit") < 0) meta.content += ", viewport-fit=cover";
+  });
+})();`;
 
 /** Store pages that the "please update" screen links to, once the apps are listed. */
 const STORE_URLS: Record<AppPlatform, string | null> = { ios: null, android: null };

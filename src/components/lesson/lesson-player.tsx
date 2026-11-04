@@ -538,7 +538,7 @@ function PointedCardSheet({ data, cardRef, onClose }: { data: TestCourseData; ca
       role="dialog"
       aria-modal="true"
       aria-label={card.type === "grammar" ? card.title : stripMarkup(card.sk)}
-      className="fixed inset-0 z-50 overflow-y-auto bg-bg"
+      className="fixed inset-0 z-50 overflow-y-auto bg-bg pt-[var(--safe-top,0px)] pb-[var(--safe-bottom,0px)]"
     >
       <div className="flex min-h-dvh flex-col">
         <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>
@@ -730,68 +730,73 @@ export function Step({
 
   return (
     <>
-      <div
-        className={`mx-auto w-full flex-1 py-4 sm:py-8 ${
-          illustration
-            ? "grid max-w-6xl content-center items-center gap-6 px-4 lg:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] lg:gap-x-16 lg:px-8"
-            : "flex max-w-2xl flex-col justify-center px-4"
-        }`}
-      >
-        {illustration && (
-          // Decorative: the exercise's own text says what it shows. Phones: small, above
-          // the exercise; wide screens: the right-hand page.
-          // Already sized and compressed for the web (render-plan.ts), so served as is:
-          // the same URL the lesson preloads, straight from the cache.
-          <Image
-            src={illustration.src}
-            width={illustration.width}
-            height={illustration.height}
-            alt=""
-            unoptimized
-            preload
-            className={`illustration mx-auto h-auto max-h-[24dvh] w-auto max-w-full transition-opacity duration-500 lg:order-last lg:max-h-[calc(100dvh-14rem)] ${
-              // Kept back: beside the exercise its place waits empty until the answer; above
-              // it (narrow screens) a gap would push the exercise down, so it isn't shown.
-              pictureAfterAnswer ? `max-lg:hidden ${result ? "" : "opacity-0"}` : ""
-            }`}
-          />
-        )}
-        <div className="min-w-0">
-          {ex.type === "intro" && <IntroView exercise={ex} />}
-          {ex.type === "grammar" && <GrammarView exercise={ex} />}
-          {ex.type === "choice" && (
-            <ChoiceView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
-          )}
-          {ex.type === "fill" &&
-            (typedForm && ex.form ? (
-              <FillTypedView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} />
-            ) : (
-              <FillView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
-            ))}
-          {ex.type === "build" && (
-            <BuildView
-              exercise={ex}
-              tiles={tiles}
-              clipsIn={lessonId && `${lessonId}#${ex.id}`}
-              answer={answer}
-              setAnswer={setAnswer}
-              locked={locked}
+      {/* Centred by a flex column, not by the grid's own content-center: WebKit (iPhone
+          Safari, the app) centres a grid that is a flex item against the wrong height and
+          pushes the exercise down into the footer. */}
+      <div className="flex w-full flex-1 flex-col justify-center py-4 sm:py-8">
+        <div
+          className={`mx-auto w-full ${
+            illustration
+              ? "grid max-w-6xl items-center gap-6 px-4 lg:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] lg:gap-x-16 lg:px-8"
+              : "max-w-2xl px-4"
+          }`}
+        >
+          {illustration && (
+            // Decorative: the exercise's own text says what it shows. Phones: small, above
+            // the exercise; wide screens: the right-hand page.
+            // Already sized and compressed for the web (render-plan.ts), so served as is:
+            // the same URL the lesson preloads, straight from the cache.
+            <Image
+              src={illustration.src}
+              width={illustration.width}
+              height={illustration.height}
+              alt=""
+              unoptimized
+              preload
+              className={`illustration mx-auto h-auto max-h-[calc(var(--app-dvh,100dvh)*0.24)] w-auto max-w-full transition-opacity duration-500 lg:order-last lg:max-h-[calc(100dvh-14rem)] ${
+                // Kept back: beside the exercise its place waits empty until the answer; above
+                // it (narrow screens) a gap would push the exercise down, so it isn't shown.
+                pictureAfterAnswer ? `max-lg:hidden ${result ? "" : "opacity-0"}` : ""
+              }`}
             />
           )}
-          {ex.type === "listen" && (
-            <ListenView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} />
-          )}
-          {ex.type === "spell" && (
-            <SpellView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} />
-          )}
-          {ex.type === "memorize" && (
-            <MemorizeView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} studied={studied} />
-          )}
-          {ex.type === "read" && (
-            <ReadView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
-          )}
-          {ex.type === "match" && <MatchView key={attempt} exercise={ex} onResolve={resolve} locked={locked} />}
-          {ex.type === "speak" && <SpeakView key={attempt} exercise={ex} onResolve={resolve} locked={locked} />}
+          <div className="min-w-0">
+            {ex.type === "intro" && <IntroView exercise={ex} />}
+            {ex.type === "grammar" && <GrammarView exercise={ex} />}
+            {ex.type === "choice" && (
+              <ChoiceView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
+            )}
+            {ex.type === "fill" &&
+              (typedForm && ex.form ? (
+                <FillTypedView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} />
+              ) : (
+                <FillView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
+              ))}
+            {ex.type === "build" && (
+              <BuildView
+                exercise={ex}
+                tiles={tiles}
+                clipsIn={lessonId && `${lessonId}#${ex.id}`}
+                answer={answer}
+                setAnswer={setAnswer}
+                locked={locked}
+              />
+            )}
+            {ex.type === "listen" && (
+              <ListenView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} />
+            )}
+            {ex.type === "spell" && (
+              <SpellView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} />
+            )}
+            {ex.type === "memorize" && (
+              <MemorizeView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} studied={studied} />
+            )}
+            {ex.type === "read" && (
+              <ReadView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
+            )}
+            {ex.type === "match" && <MatchView key={attempt} exercise={ex} onResolve={resolve} locked={locked} />}
+            {ex.type === "speak" && <SpeakView key={attempt} exercise={ex} onResolve={resolve} locked={locked} />}
+          </div>
         </div>
       </div>
 
@@ -1000,7 +1005,7 @@ function RuleSheet({ rule, onClose }: { rule: RuleCard; onClose: () => void }) {
       role="dialog"
       aria-modal="true"
       aria-label={rule.card.title}
-      className="fixed inset-0 z-50 overflow-y-auto bg-bg"
+      className="fixed inset-0 z-50 overflow-y-auto bg-bg pt-[var(--safe-top,0px)] pb-[var(--safe-bottom,0px)]"
     >
       <div className="flex min-h-dvh flex-col">
         <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>

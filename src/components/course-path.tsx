@@ -414,7 +414,7 @@ function UnitSection({
             />
             <span
               aria-hidden
-              className="sticky bottom-4 mr-1 grid size-8 place-items-center rounded-full border border-border bg-bg text-muted transition-colors group-hover:border-lichen group-hover:text-brand"
+              className="sticky bottom-[calc(var(--app-tabs,0px)+1rem)] mr-1 grid size-8 place-items-center rounded-full border border-border bg-bg text-muted transition-colors group-hover:border-lichen group-hover:text-brand"
             >
               <ChevronDownIcon size={18} className="rotate-180" />
             </span>

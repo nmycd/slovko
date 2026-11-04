@@ -4,7 +4,9 @@ import { AppProvider } from "@/components/app-provider";
 import { ReminderScheduler } from "@/components/reminders";
 import { ServiceWorker } from "@/components/service-worker";
 import { ShellGate } from "@/components/shell-gate";
+import { AppViewport } from "@/components/app-viewport";
 import { launchScreenMedia, launchScreens, launchScreenUrl } from "@/lib/launch-screens";
+import { APP_BOOT_SCRIPT } from "@/lib/platform";
 import "./globals.css";
 
 // latin-ext covers Slovak letters like ľ, ĺ, ŕ, ď, ť, ň, ô (and Uzbek); cyrillic
@@ -59,14 +61,18 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang="en"
       className={`${literata.variable} ${onest.variable} ${notoSansGeorgian.variable} ${notoSerifGeorgian.variable} ${plexMono.variable} h-full antialiased`}
+      // The app's boot script marks <html> data-app before React starts.
+      suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col font-sans">
+        <script dangerouslySetInnerHTML={{ __html: APP_BOOT_SCRIPT }} />
         <AppProvider>
           {children}
           <ShellGate />
           <ReminderScheduler />
         </AppProvider>
         <ServiceWorker />
+        <AppViewport />
       </body>
     </html>
   );

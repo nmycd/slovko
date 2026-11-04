@@ -251,7 +251,7 @@ function TestBody({ test, course }: { test: ModelTest; course: TestPageData }) {
   return (
     <TestContext.Provider value={ctx}>
       <div className="min-h-dvh pb-28">
-        <header data-test-header className="sticky top-0 z-30 border-b border-border bg-bg">
+        <header data-test-header className="sticky top-[var(--safe-top,0px)] z-30 border-b border-border bg-bg">
           <div className={`flex items-center gap-3 pt-3 pb-2 ${FRAME}`}>
             <Link href={`/learn/${test.level.toLowerCase()}`} aria-label={t("test.close")} className="shrink-0 text-muted hover:text-text">
               <CloseIcon size={28} />
@@ -2359,7 +2359,7 @@ function CardSheet({ testId, cardRef, onClose }: { testId: string; cardRef: Ref;
       role="dialog"
       aria-modal="true"
       aria-label={card.type === "grammar" ? card.title : stripMarkup(card.sk)}
-      className="fixed inset-0 z-50 overflow-y-auto bg-bg"
+      className="fixed inset-0 z-50 overflow-y-auto bg-bg pt-[var(--safe-top,0px)] pb-[var(--safe-bottom,0px)]"
     >
       <div className="flex min-h-dvh flex-col">
         <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>
@@ -2401,7 +2401,7 @@ function AccentKeys({ gap }: { gap: Focused }) {
   const { t } = useApp();
   const { setAnswer } = useTest();
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-bg">
+    <div className="fixed inset-x-0 bottom-0 z-40 border-t border-border bg-bg pb-[var(--safe-bottom,0px)]">
       <div className="mx-auto max-w-3xl px-4 py-2">
         <p className="sr-only">{t("ex.accentKeys")}</p>
         <div className="flex flex-wrap justify-center gap-1">

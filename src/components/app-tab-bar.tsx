@@ -29,30 +29,6 @@ export function AppTabBar() {
   useEffect(() => {
     if (courses.some((c) => c.path === pathname)) lastPath.set(pathname);
   }, [pathname]);
-  // A bar pinned to the screen's bottom sits under the home indicator unless the page may
-  // read the safe area, which it can only with viewport-fit=cover (the app only: browsers
-  // keep their viewport). Next.js renders the viewport tag afresh on some navigations, so
-  // it's added again whenever the head changes, and taken off again with the tabs: pages
-  // without them (lessons) lay out as before.
-  useEffect(() => {
-    if (!inApp) return;
-    const cover = () => {
-      const meta = document.querySelector<HTMLMetaElement>('meta[name="viewport"]');
-      if (meta && !meta.content.includes("viewport-fit")) meta.content += ", viewport-fit=cover";
-    };
-    cover();
-    // A page shorter than the screen gets a viewport that already stops above the home
-    // indicator, so the padding would count twice: every page is a little taller instead.
-    document.body.style.minHeight = "calc(100vh + 1px)";
-    const observer = new MutationObserver(cover);
-    observer.observe(document.head, { childList: true, subtree: true, attributes: true, attributeFilter: ["content"] });
-    return () => {
-      observer.disconnect();
-      document.body.style.minHeight = "";
-      const meta = document.querySelector<HTMLMetaElement>('meta[name="viewport"]');
-      if (meta) meta.content = meta.content.replace(", viewport-fit=cover", "");
-    };
-  }, [inApp]);
   if (!inApp) return null;
 
   const tabs: Tab[] = [
@@ -75,8 +51,8 @@ export function AppTabBar() {
   return (
     <>
       {/* Keeps the page's end clear of the fixed bar. */}
-      <div aria-hidden className="h-[calc(4.5rem+env(safe-area-inset-bottom))] shrink-0" />
-      <nav className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-border bg-bg/95 pb-[env(safe-area-inset-bottom)] backdrop-blur">
+      <div aria-hidden className="h-18 shrink-0" />
+      <nav className="fixed inset-x-0 bottom-0 z-30 border-t-2 border-border bg-bg/95 pb-[var(--safe-bottom)] backdrop-blur">
         <ul className="mx-auto grid max-w-xl grid-cols-4">
           {tabs.map((tab) => {
             const active = tab.active(pathname);

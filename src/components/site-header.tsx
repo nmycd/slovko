@@ -17,7 +17,7 @@ export function SiteHeader() {
   // The app: the streak, XP and daily goal only; its tabs do the rest (app-tab-bar).
   if (inApp) {
     return (
-      <header className="sticky top-0 z-20 border-b-2 border-border bg-bg/90 backdrop-blur">
+      <header className="sticky top-[var(--safe-top)] z-20 border-b-2 border-border bg-bg/90 backdrop-blur">
         <div className="flex h-12 items-center justify-center px-4">
           <StatsBar />
         </div>

@@ -67,6 +67,36 @@ body {
   color: var(--text);
 }
 
+/* The app (MOBILE.md, "Safe areas"): its pages run under the status bar and the home
+   indicator (contentInset "never", viewport-fit=cover; lib/platform's boot script marks
+   them data-app), so they keep clear of both here. Bars pinned to an edge add
+   --safe-top or --safe-bottom themselves; elsewhere both are unset, so 0. */
+html[data-app] {
+  --safe-top: env(safe-area-inset-top);
+  --safe-bottom: env(safe-area-inset-bottom);
+  /* The screen's usable height. Heights given as a share of the screen use
+     var(--app-dvh, 100dvh), so in a browser they're plain dvh. */
+  --app-dvh: calc(100dvh - var(--safe-top) - var(--safe-bottom));
+  /* The tab bar, for whatever sticks to the bottom above it. */
+  --app-tabs: calc(4.5rem + var(--safe-bottom));
+}
+html[data-app] body {
+  padding-top: var(--safe-top);
+  padding-bottom: var(--safe-bottom);
+}
+html[data-app] .min-h-dvh {
+  min-height: var(--app-dvh);
+}
+/* What scrolls up passes under an opaque status bar, as in other apps. */
+html[data-app] body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 45;
+  height: var(--safe-top);
+  background: var(--bg);
+}
+
 @layer base {
   /* The whole interface's size: everything is sized in rem (icons too), so this scales
      it all. 90% of the browser's default (the owner prefers the app as at 90% zoom),
