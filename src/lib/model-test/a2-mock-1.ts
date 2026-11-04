@@ -433,7 +433,7 @@ export const a2Mock1: ModelTest = {
         {
           recording: [
             { sk: "Dobrý večer, vitajte. Máte rezerváciu?", who: "Pani Sokolová", voice: "second" },
-            { sk: "Áno, na meno Šimko. Dvojposteľová izba na dve noci.", who: "Marek" },
+            { sk: "Áno, na meno Šimková. Dvojposteľová izba na dve noci.", who: "Marek" },
             { sk: "Áno, tu je kľúč, izba číslo štyri. Raňajky sú od siedmej do deviatej.", who: "Pani Sokolová", voice: "second" },
           ],
           options: ["Nie, rezerváciu nemám.", "Raňajky boli výborné, ďakujem.", "Ďakujem. Môžem tu nechať auto?"],
