@@ -461,16 +461,20 @@ export function GlossWord({ text, meaning }: { text: string; meaning: string }) 
 export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<ReadExercise> & Shuffled) {
   const { t } = useApp();
   const { title, text, questions, glosses = [], speakers } = exercise;
-  // A dialogue heard first (`heard`): its text hidden until the answers are checked, or
-  // the learner shows it (noted for the answer's log: `textShownEarly`).
-  const [textShown, setTextShown] = useState(false);
-  const listenFirst = !!exercise.heard && !textShown && !locked;
+  // A dialogue heard first (`heard`): its text hidden until the answers are checked. The
+  // article's hint button shows and hides it instead (the owner, 2026-11-03); shown before
+  // checking, it's noted for the answer's log (`textShownEarly`). Null: as checking leaves it.
+  const [textChoice, setTextChoice] = useState<boolean | null>(null);
+  const heard = !!exercise.heard;
+  const listenFirst = heard && !(textChoice ?? locked);
   useEffect(() => {
     shownEarly.delete(exercise.id);
   }, [exercise.id]);
   const pointers = useWordPointers();
   const [wordHint, setWordHint] = useReadingHint();
-  const pointing = pointers !== null && wordHint;
+  // A heard text, once shown, always points its words at their cards, whatever the
+  // reading hint is set to (that setting is for read texts, and stays untouched here).
+  const pointing = pointers !== null && (heard || wordHint);
   // Runs of sentences by one speaker (null: the narrator), each a paragraph.
   const turns: { speaker: string | null; sentences: number[] }[] = [];
   text.forEach((_, i) => {
@@ -576,25 +580,28 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
               {line(0, title, glossed(title))}
             </h2>
           )}
-          {pointers && (
+          {heard ? (
             <div className="ml-auto">
-              <HintButton on={wordHint} onToggle={() => setWordHint(!wordHint)} />
+              <HintButton
+                on={!listenFirst}
+                label={t(listenFirst ? "ex.read.showText" : "ex.read.hideText")}
+                onToggle={() => {
+                  if (listenFirst && !locked) shownEarly.add(exercise.id);
+                  setTextChoice(listenFirst);
+                }}
+              />
             </div>
+          ) : (
+            pointers && (
+              <div className="ml-auto">
+                <HintButton on={wordHint} onToggle={() => setWordHint(!wordHint)} />
+              </div>
+            )
           )}
         </div>
         {listenFirst ? (
-          <div className="space-y-3 rounded-xl border-[1.5px] border-dashed border-border-strong p-4 text-base text-muted">
+          <div className="rounded-xl border-[1.5px] border-dashed border-border-strong p-4 text-base text-muted">
             <p>{t("ex.read.heard")}</p>
-            <button
-              type="button"
-              onClick={() => {
-                shownEarly.add(exercise.id);
-                setTextShown(true);
-              }}
-              className="btn btn-soft h-10 px-4 text-sm"
-            >
-              {t("ex.read.showText")}
-            </button>
           </div>
         ) : (
         <div lang="sk" className="space-y-2 font-serif text-xl leading-relaxed sm:text-2xl sm:leading-relaxed">
@@ -962,7 +969,18 @@ export function Ghost({ target, typed, className }: { target: string; typed: str
  * over its label. Keeps the focus in the text box. `hidden` keeps its place, so the
  * boxes beside it don't move.
  */
-function HintButton({ on, onToggle, hidden = false }: { on: boolean; onToggle: () => void; hidden?: boolean }) {
+function HintButton({
+  on,
+  onToggle,
+  hidden = false,
+  label,
+}: {
+  on: boolean;
+  onToggle: () => void;
+  hidden?: boolean;
+  /** Instead of "Hint" / "Hide hint" (a heard reading's "Show text" / "Hide text"). */
+  label?: string;
+}) {
   const { t } = useApp();
   const Icon = on ? EyeOffIcon : EyeIcon;
   return (
@@ -977,7 +995,7 @@ function HintButton({ on, onToggle, hidden = false }: { on: boolean; onToggle: (
       }`}
     >
       <Icon size={22} />
-      {t(on ? "ex.hintHide" : "ex.hint")}
+      {label ?? t(on ? "ex.hintHide" : "ex.hint")}
     </button>
   );
 }
