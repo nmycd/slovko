@@ -14,17 +14,6 @@ push to `main`). After changing a Vercel environment variable, redeploy.
 
 ### High priority
 
-- [ ] **Open Google sign-in to everyone.** Google Cloud said on 2026-11-03 that
-  the project's OAuth consent screen is in "Testing": only its listed test users
-  can sign in with Google, on the site and in the app, and anyone else signing
-  up with Google is turned away. Google Auth Platform → Audience → Publish app.
-  With only email and profile, Google asks for no review, but Publish stays
-  greyed out until Branding has a privacy policy link: paste
-  `https://slovko-eight.vercel.app/privacy` there (Branding already has the home
-  page, the authorized domain `slovko-eight.vercel.app` and both contact
-  emails; no logo, which would mean brand verification). MOBILE.md, "Setting up
-  sign-in", step 8.
-
 - [ ] **Sign-up emails: set up custom SMTP in Supabase.** The built-in sender
   is meant for testing: it allows only a few auth emails an hour and often
   lands in spam. Real users signing up with email and password may never get
@@ -77,7 +66,9 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   Slovak trademark register, and consider renaming while it's cheap.
 - [ ] **After the domain:** add it in Vercel; update `NEXT_PUBLIC_SITE_URL`;
   set the Supabase Auth site URL and redirect URLs; move the Stripe webhook to
-  the new URL (with its new signing secret); verify the domain in Resend.
+  the new URL (with its new signing secret); verify the domain in Resend; in
+  Google Cloud (Google Auth Platform → Branding) change the home page, the
+  privacy policy link and the authorized domain to it.
 - [ ] **If the name changes: Apple's and Google's identifiers.** What people
   see changes freely: the app's name (`appName` in `capacitor.config.ts`, then
   `npm run app:sync`), its App Store name, and the Services ID's description,

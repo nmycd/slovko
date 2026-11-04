@@ -305,12 +305,15 @@ project signs with the owner's team, `R4SQ9339PH`.
    which).
 7. **Supabase** (Providers → Google): add that iOS client ID to Client IDs,
    after the web one, comma-separated. Leave "Skip nonce checks" off.
-8. **Google's consent screen** (Google Auth Platform → Audience): while its
-   publishing status is "Testing", only the test users listed there can sign
-   in with Google, on the site as in the app; anyone else is turned away by
-   Google. "Publish app" opens it to everyone. With only the basic scopes
-   (email, profile) Google asks for no review, though it may want a home page
-   and a privacy policy link (DEBT.md, *Legal pages*).
+8. **Google's consent screen** (Google Auth Platform → Audience): published
+   ("In production") on 2026-11-03, so anyone can sign in with Google. While
+   it was in "Testing", only its listed test users could. With only the basic
+   scopes (email, profile) Google asked for no review, but Publish stayed
+   greyed out until Branding had a home page on an authorized domain
+   (`slovko-eight.vercel.app`), both contact emails and a privacy policy link
+   (`/privacy`). No logo: a logo, or showing the app's name on Google's
+   screen, needs brand verification (a domain verified in Google Search
+   Console), better done with the real domain.
 
 Apple gives a learner's name only at their first sign-in, and through the web
 not at all; Slovko doesn't need it. With "Hide My Email", Apple gives a relay
