@@ -5,6 +5,7 @@ import { useEffect } from "react";
 import { useApp } from "@/components/app-provider";
 import { MicIcon, RepeatIcon, SpeakerIcon } from "@/components/icons";
 import { TryIt, type Demo } from "@/components/landing-demo";
+import { ExamBand, type ExamSheet } from "@/components/landing-exam";
 import { SkillsBand, type GrammarSample, type ReadingSample, type ReviewSample } from "@/components/landing-skills";
 import { StoryStrip, type StoryFrame } from "@/components/landing-story";
 import { SignedInRedirect } from "@/components/signed-in-redirect";
@@ -22,6 +23,7 @@ export function Landing({
   reading,
   grammar,
   review,
+  exam,
   story,
   moreLessons,
   audio,
@@ -30,6 +32,8 @@ export function Landing({
   reading: ReadingSample;
   grammar: GrammarSample;
   review: ReviewSample;
+  /** The exam band's sample result. */
+  exam: ExamSheet;
   story: StoryFrame[];
   moreLessons: number;
   /** Every clip the page can play, fetched as it opens. */
@@ -73,6 +77,7 @@ export function Landing({
       </section>
 
       <SkillsBand reading={reading} grammar={grammar} review={review} />
+      <ExamBand sheet={exam} />
       <StoryStrip frames={story} more={moreLessons} />
     </>
   );

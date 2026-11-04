@@ -1,4 +1,5 @@
 import { Landing } from "@/components/landing";
+import type { ExamSheet } from "@/components/landing-exam";
 import type { GrammarSample, ReadingSample, ReviewSample } from "@/components/landing-skills";
 import type { StoryFrame } from "@/components/landing-story";
 import {
@@ -16,6 +17,8 @@ import {
 } from "@/lib/course";
 import { lessonIllustrations } from "@/lib/course/illustrations";
 import { locales, type Locale, type MessageKey } from "@/lib/i18n";
+import { sectionScore } from "@/lib/model-test/grade";
+import { modelTests } from "@/lib/model-test/tests";
 import { reviewItemId } from "@/lib/review/items";
 
 // The story strip: Emma and her friends from A1's first lesson to the end of B1, four
@@ -128,6 +131,25 @@ function reviewSample(): ReviewSample {
   };
 }
 
+// The exam band's result sheet: A2 mock 1's parts and their points, with a sample learner's
+// score in each (56 of 70: past the two-thirds line, not perfect).
+const examTest = "a2-mock-1";
+const examScores = [21, 19, 16];
+
+function examSheet(): ExamSheet {
+  const test = modelTests[examTest];
+  if (!test?.parts || test.parts.length !== examScores.length) throw new Error(`Landing: ${examTest} has other parts now`);
+  return {
+    title: test.title,
+    parts: test.parts.map((p, i) => ({
+      title: p.title,
+      titleEn: p.titleEn,
+      right: examScores[i],
+      total: test.sections.filter((s) => p.sections.includes(s.id)).reduce((n, s) => n + sectionScore(s, {}).total, 0),
+    })),
+  };
+}
+
 export default function LandingPage() {
   const found = findLesson(demoLesson);
   const variants = lessonVariants(demoLesson);
@@ -171,6 +193,7 @@ export default function LandingPage() {
       reading={reading}
       grammar={grammar}
       review={reviewSample()}
+      exam={examSheet()}
       story={frames}
       moreLessons={more}
       audio={audio}
