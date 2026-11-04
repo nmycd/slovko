@@ -1,5 +1,5 @@
 import {
-  draftReadingSet,
+  draftTextSet,
   isTileStyle,
   LESSON_TILE_STYLE,
   singleWords,
@@ -29,8 +29,9 @@ import {
 //   of a reading dialogue, in the second voice; `v` only busts caches when that voice changes)
 // GET /api/tts?text=…&voice=third&v=1  (a woman's line of a reading dialogue, or Lucia's in a
 //   model test, in the third voice)
-// Only course phrases are accepted, and a tile only in its own exercise; a draft reading
-// text only from the cache (`generate:audio --readings` fills it). Audio comes
+// Only course phrases are accepted, and a tile only in its own exercise; a draft's text (a
+// reading text or a lesson not approved yet) only from the cache (`generate:audio
+// --readings` or `--drafts` fills it). Audio comes
 // from the Supabase Storage cache (filled ahead of time by `npm run generate:audio`); a
 // missing phrase is generated on the fly unless TTS_LIVE_GENERATION=false. A tile plays
 // its clip in `LESSON_TILE_STYLE`, or the word's own clip until that's made; tile clips
@@ -80,10 +81,10 @@ export async function GET(request: Request) {
   }
 
   if (!speakableSet.has(text)) {
-    // A draft reading text plays its clip once a batch has made it, and is never voiced here.
-    const clip = draftReadingSet.has(text) && (await readCachedAudio(text));
+    // A draft's text plays its clip once a batch has made it, and is never voiced here.
+    const clip = draftTextSet.has(text) && (await readCachedAudio(text));
     if (clip) return audio(clip, "public, max-age=31536000, immutable");
-    return draftReadingSet.has(text)
+    return draftTextSet.has(text)
       ? Response.json({ error: "Audio not available" }, { status: 503 })
       : Response.json({ error: "Unknown phrase" }, { status: 400 });
   }

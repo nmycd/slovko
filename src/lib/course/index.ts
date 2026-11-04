@@ -515,11 +515,27 @@ export const womenReadingVoices: ReadonlyMap<string, ReadonlySet<WomansVoice>> =
 })();
 
 /**
- * Draft reading texts no played exercise says: the TTS route plays them from the cache
- * once a batch has voiced them, but never pays to voice one live.
+ * Each course's draft lessons' texts, a whole draft lesson's as well as a draft reading
+ * text's: `generate:audio -- --drafts` voices them in one batch (A2 unit 11, while it's
+ * drafts).
  */
-export const draftReadingSet: ReadonlySet<string> = new Set(
-  [...union(courseReadings)].filter((text) => !speakableSet.has(text)),
+export const courseDraftTexts: Record<CourseId, ReadonlySet<string>> = byCourse(
+  (id) =>
+    new Set(
+      localizedCourses[id].en
+        .flatMap((u) => u.lessons)
+        .filter((l) => l.draft)
+        .flatMap((l) => l.exercises.flatMap(speakableTexts)),
+    ),
+);
+
+/**
+ * Draft texts no played exercise says (reading texts and lessons not approved yet): the
+ * TTS route plays them from the cache once a batch has voiced them, but never pays to
+ * voice one live.
+ */
+export const draftTextSet: ReadonlySet<string> = new Set(
+  [...union(courseReadings), ...union(courseDraftTexts)].filter((text) => !speakableSet.has(text)),
 );
 
 /**

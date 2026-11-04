@@ -303,10 +303,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   workshop, texts to read and two to hear, a review), written by six writers and
   reviewed, translated into four languages. Every lesson is `draft: true`: only dev-mode
   accounts see the unit (course-path hides a unit whose lessons are all drafts), and
-  drafts stay out of the dictionary, the writing lessons' word pools, spelling cards and
-  audio (the browser's voice reads them). To launch it: the owner reads it, `draft`
-  comes off each lesson, then `plan:spelling -- --course a2`, `generate:audio -- --course
-  a2` (paid: ask), and the strings that say "Units {from}–10" (unit-11 notes in
+  drafts stay out of the dictionary, the writing lessons' word pools and spelling cards.
+  Voiced on the owner's word (2026-11-04) with `generate:audio -- --drafts`, the women's
+  voices and the tiles step; a draft's single words are said on their own until then.
+  To launch it: the owner reads it, `draft` comes off each lesson, then `plan:spelling --
+  --course a2`, `generate:audio -- --course a2` (single words and spelling cards: small,
+  ask), and the strings that say "Units {from}–10" (unit-11 notes in
   research/test-prep/unit-11.md). A2 and B1 cards that now repeat what unit 11 teaches
   (reklamácia, účtenka, záruka, heslo, súhlasím s tebou) could say "from A2".
 - **Dialogues in three voices, heard first** (November 2026). A reading dialogue's

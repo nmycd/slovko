@@ -9,6 +9,8 @@
 //                                         # (old voice/model, removed phrases)
 //   npm run generate:audio -- --course a2 # the A2 course's audio (A1's without it)
 //   npm run generate:audio -- --readings  # only the reading texts, drafts too (no tiles or words)
+//   npm run generate:audio -- --drafts    # only draft lessons' texts, any kind (no tiles or words):
+//                                         # a draft's single words too, said on their own
 //   npm run generate:audio -- --readings --voice second   (or third)
 //                                         # only women's lines of reading dialogues in that voice
 //                                         # (src/lib/course/cast.ts says who speaks in which)
@@ -57,7 +59,9 @@ const prune = args.has("--prune");
 // One step only: the word tiles, or the single words, or the reading texts (phrases, drafts
 // included, voiced in one batch). Otherwise phrases, then tiles and words.
 const readings = args.has("--readings");
-const only = args.has("--tiles-only") ? "tiles" : args.has("--words-only") ? "words" : readings ? "readings" : null;
+const drafts = args.has("--drafts");
+const only =
+  args.has("--tiles-only") ? "tiles" : args.has("--words-only") ? "words" : readings || drafts ? "readings" : null;
 const phrasesStep = only === null || only === "readings";
 const CONCURRENCY = 3;
 
@@ -79,8 +83,9 @@ async function main() {
     courseReadings,
     courseSingleWords,
     courseSpeakable,
+    courseDraftTexts,
     courseWomenReadings,
-    draftReadingSet,
+    draftTextSet,
     speakableSet,
     womenReadingVoices,
   } = await import("../src/lib/course");
@@ -95,13 +100,13 @@ async function main() {
   if (!cache.isTtsCacheConfigured()) throw new Error("Supabase (URL + secret key) is not configured.");
   if (!isElevenLabsConfigured()) throw new Error("ELEVENLABS_API_KEY is not set.");
 
-  const phrases = [...(readings ? courseReadings : courseSpeakable)[course]];
+  const phrases = [...(drafts ? courseDraftTexts : readings ? courseReadings : courseSpeakable)[course]];
   const cached = await cache.listCachedPaths();
   const missing = phrasesStep ? phrases.filter((text) => !cached.has(cache.ttsCachePath(text))) : [];
   // Every course's, so pruning never takes another course's clips, nor a draft text's, nor a
   // model test's recordings (in each of their voices).
   const wanted = new Set([
-    ...[...speakableSet, ...draftReadingSet].map((text) => cache.ttsCachePath(text)),
+    ...[...speakableSet, ...draftTextSet].map((text) => cache.ttsCachePath(text)),
     ...[...testLineVoices].flatMap(([text, voices]) => [...voices].map((v) => cache.ttsCachePath(text, voiceIdOf(v)))),
     ...[...womenReadingVoices].flatMap(([text, voices]) =>
       [...voices].map((v) => cache.ttsCachePath(text, v === "third" ? thirdVoiceId : voiceIdOf("second"))),

@@ -429,7 +429,9 @@ its URL leads back to the path, and it counts towards no one's progress. A plain
 drafts included: `npm run generate:audio -- --readings` (and `--course a2`), which
 makes only the missing clips; women's lines of dialogues also need
 `--readings --voice second` and `--readings --voice third` (per course), and until
-then play in another voice. The TTS route plays a draft's clips from the cache but
+then play in another voice. A whole draft lesson (A2 unit 11 while it's drafts) is
+voiced the same way with `--drafts` (its texts, a single word said on its own; its
+word tiles come with a plain run's tiles step, which includes drafts). The TTS route plays a draft's clips from the cache but
 never voices one live, so a sentence written or changed since the last batch reads
 in the browser's voice until the next. Approving a text: remove `draft`.
 
