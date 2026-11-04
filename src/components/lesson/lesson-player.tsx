@@ -109,15 +109,17 @@ function grade(ex: Exercise, answer: Answer, tiles: string[], typed = false): Re
 }
 
 /**
- * Whether a fill is played typed: a prototype, for staff only (November 2026; see
- * research/test-prep/course-for-exams.md). Its options must be forms of one word (`form`),
- * and the learner must have met the form: its grammar card is in an earlier unit or course,
- * or it's in a review lesson, or among the later half of a grammar lesson's forms, or it's
- * the second try of one missed. Everywhere else it's picked from the options, as before.
+ * Whether a fill is played typed, the form typed from its word in brackets (November 2026;
+ * research/test-prep/course-for-exams.md). Its options must be forms of one word (`form`);
+ * the learner must have met the form: its grammar card is in an earlier lesson, or
+ * it's in a review lesson, or among the later half of a grammar lesson's forms, or it's
+ * the second try of one missed; and its coin, flipped as the lesson starts (`coin`, 0–1),
+ * must fall under its `chance` (0.4 early in A1, rising to 1 by the end of A2). Otherwise
+ * it's picked from the options, as before.
  */
-function typesForm(lesson: Lesson, index: number, retry: boolean): boolean {
+function typesForm(lesson: Lesson, index: number, retry: boolean, coin: number): boolean {
   const ex = lesson.exercises[index];
-  if (ex?.type !== "fill" || !ex.form) return false;
+  if (ex?.type !== "fill" || !ex.form || coin >= ex.form.chance) return false;
   if (retry || ex.form.recycled || lesson.kind === "review") return true;
   if (lesson.kind !== "grammar") return false;
   const forms = lesson.exercises.flatMap((e, i) => (e.type === "fill" && e.form ? [i] : []));
@@ -260,7 +262,7 @@ function Player({
   const [openCard, setOpenCard] = useState<Ref | null>(null);
   const wordPointers = useMemo(() => (pointers ? { data: pointers, openCard: setOpenCard } : null), [pointers]);
   const router = useRouter();
-  const { hasCourse, dev, staff, completeLesson, t, locale, progress } = useApp();
+  const { hasCourse, dev, completeLesson, t, locale, progress } = useApp();
   const course = courseById(courseId);
   // Writing practice: the memorize rounds' words are dealt afresh each time the lesson
   // starts, by weight (the same pool in every language, so a language switch keeps the deal).
@@ -271,6 +273,9 @@ function Player({
   );
   const lessonId = lesson.id;
 
+  // Each exercise's coin for `typesForm`, flipped once a run: a retry keeps its coin.
+  const [coins] = useState(() => lessons.en.exercises.map(() => Math.random()));
+  const typed = (q: Item) => typesForm(lesson, q.index, q.retry, coins[q.index]);
   const [queue, setQueue] = useState<Item[]>(() =>
     lesson.exercises.map((_, index) => ({ index, key: String(index), retry: false })),
   );
@@ -325,7 +330,16 @@ function Player({
   );
   const shownFor = useShownClock(item.key);
   const logAnswer = (result: Resolution | null, answer?: Answer, tiles?: string[]) =>
-    run?.answer({ exercise, result, answer, tiles, position: item.index + 1, retry: item.retry, ms: shownFor() });
+    run?.answer({
+      exercise,
+      result,
+      answer,
+      tiles,
+      position: item.index + 1,
+      retry: item.retry,
+      ms: shownFor(),
+      typed: typed(item),
+    });
 
   function onGraded(r: Resolution, answer: Answer, tiles: string[], order: number[]) {
     // Dev mode can answer an exercise again; only its first answer counts.
@@ -471,7 +485,7 @@ function Player({
           initial={history[shown.key]}
           review={reviewing}
           dev={dev}
-          typedForm={staff && typesForm(lesson, shown.index, shown.retry)}
+          typedForm={typed(shown)}
           report={{ source: "lesson", lessonId: lesson.id }}
           nextLabel={reviewing ? t("lesson.backTo", { n: item.index + 1 }) : undefined}
           skip={

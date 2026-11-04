@@ -187,7 +187,7 @@ export type FillExercise = {
 /**
  * A `fill` whose options are all forms of one word (the word table says so), so it can be
  * played typed: the word in brackets, the learner types the form, as exams ask
- * (a prototype, staff only, November 2026: lesson-player's `typesForm`).
+ * (November 2026: lesson-player's `typesForm`).
  */
 export type TypedForm = {
   /** The word the options are forms of, as a dictionary gives it ("Tomáš", "pekný", "byť"). */
@@ -197,8 +197,13 @@ export type TypedForm = {
    * accent there is forgiven (and shown); in the rest, the part the learner changes, it's wrong.
    */
   stem: number;
-  /** Its grammar card (`ref`) is in an earlier unit or course. */
+  /** Its grammar card (`ref`) is in an earlier lesson (of this unit, an earlier one, or an earlier course). */
   recycled: boolean;
+  /**
+   * The chance it's typed once the learner has met the form: 0.4 in A1's first lesson,
+   * rising lesson by lesson to 1 in A2's last, and 1 after (the owner, 2026-11-03).
+   */
+  chance: number;
 };
 
 /**

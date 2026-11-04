@@ -120,6 +120,19 @@ export const allLessons: Lesson[] = courses.flatMap((c) => courseLessons(c.id));
 const typedForms = new Map<string, TypedForm | null>();
 
 /**
+ * How likely a met form is typed in each lesson (`TypedForm.chance`): 0.4 in A1's first
+ * lesson, rising evenly lesson by lesson to 1 in A2's last; 1 in any later course.
+ */
+const typingChance: (lessonId: string) => number = (() => {
+  const order = [...courseLessons("a1"), ...courseLessons("a2")].map((l) => l.id);
+  const at = new Map(order.map((id, i) => [id, i]));
+  return (lessonId) => {
+    const i = at.get(lessonId);
+    return i === undefined ? 1 : Math.round((0.4 + (0.6 * i) / Math.max(order.length - 1, 1)) * 1000) / 1000;
+  };
+})();
+
+/**
  * Each course as played: translations and explanations in the learner's native
  * language, spelling cards (./spelling) in the lessons, and word-order tiles marked
  * for lowercase display (./tile-case). A course may point into an earlier one (an A2
@@ -171,19 +184,21 @@ export const localizedCourses: Record<CourseId, Record<Locale, Unit[]>> = (() =>
         return { ...ex, rule };
       };
       // A fill whose options are forms of one word: that word, so it can be played typed.
-      const withForm = (ex: Exercise, lessonId: string, unit: number): Exercise => {
+      const withForm = (ex: Exercise, lessonId: string, unit: number, lesson: number): Exercise => {
         if (ex.type !== "fill") return ex;
         const place = ex.ref ? places.get(ex.ref.split("#")[0]) : undefined;
-        const recycled = !!place && (place.course !== course || place.unit < unit);
+        const recycled =
+          !!place &&
+          (place.course !== course || place.unit < unit || (place.unit === unit && place.lesson < lesson));
         const form = typedForm(`${lessonId}#${ex.id}`, ex.options, ex.answer, ex.before, recycled);
         return form ? { ...ex, form } : ex;
       };
-      const played = (unit: number) => (lesson: Lesson) => {
+      const played = (unit: number) => (lesson: Lesson, i: number) => {
         const withSpelling = addSpelling(lesson, meaning);
         return {
           ...withSpelling,
           exercises: withSpelling.exercises.map((ex) =>
-            withForm(withGender(withRule(withTileCase(ex, names))), lesson.id, unit),
+            withForm(withGender(withRule(withTileCase(ex, names))), lesson.id, unit, i + 1),
           ),
         };
       };
@@ -223,7 +238,7 @@ function typedForm(key: string, options: string[], answer: number, before: strin
       const [a, b] = [[...right.normalize("NFC").toLocaleLowerCase("sk")], [...base.normalize("NFC").toLocaleLowerCase("sk")]];
       let stem = 0;
       while (stem < a.length && a[stem] === b[stem]) stem++;
-      form = { base, stem, recycled };
+      form = { base, stem, recycled, chance: typingChance(key.split("#")[0]) };
     }
     typedForms.set(key, form);
   }
