@@ -268,9 +268,11 @@ tiecť        tečiem       tečú         past=tiekol
 # te–ž
 biť          bijem        bijú
 vybiť        <biť
+tlačiť       tlačím       tlačia
 tráviť       trávim       trávia
 trvať        trvám        trvajú
 týrať        týram        týrajú
+ťahať        ťahám        ťahajú
 ubytovať     ubytujem     ubytujú
 ukladať      ukladám      ukladajú
 ukázať       ukážem       ukážu
@@ -526,6 +528,7 @@ odstupovať   odstupujem   odstupujú
 odvážať      odvážam      odvážajú
 okrádať      okrádam      okrádajú
 opakovať     opakujem     opakujú
+zopakovať    <opakovať
 opáliť       opálim       opália       sa
 opaľovať     opaľujem     opaľujú      sa
 operovať     operujem     operujú

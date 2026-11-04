@@ -361,6 +361,178 @@
     "en": "Excuse me, where's the post office?",
     "t": "Kechirasiz, pochta qayerda?"
   },
+  "u4-napisy.titleEn": {
+    "en": "Signs",
+    "t": "Yozuvlar"
+  },
+  "u4-napisy.vchod-a-vychod.en": {
+    "en": "entrance and exit",
+    "t": "kirish va chiqish"
+  },
+  "u4-napisy.vchod-a-vychod.note": {
+    "en": "On signs over doors: **vchod** is the way in and **východ**, with vý- in front, the way out.",
+    "t": "Eshiklar ustidagi yozuvlarda: **vchod** — kirish, oldida vý- boʻlgan **východ** esa chiqish."
+  },
+  "u4-napisy.otvorene-a-zatvorene.en": {
+    "en": "open and closed",
+    "t": "ochiq va yopiq"
+  },
+  "u4-napisy.otvorene-a-zatvorene.note": {
+    "en": "On shop doors. They work like nový: kino je otvoren**é**, pošta je zatvoren**á**.",
+    "t": "Doʻkon eshiklarida boʻladi. Xuddi nový kabi otning jinsiga moslashadi: kino je otvoren**é**, pošta je zatvoren**á**."
+  },
+  "u4-napisy.choice-vychod.question": {
+    "en": "Emma and Lucia want to leave the museum. Which door do they take?",
+    "t": "Emma va Lusiya muzeydan chiqmoqchi. Ular qaysi eshikdan chiqishadi?"
+  },
+  "u4-napisy.choice-vychod.why": {
+    "en": "The way out is **východ**, with vý- in front. Vchod is the way in, and Zatvorené means closed.",
+    "t": "Chiqish — oldida vý- boʻlgan **východ**. Vchod — kirish, Zatvorené esa «yopiq» degani."
+  },
+  "u4-napisy.fill-posta-je-zatvorena.en": {
+    "en": "The post office is closed, but the bank is open.",
+    "t": "Pochta yopiq, lekin bank ochiq."
+  },
+  "u4-napisy.fill-posta-je-zatvorena.why": {
+    "en": "Pošta is feminine, so the adjective takes **-á**, after je too: zatvoren**á**. A sign uses the neuter, Zatvorené, but in a sentence the word matches its noun.",
+    "t": "Pošta — ayol jinsida, shuning uchun sifat je soʻzidan keyin ham **-á** oladi: zatvoren**á**. Yozuvda oʻrta jins ishlatiladi (Zatvorené), gapda esa soʻz oʻz otiga moslashadi."
+  },
+  "u4-napisy.tahat-a-tlacit.en": {
+    "en": "to pull and to push",
+    "t": "tortmoq va itarmoq"
+  },
+  "u4-napisy.tahat-a-tlacit.note": {
+    "en": "On doors. Signs and instructions often use the infinitive, the -ť form: **ťahať**, pull the door towards you; **tlačiť**, push it.",
+    "t": "Eshiklarda boʻladi. Yozuv va koʻrsatmalarda koʻpincha infinitív, yaʼni -ť shakli ishlatiladi: **ťahať** — eshikni oʻzingizga torting; **tlačiť** — eshikni itaring."
+  },
+  "u4-napisy.choice-tahat.question": {
+    "en": "Tomáš pushes the café door, but it doesn't open. Which sign didn't he notice?",
+    "t": "Tomash kafe eshigini itaradi, lekin eshik ochilmaydi. U qaysi yozuvni koʻrmay qoldi?"
+  },
+  "u4-napisy.choice-tahat.why": {
+    "en": "A door that doesn't open when you push it has to be pulled: **ťahať** = to pull. Tlačiť (to push) is what Tomáš did.",
+    "t": "Itarganda ochilmaydigan eshikni tortish kerak: **ťahať** = tortmoq. Tlačiť (itarmoq) — Tomash aynan shuni qildi."
+  },
+  "u4-napisy.zakaz-fajcenia.en": {
+    "en": "no smoking",
+    "t": "chekish taqiqlangan"
+  },
+  "u4-napisy.zakaz-fajcenia.note": {
+    "en": "**zákaz** = a ban, **fajčiť** = to smoke. Learn the sign as it is; the grammar behind it comes later.",
+    "t": "**zákaz** = taqiq, **fajčiť** = chekmoq. Bu yozuvni tayyor holda yodlang, uning grammatikasi keyinroq keladi."
+  },
+  "u4-napisy.zakaz-vstupu.en": {
+    "en": "no entry",
+    "t": "kirish taqiqlangan"
+  },
+  "u4-napisy.zakaz-vstupu.note": {
+    "en": "Another ban: you can't go in here. It's on doors in hospitals and offices that are only for the people who work there.",
+    "t": "Yana bir taqiq: bu yerga kirib boʻlmaydi. Bunday yozuv kasalxona va idoralarda, faqat u yerda ishlaydiganlar kiradigan eshiklarda boʻladi."
+  },
+  "u4-napisy.fill-mozete-tu-fajcit.en": {
+    "en": "Can you smoke here? — No, smoking is banned here.",
+    "t": "Bu yerda chekish mumkinmi? — Yoʻq, bu yerda chekish taqiqlangan."
+  },
+  "u4-napisy.fill-mozete-tu-fajcit.why": {
+    "en": "The question is about smoking (**fajčiť**), and the ban on smoking is zákaz **fajčenia**. Zákaz vstupu means you can't go in.",
+    "t": "Savol chekish (**fajčiť**) haqida, chekishga taqiq esa — zákaz **fajčenia**. Zákaz vstupu esa «kirish taqiqlangan» degani."
+  },
+  "u4-napisy.pozor.en": {
+    "en": "Watch out! Careful!",
+    "t": "Ehtiyot boʻling! Diqqat!"
+  },
+  "u4-napisy.pozor.note": {
+    "en": "On signs, and shouted too: Pozor, Emma! = Careful, Emma!",
+    "t": "Yozuvlarda boʻladi, baqirib ham aytiladi: Pozor, Emma! = Ehtiyot boʻl, Emma!"
+  },
+  "u4-napisy.build-pozor-emma-tu.answers": {
+    "en": [
+      "Careful, Emma! There's no entry here.",
+      "Careful, Emma! No entry here.",
+      "Emma, careful! There's no entry here."
+    ],
+    "t": [
+      "Ehtiyot boʻl, Emma! Bu yerga kirish taqiqlangan.",
+      "Emma, ehtiyot boʻl! Bu yerga kirish taqiqlangan.",
+      "Ehtiyot boʻl, Emma! Bu yerga kirish mumkin emas."
+    ]
+  },
+  "u4-napisy.build-pozor-emma-tu.distractors": {
+    "en": [
+      "smoking",
+      "exit"
+    ],
+    "t": [
+      "chekish",
+      "chiqish"
+    ]
+  },
+  "u4-napisy.match-napisy.pairs": {
+    "en": [
+      "Entrance",
+      "Exit",
+      "Pull",
+      "Push",
+      "Closed"
+    ],
+    "t": [
+      "Kirish",
+      "Chiqish",
+      "Torting",
+      "Itaring",
+      "Yopiq"
+    ]
+  },
+  "u4-napisy.muzi-a-zeny.en": {
+    "en": "men and women",
+    "t": "erkaklar va ayollar"
+  },
+  "u4-napisy.muzi-a-zeny.note": {
+    "en": "On toilet doors, often under WC (say “vé-cé”): **muži** for men, **ženy** for women. They're the plurals of muž and žena.",
+    "t": "Hojatxona eshiklarida, koʻpincha WC yozuvi ostida («vé-cé», yaʼni «ve-tse» deb oʻqiladi): **muži** — erkaklar, **ženy** — ayollar. Bular muž va žena soʻzlarining koʻplik shakli."
+  },
+  "u4-napisy.choice-muzi.question": {
+    "en": "Pán Kováč is in a café, looking for the toilet. Which door is his?",
+    "t": "Janob Kovach kafeda hojatxonani qidiryapti. U qaysi eshikka kirishi kerak?"
+  },
+  "u4-napisy.choice-muzi.why": {
+    "en": "Pán Kováč is a man, so his door says **Muži** (men). Ženy is for women, and Zákaz vstupu means no entry.",
+    "t": "Janob Kovach — erkak, shuning uchun uning eshigida **Muži** (erkaklar) deb yozilgan. Ženy — ayollar uchun, Zákaz vstupu esa «kirish taqiqlangan» degani."
+  },
+  "u4-napisy.pokladna.en": {
+    "en": "ticket office, cash desk",
+    "t": "kassa"
+  },
+  "u4-napisy.pokladna.note": {
+    "en": "At the station, the cinema or the museum you buy tickets here; in a shop you pay here. Stations also have **informácie**, an information desk.",
+    "t": "Vokzal, kinoteatr yoki muzeyda bu yerda chipta olasiz, doʻkonda esa pul toʻlaysiz. Vokzallarda yana **informácie** — maʼlumot byurosi ham boʻladi."
+  },
+  "u4-napisy.choice-informacie.question": {
+    "en": "Emma is at the station and doesn't know which train to take. Which sign does she look for?",
+    "t": "Emma vokzalda va qaysi poyezdga chiqishni bilmaydi. U qaysi yozuvni qidiradi?"
+  },
+  "u4-napisy.choice-informacie.why": {
+    "en": "**Informácie** is where you ask about trains. At the pokladňa you buy tickets, and Východ is the way out.",
+    "t": "**Informácie** — poyezdlar haqida soʻraydigan joy. Pokladňa — chipta oladigan joy, Východ esa chiqish."
+  },
+  "u4-napisy.build-prepacte-kde-je-vychod.prompt": {
+    "en": "Excuse me, where's the exit?",
+    "t": "Kechirasiz, chiqish qayerda?"
+  },
+  "u4-napisy.build-prepacte-kde-je-vychod.traps": {
+    "en": [
+      "The way out is **východ**, with vý- in front. Vchod is the way in.",
+      "Východ is one thing (on), so the verb is **je**: Kde je…? works for any one place. Sú goes with oni, ony."
+    ],
+    "t": [
+      "Chiqish — oldida vý- boʻlgan **východ**. Vchod — kirish.",
+      "Východ — bitta narsa (on), shuning uchun feʼl **je**: Kde je…? har qanday bitta joy uchun ishlaydi. Sú oni, ony bilan keladi."
+    ]
+  },
+  "u4-napisy.speak-prepacte-kde-je-pokladna.en": {
+    "en": "Excuse me, where's the ticket office?",
+    "t": "Kechirasiz, kassa qayerda?"
+  },
   "u4-citanie-kaviaren.titleEn": {
     "en": "The café",
     "t": "Kafe"

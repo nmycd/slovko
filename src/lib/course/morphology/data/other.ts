@@ -221,6 +221,7 @@ odkedy adverb
 odvtedy adverb
 omnoho adverb
 online adverb
+osemnásť numeral
 osemsto numeral
 oveľa adverb
 podo preposition
@@ -271,6 +272,7 @@ sto numeral
 približne adverb
 prostredníctvom preposition
 rovnako adverb <rovnaký
+sedemnásť numeral
 sedemsto numeral
 skvele adverb
 spod preposition
@@ -333,6 +335,7 @@ zvyčajne adverb
 ďalej adverb
 ďaleko adverb <ďaleký
 šesťdesiat numeral
+šestnásť numeral
 štrnásť numeral
 štyridsať numeral
 zoo noun

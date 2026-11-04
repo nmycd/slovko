@@ -545,6 +545,348 @@
     "en": "What time is it?",
     "t": "Котра година?"
   },
+  "u7-hodiny.titleEn": {
+    "en": "At eight thirty",
+    "t": "О восьмій тридцять"
+  },
+  "u7-hodiny.je-osem-tridsat.en": {
+    "en": "It's eight thirty. (8:30)",
+    "t": "Зараз вісім тридцять. (8:30)"
+  },
+  "u7-hodiny.je-osem-tridsat.note": {
+    "en": "How to read a clock or a timetable: the hour, then the minutes, as plain numbers. Slovak writes it **8:30** or **8.30**; you'll see both.",
+    "t": "Так читають час на годиннику чи в розкладі: спершу година, потім хвилини, звичайними числами, як наше «вісім тридцять». Словацькою пишуть **8:30** або **8.30**; трапляється і так, і так."
+  },
+  "u7-hodiny.choice-je-sedem-styridsat.question": {
+    "en": "Lucia looks at her phone. What time is it?",
+    "t": "Луція дивиться на телефон. Котра година?"
+  },
+  "u7-hodiny.choice-je-sedem-styridsat.options": {
+    "en": [
+      "7:40",
+      "7:14",
+      "4:40"
+    ],
+    "t": [
+      "7:40",
+      "7:14",
+      "4:40"
+    ]
+  },
+  "u7-hodiny.choice-je-sedem-styridsat.why": {
+    "en": "The hour comes first, then the minutes: **sedem** (7), then **štyridsať** (40). 14 is štrnásť, and 4 is štyri.",
+    "t": "Спершу година, потім хвилини: **sedem** (7), далі **štyridsať** (40). 14 — це štrnásť, а 4 — štyri."
+  },
+  "u7-hodiny.o-osmej-tridsat.en": {
+    "en": "At eight thirty. (8:30)",
+    "t": "О восьмій тридцять. (8:30)"
+  },
+  "u7-hodiny.o-osmej-tridsat.note": {
+    "en": "For **at**, the hour takes the -ej form you know, o ôsm**ej**; the minutes stay plain numbers.",
+    "t": "Щоб сказати, **о котрій**, година бере знайому форму на -ej: o ôsm**ej**, як «о восьмій». Хвилини лишаються звичайними числами."
+  },
+  "u7-hodiny.fill-prednaska-je-o-osmej.en": {
+    "en": "The lecture is at 8:30.",
+    "t": "Лекція о 8:30."
+  },
+  "u7-hodiny.fill-prednaska-je-o-osmej.why": {
+    "en": "At a time, the hour takes its **-ej** form: o ôsm**ej**. Only the minutes stay plain numbers: tridsať.",
+    "t": "«О котрій» — година у формі на **-ej**: o ôsm**ej**, як «о восьмій». Звичайними числами лишаються лише хвилини: tridsať."
+  },
+  "u7-hodiny.autobus-ide-o-siedmej.en": {
+    "en": "The bus leaves at 7:05.",
+    "t": "Автобус відходить о 7:05."
+  },
+  "u7-hodiny.autobus-ide-o-siedmej.note": {
+    "en": "Under ten minutes, say **nula** (zero) first: 7:05 is sedem **nula** päť.",
+    "t": "Якщо хвилин менше десяти, спершу кажуть **nula** (нуль), як і в нас: 7:05 — це sedem **nula** päť, «сім нуль п'ять»."
+  },
+  "u7-hodiny.choice-autobus-ide-o.question": {
+    "en": "When does Emma's bus leave?",
+    "t": "О котрій відходить автобус Емми?"
+  },
+  "u7-hodiny.choice-autobus-ide-o.options": {
+    "en": [
+      "7:50",
+      "7:05",
+      "7:15"
+    ],
+    "t": [
+      "7:50",
+      "7:05",
+      "7:15"
+    ]
+  },
+  "u7-hodiny.choice-autobus-ide-o.why": {
+    "en": "**Päťdesiat** is 50. 7:05 would be o siedmej nula päť, with nula first, and 7:15 o siedmej pätnásť.",
+    "t": "**Päťdesiat** — це 50. 7:05 було б o siedmej nula päť, з nula спереду, а 7:15 — o siedmej pätnásť."
+  },
+  "u7-hodiny.grammar-times-in-figures.title": {
+    "en": "Times in figures",
+    "t": "Час цифрами"
+  },
+  "u7-hodiny.grammar-times-in-figures.body": {
+    "en": [
+      "Read a time in figures as plain numbers, the hour and then the minutes: Je osem tridsať. Under ten minutes, **nula** comes first: osem nula päť.",
+      "For **at**, only the hour changes, to its **-ej** form: o ôsm**ej** tridsať. **od** (from) and **do** (to, until) take the same form: od ôsm**ej** do šestnást**ej**.",
+      "Timetables and signs count the hours up to 24. From 13 to 19, -násť becomes -nást**ej**, as in o jedenástej; 20 is o dvadsiat**ej**. In everyday talk, many people say o piatej for 17:00."
+    ],
+    "t": [
+      "Час, записаний цифрами, читають звичайними числами — година, потім хвилини, як наше «вісім тридцять»: Je osem tridsať. Якщо хвилин менше десяти, спершу йде **nula**: osem nula päť.",
+      "Щоб сказати, **о котрій**, змінюється лише година — на форму з **-ej**: o ôsm**ej** tridsať. Після **od** (від, з) і **do** (до) — та сама форма: od ôsm**ej** do šestnást**ej**, як «з восьмої до шістнадцятої».",
+      "Розклади й таблички рахують години до 24, як і в нас. Від 13 до 19 -násť стає -nást**ej**, так само як o jedenástej; 20 — o dvadsiat**ej**. У розмові багато хто каже o piatej про 17:00, як наше «о п'ятій»."
+    ]
+  },
+  "u7-hodiny.grammar-times-in-figures.table.head": {
+    "en": [
+      "",
+      "number",
+      "at …"
+    ],
+    "t": [
+      "",
+      "число",
+      "о котрій?"
+    ]
+  },
+  "u7-hodiny.grammar-times-in-figures.table.rows": {
+    "en": [
+      [
+        "13",
+        "trinásť",
+        "o trinást**ej**"
+      ],
+      [
+        "14",
+        "štrnásť",
+        "o štrnást**ej**"
+      ],
+      [
+        "15",
+        "pätnásť",
+        "o pätnást**ej**"
+      ],
+      [
+        "16",
+        "šestnásť",
+        "o šestnást**ej**"
+      ],
+      [
+        "17",
+        "sedemnásť",
+        "o sedemnást**ej**"
+      ],
+      [
+        "18",
+        "osemnásť",
+        "o osemnást**ej**"
+      ],
+      [
+        "19",
+        "devätnásť",
+        "o devätnást**ej**"
+      ],
+      [
+        "20",
+        "dvadsať",
+        "o dvadsiat**ej**"
+      ]
+    ],
+    "t": [
+      [
+        "13",
+        "trinásť",
+        "o trinást**ej**"
+      ],
+      [
+        "14",
+        "štrnásť",
+        "o štrnást**ej**"
+      ],
+      [
+        "15",
+        "pätnásť",
+        "o pätnást**ej**"
+      ],
+      [
+        "16",
+        "šestnásť",
+        "o šestnást**ej**"
+      ],
+      [
+        "17",
+        "sedemnásť",
+        "o sedemnást**ej**"
+      ],
+      [
+        "18",
+        "osemnásť",
+        "o osemnást**ej**"
+      ],
+      [
+        "19",
+        "devätnásť",
+        "o devätnást**ej**"
+      ],
+      [
+        "20",
+        "dvadsať",
+        "o dvadsiat**ej**"
+      ]
+    ]
+  },
+  "u7-hodiny.grammar-times-in-figures.examples": {
+    "en": [
+      "It's 16:20.",
+      "The train leaves at 17:05.",
+      "The lecture is from 8:00 to 10:00."
+    ],
+    "t": [
+      "Зараз 16:20.",
+      "Потяг відходить о 17:05.",
+      "Лекція з 8:00 до 10:00."
+    ]
+  },
+  "u7-hodiny.choice-seminar-je-o.question": {
+    "en": "When is the seminar?",
+    "t": "О котрій семінар?"
+  },
+  "u7-hodiny.choice-seminar-je-o.options": {
+    "en": [
+      "15:30",
+      "13:50",
+      "5:30"
+    ],
+    "t": [
+      "15:30",
+      "13:50",
+      "5:30"
+    ]
+  },
+  "u7-hodiny.choice-seminar-je-o.why": {
+    "en": "**Pätnástej** is the -ej form of pätnásť, 15, and tridsať is 30. 13:50 would be o trinástej päťdesiat, and 5:30 o piatej tridsať.",
+    "t": "**Pätnástej** — форма на -ej від pätnásť (15), а tridsať — 30. 13:50 було б o trinástej päťdesiat, а 5:30 — o piatej tridsať."
+  },
+  "u7-hodiny.match-o-trinastej.pairs": {
+    "en": [
+      "at 13:00",
+      "at 14:00",
+      "at 17:00",
+      "at 19:00",
+      "at 20:00"
+    ],
+    "t": [
+      "о 13:00",
+      "о 14:00",
+      "о 17:00",
+      "о 19:00",
+      "о 20:00"
+    ]
+  },
+  "u7-hodiny.choice-o-strnastej-desat.question": {
+    "en": "How do you say “at 14:10”?",
+    "t": "Як сказати «о 14:10»?"
+  },
+  "u7-hodiny.choice-o-strnastej-desat.why": {
+    "en": "The hour comes first, in its -ej form: 14 is štrnásť, so **o štrnástej**, then the minutes, desať. O štvrtej is 4:00; o desiatej štrnásť is 10:14.",
+    "t": "Спершу година у формі на -ej: 14 — це štrnásť, тож **o štrnástej**, далі хвилини: desať. O štvrtej — це 4:00, а o desiatej štrnásť — 10:14."
+  },
+  "u7-hodiny.fill-kolko-je-hodin-je.en": {
+    "en": "What time is it? — It's 17:30.",
+    "t": "Котра година? — Зараз 17:30."
+  },
+  "u7-hodiny.fill-kolko-je-hodin-je.why": {
+    "en": "Saying what time it is takes plain numbers: Je **sedemnásť** tridsať. The -ej form is for at: o sedemnástej tridsať.",
+    "t": "Коли кажуть, котра година, уживають звичайні числа: Je **sedemnásť** tridsať. Форма на -ej — для «о котрій»: o sedemnástej tridsať."
+  },
+  "u7-hodiny.otvorene-od-deviatej.en": {
+    "en": "Open from 9:00 to 17:00.",
+    "t": "Відчинено з 9:00 до 17:00."
+  },
+  "u7-hodiny.otvorene-od-deviatej.note": {
+    "en": "A sign on a door says **Otvorené 9:00 – 17:00**; read aloud, that's od deviatej do sedemnástej. In a sentence, otvorený agrees with its noun: knižnica je otvoren**á**, obchod je otvoren**ý**.",
+    "t": "На дверях пишуть **Otvorené 9:00 – 17:00**; уголос це od deviatej do sedemnástej. У реченні otvorený узгоджується зі своїм іменником: knižnica je otvoren**á**, obchod je otvoren**ý** (бібліотека відчинена, магазин відчинений)."
+  },
+  "u7-hodiny.choice-kaviaren-je-otvorena.question": {
+    "en": "Emma wants a coffee. When is the café open?",
+    "t": "Емма хоче кави. Коли відчинена кав'ярня?"
+  },
+  "u7-hodiny.choice-kaviaren-je-otvorena.options": {
+    "en": [
+      "7:00 – 19:00",
+      "17:00 – 19:00",
+      "7:00 – 9:00"
+    ],
+    "t": [
+      "7:00 – 19:00",
+      "17:00 – 19:00",
+      "7:00 – 9:00"
+    ]
+  },
+  "u7-hodiny.choice-kaviaren-je-otvorena.why": {
+    "en": "**Od siedmej** is from 7:00 (17:00 would be od sedemnástej), and **do devätnástej** is to 19:00 (9:00 would be do deviatej).",
+    "t": "**Od siedmej** — це з 7:00 (17:00 було б od sedemnástej), а **do devätnástej** — до 19:00 (9:00 було б do deviatej)."
+  },
+  "u7-hodiny.fill-kniznica-je-otvorena.en": {
+    "en": "The library is open from 8:00 to 20:00.",
+    "t": "Бібліотека відчинена з 8:00 до 20:00."
+  },
+  "u7-hodiny.fill-kniznica-je-otvorena.why": {
+    "en": "From … to is **od … do**: od ôsmej **do** dvadsiatej. O on its own is one moment: o dvadsiatej, at 20:00.",
+    "t": "«З … до» — це **od … do**: od ôsmej **do** dvadsiatej. Саме лише o означає один момент: o dvadsiatej = о 20:00."
+  },
+  "u7-hodiny.build-obchod-je-otvoreny.prompt": {
+    "en": "The shop is open from 8:00 to 20:00.",
+    "t": "Магазин відчинений з 8:00 до 20:00."
+  },
+  "u7-hodiny.build-obchod-je-otvoreny.traps": {
+    "en": [
+      "After **od**, as after o, the hour takes its -ej form: od ôsm**ej**. Osem is the plain number, for counting.",
+      "Obchod is masculine, so the adjective ends in **-ý**: otvoren**ý**. Otvorená is for a feminine word, like knižnica."
+    ],
+    "t": [
+      "Після **od**, як і після o, година має форму на -ej: od ôsm**ej**, як «з восьмої». Osem — звичайне число, для лічби.",
+      "Obchod — чоловічого роду, як і «магазин», тож прикметник закінчується на **-ý**: otvoren**ý**. Otvorená — для жіночого роду, як knižnica."
+    ]
+  },
+  "u7-hodiny.choice-kedy-prides-vlak.question": {
+    "en": "Lucia asks Tomáš when he's coming. When does his train arrive?",
+    "t": "Луція питає Томаша, коли він приїде. О котрій прибуває його потяг?"
+  },
+  "u7-hodiny.choice-kedy-prides-vlak.options": {
+    "en": [
+      "18:05",
+      "18:50",
+      "8:05"
+    ],
+    "t": [
+      "18:05",
+      "18:50",
+      "8:05"
+    ]
+  },
+  "u7-hodiny.choice-kedy-prides-vlak.why": {
+    "en": "**Osemnástej** is 18 (8 would be ôsmej), and under ten minutes nula comes first: **nula päť** is :05. 18:50 would be o osemnástej päťdesiat.",
+    "t": "**Osemnástej** — це 18 (8 було б ôsmej), а якщо хвилин менше десяти, спершу nula: **nula päť** — це :05. 18:50 було б o osemnástej päťdesiat."
+  },
+  "u7-hodiny.build-o-kolkej-ide-vlak.prompt": {
+    "en": "What time does the train leave?",
+    "t": "О котрій відходить потяг?"
+  },
+  "u7-hodiny.build-o-kolkej-ide-vlak.traps": {
+    "en": [
+      "At what time? is **O koľkej?** Koľko je hodín? asks what time it is now.",
+      "The train itself is what goes, so it's plain **vlak**. Vlakom means by train: Idem vlakom."
+    ],
+    "t": [
+      "«О котрій?» — це **O koľkej?** Koľko je hodín? питає, котра година зараз.",
+      "Їде сам потяг, тож проста форма: **vlak**. Vlakom — це «потягом»: Idem vlakom (Їду потягом)."
+    ]
+  },
+  "u7-hodiny.speak-mam-prednasku-o.en": {
+    "en": "I have a lecture at 14:30.",
+    "t": "У мене лекція о 14:30."
+  },
   "u7-citanie-meskam.titleEn": {
     "en": "Sorry!",
     "t": "Вибачте!"

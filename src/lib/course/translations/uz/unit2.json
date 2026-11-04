@@ -1512,6 +1512,164 @@
     "en": "No, I'm not from Slovakia.",
     "t": "Yoʻq, men Slovakiyadan emasman."
   },
+  "u2-nerozumiem.titleEn": {
+    "en": "Slowly, please!",
+    "t": "Sekinroq, iltimos!"
+  },
+  "u2-nerozumiem.pomaly-prosim.en": {
+    "en": "Slowly, please.",
+    "t": "Sekinroq, iltimos."
+  },
+  "u2-nerozumiem.pomaly-prosim.note": {
+    "en": "**pomaly** = slowly. Say it after Prepáčte, nerozumiem, when someone talks too fast.",
+    "t": "**pomaly** = sekin. Kimdir juda tez gapirsa, Prepáčte, nerozumiem iborasidan keyin shuni ayting."
+  },
+  "u2-nerozumiem.este-raz-prosim.en": {
+    "en": "Once more, please.",
+    "t": "Yana bir marta, iltimos."
+  },
+  "u2-nerozumiem.este-raz-prosim.note": {
+    "en": "**raz** = once, so **ešte raz** = once more, again. Ask it when you didn't catch something.",
+    "t": "**raz** = bir marta, demak **ešte raz** = yana bir marta, qaytadan. Biror gapni eshitmay qolsangiz, shunday soʻrang."
+  },
+  "u2-nerozumiem.choice-pomaly-prosim.question": {
+    "en": "Pán Kováč is explaining something to Emma, but he talks too fast. What does she say?",
+    "t": "Janob Kovach Emmaga nimanidir tushuntiryapti, lekin juda tez gapiryapti. Emma nima deydi?"
+  },
+  "u2-nerozumiem.choice-pomaly-prosim.why": {
+    "en": "**Pomaly** = slowly, so Emma asks him to slow down. Áno, prosím accepts an offer, and Nech sa páči goes with handing something over.",
+    "t": "**Pomaly** = sekin: Emma undan sekinroq gapirishni soʻrayapti. Áno, prosím taklifga rozilik bildiradi, Nech sa páči esa biror narsa uzatganda aytiladi."
+  },
+  "u2-nerozumiem.mozete-to-zopakovat.en": {
+    "en": "Can you repeat that? (polite)",
+    "t": "Takrorlab bera olasizmi? (siz)"
+  },
+  "u2-nerozumiem.mozete-to-zopakovat.note": {
+    "en": "**zopakovať** = to repeat. Môžete is the polite vy form, as in Môžete mi pomôcť? To a friend: **Môžeš** to zopakovať?",
+    "t": "**zopakovať** = takrorlamoq. Môžete — hurmatli vy (siz) shakli, xuddi Môžete mi pomôcť? iborasidagi kabi. Doʻstga (sen): **Môžeš** to zopakovať?"
+  },
+  "u2-nerozumiem.choice-lucia-mozes-to.question": {
+    "en": "Emma didn't catch what her friend Lucia said. What does she ask?",
+    "t": "Emma dugonasi Lusiyaning gapini eshitmay qoldi. U nima deb soʻraydi?"
+  },
+  "u2-nerozumiem.choice-lucia-mozes-to.why": {
+    "en": "Lucia is a friend, so Emma uses ty: the verb ends in **-š**, môže**š**. Môžete, with -te, is for vy.",
+    "t": "Lusiya — dugona, shuning uchun Emma ty (sen) deydi: feʼl **-š** bilan tugaydi, môže**š**. -te bilan Môžete esa vy (siz) uchun."
+  },
+  "u2-nerozumiem.neviem.en": {
+    "en": "I don't know.",
+    "t": "Bilmayman."
+  },
+  "u2-nerozumiem.neviem.note": {
+    "en": "**Ne-** + viem (I know), one word, like nerozumiem. To a stranger: Prepáčte, neviem.",
+    "t": "**Ne-** + viem (bilaman), qoʻshib yoziladi, xuddi nerozumiem kabi. Notanish odamga: Prepáčte, neviem."
+  },
+  "u2-nerozumiem.choice-neviem.question": {
+    "en": "Lucia asks Emma about a man across the street. Emma has no idea who he is. What does she answer?",
+    "t": "Lusiya Emmadan koʻchaning narigi tomonidagi bir erkak haqida soʻrayapti. Emma uning kimligini umuman bilmaydi. U nima deb javob beradi?"
+  },
+  "u2-nerozumiem.choice-neviem.why": {
+    "en": "Emma understands the question but doesn't know the answer: **Neviem**, I don't know. Nerozumiem would mean she didn't understand the question.",
+    "t": "Emma savolni tushunadi, lekin javobini bilmaydi: **Neviem** — bilmayman. Nerozumiem esa savolni tushunmadi degani boʻlardi."
+  },
+  "u2-nerozumiem.ako-sa-to-povie-po-slovensky.en": {
+    "en": "How do you say that in Slovak?",
+    "t": "Bu slovakcha qanday aytiladi?"
+  },
+  "u2-nerozumiem.ako-sa-to-povie-po-slovensky.note": {
+    "en": "Literally “how does one say it in Slovak?” To ask about one word: Ako sa povie … po slovensky?",
+    "t": "Soʻzma-soʻz ham shunday: «bu slovakcha qanday aytiladi?» Bitta soʻzni soʻrash uchun uni oʻrtaga qoʻying: Ako sa povie … po slovensky?"
+  },
+  "u2-nerozumiem.co-to-znamena.en": {
+    "en": "What does that mean?",
+    "t": "Bu nimani anglatadi?"
+  },
+  "u2-nerozumiem.co-to-znamena.note": {
+    "en": "**znamenať** = to mean. Or name the word: Čo znamená **internát**?",
+    "t": "**znamenať** = anglatmoq. Yoki soʻzning oʻzini ayting: Čo znamená **internát**?"
+  },
+  "u2-nerozumiem.choice-ako-sa-to-povie.question": {
+    "en": "Emma knows a word in English, but not in Slovak. What does she ask Lucia?",
+    "t": "Emma bir soʻzni inglizcha biladi, lekin slovakcha bilmaydi. U Lusiyadan nima deb soʻraydi?"
+  },
+  "u2-nerozumiem.choice-ako-sa-to-povie.why": {
+    "en": "**Ako sa to povie** po slovensky? asks for the Slovak word. Čo to znamená? is for a Slovak word you don't understand, and Ako sa voláš? asks a name.",
+    "t": "**Ako sa to povie** po slovensky? bilan slovakcha soʻzni soʻraysiz. Čo to znamená? tushunmagan slovakcha soʻzingiz uchun, Ako sa voláš? esa ismni soʻraydi."
+  },
+  "u2-nerozumiem.build-prepac-co-znamena.prompt": {
+    "en": "Sorry, what does “kamarátka” mean? (to Lucia)",
+    "t": "Kechir, «kamarátka» nimani anglatadi? (Lusiyaga)"
+  },
+  "u2-nerozumiem.build-prepac-co-znamena.traps": {
+    "en": [
+      "You're asking what a word means, so it's čo **znamená** (znamenať = to mean). Povie belongs in Ako sa povie…?, for the Slovak word.",
+      "Lucia is a friend, so sorry is **Prepáč**. Prepáčte is the polite form, for strangers and teachers."
+    ],
+    "t": [
+      "Siz soʻzning maʼnosini soʻrayapsiz, shuning uchun čo **znamená** (znamenať = anglatmoq). Povie esa Ako sa povie…? iborasida keladi: slovakcha soʻzni soʻraganda.",
+      "Lusiya — dugona, shuning uchun «kechir» — **Prepáč**. Prepáčte — hurmat shakli, notanish odamlar va oʻqituvchilar uchun."
+    ]
+  },
+  "u2-nerozumiem.speak-ako-sa-to-povie.en": {
+    "en": "How do you say that in Slovak?",
+    "t": "Bu slovakcha qanday aytiladi?"
+  },
+  "u2-nerozumiem.moment-prosim.en": {
+    "en": "Just a moment, please.",
+    "t": "Bir daqiqa, iltimos."
+  },
+  "u2-nerozumiem.moment-prosim.note": {
+    "en": "You'll often hear it in shops and offices. Say it too when you need time to find something.",
+    "t": "Buni doʻkon va idoralarda tez-tez eshitasiz. Biror narsani topish uchun vaqt kerak boʻlsa, oʻzingiz ham shunday deng."
+  },
+  "u2-nerozumiem.som-cudzinka.en": {
+    "en": "I'm a foreigner. (said by a woman)",
+    "t": "Men chet ellikman. (ayol gapiryapti)"
+  },
+  "u2-nerozumiem.som-cudzinka.note": {
+    "en": "With a stranger: Prepáčte, som cudzinka. Then ask what you need, for example Hovoríte po anglicky?",
+    "t": "Notanish odamga: Prepáčte, som cudzinka. Keyin kerakli narsani soʻrang, masalan: Hovoríte po anglicky?"
+  },
+  "u2-nerozumiem.build-prepacte-som-cudzinka.prompt": {
+    "en": "Excuse me, I'm a foreigner. Do you speak English? (Emma, to a shop assistant)",
+    "t": "Kechirasiz, men chet ellikman. Inglizcha gapirasizmi? (Emma sotuvchiga)"
+  },
+  "u2-nerozumiem.build-prepacte-som-cudzinka.traps": {
+    "en": [
+      "Emma is a woman, so she says Som **cudzinka**. Cudzinec is the form for a man.",
+      "A shop assistant is a stranger, so use **vy**: the verb ends in **-te**, hovorí**te**. Hovoríš is for a friend."
+    ],
+    "t": [
+      "Emma — ayol, shuning uchun Som **cudzinka** deydi. Cudzinec — erkak uchun shakl.",
+      "Sotuvchi — notanish odam, shuning uchun **vy** (siz) deyiladi: feʼl **-te** bilan tugaydi, hovorí**te**. Hovoríš doʻst uchun."
+    ]
+  },
+  "u2-nerozumiem.choice-moment-prosim.question": {
+    "en": "At an office, the clerk asks Emma for her passport. She needs a moment to find it in her bag. What does she say?",
+    "t": "Idorada xodim Emmadan pasportini soʻraydi. Uni sumkasidan topish uchun Emmaga biroz vaqt kerak. U nima deydi?"
+  },
+  "u2-nerozumiem.choice-moment-prosim.why": {
+    "en": "**Moment** asks the clerk to wait a little while Emma looks. Ešte raz asks to hear something again, and pomaly asks someone to speak slowly.",
+    "t": "**Moment** bilan Emma xodimdan u qidirayotganda biroz kutib turishni soʻraydi. Ešte raz gapni yana bir marta eshitish uchun, pomaly esa sekinroq gapirishni soʻrash uchun."
+  },
+  "u2-nerozumiem.build-prepacte-nerozumiem-mozete.prompt": {
+    "en": "Sorry, I don't understand. Can you repeat that? (to pán Kováč)",
+    "t": "Kechirasiz, tushunmayapman. Takrorlab bera olasizmi? (janob Kovachga)"
+  },
+  "u2-nerozumiem.build-prepacte-nerozumiem-mozete.traps": {
+    "en": [
+      "Pán Kováč gets the polite **vy**, so the verb ends in **-te**: Môže**te**. Môžeš is for a friend.",
+      "Môžete **to** zopakovať? = can you repeat **that**. Mi (me) belongs in Môžete mi pomôcť?"
+    ],
+    "t": [
+      "Janob Kovachga hurmat bilan **vy** (siz) deyiladi, shuning uchun feʼl **-te** bilan tugaydi: Môže**te**. Môžeš doʻst uchun.",
+      "Môžete **to** zopakovať? = **buni** takrorlab bera olasizmi? Mi (menga) esa Môžete mi pomôcť? iborasida keladi."
+    ]
+  },
+  "u2-nerozumiem.speak-este-raz-a-pomaly.en": {
+    "en": "Once more, slowly, please.",
+    "t": "Yana bir marta, sekinroq, iltimos."
+  },
   "u2-l6.titleEn": {
     "en": "Numbers",
     "t": "Sonlar"

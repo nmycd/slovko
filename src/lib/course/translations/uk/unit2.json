@@ -1513,6 +1513,164 @@
     "en": "No, I'm not from Slovakia.",
     "t": "Ні, я не зі Словаччини."
   },
+  "u2-nerozumiem.titleEn": {
+    "en": "Slowly, please!",
+    "t": "Повільніше, будь ласка!"
+  },
+  "u2-nerozumiem.pomaly-prosim.en": {
+    "en": "Slowly, please.",
+    "t": "Повільніше, будь ласка."
+  },
+  "u2-nerozumiem.pomaly-prosim.note": {
+    "en": "**pomaly** = slowly. Say it after Prepáčte, nerozumiem, when someone talks too fast.",
+    "t": "**pomaly** = повільно (пор. «помалу»). Кажіть це після Prepáčte, nerozumiem, коли хтось говорить надто швидко."
+  },
+  "u2-nerozumiem.este-raz-prosim.en": {
+    "en": "Once more, please.",
+    "t": "Ще раз, будь ласка."
+  },
+  "u2-nerozumiem.este-raz-prosim.note": {
+    "en": "**raz** = once, so **ešte raz** = once more, again. Ask it when you didn't catch something.",
+    "t": "**raz** = раз, тож **ešte raz** = ще раз. Кажіть так, коли чогось не розчули."
+  },
+  "u2-nerozumiem.choice-pomaly-prosim.question": {
+    "en": "Pán Kováč is explaining something to Emma, but he talks too fast. What does she say?",
+    "t": "Пан Ковач щось пояснює Еммі, але говорить надто швидко. Що вона каже?"
+  },
+  "u2-nerozumiem.choice-pomaly-prosim.why": {
+    "en": "**Pomaly** = slowly, so Emma asks him to slow down. Áno, prosím accepts an offer, and Nech sa páči goes with handing something over.",
+    "t": "**Pomaly** = повільно: Емма просить його говорити повільніше. Áno, prosím — це згода на пропозицію («так, будь ласка»), а Nech sa páči кажуть, коли щось подають."
+  },
+  "u2-nerozumiem.mozete-to-zopakovat.en": {
+    "en": "Can you repeat that? (polite)",
+    "t": "Можете це повторити?"
+  },
+  "u2-nerozumiem.mozete-to-zopakovat.note": {
+    "en": "**zopakovať** = to repeat. Môžete is the polite vy form, as in Môžete mi pomôcť? To a friend: **Môžeš** to zopakovať?",
+    "t": "**zopakovať** = повторити. Môžete — ввічлива форма на vy, як «можете»; ви вже знаєте її з Môžete mi pomôcť? Другові: **Môžeš** to zopakovať?"
+  },
+  "u2-nerozumiem.choice-lucia-mozes-to.question": {
+    "en": "Emma didn't catch what her friend Lucia said. What does she ask?",
+    "t": "Емма не розчула, що сказала її подруга Луція. Що вона питає?"
+  },
+  "u2-nerozumiem.choice-lucia-mozes-to.why": {
+    "en": "Lucia is a friend, so Emma uses ty: the verb ends in **-š**, môže**š**. Môžete, with -te, is for vy.",
+    "t": "Луція — подруга, тож Емма на ty: дієслово закінчується на **-š**, môže**š**, як «можеш». Môžete з -te — для vy."
+  },
+  "u2-nerozumiem.neviem.en": {
+    "en": "I don't know.",
+    "t": "Не знаю."
+  },
+  "u2-nerozumiem.neviem.note": {
+    "en": "**Ne-** + viem (I know), one word, like nerozumiem. To a stranger: Prepáčte, neviem.",
+    "t": "**Ne-** + viem (знаю; пор. «відати»), одним словом, як nerozumiem. Незнайомій людині: Prepáčte, neviem."
+  },
+  "u2-nerozumiem.choice-neviem.question": {
+    "en": "Lucia asks Emma about a man across the street. Emma has no idea who he is. What does she answer?",
+    "t": "Луція питає Емму про чоловіка на тому боці вулиці. Емма гадки не має, хто це. Що вона відповідає?"
+  },
+  "u2-nerozumiem.choice-neviem.why": {
+    "en": "Emma understands the question but doesn't know the answer: **Neviem**, I don't know. Nerozumiem would mean she didn't understand the question.",
+    "t": "Емма розуміє питання, але не знає відповіді: **Neviem**, «не знаю». Nerozumiem означало б, що вона не зрозуміла питання."
+  },
+  "u2-nerozumiem.ako-sa-to-povie-po-slovensky.en": {
+    "en": "How do you say that in Slovak?",
+    "t": "Як це сказати словацькою?"
+  },
+  "u2-nerozumiem.ako-sa-to-povie-po-slovensky.note": {
+    "en": "Literally “how does one say it in Slovak?” To ask about one word: Ako sa povie … po slovensky?",
+    "t": "Дослівно «як це кажуть по-словацьки?» Щоб спитати про одне слово: Ako sa povie … po slovensky?"
+  },
+  "u2-nerozumiem.co-to-znamena.en": {
+    "en": "What does that mean?",
+    "t": "Що це означає?"
+  },
+  "u2-nerozumiem.co-to-znamena.note": {
+    "en": "**znamenať** = to mean. Or name the word: Čo znamená **internát**?",
+    "t": "**znamenať** = означати, значити. Або назвіть саме слово: Čo znamená **internát**?"
+  },
+  "u2-nerozumiem.choice-ako-sa-to-povie.question": {
+    "en": "Emma knows a word in English, but not in Slovak. What does she ask Lucia?",
+    "t": "Емма знає слово англійською, але не словацькою. Що вона питає в Луції?"
+  },
+  "u2-nerozumiem.choice-ako-sa-to-povie.why": {
+    "en": "**Ako sa to povie** po slovensky? asks for the Slovak word. Čo to znamená? is for a Slovak word you don't understand, and Ako sa voláš? asks a name.",
+    "t": "**Ako sa to povie** po slovensky? просить назвати словацьке слово. Čo to znamená? питають про незрозуміле словацьке слово, а Ako sa voláš? — про ім'я."
+  },
+  "u2-nerozumiem.build-prepac-co-znamena.prompt": {
+    "en": "Sorry, what does “kamarátka” mean? (to Lucia)",
+    "t": "Вибач, що означає «kamarátka»? (до Луції)"
+  },
+  "u2-nerozumiem.build-prepac-co-znamena.traps": {
+    "en": [
+      "You're asking what a word means, so it's čo **znamená** (znamenať = to mean). Povie belongs in Ako sa povie…?, for the Slovak word.",
+      "Lucia is a friend, so sorry is **Prepáč**. Prepáčte is the polite form, for strangers and teachers."
+    ],
+    "t": [
+      "Ви питаєте, що означає слово, тож čo **znamená** (znamenať = означати). Povie — із Ako sa povie…?, коли питають словацьке слово.",
+      "Луція — подруга, тож «вибач» — це **Prepáč**. Prepáčte — ввічлива форма, для незнайомих і вчителів."
+    ]
+  },
+  "u2-nerozumiem.speak-ako-sa-to-povie.en": {
+    "en": "How do you say that in Slovak?",
+    "t": "Як це сказати словацькою?"
+  },
+  "u2-nerozumiem.moment-prosim.en": {
+    "en": "Just a moment, please.",
+    "t": "Хвилинку, будь ласка."
+  },
+  "u2-nerozumiem.moment-prosim.note": {
+    "en": "You'll often hear it in shops and offices. Say it too when you need time to find something.",
+    "t": "Таке часто чути в магазинах і установах. Кажіть так і самі, коли потрібен час, щоб щось знайти."
+  },
+  "u2-nerozumiem.som-cudzinka.en": {
+    "en": "I'm a foreigner. (said by a woman)",
+    "t": "Я іноземка."
+  },
+  "u2-nerozumiem.som-cudzinka.note": {
+    "en": "With a stranger: Prepáčte, som cudzinka. Then ask what you need, for example Hovoríte po anglicky?",
+    "t": "Пор. наше «чужинка». Незнайомій людині: Prepáčte, som cudzinka. Далі скажіть, що вам треба, наприклад: Hovoríte po anglicky?"
+  },
+  "u2-nerozumiem.build-prepacte-som-cudzinka.prompt": {
+    "en": "Excuse me, I'm a foreigner. Do you speak English? (Emma, to a shop assistant)",
+    "t": "Перепрошую, я іноземка. Ви говорите англійською? (Емма, до продавця)"
+  },
+  "u2-nerozumiem.build-prepacte-som-cudzinka.traps": {
+    "en": [
+      "Emma is a woman, so she says Som **cudzinka**. Cudzinec is the form for a man.",
+      "A shop assistant is a stranger, so use **vy**: the verb ends in **-te**, hovorí**te**. Hovoríš is for a friend."
+    ],
+    "t": [
+      "Емма — жінка, тож вона каже Som **cudzinka**, як «іноземка». Cudzinec — чоловіча форма.",
+      "Продавець — незнайома людина, тож на **vy**: дієслово закінчується на **-te**, hovorí**te**, як «говорите». Hovoríš — до друга."
+    ]
+  },
+  "u2-nerozumiem.choice-moment-prosim.question": {
+    "en": "At an office, the clerk asks Emma for her passport. She needs a moment to find it in her bag. What does she say?",
+    "t": "В установі службовець просить Емму показати паспорт. Їй треба хвилинку, щоб знайти його в сумці. Що вона каже?"
+  },
+  "u2-nerozumiem.choice-moment-prosim.why": {
+    "en": "**Moment** asks the clerk to wait a little while Emma looks. Ešte raz asks to hear something again, and pomaly asks someone to speak slowly.",
+    "t": "**Moment** — прохання трохи почекати, поки Емма шукає. Ešte raz — прохання повторити, а pomaly — говорити повільніше."
+  },
+  "u2-nerozumiem.build-prepacte-nerozumiem-mozete.prompt": {
+    "en": "Sorry, I don't understand. Can you repeat that? (to pán Kováč)",
+    "t": "Перепрошую, я не розумію. Можете це повторити? (до пана Ковача)"
+  },
+  "u2-nerozumiem.build-prepacte-nerozumiem-mozete.traps": {
+    "en": [
+      "Pán Kováč gets the polite **vy**, so the verb ends in **-te**: Môže**te**. Môžeš is for a friend.",
+      "Môžete **to** zopakovať? = can you repeat **that**. Mi (me) belongs in Môžete mi pomôcť?"
+    ],
+    "t": [
+      "До пана Ковача — на **vy**, тож дієслово закінчується на **-te**: Môže**te**, як «можете». Môžeš — до друга.",
+      "Môžete **to** zopakovať? = можете **це** повторити? Mi (мені) — із Môžete mi pomôcť?"
+    ]
+  },
+  "u2-nerozumiem.speak-este-raz-a-pomaly.en": {
+    "en": "Once more, slowly, please.",
+    "t": "Ще раз і повільніше, будь ласка."
+  },
   "u2-l6.titleEn": {
     "en": "Numbers",
     "t": "Числа"

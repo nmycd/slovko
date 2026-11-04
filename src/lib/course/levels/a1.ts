@@ -137,7 +137,7 @@ export const a1: Level = {
     { id: "question-words", kind: "grammar", source: KVAPIL, item: "Question words, incl. koho, s kým, o kom", in: ["u5-l2", "u10-l3"], probe: "\\bkoho\\b ; \\bs kým\\b ; \\bo kom\\b" },
     { id: "negative-words", kind: "grammar", source: KVAPIL, item: "nikto, nič, nikde, nikdy with a negative verb", in: ["u8-l4"], probe: "\\bnikto\\b ; \\bnikdy\\b" },
     { id: "numerals", kind: "grammar", source: KVAPIL, item: "Numerals 0–100; jeden, dva and their forms", in: ["u2-l6", "u4-l5"], probe: "\\bsto\\b ; \\bdvaja\\b|\\bdve\\b" },
-    { id: "clock-time", kind: "grammar", source: KVAPIL, item: "Clock times: o jednej, o pol druhej", in: ["u7-l2"], probe: "\\bo jednej\\b ; \\bpol\\b" },
+    { id: "clock-time", kind: "grammar", source: KVAPIL, item: "Clock times: o jednej, o pol druhej", in: ["u7-l2", "u7-hodiny"], probe: "\\bo jednej\\b ; \\bpol\\b" },
     {
       id: "adverbs", kind: "grammar", source: KVAPIL, item: "Adverbs: trochu, dosť, málo, veľa; určite, možno, asi; rýchlo, pomaly", in: ["u1-l6", "u6-l6"], probe: "\\btrochu\\b ; \\burčite\\b",
       open: "trochu in one exercise; určite and možno only in an intro note (u6-l6); veľa only in a birthday wish. No dosť, málo, asi, pomaly.",
@@ -175,7 +175,7 @@ export const a1: Level = {
     // ── Can-do statements, CEFR self-assessment grid, A1 (paraphrased).
     { id: "cefr-listening", kind: "can-do", source: CEFR, item: "Listening: familiar words about yourself, your family and your surroundings", in: ["u1-l3", "u4-rodina", "u3-l3"], probe: "\\bvolám sa\\b ; \\bmama\\b" },
     { id: "cefr-reading", kind: "can-do", source: CEFR, item: "Reading: names, words and simple sentences on notices, menus, small ads", in: ["u6-l1", "u10-l2"], probe: "\\bjedálny lístok\\b ; \\binzerát" },
-    { id: "cefr-interaction-repeat", kind: "can-do", source: CEFR, item: "Interaction: get by with help, asking the other person to repeat", in: ["u1-l2", "u2-l5"], probe: "\\bnerozumiem\\b" },
+    { id: "cefr-interaction-repeat", kind: "can-do", source: CEFR, item: "Interaction: get by with help, asking the other person to repeat", in: ["u1-l2", "u2-l5", "u2-nerozumiem"], probe: "\\bnerozumiem\\b" },
     { id: "cefr-interaction-needs", kind: "can-do", source: CEFR, item: "Interaction: ask and answer simple questions on immediate needs (prices, time, shopping)", in: ["u4-l6", "u5-obchod", "u7-l2"], probe: "\\bkoľko to stojí\\b ; \\bkoľko je hodín\\b" },
     { id: "cefr-production", kind: "can-do", source: CEFR, item: "Production: describe where you live and people you know", in: ["u3-l5", "u3-aky-je", "u4-rodina"], probe: "\\bbyt\\b ; \\baký je\\b" },
     {

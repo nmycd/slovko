@@ -361,6 +361,179 @@
     "en": "Excuse me, where's the post office?",
     "t": "Перепрошую, де пошта?"
   },
+  "u4-napisy.titleEn": {
+    "en": "Signs",
+    "t": "Написи"
+  },
+  "u4-napisy.vchod-a-vychod.en": {
+    "en": "entrance and exit",
+    "t": "вхід і вихід"
+  },
+  "u4-napisy.vchod-a-vychod.note": {
+    "en": "On signs over doors: **vchod** is the way in and **východ**, with vý- in front, the way out.",
+    "t": "Написи над дверима: **vchod** — вхід, а **východ** — вихід (vý- тут як наше ви-)."
+  },
+  "u4-napisy.otvorene-a-zatvorene.en": {
+    "en": "open and closed",
+    "t": "відчинено й зачинено"
+  },
+  "u4-napisy.otvorene-a-zatvorene.note": {
+    "en": "On shop doors. They work like nový: kino je otvoren**é**, pošta je zatvoren**á**.",
+    "t": "На дверях магазинів. Змінюються, як nový: kino je otvoren**é**, pošta je zatvoren**á** (пошта зачинена)."
+  },
+  "u4-napisy.choice-vychod.question": {
+    "en": "Emma and Lucia want to leave the museum. Which door do they take?",
+    "t": "Емма й Луція хочуть вийти з музею. Які двері їм потрібні?"
+  },
+  "u4-napisy.choice-vychod.why": {
+    "en": "The way out is **východ**, with vý- in front. Vchod is the way in, and Zatvorené means closed.",
+    "t": "Вихід — це **východ**, із vý- спереду, як наше ви-. Vchod — це вхід, а Zatvorené означає «зачинено»."
+  },
+  "u4-napisy.fill-posta-je-zatvorena.en": {
+    "en": "The post office is closed, but the bank is open.",
+    "t": "Пошта зачинена, але банк відчинений."
+  },
+  "u4-napisy.fill-posta-je-zatvorena.why": {
+    "en": "Pošta is feminine, so the adjective takes **-á**, after je too: zatvoren**á**. A sign uses the neuter, Zatvorené, but in a sentence the word matches its noun.",
+    "t": "Pošta — жіночого роду, тож прикметник бере **-á**, і після je теж: zatvoren**á**, як «зачинена». На табличці — середній рід, Zatvorené, а в реченні слово узгоджується зі своїм іменником."
+  },
+  "u4-napisy.tahat-a-tlacit.en": {
+    "en": "to pull and to push",
+    "t": "тягнути й штовхати"
+  },
+  "u4-napisy.tahat-a-tlacit.note": {
+    "en": "On doors. Signs and instructions often use the infinitive, the -ť form: **ťahať**, pull the door towards you; **tlačiť**, push it.",
+    "t": "На дверях. Написи й інструкції часто вживають інфінітив, форму на -ť (як наше -ти): **ťahať** (пор. «тягати») — тягніть двері до себе; **tlačiť** — штовхайте від себе."
+  },
+  "u4-napisy.choice-tahat.question": {
+    "en": "Tomáš pushes the café door, but it doesn't open. Which sign didn't he notice?",
+    "t": "Томаш штовхає двері кав'ярні, але вони не відчиняються. Якого напису він не помітив?"
+  },
+  "u4-napisy.choice-tahat.why": {
+    "en": "A door that doesn't open when you push it has to be pulled: **ťahať** = to pull. Tlačiť (to push) is what Tomáš did.",
+    "t": "Якщо двері не відчиняються від себе, їх треба тягнути до себе: **ťahať** = тягнути. Tlačiť (штовхати) — це те, що зробив Томаш."
+  },
+  "u4-napisy.zakaz-fajcenia.en": {
+    "en": "no smoking",
+    "t": "палити заборонено"
+  },
+  "u4-napisy.zakaz-fajcenia.note": {
+    "en": "**zákaz** = a ban, **fajčiť** = to smoke. Learn the sign as it is; the grammar behind it comes later.",
+    "t": "**zákaz** = заборона, **fajčiť** = палити. Запам'ятайте напис цілим, граматику пояснимо пізніше."
+  },
+  "u4-napisy.zakaz-vstupu.en": {
+    "en": "no entry",
+    "t": "вхід заборонено"
+  },
+  "u4-napisy.zakaz-vstupu.note": {
+    "en": "Another ban: you can't go in here. It's on doors in hospitals and offices that are only for the people who work there.",
+    "t": "Ще одна заборона: сюди не можна заходити (vstup — пор. «вступити»). Такий напис висить на дверях у лікарнях і офісах, куди вхід лише для працівників."
+  },
+  "u4-napisy.fill-mozete-tu-fajcit.en": {
+    "en": "Can you smoke here? — No, smoking is banned here.",
+    "t": "Тут можна палити? — Ні, тут палити заборонено."
+  },
+  "u4-napisy.fill-mozete-tu-fajcit.why": {
+    "en": "The question is about smoking (**fajčiť**), and the ban on smoking is zákaz **fajčenia**. Zákaz vstupu means you can't go in.",
+    "t": "Питають про паління (**fajčiť**), а заборона палити — це zákaz **fajčenia**. Zákaz vstupu означає, що заходити не можна."
+  },
+  "u4-napisy.pozor.en": {
+    "en": "Watch out! Careful!",
+    "t": "Обережно! Увага!"
+  },
+  "u4-napisy.pozor.note": {
+    "en": "On signs, and shouted too: Pozor, Emma! = Careful, Emma!",
+    "t": "На табличках, а ще так гукають: Pozor, Emma! = Обережно, Еммо!"
+  },
+  "u4-napisy.build-pozor-emma-tu.answers": {
+    "en": [
+      "Careful, Emma! There's no entry here.",
+      "Careful, Emma! No entry here.",
+      "Emma, careful! There's no entry here."
+    ],
+    "t": [
+      "Обережно, Еммо! Тут вхід заборонено.",
+      "Обережно, Еммо! Вхід тут заборонено.",
+      "Еммо, обережно! Тут вхід заборонено.",
+      "Еммо, обережно! Вхід тут заборонено."
+    ]
+  },
+  "u4-napisy.build-pozor-emma-tu.distractors": {
+    "en": [
+      "smoking",
+      "exit"
+    ],
+    "t": [
+      "палити",
+      "вихід"
+    ]
+  },
+  "u4-napisy.match-napisy.pairs": {
+    "en": [
+      "Entrance",
+      "Exit",
+      "Pull",
+      "Push",
+      "Closed"
+    ],
+    "t": [
+      "Вхід",
+      "Вихід",
+      "До себе",
+      "Від себе",
+      "Зачинено"
+    ]
+  },
+  "u4-napisy.muzi-a-zeny.en": {
+    "en": "men and women",
+    "t": "чоловіки й жінки"
+  },
+  "u4-napisy.muzi-a-zeny.note": {
+    "en": "On toilet doors, often under WC (say “vé-cé”): **muži** for men, **ženy** for women. They're the plurals of muž and žena.",
+    "t": "На дверях туалетів, часто під WC (кажуть «ве-це»): **muži** — чоловіки, **ženy** — жінки. Це множина від muž (чоловік) і žena (жінка)."
+  },
+  "u4-napisy.choice-muzi.question": {
+    "en": "Pán Kováč is in a café, looking for the toilet. Which door is his?",
+    "t": "Пан Ковач у кав'ярні шукає туалет. У які двері йому йти?"
+  },
+  "u4-napisy.choice-muzi.why": {
+    "en": "Pán Kováč is a man, so his door says **Muži** (men). Ženy is for women, and Zákaz vstupu means no entry.",
+    "t": "Пан Ковач — чоловік, тож на його дверях написано **Muži** (чоловіки). Ženy — для жінок, а Zákaz vstupu означає «вхід заборонено»."
+  },
+  "u4-napisy.pokladna.en": {
+    "en": "ticket office, cash desk",
+    "t": "каса"
+  },
+  "u4-napisy.pokladna.note": {
+    "en": "At the station, the cinema or the museum you buy tickets here; in a shop you pay here. Stations also have **informácie**, an information desk.",
+    "t": "На вокзалі, в кінотеатрі чи музеї тут купують квитки, а в магазині — платять. На вокзалах є ще **informácie** — довідкове бюро."
+  },
+  "u4-napisy.choice-informacie.question": {
+    "en": "Emma is at the station and doesn't know which train to take. Which sign does she look for?",
+    "t": "Емма на вокзалі й не знає, яким потягом їхати. Який напис вона шукає?"
+  },
+  "u4-napisy.choice-informacie.why": {
+    "en": "**Informácie** is where you ask about trains. At the pokladňa you buy tickets, and Východ is the way out.",
+    "t": "**Informácie** — це місце, де питають про потяги. Pokladňa — каса, там купують квитки, а Východ — це вихід."
+  },
+  "u4-napisy.build-prepacte-kde-je-vychod.prompt": {
+    "en": "Excuse me, where's the exit?",
+    "t": "Перепрошую, де вихід?"
+  },
+  "u4-napisy.build-prepacte-kde-je-vychod.traps": {
+    "en": [
+      "The way out is **východ**, with vý- in front. Vchod is the way in.",
+      "Východ is one thing (on), so the verb is **je**: Kde je…? works for any one place. Sú goes with oni, ony."
+    ],
+    "t": [
+      "Вихід — це **východ**, із vý- спереду, як наше ви-. Vchod — це вхід.",
+      "Východ — одна річ (on), тож дієслово **je**: Kde je…? годиться для будь-якого одного місця. Sú — для oni, ony."
+    ]
+  },
+  "u4-napisy.speak-prepacte-kde-je-pokladna.en": {
+    "en": "Excuse me, where's the ticket office?",
+    "t": "Перепрошую, де каса?"
+  },
   "u4-citanie-kaviaren.titleEn": {
     "en": "The café",
     "t": "Кав'ярня"
