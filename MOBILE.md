@@ -341,9 +341,9 @@ building, and sync again without it afterwards.
 
 - **Sign in once with Apple and once with Google** in the app, to see a real
   account come through ([Setting up sign-in](#setting-up-sign-in)).
-- **Before submitting:** a privacy policy and support URL (DEBT.md, *Legal
-  pages*), App Store privacy answers (email, progress, tester analytics,
-  speech sent for transcription), account deletion in the app, screenshots.
+- **Putting the app in the App Store:** the listing, privacy answers, review
+  notes and what code still owes are in DEBT.md, *Put the app in the App
+  Store*. The privacy policy (`/privacy`) and support page (`/contact`) exist.
 
 ## Next steps
 

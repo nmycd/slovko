@@ -51,6 +51,20 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   Supabase's Apple guide (in Chrome or Firefox) and paste it in Supabase →
   Authentication → Sign In / Providers → Apple. Missed, web sign-in with Apple
   fails (the app's doesn't use it). MOBILE.md, "Setting up sign-in", step 4.
+- [ ] **Put the app in the App Store.** It's on TestFlight only (internal
+  testers), so the site's "Slovko is better in the app" card says "Coming soon
+  to the App Store". Before submitting, code owes: deleting the account from
+  inside the app (guideline 5.1.1(v); for a Sign in with Apple account also
+  revoking its Apple token), and the shell switched to the real domain (see
+  *Domain and name*). In App Store Connect → the Slovko app: description,
+  keywords, iPhone screenshots, the support URL (`/contact`) and privacy
+  policy URL (`/privacy`), the age rating questions, the App Privacy answers
+  (email, progress, tester analytics, speaking answers sent to ElevenLabs for
+  text), review notes with a demo account's email and password (everything in
+  the app needs an account), then a TestFlight build → Submit for Review. Once
+  it's listed, put its link in `STORE_URLS.ios` in `src/lib/platform.ts`: the
+  card then gets a "Get the app" button and "please update" links to it
+  (MOBILE.md, "Getting the app").
 - [ ] **RevenueCat account** and the Premium products in App Store Connect, when
   payments in the app are next.
 
