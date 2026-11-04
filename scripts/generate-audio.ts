@@ -13,7 +13,8 @@
 //                                         # only women's lines of reading dialogues in that voice
 //                                         # (src/lib/course/cast.ts says who speaks in which)
 //   npm run generate:audio -- --tests     # only the model tests' recordings, each line in its voice
-//                                         # (--test a2-mock-1: one test's; --voice second: one voice's)
+//                                         # (--test a2-mock-1: one test's; --voice second: one voice's,
+//                                         # main, second or third)
 //   npm run generate:audio -- --budget 100000
 //                                         # stop at this many characters: phrases first, in
 //                                         # course order, then tiles and words with what's left
@@ -109,7 +110,7 @@ async function main() {
   const unused = [...cached].filter((path) => !wanted.has(path));
 
   // --tests: only the model tests' recordings, each line in its voice (src/lib/model-test/lines.ts).
-  // --test <id> keeps one test's lines, --voice main|second one voice's.
+  // --test <id> keeps one test's lines, --voice main|second|third one voice's.
   // --readings --voice second|third: only the course's reading lines women say in that voice
   // (src/lib/course/cast.ts); the course voice's clips of them stay, as their stand-ins.
   const womansVoice = readings ? value("--voice") : undefined;
@@ -120,8 +121,8 @@ async function main() {
   if (args.has("--tests") || womenLines) {
     const test = value("--test");
     const only = value("--voice");
-    if (!womenLines && only !== undefined && only !== "main" && only !== "second") {
-      throw new Error("--voice takes main or second.");
+    if (!womenLines && only !== undefined && only !== "main" && only !== "second" && only !== "third") {
+      throw new Error("--voice takes main, second or third.");
     }
     const lines = womenLines
       ? [...courseWomenReadings[course][womansVoice]].map((text) => ({

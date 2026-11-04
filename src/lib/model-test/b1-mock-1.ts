@@ -798,9 +798,9 @@ export const b1Mock1: ModelTest = {
         },
         {
           recording: [
-            { sk: "Ako redaktorka robím rozhovory s rôznymi ľuďmi.", who: "Lucia", voice: "second" },
-            { sk: "S politikmi si vždy vykám, aj keď sú mladí.", who: "Lucia", voice: "second" },
-            { sk: "Keď sa ich potrebujem opýtať niečo nepríjemné, s vykaním sa mi to robí ľahšie.", who: "Lucia", voice: "second" },
+            { sk: "Ako redaktorka robím rozhovory s rôznymi ľuďmi.", who: "Lucia", voice: "third" },
+            { sk: "S politikmi si vždy vykám, aj keď sú mladí.", who: "Lucia", voice: "third" },
+            { sk: "Keď sa ich potrebujem opýtať niečo nepríjemné, s vykaním sa mi to robí ľahšie.", who: "Lucia", voice: "third" },
           ],
           answer: "D",
         },

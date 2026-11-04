@@ -431,7 +431,7 @@ export const a2Mock2: ModelTest = {
         {
           recording: [
             { sk: "Lucia, dáš si čaj? Práve som ho uvaril.", who: "Tomáš" },
-            { sk: "Áno, rada. Je tu otvorené okno?", who: "Lucia", voice: "second" },
+            { sk: "Áno, rada. Je tu otvorené okno?", who: "Lucia", voice: "third" },
             { sk: "Áno. Je ti zima?", who: "Tomáš" },
           ],
           options: ["Áno, zatvor ho, prosím.", "Nie, ďakujem, už som jedla.", "Áno, otvor ho, prosím."],

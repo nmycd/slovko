@@ -306,9 +306,9 @@ export const a2Mock1: ModelTest = {
         },
         {
           recording: [
-            { sk: "Ahoj, Emma, tu Lucia.", who: "Lucia", voice: "second" },
-            { sk: "Pred kinom je veľmi veľa ľudí, tak ťa budem čakať v kaviarni oproti.", who: "Lucia", voice: "second" },
-            { sk: "Film sa začína o ôsmej, máme ešte čas.", who: "Lucia", voice: "second" },
+            { sk: "Ahoj, Emma, tu Lucia.", who: "Lucia", voice: "third" },
+            { sk: "Pred kinom je veľmi veľa ľudí, tak ťa budem čakať v kaviarni oproti.", who: "Lucia", voice: "third" },
+            { sk: "Film sa začína o ôsmej, máme ešte čas.", who: "Lucia", voice: "third" },
           ],
           answer: "H",
         },
@@ -424,7 +424,7 @@ export const a2Mock1: ModelTest = {
         {
           recording: [
             { sk: "Lucia, ideš v sobotu s nami na túru?", who: "Marek" },
-            { sk: "Rada by som išla, ale v pondelok mám skúšku a musím sa učiť.", who: "Lucia", voice: "second" },
+            { sk: "Rada by som išla, ale v pondelok mám skúšku a musím sa učiť.", who: "Lucia", voice: "third" },
           ],
           options: ["Škoda. Tak nabudúce.", "Super, tak v sobotu o siedmej.", "Super, gratulujem!"],
           answer: 0,

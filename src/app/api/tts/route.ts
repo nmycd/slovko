@@ -27,7 +27,8 @@ import {
 // GET /api/tts?text=ma&v=1  (a single word: its clip from a take of words said one at a time)
 // GET /api/tts?text=…&voice=second&v=2  (a line of a model test's recording, or a woman's line
 //   of a reading dialogue, in the second voice; `v` only busts caches when that voice changes)
-// GET /api/tts?text=…&voice=third&v=1  (a woman's line of a reading dialogue, in the third voice)
+// GET /api/tts?text=…&voice=third&v=1  (a woman's line of a reading dialogue, or Lucia's in a
+//   model test, in the third voice)
 // Only course phrases are accepted, and a tile only in its own exercise; a draft reading
 // text only from the cache (`generate:audio --readings` fills it). Audio comes
 // from the Supabase Storage cache (filled ahead of time by `npm run generate:audio`); a
@@ -71,7 +72,8 @@ export async function GET(request: Request) {
   // A line of a model test's recording, in its voice: only from the cache, like a draft reading.
   const voices = exercise === null ? testLineVoices.get(text) : undefined;
   if (voices) {
-    const voice = params.get("voice") === "second" ? "second" : "main";
+    const asked = params.get("voice");
+    const voice = asked === "second" || asked === "third" ? asked : "main";
     if (!voices.has(voice)) return Response.json({ error: "Unknown phrase" }, { status: 400 });
     const clip = await readCachedAudio(text, voiceIdOf(voice));
     return clip ? audio(clip, "public, max-age=31536000, immutable") : Response.json({ error: "Audio not available" }, { status: 503 });

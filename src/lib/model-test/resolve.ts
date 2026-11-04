@@ -79,9 +79,9 @@ export function slovakTexts(test: ModelTest): string[] {
 /** What a recording says, line by line. */
 export const heard = (recording: Recording): string[] => recording.map((l) => l.sk);
 
-/** Every line a test's recordings say, with its voice: what `generate:audio --tests` voices and /api/tts serves. */
-export function testLines(test: ModelTest): { sk: string; voice: Voice }[] {
-  const recordings = test.sections.flatMap((s) =>
+/** Every recording a test plays. */
+export const recordingsOf = (test: ModelTest): Recording[] =>
+  test.sections.flatMap((s) =>
     s.kind === "listen-match" || s.kind === "listen-choice"
       ? s.items.map((i) => i.recording)
       : s.kind === "listen-gaps"
@@ -90,7 +90,12 @@ export function testLines(test: ModelTest): { sk: string; voice: Voice }[] {
           ? [s.recording]
           : [],
   );
-  return recordings.flat().map((l) => ({ sk: l.sk, voice: l.voice ?? "main" }));
+
+/** Every line a test's recordings say, with its voice: what `generate:audio --tests` voices and /api/tts serves. */
+export function testLines(test: ModelTest): { sk: string; voice: Voice }[] {
+  return recordingsOf(test)
+    .flat()
+    .map((l) => ({ sk: l.sk, voice: l.voice ?? "main" }));
 }
 
 /** The words of a text, lowercase, with the sentence position each starts at (to tell names). */

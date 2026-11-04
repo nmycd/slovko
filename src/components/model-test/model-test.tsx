@@ -1711,7 +1711,8 @@ const EXAM_PLAYS = 2;
 /** Sent when a recording starts, so any other one playing stops. */
 const RECORDING_EVENT = "slovko:recording";
 
-const clipOf = (line: Line): Clip => (line.voice === "second" ? { text: line.sk, voice: "second" } : line.sk);
+const clipOf = (line: Line): Clip =>
+  line.voice === "second" || line.voice === "third" ? { text: line.sk, voice: line.voice } : line.sk;
 
 /**
  * A recording to play: its lines one after another, in their voices. In an exam part it

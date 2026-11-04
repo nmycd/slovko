@@ -908,8 +908,8 @@ live in [elevenlabs.ts](src/lib/elevenlabs.ts) (an env variable overrides each):
 | Voice | Id (env) | Who speaks in it |
 | --- | --- | --- |
 | The course voice, a man's | `ELEVENLABS_VOICE_ID` | Everything the course says: cards, sentences, tiles, single words, a reading text's title and narration, men's lines in reading dialogues; the mocks' men and announcements |
-| The second voice, a woman's | `9Nd358gE1qQp0pDh8FgP` (`ELEVENLABS_SECOND_VOICE_ID`) | The mocks' women (`voice: "second"`); in reading dialogues Emma, any other woman in a dialogue without Emma (the first of two), and a third woman beside Emma and Lucia |
-| The third voice, another woman's | `WRDS9wgqjRDxow7GyX3w` (`ELEVENLABS_THIRD_VOICE_ID`) | In reading dialogues Lucia, another woman talking with Emma but not Lucia, and the second of two other women |
+| The second voice, a woman's | `9Nd358gE1qQp0pDh8FgP` (`ELEVENLABS_SECOND_VOICE_ID`) | The mocks' women but Lucia (`voice: "second"`); in reading dialogues Emma, any other woman in a dialogue without Emma (the first of two), and a third woman beside Emma and Lucia |
+| The third voice, another woman's | `WRDS9wgqjRDxow7GyX3w` (`ELEVENLABS_THIRD_VOICE_ID`) | Lucia, in the mocks too (`voice: "third"`); in reading dialogues also another woman talking with Emma but not Lucia, and the second of two other women |
 
 Who speaks in which voice in a reading dialogue is
 [cast.ts](src/lib/course/cast.ts): every speaker's name is listed there
@@ -1195,14 +1195,15 @@ the official papers or the notes on them (`official-test-materials/`,
   until the part is handed in, at the end or when time is up; glosses stay; a
   recording plays twice at most; a wrong or missing accent in a typed answer is wrong,
   as exams mark spelling, where practice passes it, marked). Handed in, a part shows like a checked practice part.
-- **Recordings** are lines with a speaker (`who`) and a voice: the course's, or
-  `voice: "second"`, the owner's second voice (a woman's,
-  `ELEVENLABS_SECOND_VOICE_ID`, default in `elevenlabs.ts`). /api/tts serves a test's
+- **Recordings** are lines with a speaker (`who`) and a voice: the course's (a man's),
+  or a woman's: `voice: "second"` for women, but Lucia `voice: "third"`, as in the
+  course's dialogues (The voices, above; `model-test:check` fails a line where Emma or
+  Lucia speaks in another voice than the cast gives her). /api/tts serves a test's
   lines from the cache only (src/lib/model-test/lines.ts), so until they're voiced
   the browser's voice reads them. Voicing them costs money: ask the owner, then
   `npm run generate:audio -- --tests --dry-run` for the characters and
   `npm run generate:audio -- --tests --budget <n>`; `--test <id>` keeps one test's
-  lines and `--voice main|second` one voice's (to voice a new mock alone, or redo one
+  lines and `--voice main|second|third` one voice's (to voice a new mock alone, or redo one
   voice). `--prune` keeps them, and drops clips of a voice no longer used.
 - **Writing** is marked by the learner: the criteria (English, through
   `instructions.ts` like the tasks, with their points) and a model answer of the

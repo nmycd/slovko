@@ -8,14 +8,16 @@
 //
 // Answer options aren't checked: the page links and glosses nothing in them. Whether every
 // word is in the word table is morph:check's job (it reads the test too). Also: every task's
-// instructions translated (src/lib/model-test/instructions.ts). Exits with code 1 when a
-// shown word is neither linked nor glossed, or an instruction isn't translated.
+// instructions translated (src/lib/model-test/instructions.ts), and Emma and Lucia in their
+// own voices (src/lib/course/cast.ts). Exits with code 1 when a shown word is neither linked
+// nor glossed, an instruction isn't translated, or a line is in the wrong voice.
 import { stripDiacritics } from "../src/lib/answers";
+import { ANCHORED } from "../src/lib/course/cast";
 import { stripMarkup } from "../src/lib/course/helpers";
 import { littleWords } from "../src/lib/course/little-words";
 import { properNames } from "../src/lib/course/names";
 import { untranslated } from "../src/lib/model-test/instructions";
-import { heard, testCourseData, wordsOf } from "../src/lib/model-test/resolve";
+import { heard, recordingsOf, testCourseData, wordsOf } from "../src/lib/model-test/resolve";
 import { modelTests } from "../src/lib/model-test/tests";
 import type { ModelTest, Ref } from "../src/lib/model-test/types";
 
@@ -140,4 +142,11 @@ const missing = untranslated([
 ]);
 if (missing.length) console.log(`\nInstructions not translated into every language (instructions.ts):`);
 for (const en of missing) console.log(`  ${en}`);
-process.exit(bare.size || missing.length ? 1 : 0);
+
+// Emma and Lucia sound the same as in the course's dialogues (lib/course/cast).
+const miscast = recordingsOf(test)
+  .flat()
+  .filter((l) => l.who && l.who in ANCHORED && (l.voice ?? "main") !== ANCHORED[l.who]);
+if (miscast.length) console.log(`\nLines not in their speaker's voice (cast.ts, ANCHORED):`);
+for (const l of miscast) console.log(`  ${l.who} (${l.voice ?? "main"}, not ${ANCHORED[l.who!]}): ${l.sk}`);
+process.exit(bare.size || missing.length || miscast.length ? 1 : 0);

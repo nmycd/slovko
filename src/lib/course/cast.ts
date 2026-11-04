@@ -68,7 +68,7 @@ const OTHERS = new Set(["Bulvár", "Obchod", "Seriózne noviny"]);
 export const inCast = (speaker: string) => WOMEN.has(speaker) || MEN.has(speaker) || OTHERS.has(speaker);
 
 /** The women who always speak in one voice, wherever they are. */
-const ANCHORED: Record<string, "second" | "third"> = { Emma: "second", Lucia: "third" };
+export const ANCHORED: Record<string, "second" | "third"> = { Emma: "second", Lucia: "third" };
 
 /** Each speaker's voice in one dialogue (the narrator, null, and men in the course's). */
 export function dialogueVoices(speakers: readonly (string | null)[]): Map<string, ReadingVoice> {

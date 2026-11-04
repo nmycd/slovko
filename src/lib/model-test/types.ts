@@ -70,10 +70,12 @@ export type FormField = Gap & { label: string; sentence: number; given?: true; r
 export type TruthItem = { sk: string; answer: 0 | 1 | 2; sentence: number };
 
 /**
- * Who says a line of a recording: the course's own voice, or the second voice (a woman's,
- * for the other side of a dialogue).
+ * Who says a line of a recording: the course's own voice (a man's), or one of the two
+ * women's voices. Women speak in the second, but Emma and Lucia keep the voices the course
+ * gives them (lib/course/cast `ANCHORED`: Emma the second, Lucia the third), which
+ * `model-test:check` enforces.
  */
-export type Voice = "main" | "second";
+export type Voice = "main" | "second" | "third";
 
 /** A line of a recording: what's said, the name the transcript gives its speaker (none for an announcement), and the voice. */
 export type Line = { sk: string; who?: string; voice?: Voice };

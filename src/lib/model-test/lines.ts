@@ -1,7 +1,7 @@
 // The lines every model test's recordings say, and in which voices: what /api/tts serves
 // for a test (from the cache only: `generate:audio -- --tests` fills it) and what that
 // batch voices. Server only.
-import { secondVoiceId, voiceId } from "@/lib/elevenlabs";
+import { secondVoiceId, thirdVoiceId, voiceId } from "@/lib/elevenlabs";
 import { testLines } from "./resolve";
 import { modelTests } from "./tests";
 import type { Voice } from "./types";
@@ -24,4 +24,5 @@ export function linesOf(id?: string): { sk: string; voice: Voice }[] {
 }
 
 /** The ElevenLabs voice id of a recording's voice. */
-export const voiceIdOf = (voice: Voice) => (voice === "second" ? secondVoiceId : voiceId);
+export const voiceIdOf = (voice: Voice) =>
+  voice === "second" ? secondVoiceId : voice === "third" ? thirdVoiceId : voiceId;
