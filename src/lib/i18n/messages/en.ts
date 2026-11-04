@@ -150,6 +150,14 @@ export const en = {
   "app.purchase.soon": "Buying in the app is coming soon.",
   "account.premiumThanks": "Thanks for supporting Slovko!",
 
+  // The app's daily reminder (Profile) and its notifications
+  "reminder.title": "Daily reminder",
+  "reminder.body": "A nudge at the time you choose, on days you haven't practised yet.",
+  "reminder.time": "Time",
+  "reminder.denied": "Notifications are off for Slovko. Turn them on in Settings → Slovko.",
+  "reminder.streak": "Day streak: {n}. One short lesson keeps it going.",
+  "reminder.nudge": "A few minutes of Slovak today?",
+
   // Lesson player
   "lesson.quit": "Quit lesson",
   "lesson.volume": "Volume",

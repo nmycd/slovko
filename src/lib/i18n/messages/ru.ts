@@ -140,6 +140,12 @@ export const ru: Messages = {
   "app.update.button": "Обновить",
   "app.purchase.soon": "Покупки в приложении скоро появятся.",
   "account.premiumThanks": "Спасибо, что поддерживаете Slovko!",
+  "reminder.title": "Ежедневное напоминание",
+  "reminder.body": "Напоминание в выбранное время, в дни, когда вы ещё не занимались.",
+  "reminder.time": "Время",
+  "reminder.denied": "Уведомления для Slovko выключены. Включите их в Настройках → Slovko.",
+  "reminder.streak": "Серия дней: {n}. Один короткий урок — и она продолжится.",
+  "reminder.nudge": "Несколько минут словацкого сегодня?",
 
   "lesson.quit": "Выйти из урока",
   "lesson.volume": "Громкость",

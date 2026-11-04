@@ -15,7 +15,7 @@ const config: CapacitorConfig = {
   webDir: "mobile/www",
   // The shell's version, which src/lib/platform.ts reads. Raise it with every shell
   // release that adds a plugin or a permission (MOBILE.md, "Keeping the two in step").
-  appendUserAgent: "SlovkoApp/2",
+  appendUserAgent: "SlovkoApp/3",
   backgroundColor: "#fbf8f1",
   server: {
     url: site,

@@ -32,7 +32,8 @@ export function AppTabBar() {
   // A bar pinned to the screen's bottom sits under the home indicator unless the page may
   // read the safe area, which it can only with viewport-fit=cover (the app only: browsers
   // keep their viewport). Next.js renders the viewport tag afresh on some navigations, so
-  // it's added again whenever the head changes.
+  // it's added again whenever the head changes, and taken off again with the tabs: pages
+  // without them (lessons) lay out as before.
   useEffect(() => {
     if (!inApp) return;
     const cover = () => {
@@ -48,6 +49,8 @@ export function AppTabBar() {
     return () => {
       observer.disconnect();
       document.body.style.minHeight = "";
+      const meta = document.querySelector<HTMLMetaElement>('meta[name="viewport"]');
+      if (meta) meta.content = meta.content.replace(", viewport-fit=cover", "");
     };
   }, [inApp]);
   if (!inApp) return null;

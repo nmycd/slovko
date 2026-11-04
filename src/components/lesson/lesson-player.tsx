@@ -10,6 +10,7 @@ import { UnlockButtons } from "@/components/checkout";
 import { CourseComingSoon } from "@/components/course-coming-soon";
 import { BoltIcon, CheckIcon, ChevronDownIcon, CloseIcon, MortarboardIcon, StarIcon } from "@/components/icons";
 import { useStripeShown } from "@/lib/app-screens";
+import { answerHaptic } from "@/lib/haptics";
 import {
   BuildView,
   ChoiceView,
@@ -629,6 +630,7 @@ export function Step({
 
   const resolve = (r: Resolution) => {
     if (review) return;
+    answerHaptic(r.correct);
     setResult(r);
     onGraded(r, answer, tiles, order);
   };

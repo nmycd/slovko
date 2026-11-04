@@ -146,6 +146,12 @@ export const uz: Messages = {
   "app.update.button": "Yangilash",
   "app.purchase.soon": "Ilova ichida xarid qilish tez orada qoʻshiladi.",
   "account.premiumThanks": "Slovkoni qoʻllab-quvvatlaganingiz uchun rahmat!",
+  "reminder.title": "Kunlik eslatma",
+  "reminder.body": "Tanlagan vaqtingizda, hali shugʻullanmagan kunlaringizda eslatma.",
+  "reminder.time": "Vaqt",
+  "reminder.denied": "Slovko uchun bildirishnomalar oʻchirilgan. Ularni Sozlamalar → Slovko boʻlimida yoqing.",
+  "reminder.streak": "Ketma-ket kunlar: {n}. Bitta qisqa dars yetarli.",
+  "reminder.nudge": "Bugun bir necha daqiqa slovak tilini mashq qilasizmi?",
 
   // Lesson player
   "lesson.quit": "Darsdan chiqish",

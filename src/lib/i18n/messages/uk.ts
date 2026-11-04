@@ -140,6 +140,12 @@ export const uk: Messages = {
   "app.update.button": "Оновити",
   "app.purchase.soon": "Покупки в застосунку з’являться незабаром.",
   "account.premiumThanks": "Дякуємо, що підтримуєте Slovko!",
+  "reminder.title": "Щоденне нагадування",
+  "reminder.body": "Нагадування у вибраний час, у дні, коли ви ще не займалися.",
+  "reminder.time": "Час",
+  "reminder.denied": "Сповіщення для Slovko вимкнено. Увімкніть їх у Параметрах → Slovko.",
+  "reminder.streak": "Серія днів: {n}. Один короткий урок — і вона триває.",
+  "reminder.nudge": "Кілька хвилин словацької сьогодні?",
 
   "lesson.quit": "Вийти з уроку",
   "lesson.volume": "Гучність",

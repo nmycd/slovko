@@ -146,6 +146,12 @@ export const ka: Messages = {
   "app.update.button": "განახლება",
   "app.purchase.soon": "აპლიკაციაში შეძენა მალე დაემატება.",
   "account.premiumThanks": "გმადლობთ, რომ Slovko-ს მხარს უჭერთ!",
+  "reminder.title": "ყოველდღიური შეხსენება",
+  "reminder.body": "შეხსენება თქვენ მიერ არჩეულ დროს, იმ დღეებში, როცა ჯერ არ გივარჯიშიათ.",
+  "reminder.time": "დრო",
+  "reminder.denied": "Slovko-სთვის შეტყობინებები გამორთულია. ჩართეთ ისინი პარამეტრებში → Slovko.",
+  "reminder.streak": "დღეების სერია: {n}. ერთი მოკლე გაკვეთილიც საკმარისია.",
+  "reminder.nudge": "დღეს რამდენიმე წუთი სლოვაკური?",
 
   // Lesson player
   "lesson.quit": "გაკვეთილიდან გასვლა",

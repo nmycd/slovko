@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, Literata, Noto_Sans_Georgian, Noto_Serif_Georgian, Onest } from "next/font/google";
 import { AppProvider } from "@/components/app-provider";
+import { ReminderScheduler } from "@/components/reminders";
 import { ServiceWorker } from "@/components/service-worker";
 import { ShellGate } from "@/components/shell-gate";
 import { launchScreenMedia, launchScreens, launchScreenUrl } from "@/lib/launch-screens";
@@ -63,6 +64,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <AppProvider>
           {children}
           <ShellGate />
+          <ReminderScheduler />
         </AppProvider>
         <ServiceWorker />
       </body>
