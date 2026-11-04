@@ -161,6 +161,7 @@ export const ka: Messages = {
   "getApp.title": "Slovko თქვენს ტელეფონში",
   "getApp.body": "გაკვეთილები მთელ ეკრანზე და ყოველდღიური შეხსენება სერიისთვის.",
   "getApp.scan": "მიმართეთ ტელეფონის კამერა კოდს.",
+  "getApp.alsoOn": "ასევე:",
   "app.purchase.soon": "აპლიკაციაში შეძენა მალე დაემატება.",
   "account.premiumThanks": "გმადლობთ, რომ Slovko-ს მხარს უჭერთ!",
   "reminder.title": "ყოველდღიური შეხსენება",

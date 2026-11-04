@@ -164,6 +164,7 @@ export const en = {
   "getApp.title": "Slovko on your phone",
   "getApp.body": "Lessons full screen, and a daily reminder for your streak.",
   "getApp.scan": "Point your phone's camera at the code.",
+  "getApp.alsoOn": "Also on",
   "app.purchase.soon": "Buying in the app is coming soon.",
   "account.premiumThanks": "Thanks for supporting Slovko!",
 

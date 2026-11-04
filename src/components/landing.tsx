@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect } from "react";
 import { useApp } from "@/components/app-provider";
+import { GetTheAppLinks } from "@/components/get-the-app";
 import { MicIcon, RepeatIcon, SpeakerIcon } from "@/components/icons";
 import { TryIt, type Demo } from "@/components/landing-demo";
 import { ExamBand, type ExamSheet } from "@/components/landing-exam";
@@ -61,6 +62,7 @@ export function Landing({
             <Link href="/login" className="btn btn-ghost">
               {t("landing.haveAccount")}
             </Link>
+            <GetTheAppLinks />
           </div>
         </div>
         <TryIt demo={demo} />

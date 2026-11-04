@@ -8,9 +8,10 @@ import { useInApp } from "@/lib/app-screens";
 import { listedStores, mobileOs, type AppPlatform } from "@/lib/platform";
 import { createStore } from "@/lib/store";
 
-// "Slovko on your phone" (MOBILE.md, "Getting the app"): a card in the course path's side
-// column that a learner can close for good, and a section in Profile that stays. Both wait
-// for the app to be in a store (STORE_URLS in lib/platform), and never show in the app.
+// "Slovko on your phone" (MOBILE.md, "Getting the app"): a line under the landing page's
+// sign-in buttons, a card in the course path's side column that a learner can close for
+// good, and a section in Profile that stays. All wait for the app to be in a store
+// (STORE_URLS in lib/platform), and never show in the app.
 
 const CLOSED = "slovko:app-card-closed";
 
@@ -35,6 +36,34 @@ const noopSubscribe = () => () => {};
 /** The stores to point at: none in the app, or before the app is listed. */
 function useStores() {
   return useInApp() ? [] : listedStores();
+}
+
+/**
+ * The landing page's line under its sign-in buttons: "Also on [App Store]". Shown before the
+ * app is listed too (the owner's call), as a badge that leads nowhere yet.
+ */
+export function GetTheAppLinks() {
+  const { t } = useApp();
+  const inApp = useInApp();
+  const listed = listedStores();
+  if (inApp) return null;
+  const pill = "inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 font-semibold text-text";
+  return (
+    <p className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-sm text-muted">
+      {t("getApp.alsoOn")}
+      {listed.length ? (
+        listed.map(({ platform, url }) => (
+          <a key={platform} href={url} className={`${pill} hover:bg-surface`}>
+            <StoreName platform={platform} />
+          </a>
+        ))
+      ) : (
+        <span title={t("nudge.soon")} className={`${pill} cursor-default`}>
+          <StoreName platform="ios" />
+        </span>
+      )}
+    </p>
+  );
 }
 
 /** The side column's card: closed once, gone on this device. */
@@ -89,15 +118,24 @@ function GetTheAppBody({ stores }: { stores: { platform: AppPlatform; url: strin
         </div>
       )}
       <div className="mt-4 space-y-2">
-        {/* The stores' own names, as on their badges: short enough for the side column in
-            every language. */}
         {stores.map(({ platform, url }) => (
           <a key={platform} href={url} className="btn btn-ghost flex w-full items-center justify-center gap-2">
-            {platform === "ios" && <AppleIcon size={18} />}
-            {platform === "ios" ? "App Store" : "Google Play"}
+            <StoreName platform={platform} />
           </a>
         ))}
       </div>
     </>
+  );
+}
+
+/** A store by its own name, as on its badges: short enough for a side column in every language. */
+function StoreName({ platform }: { platform: AppPlatform }) {
+  return platform === "ios" ? (
+    <>
+      <AppleIcon size={18} />
+      App Store
+    </>
+  ) : (
+    <>Google Play</>
   );
 }

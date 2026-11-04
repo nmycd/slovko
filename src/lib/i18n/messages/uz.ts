@@ -161,6 +161,7 @@ export const uz: Messages = {
   "getApp.title": "Slovko telefoningizda",
   "getApp.body": "Darslar butun ekranda va ketma-ket kunlaringiz uchun kunlik eslatma.",
   "getApp.scan": "Telefon kamerasini kodga qarating.",
+  "getApp.alsoOn": "Shuningdek:",
   "app.purchase.soon": "Ilova ichida xarid qilish tez orada qoʻshiladi.",
   "account.premiumThanks": "Slovkoni qoʻllab-quvvatlaganingiz uchun rahmat!",
   "reminder.title": "Kunlik eslatma",

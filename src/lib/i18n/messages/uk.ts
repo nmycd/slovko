@@ -155,6 +155,7 @@ export const uk: Messages = {
   "getApp.title": "Slovko у вашому телефоні",
   "getApp.body": "Уроки на весь екран і щоденне нагадування про серію днів.",
   "getApp.scan": "Наведіть камеру телефона на код.",
+  "getApp.alsoOn": "Також у",
   "app.purchase.soon": "Покупки в застосунку з’являться незабаром.",
   "account.premiumThanks": "Дякуємо, що підтримуєте Slovko!",
   "reminder.title": "Щоденне нагадування",
