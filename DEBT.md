@@ -295,12 +295,14 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 - **Dialogues in three voices, heard first** (November 2026). A reading dialogue's
   women's lines play in one of two women's voices (Emma in the second, the mocks';
   Lucia in the third; any other woman in the one left free: `cast.ts` lists every
-  speaker), and in A1 and A2 a dialogue in two voices or more (33 of 35 texts) starts
-  with its text hidden until the answers are checked ("Show the text" opens it early;
-  logged as `exercise_type` "read-heard", `hint` true when shown early). Open: two
-  men share the course voice (2 A1 dialogues stay read), and three women in one
-  dialogue share a voice; every reading text is still a draft, so only testers hear
-  them until the owner approves them.
+  speaker), and a dialogue in two voices or more starts with its text hidden until the
+  answers are checked, in every course: A1 12, A2 20, B1 23 listening lessons ("Show
+  text", the hint button, opens it early; logged as `exercise_type` "read-heard",
+  `hint` true when shown early). Written exchanges (`written: true`: A2's group chat,
+  B1's message and note, postcard and reviews) stay read. Open: two men share the
+  course voice (2 A1 dialogues stay read), and three women in one dialogue share a
+  voice; every reading text is still a draft, so only testers hear them until the
+  owner approves them.
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by
   AI, plus editorial passes. As of October 2026: English read and fine,

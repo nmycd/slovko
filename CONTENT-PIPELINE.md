@@ -240,14 +240,17 @@ their meaning.
   the narrator's lines are said in the course voice, a woman's in one of two women's
   voices (the owner's picks, 2026-11-03): Emma always in the second (the mocks'), Lucia
   always in the third, any other woman in the one her dialogue leaves free. So two
-  women sound different, unless three talk; two men sound alike. In A1 and A2 a
+  women sound different, unless three talk; two men sound alike. In every course a
   dialogue whose speakers use two voices or more is **heard first**: its text stays
-  hidden until the answers are checked, or until the learner shows it (`heard`, set as
-  the course loads), and the lesson is played and shown on the path as a listening
-  lesson (`kind: "listening"`, an ear; it stays `kind: "reading"` in the unit file).
-  The voices themselves: stage 9, "The voices". Those dialogues are the course's listening practice for the
-  exams, so a dialogue written to be heard isn't two men, and its questions don't turn
-  on telling two same-voiced speakers apart.
+  hidden until the answers are checked, or until the learner shows it with the hint
+  button ("Show text"; `heard`, set as the course loads), and the lesson is played and
+  shown on the path as a listening lesson (`kind: "listening"`, an ear; it stays
+  `kind: "reading"` in the unit file). A dialogue of written messages (a group chat, a
+  message and a note, a postcard, reviews) is marked `written: true` on its `read`
+  and stays a reading. The voices themselves: stage 9, "The voices". Those dialogues
+  are the course's listening practice for the exams, so a dialogue written to be heard
+  isn't two men, and its questions don't turn on telling two same-voiced speakers
+  apart.
 - **New words**: every word the course hasn't taught by then is listed in
   `glosses`, as the text has it ("nezvonil"), with its meaning in our own words.
 - **On screen** (`ReadView` in [exercises.tsx](src/components/lesson/exercises.tsx)):

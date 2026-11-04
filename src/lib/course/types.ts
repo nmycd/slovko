@@ -248,8 +248,13 @@ export type ReadExercise = {
   /** Every word of the text not taught before it (`npm run course:coverage` checks). */
   glosses?: ReadGloss[];
   /**
-   * Added as the course loads: a dialogue heard before it's read (A1 and A2, its speakers
-   * in at least two voices: ./cast). Its text shows once the answers are checked, or
+   * A dialogue of written messages (a group chat, a message and a note, a postcard,
+   * reviews): read, never heard first, whatever its voices.
+   */
+  written?: true;
+  /**
+   * Added as the course loads: a dialogue heard before it's read (its speakers in at least
+   * two voices, ./cast, and not `written`). Its text shows once the answers are checked, or
    * when the learner asks.
    */
   heard?: true;

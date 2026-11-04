@@ -2365,6 +2365,7 @@ export const unit2: Unit = {
         {
           id: "read-sprava-a-listok",
           type: "read",
+          written: true,
           title: "Správa a lístok",
           text: [
             "V pondelok večer poslala Emma pani Bednárovej správu.",

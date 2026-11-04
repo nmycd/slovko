@@ -194,10 +194,11 @@ export const localizedCourses: Record<CourseId, Record<Locale, Unit[]>> = (() =>
         const form = typedForm(`${lessonId}#${ex.id}`, ex.options, ex.answer, ex.before, recycled);
         return form ? { ...ex, form } : ex;
       };
-      // A1 and A2: a dialogue whose speakers speak in two voices or more is heard before it's
-      // read (the owner, 2026-11-03; two men share a voice, ./cast).
+      // A dialogue whose speakers speak in two voices or more is heard before it's read, in
+      // every course (the owner, 2026-11-03; two men share a voice, ./cast), unless it's an
+      // exchange of written messages.
       const withHearing = (ex: Exercise): Exercise =>
-        ex.type === "read" && (course.id === "a1" || course.id === "a2") && twoVoiced(ex) ? { ...ex, heard: true } : ex;
+        ex.type === "read" && !ex.written && twoVoiced(ex) ? { ...ex, heard: true } : ex;
       const played = (unit: number) => (lesson: Lesson, i: number): Lesson => {
         const withSpelling = addSpelling(lesson, meaning);
         const exercises = withSpelling.exercises.map((ex) =>

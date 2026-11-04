@@ -3024,6 +3024,7 @@ export const unit6: Unit = {
         {
           id: "read-stretneme-sa",
           type: "read",
+          written: true,
           title: "Stretneme sa?",
           text: [
             "Ahoj, nechcete ísť vo štvrtok večer na kávu?",

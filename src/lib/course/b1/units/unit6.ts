@@ -539,6 +539,7 @@ export const unit6: Unit = {
         {
           id: "read-recenzie",
           type: "read",
+          written: true,
           title: "Recenzie",
           text: [
             "Lucia si pred nákupom vždy prečíta recenzie.",

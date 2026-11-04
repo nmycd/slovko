@@ -3236,6 +3236,7 @@ export const unit5: Unit = {
         {
           id: "read-pohladnica-z-hor",
           type: "read",
+          written: true,
           title: "Pohľadnica z hôr",
           text: [
             "Ahojte, dievčatá, posielame vám srdečný pozdrav z Nízkych Tatier!",
