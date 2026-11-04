@@ -10,7 +10,7 @@ import { Ghost, GlossWord, glossRuns } from "@/components/lesson/exercises";
 import { Step } from "@/components/lesson/lesson-player";
 import { playSlovak, stopSlovak, useSlovakPlaying, type Clip } from "@/lib/audio";
 import { stripMarkup } from "@/lib/course/helpers";
-import { isCourseId } from "@/lib/course/courses";
+import { courses, isCourseId } from "@/lib/course/courses";
 import {
   clipItems,
   criterionKey,
@@ -260,7 +260,12 @@ function TestBody({ test, course }: { test: ModelTest; course: TestPageData }) {
       <div className="min-h-dvh pb-28">
         <header data-test-header className="sticky top-[var(--safe-top,0px)] z-30 border-b border-border bg-bg">
           <div className={`flex items-center gap-3 pt-3 pb-2 ${FRAME}`}>
-            <Link href={`/learn/${test.level.toLowerCase()}`} aria-label={t("test.close")} className="shrink-0 text-muted hover:text-text">
+            {/* Back to the test's course: A1's path is /learn itself. */}
+            <Link
+              href={courses.find((c) => c.level === test.level)?.path ?? "/learn"}
+              aria-label={t("test.close")}
+              className="shrink-0 text-muted hover:text-text"
+            >
               <CloseIcon size={28} />
             </Link>
             <div className="min-w-0 flex-1">
