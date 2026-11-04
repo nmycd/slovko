@@ -31,7 +31,7 @@ const noopSubscribe = () => () => {};
 /**
  * "Slovko is better in the app" (MOBILE.md, "Getting the app"): once per device, in a phone's
  * or tablet's browser, on the first page that isn't the landing page (which makes its own
- * case). With the app in its store, a button to it; until then, that it's coming. Only where
+ * case) or a mock exam. With the app in its store, a button to it; until then, that it's coming. Only where
  * there's an app to get: iOS now, Android once it has a store page. Never in the app.
  */
 export function AppNudge() {
@@ -40,7 +40,8 @@ export function AppNudge() {
   const seen = useSyncExternalStore(seenStore.subscribe, seenStore.get, () => true);
   const os = useSyncExternalStore(noopSubscribe, () => mobileOs(), () => null);
   const store = os && storeUrl(os);
-  const show = !seen && pathname !== "/" && (os === "ios" || Boolean(store));
+  // Not over a mock exam either, which the app itself sends to a computer (model-test.tsx).
+  const show = !seen && pathname !== "/" && !pathname.startsWith("/test/") && (os === "ios" || Boolean(store));
 
   // Focus goes to the card itself (screen readers start there; no ring on a button nobody
   // chose), Escape closes it.

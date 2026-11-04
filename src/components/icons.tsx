@@ -169,6 +169,19 @@ export function ClipboardIcon(props: IconProps) {
   );
 }
 
+// A computer, for what's better on a bigger screen (the mock exams, in the app on a phone).
+export function LaptopIcon(props: IconProps) {
+  return (
+    <svg {...svg(props)}>
+      <path
+        fill="currentColor"
+        fillRule="evenodd"
+        d="M6 4h12a2 2 0 0 1 2 2v9H4V6a2 2 0 0 1 2-2Zm0 2v7h12V6H6ZM2 16.5h20a.5.5 0 0 1 .5.5 2 2 0 0 1-2 2h-17a2 2 0 0 1-2-2 .5.5 0 0 1 .5-.5Z"
+      />
+    </svg>
+  );
+}
+
 export function SearchIcon(props: IconProps) {
   return (
     <svg {...svg(props)} fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round">
