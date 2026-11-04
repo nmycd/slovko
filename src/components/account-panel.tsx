@@ -102,6 +102,10 @@ export function AccountPanel() {
         <Link href="/contact" className="btn btn-ghost mt-4 w-full">
           {t("account.help.button")}
         </Link>
+        {/* The app has no footer, and Apple wants the policy reachable inside it. */}
+        <Link href="/privacy" className="mt-3 block text-center text-sm font-semibold text-brand hover:underline">
+          {t("footer.privacy")}
+        </Link>
       </div>
 
       <button

@@ -8,6 +8,7 @@ export const ru: Messages = {
   "stats.xp": "Всего XP",
   "footer.language": "Ваш язык",
   "footer.contact": "Связаться с нами",
+  "footer.privacy": "Политика конфиденциальности",
   "tabs.learn": "Обучение",
   "tabs.review": "Повторение",
   "tabs.practice": "Практика",

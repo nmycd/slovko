@@ -77,8 +77,9 @@ account's random id (`user_id`).
   > account. Speaking answers are kept as the text the app heard, never as
   > audio.
 
-- **Before anyone beyond testers signs up,** the privacy policy has to say the
-  same (DEBT.md, *Legal pages*), since every signed-in account is logged.
+- **The privacy policy** (`/privacy`, src/app/(site)/privacy/page.tsx) says the
+  same for everyone, since every signed-in account is logged: change it with
+  this list.
 
 ## How it works
 

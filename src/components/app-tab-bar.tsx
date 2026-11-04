@@ -44,7 +44,7 @@ export function AppTabBar() {
       href: "/account",
       label: "tabs.profile",
       icon: <UserIcon />,
-      active: (p) => ["/account", "/contact", "/pricing", "/login"].includes(p),
+      active: (p) => ["/account", "/contact", "/privacy", "/pricing", "/login"].includes(p),
     },
   ];
 

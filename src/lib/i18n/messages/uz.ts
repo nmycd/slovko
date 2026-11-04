@@ -10,6 +10,7 @@ export const uz: Messages = {
   "stats.xp": "Jami XP",
   "footer.language": "Tilingiz",
   "footer.contact": "Biz bilan bogʻlanish",
+  "footer.privacy": "Maxfiylik siyosati",
   "tabs.learn": "Oʻrganish",
   "tabs.review": "Takrorlash",
   "tabs.practice": "Mashqlar",

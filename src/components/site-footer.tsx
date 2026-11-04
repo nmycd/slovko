@@ -11,12 +11,17 @@ export function SiteFooter() {
   if (useInApp()) return null;
   return (
     <footer className="border-t-2 border-border">
-      {/* Copyright, contact link and language picker: left, centre and right on wider screens. */}
+      {/* Copyright, contact and privacy links, language picker: left, centre and right on wider screens. */}
       <div className="mx-auto grid max-w-5xl items-center gap-3 px-4 py-6 text-sm text-muted sm:grid-cols-3">
         <span className="font-bold">© 2026 Slovko</span>
-        <Link href="/contact" className="font-semibold text-brand hover:underline sm:justify-self-center">
-          {t("footer.contact")}
-        </Link>
+        <span className="flex flex-wrap gap-x-4 gap-y-1 font-semibold text-brand sm:justify-self-center">
+          <Link href="/contact" className="hover:underline">
+            {t("footer.contact")}
+          </Link>
+          <Link href="/privacy" className="hover:underline">
+            {t("footer.privacy")}
+          </Link>
+        </span>
         <label className="flex items-center gap-2 sm:justify-self-end">
           <span>{t("footer.language")}</span>
           <LanguageSelect small />

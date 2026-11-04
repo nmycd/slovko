@@ -10,6 +10,7 @@ export const ka: Messages = {
   "stats.xp": "სულ XP",
   "footer.language": "თქვენი ენა",
   "footer.contact": "დაგვიკავშირდით",
+  "footer.privacy": "კონფიდენციალურობის პოლიტიკა",
   "tabs.learn": "სწავლა",
   "tabs.review": "გამეორება",
   "tabs.practice": "პრაქტიკა",

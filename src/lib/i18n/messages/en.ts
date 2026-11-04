@@ -10,6 +10,7 @@ export const en = {
   "stats.xp": "Total XP",
   "footer.language": "Your language",
   "footer.contact": "Contact us",
+  "footer.privacy": "Privacy policy",
 
   // The app's bottom tabs (MOBILE.md)
   "tabs.learn": "Learn",

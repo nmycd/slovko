@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState, useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
@@ -220,11 +221,17 @@ export function LoginForm() {
           {t(mode === "signin" ? "login.toSignUp" : "login.toSignIn")}
         </button>
       </p>
+      {/* In the app, what the site's footer has: the language and the privacy policy. */}
       {inApp && (
-        <label className="mt-10 flex items-center justify-center gap-2 text-sm text-muted">
-          <span>{t("footer.language")}</span>
-          <LanguageSelect small />
-        </label>
+        <>
+          <label className="mt-10 flex items-center justify-center gap-2 text-sm text-muted">
+            <span>{t("footer.language")}</span>
+            <LanguageSelect small />
+          </label>
+          <Link href="/privacy" className="mt-4 block text-center text-sm font-semibold text-brand hover:underline">
+            {t("footer.privacy")}
+          </Link>
+        </>
       )}
     </div>
   );

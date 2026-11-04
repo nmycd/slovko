@@ -18,9 +18,12 @@ push to `main`). After changing a Vercel environment variable, redeploy.
   the project's OAuth consent screen is in "Testing": only its listed test users
   can sign in with Google, on the site and in the app, and anyone else signing
   up with Google is turned away. Google Auth Platform → Audience → Publish app.
-  With only email and profile, Google asks for no review, though it may want a
-  home page and a privacy policy link (see *Legal pages*). MOBILE.md, "Setting
-  up sign-in", step 8.
+  With only email and profile, Google asks for no review, but Publish stays
+  greyed out until Branding has a privacy policy link: paste
+  `https://slovko-eight.vercel.app/privacy` there (Branding already has the home
+  page, the authorized domain `slovko-eight.vercel.app` and both contact
+  emails; no logo, which would mean brand verification). MOBILE.md, "Setting up
+  sign-in", step 8.
 
 - [ ] **Sign-up emails: set up custom SMTP in Supabase.** The built-in sender
   is meant for testing: it allows only a few auth emails an hour and often
@@ -120,9 +123,10 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   events as the test one (`checkout.session.completed`,
   `checkout.session.async_payment_succeeded`, `customer.subscription.*`,
   `charge.refunded`, `charge.dispute.closed`).
-- [ ] **Legal pages:** privacy policy (we store emails, progress, contact
-  messages, spoken answers as text and tester analytics, see ANALYTICS.md; EU
-  users), terms of service, and a refund and cancellation policy
+- [ ] **Legal pages:** the privacy policy is live at `/privacy` since
+  2026-11-03 (English only; operator "Slovko", contact form, answers within 30
+  days). Keep it in step: a new table, service or retention period changes it.
+  Still owed: terms of service, and a refund and cancellation policy
   (Stripe expects one). For single courses (the owner, 2026-10-29): refunds by
   hand from the Stripe dashboard on request; a full refund or a lost chargeback
   takes the course back by itself, a partial refund doesn't. EU buyers have 14
