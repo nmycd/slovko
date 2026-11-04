@@ -1193,7 +1193,8 @@ the official papers or the notes on them (`official-test-materials/`,
   to take the test: **practice** (each task checked on its own, hints, word links and
   rules, no clock) or **exam** (each part starts its clock; no hints, links or rules
   until the part is handed in, at the end or when time is up; glosses stay; a
-  recording plays twice at most). Handed in, a part shows like a checked practice part.
+  recording plays twice at most; a wrong or missing accent in a typed answer is wrong,
+  as exams mark spelling, where practice passes it, marked). Handed in, a part shows like a checked practice part.
 - **Recordings** are lines with a speaker (`who`) and a voice: the course's, or
   `voice: "second"`, the owner's second voice (a woman's,
   `ELEVENLABS_SECOND_VOICE_ID`, default in `elevenlabs.ts`). /api/tts serves a test's

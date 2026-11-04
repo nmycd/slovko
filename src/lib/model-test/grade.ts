@@ -20,8 +20,17 @@ const clean = (s: string) =>
 /** For a `loose` gap (a date): no spaces or dots either, so 3. 5. 1996 is 3.5.1996. */
 const tight = (s: string) => clean(s).replace(/[\s.]+/g, "");
 
-/** A typed answer against a gap's accepted forms. */
-export function gradeGap(input: string | number | undefined, gap: Gap): Verdict {
+/**
+ * A typed answer against a gap's accepted forms. `strict` (a mock taken in exam mode): a
+ * wrong or missing accent is a wrong answer, as exams mark spelling; otherwise it passes,
+ * marked.
+ */
+export function gradeGap(input: string | number | undefined, gap: Gap, strict = false): Verdict {
+  const verdict = gradeTyped(input, gap);
+  return strict && verdict === "accents" ? "wrong" : verdict;
+}
+
+function gradeTyped(input: string | number | undefined, gap: Gap): Verdict {
   const typed = clean(String(input ?? ""));
   if (!typed) return "wrong";
   const key = gap.loose ? tight : clean;
@@ -57,8 +66,8 @@ const worst = (verdicts: Verdict[]): Verdict =>
 
 const picked = (right: boolean): Verdict => (right ? "right" : "wrong");
 
-/** A section's counted items (examples and given fields aren't), each a point. */
-export function sectionUnits(section: Section): Unit[] {
+/** A section's counted items (examples and given fields aren't), each a point; `strict` as `gradeGap`'s. */
+export function sectionUnits(section: Section, strict = false): Unit[] {
   const key = (i: number) => `${section.id}:${i}`;
   switch (section.kind) {
     case "notices":
@@ -69,17 +78,17 @@ export function sectionUnits(section: Section): Unit[] {
     case "story":
     case "gaps":
       return section.items.flatMap((item, i) =>
-        item.example ? [] : [{ key: key(i), verdict: (a: Answers) => gradeGap(a[key(i)], item) }],
+        item.example ? [] : [{ key: key(i), verdict: (a: Answers) => gradeGap(a[key(i)], item, strict) }],
       );
     case "form":
       return section.fields.flatMap((field, i) =>
-        field.given ? [] : [{ key: key(i), verdict: (a: Answers) => gradeGap(a[key(i)], field) }],
+        field.given ? [] : [{ key: key(i), verdict: (a: Answers) => gradeGap(a[key(i)], field, strict) }],
       );
     case "compare":
       return section.items.flatMap((item, i) =>
         item.example
           ? []
-          : [{ key: key(i), verdict: (a: Answers) => worst(item.things.map((t, j) => gradeGap(a[`${key(i)}:${j}`], t))) }],
+          : [{ key: key(i), verdict: (a: Answers) => worst(item.things.map((t, j) => gradeGap(a[`${key(i)}:${j}`], t, strict))) }],
       );
     case "odd":
     case "choice":
@@ -95,7 +104,7 @@ export function sectionUnits(section: Section): Unit[] {
       );
     case "listen-gaps":
       return clipItems(section).flatMap((item, i) =>
-        item.example ? [] : [{ key: key(i), verdict: (a: Answers) => gradeGap(a[key(i)], item) }],
+        item.example ? [] : [{ key: key(i), verdict: (a: Answers) => gradeGap(a[key(i)], item, strict) }],
       );
     case "write":
       // Marked by the learner, criterion by criterion (`criterionKey`), not here.
@@ -110,14 +119,17 @@ export const clipItems = (section: Extract<Section, { kind: "listen-gaps" }>): G
 export const criterionKey = (section: Section, i: number) => `${section.id}:c${i}`;
 export const textKey = (section: Section) => `${section.id}:text`;
 
-/** Points right of the section's points: a writing task's, the points of the criteria the learner ticked. */
-export function sectionScore(section: Section, answers: Answers): { right: number; total: number } {
+/**
+ * Points right of the section's points: a writing task's, the points of the criteria the
+ * learner ticked. `strict` as `gradeGap`'s.
+ */
+export function sectionScore(section: Section, answers: Answers, strict = false): { right: number; total: number } {
   if (section.kind === "write") {
     const total = section.criteria.reduce((n, c) => n + c.points, 0);
     const right = section.criteria.reduce((n, c, i) => n + (answers[criterionKey(section, i)] ? c.points : 0), 0);
     return { right, total };
   }
-  const units = sectionUnits(section);
+  const units = sectionUnits(section, strict);
   return { right: units.filter((u) => u.verdict(answers) !== "wrong").length, total: units.length };
 }
 

@@ -84,6 +84,8 @@ type Ctx = {
   exam: boolean;
   /** A mock exam (a test in parts): its hints never rule out an option. */
   mock: boolean;
+  /** Taken in exam mode: a wrong or missing accent in a typed answer is wrong (`gradeGap`). */
+  strict: boolean;
   setAnswer: (key: string, value: string | number) => void;
   toggleHint: (key: string) => void;
   /** A hint that acts rather than shows (a text's sentence flashed): counted as used. */
@@ -229,6 +231,7 @@ function TestBody({ test, course }: { test: ModelTest; course: TestPageData }) {
     state,
     exam,
     mock: !!parts,
+    strict: state.mode === "exam",
     setAnswer: (key, value) => setState((s) => ({ ...s, answers: { ...s.answers, [key]: value } })),
     toggleHint: (key) => setState((s) => ({ ...s, hints: { ...s.hints, [key]: !s.hints[key] } })),
     markHint: (key) => setState((s) => ({ ...s, hints: { ...s.hints, [key]: true } })),
@@ -239,7 +242,11 @@ function TestBody({ test, course }: { test: ModelTest; course: TestPageData }) {
 
   const shown = part ? test.sections.filter((s) => part.sections.includes(s.id)) : test.sections;
   const score = (sections: Section[]) =>
-    sections.map((s) => ({ section: s, ...sectionScore(s, state.answers), checked: !!state.checked[s.id] }));
+    sections.map((s) => ({
+      section: s,
+      ...sectionScore(s, state.answers, state.mode === "exam"),
+      checked: !!state.checked[s.id],
+    }));
   const scores = score(shown);
   const all = score(test.sections);
   const right = all.filter((s) => s.checked).reduce((n, s) => n + s.right, 0);
@@ -749,9 +756,9 @@ function SectionCard({
   onCheck: () => void;
   onRetry: () => void;
 }) {
-  const { state, course, exam } = useTest();
+  const { state, course, exam, strict } = useTest();
   const { locale, t } = useApp();
-  const { right, total } = sectionScore(section, state.answers);
+  const { right, total } = sectionScore(section, state.answers, strict);
   const answered = answeredCount(section, state.answers);
   const rules = sectionRules(section).filter((r) => course.cards[r]);
   const label = section.label ?? section.id;
@@ -1085,8 +1092,8 @@ function GapItemView({
   width: number;
   children: (gap: React.ReactNode) => React.ReactNode;
 }) {
-  const { state } = useTest();
-  const verdict = gradeGap(state.answers[itemKey], item);
+  const { state, strict } = useTest();
+  const verdict = gradeGap(state.answers[itemKey], item, strict);
   return (
     <Item n={n} hintKey={itemKey} checked={checked} verdict={verdict} solution={item.answers[0]} rule={item.rule}>
       {children(
@@ -1177,12 +1184,12 @@ function GapInput({
 // ---- III. A text, and a form filled in from it
 
 function FormBody({ section, checked }: { section: Of<"form">; checked: boolean }) {
-  const { state } = useTest();
+  const { state, strict } = useTest();
   const nums = numbering(section.fields, (f) => !!f.given);
   // Sentences to point at: a field's whose hint is on, or that was missed.
   const marks = section.fields.flatMap((f, i) => {
     const key = `${section.id}:${i}`;
-    const missed = checked && !f.given && gradeGap(state.answers[key], f) === "wrong";
+    const missed = checked && !f.given && gradeGap(state.answers[key], f, strict) === "wrong";
     return (state.hints[key] && !checked) || missed ? [{ sentence: f.sentence, n: nums[i] }] : [];
   });
   return (
@@ -1193,7 +1200,7 @@ function FormBody({ section, checked }: { section: Of<"form">; checked: boolean 
         <ol className="mt-2">
           {section.fields.map((field, i) => {
             const key = `${section.id}:${i}`;
-            const verdict = gradeGap(state.answers[key], field);
+            const verdict = gradeGap(state.answers[key], field, strict);
             return (
               <Item
                 key={key}
@@ -1433,14 +1440,14 @@ function ChoiceItemView({
 // ---- VI. Plain, comparative, superlative
 
 function CompareBody({ section, checked }: { section: Of<"compare">; checked: boolean }) {
-  const { state } = useTest();
+  const { state, strict } = useTest();
   const nums = numbering(section.items, (i) => !!i.example);
   const width = Math.max(...section.items.flatMap((i) => i.things.map((t) => t.answers[0].length))) + 1;
   return (
     <ol>
       {section.items.map((item, i) => {
         const key = `${section.id}:${i}`;
-        const verdicts = item.things.map((t, j) => gradeGap(state.answers[`${key}:${j}`], t));
+        const verdicts = item.things.map((t, j) => gradeGap(state.answers[`${key}:${j}`], t, strict));
         const verdict = verdicts.includes("wrong") ? "wrong" : verdicts.includes("accents") ? "accents" : "right";
         return (
           <Item
