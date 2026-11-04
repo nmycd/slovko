@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { useState, useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
 import { AppleIcon } from "@/components/icons";
@@ -17,12 +17,15 @@ const NONE: NativeProvider[] = [];
 
 export function LoginForm() {
   const supabase = getSupabaseBrowser();
-  const router = useRouter();
   const params = useSearchParams();
   const { user, locale, setLocale, t } = useApp();
   // Where to go after signing in, e.g. the lesson that sent us here.
   const next = safeNext(params.get("next"));
   const fromLesson = next.startsWith("/lesson/");
+  // Signed in, on with a full page load rather than the router's: pages it fetched ahead while
+  // signed out (the logo's /learn, a lesson's link) still hold "sign in first", and would
+  // bring the learner straight back here (in the app, to "You're signed in" and no way on).
+  const goOn = () => window.location.assign(next);
   const [mode, setMode] = useState<"signin" | "signup">(
     params.get("mode") === "signup" ? "signup" : "signin",
   );
@@ -52,7 +55,7 @@ export function LoginForm() {
       <div className="card p-6 text-center">
         <h1 className="text-2xl">{t("login.signedIn")}</h1>
         <p className="mt-2 text-muted">{user.email}</p>
-        <button type="button" onClick={() => router.push(next)} className="btn mt-6 w-full">
+        <button type="button" onClick={goOn} className="btn mt-6 w-full">
           {t("login.continue")}
         </button>
       </div>
@@ -87,7 +90,7 @@ export function LoginForm() {
     } else if (mode === "signup" && !data.session) {
       setMessage({ kind: "info", text: t("login.checkEmail") });
     } else {
-      router.push(next);
+      goOn();
     }
   }
 
@@ -101,7 +104,7 @@ export function LoginForm() {
     setBusy(true);
     setMessage(null);
     try {
-      if (await signInNatively(supabase, provider)) router.push(next);
+      if (await signInNatively(supabase, provider)) goOn();
     } catch (error) {
       console.error(error);
       setMessage({ kind: "error", text: t("login.nativeFailed") });
