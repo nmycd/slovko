@@ -188,7 +188,9 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
       if (data) setProfile({ ...data, courses });
     },
     async signOut() {
-      await supabase?.auth.signOut();
+      // This device only: Supabase's default signs the account out everywhere, so signing
+      // out in a browser also signed out the app.
+      await supabase?.auth.signOut({ scope: "local" });
     },
   };
 
