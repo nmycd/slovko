@@ -14,6 +14,7 @@ import { answerHaptic } from "@/lib/haptics";
 import {
   BuildView,
   ChoiceView,
+  FillTypedView,
   FillView,
   GrammarView,
   IntroView,
@@ -31,7 +32,7 @@ import { ReportButton, ReportDialog } from "@/components/lesson/report-problem";
 import { RichText } from "@/components/lesson/rich-text";
 import { VolumeSlider } from "@/components/lesson/volume-slider";
 import { reportProblem, useRun, useShownClock, type ReportFrom } from "@/lib/analytics";
-import { checkBuiltAnswer, checkMemorized, checkSpelled, checkTyped, shuffle, toTiles } from "@/lib/answers";
+import { checkBuiltAnswer, checkForm, checkMemorized, checkSpelled, checkTyped, shuffle, toTiles } from "@/lib/answers";
 import { playSlovak, preloadLesson, stopSlovak, type Clip } from "@/lib/audio";
 import { courseById, courseOpen, type Course, type CourseId } from "@/lib/course/courses";
 import { fillSentence, LESSON_TILE_STYLE, readAnswer, speakableTexts, stripMarkup, tileWords } from "@/lib/course/helpers";
@@ -56,12 +57,23 @@ type Summary = { xp: number; score: number; seconds: number };
 
 const praise = ["Výborne!", "Super!", "Skvelé!", "Presne tak!", "Správne!"];
 
-/** Grades exercises that use the Check button. `tiles` is the build exercise's word bank. */
-function grade(ex: Exercise, answer: Answer, tiles: string[]): Resolution {
+/** Grades exercises that use the Check button. `tiles` is the build exercise's word bank; `typed`, a fill played typed. */
+function grade(ex: Exercise, answer: Answer, tiles: string[], typed = false): Resolution {
   switch (ex.type) {
     case "choice":
       return { correct: answer === ex.answer, solution: ex.options[ex.answer], why: ex.why, rule: ex.rule };
     case "fill":
+      if (typed && ex.form) {
+        const result = checkForm(typeof answer === "string" ? answer : "", ex.options[ex.answer], ex.form.stem);
+        return {
+          ...result,
+          // Right but for an accent: the word as it's written, marked.
+          ...(result.note && { words: [{ text: ex.options[ex.answer], mark: "soft" as const }] }),
+          solution: fillSentence(ex.before, ex.options[ex.answer], ex.after),
+          why: ex.why,
+          rule: ex.rule,
+        };
+      }
       return {
         correct: answer === ex.answer,
         solution: fillSentence(ex.before, ex.options[ex.answer], ex.after),
@@ -94,6 +106,22 @@ function grade(ex: Exercise, answer: Answer, tiles: string[]): Resolution {
     default:
       return { correct: true };
   }
+}
+
+/**
+ * Whether a fill is played typed: a prototype, for staff only (November 2026; see
+ * research/test-prep/course-for-exams.md). Its options must be forms of one word (`form`),
+ * and the learner must have met the form: its grammar card is in an earlier unit or course,
+ * or it's in a review lesson, or among the later half of a grammar lesson's forms, or it's
+ * the second try of one missed. Everywhere else it's picked from the options, as before.
+ */
+function typesForm(lesson: Lesson, index: number, retry: boolean): boolean {
+  const ex = lesson.exercises[index];
+  if (ex?.type !== "fill" || !ex.form) return false;
+  if (retry || ex.form.recycled || lesson.kind === "review") return true;
+  if (lesson.kind !== "grammar") return false;
+  const forms = lesson.exercises.flatMap((e, i) => (e.type === "fill" && e.form ? [i] : []));
+  return forms.indexOf(index) >= forms.length / 2;
 }
 
 /** Every clip a lesson may play, in order: word tiles as cut from their own sentence, when they play those. */
@@ -232,7 +260,7 @@ function Player({
   const [openCard, setOpenCard] = useState<Ref | null>(null);
   const wordPointers = useMemo(() => (pointers ? { data: pointers, openCard: setOpenCard } : null), [pointers]);
   const router = useRouter();
-  const { hasCourse, dev, completeLesson, t, locale, progress } = useApp();
+  const { hasCourse, dev, staff, completeLesson, t, locale, progress } = useApp();
   const course = courseById(courseId);
   // Writing practice: the memorize rounds' words are dealt afresh each time the lesson
   // starts, by weight (the same pool in every language, so a language switch keeps the deal).
@@ -443,6 +471,7 @@ function Player({
           initial={history[shown.key]}
           review={reviewing}
           dev={dev}
+          typedForm={staff && typesForm(lesson, shown.index, shown.retry)}
           report={{ source: "lesson", lessonId: lesson.id }}
           nextLabel={reviewing ? t("lesson.backTo", { n: item.index + 1 }) : undefined}
           skip={
@@ -552,6 +581,7 @@ export function Step({
   initial,
   review = false,
   dev = false,
+  typedForm = false,
   nextLabel,
   nav,
   skip,
@@ -573,6 +603,8 @@ export function Step({
   review?: boolean;
   /** Dev mode: after Check, "Change answer" opens the exercise again. */
   dev?: boolean;
+  /** A fill played typed (`typesForm`): the word's form typed from its base, not picked. */
+  typedForm?: boolean;
   /** Label for the Continue button (e.g. "Back to exercise 5" when reviewing). */
   nextLabel?: string;
   /** The lesson's exercise navigation, shown in the footer (null when looking a word up). */
@@ -635,7 +667,7 @@ export function Step({
     onGraded(r, answer, tiles, order);
   };
   const check = () => {
-    if (!result && ready) resolve(grade(ex, answer, tiles));
+    if (!result && ready) resolve(grade(ex, answer, tiles, typedForm));
   };
   // Dev mode: answer again. The answer stays, to be changed; matching and speaking
   // keep their own state, so they start over.
@@ -730,9 +762,12 @@ export function Step({
           {ex.type === "choice" && (
             <ChoiceView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
           )}
-          {ex.type === "fill" && (
-            <FillView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
-          )}
+          {ex.type === "fill" &&
+            (typedForm && ex.form ? (
+              <FillTypedView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} />
+            ) : (
+              <FillView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
+            ))}
           {ex.type === "build" && (
             <BuildView
               exercise={ex}

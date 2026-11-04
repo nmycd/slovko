@@ -180,6 +180,25 @@ export type FillExercise = {
   ref?: string;
   /** `ref` looked up, as the course loads. */
   rule?: RuleCard;
+  /** Added as the course loads, when the options are forms of one word (see `TypedForm`). */
+  form?: TypedForm;
+};
+
+/**
+ * A `fill` whose options are all forms of one word (the word table says so), so it can be
+ * played typed: the word in brackets, the learner types the form, as exams ask
+ * (a prototype, staff only, November 2026: lesson-player's `typesForm`).
+ */
+export type TypedForm = {
+  /** The word the options are forms of, as a dictionary gives it ("Tomáš", "pekný", "byť"). */
+  base: string;
+  /**
+   * How many letters the answer starts with that are also how `base` starts: a missing
+   * accent there is forgiven (and shown); in the rest, the part the learner changes, it's wrong.
+   */
+  stem: number;
+  /** Its grammar card (`ref`) is in an earlier unit or course. */
+  recycled: boolean;
 };
 
 /**

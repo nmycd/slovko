@@ -251,6 +251,85 @@ export function FillView({ exercise, order, answer, setAnswer, locked }: Props<F
   );
 }
 
+/**
+ * A fill played typed (a prototype, staff only: lesson-player's `typesForm`): the word to
+ * change in brackets after a box in the gap, as an exam prints it. The box is as wide as
+ * the longest option, so it doesn't give the answer's length away; the hint outlines the
+ * answer in it, as a dictation's does.
+ */
+export function FillTypedView({ exercise, answer, setAnswer, locked }: Props<FillExercise>) {
+  const { t } = useApp();
+  const [hint, setHint] = useHint();
+  const input = useRef<HTMLInputElement>(null);
+  const caret = useRef<number | null>(null);
+  const text = typeof answer === "string" ? answer : "";
+  const target = exercise.options[exercise.answer];
+  const width = Math.max(...exercise.options.map((o) => o.length)) + 2;
+  // A stop or question mark right after the gap stays with the bracket, not on a line of its own.
+  const mark = exercise.after.match(/^\s*[.,!?…:;]+/)?.[0].trim() ?? "";
+  const rest = exercise.after.trim().slice(mark.length).trim();
+
+  // Accent keys type at the cursor and keep the focus (as TypedAnswer's do).
+  function insert(ch: string) {
+    const el = input.current;
+    const start = el?.selectionStart ?? text.length;
+    const end = el?.selectionEnd ?? text.length;
+    caret.current = start + ch.length;
+    setAnswer(text.slice(0, start) + ch + text.slice(end));
+  }
+  useLayoutEffect(() => {
+    if (caret.current === null || !input.current) return;
+    input.current.focus();
+    input.current.setSelectionRange(caret.current, caret.current);
+    caret.current = null;
+  });
+
+  return (
+    <div className="space-y-6 sm:space-y-8">
+      <Title>{t("ex.fill")}</Title>
+      <p className="text-muted">{exercise.en}</p>
+      <p lang="sk" className="flex flex-wrap items-baseline gap-x-2 gap-y-3 font-serif text-2xl font-medium">
+        {exercise.before && <span>{exercise.before}</span>}
+        <span className="inline-flex max-w-full items-baseline gap-2">
+          <span
+            className={`relative inline-flex max-w-full rounded-md border-b-4 ${
+              locked ? "border-border" : "border-border-strong focus-within:border-accent"
+            }`}
+            style={{ width: `calc(${width}ch + 1rem)` }}
+          >
+            {hint && !locked && (
+              <Ghost target={target} typed={text} className="inset-0 overflow-hidden px-2 font-mono text-xl whitespace-pre" />
+            )}
+            <input
+              ref={input}
+              autoFocus
+              value={text}
+              disabled={locked}
+              aria-label={`${exercise.before} … ${exercise.after} (${exercise.form?.base})`}
+              onChange={(e) => setAnswer(e.target.value.trimStart())}
+              lang="sk"
+              spellCheck={false}
+              autoCapitalize="off"
+              autoComplete="off"
+              autoCorrect="off"
+              className="relative w-full min-w-0 bg-transparent px-2 font-mono text-xl text-brand outline-none"
+            />
+          </span>
+          <span>
+            <span className="font-sans text-lg text-muted">({exercise.form?.base})</span>
+            {mark}
+          </span>
+        </span>
+        {rest && <span>{rest}</span>}
+      </p>
+      <div className="flex items-center gap-2">
+        <HintButton on={hint} onToggle={() => setHint(!hint)} hidden={locked} />
+      </div>
+      <SlovakKeys label={t("ex.accentKeys")} disabled={locked} onKey={insert} />
+    </div>
+  );
+}
+
 /** The pause between sentences when "Listen" reads a whole text. */
 const SENTENCE_GAP_MS = 350;
 
@@ -373,8 +452,13 @@ export function GlossWord({ text, meaning }: { text: string; meaning: string }) 
  * paragraph at each change of speaker, with the speaker's name before it.
  */
 export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<ReadExercise> & Shuffled) {
-  const { t } = useApp();
+  const { t, staff } = useApp();
   const { title, text, questions, glosses = [], speakers } = exercise;
+  // A prototype for staff (November 2026, research/test-prep/course-for-exams.md): a
+  // dialogue is heard first, its text hidden until the questions are checked or the
+  // learner shows it. Dev tools aren't translated.
+  const [textShown, setTextShown] = useState(false);
+  const listenFirst = staff && !!speakers && !textShown && !locked;
   const pointers = useWordPointers();
   const [wordHint, setWordHint] = useReadingHint();
   const pointing = pointers !== null && wordHint;
@@ -488,6 +572,14 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
             </div>
           )}
         </div>
+        {listenFirst ? (
+          <div className="space-y-3 rounded-xl border-[1.5px] border-dashed border-border-strong p-4 text-base text-muted">
+            <p>Listen first: the text is hidden until you check your answers.</p>
+            <button type="button" onClick={() => setTextShown(true)} className="btn btn-soft h-10 px-4 text-sm">
+              Show the text
+            </button>
+          </div>
+        ) : (
         <div lang="sk" className="space-y-2 font-serif text-xl leading-relaxed sm:text-2xl sm:leading-relaxed">
           {turns.map((turn) => (
             <p key={turn.sentences[0]}>
@@ -524,7 +616,8 @@ export function ReadView({ exercise, order, answer, setAnswer, locked }: Props<R
             </p>
           ))}
         </div>
-        <p className="font-sans text-sm text-muted">
+        )}
+        <p className={`font-sans text-sm text-muted ${listenFirst ? "hidden" : ""}`}>
           {t("ex.read.tap")}
           {glosses.length > 0 && ` ${t("ex.read.newWords")}`}
           {pointing && ` ${t("ex.read.pointers")}`}

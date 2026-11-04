@@ -46,6 +46,22 @@ export function checkTyped(
 }
 
 /**
+ * A word typed in its form from a base in brackets (a fill played typed, see
+ * `TypedForm`). Case and final punctuation don't count. A missing or wrong accent is
+ * forgiven (and noted) only in the first `stem` letters, the part the word shares with
+ * its base; in the rest, the part the learner changes, the accent is the grammar
+ * (peknú, mestá, Lucii) and a wrong one is wrong.
+ */
+export function checkForm(input: string, answer: string, stem: number): CheckResult {
+  const clean = (s: string) => [...s.normalize("NFC").toLocaleLowerCase("sk").replace(/[.,!?;:]+$/, "").trim()];
+  const [typed, want] = [clean(input), clean(answer)];
+  if (typed.join("") === want.join("")) return { correct: true };
+  const sameEnd = typed.slice(stem).join("") === want.slice(stem).join("");
+  const sameLetters = stripDiacritics(typed.join("")) === stripDiacritics(want.join(""));
+  return sameEnd && sameLetters && typed.length === want.length ? { correct: true, note: "answer.accents" } : { correct: false };
+}
+
+/**
  * A memorize round (writing practice), word by word: "exact" letter for letter, accents
  * included (case and punctuation don't count); "accents" only the accents wrong, which
  * still misses; otherwise "wrong".

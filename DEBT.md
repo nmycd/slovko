@@ -268,6 +268,21 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   line branch in `/api/tts` and `generate:audio --tests`. To undo it, revert its
   commits, all titled "Model test: …" (`git log --oneline --grep='^Model test'`).
   Making another test: CONTENT-PIPELINE.md, "Model tests".
+- **Exam-skill prototypes in lessons** (November 2026), for staff accounts only
+  (`staff`, not testers), while the owner decides (the proposal is local:
+  `research/test-prep/course-for-exams.md`). (1) **Typed word forms:** a `fill` whose
+  options are forms of one word (the word table finds the word as the course loads:
+  `form` on the exercise, `typedForm` in course/index.ts) is typed from that word in
+  brackets instead of picked, when the learner has met the form: its grammar card is in
+  an earlier unit or course, it's in a review lesson, it's in the later half of a
+  grammar lesson's forms, or it's the second try of a missed one (`typesForm` in
+  lesson-player.tsx, `FillTypedView`, `checkForm`: an accent slip passes, marked, only
+  in the letters the answer shares with its base). (2) **Listen first:** a dialogue
+  reading starts with its text hidden ("Show the text", English only, as dev tools
+  are). Open before anyone else gets them: an `also` list for other right forms,
+  analytics saying an answer was typed, strings in five languages, the voices. To undo,
+  revert the commit titled "Lessons: typed word forms and listen-first dialogues, for
+  staff".
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by
   AI, plus editorial passes. As of October 2026: English read and fine,

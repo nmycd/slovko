@@ -11,10 +11,21 @@ import { courseOf, courses, type Course, type CourseId } from "./courses";
 import { isBareWord, speakableTexts, stripMarkup, tileWords } from "./helpers";
 import { lessonIllustrations } from "./illustrations";
 import { lexicon } from "./lexicon";
+import { analyze, lemmasOf, lexemesOf } from "./morphology";
 import { addSpelling } from "./spelling";
 import { namesIn, withTileCase } from "./tile-case";
 import { localizeUnit, type Catalog } from "./translatable";
-import type { BuildExercise, Exercise, ExerciseId, Lesson, MemoWord, RuleCard, Unit, UnitOutline } from "./types";
+import type {
+  BuildExercise,
+  Exercise,
+  ExerciseId,
+  Lesson,
+  MemoWord,
+  RuleCard,
+  TypedForm,
+  Unit,
+  UnitOutline,
+} from "./types";
 import { unit1 } from "./units/unit1";
 import { unit2 } from "./units/unit2";
 import { unit3 } from "./units/unit3";
@@ -105,6 +116,9 @@ export function courseLessons(id: CourseId): Lesson[] {
 /** Every course's lessons as written, course after course. */
 export const allLessons: Lesson[] = courses.flatMap((c) => courseLessons(c.id));
 
+/** Each fill's `TypedForm` (or none), by "lessonId#exerciseId": the options are Slovak, the same in every language. */
+const typedForms = new Map<string, TypedForm | null>();
+
 /**
  * Each course as played: translations and explanations in the learner's native
  * language, spelling cards (./spelling) in the lessons, and word-order tiles marked
@@ -156,18 +170,65 @@ export const localizedCourses: Record<CourseId, Record<Locale, Unit[]>> = (() =>
         };
         return { ...ex, rule };
       };
-      const played = (lesson: Lesson) => {
+      // A fill whose options are forms of one word: that word, so it can be played typed.
+      const withForm = (ex: Exercise, lessonId: string, unit: number): Exercise => {
+        if (ex.type !== "fill") return ex;
+        const place = ex.ref ? places.get(ex.ref.split("#")[0]) : undefined;
+        const recycled = !!place && (place.course !== course || place.unit < unit);
+        const form = typedForm(`${lessonId}#${ex.id}`, ex.options, ex.answer, ex.before, recycled);
+        return form ? { ...ex, form } : ex;
+      };
+      const played = (unit: number) => (lesson: Lesson) => {
         const withSpelling = addSpelling(lesson, meaning);
         return {
           ...withSpelling,
-          exercises: withSpelling.exercises.map((ex) => withGender(withRule(withTileCase(ex, names)))),
+          exercises: withSpelling.exercises.map((ex) =>
+            withForm(withGender(withRule(withTileCase(ex, names))), lesson.id, unit),
+          ),
         };
       };
-      out[course.id][locale] = pools(units.map((unit) => ({ ...unit, lessons: unit.lessons.map(played) })));
+      out[course.id][locale] = pools(units.map((unit) => ({ ...unit, lessons: unit.lessons.map(played(unit.number)) })));
     }
   }
   return out;
 })();
+
+/**
+ * A fill's options as forms of one word, the word table's: that word as a dictionary gives
+ * it, a name with its capital, a surname declined like an adjective (pani Kollárová) in its
+ * own gender. None when an option is two words, or no word has every option for a form.
+ */
+function typedForm(key: string, options: string[], answer: number, before: string, recycled: boolean): TypedForm | undefined {
+  if (!typedForms.has(key)) {
+    const words = options.map((o) => o.trim());
+    const right = words[answer];
+    const lemma =
+      words.some((w) => /\s/.test(w)) || new Set(words.map((w) => w.toLowerCase())).size < words.length
+        ? undefined
+        : lemmasOf(right).find((l) => words.every((w) => lemmasOf(w).includes(l)));
+    let form: TypedForm | null = null;
+    if (lemma) {
+      const reading = analyze(right).find((r) => r.lemma === lemma);
+      const capital = (s: string) => s.charAt(0).toLocaleUpperCase("sk") + s.slice(1);
+      let base = lemma;
+      const ofName = reading?.via === "poss" && lexemesOf(reading.base ?? "").some((l) => l.pos === "name");
+      if (reading?.pos === "name" || ofName) base = capital(lemma);
+      else if (reading?.pos === "adjective" && before.trim() && right[0] !== right[0].toLocaleLowerCase("sk")) {
+        const gender = reading.slot.split(".")[0];
+        const nominative = lexemesOf(lemma)
+          .flatMap((l) => [...l.forms])
+          .find(([, slots]) => slots.includes(`${gender}.N.sg`))?.[0];
+        base = capital(nominative ?? lemma);
+      }
+      const [a, b] = [[...right.normalize("NFC").toLocaleLowerCase("sk")], [...base.normalize("NFC").toLocaleLowerCase("sk")]];
+      let stem = 0;
+      while (stem < a.length && a[stem] === b[stem]) stem++;
+      form = { base, stem, recycled };
+    }
+    typedForms.set(key, form);
+  }
+  return typedForms.get(key) ?? undefined;
+}
 
 /** An intro card for a single noun shows its gender (or plural only), from its tags in the lexicon. */
 function withGender(ex: Exercise): Exercise {
