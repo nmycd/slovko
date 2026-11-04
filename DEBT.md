@@ -296,6 +296,19 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   its base. Logged as `exercise_type` "fill-typed". Open: no `also` list yet for another
   form that's right too (the English on screen is meant to settle it; the "fill-typed"
   rows marked wrong will show where it doesn't).
+- **A2 unit 11 "Pred skúškou" is drafts** (November 2026, the owner's decision of
+  2026-11-03): sixteen lessons that ready a learner for the A2 exam (the exam and its
+  task wording, signs and bans, announcements, shops and services, complaints, opinions,
+  life online, question words, words in the right form, an e-mail and a picture
+  workshop, texts to read and two to hear, a review), written by six writers and
+  reviewed, translated into four languages. Every lesson is `draft: true`: only dev-mode
+  accounts see the unit (course-path hides a unit whose lessons are all drafts), and
+  drafts stay out of the dictionary, the writing lessons' word pools, spelling cards and
+  audio (the browser's voice reads them). To launch it: the owner reads it, `draft`
+  comes off each lesson, then `plan:spelling -- --course a2`, `generate:audio -- --course
+  a2` (paid: ask), and the strings that say "Units {from}–10" (unit-11 notes in
+  research/test-prep/unit-11.md). A2 and B1 cards that now repeat what unit 11 teaches
+  (reklamácia, účtenka, záruka, heslo, súhlasím s tebou) could say "from A2".
 - **Dialogues in three voices, heard first** (November 2026). A reading dialogue's
   women's lines play in one of two women's voices (Emma in the second, the mocks';
   Lucia in the third; any other woman in the one left free: `cast.ts` lists every

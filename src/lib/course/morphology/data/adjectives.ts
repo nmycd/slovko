@@ -467,6 +467,7 @@ zábavný
 ženatý
 ženský
 čerstvý
+vstupný
 červený
 žiadny
 čierny

@@ -109,7 +109,7 @@ narodiť      narodím      narodia      sa
 nastrúhať    nastrúham    nastrúhajú
 nastúpiť     nastúpim     nastúpia
 natierať     natieram     natierajú
-natrieť      natriem      natrú
+natrieť      natriem      natrú        pp=natretý
 naučiť       naučím       naučia
 navrhnúť     navrhnem     navrhnú
 navštevovať  navštevujem  navštevujú
@@ -180,6 +180,7 @@ patriť       patrím       patria
 piecť        pečiem       pečú         past=piekol imp=peč pp=pečený
 platiť       platím       platia
 plniť        plním        plnia        imp=plň
+doplniť      <plniť
 plynúť       plyniem      plynú
 plávať       plávam       plávajú
 podariť      podarím      podaria      sa
@@ -231,6 +232,7 @@ priniesť     <niesť
 pripraviť    pripravím    pripravia
 pýtať        pýtam        pýtajú       sa
 radiť        radím        radia
+priradiť     <radiť
 relaxovať    relaxujem    relaxujú
 rezervovať   rezervujem   rezervujú
 rozhodnúť    rozhodnem    rozhodnú     sa
@@ -267,6 +269,7 @@ tešiť        teším        tešia        sa
 tiecť        tečiem       tečú         past=tiekol
 # te–ž
 biť          bijem        bijú
+nabiť        <biť
 vybiť        <biť
 tlačiť       tlačím       tlačia
 tráviť       trávim       trávia
@@ -908,4 +911,6 @@ zvyšovať     zvyšujem     zvyšujú
 vyžehliť     <žehliť
 žiadať       žiadam       žiadajú
 požiadať     <žiadať
+označiť      označím      označia
+zatvárať     zatváram     zatvárajú
 `;

@@ -1,0 +1,3700 @@
+{
+  "a2-u11.titleEn": {
+    "en": "Before the exam",
+    "t": "Перед іспитом"
+  },
+  "a2-u11.topics": {
+    "en": [
+      "The A2 exam",
+      "Signs and announcements",
+      "Shops and services",
+      "Complaints",
+      "Opinions",
+      "Life online"
+    ],
+    "t": [
+      "Іспит A2",
+      "Написи й оголошення",
+      "Магазини й послуги",
+      "Скарги",
+      "Думки",
+      "Життя онлайн"
+    ]
+  },
+  "a2-u11.grammar": {
+    "en": [
+      "Question words: odkedy, dokedy",
+      "Word forms in context",
+      "Bans: zákaz, nesmiete, nemusíte"
+    ],
+    "t": [
+      "Питальні слова: odkedy, dokedy",
+      "Форми слів у реченні",
+      "Заборони: zákaz, nesmiete, nemusíte"
+    ]
+  },
+  "a2-u11-skuska.titleEn": {
+    "en": "The exam and its tasks",
+    "t": "Іспит і його завдання"
+  },
+  "a2-u11-skuska.grammar-the-a2-exam.title": {
+    "en": "The A2 exam",
+    "t": "Іспит A2"
+  },
+  "a2-u11-skuska.grammar-the-a2-exam.body": {
+    "en": [
+      "The A2 exam has three written parts, each with its own time and a few tasks, **úlohy** (you know domáca úloha). Their names are -nie nouns, like plávanie.",
+      "**Čítanie**: notices, an e-mail, ads and signs, and words to put in the right form. **Počúvanie**: announcements and dialogues, each played twice. **Písanie**: describe a picture (about 50–60 words) and answer an e-mail (about 70–80). Count your words.",
+      "Schools that run the exam for residence often add a short oral part: a role-play and describing a picture."
+    ],
+    "t": [
+      "Іспит A2 має три письмові частини, кожна — зі своїм часом і кількома завданнями, **úlohy** (ви знаєте domáca úloha — домашнє завдання). Їхні назви — іменники на -nie, як plávanie, наше «плавання».",
+      "**Čítanie** (читання): повідомлення, електронний лист, оголошення й написи, а ще слова, які треба поставити в правильну форму. **Počúvanie** (слухання): оголошення й діалоги, кожен запис звучить двічі. **Písanie** (письмо): опис малюнка (близько 50–60 слів) і відповідь на лист (близько 70–80). Рахуйте слова.",
+      "Школи, які проводять іспит для дозволу на проживання, часто додають коротку усну частину: рольову гру й опис малюнка."
+    ]
+  },
+  "a2-u11-skuska.grammar-the-a2-exam.table.head": {
+    "en": [
+      "part",
+      "in English",
+      "time"
+    ],
+    "t": [
+      "частина",
+      "українською",
+      "час"
+    ]
+  },
+  "a2-u11-skuska.grammar-the-a2-exam.table.rows": {
+    "en": [
+      [
+        "čítanie",
+        "reading",
+        "asi 30 minút"
+      ],
+      [
+        "počúvanie",
+        "listening",
+        "asi 25 minút"
+      ],
+      [
+        "písanie",
+        "writing",
+        "asi 30 minút"
+      ]
+    ],
+    "t": [
+      [
+        "čítanie",
+        "читання",
+        "asi 30 minút"
+      ],
+      [
+        "počúvanie",
+        "слухання",
+        "asi 25 minút"
+      ],
+      [
+        "písanie",
+        "письмо",
+        "asi 30 minút"
+      ]
+    ]
+  },
+  "a2-u11-skuska.precitajte-si-text-a-vyberte.en": {
+    "en": "Read the text and choose the right answer.",
+    "t": "Прочитайте текст і виберіть правильну відповідь."
+  },
+  "a2-u11-skuska.precitajte-si-text-a-vyberte.note": {
+    "en": "Tasks speak to you as vy. **prečítať si** = to read (through); **vybrať** = to choose here, and some tasks say **označte** (mark) instead.",
+    "t": "Завдання звертаються до вас на vy. **prečítať si** = прочитати (до кінця); **vybrať** тут = вибрати, а деякі завдання натомість кажуть **označte** (позначте)."
+  },
+  "a2-u11-skuska.vypocujte-si-nahravku.en": {
+    "en": "Listen to the recording.",
+    "t": "Прослухайте запис."
+  },
+  "a2-u11-skuska.vypocujte-si-nahravku.note": {
+    "en": "**vypočuť si** = to listen to (to the end); **nahrávka** = a recording. In the exam each one plays **dvakrát**, twice.",
+    "t": "**vypočuť si** = прослухати (до кінця); **nahrávka** = запис. На іспиті кожен запис звучить **dvakrát**, двічі."
+  },
+  "a2-u11-skuska.choice-oznacte-spravnu-odpoved.question": {
+    "en": "What does this task ask you to do?",
+    "t": "Що треба зробити в цьому завданні?"
+  },
+  "a2-u11-skuska.choice-oznacte-spravnu-odpoved.options": {
+    "en": [
+      "Mark the right answer.",
+      "Write the right answer.",
+      "Say the right answer."
+    ],
+    "t": [
+      "Позначити правильну відповідь.",
+      "Написати правильну відповідь.",
+      "Сказати правильну відповідь."
+    ]
+  },
+  "a2-u11-skuska.build-vypocujte-si-nahravku-a-vyberte.prompt": {
+    "en": "Listen to the recording and choose the right answer.",
+    "t": "Прослухайте запис і виберіть правильну відповідь."
+  },
+  "a2-u11-skuska.build-vypocujte-si-nahravku-a-vyberte.traps": {
+    "en": [
+      "A task speaks to you as vy, so the command ends in **-te**: vypočuj**te**. Vypočuj is for a friend (ty).",
+      "It's a command, so it's the imperative: vyberú → vyber + -te = **vyberte**. Vyberiete means you'll choose."
+    ],
+    "t": [
+      "Завдання звертається до вас на vy, тож наказова форма закінчується на **-te**: vypočuj**te**, «прослухайте». Vypočuj — для друга (ty).",
+      "Це прохання-наказ, тож потрібен наказовий спосіб: vyberú → vyber + -te = **vyberte**, «виберіть». Vyberiete — це «виберете», майбутній час: їх легко сплутати, як і в нас."
+    ]
+  },
+  "a2-u11-skuska.doplnte-slova-v-spravnom-tvare.en": {
+    "en": "Fill in the words in the right form.",
+    "t": "Впишіть слова в правильній формі."
+  },
+  "a2-u11-skuska.doplnte-slova-v-spravnom-tvare.note": {
+    "en": "**doplniť** = to fill in; **slovo**, plural **slová** = a word; **tvar** = a form. The word comes in brackets, and you change it to fit the sentence.",
+    "t": "**doplniť** = доповнити, вписати; **slovo**, множина **slová** = слово; **tvar** = форма. Слово дано в дужках, а ви змінюєте його так, щоб воно пасувало до речення."
+  },
+  "a2-u11-skuska.grammar-the-example-zero.title": {
+    "en": "The example: 0",
+    "t": "Приклад: 0"
+  },
+  "a2-u11-skuska.grammar-the-example-zero.body": {
+    "en": [
+      "Most tasks start with a solved example, numbered **0** or marked **príklad** (example). Read it first: it shows what an answer looks like.",
+      "Here it shows that you write one word, in the form the sentence needs, not the word in brackets as it stands."
+    ],
+    "t": [
+      "Більшість завдань починається з розв'язаного прикладу під номером **0** або з позначкою **príklad** (приклад). Прочитайте його першим: він показує, якою має бути відповідь.",
+      "Тут він показує, що треба написати одне слово у формі, якої вимагає речення, а не переписати слово з дужок як є."
+    ]
+  },
+  "a2-u11-skuska.grammar-the-example-zero.table.head": {
+    "en": [
+      "",
+      "task",
+      "answer"
+    ],
+    "t": [
+      "",
+      "завдання",
+      "відповідь"
+    ]
+  },
+  "a2-u11-skuska.grammar-the-example-zero.table.rows": {
+    "en": [
+      [
+        "0",
+        "Emma (byť) … včera doma.",
+        "**bola**"
+      ],
+      [
+        "1",
+        "Tomáš (byť) … včera v Košiciach.",
+        "?"
+      ]
+    ],
+    "t": [
+      [
+        "0",
+        "Emma (byť) … včera doma.",
+        "**bola**"
+      ],
+      [
+        "1",
+        "Tomáš (byť) … včera v Košiciach.",
+        "?"
+      ]
+    ]
+  },
+  "a2-u11-skuska.fill-tomas-bol-vcera-v-kosiciach.en": {
+    "en": "Tomáš was in Košice yesterday.",
+    "t": "Томаш учора був у Кошицях."
+  },
+  "a2-u11-skuska.fill-tomas-bol-vcera-v-kosiciach.why": {
+    "en": "Včera points to the past, and Tomáš is a man: **bol**. Bola is for a woman, like Emma in the example.",
+    "t": "Včera (учора) вказує на минуле, а Томаш — чоловік: **bol**, «був». Bola — для жінки, як Емма в прикладі."
+  },
+  "a2-u11-skuska.fill-precitajte-si-text-a-doplnte.en": {
+    "en": "Read the text and fill in the words in the right form.",
+    "t": "Прочитайте текст і впишіть слова в правильній формі."
+  },
+  "a2-u11-skuska.fill-precitajte-si-text-a-doplnte.why": {
+    "en": "A task speaks to you as vy, like Prečítajte: doplnia → dopl**ň**, plus -te = **doplňte**. Doplníte means you'll fill in.",
+    "t": "Завдання звертається до вас на vy, як Prečítajte: doplnia → dopl**ň**, плюс -te = **doplňte**, «впишіть». Doplníte — це «впишете», майбутній час."
+  },
+  "a2-u11-skuska.grammar-true-or-false.title": {
+    "en": "True or false: what the text says",
+    "t": "Правильно чи ні: що сказано в тексті"
+  },
+  "a2-u11-skuska.grammar-true-or-false.body": {
+    "en": [
+      "Mark what the text says, not what is likely or what is true in your life. Find the sentence the statement is about, and compare the two.",
+      "The same: **správne** (true). Something else: **nesprávne** (false). Some tasks add **v texte to nie je** (it isn't in the text): choose it only when no sentence talks about it."
+    ],
+    "t": [
+      "Позначайте те, що сказано в тексті, а не те, що ймовірно чи правдиве у вашому житті. Знайдіть речення, про яке йдеться у твердженні, і порівняйте їх.",
+      "Те саме: **správne** (правильно). Щось інше: **nesprávne** (неправильно). Деякі завдання мають ще **v texte to nie je** (у тексті цього немає): вибирайте це, лише коли про це не говорить жодне речення."
+    ]
+  },
+  "a2-u11-skuska.grammar-true-or-false.table.caption": {
+    "en": "Text: Lucia ide v sobotu s Emmou do kina.",
+    "t": "Текст: Lucia ide v sobotu s Emmou do kina."
+  },
+  "a2-u11-skuska.grammar-true-or-false.table.head": {
+    "en": [
+      "statement",
+      "answer"
+    ],
+    "t": [
+      "твердження",
+      "відповідь"
+    ]
+  },
+  "a2-u11-skuska.grammar-true-or-false.table.rows": {
+    "en": [
+      [
+        "Lucia ide v sobotu do kina.",
+        "správne"
+      ],
+      [
+        "Lucia ide do kina v nedeľu.",
+        "nesprávne"
+      ],
+      [
+        "Film sa začína o ôsmej.",
+        "v texte to nie je"
+      ]
+    ],
+    "t": [
+      [
+        "Lucia ide v sobotu do kina.",
+        "správne"
+      ],
+      [
+        "Lucia ide do kina v nedeľu.",
+        "nesprávne"
+      ],
+      [
+        "Film sa začína o ôsmej.",
+        "v texte to nie je"
+      ]
+    ]
+  },
+  "a2-u11-skuska.choice-spravne-tomas-cestuje.question": {
+    "en": "Read the text. Statement: Tomáš cestuje do Bratislavy každý deň. What do you mark?",
+    "t": "Прочитайте текст. Твердження: Tomáš cestuje do Bratislavy každý deň. Що ви позначите?"
+  },
+  "a2-u11-skuska.choice-spravne-tomas-cestuje.why": {
+    "en": "The text says **dvakrát týždenne**, twice a week. Every day says something else, so it's nesprávne.",
+    "t": "У тексті сказано **dvakrát týždenne**, двічі на тиждень. «Щодня» — це щось інше, тож nesprávne."
+  },
+  "a2-u11-skuska.choice-spravne-marek-rad-vari.question": {
+    "en": "Read the text. Statement: Marek rád varí. What do you mark?",
+    "t": "Прочитайте текст. Твердження: Marek rád varí. Що ви позначите?"
+  },
+  "a2-u11-skuska.choice-spravne-marek-rad-vari.why": {
+    "en": "No sentence says whether Marek likes cooking. For a cook it's likely, but the text doesn't say it: **v texte to nie je**.",
+    "t": "Жодне речення не каже, чи любить Марек готувати. Для кухаря це ймовірно, але в тексті про це не сказано: **v texte to nie je**."
+  },
+  "a2-u11-skuska.priradte-inzeraty-k-ludom.en": {
+    "en": "Match the ads to the people.",
+    "t": "Доберіть оголошення до людей."
+  },
+  "a2-u11-skuska.priradte-inzeraty-k-ludom.note": {
+    "en": "**priradiť** = to match, to put together: priradiť niečo **k** niečomu, k + the dative, as in k ľuďom.",
+    "t": "**priradiť** = добрати, поставити в пару: priradiť niečo **k** niečomu, k + давальний відмінок (а не родовий, як після нашого «до»), як у k ľuďom."
+  },
+  "a2-u11-skuska.match-instructions.pairs": {
+    "en": [
+      "Read",
+      "Listen to",
+      "Fill in",
+      "Choose",
+      "Match"
+    ],
+    "t": [
+      "Прочитайте",
+      "Прослухайте",
+      "Впишіть",
+      "Виберіть",
+      "Доберіть"
+    ]
+  },
+  "a2-u11-skuska.grammar-answer-every-question.title": {
+    "en": "The e-mail: answer every question",
+    "t": "Лист: відповідайте на кожне запитання"
+  },
+  "a2-u11-skuska.grammar-answer-every-question.body": {
+    "en": [
+      "In the writing part you answer a friend's e-mail. It asks you a few questions: find them all first, then answer every one, a sentence or two each.",
+      "Start with a greeting and end with a closing and your name, as in any e-mail to a friend."
+    ],
+    "t": [
+      "У письмовій частині ви відповідаєте на електронний лист від друга. У ньому кілька запитань до вас: спершу знайдіть їх усі, а тоді дайте відповідь на кожне, по реченню-двох.",
+      "Почніть із привітання, а закінчіть прощанням і своїм ім'ям, як у будь-якому листі другові."
+    ]
+  },
+  "a2-u11-skuska.grammar-answer-every-question.table.rows": {
+    "en": [
+      [
+        "greeting",
+        "Ahoj, Lucia! / Milá Lucia,"
+      ],
+      [
+        "closing",
+        "Maj sa! / Pozdravujem, Emma"
+      ]
+    ],
+    "t": [
+      [
+        "привітання",
+        "Ahoj, Lucia! / Milá Lucia,"
+      ],
+      [
+        "прощання",
+        "Maj sa! / Pozdravujem, Emma"
+      ]
+    ]
+  },
+  "a2-u11-skuska.choice-email-kedy-prides.question": {
+    "en": "Lucia's e-mail asks you this. Which reply is best?",
+    "t": "Луція питає вас про це в листі. Яка відповідь найкраща?"
+  },
+  "a2-u11-skuska.choice-email-kedy-prides.why": {
+    "en": "It answers **both** questions, when and what, between a greeting and a closing. One reply forgets what you want to do; the other has no greeting or name.",
+    "t": "Вона відповідає на **обидва** запитання, коли і що, між привітанням і прощанням. В одній відповіді забуто, що ви хочете робити, а в іншій немає ні привітання, ні імені."
+  },
+  "a2-u11-skuska.speak-prepacte-mozete-to-zopakovat.en": {
+    "en": "Sorry, could you say that again?",
+    "t": "Перепрошую, можете повторити?"
+  },
+  "a2-u11-skuska.listen-vypocujte-si-nahravku-dvakrat.en": {
+    "en": "Listen to the recording twice.",
+    "t": "Прослухайте запис двічі."
+  },
+  "a2-u11-napisy.titleEn": {
+    "en": "Signs and bans",
+    "t": "Написи й заборони"
+  },
+  "a2-u11-napisy.zakaz-parkovania.en": {
+    "en": "no parking",
+    "t": "паркування заборонено"
+  },
+  "a2-u11-napisy.zakaz-parkovania.note": {
+    "en": "**parkovať** = to park, and a car park is a **parkovisko**. Like zákaz fajčenia, the sign names what you can't do.",
+    "t": "**parkovať** = паркуватися, а автостоянка — **parkovisko**. Як і zákaz fajčenia, такий напис називає те, чого робити не можна: дослівно «заборона паркування»."
+  },
+  "a2-u11-napisy.grammar-bans-zakaz-ia.title": {
+    "en": "Bans: zákaz + -ia",
+    "t": "Заборони: zákaz + -ia"
+  },
+  "a2-u11-napisy.grammar-bans-zakaz-ia.body": {
+    "en": [
+      "A ban is **zákaz** + the noun made from the verb, a -nie noun like plávanie or varenie. After zákaz it takes the of form (the genitive), so -nie becomes **-nia**, as in kurz plávania.",
+      "Zákaz vstupu is the one to learn on its own: it uses vstup (entry), not a -nie noun."
+    ],
+    "t": [
+      "Заборона — це **zákaz** + іменник, утворений від дієслова, на -nie, як plávanie чи varenie. Після zákaz він стоїть у родовому відмінку, тож -nie стає **-nia**, як у kurz plávania — і як наше «заборона паління».",
+      "Zákaz vstupu запам'ятайте окремо: тут vstup (вхід), а не іменник на -nie."
+    ]
+  },
+  "a2-u11-napisy.grammar-bans-zakaz-ia.table.head": {
+    "en": [
+      "verb",
+      "on the sign",
+      "meaning"
+    ],
+    "t": [
+      "дієслово",
+      "на табличці",
+      "значення"
+    ]
+  },
+  "a2-u11-napisy.grammar-bans-zakaz-ia.table.rows": {
+    "en": [
+      [
+        "fajčiť",
+        "zákaz fajčen**ia**",
+        "no smoking"
+      ],
+      [
+        "parkovať",
+        "zákaz parkovan**ia**",
+        "no parking"
+      ],
+      [
+        "kúpať sa",
+        "zákaz kúpan**ia**",
+        "you can't swim here"
+      ],
+      [
+        "fotografovať",
+        "zákaz fotografovan**ia**",
+        "no photos"
+      ],
+      [
+        "vstúpiť",
+        "zákaz **vstupu**",
+        "no entry"
+      ]
+    ],
+    "t": [
+      [
+        "fajčiť",
+        "zákaz fajčen**ia**",
+        "палити заборонено"
+      ],
+      [
+        "parkovať",
+        "zákaz parkovan**ia**",
+        "паркування заборонено"
+      ],
+      [
+        "kúpať sa",
+        "zákaz kúpan**ia**",
+        "купатися заборонено"
+      ],
+      [
+        "fotografovať",
+        "zákaz fotografovan**ia**",
+        "фотографувати заборонено"
+      ],
+      [
+        "vstúpiť",
+        "zákaz **vstupu**",
+        "вхід заборонено"
+      ]
+    ]
+  },
+  "a2-u11-napisy.grammar-bans-zakaz-ia.examples": {
+    "en": [
+      "You can't take photos in the museum.",
+      "You can't swim in the lake."
+    ],
+    "t": [
+      "У музеї не можна фотографувати.",
+      "В озері не можна купатися."
+    ]
+  },
+  "a2-u11-napisy.choice-zakaz-kupania-kde.question": {
+    "en": "Where would you see this sign?",
+    "t": "Де ви побачите таку табличку?"
+  },
+  "a2-u11-napisy.choice-zakaz-kupania-kde.options": {
+    "en": [
+      "by a lake",
+      "in a museum",
+      "in a car park"
+    ],
+    "t": [
+      "біля озера",
+      "у музеї",
+      "на автостоянці"
+    ]
+  },
+  "a2-u11-napisy.fill-v-galerii-je-zakaz.en": {
+    "en": "You can't take photos in the gallery.",
+    "t": "У галереї не можна фотографувати."
+  },
+  "a2-u11-napisy.fill-v-galerii-je-zakaz.why": {
+    "en": "After **zákaz** the noun takes the of form, so -nie becomes **-nia**: fotografovan**ia**, like zákaz fajčenia.",
+    "t": "Після **zákaz** іменник стоїть у родовому відмінку, тож -nie стає **-nia**: fotografovan**ia**, як zákaz fajčenia."
+  },
+  "a2-u11-napisy.grammar-bans-infinitive.title": {
+    "en": "Bans in the infinitive: Nefajčiť!",
+    "t": "Заборона інфінітивом: Nefajčiť!"
+  },
+  "a2-u11-napisy.grammar-bans-infinitive.body": {
+    "en": [
+      "Signs also ban with **ne-** + the infinitive, the -ť form: **Ne**fajčiť! **Ne**parkovať! It speaks to nobody in particular.",
+      "Someone telling you would use the vy form you know: Nefajčite! Neparkujte tu!"
+    ],
+    "t": [
+      "Таблички забороняють і так: **ne-** + інфінітив, форма на -ť: **Ne**fajčiť! **Ne**parkovať! Як і наше «Не палити!», це звернення ні до кого конкретно.",
+      "Людина, яка каже це вам, ужила б знайому вам форму для vy: Nefajčite! Neparkujte tu!"
+    ]
+  },
+  "a2-u11-napisy.grammar-bans-infinitive.table.head": {
+    "en": [
+      "sign",
+      "said to you",
+      "meaning"
+    ],
+    "t": [
+      "на табличці",
+      "вам скажуть",
+      "значення"
+    ]
+  },
+  "a2-u11-napisy.grammar-bans-infinitive.table.rows": {
+    "en": [
+      [
+        "**Ne**fajčiť",
+        "Nefajčite!",
+        "No smoking"
+      ],
+      [
+        "**Ne**parkovať",
+        "Neparkujte!",
+        "No parking"
+      ],
+      [
+        "**Ne**vstupovať",
+        "Nevstupujte!",
+        "Keep out"
+      ],
+      [
+        "**Ne**fotografovať",
+        "Nefotografujte!",
+        "No photos"
+      ]
+    ],
+    "t": [
+      [
+        "**Ne**fajčiť",
+        "Nefajčite!",
+        "Не палити"
+      ],
+      [
+        "**Ne**parkovať",
+        "Neparkujte!",
+        "Не паркуватися"
+      ],
+      [
+        "**Ne**vstupovať",
+        "Nevstupujte!",
+        "Не входити"
+      ],
+      [
+        "**Ne**fotografovať",
+        "Nefotografujte!",
+        "Не фотографувати"
+      ]
+    ]
+  },
+  "a2-u11-napisy.choice-zakaz-fajcenia-nefajcit.question": {
+    "en": "Which sign means the same?",
+    "t": "Яка табличка означає те саме?"
+  },
+  "a2-u11-napisy.choice-zakaz-fajcenia-nefajcit.why": {
+    "en": "A ban on a sign is **ne-** + the infinitive: **Nefajčiť**. Nefajčíte and nefajčím only say that you or I don't smoke.",
+    "t": "Заборона на табличці — це **ne-** + інфінітив: **Nefajčiť**, «Не палити». Nefajčíte і nefajčím лише повідомляють, що ви не палите чи я не палю."
+  },
+  "a2-u11-napisy.vstupne.en": {
+    "en": "admission (fee)",
+    "t": "плата за вхід"
+  },
+  "a2-u11-napisy.vstupne.note": {
+    "en": "**Vstupné: 6 €** = it costs six euros to go in. When it's free, the sign says **Vstup voľný**.",
+    "t": "**Vstupné: 6 €** = вхід коштує шість євро. Коли вхід безкоштовний, на табличці пишуть **Vstup voľný** (вхід вільний)."
+  },
+  "a2-u11-napisy.grammar-nesmiete-nemusite.title": {
+    "en": "Nesmiete or nemusíte?",
+    "t": "Nesmiete чи nemusíte?"
+  },
+  "a2-u11-napisy.grammar-nesmiete-nemusite.body": {
+    "en": [
+      "A ban says what you **mustn't** do: **nesmiete**, from smieť (to be allowed to). Tu nesmiete parkovať. = You can't park here.",
+      "**Nemusíte**, from musieť, only says you **don't have to**: you may if you like. You met both in A1; on signs they are easy to mix up."
+    ],
+    "t": [
+      "Заборона каже, чого вам робити **не можна**: **nesmiete**, від smieť (мати дозвіл, як наше «сміти»). Tu nesmiete parkovať. = Тут не можна паркуватися.",
+      "**Nemusíte**, від musieť, означає лише, що ви **не мусите**: можна, якщо хочете. Обидва ви знаєте з A1, але на табличках їх легко сплутати."
+    ]
+  },
+  "a2-u11-napisy.grammar-nesmiete-nemusite.table.head": {
+    "en": [
+      "sign",
+      "what it tells you"
+    ],
+    "t": [
+      "табличка",
+      "що вона вам каже"
+    ]
+  },
+  "a2-u11-napisy.grammar-nesmiete-nemusite.table.rows": {
+    "en": [
+      [
+        "Zákaz parkovania",
+        "Tu **nesmiete** parkovať."
+      ],
+      [
+        "Nefotografovať",
+        "Tu **nesmiete** fotografovať."
+      ],
+      [
+        "Vstup voľný",
+        "**Nemusíte** platiť."
+      ]
+    ],
+    "t": [
+      [
+        "Zákaz parkovania",
+        "Tu **nesmiete** parkovať."
+      ],
+      [
+        "Nefotografovať",
+        "Tu **nesmiete** fotografovať."
+      ],
+      [
+        "Vstup voľný",
+        "**Nemusíte** platiť."
+      ]
+    ]
+  },
+  "a2-u11-napisy.grammar-nesmiete-nemusite.examples": {
+    "en": [
+      "You can't park here.",
+      "Admission is free, you don't have to pay."
+    ],
+    "t": [
+      "Тут не можна паркуватися.",
+      "Вхід вільний, платити не мусите."
+    ]
+  },
+  "a2-u11-napisy.fill-je-tu-zakaz-parkovania.en": {
+    "en": "Careful, it's a no-parking zone: you mustn't park here.",
+    "t": "Обережно, тут заборонено паркуватися: ставити машину тут не можна."
+  },
+  "a2-u11-napisy.fill-je-tu-zakaz-parkovania.why": {
+    "en": "A ban means you're not allowed: **nesmiete**. Nemusíte would only mean you don't have to.",
+    "t": "Заборона означає, що вам не дозволено: **nesmiete**. Nemusíte означало б лише, що ви не мусите."
+  },
+  "a2-u11-napisy.fill-vstup-do-galerie-je-volny.en": {
+    "en": "Admission to the gallery is free, so you don't have to pay.",
+    "t": "Вхід до галереї вільний, тож платити не треба."
+  },
+  "a2-u11-napisy.fill-vstup-do-galerie-je-volny.why": {
+    "en": "Free admission doesn't ban paying, you just don't have to: **nemusíte**. Nesmiete would mean you're not allowed to pay.",
+    "t": "Вільний вхід не забороняє платити, просто ви не мусите: **nemusíte**. Nesmiete означало б, що платити вам не дозволено."
+  },
+  "a2-u11-napisy.choice-vstupne-studenti.question": {
+    "en": "Emma and Lucia are students. How much do they pay together?",
+    "t": "Емма й Луція — студентки. Скільки вони заплатять разом?"
+  },
+  "a2-u11-napisy.choice-vstupne-studenti.options": {
+    "en": [
+      "€8",
+      "€16",
+      "€4"
+    ],
+    "t": [
+      "8 €",
+      "16 €",
+      "4 €"
+    ]
+  },
+  "a2-u11-napisy.choice-vstupne-studenti.why": {
+    "en": "**Vstupné** for študenti is 4 eurá each, so the two of them pay 8 eur.",
+    "t": "**Vstupné** для студентів — 4 євро з кожного, тож удвох вони заплатять 8 євро."
+  },
+  "a2-u11-napisy.cerstvo-natrete.en": {
+    "en": "wet paint",
+    "t": "обережно, пофарбовано"
+  },
+  "a2-u11-napisy.cerstvo-natrete.note": {
+    "en": "Literally freshly painted: **natrieť**, which you know as to spread, is to paint here (natretý, like prestretý). On benches and doors.",
+    "t": "Дослівно «свіжопофарбоване»: **natrieť**, яке ви знаєте як «намазати», тут означає «пофарбувати» (natretý, як prestretý). Такі написи бувають на лавках і дверях."
+  },
+  "a2-u11-napisy.choice-cerstvo-natrete-lavicka.question": {
+    "en": "This sign is on a bench in the park. What should you do?",
+    "t": "Ця табличка висить на лавці в парку. Що вам робити?"
+  },
+  "a2-u11-napisy.choice-cerstvo-natrete-lavicka.options": {
+    "en": [
+      "Don't sit on it.",
+      "Don't feed the birds.",
+      "Pay before you sit down."
+    ],
+    "t": [
+      "Не сідати на неї.",
+      "Не годувати птахів.",
+      "Заплатити, перш ніж сісти."
+    ]
+  },
+  "a2-u11-napisy.choice-cerstvo-natrete-lavicka.why": {
+    "en": "**Natreté** comes from natrieť, here to paint: the paint is still wet, so don't sit down.",
+    "t": "**Natreté** — від natrieť, тут «пофарбувати»: фарба ще не висохла, тож не сідайте."
+  },
+  "a2-u11-napisy.len-pre-zamestnancov.en": {
+    "en": "staff only",
+    "t": "тільки для персоналу"
+  },
+  "a2-u11-napisy.len-pre-zamestnancov.note": {
+    "en": "**len** = only, and **pre** takes the object form: pre zamestnancov (zamestnanec = an employee). On doors in shops, hotels and stations.",
+    "t": "**len** = тільки, лише, а **pre** (для) вимагає знахідного відмінка: pre zamestnancov (zamestnanec = працівник). Такий напис буває на дверях у магазинах, готелях і на вокзалах."
+  },
+  "a2-u11-napisy.choice-rezervovane-kde.question": {
+    "en": "Where would you see this sign?",
+    "t": "Де ви побачите таку табличку?"
+  },
+  "a2-u11-napisy.choice-rezervovane-kde.options": {
+    "en": [
+      "on a table in a café",
+      "on a door at the station",
+      "by a lake"
+    ],
+    "t": [
+      "на столику в кав'ярні",
+      "на дверях на вокзалі",
+      "біля озера"
+    ]
+  },
+  "a2-u11-napisy.choice-rezervovane-kde.why": {
+    "en": "**Rezervované** comes from rezervovať (to book), like rezervovaný stôl: someone has booked the table.",
+    "t": "**Rezervované** — від rezervovať (бронювати), як rezervovaný stôl, наше «зарезервовано»: хтось забронював цей столик."
+  },
+  "a2-u11-napisy.build-prepacte-tu-nesmiete-fotografovat.prompt": {
+    "en": "Excuse me, you can't take photos here.",
+    "t": "Перепрошую, тут не можна фотографувати."
+  },
+  "a2-u11-napisy.build-prepacte-tu-nesmiete-fotografovat.traps": {
+    "en": [
+      "It's a ban, so **nesmiete**, you're not allowed. Nemusíte means you don't have to.",
+      "After nesmiete comes the infinitive, the -ť form: **fotografovať**. Fotografovania goes after zákaz."
+    ],
+    "t": [
+      "Це заборона, тож **nesmiete**: вам не дозволено. Nemusíte означає «ви не мусите».",
+      "Після nesmiete іде інфінітив, форма на -ť: **fotografovať**. Fotografovania ставлять після zákaz."
+    ]
+  },
+  "a2-u11-napisy.match-napisy-a-zakazy.pairs": {
+    "en": [
+      "No parking",
+      "No smoking",
+      "Free admission",
+      "Wet paint",
+      "Staff only"
+    ],
+    "t": [
+      "Паркування заборонено",
+      "Не палити",
+      "Вхід вільний",
+      "Обережно, пофарбовано",
+      "Тільки для персоналу"
+    ]
+  },
+  "a2-u11-napisy.speak-prepacte-mozem-tu-parkovat.en": {
+    "en": "Excuse me, can I park here?",
+    "t": "Перепрошую, можна тут припаркуватися?"
+  },
+  "a2-u11-hlasenia.titleEn": {
+    "en": "Announcements",
+    "t": "Оголошення"
+  },
+  "a2-u11-hlasenia.vazeni-cestujuci.en": {
+    "en": "Dear passengers",
+    "t": "Шановні пасажири"
+  },
+  "a2-u11-hlasenia.vazeni-cestujuci.note": {
+    "en": "How a **hlásenie** (an announcement) starts at a station or an airport, like Vážená pani in a letter. Another start: **Pozor, prosím!** = Attention, please!",
+    "t": "Так починається **hlásenie** (оголошення) на вокзалі чи в аеропорту, як Vážená pani в листі. Інший початок: **Pozor, prosím!** = Увага!"
+  },
+  "a2-u11-hlasenia.kolaj.en": {
+    "en": "track (at a station)",
+    "t": "колія (на вокзалі)"
+  },
+  "a2-u11-hlasenia.kolaj.note": {
+    "en": "Vlak **odchádza** z tretej koľaje. = The train leaves from track 3. **odchádzať** = to leave, **prichádzať** = to arrive, like odchod and príchod.",
+    "t": "Vlak **odchádza** z tretej koľaje. = Поїзд відправляється з третьої колії. **odchádzať** = відходити, відправлятися, **prichádzať** = прибувати, як odchod і príchod."
+  },
+  "a2-u11-hlasenia.grammar-read-the-question-first.title": {
+    "en": "Read the question first",
+    "t": "Спершу прочитайте запитання"
+  },
+  "a2-u11-hlasenia.grammar-read-the-question-first.body": {
+    "en": [
+      "Before a recording or a text, read the question and its options. Then you know what to listen or look for: a track, a time, a price, what has happened.",
+      "In the exam you hear each recording twice: the first time, find the answer; the second time, check it."
+    ],
+    "t": [
+      "Перед записом чи текстом прочитайте запитання і варіанти відповіді. Тоді ви знатимете, що слухати чи шукати: колію, час, ціну, що сталося.",
+      "На іспиті кожен запис звучить двічі: першого разу знайдіть відповідь, а другого — перевірте її."
+    ]
+  },
+  "a2-u11-hlasenia.grammar-read-the-question-first.table.head": {
+    "en": [
+      "the question asks",
+      "listen for"
+    ],
+    "t": [
+      "запитання",
+      "що слухати"
+    ]
+  },
+  "a2-u11-hlasenia.grammar-read-the-question-first.table.rows": {
+    "en": [
+      [
+        "Which track?",
+        "z prvej, z druhej, z tretej koľaje"
+      ],
+      [
+        "When?",
+        "o desiatej, o pätnásť minút"
+      ],
+      [
+        "How much?",
+        "päť eur, tridsať percent"
+      ],
+      [
+        "What has happened?",
+        "mešká, je zrušený"
+      ]
+    ],
+    "t": [
+      [
+        "З якої колії?",
+        "z prvej, z druhej, z tretej koľaje"
+      ],
+      [
+        "Коли?",
+        "o desiatej, o pätnásť minút"
+      ],
+      [
+        "Скільки?",
+        "päť eur, tridsať percent"
+      ],
+      [
+        "Що сталося?",
+        "mešká, je zrušený"
+      ]
+    ]
+  },
+  "a2-u11-hlasenia.choice-audio-rychlik-do-kosic.question": {
+    "en": "Listen. Which track does the fast train to Košice leave from?",
+    "t": "Послухайте. З якої колії відправляється швидкий поїзд до Кошиць?"
+  },
+  "a2-u11-hlasenia.choice-audio-rychlik-do-kosic.options": {
+    "en": [
+      "3",
+      "2",
+      "13"
+    ],
+    "t": [
+      "3",
+      "2",
+      "13"
+    ]
+  },
+  "a2-u11-hlasenia.speak-z-ktorej-kolaje-odchadza.en": {
+    "en": "Which track does the train leave from?",
+    "t": "З якої колії відправляється поїзд?"
+  },
+  "a2-u11-hlasenia.ospravedlnujeme-sa.en": {
+    "en": "We apologise.",
+    "t": "Просимо вибачення."
+  },
+  "a2-u11-hlasenia.ospravedlnujeme-sa.note": {
+    "en": "After bad news: Vlak mešká… Ospravedlňujeme sa **za** meškanie. = We apologise for the delay. One person says **Ospravedlňujem sa.**",
+    "t": "Після поганої новини: Vlak mešká… Ospravedlňujeme sa **za** meškanie. = Поїзд запізнюється… Просимо вибачення за затримку. Одна людина каже **Ospravedlňujem sa.** (Перепрошую.)"
+  },
+  "a2-u11-hlasenia.choice-audio-vlak-do-ziliny-meska.question": {
+    "en": "Listen. What's happening with the train to Žilina?",
+    "t": "Послухайте. Що з поїздом до Жиліни?"
+  },
+  "a2-u11-hlasenia.choice-audio-vlak-do-ziliny-meska.options": {
+    "en": [
+      "It's about 20 minutes late.",
+      "It leaves in 20 minutes.",
+      "It's cancelled."
+    ],
+    "t": [
+      "Він запізнюється приблизно на 20 хвилин.",
+      "Він відправляється через 20 хвилин.",
+      "Його скасовано."
+    ]
+  },
+  "a2-u11-hlasenia.build-ospravedlnujeme-sa-za-meskanie.prompt": {
+    "en": "We apologise for the delay.",
+    "t": "Просимо вибачення за затримку."
+  },
+  "a2-u11-hlasenia.build-ospravedlnujeme-sa-za-meskanie.traps": {
+    "en": [
+      "The station speaks for all its staff, **my**: ospravedlňuj**eme** sa. Ospravedlňujem is one person, ja.",
+      "**Za** (for) takes the object form, and meškanie stays as it is: za **meškanie**, like ďakujem za odpoveď."
+    ],
+    "t": [
+      "Вокзал говорить від імені всіх працівників, **my**: ospravedlňuj**eme** sa, як наше «просимо». Ospravedlňujem — це одна людина, ja.",
+      "**Za** (за) вимагає знахідного, а meškanie в ньому не змінюється: za **meškanie**, як ďakujem za odpoveď і як наше «за затримку»."
+    ]
+  },
+  "a2-u11-hlasenia.choice-audio-let-do-dublinu.question": {
+    "en": "Listen. What does the airport say about the flight to Dublin?",
+    "t": "Послухайте. Що повідомляє аеропорт про рейс до Дубліна?"
+  },
+  "a2-u11-hlasenia.choice-audio-let-do-dublinu.options": {
+    "en": [
+      "It's cancelled.",
+      "It's 40 minutes late.",
+      "It leaves at 8.40 instead."
+    ],
+    "t": [
+      "Його скасовано.",
+      "Він затримується на 40 хвилин.",
+      "Натомість він вилетить о 8:40."
+    ]
+  },
+  "a2-u11-hlasenia.choice-audio-z-ktorej-kolaje-do-nitry.question": {
+    "en": "Listen. Someone at the station asks you this. What do you answer?",
+    "t": "Послухайте. Хтось на вокзалі питає вас про це. Що ви відповісте?"
+  },
+  "a2-u11-hlasenia.choice-audio-z-ktorej-kolaje-do-nitry.why": {
+    "en": "The question is **z ktorej koľaje**, from which track, so the answer names one: z druhej (koľaje).",
+    "t": "Питають **z ktorej koľaje**, з якої колії, тож у відповіді треба назвати колію: z druhej (koľaje)."
+  },
+  "a2-u11-hlasenia.vazeni-zakaznici.en": {
+    "en": "Dear customers",
+    "t": "Шановні покупці"
+  },
+  "a2-u11-hlasenia.vazeni-zakaznici.note": {
+    "en": "A shop's announcement; **zákazník** = a customer. **O pätnásť minút zatvárame.** = We're closing in fifteen minutes: **o** + a stretch of time = in.",
+    "t": "Оголошення в магазині; **zákazník** = покупець, клієнт. **O pätnásť minút zatvárame.** = Через п'ятнадцять хвилин ми зачиняємося: **o** + проміжок часу = через."
+  },
+  "a2-u11-hlasenia.choice-audio-o-patnast-minut-zatvarame.question": {
+    "en": "Listen. When does the shop close?",
+    "t": "Послухайте. Коли зачиняється магазин?"
+  },
+  "a2-u11-hlasenia.choice-audio-o-patnast-minut-zatvarame.options": {
+    "en": [
+      "in 15 minutes",
+      "at 3 p.m.",
+      "in 50 minutes"
+    ],
+    "t": [
+      "через 15 хвилин",
+      "о 15:00",
+      "через 50 хвилин"
+    ]
+  },
+  "a2-u11-hlasenia.choice-audio-kartou-alebo-v-hotovosti.question": {
+    "en": "Listen. The cashier asks you this. What do you answer?",
+    "t": "Послухайте. Касир питає вас про це. Що ви відповісте?"
+  },
+  "a2-u11-hlasenia.choice-audio-pocasie-zajtra.question": {
+    "en": "Listen to the radio. What will the weather be like tomorrow?",
+    "t": "Послухайте радіо. Якою буде погода завтра?"
+  },
+  "a2-u11-hlasenia.choice-audio-pocasie-zajtra.options": {
+    "en": [
+      "rain, up to 12 °C",
+      "sun, up to 12 °C",
+      "rain, up to 20 °C"
+    ],
+    "t": [
+      "дощ, до 12 °C",
+      "сонячно, до 12 °C",
+      "дощ, до 20 °C"
+    ]
+  },
+  "a2-u11-hlasenia.choice-audio-havaria-pri-trnave.question": {
+    "en": "Listen to the traffic news. What's the problem near Trnava?",
+    "t": "Послухайте новини про ситуацію на дорогах. Яка проблема біля Трнави?"
+  },
+  "a2-u11-hlasenia.choice-audio-havaria-pri-trnave.options": {
+    "en": [
+      "a crash and a long traffic jam",
+      "roadworks on the motorway",
+      "snow and ice on the road"
+    ],
+    "t": [
+      "аварія і великий затор",
+      "ремонт на автомагістралі",
+      "сніг і ожеледиця на дорозі"
+    ]
+  },
+  "a2-u11-hlasenia.choice-audio-termin-u-zubara.question": {
+    "en": "Listen to the message on Emma's phone. When is her appointment now?",
+    "t": "Послухайте повідомлення на телефоні Емми. На коли тепер її запис?"
+  },
+  "a2-u11-hlasenia.choice-audio-termin-u-zubara.options": {
+    "en": [
+      "Thursday at 10",
+      "Tuesday at 10",
+      "Thursday at 12"
+    ],
+    "t": [
+      "на четвер о 10:00",
+      "на вівторок о 10:00",
+      "на четвер о 12:00"
+    ]
+  },
+  "a2-u11-hlasenia.listen-rychlik-odchadza-z-prvej.en": {
+    "en": "The fast train leaves from track 1.",
+    "t": "Швидкий поїзд відправляється з першої колії."
+  },
+  "a2-u11-hlasenia.choice-audio-vlak-meska-hodinu.question": {
+    "en": "Listen. Your friend says this at the station. What do you answer?",
+    "t": "Послухайте. Друг каже вам це на вокзалі. Що ви відповісте?"
+  },
+  "a2-u11-citanie-mail.titleEn": {
+    "en": "An e-mail from Kristína",
+    "t": "Лист від Крістіни"
+  },
+  "a2-u11-citanie-mail.read-mail-od-kristiny.questions": {
+    "en": [
+      "Has Emma already written to Kristína that she'll come?",
+      "Will Kristína still be at work when the 12:30 train gets to Trenčín?",
+      "When will Emma and Kristína go to the castle?",
+      "What will Kristína's mum cook on Saturday evening?",
+      "What does Kristína ask Emma to do?",
+      "Why will they go back to Bratislava as early as Sunday afternoon?"
+    ],
+    "t": [
+      "Емма вже написала Крістіні, що приїде?",
+      "Крістіна ще буде на роботі, коли поїзд о 12:30 прибуде до Тренчина?",
+      "Коли Емма й Крістіна підуть до замку?",
+      "Що приготує мама Крістіни в суботу ввечері?",
+      "Про що Крістіна просить Емму?",
+      "Чому вони повернуться до Братислави вже в неділю після обіду?"
+    ]
+  },
+  "a2-u11-citanie-mail.read-mail-od-kristiny.questions.2.options": {
+    "en": [
+      "on Sunday morning",
+      "on Saturday afternoon",
+      "They won't go: it's closed all weekend."
+    ],
+    "t": [
+      "у неділю вранці",
+      "у суботу після обіду",
+      "Не підуть: замок зачинений усі вихідні."
+    ]
+  },
+  "a2-u11-citanie-mail.read-mail-od-kristiny.questions.3.options": {
+    "en": [
+      "The e-mail doesn't say.",
+      "halušky",
+      "a cake"
+    ],
+    "t": [
+      "У листі про це не сказано.",
+      "галушки",
+      "торт"
+    ]
+  },
+  "a2-u11-citanie-mail.read-mail-od-kristiny.questions.4.options": {
+    "en": [
+      "bring back a book Kristína left at Emma's",
+      "lend Kristína one of Emma's books",
+      "buy Kristína an economics book"
+    ],
+    "t": [
+      "привезти книжку, яку Крістіна забула в Емми",
+      "позичити Крістіні одну з Емминих книжок",
+      "купити Крістіні книжку з економіки"
+    ]
+  },
+  "a2-u11-citanie-mail.read-mail-od-kristiny.questions.5.options": {
+    "en": [
+      "Kristína has an exam on Monday and wants to study in Bratislava in the evening.",
+      "The castle is closed on Sunday.",
+      "The e-mail doesn't say."
+    ],
+    "t": [
+      "У Крістіни в понеділок іспит, і ввечері вона хоче вчитися в Братиславі.",
+      "У неділю замок зачинений.",
+      "У листі про це не сказано."
+    ]
+  },
+  "a2-u11-obchody.titleEn": {
+    "en": "Shops and services",
+    "t": "Магазини й послуги"
+  },
+  "a2-u11-obchody.kadernictvo.en": {
+    "en": "hairdresser's",
+    "t": "перукарня"
+  },
+  "a2-u11-obchody.kadernictvo.note": {
+    "en": "Emma's hair is too long, so she goes **do kaderníctva**. There a kaderník or a **kaderníčka** cuts it: **strihanie** = a haircut.",
+    "t": "Волосся в Емми задовге, тож вона йде **do kaderníctva** (до перукарні). Там його підстригає kaderník чи **kaderníčka** (перукар, перукарка): **strihanie** = стрижка."
+  },
+  "a2-u11-obchody.chcela-by-som-sa-objednat.en": {
+    "en": "I'd like to make an appointment. (a woman speaking)",
+    "t": "Я хотіла б записатися."
+  },
+  "a2-u11-obchody.chcela-by-som-sa-objednat.note": {
+    "en": "**objednať sa** = to book yourself in, with sa. Emma calls the hairdresser's: Chcela by som sa objednať **na strihanie**. At the doctor's: objednať sa k lekárovi.",
+    "t": "**objednať sa** = записатися (на прийом), із sa, як наше «-ся». Емма телефонує в перукарню: Chcela by som sa objednať **na strihanie** (на стрижку). До лікаря: objednať sa k lekárovi."
+  },
+  "a2-u11-obchody.fill-chcela-by-som-sa-objednat.en": {
+    "en": "Hello, I'd like to make an appointment with the dentist.",
+    "t": "Добрий день, я хотіла б записатися до стоматолога."
+  },
+  "a2-u11-obchody.fill-chcela-by-som-sa-objednat.why": {
+    "en": "Booking yourself in is **objednať sa**, with sa: the action comes back to you. Objednať si is ordering a thing for yourself, like objednať si taxík.",
+    "t": "Записатися — це **objednať sa**, із sa: дія повертається до вас, як у нашому «записатися». Objednať si — замовити щось для себе, як objednať si taxík."
+  },
+  "a2-u11-obchody.choice-audio-odkaz-z-kadernictva.question": {
+    "en": "Listen. A message from the hairdresser's for Emma. What do they say?",
+    "t": "Послухайте. Повідомлення з перукарні для Емми. Що їй кажуть?"
+  },
+  "a2-u11-obchody.choice-audio-odkaz-z-kadernictva.options": {
+    "en": [
+      "Tuesday at ten is taken: can she come on Wednesday at ten?",
+      "They're closed on Wednesday.",
+      "Her appointment on Tuesday at ten is confirmed."
+    ],
+    "t": [
+      "На вівторок о десятій вільного часу немає: чи може вона прийти в середу о десятій?",
+      "У середу перукарня зачинена.",
+      "Її запис на вівторок о десятій підтверджено."
+    ]
+  },
+  "a2-u11-obchody.grammar-shop-names.title": {
+    "en": "Shop names and signs",
+    "t": "Назви магазинів і вивіски"
+  },
+  "a2-u11-obchody.grammar-shop-names.body": {
+    "en": [
+      "Many shops are named after the person who works there or what they sell. Names in **-stvo** or **-ctvo** are neuter, like mesto: v kvetinárstv**e**, do kaderníctv**a**. Names in **-eň** are feminine, like kaviareň: v pekárn**i**, do čistiarn**e**.",
+      "Some signs just name the goods: **OBUV** (footwear; oprava obuvi = shoe repairs, **oprava** = a repair), **ELEKTRO** (electrical goods), POTRAVINY, DROGÉRIA."
+    ],
+    "t": [
+      "Багато магазинів названо за тим, хто там працює, або за тим, що там продають. Назви на **-stvo** чи **-ctvo** — середнього роду, як mesto: v kvetinárstv**e**, do kaderníctv**a**. Назви на **-eň** — жіночого роду, як kaviareň: v pekárn**i**, do čistiarn**e**.",
+      "Деякі вивіски просто називають товар: **OBUV** (взуття; oprava obuvi = ремонт взуття, **oprava** = ремонт), **ELEKTRO** (електротовари), POTRAVINY, DROGÉRIA."
+    ]
+  },
+  "a2-u11-obchody.grammar-shop-names.table.head": {
+    "en": [
+      "from",
+      "the shop",
+      "in English"
+    ],
+    "t": [
+      "від слова",
+      "магазин",
+      "українською"
+    ]
+  },
+  "a2-u11-obchody.grammar-shop-names.table.rows": {
+    "en": [
+      [
+        "kaderník",
+        "kaderníc**tvo**",
+        "hairdresser's"
+      ],
+      [
+        "kvetina",
+        "kvetinár**stvo**",
+        "florist's"
+      ],
+      [
+        "papier",
+        "papiernic**tvo**",
+        "stationer's"
+      ],
+      [
+        "pekár",
+        "pekár**eň**",
+        "bakery"
+      ],
+      [
+        "čistiť",
+        "čistiar**eň**",
+        "dry cleaner's"
+      ],
+      [
+        "lekár",
+        "lekár**eň**",
+        "pharmacy"
+      ]
+    ],
+    "t": [
+      [
+        "kaderník",
+        "kaderníc**tvo**",
+        "перукарня"
+      ],
+      [
+        "kvetina",
+        "kvetinár**stvo**",
+        "квітковий магазин"
+      ],
+      [
+        "papier",
+        "papiernic**tvo**",
+        "канцтовари"
+      ],
+      [
+        "pekár",
+        "pekár**eň**",
+        "пекарня"
+      ],
+      [
+        "čistiť",
+        "čistiar**eň**",
+        "хімчистка"
+      ],
+      [
+        "lekár",
+        "lekár**eň**",
+        "аптека"
+      ]
+    ]
+  },
+  "a2-u11-obchody.grammar-shop-names.examples": {
+    "en": [
+      "I'll buy a pen at the stationer's.",
+      "I'm taking my coat to the dry cleaner's.",
+      "I buy bread at the bakery."
+    ],
+    "t": [
+      "Ручку я куплю в магазині канцтоварів.",
+      "Я несу пальто в хімчистку.",
+      "Хліб я купую в пекарні."
+    ]
+  },
+  "a2-u11-obchody.fill-marek-kupil-kyticu.en": {
+    "en": "Marek bought Veronika a bouquet at the florist's.",
+    "t": "Марек купив Вероніці букет у квітковому магазині."
+  },
+  "a2-u11-obchody.fill-marek-kupil-kyticu.why": {
+    "en": "**V** saying where takes the locative. Kvetinárstvo goes like mesto → v mest**e**: v kvetinárstv**e**.",
+    "t": "**V** на питання «де?» вимагає місцевого відмінка. Kvetinárstvo відмінюється як mesto → v mest**e**: v kvetinárstv**e**."
+  },
+  "a2-u11-obchody.mydlo-a-sampon.en": {
+    "en": "soap and shampoo",
+    "t": "мило й шампунь"
+  },
+  "a2-u11-obchody.mydlo-a-sampon.note": {
+    "en": "You buy them in a **drogéria** (A1, unit 5), with **zubná pasta** (toothpaste) and a **zubná kefka** (toothbrush).",
+    "t": "Їх купують у **drogéria**, магазині побутової хімії та косметики (A1, розділ 5), разом із **zubná pasta** (зубна паста) і **zubná kefka** (зубна щітка)."
+  },
+  "a2-u11-obchody.choice-nepatri-syr.question": {
+    "en": "Which word doesn't belong?",
+    "t": "Яке слово тут зайве?"
+  },
+  "a2-u11-obchody.choice-nepatri-syr.why": {
+    "en": "Mydlo, šampón and zubná pasta come from a drogéria. **Syr** (cheese) is food, from potraviny.",
+    "t": "Mydlo, šampón і zubná pasta — з drogéria. **Syr** (сир) — це їжа, з potraviny (продуктового магазину)."
+  },
+  "a2-u11-obchody.build-kde-mozem-kupit-sampon.prompt": {
+    "en": "Where can I buy shampoo? – At the drugstore.",
+    "t": "Де я можу купити шампунь? – У магазині побутової хімії."
+  },
+  "a2-u11-obchody.build-kde-mozem-kupit-sampon.traps": {
+    "en": [
+      "**V** saying where takes the locative, and -ia becomes **-ii**: v drogéri**i**, like v kancelárii.",
+      "After **môžem** comes the infinitive, the -ť form: môžem **kúpiť**."
+    ],
+    "t": [
+      "**V** на питання «де?» вимагає місцевого відмінка, і -ia стає **-ii**: v drogéri**i**, як v kancelárii.",
+      "Після **môžem** іде інфінітив, форма на -ť: môžem **kúpiť**, «можу купити»."
+    ]
+  },
+  "a2-u11-obchody.choice-nepatri-ponozky.question": {
+    "en": "Which word doesn't belong?",
+    "t": "Яке слово тут зайве?"
+  },
+  "a2-u11-obchody.choice-nepatri-ponozky.why": {
+    "en": "Topánky, tenisky and čižmy are obuv, from a shoe shop. **Ponožky** (socks) go on your feet too, but they're clothes.",
+    "t": "Topánky, tenisky і čižmy — це obuv (взуття), з взуттєвого магазину. **Ponožky** (шкарпетки) теж носять на ногах, але це одяг."
+  },
+  "a2-u11-obchody.pracka-a-chladnicka.en": {
+    "en": "washing machine and fridge",
+    "t": "пральна машина й холодильник"
+  },
+  "a2-u11-obchody.pracka-a-chladnicka.note": {
+    "en": "**práčka** comes from prať (to do the washing), **chladnička** from chladno (cool). A shop that sells them often just says **ELEKTRO**.",
+    "t": "**práčka** — від prať (прати), **chladnička** — від chladno (прохолодно), як наш «холодильник» від «холоду». Магазин, що їх продає, часто має просто вивіску **ELEKTRO**."
+  },
+  "a2-u11-obchody.mikrovlnka-a-vysavac.en": {
+    "en": "microwave and vacuum cleaner",
+    "t": "мікрохвильовка й пилосос"
+  },
+  "a2-u11-obchody.mikrovlnka-a-vysavac.note": {
+    "en": "**mikrovlnka** is short for mikrovlnná rúra (rúra = oven). Emma and Lucia need both for their new flat. An iron is a **žehlička**.",
+    "t": "**mikrovlnka** — коротко від mikrovlnná rúra (rúra = духовка), як наша «мікрохвильовка». Емма й Луція потребують обох для нової квартири. Праска — **žehlička**."
+  },
+  "a2-u11-obchody.build-potrebujeme-mikrovlnku.prompt": {
+    "en": "Lucia: We need a microwave and a vacuum cleaner.",
+    "t": "Луція: Нам потрібні мікрохвильовка й пилосос."
+  },
+  "a2-u11-obchody.build-potrebujeme-mikrovlnku.traps": {
+    "en": [
+      "The microwave is what you need, the object, so -a changes to **-u**: potrebujeme **mikrovlnku**.",
+      "“We” is my, and the my form ends in **-me**: potrebuje**me**. Potrebujem is ja."
+    ],
+    "t": [
+      "Мікрохвильовка — це те, що потрібно, тобто додаток у знахідному відмінку, тож -a змінюється на **-u**: potrebujeme **mikrovlnku**.",
+      "«Нам потрібні» — це про нас, my, а форма для my закінчується на **-me**: potrebuje**me**. Potrebujem — для ja."
+    ]
+  },
+  "a2-u11-obchody.choice-nepatri-skrina.question": {
+    "en": "Which word doesn't belong?",
+    "t": "Яке слово тут зайве?"
+  },
+  "a2-u11-obchody.choice-nepatri-skrina.why": {
+    "en": "Práčka, chladnička and vysávač are appliances that run on electricity, from an ELEKTRO shop. A **skriňa** (wardrobe) is furniture.",
+    "t": "Práčka, chladnička і vysávač — побутова техніка, що працює від електрики, з магазину ELEKTRO. А **skriňa** (шафа) — це меблі."
+  },
+  "a2-u11-obchody.kedy-to-bude-hotove.en": {
+    "en": "When will it be ready?",
+    "t": "Коли це буде готово?"
+  },
+  "a2-u11-obchody.kedy-to-bude-hotove.note": {
+    "en": "**hotový** = ready, done. At the dry cleaner's: **Bude to hotové v piatok.** And the price: **Koľko to bude stáť?** = How much will it cost?",
+    "t": "**hotový** = готовий. У хімчистці: **Bude to hotové v piatok.** = Буде готово в п'ятницю. А про ціну: **Koľko to bude stáť?** = Скільки це коштуватиме?"
+  },
+  "a2-u11-obchody.choice-audio-kedy-hotove.question": {
+    "en": "Listen. Emma is at the dry cleaner's. Which reply fits?",
+    "t": "Послухайте. Емма в хімчистці. Яка відповідь підходить?"
+  },
+  "a2-u11-obchody.choice-audio-kedy-hotove.why": {
+    "en": "**Kedy?** asks when, so the reply names a time. Desať eur would answer Koľko to bude stáť?",
+    "t": "**Kedy?** питає «коли?», тож у відповіді має бути час. Desať eur відповідало б на Koľko to bude stáť?"
+  },
+  "a2-u11-obchody.fill-kolko-to-bude-stat.en": {
+    "en": "And how much will it cost?",
+    "t": "А скільки це коштуватиме?"
+  },
+  "a2-u11-obchody.fill-kolko-to-bude-stat.why": {
+    "en": "**To** (it) takes the on, ona, ono form: to **bude** stáť. Budem goes with ja, budú with oni.",
+    "t": "**To** (це) вимагає форми для on, ona, ono: to **bude** stáť. Budem — для ja, budú — для oni."
+  },
+  "a2-u11-obchody.speak-kedy-to-bude-hotove.en": {
+    "en": "When will it be ready?",
+    "t": "Коли це буде готово?"
+  },
+  "a2-u11-reklamacia.titleEn": {
+    "en": "Complaints and returns",
+    "t": "Скарги й повернення"
+  },
+  "a2-u11-reklamacia.reklamovat.en": {
+    "en": "to take back faulty goods, to make a complaint",
+    "t": "повернути несправний товар, поскаржитися на товар"
+  },
+  "a2-u11-reklamacia.reklamovat.note": {
+    "en": "Emma and Lucia's new mikrovlnka **nefunguje** after a week. The shop assistant asks **Ako vám môžem pomôcť?** (How can I help you?), and Emma says: Chcela by som ju reklamovať. The complaint is a **reklamácia**.",
+    "t": "Нова mikrovlnka Емми й Луції за тиждень **nefunguje** (не працює). Продавчиня питає **Ako vám môžem pomôcť?** (Чим можу вам допомогти?), і Емма каже: Chcela by som ju reklamovať. Така скарга — **reklamácia**, наша «рекламація»."
+  },
+  "a2-u11-reklamacia.fill-mikrovlnka-je-pokazena.en": {
+    "en": "The microwave doesn't work, it's broken.",
+    "t": "Мікрохвильовка не працює, вона зламана."
+  },
+  "a2-u11-reklamacia.fill-mikrovlnka-je-pokazena.why": {
+    "en": "Mikrovlnka is feminine, so the participle ends in **-á**, like an adjective: pokazen**á**.",
+    "t": "Mikrovlnka — жіночого роду, тож дієприкметник закінчується на **-á**, як прикметник: pokazen**á**, «зламана»."
+  },
+  "a2-u11-reklamacia.choice-audio-ako-vam-mozem.question": {
+    "en": "Listen. The shop assistant speaks to Emma. Which reply fits?",
+    "t": "Послухайте. Продавчиня звертається до Емми. Яка відповідь підходить?"
+  },
+  "a2-u11-reklamacia.choice-audio-ako-vam-mozem.why": {
+    "en": "The assistant asks how she can help, so Emma says what's wrong and what she wants. To je všetko answers Ešte niečo?",
+    "t": "Продавчиня питає, чим може допомогти, тож Емма каже, що не так і чого вона хоче. To je všetko — відповідь на Ešte niečo? (Ще щось?)"
+  },
+  "a2-u11-reklamacia.uctenka.en": {
+    "en": "receipt",
+    "t": "чек"
+  },
+  "a2-u11-reklamacia.uctenka.note": {
+    "en": "**Máte účtenku?** = Have you got the receipt? Many people say **bloček**. Emma has it: she bought the microwave **pred týždňom** (a week ago, like pred chvíľou).",
+    "t": "**Máte účtenku?** = У вас є чек? Багато хто каже **bloček**. Чек в Емми є: вона купила мікрохвильовку **pred týždňom** (тиждень тому, як pred chvíľou)."
+  },
+  "a2-u11-reklamacia.build-tu-je-uctenka.prompt": {
+    "en": "Emma: Here's the receipt, I bought it a week ago.",
+    "t": "Емма: Ось чек, я купила її тиждень тому."
+  },
+  "a2-u11-reklamacia.build-tu-je-uctenka.traps": {
+    "en": [
+      "After **tu je** comes the basic form, the subject: tu je **účtenka**. Účtenku is the object form, as in Máte účtenku?",
+      "Emma is a woman, so the past ends in **-la**: kúpi**la** som."
+    ],
+    "t": [
+      "Після **tu je** (ось) іде початкова форма, підмет: tu je **účtenka**. Účtenku — знахідний, як у Máte účtenku?",
+      "Емма — жінка, тож минулий час закінчується на **-la**: kúpi**la** som, «купила»."
+    ]
+  },
+  "a2-u11-reklamacia.zaruka.en": {
+    "en": "guarantee, warranty",
+    "t": "гарантія"
+  },
+  "a2-u11-reklamacia.zaruka.note": {
+    "en": "**Je to ešte v záruke.** = It's still under guarantee. In Slovakia it's usually **dva roky**, two years.",
+    "t": "**Je to ešte v záruke.** = Це ще на гарантії. У Словаччині гарантія зазвичай **dva roky**, два роки."
+  },
+  "a2-u11-reklamacia.fill-mikrovlnka-je-v-zaruke.en": {
+    "en": "The microwave is still under guarantee, we'll exchange it for you.",
+    "t": "Мікрохвильовка ще на гарантії, ми вам її обміняємо."
+  },
+  "a2-u11-reklamacia.fill-mikrovlnka-je-v-zaruke.why": {
+    "en": "**V** saying where takes the locative: záruka → v záruk**e**, like škola → v škole.",
+    "t": "**V** на питання «де?» вимагає місцевого відмінка: záruka → v záruk**e**, як škola → v škole."
+  },
+  "a2-u11-reklamacia.vratit-peniaze.en": {
+    "en": "to give a refund, to give money back",
+    "t": "повернути гроші"
+  },
+  "a2-u11-reklamacia.vratit-peniaze.note": {
+    "en": "You know vrátiť knihu (to give a book back). The assistant: **Môžeme vám vrátiť peniaze**, or exchange it for a new one: vymeniť (unit 3).",
+    "t": "Ви знаєте vrátiť knihu (повернути книжку). Продавчиня: **Môžeme vám vrátiť peniaze** (Можемо повернути вам гроші), або обміняти товар на новий: vymeniť (розділ 3)."
+  },
+  "a2-u11-reklamacia.choice-radsej-by-som-ju.question": {
+    "en": "Emma would rather have a new microwave than her money back. What does she say?",
+    "t": "Емма воліє отримати нову мікрохвильовку, а не гроші. Що вона каже?"
+  },
+  "a2-u11-reklamacia.choice-radsej-by-som-ju.why": {
+    "en": "**Vymeniť** is to exchange: she gets a new one. Vrátiť peniaze is a refund, and Je ešte v záruke is what the shop says.",
+    "t": "**Vymeniť** — обміняти: вона отримає нову. Vrátiť peniaze — повернення грошей, а Je ešte v záruke каже магазин."
+  },
+  "a2-u11-reklamacia.build-vratime-vam-peniaze.prompt": {
+    "en": "The shop assistant: We'll give you your money back.",
+    "t": "Продавчиня: Ми повернемо вам гроші."
+  },
+  "a2-u11-reklamacia.build-vratime-vam-peniaze.traps": {
+    "en": [
+      "The assistant speaks for the shop, my (we), so the verb ends in **-me**: vráti**me**.",
+      "A shop assistant says vy to a customer, so the to-whom form is **vám**. Ti is for a friend."
+    ],
+    "t": [
+      "Продавчиня говорить від імені магазину, my (ми), тож дієслово закінчується на **-me**: vráti**me**, «повернемо».",
+      "Продавець звертається до покупця на vy, тож давальний відмінок — **vám**, «вам». Ti («тобі») — для друга."
+    ]
+  },
+  "a2-u11-reklamacia.stazovat-sa.en": {
+    "en": "to complain",
+    "t": "скаржитися"
+  },
+  "a2-u11-reklamacia.stazovat-sa.note": {
+    "en": "**sťažovať sa na** + the object form, like čakať na: Sťažujem sa na hluk. (**hluk** = noise, from hlučný). It goes like študovať: sťažujem sa, sťažuješ sa…",
+    "t": "**sťažovať sa na** + знахідний відмінок, як čakať na і як наше «скаржитися на»: Sťažujem sa na hluk. (**hluk** = шум, від hlučný). Відмінюється як študovať: sťažujem sa, sťažuješ sa…"
+  },
+  "a2-u11-reklamacia.fill-marek-sa-stazuje.en": {
+    "en": "Marek is always complaining about the traffic in the centre.",
+    "t": "Марек постійно скаржиться на дорожній рух у центрі."
+  },
+  "a2-u11-reklamacia.fill-marek-sa-stazuje.why": {
+    "en": "**Sťažovať sa na** takes the object form, like čakať na: doprava → na doprav**u**.",
+    "t": "**Sťažovať sa na** вимагає знахідного, як čakať na і як наше «скаржитися на що»: doprava → na doprav**u**."
+  },
+  "a2-u11-reklamacia.spokojny.en": {
+    "en": "satisfied, happy (with something)",
+    "t": "задоволений (чимось)"
+  },
+  "a2-u11-reklamacia.spokojny.note": {
+    "en": "**spokojný s** + the instrumental, as in káva s mliekom: Som spokojná s novou mikrovlnkou. Not satisfied: **nespokojný**.",
+    "t": "**spokojný s** + орудний, як káva s mliekom: Som spokojná s novou mikrovlnkou. = Я задоволена новою мікрохвильовкою (у нас без прийменника). Незадоволений — **nespokojný**."
+  },
+  "a2-u11-reklamacia.fill-si-spokojna-s-novou.en": {
+    "en": "Emma, are you happy with the new microwave?",
+    "t": "Еммо, ти задоволена новою мікрохвильовкою?"
+  },
+  "a2-u11-reklamacia.fill-si-spokojna-s-novou.why": {
+    "en": "After **s**, a feminine adjective ends in **-ou**, like its noun: s nov**ou** mikrovlnk**ou**.",
+    "t": "Після **s** прикметник жіночого роду закінчується на **-ou**, як і його іменник: s nov**ou** mikrovlnk**ou**, як наше «новою мікрохвильовкою»."
+  },
+  "a2-u11-reklamacia.nie-je-za-co.en": {
+    "en": "You're welcome. / Don't mention it.",
+    "t": "Нема за що. / Будь ласка."
+  },
+  "a2-u11-reklamacia.nie-je-za-co.note": {
+    "en": "The answer to ďakujem, like prosím. To turn down an offer politely: **Ďakujem, neprosím si.** = No, thank you.",
+    "t": "Відповідь на ďakujem, як prosím, і зовсім як наше «нема за що». Щоб ввічливо відмовитися від пропозиції: **Ďakujem, neprosím si.** = Дякую, не треба."
+  },
+  "a2-u11-reklamacia.choice-audio-prosite-si-tasku.question": {
+    "en": "Listen. The cashier offers Emma something she doesn't want. What does she say?",
+    "t": "Послухайте. Касир пропонує Еммі те, чого їй не треба. Що вона каже?"
+  },
+  "a2-u11-reklamacia.choice-audio-prosite-si-tasku.why": {
+    "en": "**Prosíte si…?** offers something, and the polite no is **neprosím si**. Nie je za čo answers a thank-you.",
+    "t": "**Prosíte si…?** — це пропозиція, а ввічлива відмова — **neprosím si**. Nie je za čo — відповідь на подяку."
+  },
+  "a2-u11-reklamacia.choice-audio-dakujem-pekne.question": {
+    "en": "Listen. Emma thanks the shop assistant. What does the assistant answer?",
+    "t": "Послухайте. Емма дякує продавчині. Що та відповідає?"
+  },
+  "a2-u11-reklamacia.choice-audio-dakujem-pekne.why": {
+    "en": "**Nie je za čo** answers a thank-you, like prosím. Neprosím si turns down an offer.",
+    "t": "**Nie je za čo** — відповідь на подяку, як prosím. Neprosím si — відмова від пропозиції."
+  },
+  "a2-u11-reklamacia.speak-chcela-by-som-ju.en": {
+    "en": "I'd like to take it back, it's faulty.",
+    "t": "Я хотіла б її повернути, вона несправна."
+  },
+  "a2-u11-citanie-v-obchode.titleEn": {
+    "en": "The phone doesn't work",
+    "t": "Телефон не працює"
+  },
+  "a2-u11-citanie-v-obchode.read-mobil-nefunguje.questions": {
+    "en": [
+      "What's wrong with Tomáš's phone?",
+      "Will Tomáš pay a hundred euros for the repair?",
+      "When will Tomáš's phone be ready?",
+      "Why does the shop lend Tomáš a phone?",
+      "When Tomáš collects his phone, will he have to bring something back?"
+    ],
+    "t": [
+      "Що не так із телефоном Томаша?",
+      "Томаш заплатить сто євро за ремонт?",
+      "Коли телефон Томаша буде готовий?",
+      "Чому магазин позичає Томашеві телефон?",
+      "Коли Томаш прийде по свій телефон, чи доведеться йому щось повернути?"
+    ]
+  },
+  "a2-u11-citanie-v-obchode.read-mobil-nefunguje.questions.0.options": {
+    "en": [
+      "He can't hear people who call him.",
+      "He can't hear music on it.",
+      "He dropped it."
+    ],
+    "t": [
+      "Він не чує людей, які йому телефонують.",
+      "Він не чує на ньому музики.",
+      "Він його впустив."
+    ]
+  },
+  "a2-u11-citanie-v-obchode.read-mobil-nefunguje.questions.2.options": {
+    "en": [
+      "next Tuesday",
+      "this Friday",
+      "in a month"
+    ],
+    "t": [
+      "наступного вівторка",
+      "цієї п'ятниці",
+      "через місяць"
+    ]
+  },
+  "a2-u11-citanie-v-obchode.read-mobil-nefunguje.questions.3.options": {
+    "en": [
+      "He can't work for a week without one.",
+      "He dropped his own phone.",
+      "He paid a hundred euros for it."
+    ],
+    "t": [
+      "Без телефону він тиждень не зможе працювати.",
+      "Він упустив свій телефон.",
+      "Він заплатив за нього сто євро."
+    ]
+  },
+  "a2-u11-nazory.titleEn": {
+    "en": "I agree with you",
+    "t": "Погоджуюся з тобою"
+  },
+  "a2-u11-nazory.suhlasim-s-tebou.en": {
+    "en": "I agree with you.",
+    "t": "Я з тобою погоджуюся."
+  },
+  "a2-u11-nazory.suhlasim-s-tebou.note": {
+    "en": "From **súhlasiť s** (to agree with) + the with form: súhlasím **s vami**, s Luciou, **s tým** (with that). The opposite: **Nesúhlasím.**",
+    "t": "Від **súhlasiť s** (погоджуватися з) + орудний відмінок, як і в нас: súhlasím **s vami** (з вами), s Luciou, **s tým** (з цим). Протилежне: **Nesúhlasím.**"
+  },
+  "a2-u11-nazory.mas-pravdu.en": {
+    "en": "You're right.",
+    "t": "Ти маєш рацію."
+  },
+  "a2-u11-nazory.mas-pravdu.note": {
+    "en": "**pravda** = the truth: **To je pravda.** = That's true. To vy: **Máte pravdu.** The opposite: **Nemáš pravdu.** = You're wrong.",
+    "t": "**pravda** = правда, тож дослівно «маєш правду»: **To je pravda.** = Це правда. До vy: **Máte pravdu.** Протилежне: **Nemáš pravdu.** = Ти помиляєшся."
+  },
+  "a2-u11-nazory.fill-lucia-suhlasim-s-tebou.en": {
+    "en": "Lucia, I agree with you!",
+    "t": "Луціє, я з тобою погоджуюся!"
+  },
+  "a2-u11-nazory.fill-lucia-suhlasim-s-tebou.why": {
+    "en": "**Súhlasiť s** takes the with form (the instrumental): s **tebou**, as in Ideš so mnou?",
+    "t": "**Súhlasiť s** вимагає орудного: s **tebou**, «з тобою», як у Ideš so mnou?"
+  },
+  "a2-u11-nazory.choice-listky-su-drahe.question": {
+    "en": "Lucia says the cinema tickets are expensive. Emma thinks so too. What does she say?",
+    "t": "Луція каже, що квитки в кіно дорогі. Емма теж так думає. Що вона каже?"
+  },
+  "a2-u11-nazory.fill-suhlasim-s-vami.en": {
+    "en": "Mrs Horváthová, I agree with you.",
+    "t": "Пані Горватова, я з вами погоджуюся."
+  },
+  "a2-u11-nazory.fill-suhlasim-s-vami.why": {
+    "en": "You call pani Horváthová vy, and **s** takes the with form: s **vami**. Vás is the object form.",
+    "t": "До пані Горватової ви звертаєтеся на vy, а **s** вимагає орудного: s **vami**, «з вами». Vás — знахідний."
+  },
+  "a2-u11-nazory.nemyslim-si-to.en": {
+    "en": "I don't think so.",
+    "t": "Я так не думаю."
+  },
+  "a2-u11-nazory.nemyslim-si-to.note": {
+    "en": "You know **Myslím si, že…** (I think that…). To agree: **Aj ja si to myslím.** = I think so too.",
+    "t": "Ви знаєте **Myslím si, že…** (Я думаю, що…). Щоб погодитися: **Aj ja si to myslím.** = Я теж так думаю."
+  },
+  "a2-u11-nazory.build-nemyslim-si-to.prompt": {
+    "en": "I don't think so. In my opinion, the film was fun.",
+    "t": "Я так не думаю. На мою думку, фільм був веселий."
+  },
+  "a2-u11-nazory.build-nemyslim-si-to.traps": {
+    "en": [
+      "**Myslieť si** goes with si: nemyslím **si** to.",
+      "Film is masculine, so the adjective ends in **-ý**: zábavn**ý**."
+    ],
+    "t": [
+      "**Myslieť si** вживається із si: nemyslím **si** to.",
+      "Film — чоловічого роду, тож прикметник закінчується на **-ý**: zábavn**ý**."
+    ]
+  },
+  "a2-u11-nazory.je-mi-to-jedno.en": {
+    "en": "I don't mind. / It's all the same to me.",
+    "t": "Мені однаково. / Мені все одно."
+  },
+  "a2-u11-nazory.je-mi-to-jedno.note": {
+    "en": "Kino, alebo divadlo? – **Je mi to jedno.** Said sharply, it means “I don't care”.",
+    "t": "Kino, alebo divadlo? – **Je mi to jedno.** (Кіно чи театр? – Мені однаково.) Сказане різко, це означає «мені байдуже»."
+  },
+  "a2-u11-nazory.choice-pojdeme-na-vylet.question": {
+    "en": "Marek asks Tomáš about Saturday. Which reply fits?",
+    "t": "Марек питає Томаша про суботу. Яка відповідь підходить?"
+  },
+  "a2-u11-nazory.bavi-ma-to.en": {
+    "en": "I enjoy it. / It's fun for me.",
+    "t": "Мені це подобається. / Мені це цікаво."
+  },
+  "a2-u11-nazory.bavi-ma-to.note": {
+    "en": "From **baviť**, which works like Bolí ma hlava: Baví **ma** futbal. = I enjoy football. **Nebaví** ma to. = I don't enjoy it.",
+    "t": "Від **baviť**, яке працює як Bolí ma hlava: Baví **ma** futbal. = Мені подобається футбол (дослівно «футбол мене розважає»). **Nebaví** ma to. = Мені це нецікаво."
+  },
+  "a2-u11-nazory.fill-bavi-ta-fotografovanie.en": {
+    "en": "Lucia, do you enjoy photography?",
+    "t": "Луціє, тобі подобається фотографувати?"
+  },
+  "a2-u11-nazory.fill-bavi-ta-fotografovanie.why": {
+    "en": "**Baviť** works like bolieť: the person is the object, so the short form **ťa**. Ti goes with páči sa: páči sa ti.",
+    "t": "**Baviť** працює як bolieť: людина — це додаток, тож коротка форма знахідного **ťa**, «тебе». Ti («тобі») — з páči sa: páči sa ti."
+  },
+  "a2-u11-nazory.fill-mareka-bavi-varenie.en": {
+    "en": "Marek enjoys cooking, but Lucia doesn't.",
+    "t": "Марекові подобається готувати, а Луції — ні."
+  },
+  "a2-u11-nazory.fill-mareka-bavi-varenie.why": {
+    "en": "With **baviť** the person who enjoys it is the object, so a man adds **-a**: **Mareka** baví…, and Lucia becomes Luciu.",
+    "t": "З **baviť** той, кому подобається, — додаток (знахідний), тож чоловіче ім'я додає **-a**: **Mareka** baví…, а Lucia стає Luciu."
+  },
+  "a2-u11-nazory.oblubeny.en": {
+    "en": "favourite",
+    "t": "улюблений"
+  },
+  "a2-u11-nazory.oblubeny.note": {
+    "en": "Aký je tvoj **obľúbený** film? = What's your favourite film? It changes like pekný: obľúbená, obľúbené.",
+    "t": "Aký je tvoj **obľúbený** film? = Який твій улюблений фільм? Змінюється як pekný: obľúbená, obľúbené."
+  },
+  "a2-u11-nazory.fill-moja-oblubena-kaviaren.en": {
+    "en": "Tomáš, this is my favourite café.",
+    "t": "Томаше, це моя улюблена кав'ярня."
+  },
+  "a2-u11-nazory.fill-moja-oblubena-kaviaren.why": {
+    "en": "Kaviareň is feminine (moja), so the adjective ends in **-á**: obľúben**á**.",
+    "t": "Kaviareň — жіночого роду (moja), тож прикметник закінчується на **-á**: obľúben**á**."
+  },
+  "a2-u11-nazory.grammar-agree-disagree.title": {
+    "en": "Agree, disagree, and say why",
+    "t": "Погодитися, заперечити й пояснити чому"
+  },
+  "a2-u11-nazory.grammar-agree-disagree.body": {
+    "en": [
+      "In the oral exam and in an e-mail, a bare áno or nie is too little. Say what you think, then why: **Podľa mňa**…, **pretože**…",
+      "To disagree politely, first agree with one thing, then add your view with **ale**: **To je pravda, ale**…"
+    ],
+    "t": [
+      "На усному іспиті й у листі самого áno чи nie замало. Скажіть, що ви думаєте, а потім чому: **Podľa mňa**… (на мою думку), **pretože**… (тому що).",
+      "Щоб ввічливо не погодитися, спершу погодьтеся з чимось одним, а тоді додайте свою думку через **ale**: **To je pravda, ale**… (Це правда, але…)"
+    ]
+  },
+  "a2-u11-nazory.grammar-agree-disagree.table.head": {
+    "en": [
+      "agree",
+      "disagree"
+    ],
+    "t": [
+      "згода",
+      "незгода"
+    ]
+  },
+  "a2-u11-nazory.grammar-agree-disagree.table.rows": {
+    "en": [
+      [
+        "Máš pravdu.",
+        "Nemáš pravdu."
+      ],
+      [
+        "Súhlasím s tebou.",
+        "Nesúhlasím s tebou."
+      ],
+      [
+        "Aj ja si to myslím.",
+        "Nemyslím si to."
+      ],
+      [
+        "To je pravda.",
+        "To nie je pravda."
+      ]
+    ],
+    "t": [
+      [
+        "Máš pravdu.",
+        "Nemáš pravdu."
+      ],
+      [
+        "Súhlasím s tebou.",
+        "Nesúhlasím s tebou."
+      ],
+      [
+        "Aj ja si to myslím.",
+        "Nemyslím si to."
+      ],
+      [
+        "To je pravda.",
+        "To nie je pravda."
+      ]
+    ]
+  },
+  "a2-u11-nazory.grammar-agree-disagree.examples": {
+    "en": [
+      "I think it's a good film, because it's fun.",
+      "That's true, but the coffee there is expensive."
+    ],
+    "t": [
+      "На мою думку, це добрий фільм, бо він веселий.",
+      "Це правда, але кава там дорога."
+    ]
+  },
+  "a2-u11-nazory.choice-to-je-pravda-ale.question": {
+    "en": "Tomáš says Emma's favourite café is expensive. Emma agrees, but she still likes it. What does she say?",
+    "t": "Томаш каже, що улюблена кав'ярня Емми дорога. Емма погоджується, але кав'ярня їй однаково подобається. Що вона каже?"
+  },
+  "a2-u11-nazory.choice-to-je-pravda-ale.why": {
+    "en": "**To je pravda, ale…** agrees first, then adds what you think. Nemáš pravdu would say he's wrong.",
+    "t": "**To je pravda, ale…** спершу погоджується, а тоді додає вашу думку. Nemáš pravdu означало б, що він помиляється."
+  },
+  "a2-u11-nazory.build-nesuhlasim-s-tym.prompt": {
+    "en": "I don't agree with that, it's going to rain on Saturday.",
+    "t": "Я з цим не погоджуюся, у суботу буде дощ."
+  },
+  "a2-u11-nazory.build-nesuhlasim-s-tym.traps": {
+    "en": [
+      "After **s**, to takes the with form, like an adjective: s **tým**, as in s dobrým kamarátom.",
+      "Saturday is still to come, so the future: bude **pršať**. Pršalo is the past."
+    ],
+    "t": [
+      "Після **s** слово to стоїть в орудному, як прикметник: s **tým**, «з цим», як s dobrým kamarátom.",
+      "Субота ще попереду, тож майбутній час: bude **pršať**. Pršalo — минулий."
+    ]
+  },
+  "a2-u11-nazory.speak-mas-pravdu-suhlasim.en": {
+    "en": "You're right, I agree with you.",
+    "t": "Ти маєш рацію, я з тобою погоджуюся."
+  },
+  "a2-u11-online.titleEn": {
+    "en": "Phone and internet",
+    "t": "Телефон та інтернет"
+  },
+  "a2-u11-online.heslo.en": {
+    "en": "password",
+    "t": "пароль"
+  },
+  "a2-u11-online.heslo.note": {
+    "en": "Emma can't log in: **Zabudla som heslo.** = I've forgotten my password. In a café you ask: **Aké je heslo na wifi?**",
+    "t": "Емма не може увійти: **Zabudla som heslo.** = Я забула пароль. У кав'ярні питають: **Aké je heslo na wifi?** (Який пароль від вайфаю?)"
+  },
+  "a2-u11-online.prihlasit-sa-odhlasit-sa.en": {
+    "en": "to log in – to log out",
+    "t": "увійти – вийти (з акаунта)"
+  },
+  "a2-u11-online.prihlasit-sa-odhlasit-sa.note": {
+    "en": "You know prihlásiť sa na seminár (to sign up). Online it's to log in: prihlásiť sa **do aplikácie** (into an app). Out again: odhlásiť sa.",
+    "t": "Ви знаєте prihlásiť sa na seminár (записатися на семінар). В інтернеті це «увійти»: prihlásiť sa **do aplikácie** (у застосунок). А вийти — odhlásiť sa."
+  },
+  "a2-u11-online.build-nemozem-sa-prihlasit.prompt": {
+    "en": "Emma: I can't log in, I've forgotten my password.",
+    "t": "Емма: Я не можу увійти, я забула пароль."
+  },
+  "a2-u11-online.build-nemozem-sa-prihlasit.traps": {
+    "en": [
+      "Emma is a woman, so the past ends in **-la**: zabud**la**, like stretnúť → stretla.",
+      "Logging in is **prihlásiť sa**, with sa: nemôžem **sa** prihlásiť."
+    ],
+    "t": [
+      "Емма — жінка, тож минулий час закінчується на **-la**: zabud**la**, як stretnúť → stretla.",
+      "Увійти — це **prihlásiť sa**, із sa: nemôžem **sa** prihlásiť."
+    ]
+  },
+  "a2-u11-online.choice-heslo-na-wifi.question": {
+    "en": "Emma is in a café and wants to go online on her laptop. What does she ask?",
+    "t": "Емма в кав'ярні й хоче вийти в інтернет зі свого ноутбука. Що вона питає?"
+  },
+  "a2-u11-online.fill-nezabudni-sa-odhlasit.en": {
+    "en": "Emma, it's a library computer, don't forget to log out!",
+    "t": "Еммо, це комп'ютер у бібліотеці, не забудь вийти з акаунта!"
+  },
+  "a2-u11-online.fill-nezabudni-sa-odhlasit.why": {
+    "en": "Leaving is **odhlásiť sa**. Prihlásiť sa is getting in, and vrátiť sa is coming back.",
+    "t": "Вийти — це **odhlásiť sa**. Prihlásiť sa — увійти, а vrátiť sa — повернутися."
+  },
+  "a2-u11-online.stiahnut-si-aplikaciu.en": {
+    "en": "to download an app",
+    "t": "завантажити застосунок"
+  },
+  "a2-u11-online.stiahnut-si-aplikaciu.note": {
+    "en": "**stiahnuť** (stiahnem, stiahol) = to download. You saw **aplikácia** in unit 4: Lucia checks the timetable v aplikácii. Many apps are zadarmo (free).",
+    "t": "**stiahnuť** (stiahnem, stiahol) = завантажити. **aplikácia** ви бачили в розділі 4: Луція дивиться розклад v aplikácii. Багато застосунків — zadarmo (безкоштовні)."
+  },
+  "a2-u11-online.fill-lucia-si-stiahla.en": {
+    "en": "Lucia has downloaded an app with the train timetable.",
+    "t": "Луція завантажила застосунок із розкладом поїздів."
+  },
+  "a2-u11-online.fill-lucia-si-stiahla.why": {
+    "en": "Lucia is a woman, so the past ends in **-la**. Like zabudnúť → zabudla, stiahnuť drops -núť: stiah**la**.",
+    "t": "Луція — жінка, тож минулий час закінчується на **-la**. Як zabudnúť → zabudla, у stiahnuť відпадає -núť: stiah**la**."
+  },
+  "a2-u11-online.sledovat-a-zdielat.en": {
+    "en": "to follow and to share (online)",
+    "t": "стежити й ділитися (в інтернеті)"
+  },
+  "a2-u11-online.sledovat-a-zdielat.note": {
+    "en": "**sledovať** goes like študovať (sledujem), **zdieľať** like volať (zdieľam). Marek zdieľa **video**, and Lucia writes a **komentár** under it. Sledovať is also to watch: sledovať správy.",
+    "t": "**sledovať** відмінюється як študovať (sledujem), **zdieľať** — як volať (zdieľam). Marek zdieľa **video** (Марек ділиться відео), а Луція пише під ним **komentár** (коментар). Sledovať — це ще й дивитися: sledovať správy (дивитися новини)."
+  },
+  "a2-u11-online.fill-lucia-sleduje-mareka.en": {
+    "en": "Lucia follows Marek on social media.",
+    "t": "Луція стежить за Мареком у соцмережах."
+  },
+  "a2-u11-online.fill-lucia-sleduje-mareka.why": {
+    "en": "Marek is the one Lucia follows, the object, and a man's name adds **-a**: Marek**a**.",
+    "t": "Марек — той, за ким стежить Луція, тобто додаток. У словацькій тут знахідний без прийменника, і чоловіче ім'я додає **-a**: Marek**a**."
+  },
+  "a2-u11-online.choice-marek-zdielal-video.question": {
+    "en": "What did Marek do?",
+    "t": "Що зробив Марек?"
+  },
+  "a2-u11-online.choice-marek-zdielal-video.options": {
+    "en": [
+      "He shared a video with a recipe for sauerkraut soup.",
+      "He watched a video about sauerkraut soup.",
+      "He downloaded an app with recipes."
+    ],
+    "t": [
+      "Він поширив відео з рецептом капусняку.",
+      "Він подивився відео про капусняк.",
+      "Він завантажив застосунок із рецептами."
+    ]
+  },
+  "a2-u11-online.posli-mi-odkaz.en": {
+    "en": "Send me the link.",
+    "t": "Надішли мені посилання."
+  },
+  "a2-u11-online.posli-mi-odkaz.note": {
+    "en": "You know odkaz as a message (Nechaj mi odkaz). Online it's a link too: **odkaz na video** = a link to the video.",
+    "t": "Ви знаєте odkaz як повідомлення (Nechaj mi odkaz). В інтернеті це ще й посилання: **odkaz na video** = посилання на відео."
+  },
+  "a2-u11-online.build-posli-mi-odkaz-na-video.prompt": {
+    "en": "Lucia to Marek: Send me the link to the video!",
+    "t": "Луція Марекові: Надішли мені посилання на відео!"
+  },
+  "a2-u11-online.build-posli-mi-odkaz-na-video.traps": {
+    "en": [
+      "Lucia talks to her brother (ty), so the command has no -te: **Pošli**.",
+      "The link goes to her, so it's the to-whom form: pošli **mi**. Ma is the object form."
+    ],
+    "t": [
+      "Луція говорить із братом (ty), тож наказова форма без -te: **Pošli**, «надішли».",
+      "Посилання надсилають їй, тож давальний: pošli **mi**, «мені». Ma — знахідний («мене»)."
+    ]
+  },
+  "a2-u11-online.nabit-mobil.en": {
+    "en": "to charge your phone",
+    "t": "зарядити телефон"
+  },
+  "a2-u11-online.nabit-mobil.note": {
+    "en": "nabijem, nabiješ… You know nabitý and vybitý from unit 9. The charger is a **nabíjačka**: Požičiaš mi nabíjačku?",
+    "t": "nabijem, nabiješ… Слова nabitý і vybitý ви знаєте з розділу 9. Зарядка — **nabíjačka**: Požičiaš mi nabíjačku? (Позичиш мені зарядку?)"
+  },
+  "a2-u11-online.grammar-sa-mi.title": {
+    "en": "It went wrong on me: sa mi",
+    "t": "У мене зламалося: sa mi"
+  },
+  "a2-u11-online.grammar-sa-mi.body": {
+    "en": [
+      "Things that break or run out by themselves take **sa**, like pokaziť sa (unit 4): Mobil **sa** vybil. = The phone has died.",
+      "Add mi, ti, mu, jej, nám… for the person it happens to, right after sa. The verb still agrees with the thing: Pokazil**a** **sa mi** práčka."
+    ],
+    "t": [
+      "Те, що ламається чи розряджається само собою, вживається з **sa**, як наше «-ся» і як pokaziť sa (розділ 4): Mobil **sa** vybil. = Телефон розрядився.",
+      "Щоб сказати, з ким це сталося, додайте mi, ti, mu, jej, nám… одразу після sa. Дієслово однаково узгоджується з річчю: Pokazil**a** **sa mi** práčka. = У мене зламалася пральна машина."
+    ]
+  },
+  "a2-u11-online.grammar-sa-mi.table.head": {
+    "en": [
+      "it happened",
+      "it happened to me (us)"
+    ],
+    "t": [
+      "це сталося",
+      "це сталося в мене (у нас)"
+    ]
+  },
+  "a2-u11-online.grammar-sa-mi.table.rows": {
+    "en": [
+      [
+        "Mobil sa vybil.",
+        "Mobil **sa mi** vybil."
+      ],
+      [
+        "Počítač sa pokazil.",
+        "Počítač **sa mi** pokazil."
+      ],
+      [
+        "Mikrovlnka sa pokazila.",
+        "Mikrovlnka **sa nám** pokazila."
+      ]
+    ],
+    "t": [
+      [
+        "Mobil sa vybil.",
+        "Mobil **sa mi** vybil."
+      ],
+      [
+        "Počítač sa pokazil.",
+        "Počítač **sa mi** pokazil."
+      ],
+      [
+        "Mikrovlnka sa pokazila.",
+        "Mikrovlnka **sa nám** pokazila."
+      ]
+    ]
+  },
+  "a2-u11-online.grammar-sa-mi.examples": {
+    "en": [
+      "My phone's died, I'll call you later.",
+      "Tomáš's computer has broken down."
+    ],
+    "t": [
+      "У мене розрядився телефон, я тобі передзвоню пізніше.",
+      "У Томаша зламався комп'ютер."
+    ]
+  },
+  "a2-u11-online.choice-audio-nabijacka.question": {
+    "en": "Listen to Lucia's message. What does she want Emma to do?",
+    "t": "Послухайте повідомлення від Луції. Про що вона просить Емму?"
+  },
+  "a2-u11-online.choice-audio-nabijacka.options": {
+    "en": [
+      "Bring her charger to the library.",
+      "Charge Lucia's phone at home.",
+      "Call her at the library."
+    ],
+    "t": [
+      "Принести їй зарядку в бібліотеку.",
+      "Зарядити телефон Луції вдома.",
+      "Зателефонувати їй у бібліотеку."
+    ]
+  },
+  "a2-u11-online.fill-pokazil-sa-mi-pocitac.en": {
+    "en": "Emma, my computer has broken down. Will you lend me your laptop?",
+    "t": "Еммо, у мене зламався комп'ютер. Позичиш мені ноутбук?"
+  },
+  "a2-u11-online.fill-pokazil-sa-mi-pocitac.why": {
+    "en": "The person it happens to takes the to-whom form, right after sa: pokazil sa **mi** počítač. Ma is the object form.",
+    "t": "Той, з ким це сталося, стоїть у давальному, одразу після sa: pokazil sa **mi** počítač, «мені». Ma — знахідний."
+  },
+  "a2-u11-online.match-heslo.pairs": {
+    "en": [
+      "password",
+      "link",
+      "charger",
+      "comment",
+      "app"
+    ],
+    "t": [
+      "пароль",
+      "посилання",
+      "зарядка",
+      "коментар",
+      "застосунок"
+    ]
+  },
+  "a2-u11-online.speak-vybil-sa-mi-mobil.en": {
+    "en": "My phone's died.",
+    "t": "У мене розрядився телефон."
+  },
+  "a2-u11-citanie-cez-vikend.titleEn": {
+    "en": "A present for Mum",
+    "t": "Подарунок для мами"
+  },
+  "a2-u11-citanie-cez-vikend.read-darcek-pre-mamu.questions": {
+    "en": [
+      "What will Lucia and Marek give their mum?",
+      "Will their mum go to the concert on her birthday?",
+      "Who will buy the tickets?",
+      "Would the bus get them to Žilina in time for lunch?",
+      "How will they go to Žilina in the end?"
+    ],
+    "t": [
+      "Що Луція й Марек подарують мамі?",
+      "Мама піде на концерт у свій день народження?",
+      "Хто купить квитки?",
+      "Чи встигли б вони автобусом до Жиліни на обід?",
+      "Як вони зрештою поїдуть до Жиліни?"
+    ]
+  },
+  "a2-u11-citanie-cez-vikend.read-darcek-pre-mamu.questions.0.options": {
+    "en": [
+      "concert tickets",
+      "a book",
+      "a bouquet"
+    ],
+    "t": [
+      "квитки на концерт",
+      "книжку",
+      "букет"
+    ]
+  },
+  "a2-u11-citanie-cez-vikend.read-darcek-pre-mamu.questions.2.options": {
+    "en": [
+      "Marek",
+      "Lucia, who had the idea",
+      "their grandma"
+    ],
+    "t": [
+      "Марек",
+      "Луція, якій спала на думку ця ідея",
+      "їхня бабуся"
+    ]
+  },
+  "a2-u11-citanie-cez-vikend.read-darcek-pre-mamu.questions.4.options": {
+    "en": [
+      "by train on Sunday at eight",
+      "by bus on Sunday at ten",
+      "by train on Saturday morning"
+    ],
+    "t": [
+      "поїздом у неділю о восьмій",
+      "автобусом у неділю о десятій",
+      "поїздом у суботу вранці"
+    ]
+  },
+  "a2-u11-otazky.titleEn": {
+    "en": "Asking about a detail",
+    "t": "Запитання до деталі"
+  },
+  "a2-u11-otazky.grammar-odkedy-dokedy.title": {
+    "en": "Since when? Until when? How long?",
+    "t": "Відколи? Доки? Як довго?"
+  },
+  "a2-u11-otazky.grammar-odkedy-dokedy.body": {
+    "en": [
+      "**Odkedy?** (since when?) is answered with **od** + the genitive: od septembra. **Dokedy?** (until when?) with **do**: do piatku. **Ako dlho?** (how long?) with a stretch of time: dva roky, hodinu.",
+      "Something that started earlier and still goes on is in the present in Slovak: Bývam tu **od** septembra. = I've lived here since September."
+    ],
+    "t": [
+      "На **Odkedy?** (відколи? з якого часу?) відповідають **od** + родовий: od septembra (з вересня). На **Dokedy?** (доки? до якого часу?) — **do**: do piatku (до п'ятниці). На **Ako dlho?** (як довго?) — проміжком часу: dva roky, hodinu.",
+      "Те, що почалося раніше й триває досі, у словацькій стоїть у теперішньому часі, як і в нас: Bývam tu **od** septembra. = Я живу тут з вересня."
+    ]
+  },
+  "a2-u11-otazky.grammar-odkedy-dokedy.table.head": {
+    "en": [
+      "question",
+      "answer"
+    ],
+    "t": [
+      "запитання",
+      "відповідь"
+    ]
+  },
+  "a2-u11-otazky.grammar-odkedy-dokedy.table.rows": {
+    "en": [
+      [
+        "**Odkedy** tu bývaš?",
+        "**Od** marca."
+      ],
+      [
+        "**Dokedy** budeš v Dubline?",
+        "**Do** nedele."
+      ],
+      [
+        "**Ako dlho** trvá film?",
+        "Dve hodiny."
+      ],
+      [
+        "**Ako často** chodíš plávať?",
+        "Dvakrát týždenne."
+      ]
+    ],
+    "t": [
+      [
+        "**Odkedy** tu bývaš?",
+        "**Od** marca."
+      ],
+      [
+        "**Dokedy** budeš v Dubline?",
+        "**Do** nedele."
+      ],
+      [
+        "**Ako dlho** trvá film?",
+        "Dve hodiny."
+      ],
+      [
+        "**Ako často** chodíš plávať?",
+        "Dvakrát týždenne."
+      ]
+    ]
+  },
+  "a2-u11-otazky.grammar-odkedy-dokedy.examples": {
+    "en": [
+      "How long have you worked at the company? – Since January.",
+      "I've been learning Slovak for two years."
+    ],
+    "t": [
+      "Відколи ти працюєш у фірмі? – З січня.",
+      "Я вчу словацьку вже два роки."
+    ]
+  },
+  "a2-u11-otazky.choice-lucia-pise-od-septembra.question": {
+    "en": "Which question asks about the part in bold?",
+    "t": "Яке запитання ставлять до виділеної частини?"
+  },
+  "a2-u11-otazky.choice-lucia-pise-od-septembra.why": {
+    "en": "**Od** + a time says since when, so the question is **Odkedy?** Do + a time would answer Dokedy?",
+    "t": "**Od** + час каже, відколи, тож запитання — **Odkedy?** Do + час відповідає на Dokedy?"
+  },
+  "a2-u11-otazky.fill-dokedy-je-otvorena.en": {
+    "en": "How late is the library open? – Until eight in the evening.",
+    "t": "До котрої працює бібліотека? – До восьмої вечора."
+  },
+  "a2-u11-otazky.fill-dokedy-je-otvorena.why": {
+    "en": "The answer is **do** + a time (until eight), so the question is **Dokedy?** Odkedy? would ask since when.",
+    "t": "Відповідь — **do** + час (до восьмої), тож запитання — **Dokedy?** Odkedy? питало б «відколи?»."
+  },
+  "a2-u11-otazky.choice-odkedy-sa-ucis.question": {
+    "en": "What's the right answer?",
+    "t": "Яка відповідь правильна?"
+  },
+  "a2-u11-otazky.choice-odkedy-sa-ucis.why": {
+    "en": "**Odkedy?** asks since when, so the answer starts with **od**: od januára.",
+    "t": "**Odkedy?** питає «відколи?», тож відповідь починається з **od**: od januára (з січня)."
+  },
+  "a2-u11-otazky.build-byvam-v-bratislave.prompt": {
+    "en": "I've lived in Bratislava since September.",
+    "t": "Я живу в Братиславі з вересня."
+  },
+  "a2-u11-otazky.build-byvam-v-bratislave.traps": {
+    "en": [
+      "You still live there, so Slovak uses the present: **bývam**, where English says I've lived.",
+      "Since is **od**: od septembra. Do means until."
+    ],
+    "t": [
+      "Ви й досі там живете, тож у словацькій, як і в нас, теперішній час: **bývam**, «живу».",
+      "«З» (з якого часу) — це **od**: od septembra. Do означає «до»."
+    ]
+  },
+  "a2-u11-otazky.choice-cesta-trva-pat-hodin.question": {
+    "en": "Which question word asks about the part in bold?",
+    "t": "Яке питальне слово ставлять до виділеної частини?"
+  },
+  "a2-u11-otazky.choice-cesta-trva-pat-hodin.why": {
+    "en": "Five hours is a stretch of time, so **Ako dlho?** (how long?). Ako často? would ask how often.",
+    "t": "П'ять годин — це проміжок часу, тож **Ako dlho?** (як довго?). Ako často? питало б «як часто?»."
+  },
+  "a2-u11-otazky.speak-ako-dlho-sa-ucis.en": {
+    "en": "How long have you been learning Slovak?",
+    "t": "Як довго ти вчиш словацьку?"
+  },
+  "a2-u11-otazky.grammar-bold-part.title": {
+    "en": "Asking about the part in bold",
+    "t": "Запитання до виділеної частини"
+  },
+  "a2-u11-otazky.grammar-bold-part.body": {
+    "en": [
+      "An exam task: a sentence with one part in bold, and you write the question it answers. Put a question word at the start and keep the rest of the sentence.",
+      "The question word keeps the bold part's preposition and its case: **s** Luciou → **S kým?** o Marek**ovi** → **O kom?** Tomáš**ovi** → **Komu?**"
+    ],
+    "t": [
+      "Завдання з іспиту: речення, в якому одну частину виділено, а ви пишете запитання, на яке вона відповідає. Поставте на початок питальне слово, а решту речення залиште як є.",
+      "Питальне слово зберігає прийменник і відмінок виділеної частини, як і в нас: **s** Luciou → **S kým?** (з ким?) o Marek**ovi** → **O kom?** (про кого?) Tomáš**ovi** → **Komu?** (кому?)"
+    ]
+  },
+  "a2-u11-otazky.grammar-bold-part.table.head": {
+    "en": [
+      "in bold",
+      "question"
+    ],
+    "t": [
+      "виділено",
+      "запитання"
+    ]
+  },
+  "a2-u11-otazky.grammar-bold-part.table.rows": {
+    "en": [
+      [
+        "s Luci**ou**",
+        "**S kým?**"
+      ],
+      [
+        "o Marek**ovi**",
+        "**O kom?**"
+      ],
+      [
+        "Tomáš**ovi**",
+        "**Komu?**"
+      ],
+      [
+        "na Tomáš**a**",
+        "**Na koho?**"
+      ],
+      [
+        "v Žilin**e**",
+        "**Kde?**"
+      ],
+      [
+        "do Žilin**y**",
+        "**Kam?**"
+      ],
+      [
+        "zo Žilin**y**",
+        "**Odkiaľ?**"
+      ],
+      [
+        "pretože…",
+        "**Prečo?**"
+      ]
+    ],
+    "t": [
+      [
+        "s Luci**ou**",
+        "**S kým?**"
+      ],
+      [
+        "o Marek**ovi**",
+        "**O kom?**"
+      ],
+      [
+        "Tomáš**ovi**",
+        "**Komu?**"
+      ],
+      [
+        "na Tomáš**a**",
+        "**Na koho?**"
+      ],
+      [
+        "v Žilin**e**",
+        "**Kde?**"
+      ],
+      [
+        "do Žilin**y**",
+        "**Kam?**"
+      ],
+      [
+        "zo Žilin**y**",
+        "**Odkiaľ?**"
+      ],
+      [
+        "pretože…",
+        "**Prečo?**"
+      ]
+    ]
+  },
+  "a2-u11-otazky.grammar-bold-part.examples": {
+    "en": [
+      "Who did Emma go to the cinema with? – With Lucia.",
+      "Where did Emma go with Lucia? – To the cinema."
+    ],
+    "t": [
+      "З ким Емма ходила в кіно? – З Луцією.",
+      "Куди Емма ходила з Луцією? – У кіно."
+    ]
+  },
+  "a2-u11-otazky.choice-s-kym-hovoril-tomas.question": {
+    "en": "Which question asks about the part in bold?",
+    "t": "Яке запитання ставлять до виділеної частини?"
+  },
+  "a2-u11-otazky.choice-s-kym-hovoril-tomas.why": {
+    "en": "The bold part is **s** + the with form, so the question keeps s and takes the with form of kto: **S kým?**",
+    "t": "Виділено **s** + орудний, тож запитання зберігає s і бере орудний від kto: **S kým?** (з ким?)"
+  },
+  "a2-u11-otazky.fill-s-kym-si-hovorila.en": {
+    "en": "Who were you talking with in the hallway? – With Mr Kováč.",
+    "t": "З ким ти розмовляла в коридорі? – З паном Ковачем."
+  },
+  "a2-u11-otazky.fill-s-kym-si-hovorila.why": {
+    "en": "After **s** (with), kto takes the with form, the instrumental: s **kým**?, like s pánom Kováčom.",
+    "t": "Після **s** (з) kto стоїть в орудному: s **kým**?, як s pánom Kováčom."
+  },
+  "a2-u11-otazky.fill-o-kom-pise-lucia.en": {
+    "en": "Who is Lucia writing the article about? – About Mrs Horváthová.",
+    "t": "Про кого Луція пише статтю? – Про пані Горватову."
+  },
+  "a2-u11-otazky.fill-o-kom-pise-lucia.why": {
+    "en": "**O** (about) takes the locative, so kto becomes **kom**: o kom?, like o pani Horváthovej.",
+    "t": "**O** (про) вимагає місцевого відмінка (у нас після «про» — знахідний), тож kto стає **kom**: o kom?, як o pani Horváthovej."
+  },
+  "a2-u11-otazky.fill-komu-dala-emma.en": {
+    "en": "Who did Emma give the key to? – To Mr Kováč.",
+    "t": "Кому Емма дала ключ? – Панові Ковачу."
+  },
+  "a2-u11-otazky.fill-komu-dala-emma.why": {
+    "en": "Pánovi Kováčovi is the to-whom form (the dative), so the question is **Komu?**",
+    "t": "Pánovi Kováčovi — давальний відмінок, «кому?», тож запитання — **Komu?**"
+  },
+  "a2-u11-otazky.fill-na-koho-cakas.en": {
+    "en": "Who are you waiting for? – For Tomáš.",
+    "t": "На кого ти чекаєш? – На Томаша."
+  },
+  "a2-u11-otazky.fill-na-koho-cakas.why": {
+    "en": "**Čakať na** takes the object form (na Tomáša), so the question is na **koho**?",
+    "t": "**Čakať na** вимагає знахідного (na Tomáša), як наше «чекати на кого», тож запитання — na **koho**?"
+  },
+  "a2-u11-otazky.choice-lucia-je-zo-ziliny.question": {
+    "en": "Which question word asks about the part in bold?",
+    "t": "Яке питальне слово ставлять до виділеної частини?"
+  },
+  "a2-u11-otazky.choice-lucia-je-zo-ziliny.why": {
+    "en": "**Z** (from) + a place answers **Odkiaľ?** (where from?). Kde? asks where: v Žiline. Kam? asks where to: do Žiliny.",
+    "t": "**Z** (з) + місце відповідає на **Odkiaľ?** (звідки?). Kde? питає «де?»: v Žiline. Kam? — «куди?»: do Žiliny."
+  },
+  "a2-u11-otazky.build-s-kym-isla-lucia.prompt": {
+    "en": "Who did Lucia go to Žilina with?",
+    "t": "З ким Луція поїхала до Жиліни?"
+  },
+  "a2-u11-otazky.build-s-kym-isla-lucia.traps": {
+    "en": [
+      "After **s**, kto takes the with form: s **kým**?",
+      "**Do** takes the genitive: do **Žiliny**. Žiline is the where form: v Žiline."
+    ],
+    "t": [
+      "Після **s** kto стоїть в орудному: s **kým**?, «з ким?».",
+      "**Do** вимагає родового: do **Žiliny**, «до Жиліни». Žiline — форма на питання «де?»: v Žiline."
+    ]
+  },
+  "a2-u11-tvary.titleEn": {
+    "en": "The right form",
+    "t": "Правильна форма"
+  },
+  "a2-u11-tvary.grammar-look-before-gap.title": {
+    "en": "The word in brackets: look before the gap",
+    "t": "Слово в дужках: що стоїть перед пропуском"
+  },
+  "a2-u11-tvary.grammar-look-before-gap.body": {
+    "en": [
+      "The exam gives a sentence with a gap and a word in brackets, like (čakáreň). First look just before the gap: a preposition decides the case, and a number decides between one and more.",
+      "Then look at the word itself: a man, a woman or a thing? One or more? An adjective takes the gender of its noun, or of the person it describes: Lucia je nov**á**."
+    ],
+    "t": [
+      "На іспиті дають речення з пропуском і слово в дужках, наприклад (čakáreň). Спершу подивіться, що стоїть одразу перед пропуском: прийменник визначає відмінок, а числівник — однину чи множину.",
+      "Тоді подивіться на саме слово: чоловік, жінка чи предмет? Одне чи кілька? Прикметник бере рід свого іменника або людини, яку описує: Lucia je nov**á**."
+    ]
+  },
+  "a2-u11-tvary.grammar-look-before-gap.table.head": {
+    "en": [
+      "before the gap",
+      "case",
+      "example"
+    ],
+    "t": [
+      "перед пропуском",
+      "відмінок",
+      "приклад"
+    ]
+  },
+  "a2-u11-tvary.grammar-look-before-gap.table.rows": {
+    "en": [
+      [
+        "do, z, od, bez, u",
+        "genitive",
+        "do lekárn**e**"
+      ],
+      [
+        "k, ku",
+        "dative",
+        "k uj**ovi**"
+      ],
+      [
+        "na, pre",
+        "accusative (na: where to; pre: for)",
+        "na pošt**u**"
+      ],
+      [
+        "v, na, o, pri, po",
+        "locative",
+        "pri počítač**i**"
+      ],
+      [
+        "s, pred, za",
+        "instrumental",
+        "s Tomáš**om**"
+      ],
+      [
+        "dva, tri, štyri",
+        "plural",
+        "dva most**y**, dvaja študent**i**"
+      ]
+    ],
+    "t": [
+      [
+        "do, z, od, bez, u",
+        "родовий",
+        "do lekárn**e**"
+      ],
+      [
+        "k, ku",
+        "давальний",
+        "k uj**ovi**"
+      ],
+      [
+        "na, pre",
+        "знахідний (na — куди; pre — для)",
+        "na pošt**u**"
+      ],
+      [
+        "v, na, o, pri, po",
+        "місцевий",
+        "pri počítač**i**"
+      ],
+      [
+        "s, pred, za",
+        "орудний",
+        "s Tomáš**om**"
+      ],
+      [
+        "dva, tri, štyri",
+        "множина",
+        "dva most**y**, dvaja študent**i**"
+      ]
+    ]
+  },
+  "a2-u11-tvary.grammar-look-before-gap.examples": {
+    "en": [
+      "I'm going to the pharmacy.",
+      "I'm sitting at the computer.",
+      "I live with Lucia."
+    ],
+    "t": [
+      "Я йду в аптеку.",
+      "Я сиджу за комп'ютером.",
+      "Я живу з Луцією."
+    ]
+  },
+  "a2-u11-tvary.fill-boli-ma-zub-od-piatku.en": {
+    "en": "Hello, what's the matter? – My tooth has been hurting since Friday.",
+    "t": "Добрий день, що вас турбує? – У мене болить зуб ще з п'ятниці."
+  },
+  "a2-u11-tvary.fill-boli-ma-zub-od-piatku.why": {
+    "en": "**Od** (since) takes the genitive: od **piatku**, as in od pondelka do piatku.",
+    "t": "**Od** (з, від) вимагає родового: od **piatku**, як od pondelka do piatku."
+  },
+  "a2-u11-tvary.fill-som-tu-nova.en": {
+    "en": "Is this your first time here? – Yes, I'm new here. (a woman speaking)",
+    "t": "Ви тут уперше? – Так, я тут новенька."
+  },
+  "a2-u11-tvary.fill-som-tu-nova.why": {
+    "en": "A woman is speaking, so the adjective takes the feminine ending: som tu nov**á**.",
+    "t": "Говорить жінка, тож прикметник має жіноче закінчення: som tu nov**á**."
+  },
+  "a2-u11-tvary.fill-prisla-som-s-kamaratkou.en": {
+    "en": "I've come with a friend. Can she wait here with me?",
+    "t": "Я прийшла з подругою. Вона може почекати тут зі мною?"
+  },
+  "a2-u11-tvary.fill-prisla-som-s-kamaratkou.why": {
+    "en": "**S** (with) takes the instrumental, and kamarátka changes -a to **-ou**: s kamarátk**ou**.",
+    "t": "**S** (з) вимагає орудного, і kamarátka змінює -a на **-ou**: s kamarátk**ou**, як наше «з подругою»."
+  },
+  "a2-u11-tvary.fill-chodte-do-cakarne.en": {
+    "en": "Yes, she can. Now please go to the waiting room.",
+    "t": "Так, може. А тепер, будь ласка, пройдіть до зали очікування."
+  },
+  "a2-u11-tvary.fill-chodte-do-cakarne.why": {
+    "en": "**Do** takes the genitive, and čakáreň ends in a consonant, so it takes **-e**, like lekáreň: do čakárn**e**.",
+    "t": "**Do** вимагає родового, а čakáreň закінчується на приголосний, тож отримує **-e**, як lekáreň: do čakárn**e**."
+  },
+  "a2-u11-tvary.fill-pred-vami-su-dvaja.en": {
+    "en": "There are still two patients ahead of you.",
+    "t": "Перед вами ще двоє пацієнтів."
+  },
+  "a2-u11-tvary.fill-pred-vami-su-dvaja.why": {
+    "en": "Pacienti are people (men, or a mixed group), so two is **dvaja**: dvaja pacienti. Dva is for things: dva lieky.",
+    "t": "Pacienti — люди (чоловіки або змішана група), тож «два» — це **dvaja**, як наше «двоє»: dvaja pacienti. Dva — для предметів: dva lieky."
+  },
+  "a2-u11-tvary.fill-nerada-chodim-k-zubarovi.en": {
+    "en": "I'm scared. I don't like going to the dentist. (a woman speaking)",
+    "t": "Я боюся. Я не люблю ходити до стоматолога. (каже жінка)"
+  },
+  "a2-u11-tvary.fill-nerada-chodim-k-zubarovi.why": {
+    "en": "**K** (to someone's place) takes the dative, and a man adds **-ovi**: k zubár**ovi**, like k ujovi.",
+    "t": "**K** (до кого) вимагає давального (у нас тут «до» з родовим), і чоловічий рід додає **-ovi**: k zubár**ovi**, як k ujovi."
+  },
+  "a2-u11-tvary.fill-pockam-ta-pri-okne.en": {
+    "en": "Don't worry, Emma. I'll wait for you here by the window.",
+    "t": "Не бійся, Еммо. Я почекаю тебе тут біля вікна."
+  },
+  "a2-u11-tvary.fill-pockam-ta-pri-okne.why": {
+    "en": "**Pri** (by) takes the locative, and okno changes -o to **-e**: pri okn**e**.",
+    "t": "**Pri** (біля) вимагає місцевого, і okno змінює -o на **-e**: pri okn**e**."
+  },
+  "a2-u11-tvary.fill-recept-na-dva-lieky.en": {
+    "en": "Here's a prescription for two medicines.",
+    "t": "Ось вам рецепт на два препарати."
+  },
+  "a2-u11-tvary.fill-recept-na-dva-lieky.why": {
+    "en": "After **dva**, tri and štyri comes the plural: liek**y**. From five up it would be päť liekov.",
+    "t": "Після **dva**, tri і štyri іде множина: liek**y**. Від п'яти — уже päť liekov."
+  },
+  "a2-u11-tvary.fill-v-stredu-o-desiatej.en": {
+    "en": "Come back for a check-up on Wednesday at ten.",
+    "t": "Приходьте на повторний огляд у середу о десятій."
+  },
+  "a2-u11-tvary.fill-v-stredu-o-desiatej.why": {
+    "en": "A time of day takes **o** and a form in **-ej**: o desiat**ej**, like o ôsmej.",
+    "t": "Час доби — з **o** і формою на **-ej**: o desiat**ej**, як o ôsmej і як наше «о десятій»."
+  },
+  "a2-u11-tvary.speak-boli-ma-zub.en": {
+    "en": "My tooth has been hurting since Friday.",
+    "t": "У мене болить зуб з п'ятниці."
+  },
+  "a2-u11-tvary.grammar-verb-in-brackets.title": {
+    "en": "A verb in brackets: who did it, and when",
+    "t": "Дієслово в дужках: хто це зробив і коли"
+  },
+  "a2-u11-tvary.grammar-verb-in-brackets.body": {
+    "en": [
+      "When the word in brackets is a verb, find who does it and when. A story about this morning or yesterday needs the past: -l, -la, -lo, -li, with som, si, sme, ste for ja, ty, my, vy.",
+      "The past form agrees with its subject, which may come after the verb: Bolel**a** ma hlava (hlava is feminine). Sa and si go right after som, sme…: Ráno **som sa** učila."
+    ],
+    "t": [
+      "Коли в дужках дієслово, знайдіть, хто виконує дію і коли. Розповідь про сьогоднішній ранок чи про вчора потребує минулого часу: -l, -la, -lo, -li, із som, si, sme, ste для ja, ty, my, vy.",
+      "Форма минулого часу узгоджується з підметом, який може стояти й після дієслова: Bolel**a** ma hlava (hlava — жіночого роду), як наше «боліла голова». Sa і si стоять одразу після som, sme…: Ráno **som sa** učila."
+    ]
+  },
+  "a2-u11-tvary.grammar-verb-in-brackets.table.head": {
+    "en": [
+      "infinitive",
+      "who",
+      "past"
+    ],
+    "t": [
+      "інфінітив",
+      "хто",
+      "минулий час"
+    ]
+  },
+  "a2-u11-tvary.grammar-verb-in-brackets.table.rows": {
+    "en": [
+      [
+        "čakať",
+        "ja (Emma)",
+        "čakal**a som**"
+      ],
+      [
+        "ísť",
+        "Tomáš",
+        "**išiel**"
+      ],
+      [
+        "bolieť",
+        "hlava",
+        "bolel**a**"
+      ],
+      [
+        "učiť sa",
+        "my",
+        "učil**i sme sa**"
+      ]
+    ],
+    "t": [
+      [
+        "čakať",
+        "ja (Emma)",
+        "čakal**a som**"
+      ],
+      [
+        "ísť",
+        "Tomáš",
+        "**išiel**"
+      ],
+      [
+        "bolieť",
+        "hlava",
+        "bolel**a**"
+      ],
+      [
+        "učiť sa",
+        "my",
+        "učil**i sme sa**"
+      ]
+    ]
+  },
+  "a2-u11-tvary.grammar-verb-in-brackets.examples": {
+    "en": [
+      "Yesterday I had a headache.",
+      "This morning I studied. (a woman speaking)"
+    ],
+    "t": [
+      "Учора в мене боліла голова.",
+      "Зранку я вчилася."
+    ]
+  },
+  "a2-u11-tvary.fill-cely-vikend-ma-bolel.en": {
+    "en": "Hi Tomáš! My tooth hurt all weekend.",
+    "t": "Привіт, Томаше! Усі вихідні в мене болів зуб."
+  },
+  "a2-u11-tvary.fill-cely-vikend-ma-bolel.why": {
+    "en": "The weekend is over, so the past, and it agrees with **zub** (masculine): bolel. Bolela would fit hlava.",
+    "t": "Вихідні вже минули, тож минулий час, і він узгоджується із **zub** (чоловічий рід): bolel, «болів». Bolela підійшло б до hlava."
+  },
+  "a2-u11-tvary.fill-lucia-isla-so-mnou.en": {
+    "en": "Lucia went to the dentist with me.",
+    "t": "Луція ходила зі мною до стоматолога."
+  },
+  "a2-u11-tvary.fill-lucia-isla-so-mnou.why": {
+    "en": "Ísť has a past of its own: išiel, **išla**, išli. Lucia is a woman: išla.",
+    "t": "Ísť має власний минулий час: išiel, **išla**, išli. Луція — жінка: išla."
+  },
+  "a2-u11-tvary.fill-v-cakarni-sme-cakali.en": {
+    "en": "We waited in the waiting room for half an hour.",
+    "t": "Ми чекали в залі очікування пів години."
+  },
+  "a2-u11-tvary.fill-v-cakarni-sme-cakali.why": {
+    "en": "My (we) in the past: the form in **-li** with sme: čakal**i** sme.",
+    "t": "My (ми) в минулому часі: форма на **-li** із sme: čakal**i** sme, «чекали»."
+  },
+  "a2-u11-tvary.fill-najprv-som-sa-bala.en": {
+    "en": "At first I was very scared, but the dentist was nice. (a woman speaking)",
+    "t": "Спершу я дуже боялася, але лікарка була приємна."
+  },
+  "a2-u11-tvary.fill-najprv-som-sa-bala.why": {
+    "en": "Báť sa in the past, said by a woman: **bála** som sa. Som and sa stay in second place, right after najprv.",
+    "t": "Báť sa в минулому часі, говорить жінка: **bála** som sa, «боялася». Som і sa стоять на другому місці, одразу після najprv."
+  },
+  "a2-u11-tvary.build-rano-som-sa-bala.prompt": {
+    "en": "In the morning I was scared, but now I feel fine. (a woman speaking)",
+    "t": "Зранку я боялася, але тепер почуваюся добре. (каже жінка)"
+  },
+  "a2-u11-tvary.build-rano-som-sa-bala.traps": {
+    "en": [
+      "**Báť sa** and **cítiť sa** both take sa. Si is for something you do for yourself: dať si kávu.",
+      "A woman is speaking, so the past ends in **-la**: bála som sa. Bál is a man's form."
+    ],
+    "t": [
+      "**Báť sa** і **cítiť sa** обидва мають sa, як наші «боятися» й «почуватися». Si — для того, що робите для себе: dať si kávu.",
+      "Говорить жінка, тож минулий час закінчується на **-la**: bála som sa. Bál — чоловіча форма."
+    ]
+  },
+  "a2-u11-citanie-inzeraty.titleEn": {
+    "en": "Ads in the magazine",
+    "t": "Оголошення в журналі"
+  },
+  "a2-u11-citanie-inzeraty.read-inzeraty-v-casopise.questions": {
+    "en": [
+      "Peter wants to sell his old bike. Which ad is for him?",
+      "Pablo, from Spain, speaks English but not much Slovak yet. He wants a job at weekends. Which ad is for him?",
+      "Ivana has never cooked, and she's free only on Thursday evenings. Which ad is for her?",
+      "Martin works every evening. He'd like to learn the guitar, but he's never played. Which ad is for him?",
+      "Zuzka lost her keys on tram number four. Where can she get them?"
+    ],
+    "t": [
+      "Петер хоче продати свій старий велосипед. Яке оголошення для нього?",
+      "Пабло з Іспанії говорить англійською, але словацькою поки що мало. Він шукає підробіток на вихідні. Яке оголошення для нього?",
+      "Івана ніколи не готувала, а вільна вона тільки в четвер увечері. Яке оголошення для неї?",
+      "Мартін працює щовечора. Він хотів би навчитися грати на гітарі, але ще ніколи не грав. Яке оголошення для нього?",
+      "Зузка загубила ключі в трамваї номер чотири. Де вона може їх забрати?"
+    ]
+  },
+  "a2-u11-citanie-inzeraty.read-inzeraty-v-casopise.questions.0.options": {
+    "en": [
+      "the ad from someone who wants to buy a bike",
+      "the ad for the small bike",
+      "the café's ad"
+    ],
+    "t": [
+      "оголошення людини, яка хоче купити велосипед",
+      "оголошення про маленький велосипед",
+      "оголошення кав'ярні"
+    ]
+  },
+  "a2-u11-citanie-inzeraty.read-inzeraty-v-casopise.questions.1.options": {
+    "en": [
+      "the café near the university",
+      "the shop in the centre",
+      "the cooking course"
+    ],
+    "t": [
+      "кав'ярня біля університету",
+      "магазин у центрі",
+      "курс кулінарії"
+    ]
+  },
+  "a2-u11-citanie-inzeraty.read-inzeraty-v-casopise.questions.2.options": {
+    "en": [
+      "the cooking course",
+      "the guitar lessons",
+      "the shop in the centre"
+    ],
+    "t": [
+      "курс кулінарії",
+      "уроки гітари",
+      "магазин у центрі"
+    ]
+  },
+  "a2-u11-citanie-inzeraty.read-inzeraty-v-casopise.questions.3.options": {
+    "en": [
+      "the guitar lessons",
+      "the cooking course",
+      "the café near the university"
+    ],
+    "t": [
+      "уроки гітари",
+      "курс кулінарії",
+      "кав'ярня біля університету"
+    ]
+  },
+  "a2-u11-citanie-inzeraty.read-inzeraty-v-casopise.questions.4.options": {
+    "en": [
+      "at the porter's desk in the dorm",
+      "on the tram",
+      "at the café near the university"
+    ],
+    "t": [
+      "на вахті в гуртожитку",
+      "у трамваї",
+      "у кав'ярні біля університету"
+    ]
+  },
+  "a2-u11-citanie-inzeraty.read-inzeraty-v-casopise.glosses": {
+    "en": [
+      "I'm selling",
+      "beginners, people who are just starting"
+    ],
+    "t": [
+      "продаю",
+      "початківців, тих, хто тільки починає"
+    ]
+  },
+  "a2-u11-email.titleEn": {
+    "en": "Answering an e-mail",
+    "t": "Відповідь на лист"
+  },
+  "a2-u11-email.grammar-reply-part-by-part.title": {
+    "en": "Answering a friend's e-mail",
+    "t": "Відповідь на лист від друга"
+  },
+  "a2-u11-email.grammar-reply-part-by-part.body": {
+    "en": [
+      "In the exam you answer a friend's e-mail in about 70–80 words, and every question in it, in order. Daniel has asked Emma three questions; here's her reply, part by part.",
+      "Write to a friend as **ty**; in letters many Slovaks write **Ty, Ti, Ťa, Teba** with a capital, as you saw in unit 6. Other starts: **Milý** Daniel, **Milá** Jana. Other ends: **Maj sa!** or **Pozdravujem**, and your name on the next line; to someone you call vy, **S pozdravom**."
+    ],
+    "t": [
+      "На іспиті ви відповідаєте на лист від друга, приблизно 70–80 слів, і на кожне його запитання, по порядку. Даніель поставив Еммі три запитання; ось її відповідь, частина за частиною.",
+      "До друга пишіть на **ty**; у листах багато словаків пишуть **Ty, Ti, Ťa, Teba** з великої літери, як ви бачили в розділі 6. Інші початки: **Milý** Daniel, **Milá** Jana. Інші закінчення: **Maj sa!** або **Pozdravujem**, а ім'я — на наступному рядку; тому, до кого звертаєтеся на vy, — **S pozdravom**."
+    ]
+  },
+  "a2-u11-email.grammar-reply-part-by-part.table.head": {
+    "en": [
+      "part",
+      "Emma's reply"
+    ],
+    "t": [
+      "частина",
+      "відповідь Емми"
+    ]
+  },
+  "a2-u11-email.grammar-reply-part-by-part.table.rows": {
+    "en": [
+      [
+        "greeting",
+        "Ahoj, Daniel!"
+      ],
+      [
+        "thanks, their news",
+        "Ďakujem Ti za mail. Píšeš, že máš veľa práce. Som rada, že v sobotu máš čas."
+      ],
+      [
+        "answer 1",
+        "Nový byt je malý, ale pekný a svetlý. Má dve izby, kuchyňu a balkón. Bývam tam s Luciou."
+      ],
+      [
+        "answer 2",
+        "Nie je ďaleko od univerzity, len desať minút električkou."
+      ],
+      [
+        "answer 3",
+        "V sobotu ráno nie som doma, preto príď poobede, o štvrtej. Najprv Ti ukážem byt a potom pôjdeme na kávu."
+      ],
+      [
+        "a question back",
+        "A čo Ty? Bývaš ešte na internáte?"
+      ],
+      [
+        "the ending",
+        "Teším sa na Teba! Emma"
+      ]
+    ],
+    "t": [
+      [
+        "привітання",
+        "Ahoj, Daniel!"
+      ],
+      [
+        "подяка, реакція на новини",
+        "Ďakujem Ti za mail. Píšeš, že máš veľa práce. Som rada, že v sobotu máš čas."
+      ],
+      [
+        "відповідь 1",
+        "Nový byt je malý, ale pekný a svetlý. Má dve izby, kuchyňu a balkón. Bývam tam s Luciou."
+      ],
+      [
+        "відповідь 2",
+        "Nie je ďaleko od univerzity, len desať minút električkou."
+      ],
+      [
+        "відповідь 3",
+        "V sobotu ráno nie som doma, preto príď poobede, o štvrtej. Najprv Ti ukážem byt a potom pôjdeme na kávu."
+      ],
+      [
+        "зустрічне запитання",
+        "A čo Ty? Bývaš ešte na internáte?"
+      ],
+      [
+        "закінчення",
+        "Teším sa na Teba! Emma"
+      ]
+    ]
+  },
+  "a2-u11-email.grammar-reply-part-by-part.examples": {
+    "en": [
+      "Hi, Daniel! Thanks for your e-mail.",
+      "Looking forward to seeing you! Emma"
+    ],
+    "t": [
+      "Привіт, Даніелю! Дякую за лист.",
+      "Чекаю на зустріч! Емма"
+    ]
+  },
+  "a2-u11-email.choice-mail-od-daniela.question": {
+    "en": "Daniel's e-mail, the one Emma answered. What three things does he ask her?",
+    "t": "Лист від Даніеля, на який відповіла Емма. Про які три речі він її питає?"
+  },
+  "a2-u11-email.choice-mail-od-daniela.options": {
+    "en": [
+      "What the new flat is like, whether it's far from the university, and whether he can visit on Saturday.",
+      "What the new flat is like, how much it costs, and whether Emma is free on Saturday.",
+      "Where the new flat is, whether Lucia lives there too, and whether he can visit on Sunday."
+    ],
+    "t": [
+      "Яка нова квартира, чи далеко вона від університету і чи може він прийти в суботу.",
+      "Яка нова квартира, скільки вона коштує і чи Емма вільна в суботу.",
+      "Де нова квартира, чи Луція теж там живе і чи може він прийти в неділю."
+    ]
+  },
+  "a2-u11-email.pises-ze.en": {
+    "en": "You write that…",
+    "t": "Ти пишеш, що…"
+  },
+  "a2-u11-email.pises-ze.note": {
+    "en": "React to your friend's news before you answer: **Píšeš, že** máš veľa práce. = You say you've got a lot of work.",
+    "t": "Перш ніж відповідати, відреагуйте на новини друга: **Píšeš, že** máš veľa práce. = Ти пишеш, що в тебе багато роботи."
+  },
+  "a2-u11-email.som-rada-ze.en": {
+    "en": "I'm glad that…",
+    "t": "Я рада, що…"
+  },
+  "a2-u11-email.som-rada-ze.note": {
+    "en": "**Som rada, že** v sobotu prídeš. = I'm glad you're coming on Saturday. You met rád, rada + že in unit 3.",
+    "t": "**Som rada, že** v sobotu prídeš. = Я рада, що ти прийдеш у суботу. Rád, rada + že ви знаєте з розділу 3."
+  },
+  "a2-u11-email.fill-mily-daniel.en": {
+    "en": "Dear Daniel, thanks for your e-mail.",
+    "t": "Дорогий Даніелю, дякую за лист."
+  },
+  "a2-u11-email.fill-mily-daniel.why": {
+    "en": "**Milý** is an adjective, so it matches the person you write to: Daniel is a man, so milý. To a woman: Milá Jana.",
+    "t": "**Milý** — прикметник, тож він узгоджується з тим, кому ви пишете: Даніель — чоловік, тому milý. Жінці: Milá Jana."
+  },
+  "a2-u11-email.listen-pises-ze-mas.en": {
+    "en": "You say you've got a lot of work.",
+    "t": "Ти пишеш, що в тебе багато роботи."
+  },
+  "a2-u11-email.choice-aky-je-novy-byt.question": {
+    "en": "Daniel asks: “Aký je nový byt?” Which sentence answers him?",
+    "t": "Даніель питає: «Aký je nový byt?» Яке речення йому відповідає?"
+  },
+  "a2-u11-email.choice-aky-je-novy-byt.why": {
+    "en": "**Aký?** asks what something is like, so the answer describes it: malý, pekný, svetlý. Ďaleko answers his next question.",
+    "t": "**Aký?** питає «який?», тож відповідь описує квартиру: malý, pekný, svetlý. Ďaleko відповідає на його наступне запитання."
+  },
+  "a2-u11-email.build-nie-je-daleko.prompt": {
+    "en": "Emma answers Daniel's second question: “It isn't far from the university, only ten minutes by tram.”",
+    "t": "Емма відповідає на друге запитання Даніеля: «Вона недалеко від університету, лише десять хвилин трамваєм.»"
+  },
+  "a2-u11-email.build-nie-je-daleko.traps": {
+    "en": [
+      "**Od** (from) takes the genitive, and univerzita changes -a to **-y**: od **univerzity**.",
+      "How you travel takes the instrumental: **električkou**, by tram."
+    ],
+    "t": [
+      "**Od** (від) вимагає родового, і univerzita змінює -a на **-y**: od **univerzity**, як наше «від університету».",
+      "Спосіб пересування — в орудному: **električkou**, «трамваєм»."
+    ]
+  },
+  "a2-u11-email.choice-prid-poobede.question": {
+    "en": "Daniel asks: “V sobotu mám čas. Môžem prísť?” Emma says yes. Which answer fits?",
+    "t": "Даніель питає: «V sobotu mám čas. Môžem prísť?» Емма погоджується. Яка відповідь підходить?"
+  },
+  "a2-u11-email.choice-prid-poobede.why": {
+    "en": "Emma asks her friend to come: the command, the ty form, **príď**. Prídem means I'll come, and prišiel is the past.",
+    "t": "Емма запрошує друга прийти: наказовий спосіб, форма для ty, **príď**, «приходь». Prídem означає «я прийду», а prišiel — минулий час."
+  },
+  "a2-u11-email.fill-preto-prid-poobede.en": {
+    "en": "I'm not at home on Saturday morning, so come in the afternoon, at four.",
+    "t": "У суботу вранці мене не буде вдома, тож приходь після обіду, о четвертій."
+  },
+  "a2-u11-email.fill-preto-prid-poobede.why": {
+    "en": "Coming in the afternoon is the result of Emma being out in the morning, so it's **preto** (so). Lebo would bring the cause.",
+    "t": "Прийти після обіду — наслідок того, що зранку Емми немає вдома, тож **preto** (тому, тож). Lebo (бо) ввело б причину."
+  },
+  "a2-u11-email.fill-najprv-ti-ukazem.en": {
+    "en": "First I'll show you the flat, and then we'll go for a coffee.",
+    "t": "Спершу я покажу тобі квартиру, а потім ми підемо на каву."
+  },
+  "a2-u11-email.fill-najprv-ti-ukazem.why": {
+    "en": "The flat comes first and the coffee after it: **najprv** (first) … potom (then). Preto (so) needs a cause before it.",
+    "t": "Спершу квартира, а кава — після неї: **najprv** (спершу) … potom (потім). Preto (тому) потребує перед собою причини."
+  },
+  "a2-u11-email.speak-som-rada-ze-prides.en": {
+    "en": "I'm glad you're coming!",
+    "t": "Я рада, що ти прийдеш!"
+  },
+  "a2-u11-email.a-co-ty.en": {
+    "en": "And what about you?",
+    "t": "А ти як?"
+  },
+  "a2-u11-email.a-co-ty.note": {
+    "en": "Ask your friend something back, then a real question: A čo ty? **Bývaš ešte na internáte?** In an e-mail or a letter, write it with a capital: A čo Ty?",
+    "t": "Спитайте друга щось у відповідь, а потім поставте справжнє запитання: A čo ty? **Bývaš ešte na internáte?** (Ти ще живеш у гуртожитку?) У листі пишіть з великої літери: A čo Ty?"
+  },
+  "a2-u11-email.build-a-co-ty-byvas.prompt": {
+    "en": "And what about you? Are you still living in the dorm? (in an e-mail to a friend)",
+    "t": "А ти як? Ти ще живеш у гуртожитку? (у листі до друга)"
+  },
+  "a2-u11-email.build-a-co-ty-byvas.traps": {
+    "en": [
+      "You're asking your friend, so it's the ty form: **Bývaš**. Bývam means I live.",
+      "Where? **Na** + the locative: na **internáte**."
+    ],
+    "t": [
+      "Ви питаєте друга, тож форма для ty: **Bývaš**, «живеш». Bývam означає «живу».",
+      "Де? **Na** + місцевий: na **internáte**."
+    ]
+  },
+  "a2-u11-email.pozdravuje-ta-lucia.en": {
+    "en": "Lucia says hi.",
+    "t": "Луція передає тобі привіт."
+  },
+  "a2-u11-email.pozdravuje-ta-lucia.note": {
+    "en": "Greetings from someone else, at the end of an e-mail; in a letter, **Ťa** with a capital. You know **Pozdravuj Mareka!** (Say hi to Marek!) and **Pozdravujem** (Best wishes).",
+    "t": "Привіт від когось іншого, наприкінці листа; у листі **Ťa** з великої літери. Ви знаєте **Pozdravuj Mareka!** (Передавай привіт Марекові!) і **Pozdravujem** (Усього найкращого)."
+  },
+  "a2-u11-email.choice-s-pozdravom.question": {
+    "en": "Emma writes to her teacher, pani Horváthová, to ask about the exam. How does she end?",
+    "t": "Емма пише своїй викладачці, пані Горватовій, щоб запитати про іспит. Як вона закінчить лист?"
+  },
+  "a2-u11-email.choice-s-pozdravom.why": {
+    "en": "To someone you call vy, an e-mail ends with **S pozdravom** and your name. Maj sa and Ťa are ty forms, for friends.",
+    "t": "Лист тому, до кого звертаєтеся на vy, закінчується **S pozdravom** та ім'ям. Maj sa і Ťa — форми для ty, для друзів."
+  },
+  "a2-u11-email.grammar-email-checklist.title": {
+    "en": "At the exam: check your e-mail",
+    "t": "На іспиті: перевірте свій лист"
+  },
+  "a2-u11-email.grammar-email-checklist.body": {
+    "en": [
+      "Before you hand in your e-mail, go through this list.",
+      "Count your words: about 70–80. If you have far fewer, a question probably has no answer yet. Then read it once more, slowly, for endings and accents: a wrong ending or a missing accent is a mistake."
+    ],
+    "t": [
+      "Перш ніж здати лист, пройдіться за цим списком.",
+      "Порахуйте слова: приблизно 70–80. Якщо їх значно менше, найімовірніше, на якесь запитання ще немає відповіді. Потім перечитайте лист ще раз, повільно, звертаючи увагу на закінчення й діакритичні знаки: неправильне закінчення чи пропущений знак над літерою — це помилка."
+    ]
+  },
+  "a2-u11-email.grammar-email-checklist.table.head": {
+    "en": [
+      "check",
+      "for example"
+    ],
+    "t": [
+      "що перевірити",
+      "наприклад"
+    ]
+  },
+  "a2-u11-email.grammar-email-checklist.table.rows": {
+    "en": [
+      [
+        "a greeting",
+        "Ahoj, Daniel! / Milý Daniel, / Milá Jana,"
+      ],
+      [
+        "every question answered, in order",
+        "three questions, three answers"
+      ],
+      [
+        "a question back",
+        "A čo Ty? …"
+      ],
+      [
+        "an ending and your name",
+        "Teším sa na Teba! / Maj sa! / Pozdravujem"
+      ],
+      [
+        "about 70–80 words",
+        "count them"
+      ],
+      [
+        "ty forms",
+        "máš, píšeš, príď; Ti, Ťa, Teba"
+      ],
+      [
+        "the right form",
+        "nový byt, milý Daniel, na internáte"
+      ],
+      [
+        "every mark on every letter",
+        "á, é, í, ó, ú, ä, ô; č, ď, ľ, ň, š, ť, ž"
+      ]
+    ],
+    "t": [
+      [
+        "привітання",
+        "Ahoj, Daniel! / Milý Daniel, / Milá Jana,"
+      ],
+      [
+        "відповідь на кожне запитання, по порядку",
+        "три запитання — три відповіді"
+      ],
+      [
+        "зустрічне запитання",
+        "A čo Ty? …"
+      ],
+      [
+        "закінчення й ваше ім'я",
+        "Teším sa na Teba! / Maj sa! / Pozdravujem"
+      ],
+      [
+        "приблизно 70–80 слів",
+        "порахуйте їх"
+      ],
+      [
+        "форми для ty",
+        "máš, píšeš, príď; Ti, Ťa, Teba"
+      ],
+      [
+        "правильна форма",
+        "nový byt, milý Daniel, na internáte"
+      ],
+      [
+        "кожен знак над кожною літерою",
+        "á, é, í, ó, ú, ä, ô; č, ď, ľ, ň, š, ť, ž"
+      ]
+    ]
+  },
+  "a2-u11-email.grammar-email-checklist.examples": {
+    "en": [
+      "Dear Daniel, thanks for your e-mail.",
+      "Looking forward to seeing you! Take care!"
+    ],
+    "t": [
+      "Дорогий Даніелю, дякую за лист.",
+      "Чекаю на зустріч! Бувай!"
+    ]
+  },
+  "a2-u11-email.choice-co-chyba-v-maile.question": {
+    "en": "Daniel asked what the flat is like, whether it's far from the university, and whether he can come on Saturday. These are the answers in Emma's first draft. Check them against the list: what's missing?",
+    "t": "Даніель запитав, яка квартира, чи далеко вона від університету і чи може він прийти в суботу. Ось відповіді з першої чернетки Емми. Перевірте їх за списком: чого бракує?"
+  },
+  "a2-u11-email.choice-co-chyba-v-maile.options": {
+    "en": [
+      "Whether the flat is far from the university.",
+      "What the flat is like.",
+      "When Daniel can come."
+    ],
+    "t": [
+      "Чи далеко квартира від університету.",
+      "Яка квартира.",
+      "Коли Даніель може прийти."
+    ]
+  },
+  "a2-u11-email.choice-co-chyba-v-maile.why": {
+    "en": "Three questions need three answers, and nothing here says how far the flat is. Add, for example: **Nie je ďaleko od univerzity.**",
+    "t": "Три запитання потребують трьох відповідей, а тут нічого не сказано про те, як далеко квартира. Додайте, наприклад: **Nie je ďaleko od univerzity.**"
+  },
+  "a2-u11-obrazok.titleEn": {
+    "en": "Describing a picture",
+    "t": "Опис малюнка"
+  },
+  "a2-u11-obrazok.grammar-picture-four-questions.title": {
+    "en": "Describing a picture",
+    "t": "Опис малюнка"
+  },
+  "a2-u11-obrazok.grammar-picture-four-questions.body": {
+    "en": [
+      "In the exam you describe a picture in about 50–60 words. Answer four questions, in this order, and you have your plan.",
+      "You don't know the people in it, so guess: **asi** (probably), **možno** (maybe), **myslím si, že…** (I think that…)."
+    ],
+    "t": [
+      "На іспиті ви описуєте малюнок, приблизно 50–60 слів. Дайте відповідь на чотири запитання в такому порядку, і план готовий.",
+      "Людей на малюнку ви не знаєте, тож припускайте: **asi** (мабуть), **možno** (можливо), **myslím si, že…** (я думаю, що…)."
+    ]
+  },
+  "a2-u11-obrazok.grammar-picture-four-questions.table.head": {
+    "en": [
+      "",
+      "the question",
+      "you write, for example"
+    ],
+    "t": [
+      "",
+      "запитання",
+      "ви пишете, наприклад"
+    ]
+  },
+  "a2-u11-obrazok.grammar-picture-four-questions.table.rows": {
+    "en": [
+      [
+        "who",
+        "Kto je na obrázku?",
+        "Na obrázku **je** mladá žena. Na obrázku **sú** dve deti."
+      ],
+      [
+        "where",
+        "Kde sú?",
+        "v kuchyni; vľavo, vpravo, v strede, vpredu, vzadu"
+      ],
+      [
+        "what they're doing",
+        "Čo robia?",
+        "Večerajú a pijú čaj."
+      ],
+      [
+        "before, next",
+        "Čo robili predtým? Čo budú robiť potom?",
+        "Predtým **boli** na prechádzke. Potom **pôjdu** spať."
+      ]
+    ],
+    "t": [
+      [
+        "хто",
+        "Kto je na obrázku?",
+        "Na obrázku **je** mladá žena. Na obrázku **sú** dve deti."
+      ],
+      [
+        "де",
+        "Kde sú?",
+        "v kuchyni; vľavo, vpravo, v strede, vpredu, vzadu"
+      ],
+      [
+        "що роблять",
+        "Čo robia?",
+        "Večerajú a pijú čaj."
+      ],
+      [
+        "перед тим, потім",
+        "Čo robili predtým? Čo budú robiť potom?",
+        "Predtým **boli** na prechádzke. Potom **pôjdu** spať."
+      ]
+    ]
+  },
+  "a2-u11-obrazok.grammar-picture-four-questions.examples": {
+    "en": [
+      "There are two women in the picture.",
+      "They're probably students.",
+      "I think it's evening."
+    ],
+    "t": [
+      "На малюнку дві жінки.",
+      "Мабуть, це студенти.",
+      "Я думаю, що зараз вечір."
+    ]
+  },
+  "a2-u11-obrazok.obrazok.en": {
+    "en": "picture",
+    "t": "малюнок, картинка"
+  },
+  "a2-u11-obrazok.obrazok.note": {
+    "en": "**Na obrázku je** jeden muž. **Na obrázku sú** dve ženy. (na + the locative: na obrázk**u**) A photo is a **fotka**: na fotke.",
+    "t": "**Na obrázku je** jeden muž. **Na obrázku sú** dve ženy. (na + місцевий: na obrázk**u**, як наше «на малюнку») Фото — **fotka**: na fotke."
+  },
+  "a2-u11-obrazok.predtym.en": {
+    "en": "before that, earlier",
+    "t": "перед тим, раніше"
+  },
+  "a2-u11-obrazok.predtym.note": {
+    "en": "**Predtým boli na prechádzke.** = Before that, they were out for a walk. **Predtým ako** (before) + a whole sentence is from unit 7.",
+    "t": "**Predtým boli na prechádzke.** = Перед тим вони гуляли. **Predtým ako** (перш ніж) + ціле речення — з розділу 7."
+  },
+  "a2-u11-obrazok.choice-opis-kuchyne-1.question": {
+    "en": "The first half of a description of a picture. Where are the people, and what are they doing?",
+    "t": "Перша половина опису малюнка. Де ці люди і що вони роблять?"
+  },
+  "a2-u11-obrazok.choice-opis-kuchyne-1.options": {
+    "en": [
+      "In a kitchen: they're having dinner.",
+      "In a kitchen: they're studying.",
+      "In a café: they're drinking coffee."
+    ],
+    "t": [
+      "На кухні: вечеряють.",
+      "На кухні: вчаться.",
+      "У кав'ярні: п'ють каву."
+    ]
+  },
+  "a2-u11-obrazok.choice-opis-kuchyne-2.question": {
+    "en": "The second half of the description. Why does the writer think the two people were studying before?",
+    "t": "Друга половина опису. Чому автор думає, що перед тим ці двоє вчилися?"
+  },
+  "a2-u11-obrazok.choice-opis-kuchyne-2.options": {
+    "en": [
+      "There are books on the table.",
+      "They're students.",
+      "It's evening."
+    ],
+    "t": [
+      "На столі лежать книжки.",
+      "Вони студенти.",
+      "Зараз вечір."
+    ]
+  },
+  "a2-u11-obrazok.chlapec-a-dievca.en": {
+    "en": "a boy and a girl",
+    "t": "хлопчик і дівчинка"
+  },
+  "a2-u11-obrazok.chlapec-a-dievca.note": {
+    "en": "**Dievča** is neuter: to malé dievča. More than one: chlapci, dievčatá; together they're **deti**. Grown-ups: muž, žena, starý pán.",
+    "t": "**Dievča** — середнього роду, як наше «дівча»: to malé dievča. Кілька: chlapci, dievčatá; разом вони — **deti** (діти). Дорослі: muž, žena, starý pán."
+  },
+  "a2-u11-obrazok.fill-na-obrazku-su.en": {
+    "en": "There are two children in the picture.",
+    "t": "На малюнку двоє дітей."
+  },
+  "a2-u11-obrazok.fill-na-obrazku-su.why": {
+    "en": "Two children are more than one, so byť takes the plural, **sú**. Na obrázku **je** is for one person or thing.",
+    "t": "Двоє дітей — це більше ніж одне, тож byť у множині: **sú**. Na obrázku **je** — для однієї людини чи речі."
+  },
+  "a2-u11-obrazok.build-vpravo-stoji-zena.prompt": {
+    "en": "A picture shows a station. On the right, a woman is standing and buying a ticket.",
+    "t": "На малюнку вокзал. Праворуч стоїть жінка й купує квиток."
+  },
+  "a2-u11-obrazok.build-vpravo-stoji-zena.traps": {
+    "en": [
+      "On the right is **vpravo**. Vľavo is on the left.",
+      "One woman, so stáť takes the ona form: **stojí**. Stoja is for two or more."
+    ],
+    "t": [
+      "Праворуч — це **vpravo**. Vľavo — ліворуч.",
+      "Жінка одна, тож stáť у формі для ona: **stojí**, «стоїть». Stoja — для двох і більше."
+    ]
+  },
+  "a2-u11-obrazok.grammar-now-before-next.title": {
+    "en": "Now, before, next: three tenses",
+    "t": "Зараз, перед тим, потім: три часи"
+  },
+  "a2-u11-obrazok.grammar-now-before-next.body": {
+    "en": [
+      "What the people are doing now goes in the present. What they did before goes in the past, with -l, -la, -li. What they'll do next goes in the future, or say what they want: **chcú** + the infinitive.",
+      "The future is **budú** + the infinitive (budú pozerať), or a verb that points to the future on its own: **pôjdu**, kúpia, zavolajú."
+    ],
+    "t": [
+      "Те, що люди роблять зараз, — у теперішньому часі. Те, що вони робили перед тим, — у минулому, з -l, -la, -li. Те, що вони робитимуть потім, — у майбутньому, або скажіть, чого вони хочуть: **chcú** + інфінітив.",
+      "Майбутній час — це **budú** + інфінітив (budú pozerať), як наше «будуть дивитися», або дієслово, яке саме вказує на майбутнє: **pôjdu**, kúpia, zavolajú (підуть, куплять, зателефонують)."
+    ]
+  },
+  "a2-u11-obrazok.grammar-now-before-next.table.head": {
+    "en": [
+      "when",
+      "",
+      "for example"
+    ],
+    "t": [
+      "коли",
+      "",
+      "наприклад"
+    ]
+  },
+  "a2-u11-obrazok.grammar-now-before-next.table.rows": {
+    "en": [
+      [
+        "now",
+        "teraz",
+        "Sedia v kuchyni a **pijú** čaj."
+      ],
+      [
+        "before",
+        "predtým",
+        "**Boli** na prechádzke. **Učili** sa."
+      ],
+      [
+        "next",
+        "potom",
+        "**Budú** pozerať televíziu. **Pôjdu** spať."
+      ],
+      [
+        "next",
+        "potom",
+        "**Chcú** ísť do kina."
+      ]
+    ],
+    "t": [
+      [
+        "зараз",
+        "teraz",
+        "Sedia v kuchyni a **pijú** čaj."
+      ],
+      [
+        "перед тим",
+        "predtým",
+        "**Boli** na prechádzke. **Učili** sa."
+      ],
+      [
+        "потім",
+        "potom",
+        "**Budú** pozerať televíziu. **Pôjdu** spať."
+      ],
+      [
+        "потім",
+        "potom",
+        "**Chcú** ísť do kina."
+      ]
+    ]
+  },
+  "a2-u11-obrazok.grammar-now-before-next.examples": {
+    "en": [
+      "Now they're having dinner.",
+      "Before that, they were probably at school.",
+      "Then they'll watch a film."
+    ],
+    "t": [
+      "Зараз вони вечеряють.",
+      "Перед тим вони, мабуть, були в школі.",
+      "Потім вони дивитимуться фільм."
+    ]
+  },
+  "a2-u11-obrazok.fill-predtym-boli.en": {
+    "en": "Before that, they were probably out for a walk.",
+    "t": "Перед тим вони, мабуть, гуляли."
+  },
+  "a2-u11-obrazok.fill-predtym-boli.why": {
+    "en": "**Predtým** is the time before, so byť goes in the past, and for oni it's **boli** (they were).",
+    "t": "**Predtým** — це час до того, тож byť у минулому, а для oni це **boli** (були)."
+  },
+  "a2-u11-obrazok.choice-mokry-dazdnik.question": {
+    "en": "A picture shows a young woman with a wet umbrella coming into a café. What did she probably do before?",
+    "t": "На малюнку молода жінка з мокрою парасолькою заходить у кав'ярню. Що вона, мабуть, робила перед тим?"
+  },
+  "a2-u11-obrazok.choice-mokry-dazdnik.why": {
+    "en": "Before is the past: **bola** (she was) and **pršalo** (it rained). Prší is now, and bude pršať is the future.",
+    "t": "Перед тим — це минуле: **bola** (була) і **pršalo** (ішов дощ). Prší — зараз, а bude pršať — майбутнє."
+  },
+  "a2-u11-obrazok.build-myslim-si-ze-su-doma.prompt": {
+    "en": "I think they're at home.",
+    "t": "Я думаю, що вони вдома."
+  },
+  "a2-u11-obrazok.build-myslim-si-ze-su-doma.traps": {
+    "en": [
+      "Where they are is **doma** (at home). Domov is where you go: idem domov.",
+      "You're the one who thinks, so it's the ja form: **Myslím** si."
+    ],
+    "t": [
+      "Де вони — це **doma** (вдома). Domov — куди йдуть: idem domov (іду додому).",
+      "Думаєте ви, тож форма для ja: **Myslím** si."
+    ]
+  },
+  "a2-u11-obrazok.fill-potom-pojdu.en": {
+    "en": "Then they'll probably go to bed.",
+    "t": "Потім вони, мабуть, підуть спати."
+  },
+  "a2-u11-obrazok.fill-potom-pojdu.why": {
+    "en": "Next is the future, and ísť has its own future: **pôjdu** (they'll go). Išli is the past, and idú is now.",
+    "t": "Потім — це майбутнє, а ísť має власний майбутній час: **pôjdu** (підуть). Išli — минулий час, а idú — зараз."
+  },
+  "a2-u11-obrazok.choice-cakaren-potom.question": {
+    "en": "A picture shows a mother and a little boy in a doctor's waiting room. Which sentence says what they'll do next?",
+    "t": "На малюнку мама з маленьким хлопчиком у залі очікування в лікаря. Яке речення каже, що вони робитимуть потім?"
+  },
+  "a2-u11-obrazok.choice-cakaren-potom.why": {
+    "en": "What comes next is the future: **pôjdu** (they'll go). Predtým boli is the past, and je chorý is now.",
+    "t": "Те, що буде потім, — майбутнє: **pôjdu** (підуть). Predtým boli — минуле, а je chorý — зараз."
+  },
+  "a2-u11-obrazok.listen-vzadu-pri-okne.en": {
+    "en": "At the back, by the window, an old man is sitting.",
+    "t": "Позаду, біля вікна, сидить літній пан."
+  },
+  "a2-u11-obrazok.speak-na-obrazku-je.en": {
+    "en": "There's a small kitchen in the picture.",
+    "t": "На малюнку маленька кухня."
+  },
+  "a2-u11-obrazok.grammar-picture-checklist.title": {
+    "en": "At the exam: check your description",
+    "t": "На іспиті: перевірте свій опис"
+  },
+  "a2-u11-obrazok.grammar-picture-checklist.body": {
+    "en": [
+      "Before you hand in your description, go through this list.",
+      "Count your words: about 50–60. Too few? Add a guess about before or next, or one more thing you can see. Then read it once more, slowly, for endings and accents."
+    ],
+    "t": [
+      "Перш ніж здати опис, пройдіться за цим списком.",
+      "Порахуйте слова: приблизно 50–60. Замало? Додайте припущення про те, що було перед тим чи буде потім, або ще щось, що ви бачите. Потім перечитайте опис ще раз, повільно, звертаючи увагу на закінчення й діакритичні знаки."
+    ]
+  },
+  "a2-u11-obrazok.grammar-picture-checklist.table.head": {
+    "en": [
+      "check",
+      "for example"
+    ],
+    "t": [
+      "що перевірити",
+      "наприклад"
+    ]
+  },
+  "a2-u11-obrazok.grammar-picture-checklist.table.rows": {
+    "en": [
+      [
+        "who",
+        "Na obrázku je… / Na obrázku sú…"
+      ],
+      [
+        "where",
+        "vľavo, vpravo, v strede, vpredu, vzadu"
+      ],
+      [
+        "what they're doing",
+        "Sedia v kuchyni a pijú čaj."
+      ],
+      [
+        "before or next",
+        "Predtým boli… / Potom pôjdu…"
+      ],
+      [
+        "your guesses",
+        "asi, možno, myslím si, že…"
+      ],
+      [
+        "about 50–60 words",
+        "count them"
+      ],
+      [
+        "the right form",
+        "je – sú, sedí – sedia, bol – boli"
+      ],
+      [
+        "every mark on every letter",
+        "á, é, í, ó, ú, ä, ô; č, ď, ľ, ň, š, ť, ž"
+      ]
+    ],
+    "t": [
+      [
+        "хто",
+        "Na obrázku je… / Na obrázku sú…"
+      ],
+      [
+        "де",
+        "vľavo, vpravo, v strede, vpredu, vzadu"
+      ],
+      [
+        "що роблять",
+        "Sedia v kuchyni a pijú čaj."
+      ],
+      [
+        "перед тим чи потім",
+        "Predtým boli… / Potom pôjdu…"
+      ],
+      [
+        "ваші припущення",
+        "asi, možno, myslím si, že…"
+      ],
+      [
+        "приблизно 50–60 слів",
+        "порахуйте їх"
+      ],
+      [
+        "правильна форма",
+        "je – sú, sedí – sedia, bol – boli"
+      ],
+      [
+        "кожен знак над кожною літерою",
+        "á, é, í, ó, ú, ä, ô; č, ď, ľ, ň, š, ť, ž"
+      ]
+    ]
+  },
+  "a2-u11-obrazok.grammar-picture-checklist.examples": {
+    "en": [
+      "There are two children in the picture.",
+      "Then they'll probably go home."
+    ],
+    "t": [
+      "На малюнку двоє дітей.",
+      "Потім вони, мабуть, підуть додому."
+    ]
+  },
+  "a2-u11-obrazok.choice-co-chyba-stanica.question": {
+    "en": "A description of the station picture. Check it against the list: what's missing?",
+    "t": "Опис малюнка з вокзалом. Перевірте його за списком: чого бракує?"
+  },
+  "a2-u11-obrazok.choice-co-chyba-stanica.options": {
+    "en": [
+      "What the people did before or will do next.",
+      "Where the people are in the picture.",
+      "What the people are doing."
+    ],
+    "t": [
+      "Що люди робили перед тим або робитимуть потім.",
+      "Де люди на малюнку.",
+      "Що люди роблять."
+    ]
+  },
+  "a2-u11-obrazok.choice-co-chyba-stanica.why": {
+    "en": "It says who, where and what they're doing, but nothing about before or next. Add a guess, for example: **Potom asi pôjdu vlakom do Žiliny.** It's also only about 30 words.",
+    "t": "Тут сказано, хто, де і що роблять, але нічого про те, що було перед тим чи буде потім. Додайте припущення, наприклад: **Potom asi pôjdu vlakom do Žiliny.** До того ж тут лише близько 30 слів."
+  },
+  "a2-u11-opakovanie.titleEn": {
+    "en": "Review",
+    "t": "Повторення"
+  },
+  "a2-u11-opakovanie.choice-priradte-inzeraty.question": {
+    "en": "What does this task ask you to do?",
+    "t": "Що треба зробити в цьому завданні?"
+  },
+  "a2-u11-opakovanie.choice-priradte-inzeraty.options": {
+    "en": [
+      "Match the ads to the people.",
+      "Write an ad for each person.",
+      "Read the ads aloud."
+    ],
+    "t": [
+      "Добрати оголошення до людей.",
+      "Написати оголошення для кожної людини.",
+      "Прочитати оголошення вголос."
+    ]
+  },
+  "a2-u11-opakovanie.choice-priradte-inzeraty.why": {
+    "en": "**Priraďte** = match, put together: each person gets the ad that suits them.",
+    "t": "**Priraďte** = доберіть, поставте в пару: кожній людині — оголошення, яке їй підходить."
+  },
+  "a2-u11-opakovanie.choice-audio-vlak-do-nitry.question": {
+    "en": "Listen. Which track does the train to Nitra leave from?",
+    "t": "Послухайте. З якої колії відправляється поїзд до Нітри?"
+  },
+  "a2-u11-opakovanie.choice-audio-vlak-do-nitry.options": {
+    "en": [
+      "2",
+      "12",
+      "3"
+    ],
+    "t": [
+      "2",
+      "12",
+      "3"
+    ]
+  },
+  "a2-u11-opakovanie.choice-audio-vlak-do-nitry.why": {
+    "en": "**Z druhej koľaje** = from track 2. Twelve would be dvanástej, and three tretej.",
+    "t": "**Z druhej koľaje** = з другої колії. Дванадцята була б dvanástej, а третя — tretej."
+  },
+  "a2-u11-opakovanie.fill-prisiel-som-s-kamaratom.en": {
+    "en": "I've come with a friend. Can he wait here?",
+    "t": "Я прийшов із другом. Він може тут почекати?"
+  },
+  "a2-u11-opakovanie.fill-prisiel-som-s-kamaratom.why": {
+    "en": "After **s** (with), a word takes the with form, the instrumental: kamarát becomes kamarát**om**.",
+    "t": "Після **s** (з) слово стоїть в орудному: kamarát стає kamarát**om**, як наше «з другом»."
+  },
+  "a2-u11-opakovanie.choice-bold-od-septembra.question": {
+    "en": "Which question asks about the part in bold?",
+    "t": "Яке запитання ставлять до виділеної частини?"
+  },
+  "a2-u11-opakovanie.choice-bold-od-septembra.why": {
+    "en": "**Od** septembra answers **Odkedy?** (since when?). Dokedy? asks until when, with do.",
+    "t": "**Od** septembra відповідає на **Odkedy?** (відколи?). Dokedy? питає «доки?», із do."
+  },
+  "a2-u11-opakovanie.fill-v-muzeu-je-zakaz.en": {
+    "en": "You can't take photos in the museum.",
+    "t": "У музеї не можна фотографувати."
+  },
+  "a2-u11-opakovanie.fill-v-muzeu-je-zakaz.why": {
+    "en": "After **zákaz**, the -nie noun takes the of form: fotografovan**ia**.",
+    "t": "Після **zákaz** іменник на -nie стоїть у родовому: fotografovan**ia**."
+  },
+  "a2-u11-opakovanie.build-nemusim-platit.prompt": {
+    "en": "I don't have to pay, admission is free.",
+    "t": "Я не мушу платити, вхід вільний."
+  },
+  "a2-u11-opakovanie.build-nemusim-platit.traps": {
+    "en": [
+      "Free admission means you **don't have to** pay: **nemusím**. Nesmiem would mean you aren't allowed to.",
+      "The sign for free admission is **Vstup voľný**. Vstupné is the fee you pay."
+    ],
+    "t": [
+      "Вільний вхід означає, що ви **не мусите** платити: **nemusím**. Nesmiem означало б, що вам не дозволено.",
+      "Вільний вхід на табличці — **Vstup voľný**. Vstupné — це плата за вхід."
+    ]
+  },
+  "a2-u11-opakovanie.choice-audio-ako-vam-mozem.question": {
+    "en": "Listen. The shop assistant speaks to you. Your new phone doesn't work. What do you answer?",
+    "t": "Послухайте. До вас звертається продавець. Ваш новий телефон не працює. Що ви відповісте?"
+  },
+  "a2-u11-opakovanie.choice-audio-ako-vam-mozem.why": {
+    "en": "The assistant offers help, so you say what's wrong: the phone **nefunguje**, and you want to **reklamovať** it.",
+    "t": "Продавець пропонує допомогу, тож ви кажете, що не так: телефон **nefunguje**, і ви хочете його **reklamovať** (повернути як несправний)."
+  },
+  "a2-u11-opakovanie.choice-nepatri-sampon.question": {
+    "en": "Which word doesn't belong?",
+    "t": "Яке слово тут зайве?"
+  },
+  "a2-u11-opakovanie.choice-nepatri-sampon.why": {
+    "en": "Práčka, chladnička and mikrovlnka are appliances at home. **Šampón** is something you buy in a drogéria.",
+    "t": "Práčka, chladnička і mikrovlnka — побутова техніка вдома. **Šampón** купують у drogéria."
+  },
+  "a2-u11-opakovanie.fill-suhlasim-s-vami.en": {
+    "en": "Mrs Horváthová, I agree with you.",
+    "t": "Пані Горватова, я з вами погоджуюся."
+  },
+  "a2-u11-opakovanie.fill-suhlasim-s-vami.why": {
+    "en": "**Súhlasiť s** takes the with form, and the with form of vy is **vami**.",
+    "t": "**Súhlasiť s** вимагає орудного, а орудний від vy — **vami**, «з вами»."
+  },
+  "a2-u11-opakovanie.choice-spravne-kaviaren.question": {
+    "en": "Read the text. Statement: Kaviareň je otvorená aj v nedeľu. What do you mark?",
+    "t": "Прочитайте текст. Твердження: Kaviareň je otvorená aj v nedeľu. Що ви позначите?"
+  },
+  "a2-u11-opakovanie.choice-spravne-kaviaren.why": {
+    "en": "The text says **od pondelka do soboty**, so Sunday isn't one of the days: **nesprávne**.",
+    "t": "У тексті сказано **od pondelka do soboty**, тож неділя до цих днів не входить: **nesprávne**."
+  },
+  "a2-u11-opakovanie.choice-spokojna-s-mobilom.question": {
+    "en": "Emma likes her new phone. What does she say?",
+    "t": "Еммі подобається її новий телефон. Що вона каже?"
+  },
+  "a2-u11-opakovanie.choice-spokojna-s-mobilom.why": {
+    "en": "**Spokojná s** = happy with. Sťažujem sa na… and reklamovať are for something you're not happy with.",
+    "t": "**Spokojná s** = задоволена (чимось). Sťažujem sa na… і reklamovať — про те, чим ви незадоволені."
+  },
+  "a2-u11-opakovanie.choice-audio-pomaly-prosim.question": {
+    "en": "Listen. Someone at the office talks to you very fast, and you don't understand. What do you say?",
+    "t": "Послухайте. В установі до вас говорять дуже швидко, і ви не розумієте. Що ви скажете?"
+  },
+  "a2-u11-opakovanie.choice-audio-pomaly-prosim.why": {
+    "en": "When you don't catch something, say so and ask: **Môžete to zopakovať?** Adding **pomaly** asks them to slow down.",
+    "t": "Коли ви чогось не зрозуміли, скажіть про це й попросіть: **Môžete to zopakovať?** Слово **pomaly** (повільно) просить говорити повільніше."
+  },
+  "a2-u11-opakovanie.match-u11.pairs": {
+    "en": [
+      "admission fee",
+      "track (at a station)",
+      "receipt",
+      "guarantee",
+      "password"
+    ],
+    "t": [
+      "плата за вхід",
+      "колія (на вокзалі)",
+      "чек",
+      "гарантія",
+      "пароль"
+    ]
+  },
+  "a2-u11-opakovanie.speak-chcel-by-som-to-reklamovat.en": {
+    "en": "I'd like to return this (it's faulty).",
+    "t": "Я хотів би це повернути (воно несправне)."
+  }
+}

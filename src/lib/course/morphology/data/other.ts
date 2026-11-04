@@ -96,6 +96,9 @@ deka noun
 # f–l
 fitnes noun
 hobby noun
+čerstvo adverb <čerstvý
+wifi noun
+elektro noun
 kupé noun
 hneď adverb
 hore adverb

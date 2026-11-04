@@ -1677,4 +1677,23 @@ spišiačka    žena         ·          ·          p
 vianoce      ulica        ·          ·          pl Gpl=vianoc Dpl=vianociam Lpl=vianociach
 dušičky      žena         ·          ·          pl Gpl=dušičiek
 silvester    dub          silvestra
+kaderník     chlap
+kvetina      žena
+kvetinárstvo mesto        ·          ·          Gpl=kvetinárstiev
+papiernictvo mesto        ·          ·          Gpl=papiernictiev
+pekár        chlap
+obuv         kosť
+mydlo        mesto        ·          ·          Gpl=mydiel
+šampón       dub          šampónu
+pasta        žena
+kefka        žena
+mikrovlnka   žena
+žehlička     žena
+bloček       dub          bločka
+video        mesto        ·          ·          Lsg=videu Gpl=videí
+nabíjačka    žena
+nahrávka     žena         ·          ·          Gpl=nahrávok
+príklad      dub          príkladu
+hlásenie     vysvedčenie
+koľaj        dlaň         ·          ·          Dpl=koľajam Lpl=koľajach
 `;
