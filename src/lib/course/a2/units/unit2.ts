@@ -1140,7 +1140,6 @@ export const unit2: Unit = {
             { sk: "požičať", en: "to borrow (with si; without it, to lend)" },
             { sk: "ľade", en: "the ice (on the ice)" },
             { sk: "dvakrát", en: "twice" },
-            { sk: "pomaly", en: "slowly" },
           ],
         },
       ],
