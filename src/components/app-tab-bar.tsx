@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
 import { HomeIcon, PencilIcon, RepeatIcon, UserIcon } from "@/components/icons";
-import { useInApp } from "@/lib/app-screens";
+import { useBareInApp, useInApp } from "@/lib/app-screens";
 import { courses } from "@/lib/course/courses";
 import type { MessageKey } from "@/lib/i18n";
 import { createStore } from "@/lib/store";
@@ -19,17 +19,19 @@ type Tab = { href: string; label: MessageKey; icon: React.ReactNode; active: (pa
 /**
  * The app's bottom tabs, in place of the site's header links and footer (MOBILE.md,
  * "Differences"): the path, word review, extra practice with the dictionary, the
- * profile. Renders nothing in a browser.
+ * profile. Renders nothing in a browser or on sign-in.
  */
 export function AppTabBar() {
   const pathname = usePathname();
   const inApp = useInApp();
+  // Not on sign-in: signed out, every tab leads back to it (src/proxy.ts).
+  const bare = useBareInApp();
   const { t } = useApp();
   const learnPath = useSyncExternalStore(lastPath.subscribe, lastPath.get, lastPath.get);
   useEffect(() => {
     if (courses.some((c) => c.path === pathname)) lastPath.set(pathname);
   }, [pathname]);
-  if (!inApp) return null;
+  if (!inApp || bare) return null;
 
   const tabs: Tab[] = [
     {
@@ -44,7 +46,7 @@ export function AppTabBar() {
       href: "/account",
       label: "tabs.profile",
       icon: <UserIcon />,
-      active: (p) => ["/account", "/contact", "/privacy", "/pricing", "/login"].includes(p),
+      active: (p) => ["/account", "/contact", "/privacy", "/pricing"].includes(p),
     },
   ];
 

@@ -49,6 +49,15 @@ export function shellVersion(userAgent: string): number | null {
 
 const userAgent = () => (typeof navigator === "undefined" ? "" : navigator.userAgent);
 
+/**
+ * Whether a request comes from a shell that keeps the whole site in the app (5 and up: its
+ * address is the site, not /learn). Older shells hand any full page load outside /learn to
+ * Safari, so the server mustn't redirect them anywhere else (src/proxy.ts).
+ */
+export function wholeSiteInShell(userAgent: string): boolean {
+  return (shellVersion(userAgent) ?? 0) >= 5;
+}
+
 /** Where this page runs: "web" in a browser and on the server. */
 export function currentPlatform(ua = userAgent()): Platform {
   if (shellVersion(ua) === null) return "web";

@@ -1,11 +1,12 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { isSupabaseConfigured, supabasePublishableKey, supabaseUrl } from "@/lib/env";
+import { wholeSiteInShell } from "@/lib/platform";
 
 // Keeps the Supabase auth session fresh: refreshes an expired access token
 // and writes the new cookies onto both the request and the response.
-// Also sends signed-out visitors from lessons and reviews to the sign-in page, and
-// signed-in users from the landing page to their learning path.
+// Also sends signed-out visitors from lessons and reviews (in the app, from everything) to
+// the sign-in page, and signed-in users from the landing page to their learning path.
 export async function proxy(request: NextRequest) {
   if (!isSupabaseConfigured) return NextResponse.next();
 
@@ -36,13 +37,28 @@ export async function proxy(request: NextRequest) {
   // Signed-in users skip the landing page.
   if (signedIn && pathname === "/") return redirectTo(new URL("/learn", request.url));
 
-  if (!signedIn && (pathname.startsWith("/lesson/") || pathname.startsWith("/grammar/") || pathname.startsWith("/practice/") || pathname === "/review")) {
+  // The app has nothing to show without an account, so there every page but these opens on
+  // sign-in (MOBILE.md, "Start page"); browsers keep the landing page and the course path.
+  // Shells before 5 would open sign-in in Safari, so they keep the course path too.
+  const inApp = wholeSiteInShell(request.headers.get("user-agent") ?? "");
+  const openInApp = pathname.startsWith("/api/") || OPEN_IN_APP.some((p) => pathname === p || pathname.startsWith(`${p}/`));
+  const needsAccount =
+    pathname.startsWith("/lesson/") ||
+    pathname.startsWith("/grammar/") ||
+    pathname.startsWith("/practice/") ||
+    pathname === "/review" ||
+    (inApp && !openInApp);
+
+  if (!signedIn && needsAccount) {
     const login = new URL("/login", request.url);
-    login.searchParams.set("next", pathname + search);
+    if (pathname !== "/") login.searchParams.set("next", pathname + search);
     return redirectTo(login);
   }
   return response;
 }
+
+/** What a signed-out learner may open in the app: sign-in and its return, and the pages that help. */
+const OPEN_IN_APP = ["/login", "/auth", "/privacy", "/contact"];
 
 export const config = {
   matcher: [

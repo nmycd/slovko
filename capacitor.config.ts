@@ -5,7 +5,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
 //
 // To try a local build of the site in the simulator, sync with its address:
 //   SLOVKO_APP_URL=http://localhost:3005/learn npm run app:sync
-const site = process.env.SLOVKO_APP_URL ?? "https://slovko-eight.vercel.app/learn";
+const start = new URL(process.env.SLOVKO_APP_URL ?? "https://slovko-eight.vercel.app/learn");
 
 const config: CapacitorConfig = {
   appId: "com.slovko.app",
@@ -14,13 +14,17 @@ const config: CapacitorConfig = {
   // (public/offline.html, copied by `npm run app:sync`).
   webDir: "mobile/www",
   // The shell's version, which src/lib/platform.ts reads. Raise it with every shell
-  // release that adds a plugin or a permission, or changes how the page is laid out
-  // (MOBILE.md, "Keeping the two in step").
-  appendUserAgent: "SlovkoApp/4",
+  // release that adds a plugin or a permission, or changes how pages are laid out or
+  // loaded (MOBILE.md, "Keeping the two in step").
+  appendUserAgent: "SlovkoApp/5",
   backgroundColor: "#fbf8f1",
   server: {
-    url: site,
-    cleartext: site.startsWith("http:"),
+    // The site itself, not its start page: the shell keeps a full page load in the app
+    // only if its address starts with this one, and hands anything else to Safari
+    // (MOBILE.md, "Shell"). It opens on the start page.
+    url: start.origin,
+    appStartPath: start.pathname.replace(/^\/+/, "") || undefined,
+    cleartext: start.protocol === "http:",
     errorPath: "offline.html",
   },
   plugins: {

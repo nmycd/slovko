@@ -35,9 +35,9 @@ Google and Apple, and audio and the microphone without the browser's limits.
 
 | File | What |
 | --- | --- |
-| [capacitor.config.ts](capacitor.config.ts) | The app id (`com.slovko.app`), the address it opens (`/learn` on the site), the shell's version in the user agent (`SlovkoApp/4`), the error page, the sign-in plugin's providers, no insets of iOS's own (`contentInset: "never"`, see Safe areas) |
+| [capacitor.config.ts](capacitor.config.ts) | The app id (`com.slovko.app`), the site (`server.url`, its origin only) and the page the app opens on (`appStartPath`, `/learn`), the shell's version in the user agent (`SlovkoApp/5`), the error page, the sign-in plugin's providers, no insets of iOS's own (`contentInset: "never"`, see Safe areas) |
 | `ios/` | The Xcode project (Capacitor 8, Swift Package Manager, iOS 15 and up, signed by team `R4SQ9339PH`). `ios/App/App/Info.plist` holds the app's name, the microphone prompt, App-Bound Domains, light mode, portrait on iPhone and Google's URL scheme; `App.entitlements` Sign in with Apple. It needs Xcode 26 or later: Capacitor 8's core is built by Swift 6.2, which older Xcodes can't read |
-| `mobile/www/` | The shell's own files, made by `npm run app:sync` (git-ignored): `offline.html`, pointed back at the site |
+| `mobile/www/` | The shell's own files, made by `npm run app:sync` (git-ignored): `offline.html`, pointed back at the site, and a copy at the start path (`learn/index.html`), which Capacitor checks for before opening the site there |
 | [scripts/app-sync.ts](scripts/app-sync.ts) | Writes `mobile/www`, then `cap sync ios` copies the config into the Xcode project |
 
 ```bash
@@ -55,7 +55,16 @@ from `npm run app:assets`.
 To test lessons without signing in, point the shell at a guest-mode production
 copy of the site (README.md; the simulator reaches the Mac's localhost):
 `SLOVKO_APP_URL=http://localhost:3005/lesson/u1-l1 npm run app:sync`, then
-build and run. Sync again without it before building anything for others.
+build and run (its origin becomes `server.url`, its path the start page). Sync
+again without it before building anything for others.
+
+The shell keeps a full page load (a redirect, a reload, `location.assign`) in
+the app only if its address starts with `server.url`; anything else goes to
+Safari. Link taps aren't page loads, so they stay in the app either way. Up to
+shell 4 `server.url` was `…/learn`, so a full load of sign-in, a lesson or the
+profile left the app. Since shell 5 it's the site's origin. The server never
+redirects older shells off `/learn` for that reason (`wholeSiteInShell` in
+[platform.ts](src/lib/platform.ts)).
 
 ### TestFlight
 
@@ -94,8 +103,8 @@ Review. Xcode numbers each upload's build itself; for a new version, raise
 3. **Old shells keep working.** A web deploy reaches shells built months ago.
    Before any native call, the web code checks `hasPlugin("…")` and falls
    back to the web's way without it. The shell adds its version to the user
-   agent (`SlovkoApp/4` now; raise the number with every shell release that
-   adds a plugin or a permission, or changes how the page is laid out). A
+   agent (`SlovkoApp/5` now; raise the number with every shell release that
+   adds a plugin or a permission, or changes how pages are laid out or loaded). A
    shell older than `MIN_SHELL` in `platform.ts` shows "please update" in the
    learner's language instead of the app
    ([shell-gate.tsx](src/components/shell-gate.tsx)). Raise `MIN_SHELL` only
@@ -126,8 +135,8 @@ simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 | **Audio** | Browser autoplay rules; the volume slider where the page may set the volume | Clips play without a tap. The simulator shows the volume slider; check on a phone, where iOS leaves the volume to the buttons | In the shell |
 | **Links to other sites** | Open in the browser | Open in Safari (Capacitor's default for other hosts) | Planned |
 | **Updating** | Always the latest | The web part always the latest; below `MIN_SHELL`, "please update" | Live (never shown yet) |
-| **Navigation** | The site header (logo, numbers, Premium, account) and footer (contact, language) | No site header or footer. A slim bar on top with the streak, XP and daily goal; four tabs at the bottom: Learn (back to the course last open), Review, Practice (extra practice and the dictionary, which a phone's browser shows above the path, `/learn/practice`) and Profile (language, contact and the privacy policy are there; signing out opens sign-in). Sign-in is a screen of its own, with its logo, language choice and privacy link. The tab bar clears the home indicator (see Safe areas) ([app-screens.ts](src/lib/app-screens.ts), [app-tab-bar.tsx](src/components/app-tab-bar.tsx)) | Live (in the simulator) |
-| **Start page** | Whatever was opened; the installed site starts on /learn | Always /learn | In the shell |
+| **Navigation** | The site header (logo, numbers, Premium, account) and footer (contact, language) | No site header or footer. A slim bar on top with the streak, XP and daily goal; four tabs at the bottom: Learn (back to the course last open), Review, Practice (extra practice and the dictionary, which a phone's browser shows above the path, `/learn/practice`) and Profile (language, contact and the privacy policy are there; signing out opens sign-in). Sign-in is a screen of its own, with its logo, language choice and privacy link, and no tabs. The tab bar clears the home indicator (see Safe areas) ([app-screens.ts](src/lib/app-screens.ts), [app-tab-bar.tsx](src/components/app-tab-bar.tsx)) | Live (in the simulator) |
+| **Start page** | Whatever was opened; the installed site starts on /learn. Signed out, the landing page and the course path are open; lessons, review and practice ask to sign in | /learn, signed in. Signed out, every page but sign-in, its return (`/auth`), privacy and contact opens on sign-in, and comes back after it ([proxy.ts](src/proxy.ts), by the request's user agent through `platform.ts`): without an account the app has nothing to show. Shell 5 and up; older shells keep the course path open (see The shell) | Live |
 | **Rotation** | Any | iPhone: portrait only; iPad: any | In the shell |
 | **Safe areas** (notch, home indicator) | The browser's bars keep the page clear | iOS adds no insets (`contentInset: "never"`, `SlovkoApp/4`): the page runs under the status bar and the home indicator and keeps clear of them itself. [platform.ts](src/lib/platform.ts)' boot script marks the page `data-app` and adds `viewport-fit=cover` to its viewport tags, which [app-viewport.tsx](src/components/app-viewport.tsx) puts back whenever Next re-renders them. [globals.css](src/app/globals.css) then pads the body by `--safe-top` and `--safe-bottom`, keeps an opaque strip under the status bar, and sets `--app-dvh`, the screen's usable height: `min-h-dvh` uses it, and so does anything sized as a share of the screen (`var(--app-dvh, 100dvh)`). Bars pinned to an edge (the stats bar, the tabs, a lesson's overlays, the mock test's bars) add `--safe-top` or `--safe-bottom` themselves; in a browser both are unset | In the shell (path, lessons, Profile, tabs in the simulator) |
 | **Deleting the account** | By hand, on request (DEBT.md) | Apple requires deleting the account from inside the app (guideline 5.1.1(v)) | Needed before submitting |
@@ -346,3 +355,5 @@ building, and sync again without it afterwards.
    account deletion (for a Sign in with Apple
    account, also revoking its Apple token, as Apple requires), legal pages.
 5. TestFlight for testers outside the team (Beta App Review), then review.
+   Everything in the app needs an account, so both reviews need a demo
+   account's email and password in the review notes.
