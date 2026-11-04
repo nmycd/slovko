@@ -7,7 +7,7 @@ import { ShellGate } from "@/components/shell-gate";
 import { AppNudge } from "@/components/app-nudge";
 import { AppViewport } from "@/components/app-viewport";
 import { launchScreenMedia, launchScreens, launchScreenUrl } from "@/lib/launch-screens";
-import { APP_BOOT_SCRIPT } from "@/lib/platform";
+import { APP_BOOT_SCRIPT, appStoreId } from "@/lib/platform";
 import "./globals.css";
 
 // latin-ext covers Slovak letters like ľ, ĺ, ŕ, ď, ť, ň, ô (and Uzbek); cyrillic
@@ -51,6 +51,9 @@ export const metadata: Metadata = {
     title: "Slovko",
     startupImage: launchScreens.map((s) => ({ url: launchScreenUrl(s), media: launchScreenMedia(s) })),
   },
+  // Once the app is in the App Store, Safari on an iPhone or iPad shows its own banner for it
+  // (MOBILE.md, "Getting the app").
+  itunes: appStoreId() ? { appId: appStoreId()! } : null,
 };
 
 export const viewport: Viewport = {

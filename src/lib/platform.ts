@@ -103,6 +103,19 @@ export function mobileOs(ua = userAgent()): AppPlatform | null {
   return null;
 }
 
+/** The stores the app is listed in, for "get the app" (get-the-app.tsx): none until it's listed. */
+export function listedStores(): { platform: AppPlatform; url: string }[] {
+  return (Object.keys(STORE_URLS) as AppPlatform[]).flatMap((platform) => {
+    const url = STORE_URLS[platform];
+    return url ? [{ platform, url }] : [];
+  });
+}
+
+/** The app's App Store id, from its link (…/id1234567890), for Safari's own banner. */
+export function appStoreId(): string | null {
+  return STORE_URLS.ios?.match(/\/id(\d+)/)?.[1] ?? null;
+}
+
 /** The app's page in its store, for "please update" and "get the app"; null until it's listed. */
 export function storeUrl(platform: Platform): string | null {
   return platform === "web" ? null : STORE_URLS[platform];

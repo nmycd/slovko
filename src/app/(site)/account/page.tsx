@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { AccountPanel } from "@/components/account-panel";
+import { GetTheAppSection } from "@/components/get-the-app";
 import { ReminderSettings } from "@/components/reminders";
 
 export const metadata: Metadata = { title: "Account" };
@@ -9,6 +10,7 @@ export default function AccountPage() {
     <div className="mx-auto max-w-xl px-4 py-12">
       <AccountPanel />
       <ReminderSettings />
+      <GetTheAppSection />
     </div>
   );
 }

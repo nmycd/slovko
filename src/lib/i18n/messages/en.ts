@@ -161,6 +161,9 @@ export const en = {
   "nudge.get": "Get the app",
   "nudge.continue": "Continue in the browser",
   "nudge.soon": "Coming soon to the App Store.",
+  "getApp.title": "Slovko on your phone",
+  "getApp.body": "Lessons full screen, and a daily reminder for your streak.",
+  "getApp.scan": "Point your phone's camera at the code.",
   "app.purchase.soon": "Buying in the app is coming soon.",
   "account.premiumThanks": "Thanks for supporting Slovko!",
 

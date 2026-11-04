@@ -9,6 +9,7 @@ import { MortarboardIcon } from "@/components/icons";
 import { useInApp } from "@/lib/app-screens";
 import { ReviewCard } from "@/components/review/review-card";
 import { courseOpen, courses, type CourseId } from "@/lib/course/courses";
+import { GetTheAppCard } from "@/components/get-the-app";
 
 /**
  * The course tabs' frame on /learn: the tab beside a column with word review, extra
@@ -161,6 +162,7 @@ export function LearnFrame({
             </div>
           </div>
         )}
+        <GetTheAppCard />
       </aside>
     </div>
   );
