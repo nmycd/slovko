@@ -6,10 +6,10 @@ import {
   speakableSet,
   tileExercises,
   tileWords,
-  womenReadingSet,
+  womenReadingVoices,
   WORD_CLIPS,
 } from "@/lib/course";
-import { isElevenLabsConfigured, secondVoiceId } from "@/lib/elevenlabs";
+import { isElevenLabsConfigured, secondVoiceId, thirdVoiceId } from "@/lib/elevenlabs";
 import { testLineVoices, voiceIdOf } from "@/lib/model-test/lines";
 import {
   generateAndCache,
@@ -27,6 +27,7 @@ import {
 // GET /api/tts?text=ma&v=1  (a single word: its clip from a take of words said one at a time)
 // GET /api/tts?text=…&voice=second&v=2  (a line of a model test's recording, or a woman's line
 //   of a reading dialogue, in the second voice; `v` only busts caches when that voice changes)
+// GET /api/tts?text=…&voice=third&v=1  (a woman's line of a reading dialogue, in the third voice)
 // Only course phrases are accepted, and a tile only in its own exercise; a draft reading
 // text only from the cache (`generate:audio --readings` fills it). Audio comes
 // from the Supabase Storage cache (filled ahead of time by `npm run generate:audio`); a
@@ -55,12 +56,15 @@ export async function GET(request: Request) {
     if (clip) return audio(clip, "public, max-age=604800");
   }
 
-  // A woman's line of a reading dialogue, in the second voice: only from the cache. Until a
-  // batch has voiced it, the course voice's clip stands in, kept an hour so hers takes over.
-  if (exercise === null && params.get("voice") === "second" && womenReadingSet.has(text)) {
-    const clip = await readCachedAudio(text, secondVoiceId);
+  // A woman's line of a reading dialogue, in her voice (lib/course/cast): only from the cache.
+  // Until a batch has voiced it, the other woman's voice or the course voice stands in, kept
+  // an hour so hers takes over.
+  const woman = params.get("voice");
+  if (exercise === null && (woman === "second" || woman === "third") && womenReadingVoices.get(text)?.has(woman)) {
+    const clip = await readCachedAudio(text, woman === "third" ? thirdVoiceId : secondVoiceId);
     if (clip) return audio(clip, "public, max-age=31536000, immutable");
-    const stand = await readCachedAudio(text);
+    const stand =
+      (woman === "third" && (await readCachedAudio(text, secondVoiceId))) || (await readCachedAudio(text));
     return stand ? audio(stand, "public, max-age=3600") : Response.json({ error: "Audio not available" }, { status: 503 });
   }
 

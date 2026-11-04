@@ -1,9 +1,14 @@
 // Who speaks in which voice. A reading dialogue's lines are said by the course's voice (a
-// man's) or, for women, the second voice (the one the model tests use; the owner,
-// 2026-11-03: one woman's voice, ElevenLabs has no second one fit for teaching). Two women
-// in one dialogue therefore sound alike, and so do two men. Client-safe.
+// man's) or, for women, one of two women's voices: the second voice (the one the model
+// tests use) or the third (the owner's pick of 2026-11-03, so that two women in one
+// dialogue don't sound alike). Emma always speaks in the second and Lucia in the third,
+// the two main characters together in most women's dialogues; any other woman takes the
+// one her dialogue leaves free (the second when both are taken). Two men sound alike.
+// Client-safe.
 import type { ReadExercise } from "./types";
-import type { Voice } from "@/lib/model-test/types";
+
+/** The course's voice, or one of the two women's voices. */
+export type ReadingVoice = "main" | "second" | "third";
 
 /** Women and girls who speak in reading texts, as `speakers` names them. */
 const WOMEN = new Set([
@@ -62,26 +67,47 @@ const OTHERS = new Set(["Bulvár", "Obchod", "Seriózne noviny"]);
 /** Whether a reading text's speaker is in the cast: a new name needs a line above. */
 export const inCast = (speaker: string) => WOMEN.has(speaker) || MEN.has(speaker) || OTHERS.has(speaker);
 
-/** A speaker's voice; the narrator's (null) is the course's. */
-export const speakerVoice = (speaker: string | null | undefined): Voice =>
-  speaker && WOMEN.has(speaker) ? "second" : "main";
+/** The women who always speak in one voice, wherever they are. */
+const ANCHORED: Record<string, "second" | "third"> = { Emma: "second", Lucia: "third" };
 
-/** A reading line as played: a string in the course's voice, or a woman's line in the second voice. */
-export type ReadingLine = string | { text: string; voice: "second" };
+/** Each speaker's voice in one dialogue (the narrator, null, and men in the course's). */
+export function dialogueVoices(speakers: readonly (string | null)[]): Map<string, ReadingVoice> {
+  const voices = new Map<string, ReadingVoice>();
+  const women = [...new Set(speakers.filter((s): s is string => !!s && WOMEN.has(s)))];
+  const taken = new Set<ReadingVoice>();
+  for (const woman of women) {
+    const anchored = ANCHORED[woman];
+    if (!anchored) continue;
+    voices.set(woman, anchored);
+    taken.add(anchored);
+  }
+  for (const woman of women) {
+    if (voices.has(woman)) continue;
+    const voice = taken.has("second") && !taken.has("third") ? "third" : "second";
+    voices.set(woman, voice);
+    taken.add(voice);
+  }
+  for (const s of speakers) if (s && !voices.has(s)) voices.set(s, "main");
+  return voices;
+}
+
+/** A reading line as played: a string in the course's voice, or a woman's line in hers. */
+export type ReadingLine = string | { text: string; voice: "second" | "third" };
 
 /** A reading text's lines as "Listen" plays them: its title, then each sentence in its speaker's voice. */
 export function readingLines(ex: Pick<ReadExercise, "title" | "text" | "speakers">): ReadingLine[] {
-  const lines: ReadingLine[] = ex.text.map((text, i) =>
-    speakerVoice(ex.speakers?.[i]) === "second" ? { text, voice: "second" } : text,
-  );
+  const voices = dialogueVoices(ex.speakers ?? []);
+  const lines: ReadingLine[] = ex.text.map((text, i) => {
+    const voice = voices.get(ex.speakers?.[i] ?? "") ?? "main";
+    return voice === "main" ? text : { text, voice };
+  });
   return ex.title ? [ex.title, ...lines] : lines;
 }
 
 /**
- * A dialogue two voices can carry, so it can be heard before it's read: at least one woman
- * and one man speak in it (the others sound alike).
+ * A dialogue its voices can carry, so it can be heard before it's read: its speakers speak
+ * in at least two voices (a dialogue of two men, in one voice, can't be told apart).
  */
 export function twoVoiced(ex: Pick<ReadExercise, "speakers">): boolean {
-  const speakers = (ex.speakers ?? []).filter((s): s is string => !!s);
-  return speakers.some((s) => WOMEN.has(s)) && speakers.some((s) => MEN.has(s));
+  return new Set(dialogueVoices(ex.speakers ?? []).values()).size >= 2;
 }

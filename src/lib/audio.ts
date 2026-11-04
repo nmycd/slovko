@@ -8,6 +8,7 @@ import {
   isBareWord,
   isSilentTile,
   SECOND_VOICE_VERSION,
+  THIRD_VOICE_VERSION,
   TILE_CLIPS_VERSION,
   WORD_CLIPS_VERSION,
   type TileStyle,
@@ -18,16 +19,20 @@ import { createStore } from "@/lib/store";
  * A clip to play: a course phrase, or a word tile `in` its exercise
  * ("u3-l1#build-kde-je"), which plays the word as cut from that exercise's sentence;
  * in dev mode, in one of the `style`s compared. Or a line of a model test's recording in
- * the second voice (a woman's).
+ * one of the women's voices: the second (a model test's women, and reading dialogues') or the
+ * third (reading dialogues', see lib/course/cast).
  */
-export type Clip = string | { text: string; in: string; style?: TileStyle } | { text: string; voice: "second" };
+export type Clip =
+  | string
+  | { text: string; in: string; style?: TileStyle }
+  | { text: string; voice: "second" | "third" };
 
 const query = (clip: Clip) =>
   typeof clip === "string"
     ? // A single word's clip may be made again: its version keeps browsers from holding an old one.
       `text=${encodeURIComponent(clip)}` + (isBareWord(clip) ? `&v=${WORD_CLIPS_VERSION}` : "")
     : "voice" in clip
-      ? `text=${encodeURIComponent(clip.text)}&voice=${clip.voice}&v=${SECOND_VOICE_VERSION}`
+      ? `text=${encodeURIComponent(clip.text)}&voice=${clip.voice}&v=${clip.voice === "third" ? THIRD_VOICE_VERSION : SECOND_VOICE_VERSION}`
       : `text=${encodeURIComponent(clip.text)}&in=${encodeURIComponent(clip.in)}&v=${TILE_CLIPS_VERSION}` +
         (clip.style ? `&style=${clip.style}` : "");
 

@@ -48,6 +48,8 @@ export const WORD_CLIPS_VERSION = 2;
  * old ones (they're served as immutable). 2: the owner's corrected voice, 2026-11-03.
  */
 export const SECOND_VOICE_VERSION = 2;
+/** The same for the third voice's clips (a reading dialogue's women's lines: ./cast). */
+export const THIRD_VOICE_VERSION = 1;
 
 type TileStyleSpec = {
   label: string;

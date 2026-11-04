@@ -194,7 +194,8 @@ export const localizedCourses: Record<CourseId, Record<Locale, Unit[]>> = (() =>
         const form = typedForm(`${lessonId}#${ex.id}`, ex.options, ex.answer, ex.before, recycled);
         return form ? { ...ex, form } : ex;
       };
-      // A1 and A2: a dialogue a man and a woman speak in is heard before it's read (the owner, 2026-11-03).
+      // A1 and A2: a dialogue whose speakers speak in two voices or more is heard before it's
+      // read (the owner, 2026-11-03; two men share a voice, ./cast).
       const withHearing = (ex: Exercise): Exercise =>
         ex.type === "read" && (course.id === "a1" || course.id === "a2") && twoVoiced(ex) ? { ...ex, heard: true } : ex;
       const played = (unit: number) => (lesson: Lesson, i: number) => {
@@ -482,21 +483,31 @@ export const courseReadings: Record<CourseId, ReadonlySet<string>> = byCourse(
     ),
 );
 
+/** One of the women's voices of reading dialogues (./cast). */
+export type WomansVoice = "second" | "third";
+
 /**
- * Each course's reading lines women say, drafts too: voiced in the second voice
- * (`generate:audio -- --readings --voice second`), and served in it by the TTS route.
+ * Each course's reading lines women say, drafts too, by the voice they're said in (./cast):
+ * voiced by `generate:audio -- --readings --voice second|third`, served by the TTS route.
  */
-export const courseWomenReadings: Record<CourseId, ReadonlySet<string>> = byCourse(
-  (id) =>
-    new Set(
-      localizedCourses[id].en
-        .flatMap((u) => u.lessons)
-        .filter((l) => l.kind === "reading")
-        .flatMap((l) => l.exercises.flatMap((ex) => (ex.type === "read" ? readingLines(ex) : [])))
-        .flatMap((line) => (typeof line === "string" ? [] : [stripMarkup(line.text)])),
-    ),
-);
-export const womenReadingSet: ReadonlySet<string> = union(courseWomenReadings);
+export const courseWomenReadings: Record<CourseId, Record<WomansVoice, ReadonlySet<string>>> = byCourse((id) => {
+  const lines = localizedCourses[id].en
+    .flatMap((u) => u.lessons)
+    .filter((l) => l.kind === "reading")
+    .flatMap((l) => l.exercises.flatMap((ex) => (ex.type === "read" ? readingLines(ex) : [])))
+    .flatMap((line) => (typeof line === "string" ? [] : [{ text: stripMarkup(line.text), voice: line.voice }]));
+  const of = (voice: WomansVoice) => new Set(lines.filter((l) => l.voice === voice).map((l) => l.text));
+  return { second: of("second"), third: of("third") };
+});
+
+/** A woman's reading line → the women's voices it's said in (one, unless two women say it). */
+export const womenReadingVoices: ReadonlyMap<string, ReadonlySet<WomansVoice>> = (() => {
+  const out = new Map<string, Set<WomansVoice>>();
+  for (const course of courses)
+    for (const voice of ["second", "third"] as const)
+      for (const text of courseWomenReadings[course.id][voice]) out.set(text, (out.get(text) ?? new Set()).add(voice));
+  return out;
+})();
 
 /**
  * Draft reading texts no played exercise says: the TTS route plays them from the cache

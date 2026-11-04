@@ -9,6 +9,9 @@ export const voiceId = process.env.ELEVENLABS_VOICE_ID ?? "JBFqnCBsd6RMkjVDRZzb"
 // The second voice, a woman's, for the other side of a dialogue in a model test's recordings
 // (the owner's pick, 2026-11-03; corrected the same day).
 export const secondVoiceId = process.env.ELEVENLABS_SECOND_VOICE_ID ?? "9Nd358gE1qQp0pDh8FgP";
+// The third voice, another woman's, so two women in a reading dialogue don't sound alike (the
+// owner's pick, 2026-11-03; ./course/cast says who speaks in it).
+export const thirdVoiceId = process.env.ELEVENLABS_THIRD_VOICE_ID ?? "WRDS9wgqjRDxow7GyX3w";
 
 export function isElevenLabsConfigured(): boolean {
   return Boolean(process.env.ELEVENLABS_API_KEY);

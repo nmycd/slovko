@@ -9,8 +9,9 @@
 //                                         # (old voice/model, removed phrases)
 //   npm run generate:audio -- --course a2 # the A2 course's audio (A1's without it)
 //   npm run generate:audio -- --readings  # only the reading texts, drafts too (no tiles or words)
-//   npm run generate:audio -- --readings --voice second
-//                                         # only women's lines of reading dialogues, in the second voice
+//   npm run generate:audio -- --readings --voice second   (or third)
+//                                         # only women's lines of reading dialogues in that voice
+//                                         # (src/lib/course/cast.ts says who speaks in which)
 //   npm run generate:audio -- --tests     # only the model tests' recordings, each line in its voice
 //                                         # (--test a2-mock-1: one test's; --voice second: one voice's)
 //   npm run generate:audio -- --budget 100000
@@ -80,8 +81,9 @@ async function main() {
     courseWomenReadings,
     draftReadingSet,
     speakableSet,
-    womenReadingSet,
+    womenReadingVoices,
   } = await import("../src/lib/course");
+  const { thirdVoiceId } = await import("../src/lib/elevenlabs");
   const course = files.course.id;
   const { isElevenLabsConfigured, ttsModel, voiceId, withRetries } = await import("../src/lib/elevenlabs");
   const cache = await import("../src/lib/tts-cache");
@@ -100,21 +102,32 @@ async function main() {
   const wanted = new Set([
     ...[...speakableSet, ...draftReadingSet].map((text) => cache.ttsCachePath(text)),
     ...[...testLineVoices].flatMap(([text, voices]) => [...voices].map((v) => cache.ttsCachePath(text, voiceIdOf(v)))),
-    ...[...womenReadingSet].map((text) => cache.ttsCachePath(text, voiceIdOf("second"))),
+    ...[...womenReadingVoices].flatMap(([text, voices]) =>
+      [...voices].map((v) => cache.ttsCachePath(text, v === "third" ? thirdVoiceId : voiceIdOf("second"))),
+    ),
   ]);
   const unused = [...cached].filter((path) => !wanted.has(path));
 
   // --tests: only the model tests' recordings, each line in its voice (src/lib/model-test/lines.ts).
   // --test <id> keeps one test's lines, --voice main|second one voice's.
-  // --readings --voice second: only the course's reading lines women say, in the second voice
+  // --readings --voice second|third: only the course's reading lines women say in that voice
   // (src/lib/course/cast.ts); the course voice's clips of them stay, as their stand-ins.
-  const womenLines = readings && value("--voice") === "second";
+  const womansVoice = readings ? value("--voice") : undefined;
+  if (womansVoice !== undefined && womansVoice !== "second" && womansVoice !== "third") {
+    throw new Error("--readings --voice takes second or third.");
+  }
+  const womenLines = womansVoice !== undefined;
   if (args.has("--tests") || womenLines) {
     const test = value("--test");
     const only = value("--voice");
-    if (only !== undefined && only !== "main" && only !== "second") throw new Error("--voice takes main or second.");
+    if (!womenLines && only !== undefined && only !== "main" && only !== "second") {
+      throw new Error("--voice takes main or second.");
+    }
     const lines = womenLines
-      ? [...courseWomenReadings[course]].map((text) => ({ text, voice: voiceIdOf("second") }))
+      ? [...courseWomenReadings[course][womansVoice]].map((text) => ({
+          text,
+          voice: womansVoice === "third" ? thirdVoiceId : voiceIdOf("second"),
+        }))
       : linesOf(test)
           .filter((l) => only === undefined || l.voice === only)
           .map((l) => ({ text: l.sk, voice: voiceIdOf(l.voice) }));
@@ -124,7 +137,7 @@ async function main() {
     let spent = 0;
     const batch = todo.filter((l) => (spent + l.text.length <= cap ? ((spent += l.text.length), true) : false));
     console.log(
-      `${womenLines ? `${files.course.level} women's reading lines` : "model tests"} · ${lines.length} lines · ` +
+      `${womenLines ? `${files.course.level} women's reading lines (${womansVoice} voice)` : "model tests"} · ${lines.length} lines · ` +
         `${lines.length - todo.length} cached · ${todo.length} missing`,
     );
     console.log(`characters to generate: ${spent.toLocaleString("en")}${batch.length < todo.length ? ` (${todo.length - batch.length} left past the budget)` : ""}`);
@@ -137,7 +150,7 @@ async function main() {
       for (let line = queue.shift(); line; line = queue.shift()) {
         try {
           await withRetries(() => cache.generateAndCache(line.text, line.voice));
-          console.log(`[${String(++made).padStart(4)}/${batch.length}] ${line.voice === voiceId ? "" : "(2) "}${line.text}`);
+          console.log(`[${String(++made).padStart(4)}/${batch.length}] ${line.voice === voiceId ? "" : line.voice === thirdVoiceId ? "(3) " : "(2) "}${line.text}`);
         } catch (err) {
           lost++;
           console.error(`✗ ${line.text}: ${(err as Error).message}`);

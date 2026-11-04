@@ -236,15 +236,16 @@ their meaning.
   for a conversation (Emma's family photos, Marek showing his flat), not for one
   quoted line in a story. Names aren't voiced.
 - **Voices and listening.** Every speaker is in the cast,
-  [cast.ts](src/lib/course/cast.ts) (`validate:course` names one missing): a woman's
-  lines are said in the second voice (the mocks' woman's voice), a man's and the
-  narrator's in the course voice. ElevenLabs has no second woman's voice fit for
-  teaching (the owner, 2026-11-03), so two women sound alike, and so do two men. In
-  A1 and A2 a dialogue with a man and a woman among its speakers is **heard first**:
-  its text stays hidden until the answers are checked, or until the learner shows it
-  (`heard`, set as the course loads). Those dialogues are the course's listening
-  practice for the exams, so a dialogue written to be heard has a man and a woman,
-  and its questions don't turn on telling two same-voiced speakers apart.
+  [cast.ts](src/lib/course/cast.ts) (`validate:course` names one missing): a man's and
+  the narrator's lines are said in the course voice, a woman's in one of two women's
+  voices (the owner's picks, 2026-11-03): Emma always in the second (the mocks'), Lucia
+  always in the third, any other woman in the one her dialogue leaves free. So two
+  women sound different, unless three talk; two men sound alike. In A1 and A2 a
+  dialogue whose speakers use two voices or more is **heard first**: its text stays
+  hidden until the answers are checked, or until the learner shows it (`heard`, set as
+  the course loads). Those dialogues are the course's listening practice for the
+  exams, so a dialogue written to be heard isn't two men, and its questions don't turn
+  on telling two same-voiced speakers apart.
 - **New words**: every word the course hasn't taught by then is listed in
   `glosses`, as the text has it ("nezvonil"), with its meaning in our own words.
 - **On screen** (`ReadView` in [exercises.tsx](src/components/lesson/exercises.tsx)):
@@ -422,7 +423,8 @@ its URL leads back to the path, and it counts towards no one's progress. A plain
 `generate:audio` run skips it; reading texts are voiced in one batch instead,
 drafts included: `npm run generate:audio -- --readings` (and `--course a2`), which
 makes only the missing clips; women's lines of dialogues also need
-`--readings --voice second` (per course), and until then play in the course voice. The TTS route plays a draft's clips from the cache but
+`--readings --voice second` and `--readings --voice third` (per course), and until
+then play in another voice. The TTS route plays a draft's clips from the cache but
 never voices one live, so a sentence written or changed since the last batch reads
 in the browser's voice until the next. Approving a text: remove `draft`.
 
