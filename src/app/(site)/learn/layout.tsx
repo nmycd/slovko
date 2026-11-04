@@ -1,6 +1,7 @@
 import { CourseTabs } from "@/components/course-tabs";
 import { LearnFrame } from "@/components/learn-frame";
 import { courseUnits, courses, isRequiredLesson, type CourseId } from "@/lib/course";
+import { examsFor } from "@/lib/model-test/summaries";
 
 // Word review opens once one of these sets of lessons is done (the side card is closed
 // until then): in some course, the lessons of its units before its first review stop,
@@ -25,11 +26,19 @@ const grammarLessons = Object.fromEntries(
   ]),
 ) as Record<CourseId, string[]>;
 
+// The courses whose path ends with a free test (A1's level check), which the top of the
+// path points at for whoever has paid for nothing.
+const sampleTests = courses
+  .filter((course) => examsFor(course.level).some((e) => e.free && !e.draft && !e.experiment))
+  .map((course) => course.id);
+
 export default function LearnLayout({ children }: { children: React.ReactNode }) {
   return (
     <>
       <CourseTabs />
-      <LearnFrame reviewOpensAfter={reviewOpensAfter} grammarLessons={grammarLessons}>{children}</LearnFrame>
+      <LearnFrame reviewOpensAfter={reviewOpensAfter} grammarLessons={grammarLessons} sampleTests={sampleTests}>
+        {children}
+      </LearnFrame>
     </>
   );
 }

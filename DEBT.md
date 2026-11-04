@@ -274,8 +274,10 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   (`/test/a2-mock-1`…, drafts) in three timed parts with practice and exam modes,
   listening (lines in the course's voices, read by the browser's voice until
   `generate:audio -- --tests` voices them, on the owner's yes) and writing marked by
-  the learner; and A1 mock 1 (`/test/a1-mock-1`, a draft), a level check in the A2
-  exam's shape (`levelCheck`: there's no official A1 exam, and its page says so). A
+  the learner; and A1 mock 1 (`/test/a1-mock-1`), a level check in the A2 exam's
+  shape (`levelCheck`: there's no official A1 exam, and its page says so), launched
+  and free for everyone (`free`, 2026-11-04), with a closeable pointer to it at the
+  top of /learn for whoever has paid for nothing. A
   test's words link to cards of its level first, and `model-test:check` fails one
   linked above it. Open: no speaking part; writing isn't machine-marked; the pass line
   shown is a guide ("about two thirds"), not an official mark; the reading hints in

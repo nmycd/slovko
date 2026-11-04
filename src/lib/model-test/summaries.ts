@@ -17,6 +17,6 @@ export function examsFor(level: string): ExamSummary[] {
       points: test.sections.reduce((n, s) => n + sectionScore(s, {}).total, 0),
       draft: !!test.draft,
       experiment: !test.parts,
-      levelCheck: !!test.levelCheck,
+      free: !!test.free,
     }));
 }

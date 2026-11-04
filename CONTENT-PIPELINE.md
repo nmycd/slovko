@@ -1178,7 +1178,10 @@ is in `src/lib/model-test/` (data and lookups) and `src/components/model-test/`
    end, under the units (mock exams in order: `summaries.ts`); note it in DEBT.md.
    `draft: true` keeps it to dev-mode accounts, on the path too; without it, whoever
    has the course (bought, or Premium) opens it, and the path shows it locked to
-   everyone else.
+   everyone else. `free: true` opens it to everyone, signed in or not (A1's level
+   check, the owner's call of 2026-11-04): the path marks it Free, the top of the path
+   points at it for whoever has paid for nothing (closed once, gone on that device),
+   and /pricing leaves it out of what a course comes with.
 6. **Check it on a production build.** Lessons and the test need an account where
    Supabase is set up, so build a copy of the repo with an empty
    `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (guest mode) and, in that copy only,

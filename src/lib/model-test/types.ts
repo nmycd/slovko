@@ -192,6 +192,8 @@ export type ModelTest = {
    * exam centres ask for.
    */
   levelCheck?: true;
+  /** Open to everyone, signed in or not, without the course (A1's level check, the owner's call of 2026-11-04). */
+  free?: true;
   sections: Section[];
   /**
    * Words the automatic look-up gets wrong: a token (lowercase, as written) and the card
@@ -214,8 +216,8 @@ export type ExamSummary = {
   draft: boolean;
   /** The one-page model test (/test/a2), an experiment: dev mode only. */
   experiment: boolean;
-  /** A level with no official exam (A1): a level check in the exams' shape. */
-  levelCheck: boolean;
+  /** Open to everyone, without the course. */
+  free: boolean;
 };
 
 /** A card a test points at: where the course teaches it, and the card in each native language. */

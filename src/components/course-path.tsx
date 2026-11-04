@@ -225,15 +225,16 @@ export function CoursePath({
  * The end of the path: the course's mock exams, in the exams' format. Drafts, and the older
  * one-page model test, are in dev mode only (as their pages are). One the learner can't open
  * yet shows locked: on the web a link to its page, which says how to get it; in the app,
- * which sells nothing yet (lib/app-screens), only marked.
+ * which sells nothing yet (lib/app-screens), only marked. A free one (A1's) is open to all,
+ * and the top of the path points at it (learn-frame's SampleTestHint, which scrolls here).
  */
 function ExamsSection({ exams, unlocked, dev, t }: { exams: ExamSummary[]; unlocked: boolean; dev: boolean; t: Translate }) {
   const stripe = useStripeShown();
   const shown = exams.filter((e) => dev || (!e.draft && !e.experiment));
   if (!shown.length) return null;
-  const locked = !dev && !unlocked;
+  const closed = !dev && !unlocked;
   return (
-    <section aria-labelledby="path-exams" className="mt-16 mb-12">
+    <section aria-labelledby="path-exams" className="mt-16 mb-12 scroll-mt-24">
       <div className="flex items-center gap-4 rounded-2xl border-2 border-border-strong p-5">
         <ClipboardIcon size={34} className="shrink-0 text-brand" />
         <div>
@@ -245,6 +246,7 @@ function ExamsSection({ exams, unlocked, dev, t }: { exams: ExamSummary[]; unloc
       </div>
       <ul className="mt-4 space-y-3">
         {shown.map((e) => {
+          const locked = closed && !e.free;
           const row = (
             <>
               {locked ? (
@@ -267,6 +269,11 @@ function ExamsSection({ exams, unlocked, dev, t }: { exams: ExamSummary[]; unloc
               {(e.draft || e.experiment) && (
                 <span className="shrink-0 rounded-full bg-gold/25 px-2 py-0.5 text-[0.65rem] tracking-wide text-[var(--gold-dark)] uppercase">
                   {e.experiment ? "Experiment" : "Draft"}
+                </span>
+              )}
+              {e.free && closed && (
+                <span className="shrink-0 rounded-full bg-ok-soft px-2 py-0.5 text-xs font-semibold text-ok-dark">
+                  {t("path.exams.free")}
                 </span>
               )}
             </>

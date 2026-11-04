@@ -35,8 +35,9 @@ export function PricingPlans({
   const bundled = courses.filter((c) => (bundle.courses as readonly CourseId[]).includes(c.id));
   const bundleOffered =
     !premium && bundled.every((c) => onSale.includes(c) && !purchases.courses.includes(c.id));
-  // A course's mock exams that come with it, as its path lists them: drafts in dev mode only.
-  const examsOf = (id: CourseId) => exams[id].filter((e) => dev || !e.draft);
+  // A course's mock exams that come with it, as its path lists them: drafts in dev mode only,
+  // and a free one (A1's) left out, being everyone's.
+  const examsOf = (id: CourseId) => exams[id].filter((e) => (dev || !e.draft) && !e.free);
   const anyExams = onSale.some((c) => examsOf(c.id).length > 0);
 
   function courseCard(course: Course) {
@@ -235,13 +236,11 @@ function Underbrace({ className = "" }: { className?: string }) {
   );
 }
 
-/** What tests come with a course: its mock exams, or A1's level check. */
+/** What tests come with a course: its mock exams (A1's level check is free, so not here). */
 function ExamsLine({ exams }: { exams: ExamSummary[] }) {
   const { t } = useApp();
   if (!exams.length) return null;
-  const text = exams.every((e) => e.levelCheck)
-    ? t("pricing.exams.check")
-    : t(exams.length === 1 ? "pricing.exams.one" : "pricing.exams.many", { n: exams.length });
+  const text = t(exams.length === 1 ? "pricing.exams.one" : "pricing.exams.many", { n: exams.length });
   return (
     <p className="mt-1 flex items-start gap-1.5 text-sm font-bold text-muted">
       <ClipboardIcon size={16} className="mt-0.5 shrink-0 text-lichen" /> {text}

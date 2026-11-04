@@ -2,14 +2,17 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
 import { UnlockButtons } from "@/components/checkout";
 import { Dictionary } from "@/components/dictionary";
-import { MortarboardIcon } from "@/components/icons";
+import { ClipboardIcon, CloseIcon, MortarboardIcon } from "@/components/icons";
 import { useInApp } from "@/lib/app-screens";
 import { ReviewCard } from "@/components/review/review-card";
 import { courseOpen, courses, type CourseId } from "@/lib/course/courses";
 import { GetTheAppCard } from "@/components/get-the-app";
+import type { Translate } from "@/lib/i18n";
+import { createStore } from "@/lib/store";
 
 /**
  * The course tabs' frame on /learn: the tab beside a column with word review, extra
@@ -19,12 +22,15 @@ import { GetTheAppCard } from "@/components/get-the-app";
 export function LearnFrame({
   reviewOpensAfter,
   grammarLessons,
+  sampleTests,
   children,
 }: {
   /** Word review opens once one of these sets of lessons is done. */
   reviewOpensAfter: string[][];
   /** Each course's grammar lessons, in order. */
   grammarLessons: Record<CourseId, string[]>;
+  /** The courses whose path ends with a free test (A1's), open to everyone. */
+  sampleTests: CourseId[];
   children: React.ReactNode;
 }) {
   const pathname = usePathname();
@@ -34,6 +40,12 @@ export function LearnFrame({
 
   // A course's path, as this viewer sees it (not a course's "coming soon" page).
   const course = courses.find((c) => c.path === pathname && courseOpen(c, { dev, staff }));
+  // Whoever has paid for nothing (signed out, or without Premium or a course) is pointed at
+  // the free test at the end of the path, first thing.
+  const paidNothing = ready && premiumKnown && !courses.some((c) => hasCourse(c.id));
+  const sampleHint = course && paidNothing && sampleTests.includes(course.id) && (
+    <SampleTestHint level={course.level} t={t} />
+  );
   // They read the device's storage (review cards, the search text), so they wait for the app.
   // The review page is the card at length, so it goes without the card.
   const reviewCard = ready && pathname !== "/learn/review" && <ReviewCard opensAfter={reviewOpensAfter} />;
@@ -80,7 +92,10 @@ export function LearnFrame({
         {dictionaryCard}
       </div>
     ) : (
-      <div className="mx-auto max-w-5xl px-4 py-8">{children}</div>
+      <div className="mx-auto max-w-5xl px-4 py-8">
+        {sampleHint}
+        {children}
+      </div>
     );
   }
 
@@ -98,6 +113,7 @@ export function LearnFrame({
   return (
     <div className="mx-auto flex max-w-5xl gap-10 px-4 py-8">
       <div className="min-w-0 flex-1">
+        {sampleHint}
         {course && inline("mb-10")}
         {children}
         {!course && inline("mt-10")}
@@ -127,6 +143,56 @@ export function LearnFrame({
         )}
         <GetTheAppCard />
       </aside>
+    </div>
+  );
+}
+
+const SAMPLE_HINT_CLOSED = "slovko:sample-test-hint-closed";
+
+const sampleHintClosed = createStore<boolean>(
+  false,
+  () => {
+    try {
+      return localStorage.getItem(SAMPLE_HINT_CLOSED) === "1";
+    } catch {
+      return false;
+    }
+  },
+  (closed) => {
+    try {
+      if (closed) localStorage.setItem(SAMPLE_HINT_CLOSED, "1");
+    } catch {}
+  },
+);
+
+/**
+ * The top of a course path: there's a free test at its end (course-path's exam section,
+ * which "Show me" scrolls to). Closed once, gone on this device.
+ */
+function SampleTestHint({ level, t }: { level: string; t: Translate }) {
+  const closed = useSyncExternalStore(sampleHintClosed.subscribe, sampleHintClosed.get, () => true);
+  if (closed) return null;
+  return (
+    <div className="card mx-auto mb-6 flex max-w-xl items-center gap-3 py-3 pr-2 pl-4">
+      <ClipboardIcon size={22} className="shrink-0 text-lichen" />
+      <p className="min-w-0 flex-1">
+        {t("path.sample.body", { level })}{" "}
+        <button
+          type="button"
+          onClick={() => document.getElementById("path-exams")?.scrollIntoView({ behavior: "smooth", block: "start" })}
+          className="font-semibold whitespace-nowrap text-brand hover:underline"
+        >
+          {t("path.sample.go")} ↓
+        </button>
+      </p>
+      <button
+        type="button"
+        onClick={() => sampleHintClosed.set(true)}
+        aria-label={t("common.dismiss")}
+        className="shrink-0 self-start rounded-full p-1.5 text-muted hover:bg-surface hover:text-text"
+      >
+        <CloseIcon size={16} />
+      </button>
     </div>
   );
 }

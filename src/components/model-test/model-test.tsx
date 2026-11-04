@@ -131,14 +131,15 @@ function answeredCount(section: Section, answers: Answers): number {
 
 /**
  * The test page. A draft only for dev-mode accounts (every tester during the tester
- * phase); a finished test also for whoever has its course (bought, or with Premium).
+ * phase); a finished test also for whoever has its course (bought, or with Premium), and a
+ * free one (A1's) for everyone, signed in or not.
  */
 export function ModelTestPage({ test, course }: { test: ModelTest; course: TestPageData }) {
   const { ready, authKnown, dev, hasCourse, t } = useApp();
   const stripe = useStripeShown();
   if (!ready || !authKnown) return <div className="min-h-dvh" />;
   const level = test.level.toLowerCase();
-  const open = dev || (!test.draft && isCourseId(level) && hasCourse(level));
+  const open = dev || (!test.draft && (!!test.free || (isCourseId(level) && hasCourse(level))));
   if (!open) {
     return (
       <div className="mx-auto max-w-xl px-4 py-24 text-center">
@@ -271,9 +272,11 @@ function TestBody({ test, course }: { test: ModelTest; course: TestPageData }) {
             <div className="min-w-0 flex-1">
               <p className="flex items-center gap-2 text-xs font-semibold text-muted">
                 {t(parts ? "test.kicker.mock" : "test.kicker", { level: test.level })}
-                <span className="rounded-full bg-gold/25 px-2 py-0.5 text-[0.7rem] tracking-wide text-[var(--gold-dark)] uppercase">
-                  {t(test.draft ? "test.draft" : "test.experiment")}
-                </span>
+                {(test.draft || !parts) && (
+                  <span className="rounded-full bg-gold/25 px-2 py-0.5 text-[0.7rem] tracking-wide text-[var(--gold-dark)] uppercase">
+                    {t(test.draft ? "test.draft" : "test.experiment")}
+                  </span>
+                )}
               </p>
               <p className="truncate font-serif text-lg leading-tight">{test.title}</p>
             </div>

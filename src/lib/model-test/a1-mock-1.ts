@@ -4,6 +4,7 @@ import type { ModelTest } from "./types";
 // 65 minutes), task by task as research/test-prep/a1-format-sheet.md describes it. There's
 // no official A1 exam, so the result says it checks the level (`levelCheck`). Every text,
 // scenario, item and recording is our own: Slovko's people and A1's words and grammar.
+// Free for everyone, signed in or not (`free`): the sample test /learn points at.
 
 const DAYS = "u8-l2#grammar-days-week";
 const AT_ONE = "u7-l2#grammar-at-one-at";
@@ -20,8 +21,8 @@ export const a1Mock1: ModelTest = {
   level: "A1",
   title: "Cvičný test A1 · 1",
   minutes: 65,
-  draft: true,
   levelCheck: true,
+  free: true,
   parts: [
     { id: "R", title: "Čítanie s porozumením a gramatika", titleEn: "Reading and grammar", minutes: 25, sections: ["R1", "R2", "R3", "R4"] },
     { id: "L", title: "Počúvanie s porozumením", titleEn: "Listening", minutes: 20, sections: ["L1", "L2", "L3", "L4"] },
