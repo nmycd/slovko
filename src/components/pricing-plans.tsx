@@ -2,14 +2,24 @@
 
 import { useApp } from "@/components/app-provider";
 import { useCheckout } from "@/components/checkout";
-import { CheckIcon, MortarboardIcon } from "@/components/icons";
+import { CheckIcon, ClipboardIcon, MortarboardIcon } from "@/components/icons";
 import { courseById, courses, type Course, type CourseId } from "@/lib/course/courses";
 import { useStripeShown } from "@/lib/app-screens";
 import { everyoneTests } from "@/lib/env";
+import type { ExamSummary } from "@/lib/model-test/types";
 import { bundles, coursePrices, forSale, FREE_UNIT_COUNT, plans, premiumPerks, type PlanId } from "@/lib/plans";
 
-/** Premium's plans, then every course on its own. `lockedLessons`: each course's lessons behind Premium. */
-export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId, number> }) {
+/**
+ * Premium's plans, then every course on its own. `lockedLessons`: each course's lessons
+ * behind Premium; `exams`, its mock exams.
+ */
+export function PricingPlans({
+  lockedLessons,
+  exams,
+}: {
+  lockedLessons: Record<CourseId, number>;
+  exams: Record<CourseId, ExamSummary[]>;
+}) {
   const { user, isPremium, premiumKnown, purchases, dev, staff, authEnabled, t } = useApp();
   const { busy, error, start } = useCheckout();
   const stripe = useStripeShown();
@@ -25,6 +35,9 @@ export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId
   const bundled = courses.filter((c) => (bundle.courses as readonly CourseId[]).includes(c.id));
   const bundleOffered =
     !premium && bundled.every((c) => onSale.includes(c) && !purchases.courses.includes(c.id));
+  // A course's mock exams that come with it, as its path lists them: drafts in dev mode only.
+  const examsOf = (id: CourseId) => exams[id].filter((e) => dev || !e.draft);
+  const anyExams = onSale.some((c) => examsOf(c.id).length > 0);
 
   function courseCard(course: Course) {
     const owned = purchases.courses.includes(course.id);
@@ -40,6 +53,7 @@ export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId
         <p className="mt-1 text-sm font-bold text-muted">
           {t("pricing.courseNote", { from: course.freeUnits + 1, n: lockedLessons[course.id] })}
         </p>
+        <ExamsLine exams={examsOf(course.id)} />
         <div className="mt-auto pt-6">
           {!sold ? (
             <p className="btn btn-ghost pointer-events-none w-full text-muted">{t("path.comingSoon")}</p>
@@ -94,7 +108,7 @@ export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId
       </div>
 
       <ul className="mx-auto mt-8 max-w-sm space-y-2">
-        {premiumPerks(viewer).map((perk) => (
+        {premiumPerks(viewer, anyExams).map((perk) => (
           <li key={perk.key + (perk.vars?.level ?? "")} className="flex items-center gap-3 font-bold">
             <CheckIcon size={22} className="shrink-0 text-ok" /> {t(perk.key, perk.vars)}
           </li>
@@ -218,5 +232,19 @@ function Underbrace({ className = "" }: { className?: string }) {
         <path d="M0 8c7 0 9-3 9-8" {...stroke} />
       </svg>
     </div>
+  );
+}
+
+/** What tests come with a course: its mock exams, or A1's level check. */
+function ExamsLine({ exams }: { exams: ExamSummary[] }) {
+  const { t } = useApp();
+  if (!exams.length) return null;
+  const text = exams.every((e) => e.levelCheck)
+    ? t("pricing.exams.check")
+    : t(exams.length === 1 ? "pricing.exams.one" : "pricing.exams.many", { n: exams.length });
+  return (
+    <p className="mt-1 flex items-start gap-1.5 text-sm font-bold text-muted">
+      <ClipboardIcon size={16} className="mt-0.5 shrink-0 text-lichen" /> {text}
+    </p>
   );
 }

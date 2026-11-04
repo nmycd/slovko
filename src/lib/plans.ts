@@ -44,12 +44,14 @@ export function bundleById(id: string): Bundle | undefined {
 }
 
 /** What Premium gives a viewer: A1's later units, every later course they can open, and the rest. */
-export function premiumPerks(viewer: Viewer): { key: MessageKey; vars?: Record<string, string> }[] {
+export function premiumPerks(viewer: Viewer, exams = false): { key: MessageKey; vars?: Record<string, string> }[] {
   return [
     { key: "pricing.perk1" },
     ...courses
       .filter((c) => c.id !== "a1" && courseOpen(c, viewer))
       .map((c) => ({ key: "pricing.perkCourse" as const, vars: { level: c.level } })),
+    // The courses' mock exams, once the viewer can open one (the pricing page counts them).
+    ...(exams ? [{ key: "pricing.perkExams" as const }] : []),
     { key: "pricing.perk2" },
     { key: "pricing.perk3" },
   ];

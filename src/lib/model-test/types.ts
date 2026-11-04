@@ -214,6 +214,8 @@ export type ExamSummary = {
   draft: boolean;
   /** The one-page model test (/test/a2), an experiment: dev mode only. */
   experiment: boolean;
+  /** A level with no official exam (A1): a level check in the exams' shape. */
+  levelCheck: boolean;
 };
 
 /** A card a test points at: where the course teaches it, and the card in each native language. */
