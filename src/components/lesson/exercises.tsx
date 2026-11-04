@@ -184,13 +184,14 @@ export function ChoiceView({ exercise, order, answer, setAnswer, locked }: Props
       {exercise.sk &&
         (exercise.audioOnly && !locked ? (
           <div className="flex justify-center">
-            <AudioButton text={exercise.sk} autoPlay size="lg" withSlow />
+            <AudioButton text={stripMarkup(exercise.sk)} autoPlay size="lg" withSlow />
           </div>
         ) : (
           <div className="flex items-center gap-4">
-            <AudioButton text={exercise.sk} autoPlay={!exercise.audioOnly} />
+            <AudioButton text={stripMarkup(exercise.sk)} autoPlay={!exercise.audioOnly} />
+            {/* The part a question asks about may be in bold (**…**). */}
             <span className="rounded-xl border-[1.5px] border-border-strong px-4 py-3 font-serif text-2xl font-medium">
-              {exercise.sk}
+              <RichText text={exercise.sk} />
             </span>
           </div>
         ))}

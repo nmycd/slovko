@@ -105,7 +105,8 @@ function checkExercise(where: string, ex: Exercise) {
         ex.answer >= 0 && ex.answer < ex.options.length,
         "choice answer index out of range",
       );
-      if (ex.sk) slovak(where, ex.sk);
+      // A choice's line may mark the part a question asks about in bold (A2 unit 11).
+      if (ex.sk) slovak(where, ex.sk, true);
       if (ex.optionsLang === "sk") ex.options.forEach((o) => slovak(where, o));
       break;
     }
@@ -664,8 +665,9 @@ function checkSpelling(units: Unit[], earlier: Unit[]) {
     check(`${lesson.id} spelling`, new Set(played.map((ex) => ex.id)).size === played.length, "two spelling cards share an id");
     played.forEach((ex) => {
       if (ex.type === "spell") spelled.add(ex.sk.toLowerCase());
-      // A writing lesson's sentences lean on its memorize rounds instead.
-      if (ex.type !== "listen" || lesson.kind === "writing") return;
+      // A writing lesson's sentences lean on its memorize rounds instead; a draft gets no
+      // cards until it's approved (plan-spelling.ts leaves drafts out).
+      if (ex.type !== "listen" || lesson.kind === "writing" || lesson.draft) return;
       for (const word of sentenceWords(ex.sk).filter(needsSpelling)) {
         needed.add(word);
         check(lesson.id, spelled.has(word), `"${word}" is typed before it was spelled on its own: ${rerun}`);

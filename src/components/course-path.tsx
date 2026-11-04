@@ -121,10 +121,13 @@ export function CoursePath({
   useKeptScroll(shown, course);
   // A lesson further on, picked by a Premium learner: the notice about order asks first.
   const [ahead, setAhead] = useState<string | null>(null);
-  // Draft lessons (a reading text not approved yet) are on dev mode's path only.
+  // Draft lessons (not approved yet) are on dev mode's path only, and so is a unit whose
+  // lessons are all drafts (A2's unit 11 while it's written).
   const outline = dev
     ? outlines[locale]
-    : outlines[locale].map((u) => ({ ...u, lessons: u.lessons.filter((l) => !l.draft) }));
+    : outlines[locale]
+        .filter((u) => !(u.lessons.length > 0 && u.lessons.every((l) => l.draft)))
+        .map((u) => ({ ...u, lessons: u.lessons.filter((l) => !l.draft) }));
   const signedOut = authEnabled && authKnown && !user;
   // Lessons need an account; signed-out visitors go through sign-in and come back.
   const hrefFor = (lessonId: string) =>

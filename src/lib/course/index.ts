@@ -278,6 +278,8 @@ function wordPools(): (units: Unit[]) => Unit[] {
     units.map((unit) => ({
       ...unit,
       lessons: unit.lessons.map((lesson) => {
+        // Drafts teach no one yet: their words stay out of the pools.
+        if (lesson.draft) return lesson;
         if (lesson.kind !== "writing") {
           lessons++;
           for (const ex of lesson.exercises) {
@@ -337,6 +339,8 @@ export const dictionary: DictionaryEntry[] = (() => {
     const played = localizedCourses[course.id];
     played.en.forEach((unit, u) =>
       unit.lessons.forEach((lesson, l) => {
+        // A draft's words aren't anyone's yet (a reading draft has no cards; a lesson does).
+        if (lesson.draft) return;
         const place = { course: course.id, lessonId: lesson.id, unit: unit.number, lesson: l + 1 };
         // A text of exercise `i` in each native language (English where one is missing).
         const inEach = (i: number, pick: (ex: Exercise) => string | undefined) =>
