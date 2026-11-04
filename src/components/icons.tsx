@@ -157,6 +157,18 @@ export function MortarboardIcon(props: IconProps) {
   );
 }
 
+/** A mock exam: a clipboard with a tick (the path's exam section). */
+export function ClipboardIcon(props: IconProps) {
+  return (
+    <svg {...svg(props)}>
+      <path
+        fill="currentColor"
+        d="M9 2.5h6A1.5 1.5 0 0 1 16.5 4v.5h1A2.5 2.5 0 0 1 20 7v12.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 19.5V7a2.5 2.5 0 0 1 2.5-2.5h1V4A1.5 1.5 0 0 1 9 2.5Zm0 1.5v2h6V4H9ZM7.5 6.5h-1a.5.5 0 0 0-.5.5v12.5a.5.5 0 0 0 .5.5h11a.5.5 0 0 0 .5-.5V7a.5.5 0 0 0-.5-.5h-1V7A1.5 1.5 0 0 1 15 8.5H9A1.5 1.5 0 0 1 7.5 7v-.5Zm8.2 4.8a1 1 0 0 1 0 1.4l-4 4a1 1 0 0 1-1.4 0l-2-2a1 1 0 1 1 1.4-1.4l1.3 1.3 3.3-3.3a1 1 0 0 1 1.4 0Z"
+      />
+    </svg>
+  );
+}
+
 export function SearchIcon(props: IconProps) {
   return (
     <svg {...svg(props)} fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round">

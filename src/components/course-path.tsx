@@ -9,6 +9,7 @@ import {
   CheckIcon,
   EarIcon,
   ChevronDownIcon,
+  ClipboardIcon,
   LockIcon,
   MortarboardIcon,
   PencilIcon,
@@ -27,6 +28,7 @@ import { reviewCounts } from "@/lib/review/session";
 import { useReviewCards } from "@/lib/review/store";
 import { setUnitFold, useUnitFolds } from "@/lib/unit-folds";
 import type { Locale, MessageKey, Translate } from "@/lib/i18n";
+import type { ExamSummary } from "@/lib/model-test/types";
 
 // Unit banner colours cycle through a family of deep greens (all keep ivory
 // text readable).
@@ -97,8 +99,19 @@ function glideTo(top: number) {
   requestAnimationFrame(frame);
 }
 
-/** A course's path. `outlines` holds it in each native language (titleEn = the translated title). */
-export function CoursePath({ course: courseId, outlines }: { course: CourseId; outlines: Record<Locale, UnitOutline[]> }) {
+/**
+ * A course's path. `outlines` holds it in each native language (titleEn = the translated
+ * title); `exams`, the course's mock exams, end it.
+ */
+export function CoursePath({
+  course: courseId,
+  outlines,
+  exams = [],
+}: {
+  course: CourseId;
+  outlines: Record<Locale, UnitOutline[]>;
+  exams?: ExamSummary[];
+}) {
   const { ready, progress, hasCourse, premiumKnown, authEnabled, authKnown, user, locale, dev, t } = useApp();
   const course = courseById(courseId);
   // Which units are open depends on Premium (or the course bought on its own): show the
@@ -199,8 +212,76 @@ export function CoursePath({ course: courseId, outlines }: { course: CourseId; o
           t={t}
         />
       ))}
+      <ExamsSection exams={exams} unlocked={unlocked} dev={dev} t={t} />
       {ahead && <AheadNotice href={ahead} onClose={() => setAhead(null)} t={t} />}
     </div>
+  );
+}
+
+/**
+ * The end of the path: the course's mock exams, in the exams' format. Drafts, and the older
+ * one-page model test, are in dev mode only (as their pages are). One the learner can't open
+ * yet shows locked: on the web a link to its page, which says how to get it; in the app,
+ * which sells nothing yet (lib/app-screens), only marked.
+ */
+function ExamsSection({ exams, unlocked, dev, t }: { exams: ExamSummary[]; unlocked: boolean; dev: boolean; t: Translate }) {
+  const stripe = useStripeShown();
+  const shown = exams.filter((e) => dev || (!e.draft && !e.experiment));
+  if (!shown.length) return null;
+  const locked = !dev && !unlocked;
+  return (
+    <section aria-labelledby="path-exams" className="mt-16 mb-12">
+      <div className="flex items-center gap-4 rounded-2xl border-2 border-border-strong p-5">
+        <ClipboardIcon size={34} className="shrink-0 text-brand" />
+        <div>
+          <h2 id="path-exams" className="text-2xl">
+            {t("path.exams.title")}
+          </h2>
+          <p className="mt-1 text-sm text-muted">{t("path.exams.body")}</p>
+        </div>
+      </div>
+      <ul className="mt-4 space-y-3">
+        {shown.map((e) => {
+          const row = (
+            <>
+              {locked ? (
+                <LockIcon className="shrink-0 text-muted" />
+              ) : (
+                <ClipboardIcon size={22} className="shrink-0 text-lichen" />
+              )}
+              <span className="min-w-0 flex-1">
+                <span lang="sk" className="block font-serif text-lg leading-snug">
+                  {e.title}
+                </span>
+                <span className="block text-sm text-muted">
+                  {locked && !stripe
+                    ? t("app.purchase.soon")
+                    : e.parts
+                      ? t("path.exams.meta", { parts: e.parts, minutes: e.minutes, points: e.points })
+                      : t("path.exams.metaOne", { minutes: e.minutes, points: e.points })}
+                </span>
+              </span>
+              {(e.draft || e.experiment) && (
+                <span className="shrink-0 rounded-full bg-gold/25 px-2 py-0.5 text-[0.65rem] tracking-wide text-[var(--gold-dark)] uppercase">
+                  {e.experiment ? "Experiment" : "Draft"}
+                </span>
+              )}
+            </>
+          );
+          return (
+            <li key={e.id}>
+              {locked && !stripe ? (
+                <div className="card flex items-center gap-4 p-4">{row}</div>
+              ) : (
+                <Link href={`/test/${e.id}`} className="card flex items-center gap-4 p-4 transition-colors hover:bg-surface">
+                  {row}
+                </Link>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </section>
   );
 }
 

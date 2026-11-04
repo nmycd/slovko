@@ -249,7 +249,7 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   (`landing-path.tsx`) and the panel (`landing-path-tuner.tsx`). Then find the angle
   on `/?tune`, make the copied numbers `defaultView`, and drop the panel.
 - **The A2 model test is an experiment** (October 2026), for dev mode only (every
-  tester, in the tester phase): `/test/a2`, linked from the practice card on /learn.
+  tester, in the tester phase): `/test/a2`, listed at the end of the A2 path with the mocks.
   One long page shaped like the written part of a real A2 exam (Comenius University's
   model test, kept local and git-ignored like the book scans): twelve tasks, 100
   points, every text and item our own (Slovko's people, A2 grammar). Each task is
@@ -279,7 +279,7 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   shown is a guide ("about two thirds"), not an official mark; the reading hints in
   lessons don't take the level cap yet (`textPointers` without `level`). Files: `src/app/test/[id]`,
   `src/app/api/test-card`, `src/components/model-test`, `src/lib/model-test`, the
-  practice card's rows in `learn-frame.tsx`, three exports in `exercises.tsx`, a test
+  path's exam section (`course-path.tsx`, from `summaries.ts`), three exports in `exercises.tsx`, a test
   line branch in `/api/tts` and `generate:audio --tests`. To undo it, revert its
   commits, all titled "Model test: …" (`git log --oneline --grep='^Model test'`).
   Making another test: CONTENT-PIPELINE.md, "Model tests".

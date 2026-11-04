@@ -1172,9 +1172,11 @@ is in `src/lib/model-test/` (data and lookups) and `src/components/model-test/`
 5. **The page**: register the test in
    [tests.ts](src/lib/model-test/tests.ts); `/test/<id>`
    ([src/app/test/[id]/page.tsx](src/app/test/[id]/page.tsx)) serves it, and the
-   checks read it (`model-test:check -- <id>`). Link it from the practice card's
-   dev-only rows in `learn-frame.tsx`; note it in DEBT.md. `draft: true` keeps it to
-   dev-mode accounts; without it, whoever has the course (bought, or Premium) opens it.
+   checks read it (`model-test:check -- <id>`), and its course's path lists it at its
+   end, under the units (mock exams in order: `summaries.ts`); note it in DEBT.md.
+   `draft: true` keeps it to dev-mode accounts, on the path too; without it, whoever
+   has the course (bought, or Premium) opens it, and the path shows it locked to
+   everyone else.
 6. **Check it on a production build.** Lessons and the test need an account where
    Supabase is set up, so build a copy of the repo with an empty
    `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (guest mode) and, in that copy only,

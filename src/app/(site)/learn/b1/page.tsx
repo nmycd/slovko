@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { CheckoutBanner } from "@/components/checkout-banner";
 import { CoursePage } from "@/components/course-page";
 import { courseOutlines } from "@/lib/course";
+import { examsFor } from "@/lib/model-test/summaries";
 
 export const metadata: Metadata = { title: "B1" };
 
@@ -13,7 +14,7 @@ export default function B1Page() {
       <Suspense>
         <CheckoutBanner />
       </Suspense>
-      <CoursePage course="b1" outlines={courseOutlines.b1} />
+      <CoursePage course="b1" outlines={courseOutlines.b1} exams={examsFor("B1")} />
     </>
   );
 }

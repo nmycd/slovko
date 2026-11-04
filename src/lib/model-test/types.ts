@@ -202,6 +202,20 @@ export type ModelTest = {
   names?: string[];
 };
 
+/** A test as a course's path lists it at its end (course-path's exam section): enough to show it, light. */
+export type ExamSummary = {
+  id: string;
+  title: string;
+  /** Its timed parts (0: one page, the older model test). */
+  parts: number;
+  minutes: number;
+  points: number;
+  /** Not approved yet: shown in dev mode only. */
+  draft: boolean;
+  /** The one-page model test (/test/a2), an experiment: dev mode only. */
+  experiment: boolean;
+};
+
 /** A card a test points at: where the course teaches it, and the card in each native language. */
 export type TestCard = {
   /** The course's level, the unit and lesson numbers, the lesson's title, and the card's place in the lesson. */
