@@ -75,6 +75,10 @@ function shownTexts(t: ModelTest): { section: string; text: string }[] {
       case "listen-truth":
         add(...heard(s.recording), ...s.items.map((i) => i.sk));
         break;
+      case "listen-questions":
+        add(...heard(s.recording));
+        for (const i of s.items) add(i.stem);
+        break;
       case "write":
         add(...(s.mail?.text ?? []), ...s.prompts, s.start, ...s.model);
         break;

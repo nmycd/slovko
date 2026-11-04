@@ -946,6 +946,7 @@ prameň       stroj        prameňa
 pranostika   žena
 prasa        dievča
 pravda       žena
+nepravda     žena
 pravidlo     mesto
 prax         dlaň         praxe
 prechádzka   žena
@@ -1013,6 +1014,7 @@ pruh         dub          pruhu
 prváčka      žena         ·          ·          p
 práca        ulica
 právnik      chlap
+právnička    žena         ·          ·          p
 právo        mesto
 prázdniny    žena         ·          ·          pl Gpl=prázdnin
 práčka       žena

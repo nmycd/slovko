@@ -89,6 +89,7 @@ export function sectionUnits(section: Section): Unit[] {
     case "listen-match":
     case "listen-choice":
     case "listen-truth":
+    case "listen-questions":
       return section.items.flatMap((item, i) =>
         "example" in item && item.example ? [] : [{ key: key(i), verdict: (a: Answers) => picked(a[key(i)] === item.answer) }],
       );

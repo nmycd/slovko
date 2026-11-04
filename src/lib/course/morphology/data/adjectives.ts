@@ -582,4 +582,5 @@ suchý
 bednárový
 hudákový
 walshový
+šebový
 `;

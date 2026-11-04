@@ -64,6 +64,10 @@ export function slovakTexts(test: ModelTest): string[] {
       case "listen-truth":
         out.push(...heard(s.recording), ...s.items.map((i) => i.sk));
         break;
+      case "listen-questions":
+        out.push(...heard(s.recording));
+        for (const i of s.items) out.push(i.stem ?? "", ...i.options);
+        break;
       case "write":
         out.push(...(s.mail ? [...s.mail.header.map(([, v]) => v), ...s.mail.text] : []), ...s.prompts, s.start ?? "", ...s.model);
         break;
@@ -82,7 +86,7 @@ export function testLines(test: ModelTest): { sk: string; voice: Voice }[] {
       ? s.items.map((i) => i.recording)
       : s.kind === "listen-gaps"
         ? s.clips.map((c) => c.recording)
-        : s.kind === "listen-truth"
+        : s.kind === "listen-truth" || s.kind === "listen-questions"
           ? [s.recording]
           : [],
   );

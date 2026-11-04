@@ -1079,11 +1079,13 @@ is in `src/lib/model-test/` (data and lookups) and `src/components/model-test/`
    number (I … XII.B) and points, the task in Slovak as an exam words it plus the
    English (`task`, `taskEn`), and a short English `name` for the list of tasks
    beside the page (a test in parts numbers tasks per part: id "R1", `label` "1").
-   Its `kind` is one of sixteen: notices, questions, form, story, gaps, odd,
+   Its `kind` is one of seventeen: notices, questions, form, story, gaps, odd,
    compare, pick, truth, choice; `read` (a text or dialogue with questions);
-   `listen-match`, `listen-gaps`, `listen-choice`, `listen-truth` (recordings:
-   lines, each with its speaker and voice); `write` (a picture or an e-mail, marked
-   by the learner against `criteria`, with a `model` answer). A task of a new kind
+   `listen-match`, `listen-gaps`, `listen-choice`, `listen-truth`,
+   `listen-questions` (recordings: lines, each with its speaker and voice; the last
+   one recording with several questions); `write` (a picture, an e-mail or a topic,
+   marked by the learner against `criteria`, with a `model` answer; `words` is a
+   range, or a minimum alone). A task of a new kind
    needs its view in `model-test.tsx`, its scoring in `grade.ts`, and its Slovak in
    `slovakTexts` (resolve.ts) and the check script.
 3. **The items, our own**, in the test's file (A2:
@@ -1138,7 +1140,7 @@ or moved) or give it one: `npm run -s model-test:check` after it.
 
 A mock copies an official exam's **format only**: its parts, task kinds, item counts,
 points and times, written down in our own words as a format sheet (A2:
-`research/test-prep/a2-format-sheet.md`, local). Writers get the format sheet, never
+`research/test-prep/a2-format-sheet.md`; B1: `b1-format-sheet.md`; local). Writers get the format sheet, never
 the official papers or the notes on them (`official-test-materials/`,
 `research/test-prep/`). Every text, scenario, recording and item is new.
 

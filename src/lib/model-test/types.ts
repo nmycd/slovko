@@ -138,6 +138,8 @@ export type Section = SectionBase &
     | { kind: "listen-choice"; items: (ChoiceItem & { recording: Recording })[] }
     /** One recording, and statements on it, true or false. */
     | { kind: "listen-truth"; recording: Recording; items: HeardItem[] }
+    /** One longer recording, and questions on it with one answer each, in the order it answers them. */
+    | { kind: "listen-questions"; recording: Recording; items: (ChoiceItem & { line?: number })[] }
     /**
      * Write a text: describe a picture, or answer an e-mail. Marked by the learner against
      * `criteria` (their points add up to the task's), with `model` to compare: no machine
@@ -145,8 +147,8 @@ export type Section = SectionBase &
      */
     | {
         kind: "write";
-        /** Words, at least and at most. */
-        words: [number, number];
+        /** Words, at least and at most; or at least, alone. */
+        words: [number, number] | [number];
         /** A course picture to describe ("lessonId#exerciseId", as in illustrations.json). */
         picture?: string;
         /** The e-mail to answer: its header and text. */

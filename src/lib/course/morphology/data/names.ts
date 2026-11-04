@@ -25,6 +25,7 @@ zuzana       žena
 anna         žena
 bara         žena
 bednár       chlap        bednára
+bondar       chlap        bondara
 bednárovci   chlap        ·          ·          pl
 belluš       chlap        belluša
 daniel       chlap        daniela
@@ -74,6 +75,7 @@ zuzka        žena
 býk          chlap
 čákiovci     chlap        ·          ·          pl
 ľubo         chlap        ľuba       ľubovia
+ľubomír      chlap        ľubomíra
 ľudovít      chlap        ľudovíta
 šafárik      chlap        šafárika
 šimko        chlap        šimka      šimkovia

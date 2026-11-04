@@ -84,14 +84,20 @@ export function LearnFrame({
         )}
         {/* Mock exams in the official format, drafts for testers (DEBT.md, "Model test"). */}
         {dev &&
-          [1, 2].map((n) => (
-            <li key={n}>
+          (
+            [
+              ["A2", 1],
+              ["A2", 2],
+              ["B1", 1],
+            ] as const
+          ).map(([level, n]) => (
+            <li key={`${level}-${n}`}>
               <Link
-                href={`/test/a2-mock-${n}`}
+                href={`/test/${level.toLowerCase()}-mock-${n}`}
                 className="flex items-center gap-3 px-5 py-1.5 font-semibold text-text transition-colors hover:bg-surface"
               >
                 <span className="size-1.5 shrink-0 rounded-full bg-current" />
-                A2 mock exam {n}
+                {level} mock exam {n}
                 <span className="rounded-full bg-gold/25 px-2 py-0.5 text-[0.65rem] tracking-wide text-[var(--gold-dark)] uppercase">
                   Draft
                 </span>

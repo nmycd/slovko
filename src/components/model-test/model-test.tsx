@@ -373,6 +373,11 @@ function PartTabs({
   onPick: (id: string) => void;
 }) {
   const { t, locale } = useApp();
+  // On a phone the tabs scroll sideways: keep the current one in view.
+  const shown = useRef<HTMLButtonElement>(null);
+  useEffect(() => {
+    shown.current?.scrollIntoView({ block: "nearest", inline: "nearest" });
+  }, [current.id]);
   return (
     <nav aria-label={t("test.parts")} className={`flex gap-1 overflow-x-auto pb-2 [scrollbar-width:none] ${FRAME}`}>
       {parts.map((p, i) => {
@@ -380,6 +385,7 @@ function PartTabs({
         return (
           <button
             key={p.id}
+            ref={p === current ? shown : undefined}
             type="button"
             aria-current={p === current ? "page" : undefined}
             disabled={!!locked && locked !== p}
@@ -700,6 +706,7 @@ function Intro({ test, hintsUsed }: { test: ModelTest; hintsUsed: number }) {
 /** What the marks on the page mean: a glossed word, a linked word, a hint, a rule. */
 function Legend({ hintsUsed }: { hintsUsed: number }) {
   const { t } = useApp();
+  const { mock } = useTest();
   return (
     <ul className="mt-4 space-y-2 text-sm">
       <li className="flex items-baseline gap-3">
@@ -716,7 +723,7 @@ function Legend({ hintsUsed }: { hintsUsed: number }) {
         <span className="inline-flex shrink-0 items-center gap-1 font-bold text-accent">
           <EyeIcon size={16} /> {t("ex.hint")}
         </span>
-        {t("test.legend.hint")}
+        {t(mock ? "test.legend.hintMock" : "test.legend.hint")}
         {hintsUsed > 0 && <span className="text-muted"> {t("test.legend.hintsUsed", { n: hintsUsed })}</span>}
       </li>
       <li className="flex items-baseline gap-3">
@@ -836,6 +843,8 @@ function SectionBody({ section, checked }: { section: Section; checked: boolean 
       return <ListenChoiceBody section={section} checked={checked} />;
     case "listen-truth":
       return <ListenTruthBody section={section} checked={checked} />;
+    case "listen-questions":
+      return <ListenQuestionsBody section={section} checked={checked} />;
     case "write":
       return <WriteBody section={section} checked={checked} />;
   }
@@ -1672,7 +1681,6 @@ function ReadBody({ section, checked }: { section: Of<"read">; checked: boolean 
             index={i}
             n={nums[i]}
             checked={checked}
-            labels="ABC"
             onHint={() => show(item.sentence)}
           >
             {item.stem && (
@@ -1974,6 +1982,34 @@ function ListenTruthBody({ section, checked }: { section: Of<"listen-truth">; ch
   );
 }
 
+/** One longer recording, and questions on it with one answer each. */
+function ListenQuestionsBody({ section, checked }: { section: Of<"listen-questions">; checked: boolean }) {
+  const { state } = useTest();
+  const nums = numbering(section.items, (i) => !!i.example);
+  // Once checked, the lines that answer the questions missed.
+  const marks = section.items.flatMap((item, i) =>
+    checked && !item.example && item.line !== undefined && state.answers[`${section.id}:${i}`] !== item.answer
+      ? [{ line: item.line, n: nums[i] }]
+      : [],
+  );
+  return (
+    <>
+      <RecordingPlayer recording={section.recording} playKey={`${section.id}:play`} checked={checked} marks={marks} />
+      <ol className="mt-4">
+        {section.items.map((item, i) => (
+          <ChoiceItemView key={i} sectionId={section.id} item={item} index={i} n={nums[i]} checked={checked}>
+            {item.stem && (
+              <p lang="sk" className="font-serif text-lg">
+                <SlovakText text={item.stem} />
+              </p>
+            )}
+          </ChoiceItemView>
+        ))}
+      </ol>
+    </>
+  );
+}
+
 // ---- Writing
 
 /**
@@ -1988,8 +2024,9 @@ function WriteBody({ section, checked }: { section: Of<"write">; checked: boolea
   const saved = state.answers[key];
   const text = saved === undefined ? (section.start ? `${section.start} ` : "") : String(saved);
   const words = wordCount(text);
+  // At least `min` words, and at most `max` when the task sets one.
   const [min, max] = section.words;
-  const fits = words >= min && words <= max;
+  const fits = words >= min && (max === undefined || words <= max);
   const picture = section.picture ? course.pictures[section.picture] : undefined;
   return (
     <>
@@ -2025,7 +2062,7 @@ function WriteBody({ section, checked }: { section: Of<"write">; checked: boolea
         className="mt-4 w-full rounded-xl border-2 border-border-strong bg-bg p-3 font-serif text-lg leading-relaxed outline-none focus:border-accent disabled:opacity-80"
       />
       <p className={`mt-1 text-sm font-semibold ${fits ? "text-ok-dark" : words > 0 ? "text-[var(--gold-dark)]" : "text-muted"}`}>
-        {t("test.write.count", { n: words, min, max })}
+        {max === undefined ? t("test.write.countMin", { n: words, min }) : t("test.write.count", { n: words, min, max })}
       </p>
       {(checked || !exam) && (
         <div className="mt-5 rounded-xl border-[1.5px] border-border-strong p-4 sm:p-5">
