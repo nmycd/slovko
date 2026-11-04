@@ -4,6 +4,7 @@ import { AppProvider } from "@/components/app-provider";
 import { ReminderScheduler } from "@/components/reminders";
 import { ServiceWorker } from "@/components/service-worker";
 import { ShellGate } from "@/components/shell-gate";
+import { AppNudge } from "@/components/app-nudge";
 import { AppViewport } from "@/components/app-viewport";
 import { launchScreenMedia, launchScreens, launchScreenUrl } from "@/lib/launch-screens";
 import { APP_BOOT_SCRIPT } from "@/lib/platform";
@@ -69,6 +70,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <AppProvider>
           {children}
           <ShellGate />
+          <AppNudge />
           <ReminderScheduler />
         </AppProvider>
         <ServiceWorker />

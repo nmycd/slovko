@@ -90,7 +90,20 @@ export function shellTooOld(ua = userAgent()): boolean {
   return version !== null && version < MIN_SHELL;
 }
 
-/** The app's page in its store, for "please update"; null until it's listed. */
+/**
+ * The phone or tablet system a browser runs on, for pointing at the app (app-nudge.tsx):
+ * iOS (iPadOS introduces itself as a Mac, so a touch screen tells them apart), Android, or
+ * null on a computer and inside the app.
+ */
+export function mobileOs(ua = userAgent()): AppPlatform | null {
+  if (shellVersion(ua) !== null) return null;
+  if (/\b(iPhone|iPad|iPod)\b/.test(ua)) return "ios";
+  if (/\bMacintosh\b/.test(ua) && typeof navigator !== "undefined" && navigator.maxTouchPoints > 1) return "ios";
+  if (/\bAndroid\b/.test(ua)) return "android";
+  return null;
+}
+
+/** The app's page in its store, for "please update" and "get the app"; null until it's listed. */
 export function storeUrl(platform: Platform): string | null {
   return platform === "web" ? null : STORE_URLS[platform];
 }

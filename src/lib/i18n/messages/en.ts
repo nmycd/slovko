@@ -149,6 +149,11 @@ export const en = {
   "app.update.title": "Please update Slovko",
   "app.update.body": "This version of the app no longer works with the course. Install the latest one to keep learning. Your progress is saved.",
   "app.update.button": "Update",
+  "nudge.title": "Slovko is better in the app",
+  "nudge.body": "Lessons full screen, a daily reminder that keeps your streak going, and a tap you can feel on every answer.",
+  "nudge.get": "Get the app",
+  "nudge.continue": "Continue in the browser",
+  "nudge.soon": "Coming soon to the App Store.",
   "app.purchase.soon": "Buying in the app is coming soon.",
   "account.premiumThanks": "Thanks for supporting Slovko!",
 
