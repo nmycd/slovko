@@ -5,6 +5,7 @@ import { createContext, Fragment, useContext, useEffect, useMemo, useRef, useSta
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
 import { BookIcon, CheckIcon, CloseIcon, EyeIcon, EyeOffIcon } from "@/components/icons";
+import { useStripeShown } from "@/lib/app-screens";
 import { Ghost, GlossWord, glossRuns } from "@/components/lesson/exercises";
 import { Step } from "@/components/lesson/lesson-player";
 import { playSlovak, stopSlovak, useSlovakPlaying, type Clip } from "@/lib/audio";
@@ -132,6 +133,7 @@ function answeredCount(section: Section, answers: Answers): number {
  */
 export function ModelTestPage({ test, course }: { test: ModelTest; course: TestPageData }) {
   const { ready, authKnown, dev, hasCourse, t } = useApp();
+  const stripe = useStripeShown();
   if (!ready || !authKnown) return <div className="min-h-dvh" />;
   const level = test.level.toLowerCase();
   const open = dev || (!test.draft && isCourseId(level) && hasCourse(level));
@@ -139,9 +141,13 @@ export function ModelTestPage({ test, course }: { test: ModelTest; course: TestP
     return (
       <div className="mx-auto max-w-xl px-4 py-24 text-center">
         <h1 className="text-2xl">{t(test.draft ? "test.closed.title" : "test.locked.title")}</h1>
-        <p className="mt-2 text-muted">{t(test.draft ? "test.closed.body" : "test.locked.body", { level: test.level })}</p>
-        <Link href={test.draft ? "/learn" : "/pricing"} className="btn btn-ok mt-6">
-          {t(test.draft ? "test.closed.back" : "test.locked.cta")}
+        <p className="mt-2 text-muted">
+          {test.draft || stripe
+            ? t(test.draft ? "test.closed.body" : "test.locked.body", { level: test.level })
+            : t("app.purchase.soon")}
+        </p>
+        <Link href={test.draft || !stripe ? "/learn" : "/pricing"} className="btn btn-ok mt-6">
+          {t(test.draft || !stripe ? "test.closed.back" : "test.locked.cta")}
         </Link>
       </div>
     );

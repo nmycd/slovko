@@ -144,6 +144,8 @@ export const ka: Messages = {
   "app.update.title": "განაახლეთ Slovko",
   "app.update.body": "აპლიკაციის ეს ვერსია კურსთან აღარ მუშაობს. სწავლის გასაგრძელებლად დააინსტალირეთ უახლესი ვერსია. თქვენი პროგრესი შენახულია.",
   "app.update.button": "განახლება",
+  "app.purchase.soon": "აპლიკაციაში შეძენა მალე დაემატება.",
+  "account.premiumThanks": "გმადლობთ, რომ Slovko-ს მხარს უჭერთ!",
 
   // Lesson player
   "lesson.quit": "გაკვეთილიდან გასვლა",

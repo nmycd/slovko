@@ -6,7 +6,7 @@ import { useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, CheckIcon, FlameIcon, MortarboardIcon } from "@/components/icons";
 import { LanguageSelect } from "@/components/language-picker";
-import { useInApp } from "@/lib/app-screens";
+import { useInApp, useStripeShown } from "@/lib/app-screens";
 import { courseById } from "@/lib/course/courses";
 import { resetProgress } from "@/lib/progress-store";
 import { resetReviewCards } from "@/lib/review/store";
@@ -15,6 +15,7 @@ export function AccountPanel() {
   const router = useRouter();
   const { ready, user, isPremium, premiumKnown, purchases, progress, streak, signOut, authEnabled, dev, t } = useApp();
   const inApp = useInApp();
+  const stripe = useStripeShown();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -75,13 +76,13 @@ export function AccountPanel() {
         </h2>
         <p className="mt-1 text-muted">
           {isPremium
-            ? t("account.premiumBody")
+            ? t(stripe ? "account.premiumBody" : "account.premiumThanks")
             : owned
               ? t("account.coursesBody", { courses: owned })
-              : t("account.freeBody")}
+              : t(stripe ? "account.freeBody" : "app.purchase.soon")}
         </p>
         {isPremium && owned && <p className="mt-2 text-sm font-bold text-muted">{t("account.alsoOwned", { courses: owned })}</p>}
-        {isPremium ? (
+        {!stripe ? null : isPremium ? (
           <button type="button" onClick={manageBilling} disabled={busy} className="btn btn-ghost mt-4 w-full">
             {t("account.manageBilling")}
           </button>

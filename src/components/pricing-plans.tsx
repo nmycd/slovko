@@ -4,6 +4,7 @@ import { useApp } from "@/components/app-provider";
 import { useCheckout } from "@/components/checkout";
 import { CheckIcon, MortarboardIcon } from "@/components/icons";
 import { courseById, courses, type Course, type CourseId } from "@/lib/course/courses";
+import { useStripeShown } from "@/lib/app-screens";
 import { everyoneTests } from "@/lib/env";
 import { bundles, coursePrices, forSale, FREE_UNIT_COUNT, plans, premiumPerks, type PlanId } from "@/lib/plans";
 
@@ -11,6 +12,7 @@ import { bundles, coursePrices, forSale, FREE_UNIT_COUNT, plans, premiumPerks, t
 export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId, number> }) {
   const { user, isPremium, premiumKnown, purchases, dev, staff, authEnabled, t } = useApp();
   const { busy, error, start } = useCheckout();
+  const stripe = useStripeShown();
   // Staff see the store as a paying learner would, leaving out the tester phase's
   // Premium, so purchases can be tried on the live site (Stripe test mode).
   const premium = staff ? purchases.premium : isPremium;
@@ -60,6 +62,17 @@ export function PricingPlans({ lockedLessons }: { lockedLessons: Record<CourseId
             </button>
           )}
         </div>
+      </div>
+    );
+  }
+
+  // The app sells nothing yet (lib/app-screens).
+  if (!stripe) {
+    return (
+      <div className="mx-auto max-w-xl px-4 py-12 text-center">
+        <MortarboardIcon size={56} className="mx-auto text-gold" />
+        <h1 className="mt-3 text-4xl">Slovko Premium</h1>
+        <p className="mt-2 text-lg text-muted">{t("app.purchase.soon")}</p>
       </div>
     );
   }

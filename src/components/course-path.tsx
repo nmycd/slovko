@@ -19,6 +19,7 @@ import {
 import { courseById, type Course, type CourseId } from "@/lib/course/courses";
 import { isRequiredLesson } from "@/lib/course/helpers";
 import type { LessonKind, UnitOutline } from "@/lib/course/types";
+import { useStripeShown } from "@/lib/app-screens";
 import { unlockAllLessons } from "@/lib/env";
 import { clockStore } from "@/lib/progress-store";
 import { reviewCounts } from "@/lib/review/session";
@@ -310,6 +311,7 @@ function UnitSection({
   const folded = !open;
   const listId = `${unit.id}-lessons`;
   const section = useRef<HTMLElement>(null);
+  const stripe = useStripeShown();
   // A unit opened in full can run long: the rail along its left edge goes back to its banner.
   const toTop = () => {
     const el = section.current;
@@ -369,6 +371,15 @@ function UnitSection({
           <div>
             <p className="font-semibold">{t("path.comingSoon")}</p>
             <p className="text-sm">{t("path.topics", { topics: unit.topics.join(", ") })}</p>
+          </div>
+        </div>
+      ) : premiumLocked && !stripe ? (
+        // The app sells nothing yet (lib/app-screens): the unit is only marked locked.
+        <div className="mt-6 flex items-center gap-3 rounded-2xl border border-border p-5">
+          <MortarboardIcon className="shrink-0 text-gold" />
+          <div>
+            <p className="font-semibold">{t("lesson.paywall.title")}</p>
+            <p className="text-sm text-muted">{t("app.purchase.soon")}</p>
           </div>
         </div>
       ) : premiumLocked ? (

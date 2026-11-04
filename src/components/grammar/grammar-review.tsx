@@ -6,6 +6,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { UnlockButtons } from "@/components/checkout";
 import { ChevronDownIcon, CloseIcon, LockIcon } from "@/components/icons";
+import { useStripeShown } from "@/lib/app-screens";
 import { GrammarView } from "@/components/lesson/exercises";
 import { VolumeSlider } from "@/components/lesson/volume-slider";
 import { logGrammarOpened } from "@/lib/analytics";
@@ -146,6 +147,7 @@ export function GrammarCards({
   cards: Record<Locale, GrammarExercise[]>;
 }) {
   const { hasCourse, dev, staff, locale, t } = useApp();
+  const stripe = useStripeShown();
   const info = courseById(course);
   const locked = premiumUnit && !hasCourse(course) && !unlockAllLessons;
   // Tester analytics: which grammar lessons are looked up again (once per visit).
@@ -161,9 +163,11 @@ export function GrammarCards({
         <h1 className="flex items-center gap-2 text-2xl">
           <LockIcon size={22} className="shrink-0" /> {t("lesson.paywall.title")}
         </h1>
-        <p className="mt-2 text-muted">
-          {t(forSale(info, { dev, staff }) ? "unlock.paywall" : "lesson.paywall.body", { level: info.level })}
-        </p>
+        {stripe && (
+          <p className="mt-2 text-muted">
+            {t(forSale(info, { dev, staff }) ? "unlock.paywall" : "lesson.paywall.body", { level: info.level })}
+          </p>
+        )}
         <div className="mt-5 max-w-sm">
           <UnlockButtons course={course} />
         </div>

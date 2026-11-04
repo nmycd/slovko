@@ -138,6 +138,8 @@ export const ru: Messages = {
   "app.update.title": "Обновите Slovko",
   "app.update.body": "Эта версия приложения больше не работает с курсом. Установите последнюю, чтобы продолжить обучение. Ваш прогресс сохранён.",
   "app.update.button": "Обновить",
+  "app.purchase.soon": "Покупки в приложении скоро появятся.",
+  "account.premiumThanks": "Спасибо, что поддерживаете Slovko!",
 
   "lesson.quit": "Выйти из урока",
   "lesson.volume": "Громкость",

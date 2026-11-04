@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { useApp } from "@/components/app-provider";
+import { useStripeShown } from "@/lib/app-screens";
 import { courseById, type CourseId } from "@/lib/course/courses";
 import { coursePrices, forSale, type BundleId, type PlanId } from "@/lib/plans";
 
@@ -50,7 +51,9 @@ export function useCheckout() {
 export function UnlockButtons({ course }: { course: CourseId }) {
   const { authEnabled, dev, staff, t } = useApp();
   const { busy, error, start } = useCheckout();
+  const stripe = useStripeShown();
   const info = courseById(course);
+  if (!stripe) return <p className="text-center font-semibold text-muted">{t("app.purchase.soon")}</p>;
   if (!forSale(info, { dev, staff })) {
     return (
       <Link href="/pricing" className="btn btn-gold w-full">

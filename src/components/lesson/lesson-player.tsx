@@ -9,6 +9,7 @@ import { useApp } from "@/components/app-provider";
 import { UnlockButtons } from "@/components/checkout";
 import { CourseComingSoon } from "@/components/course-coming-soon";
 import { BoltIcon, CheckIcon, ChevronDownIcon, CloseIcon, MortarboardIcon, StarIcon } from "@/components/icons";
+import { useStripeShown } from "@/lib/app-screens";
 import {
   BuildView,
   ChoiceView,
@@ -1166,14 +1167,17 @@ export function Stat({
 /** `course`: the lesson's, which the course bought on its own or Premium unlocks. */
 function PaywallScreen({ course }: { course: Course }) {
   const { dev, staff, t } = useApp();
+  const stripe = useStripeShown();
   return (
     <Screen>
       <MortarboardIcon size={96} className="text-gold" />
       <div>
         <h1 className="text-3xl">{t("lesson.paywall.title")}</h1>
-        <p className="mt-2 text-muted">
-          {t(forSale(course, { dev, staff }) ? "unlock.paywall" : "lesson.paywall.body", { level: course.level })}
-        </p>
+        {stripe && (
+          <p className="mt-2 text-muted">
+            {t(forSale(course, { dev, staff }) ? "unlock.paywall" : "lesson.paywall.body", { level: course.level })}
+          </p>
+        )}
       </div>
       <div className="flex w-full flex-col gap-3">
         <UnlockButtons course={course.id} />

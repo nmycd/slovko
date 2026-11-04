@@ -147,6 +147,8 @@ export const en = {
   "app.update.title": "Please update Slovko",
   "app.update.body": "This version of the app no longer works with the course. Install the latest one to keep learning. Your progress is saved.",
   "app.update.button": "Update",
+  "app.purchase.soon": "Buying in the app is coming soon.",
+  "account.premiumThanks": "Thanks for supporting Slovko!",
 
   // Lesson player
   "lesson.quit": "Quit lesson",

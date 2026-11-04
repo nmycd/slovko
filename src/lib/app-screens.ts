@@ -17,6 +17,16 @@ export function useInApp(): boolean {
   return useSyncExternalStore(noopSubscribe, isApp, () => false);
 }
 
+/**
+ * Whether this page may sell through Stripe: never in the app, where Apple (and later
+ * Google Play) want digital purchases made through their own stores (MOBILE.md,
+ * "Payments"). Until the app sells through In-App Purchase, its paywalls only say that
+ * buying in the app is coming soon: no price, button or link.
+ */
+export function useStripeShown(): boolean {
+  return !useInApp();
+}
+
 /** Whether this page goes without the app's top bar: in the app, on its own screens. */
 export function useBareInApp(): boolean {
   const pathname = usePathname();

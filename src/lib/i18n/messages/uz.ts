@@ -144,6 +144,8 @@ export const uz: Messages = {
   "app.update.title": "Slovko ilovasini yangilang",
   "app.update.body": "Ilovaning bu versiyasi endi kurs bilan ishlamaydi. Oʻqishni davom ettirish uchun eng soʻnggi versiyasini oʻrnating. Natijalaringiz saqlangan.",
   "app.update.button": "Yangilash",
+  "app.purchase.soon": "Ilova ichida xarid qilish tez orada qoʻshiladi.",
+  "account.premiumThanks": "Slovkoni qoʻllab-quvvatlaganingiz uchun rahmat!",
 
   // Lesson player
   "lesson.quit": "Darsdan chiqish",

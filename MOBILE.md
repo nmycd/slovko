@@ -113,7 +113,7 @@ simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 | --- | --- | --- | --- |
 | **Installing** | Add to Home Screen: the manifest ([manifest.ts](src/app/manifest.ts)), icons and Safari launch screens (`npm run app:assets`) | From the App Store; the same icon and launch screen, drawn by the same script | Site live; in the shell |
 | **Offline** | Pages, pictures and audio a learner has opened are kept ([sw.js](public/sw.js), see [Offline](#offline)) | The same service worker, which WKWebView runs only for App-Bound Domains (`WKAppBoundDomains` in Info.plist); when the site can't load at all, the shell shows its own copy of `offline.html` | Site live; in the shell (a lesson reopens with the server down; a fresh install offline gets the shell's page) |
-| **Payments** | Stripe Checkout: Premium (a subscription) on /pricing, and single courses paid once (A1 €19.99, A2 €39.99, B1 €59.99, or A1 and A2 together for €49.99) on /pricing, a locked lesson's paywall, locked grammar and the path's side card ([checkout.tsx](src/components/checkout.tsx)), and a locked model test's link to /pricing; the customer portal on /account | In-App Purchase through RevenueCat: Premium as an auto-renewing subscription, each course as a non-consumable product (see [Single courses in the App Store](#single-courses-in-the-app-store)). RevenueCat's webhook calls our server, which sets `profiles.is_premium` or writes the course's row in `course_entitlements` as the Stripe webhook does. No Stripe buttons or prices in the app. Premium and courses bought on the web work in the app (guideline 3.1.3(b)) | Web live (single courses since October 2026); app planned (RevenueCat, see Decisions) |
+| **Payments** | Stripe Checkout: Premium (a subscription) on /pricing, and single courses paid once (A1 €19.99, A2 €39.99, B1 €59.99, or A1 and A2 together for €49.99) on /pricing, a locked lesson's paywall, locked grammar and the path's side card ([checkout.tsx](src/components/checkout.tsx)), and a locked model test's link to /pricing; the customer portal on /account | In-App Purchase through RevenueCat: Premium as an auto-renewing subscription, each course as a non-consumable product (see [Single courses in the App Store](#single-courses-in-the-app-store)). RevenueCat's webhook calls our server, which sets `profiles.is_premium` or writes the course's row in `course_entitlements` as the Stripe webhook does. Premium and courses bought on the web work in the app (guideline 3.1.3(b)). Until then the app sells nothing: no Stripe button, price, pricing link or billing portal, and no "buy it once" wording; paywalls, locked grammar, the path's locked units, a locked mock exam and the pricing page say "Buying in the app is coming soon", and Profile thanks Premium learners instead of offering the portal (`useStripeShown` in [app-screens.ts](src/lib/app-screens.ts)) | Web live (single courses since October 2026); in the app, Stripe hidden (November 2026), In-App Purchase planned (RevenueCat, see Decisions) |
 | **Sign-in** | Email and password; Apple and Google through Supabase's redirect | Google refuses its sign-in page inside web views, so the app asks the phone: Sign in with Apple (required beside Google, guideline 4.8), and Google once its iOS client exists ([native-sign-in.ts](src/lib/native-sign-in.ts), the shell's SocialLogin plugin). The ID token goes to `supabase.auth.signInWithIdToken` with a hashed nonce. The web's Google button is hidden in the app; a shell without the plugin offers email only. Email and password work as on the site | In the shell: in the simulator, Apple's sheet opens (asking for an Apple ID, which the simulator lacks) and Google's sign-in page opens for "slovko"; nobody has signed in through it yet |
 | **Email links** (confirm, reset) | Open the site | Open in Safari, not the app, until Universal Links are set up (an `apple-app-site-association` file on the domain) | Planned |
 | **Reminders** | None | A daily streak reminder: local notifications first (no server, no push keys), push later | Planned |
@@ -162,11 +162,10 @@ What the Apple side needs:
    one-time purchase) sets `revoked_at` and `revoke_reason = 'refund'`. Delivered twice, it grants
    once (the unique source and external id).
 4. **Restore Purchases** in the app (Apple requires it for non-consumables).
-5. **Hide the Stripe buttons in the app** (`isApp`, with a row change above):
-   [checkout.tsx](src/components/checkout.tsx)'s `UnlockButtons` and
-   `useCheckout`, [pricing-plans.tsx](src/components/pricing-plans.tsx),
-   [account-panel.tsx](src/components/account-panel.tsx) and the Premium link
-   in [site-header.tsx](src/components/site-header.tsx).
+5. **The Stripe buttons are hidden in the app** (done 2026-11-03,
+   `useStripeShown` in [app-screens.ts](src/lib/app-screens.ts)). The
+   purchase buttons come back there as In-App Purchase, in the places that now
+   say "Buying in the app is coming soon".
 
 ## Offline
 
@@ -331,10 +330,8 @@ building, and sync again without it afterwards.
    phone.
 2. On a real iPhone (Xcode signs it with the developer account): a whole
    lesson with speaking, the keyboard on typed answers, the volume.
-3. Hiding Stripe in the app (Premium and the single courses, see
-   [Single courses in the App Store](#single-courses-in-the-app-store)).
-4. Native value: reminders, haptics, saving lessons ahead for offline.
-5. RevenueCat and In-App Purchase (Premium and the course products),
+3. Native value: reminders, haptics, saving lessons ahead for offline.
+4. RevenueCat and In-App Purchase (Premium and the course products),
    account deletion (for a Sign in with Apple
    account, also revoking its Apple token, as Apple requires), legal pages.
-6. TestFlight for testers, then review.
+5. TestFlight for testers outside the team (Beta App Review), then review.
