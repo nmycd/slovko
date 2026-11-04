@@ -87,6 +87,7 @@ export const uz: Messages = {
   "path.kind.review": "Takrorlash",
   "path.kind.writing": "Yozish",
   "path.kind.reading": "Oʻqish",
+  "path.kind.listening": "Tinglash",
   "path.start": "Boshlash",
   "path.locked": "{title} (yopiq)",
   "path.ahead.title": "Oldinga oʻtasizmi?",

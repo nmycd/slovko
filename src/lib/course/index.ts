@@ -198,14 +198,14 @@ export const localizedCourses: Record<CourseId, Record<Locale, Unit[]>> = (() =>
       // read (the owner, 2026-11-03; two men share a voice, ./cast).
       const withHearing = (ex: Exercise): Exercise =>
         ex.type === "read" && (course.id === "a1" || course.id === "a2") && twoVoiced(ex) ? { ...ex, heard: true } : ex;
-      const played = (unit: number) => (lesson: Lesson, i: number) => {
+      const played = (unit: number) => (lesson: Lesson, i: number): Lesson => {
         const withSpelling = addSpelling(lesson, meaning);
-        return {
-          ...withSpelling,
-          exercises: withSpelling.exercises.map((ex) =>
-            withHearing(withForm(withGender(withRule(withTileCase(ex, names))), lesson.id, unit, i + 1)),
-          ),
-        };
+        const exercises = withSpelling.exercises.map((ex) =>
+          withHearing(withForm(withGender(withRule(withTileCase(ex, names))), lesson.id, unit, i + 1)),
+        );
+        // A reading lesson whose dialogue is heard first is a listening lesson (the owner, 2026-11-03).
+        const heard = lesson.kind === "reading" && exercises.some((ex) => ex.type === "read" && ex.heard);
+        return { ...withSpelling, ...(heard && { kind: "listening" as const }), exercises };
       };
       out[course.id][locale] = pools(units.map((unit) => ({ ...unit, lessons: unit.lessons.map(played(unit.number)) })));
     }
@@ -478,7 +478,7 @@ export const courseReadings: Record<CourseId, ReadonlySet<string>> = byCourse(
     new Set(
       localizedCourses[id].en
         .flatMap((u) => u.lessons)
-        .filter((l) => l.kind === "reading")
+        .filter((l) => l.kind === "reading" || l.kind === "listening")
         .flatMap((l) => l.exercises.flatMap(speakableTexts)),
     ),
 );
@@ -493,7 +493,7 @@ export type WomansVoice = "second" | "third";
 export const courseWomenReadings: Record<CourseId, Record<WomansVoice, ReadonlySet<string>>> = byCourse((id) => {
   const lines = localizedCourses[id].en
     .flatMap((u) => u.lessons)
-    .filter((l) => l.kind === "reading")
+    .filter((l) => l.kind === "reading" || l.kind === "listening")
     .flatMap((l) => l.exercises.flatMap((ex) => (ex.type === "read" ? readingLines(ex) : [])))
     .flatMap((line) => (typeof line === "string" ? [] : [{ text: stripMarkup(line.text), voice: line.voice }]));
   const of = (voice: WomansVoice) => new Set(lines.filter((l) => l.voice === voice).map((l) => l.text));

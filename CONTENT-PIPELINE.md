@@ -243,7 +243,9 @@ their meaning.
   women sound different, unless three talk; two men sound alike. In A1 and A2 a
   dialogue whose speakers use two voices or more is **heard first**: its text stays
   hidden until the answers are checked, or until the learner shows it (`heard`, set as
-  the course loads). Those dialogues are the course's listening practice for the
+  the course loads), and the lesson is played and shown on the path as a listening
+  lesson (`kind: "listening"`, an ear; it stays `kind: "reading"` in the unit file).
+  The voices themselves: stage 9, "The voices". Those dialogues are the course's listening practice for the
   exams, so a dialogue written to be heard isn't two men, and its questions don't turn
   on telling two same-voiced speakers apart.
 - **New words**: every word the course hasn't taught by then is listed in
@@ -897,6 +899,47 @@ is in. Draft reading texts aren't in it: `--readings` voices every reading text,
 drafts too, and nothing else (stage 2, "Drafts"). ElevenLabs bills credits, not
 characters: B1's first 114,000 characters cost the owner about 45,000 credits
 (2026-10-27), so ask for the balance instead of reading it as characters.
+
+### The voices
+
+Three ElevenLabs voices, each chosen by the owner; ids aren't secrets, so the defaults
+live in [elevenlabs.ts](src/lib/elevenlabs.ts) (an env variable overrides each):
+
+| Voice | Id (env) | Who speaks in it |
+| --- | --- | --- |
+| The course voice, a man's | `ELEVENLABS_VOICE_ID` | Everything the course says: cards, sentences, tiles, single words, a reading text's title and narration, men's lines in reading dialogues; the mocks' men and announcements |
+| The second voice, a woman's | `9Nd358gE1qQp0pDh8FgP` (`ELEVENLABS_SECOND_VOICE_ID`) | The mocks' women (`voice: "second"`); in reading dialogues Emma, any other woman in a dialogue without Emma (the first of two), and a third woman beside Emma and Lucia |
+| The third voice, another woman's | `WRDS9wgqjRDxow7GyX3w` (`ELEVENLABS_THIRD_VOICE_ID`) | In reading dialogues Lucia, another woman talking with Emma but not Lucia, and the second of two other women |
+
+Who speaks in which voice in a reading dialogue is
+[cast.ts](src/lib/course/cast.ts): every speaker's name is listed there
+(`validate:course` names one missing), Emma and Lucia always keep their own, and so two
+women in one dialogue never sound alike; three women, or two men, still share. History:
+the second voice came first, for the mocks' dialogues; one woman's voice for every
+woman in the readings was tried and dropped the same day (2026-11-03), since Emma and
+Lucia, the pair most dialogues are between, then sounded like one person.
+
+**Voicing.** The course voice's clips come from the runs above. The women's lines of
+reading dialogues come from their own batches, per course and voice:
+
+```bash
+npm run generate:audio -- --readings --voice second --course a2 --dry-run
+```
+
+```bash
+npm run generate:audio -- --readings --voice third --course a2
+```
+
+The mocks' lines: `--tests` (Model tests, below). Until a woman's line is voiced in her
+voice, `/api/tts` plays the other woman's clip or the course voice's, kept an hour.
+`--prune` keeps every voice's clips that something still says.
+
+**Changing a voice.** Clips are served as immutable, so a new voice needs its version
+bumped (`SECOND_VOICE_VERSION`, `THIRD_VOICE_VERSION` in
+[helpers.ts](src/lib/course/helpers.ts)): the URLs change and browsers, the offline
+cache and Vercel's CDN fetch the new clips. Then voice again (the cache path includes
+the voice id, so nothing is overwritten) and `--prune` the old ones. Moving a speaker
+to another voice in `cast.ts` needs only the batch for the voice that gained lines.
 
 ### Short words are never voiced on their own
 

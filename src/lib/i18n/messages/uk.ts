@@ -83,6 +83,7 @@ export const uk: Messages = {
   "path.kind.review": "Повторення",
   "path.kind.writing": "Письмо",
   "path.kind.reading": "Читання",
+  "path.kind.listening": "Аудіювання",
   "path.start": "Почати",
   "path.locked": "{title} (закрито)",
   "path.ahead.title": "Урок наперед?",

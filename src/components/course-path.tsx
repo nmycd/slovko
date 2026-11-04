@@ -7,6 +7,7 @@ import { useApp } from "@/components/app-provider";
 import {
   BookIcon,
   CheckIcon,
+  EarIcon,
   ChevronDownIcon,
   LockIcon,
   MortarboardIcon,
@@ -457,13 +458,21 @@ function UnitSection({
   );
 }
 
-const kindIcon = { vocab: StarIcon, grammar: BookIcon, review: RepeatIcon, writing: PencilIcon, reading: TextIcon };
+const kindIcon = {
+  vocab: StarIcon,
+  grammar: BookIcon,
+  review: RepeatIcon,
+  writing: PencilIcon,
+  reading: TextIcon,
+  listening: EarIcon,
+};
 const kindLabel: Record<LessonKind, MessageKey | null> = {
   vocab: null,
   grammar: "path.kind.grammar",
   review: "path.kind.review",
   writing: "path.kind.writing",
   reading: "path.kind.reading",
+  listening: "path.kind.listening",
 };
 
 /**

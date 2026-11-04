@@ -271,8 +271,10 @@ export type Exercise =
 /**
  * "grammar" lessons open with grammar cards; "review" lessons mix earlier material;
  * "writing" lessons (optional) practise spelling; a "reading" lesson is one reading text.
+ * "listening" is never written: a reading lesson whose dialogue is heard first
+ * (`ReadExercise.heard`) is played, and shown on the path, as one.
  */
-export type LessonKind = "vocab" | "grammar" | "review" | "writing" | "reading";
+export type LessonKind = "vocab" | "grammar" | "review" | "writing" | "reading" | "listening";
 
 export type Lesson = {
   id: string;

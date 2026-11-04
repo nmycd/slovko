@@ -227,6 +227,16 @@ export function StopIcon(props: IconProps) {
 }
 
 /** A reading lesson on the path: a page of text. */
+/** Listening lessons on the path: an ear. */
+export function EarIcon(props: IconProps) {
+  return (
+    <svg {...svg(props)} fill="none" stroke="currentColor" strokeWidth={2.6} strokeLinecap="round" strokeLinejoin="round">
+      <path d="M6.5 9.5a6 6 0 0 1 12 0c0 2.9-1.6 4.1-2.9 5.3-1 .9-1.4 1.7-1.7 3-.4 1.8-1.7 2.9-3.3 2.9-1.4 0-2.6-.9-3-2.2" />
+      <path d="M9.8 9.5a2.7 2.7 0 0 1 5.4 0c0 1.3-.9 1.9-1.7 2.5" />
+    </svg>
+  );
+}
+
 export function TextIcon(props: IconProps) {
   return (
     <svg {...svg(props)}>

@@ -87,6 +87,7 @@ export const ka: Messages = {
   "path.kind.review": "გამეორება",
   "path.kind.writing": "წერა",
   "path.kind.reading": "კითხვა",
+  "path.kind.listening": "მოსმენა",
   "path.start": "დაწყება",
   "path.locked": "{title} (ჩაკეტილია)",
   "path.ahead.title": "წინ გადახტომა?",

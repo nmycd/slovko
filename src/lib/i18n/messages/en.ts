@@ -89,6 +89,7 @@ export const en = {
   "path.kind.review": "Review",
   "path.kind.writing": "Writing",
   "path.kind.reading": "Reading",
+  "path.kind.listening": "Listening",
   "path.start": "Start",
   "path.locked": "{title} (locked)",
   "path.ahead.title": "Skipping ahead?",
