@@ -248,13 +248,54 @@ const imperative = (word: string) => analyze(word).some((r) => r.slot.includes("
  * A word of a text standing for a phrase's word: the same, or, past the little words, a
  * form of the same word in the same mood (volá for voláš; mám isn't maj).
  */
-const alike = (word: string, taught: string) =>
-  word === taught ||
-  (!isLittle(word) &&
-    !isLittle(taught) &&
-    !!lemmasOf(word)[0] &&
-    lemmasOf(word)[0] === lemmasOf(taught)[0] &&
-    imperative(word) === imperative(taught));
+const alike = (word: string, taught: string) => {
+  if (word === taught) return true;
+  const key = alikeKey(word);
+  return key !== null && key === alikeKey(taught);
+};
+
+/**
+ * What `alike` compares past the same spelling: the word's first lemma and its mood, or
+ * null for a little word or one without a lemma. Worked out once a word: every lesson
+ * page with a text matches it against all the course's phrases (the build's slowest part).
+ */
+const alikeKeys = new Map<string, string | null>();
+function alikeKey(word: string): string | null {
+  let key = alikeKeys.get(word);
+  if (key === undefined) {
+    const lemma = isLittle(word) ? undefined : lemmasOf(word)[0];
+    key = lemma ? `${lemma}\u0000${imperative(word)}` : null;
+    alikeKeys.set(word, key);
+  }
+  return key;
+}
+
+/** The taught phrases (their places in `taughtPhrases`) by their first word, and by its `alikeKey`. */
+const phrasesByFirst = (() => {
+  const byWord = new Map<string, number[]>();
+  const byKey = new Map<string, number[]>();
+  const add = (map: Map<string, number[]>, key: string, i: number) => {
+    const list = map.get(key);
+    if (list) list.push(i);
+    else map.set(key, [i]);
+  };
+  taughtPhrases.forEach(({ words: [first] }, i) => {
+    add(byWord, first, i);
+    const key = alikeKey(first);
+    if (key !== null) add(byKey, key, i);
+  });
+  return { byWord, byKey };
+})();
+
+/** The taught phrases whose first word is alike `word`, in course order. */
+function phrasesStarting(word: string) {
+  const key = alikeKey(word);
+  const places = new Set([
+    ...(phrasesByFirst.byWord.get(word) ?? []),
+    ...((key !== null && phrasesByFirst.byKey.get(key)) || []),
+  ]);
+  return [...places].sort((a, b) => a - b).map((i) => taughtPhrases[i]);
+}
 
 /**
  * The course's phrases a text says, as the text has them: its words in a row, only
@@ -269,7 +310,7 @@ function phrasesIn(text: string): { words: string[]; ref: Ref }[] {
     const fits = ({ words }: { words: string[] }) =>
       words.every((w, k) => at(k) !== undefined && alike(at(k)!, w) && (k === 0 || /^ +$/.test(parts[i + 2 * k - 1])));
     const same = ({ words }: { words: string[] }) => words.filter((w, k) => at(k) === w).length;
-    const best = taughtPhrases.filter(fits).sort((a, b) => b.words.length - a.words.length || same(b) - same(a))[0];
+    const best = phrasesStarting(at(0)!).filter(fits).sort((a, b) => b.words.length - a.words.length || same(b) - same(a))[0];
     if (!best) continue;
     found.push({ words: best.words.map((_, k) => at(k)!), ref: best.ref });
     i += 2 * (best.words.length - 1);

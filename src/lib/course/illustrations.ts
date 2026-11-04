@@ -15,12 +15,16 @@ const all: Record<string, Illustration> = {
   ...(b1Pictures as Record<string, Illustration>),
 };
 
+/** The pictures by lesson, then by exercise id: sorted once, as every lesson page asks. */
+const byLesson = new Map<string, Record<ExerciseId, Illustration>>();
+for (const [key, picture] of Object.entries(all)) {
+  const [lesson, id] = key.split("#");
+  let pictures = byLesson.get(lesson);
+  if (!pictures) byLesson.set(lesson, (pictures = {}));
+  pictures[id] = picture;
+}
+
 /** One lesson's pictures by exercise id. Called on the server, so only this lesson's go to the browser. */
 export function lessonIllustrations(lessonId: string): Record<ExerciseId, Illustration> {
-  const out: Record<ExerciseId, Illustration> = {};
-  for (const [key, picture] of Object.entries(all)) {
-    const [lesson, id] = key.split("#");
-    if (lesson === lessonId) out[id] = picture;
-  }
-  return out;
+  return { ...byLesson.get(lessonId) };
 }
