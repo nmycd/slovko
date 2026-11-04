@@ -420,7 +420,7 @@ function ModeChooser({ test, onPick }: { test: ModelTest; onPick: (mode: Mode) =
   return (
     <section className="card mt-6 p-5 sm:p-6">
       <h1 className="text-2xl sm:text-3xl">{test.title}</h1>
-      <p className="mt-2 text-muted">{t("test.mock.about", { level: test.level, minutes: test.minutes })}</p>
+      <p className="mt-2 text-muted">{t(test.levelCheck ? "test.check.about" : "test.mock.about", { level: test.level, minutes: test.minutes })}</p>
       <ol className="mt-4 space-y-1.5">
         {parts.map((p, i) => (
           <li key={p.id} className="flex items-baseline gap-3">
@@ -447,7 +447,7 @@ function ModeChooser({ test, onPick }: { test: ModelTest; onPick: (mode: Mode) =
           <span className="text-sm text-muted">{t("test.mode.examBody")}</span>
         </button>
       </div>
-      <p className="mt-4 text-xs text-muted">{t("test.mock.ours")}</p>
+      <p className="mt-4 text-xs text-muted">{test.levelCheck ? t("test.check.ours", { level: test.level }) : t("test.mock.ours")}</p>
     </section>
   );
 }
@@ -2182,7 +2182,13 @@ function Summary({
           </tbody>
         ))}
       </table>
-      {test.parts && <p className="mt-3 text-xs text-muted">{t(writing ? "test.summary.passWriting" : "test.summary.pass")}</p>}
+      {test.parts && (
+        <p className="mt-3 text-xs text-muted">
+          {test.levelCheck
+            ? t(writing ? "test.summary.checkWriting" : "test.summary.check", { level: test.level })
+            : t(writing ? "test.summary.passWriting" : "test.summary.pass")}
+        </p>
+      )}
       <div className="mt-5 flex flex-wrap gap-3">
         {!all && onCheckAll && (
           <button type="button" onClick={onCheckAll} className="btn btn-ok">

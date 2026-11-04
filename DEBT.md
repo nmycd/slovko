@@ -268,12 +268,16 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   the exam's listening and speaking parts aren't here. Since November 2026 the page
   carries only where each card is taught (cards load from `/api/test-card` when
   opened), its UI is in every language, and it also serves the **mock exams** in the
-  official format (CONTENT-PIPELINE.md, "Mock exams"): A2 mock 1 (`/test/a2-mock-1`,
-  a draft) in three timed parts with practice and exam modes, listening (lines in two
-  voices, read by the browser's voice until `generate:audio -- --tests` voices them,
-  on the owner's yes) and writing marked by the learner. Open: the mocks' recordings
-  aren't voiced; no speaking part; writing isn't machine-marked; the pass line shown
-  is a guide ("about two thirds"), not an official mark. Files: `src/app/test/[id]`,
+  official format (CONTENT-PIPELINE.md, "Mock exams"): A2 mocks 1–2 and B1 mock 1
+  (`/test/a2-mock-1`…, drafts) in three timed parts with practice and exam modes,
+  listening (lines in the course's voices, read by the browser's voice until
+  `generate:audio -- --tests` voices them, on the owner's yes) and writing marked by
+  the learner; and A1 mock 1 (`/test/a1-mock-1`, a draft), a level check in the A2
+  exam's shape (`levelCheck`: there's no official A1 exam, and its page says so). A
+  test's words link to cards of its level first, and `model-test:check` fails one
+  linked above it. Open: no speaking part; writing isn't machine-marked; the pass line
+  shown is a guide ("about two thirds"), not an official mark; the reading hints in
+  lessons don't take the level cap yet (`textPointers` without `level`). Files: `src/app/test/[id]`,
   `src/app/api/test-card`, `src/components/model-test`, `src/lib/model-test`, the
   practice card's rows in `learn-frame.tsx`, three exports in `exercises.tsx`, a test
   line branch in `/api/tts` and `generate:audio --tests`. To undo it, revert its

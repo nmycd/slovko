@@ -460,6 +460,103 @@ const INSTRUCTIONS: Record<string, Translations> = {
     uz: "Kamida 80 soʻz, toʻliq gaplar",
     ka: "მინიმუმ 80 სიტყვა, სრული წინადადებები",
   },
+  // A1 mock 1 (a1-mock-1.ts): its new tasks and writing criteria (the rest it shares with the A2 mocks).
+  "Read the e-mail Tomáš wrote to Emma. For each question, pick the right answer: A, B or C. Question 0 is the example.": {
+    uk: "Прочитайте листа, якого Томаш написав Еммі. До кожного запитання виберіть правильну відповідь: A, B або C. Запитання 0 — приклад.",
+    ru: "Прочитайте письмо, которое Томаш написал Эмме. На каждый вопрос выберите правильный ответ: A, B или C. Вопрос 0 — пример.",
+    uz: "Tomash Emmaga yozgan elektron xatni oʻqing. Har bir savolga toʻgʻri javobni tanlang: A, B yoki C. 0-savol — namuna.",
+    ka: "წაიკითხეთ ელფოსტა, რომელიც ტომაშმა ემას მისწერა. თითოეულ კითხვაზე აირჩიეთ სწორი პასუხი: A, B ან C. კითხვა 0 ნიმუშია.",
+  },
+  "Emma and Lucia are at a café. Put the words in brackets into the right form.": {
+    uk: "Емма й Луція в кав'ярні. Поставте слова в дужках у правильну форму.",
+    ru: "Эмма и Луция в кафе. Поставьте слова в скобках в правильную форму.",
+    uz: "Emma va Lusiya kafeda. Qavs ichidagi soʻzlarni toʻgʻri shaklga keltiring.",
+    ka: "ემა და ლუცია კაფეში არიან. ფრჩხილებში მოცემული სიტყვები სწორ ფორმაში ჩასვით.",
+  },
+  "Read the text about Giulia Veselá and fill in the form for her.": {
+    uk: "Прочитайте текст про Джулію Веселу й заповніть її анкету.",
+    ru: "Прочитайте текст о Джулии Веселой и заполните её анкету.",
+    uz: "Juliya Vesela haqidagi matnni oʻqing va uning anketasini toʻldiring.",
+    ka: "წაიკითხეთ ტექსტი ჯულია ვესელაზე და შეავსეთ მისი ანკეტა.",
+  },
+  "Listen to six short recordings and pick a sentence A–I for each. Three of the sentences aren't needed. Recording 0 is the example. You'll hear each recording twice.": {
+    uk: "Прослухайте шість коротких записів і до кожного виберіть речення A–I. Три речення зайві. Запис 0 — приклад. Кожен запис ви почуєте двічі.",
+    ru: "Прослушайте шесть коротких записей и к каждой выберите предложение A–I. Три предложения лишние. Запись 0 — пример. Каждую запись вы услышите дважды.",
+    uz: "Oltita qisqa yozuvni tinglang va har biriga A–I gaplardan birini tanlang. Uchta gap ortiqcha. 0-yozuv — namuna. Har bir yozuvni ikki marta eshitasiz.",
+    ka: "მოისმინეთ ექვსი მოკლე ჩანაწერი და თითოეულს შეუსაბამეთ წინადადება A–I. სამი წინადადება ზედმეტია. ჩანაწერი 0 ნიმუშია. თითოეულ ჩანაწერს ორჯერ მოისმენთ.",
+  },
+  "Listen to three short recordings A–C. Answer the questions with one word or number in the right form. You'll hear each recording twice. Question 0 is the example.": {
+    uk: "Прослухайте три короткі записи A–C. Дайте відповідь на запитання одним словом або числом у правильній формі. Кожен запис ви почуєте двічі. Запитання 0 — приклад.",
+    ru: "Прослушайте три короткие записи A–C. Ответьте на вопросы одним словом или числом в правильной форме. Каждую запись вы услышите дважды. Вопрос 0 — пример.",
+    uz: "A–C uchta qisqa yozuvni tinglang. Savollarga toʻgʻri shakldagi bitta soʻz yoki son bilan javob bering. Har bir yozuvni ikki marta eshitasiz. 0-savol — namuna.",
+    ka: "მოისმინეთ სამი მოკლე ჩანაწერი A–C. კითხვებს უპასუხეთ ერთი სიტყვით ან რიცხვით, სწორი ფორმით. თითოეულ ჩანაწერს ორჯერ მოისმენთ. კითხვა 0 ნიმუშია.",
+  },
+  "Listen to Emma and Lucia talking. Is each sentence right (A) or wrong (B)? You'll hear the conversation twice. Sentence 0 is the example.": {
+    uk: "Прослухайте розмову Емми й Луції. Кожне речення правильне (A) чи неправильне (B)? Розмову ви почуєте двічі. Речення 0 — приклад.",
+    ru: "Прослушайте разговор Эммы и Луции. Каждое предложение верно (A) или неверно (B)? Разговор вы услышите дважды. Предложение 0 — пример.",
+    uz: "Emma va Lusiyaning suhbatini tinglang. Har bir gap toʻgʻrimi (A) yoki notoʻgʻrimi (B)? Suhbatni ikki marta eshitasiz. 0-gap — namuna.",
+    ka: "მოისმინეთ ემასა და ლუციას საუბარი. თითოეული წინადადება სწორია (A) თუ არასწორი (B)? საუბარს ორჯერ მოისმენთ. წინადადება 0 ნიმუშია.",
+  },
+  "Describe the picture in 20–30 words, in full sentences, answering the questions.": {
+    uk: "Опишіть малюнок 20–30 словами, повними реченнями, відповідаючи на запитання.",
+    ru: "Опишите картинку в 20–30 словах, полными предложениями, отвечая на вопросы.",
+    uz: "Rasmni 20–30 soʻz bilan, toʻliq gaplarda, savollarga javob berib tasvirlang.",
+    ka: "აღწერეთ სურათი 20–30 სიტყვით, სრული წინადადებებით, და უპასუხეთ კითხვებს.",
+  },
+  "Says who is in the picture": {
+    uk: "Сказано, хто на малюнку",
+    ru: "Сказано, кто на картинке",
+    uz: "Rasmda kim borligi aytilgan",
+    ka: "ნათქვამია, ვინ არის სურათზე",
+  },
+  "Says where they are": {
+    uk: "Сказано, де вони",
+    ru: "Сказано, где они",
+    uz: "Ular qayerda ekani aytilgan",
+    ka: "ნათქვამია, სად არიან",
+  },
+  "Says what they're doing": {
+    uk: "Сказано, що вони роблять",
+    ru: "Сказано, что они делают",
+    uz: "Ular nima qilayotgani aytilgan",
+    ka: "ნათქვამია, რას აკეთებენ",
+  },
+  "20–30 words, full sentences": {
+    uk: "20–30 слів, повні речення",
+    ru: "20–30 слов, полные предложения",
+    uz: "20–30 soʻz, toʻliq gaplar",
+    ka: "20–30 სიტყვა, სრული წინადადებები",
+  },
+  "Answer Lucia's e-mail in 30–40 words, answering all her questions.": {
+    uk: "Напишіть відповідь на листа Луції обсягом 30–40 слів, відповівши на всі її запитання.",
+    ru: "Напишите ответ на письмо Луции в 30–40 словах, ответив на все её вопросы.",
+    uz: "Lusiyaning xatiga 30–40 soʻzdan iborat javob yozing va uning barcha savollariga javob bering.",
+    ka: "დაწერეთ პასუხი ლუციას წერილზე 30–40 სიტყვით და უპასუხეთ მის ყველა კითხვას.",
+  },
+  "Says whether they work or study": {
+    uk: "Сказано, чи ви працюєте, чи навчаєтеся",
+    ru: "Сказано, работаете вы или учитесь",
+    uz: "Ishlashingiz yoki oʻqishingiz aytilgan",
+    ka: "ნათქვამია, მუშაობთ თუ სწავლობთ",
+  },
+  "Says where they live and who with": {
+    uk: "Сказано, де ви живете і з ким",
+    ru: "Сказано, где вы живёте и с кем",
+    uz: "Qayerda va kim bilan yashashingiz aytilgan",
+    ka: "ნათქვამია, სად და ვისთან ერთად ცხოვრობთ",
+  },
+  "Uses the right verb endings for “I” (pracujem, bývam…)": {
+    uk: "Дієслова мають правильні закінчення для «я» (pracujem, bývam…)",
+    ru: "У глаголов правильные окончания для «я» (pracujem, bývam…)",
+    uz: "Feʼllar «men» uchun toʻgʻri qoʻshimchalar bilan ishlatilgan (pracujem, bývam…)",
+    ka: "ზმნებს „მე“-სთვის სწორი დაბოლოებები აქვს (pracujem, bývam…)",
+  },
+  "30–40 words, full sentences": {
+    uk: "30–40 слів, повні речення",
+    ru: "30–40 слов, полные предложения",
+    uz: "30–40 soʻz, toʻliq gaplar",
+    ka: "30–40 სიტყვა, სრული წინადადებები",
+  },
 };
 
 /** An instruction in the learner's language, or the English when it has no translation (yet). */

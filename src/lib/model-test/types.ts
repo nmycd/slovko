@@ -186,6 +186,12 @@ export type ModelTest = {
   parts?: Part[];
   /** Not approved yet: dev-mode accounts only, marked Draft. */
   draft?: boolean;
+  /**
+   * A level with no official exam (A1): the test checks the level in the shape of the
+   * exams, and its page and result say so instead of naming the official format and what
+   * exam centres ask for.
+   */
+  levelCheck?: true;
   sections: Section[];
   /**
    * Words the automatic look-up gets wrong: a token (lowercase, as written) and the card

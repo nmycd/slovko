@@ -87,6 +87,7 @@ export function LearnFrame({
         {dev &&
           (
             [
+              ["A1", 1],
               ["A2", 1],
               ["A2", 2],
               ["B1", 1],
