@@ -74,12 +74,20 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 
 ### Domain and name
 
-- [ ] **Pick and buy a domain.** Taken by live sites: slovko.com (a Balkan
-  word-guessing game, registered 2026-01), slovko.app and slovko.sk. Free on
-  2026-11-05, asked of each registry's own WHOIS or RDAP server: slovko.eu,
-  slovko.cz, slovko.de, slovko.at, slovko.pl, slovko.io, slovko.co,
-  slovko.org, slovko.net, learnslovko.com, getslovko.com, slovkoapp.com,
-  tryslovko.com. .eu needs an EU or EEA registrant.
+- [x] **Pick and buy a domain.** slovko.eu, bought at Porkbun on 2026-11-05.
+  Its DNS is at Porkbun: two A records to Vercel and www as a CNAME to Vercel.
+  In Vercel, www redirects to slovko.eu. Others were taken by live sites:
+  slovko.com (a Balkan word game), slovko.app and slovko.sk.
+- [ ] **High priority: put slovko.eu in an eligible holder's name.** A .eu
+  holder must be an EU or EEA citizen (living anywhere), someone who lives in
+  the EU or EEA, or a company there. It was registered with the owner's US
+  address and a citizenship claim that doesn't hold. The registry checks;
+  failing that, the domain is suspended (it stops working), then withdrawn.
+  A suspended domain can't change holder. So move it now to the partner, who
+  lives in Slovakia, with his real name, address and an email he reads (at
+  Porkbun, the domain's registrant contact, or ask their support for a
+  "change of holder"). The app shell must not point at slovko.eu before this
+  is done.
 - [x] **Check the "Slovko" name before investing in the brand** (2026-11-05).
   No trademark "Slovko", registered or applied for, anywhere in TMview. That
   covers the EUIPO, every EU office (Slovak and Czech among them), Ukraine,
@@ -94,11 +102,26 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   app for learning languages, with no trademark of its own. slovko.com and
   slovko.sk are word games. This was a register search, not a lawyer's
   clearance.
-- [ ] **After the domain:** add it in Vercel; update `NEXT_PUBLIC_SITE_URL`;
-  set the Supabase Auth site URL and redirect URLs; move the Stripe webhook to
-  the new URL (with its new signing secret); verify the domain in Resend; in
-  Google Cloud (Google Auth Platform → Branding) change the home page, the
-  privacy policy link and the authorized domain to it.
+- [ ] **After the domain** (begun 2026-11-05). Done:
+  - It's in Vercel, and `NEXT_PUBLIC_SITE_URL` is `https://slovko.eu`, which
+    is where Stripe sends people back.
+  - Supabase's Site URL is `https://slovko.eu`, with `https://slovko.eu/**`
+    added to the redirect URLs and the vercel.app ones kept.
+  - The Stripe test webhook now goes to `https://slovko.eu/api/stripe/webhook`
+    (`we_1UYVkiBFKEU0K2zyZRAbYZRx`), with its secret only in Vercel. The old
+    endpoint, `we_1UQfYvBFKEU0K2zyCkRy9pA4`, is disabled, not deleted.
+
+  Still open:
+  - A real sign-in on slovko.eu.
+  - Google Auth Platform → Branding: home page, privacy policy link,
+    authorized domain.
+  - Verifying the domain in Resend.
+  - The app shell: `SLOVKO_APP_URL` in `capacitor.config.ts` and
+    `WKAppBoundDomains` in Info.plist, then a new build. This waits for the
+    holder fix above.
+  - Sending browsers from slovko-eight.vercel.app to slovko.eu once no
+    installed shell opens the old address. Sessions are per address, so
+    people sign in again there.
 - [ ] **If the name changes: Apple's and Google's identifiers.** What people
   see changes freely: the app's name (`appName` in `capacitor.config.ts`, then
   `npm run app:sync`), its App Store name, and the Services ID's description,
