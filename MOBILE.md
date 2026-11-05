@@ -11,7 +11,8 @@ with native sign-in. The first TestFlight build went up on 2026-11-03.
 
 **The site is the app.** The shell is [Capacitor](https://capacitorjs.com): a
 native iOS project (and later Android) whose web view opens
-https://slovko-eight.vercel.app. Every web deploy reaches every installed app
+https://slovko.eu (TestFlight builds from before 2026-11-05 open
+https://slovko-eight.vercel.app). Every web deploy reaches every installed app
 at once. The shell's native side (plugins, permissions, icon) changes only with
 a store release, which takes days to pass review and weeks to reach most phones.
 
@@ -263,11 +264,15 @@ Taken by the owner on 2026-10-27:
    most countries don't allow it, while most Slovko learners live in Slovakia.
    Apple keeps 15% under its Small Business Program. The tester phase gives
    every account Premium, so TestFlight testers need no purchases yet.
-5. **The Vercel address for now.** The shell opens a fixed address, built into
-   every copy. Switch to the domain before the first App Store release
-   (TestFlight builds can change freely); after that, a move needs a new shell
-   while old ones keep opening the old address, which would have to stay up
-   and redirect.
+5. **The domain, slovko.eu.** The shell opens a fixed address, built into
+   every copy: https://slovko.eu since the TestFlight build of 2026-11-05,
+   and only it among the App-Bound Domains (`WKAppBoundDomains` in Info.plist,
+   with `localhost` for local tests). Earlier TestFlight builds open
+   slovko-eight.vercel.app, which stays up without a redirect while any are
+   installed (DEBT.md, *Domain and name*). The shell's version stayed 5: the
+   web code needn't tell the two apart, and the address a request came to
+   does. Any later move needs a new shell while old ones keep opening the old
+   address, which would have to stay up and redirect.
 6. **The Apple Developer Program:** joined as an individual (the store shows
    the owner's name as the seller).
 
@@ -335,7 +340,7 @@ domain).
 To try it: build, and sign in with Apple and Google in the simulator (signed
 into an Apple ID in its Settings app, for Apple) or on a phone. Signing in is
 the owner's to do. To open the app on the login page,
-`SLOVKO_APP_URL=https://slovko-eight.vercel.app/login npm run app:sync` before
+`SLOVKO_APP_URL=https://slovko.eu/login npm run app:sync` before
 building, and sync again without it afterwards.
 
 ## Needs the owner

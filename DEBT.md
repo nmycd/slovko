@@ -108,13 +108,17 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     endpoint, `we_1UQfYvBFKEU0K2zyCkRy9pA4`, is disabled, not deleted.
 
   - Signing in on slovko.eu works; the owner checked it on 2026-11-05.
+  - The app shell opens `https://slovko.eu` (`capacitor.config.ts`), and
+    `WKAppBoundDomains` lists slovko.eu instead of the vercel.app address;
+    TestFlight build of 2026-11-05. Native Apple and Google sign-in use ID
+    tokens, not redirects, so they don't depend on the address (both sheets
+    open in the simulator). Earlier TestFlight builds still open
+    slovko-eight.vercel.app.
 
   Still open:
   - Google Auth Platform → Branding: home page, privacy policy link,
     authorized domain.
   - Verifying the domain in Resend.
-  - The app shell: `SLOVKO_APP_URL` in `capacitor.config.ts` and
-    `WKAppBoundDomains` in Info.plist, then a new build.
   - Sending browsers from slovko-eight.vercel.app to slovko.eu once no
     installed shell opens the old address. Sessions are per address, so
     people sign in again there.

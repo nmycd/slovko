@@ -5,7 +5,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
 //
 // To try a local build of the site in the simulator, sync with its address:
 //   SLOVKO_APP_URL=http://localhost:3005/learn npm run app:sync
-const start = new URL(process.env.SLOVKO_APP_URL ?? "https://slovko-eight.vercel.app/learn");
+const start = new URL(process.env.SLOVKO_APP_URL ?? "https://slovko.eu/learn");
 
 const config: CapacitorConfig = {
   appId: "com.slovko.app",
