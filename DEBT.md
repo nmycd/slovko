@@ -74,14 +74,26 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 
 ### Domain and name
 
-- [ ] **Pick and buy a domain.** slovko.com, slovko.app and slovko.sk are taken
-  by live sites. As of 2026-10-15 these looked free: learnslovko.com,
-  getslovko.com, slovko.io, slovko.co, slovko.org, slovko.net, slovko.cz,
-  slovko.eu (.eu needs an EU or EEA registrant).
-- [ ] **Check the "Slovko" name before investing in the brand.** slovko.app is
-  a Ukrainian-language language-flashcard app, the same space and an audience
-  we share; slovko.sk is a Slovak "coming soon" page. Search the EUIPO and the
-  Slovak trademark register, and consider renaming while it's cheap.
+- [ ] **Pick and buy a domain.** Taken by live sites: slovko.com (a Balkan
+  word-guessing game, registered 2026-01), slovko.app and slovko.sk. Free on
+  2026-11-05, asked of each registry's own WHOIS or RDAP server: slovko.eu,
+  slovko.cz, slovko.de, slovko.at, slovko.pl, slovko.io, slovko.co,
+  slovko.org, slovko.net, learnslovko.com, getslovko.com, slovkoapp.com,
+  tryslovko.com. .eu needs an EU or EEA registrant.
+- [x] **Check the "Slovko" name before investing in the brand** (2026-11-05).
+  No trademark "Slovko", registered or applied for, anywhere in TMview. That
+  covers the EUIPO, every EU office (Slovak and Czech among them), Ukraine,
+  Russia, the US, the UK and WIPO's Madrid marks. The Slovak office's own
+  register, updated that day, has no "Slovko" either; its near-matches,
+  SLOVKONCERT and SLOVKOLA, are long dead. Live marks nearby in software (9) or education (41):
+  - SŁÓWKO WYDAWNICTWO: a Polish publisher (Poltext), registered in Poland
+    for classes 9 and 41. It could oppose an EU-wide "Slovko" filing, which
+    covers Poland too.
+  - SLOVEKO: a Slovak company with class 9 but not education.
+  The name is free but crowded. slovko.app is a Ukrainian-language flashcard
+  app for learning languages, with no trademark of its own. slovko.com and
+  slovko.sk are word games. This was a register search, not a lawyer's
+  clearance.
 - [ ] **After the domain:** add it in Vercel; update `NEXT_PUBLIC_SITE_URL`;
   set the Supabase Auth site URL and redirect URLs; move the Stripe webhook to
   the new URL (with its new signing secret); verify the domain in Resend; in
