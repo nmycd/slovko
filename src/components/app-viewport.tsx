@@ -1,27 +1,30 @@
 "use client";
 
 import { useEffect } from "react";
-import { useInApp } from "@/lib/app-screens";
+import { viewportExtras } from "@/lib/platform";
 
 /**
- * Keeps the app's pages laid out under the status bar and the home indicator
- * (viewport-fit=cover), as lib/platform's boot script set them before the first paint:
+ * Keeps what lib/platform's `viewportExtras` adds on the page's viewport tags: in the app,
+ * viewport-fit=cover (the safe areas, which its boot script already set before the first
+ * paint); on an iPhone or iPad, maximum-scale=1, so a text field doesn't zoom the page in.
  * Next.js renders the viewport tag afresh on some navigations, and the page can carry two
- * (iOS follows the last), so every one gets it. Nothing in a browser.
+ * (iOS follows the last), so every one gets them. Nothing on a computer or Android.
  */
 export function AppViewport() {
-  const inApp = useInApp();
   useEffect(() => {
-    if (!inApp) return;
-    const cover = () => {
+    const extras = viewportExtras();
+    if (extras.length === 0) return;
+    const add = () => {
       for (const meta of document.querySelectorAll<HTMLMetaElement>('meta[name="viewport"]')) {
-        if (!meta.content.includes("viewport-fit")) meta.content += ", viewport-fit=cover";
+        for (const extra of extras) {
+          if (!meta.content.includes(extra.split("=")[0])) meta.content += `, ${extra}`;
+        }
       }
     };
-    cover();
-    const observer = new MutationObserver(cover);
+    add();
+    const observer = new MutationObserver(add);
     observer.observe(document.head, { childList: true, subtree: true, attributes: true, attributeFilter: ["content"] });
     return () => observer.disconnect();
-  }, [inApp]);
+  }, []);
   return null;
 }

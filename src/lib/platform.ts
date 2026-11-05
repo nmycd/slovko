@@ -104,6 +104,22 @@ export function mobileOs(ua = userAgent()): AppPlatform | null {
 }
 
 /**
+ * What this page adds to its viewport tags, which say "width=device-width, initial-scale=1"
+ * (app-viewport.tsx keeps them on). In the app, "viewport-fit=cover", the safe areas: the
+ * boot script above sets it before the first paint. On an iPhone or iPad, in Safari and in
+ * the app, "maximum-scale=1": iOS zooms the page in on a text field whose text is under
+ * 16px, as the site's is on a phone (14.4px), and in the app nobody could pinch it back
+ * out. Safari still lets people pinch to zoom; the app never did (Capacitor's default).
+ */
+export function viewportExtras(ua = userAgent()): string[] {
+  const extras: string[] = [];
+  if (currentPlatform(ua) !== "web") extras.push("viewport-fit=cover");
+  const ios = currentPlatform(ua) === "ios" || mobileOs(ua) === "ios";
+  if (ios) extras.push("maximum-scale=1");
+  return extras;
+}
+
+/**
  * Whether this device is a phone, by its screen's short side in CSS pixels: phones stay under
  * 500, the smallest iPad has 744. The user agent can't tell: an iPad's Safari, and the app
  * on one, introduce themselves as a Mac.
