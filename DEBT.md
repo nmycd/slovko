@@ -78,16 +78,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   Its DNS is at Porkbun: two A records to Vercel and www as a CNAME to Vercel.
   In Vercel, www redirects to slovko.eu. Others were taken by live sites:
   slovko.com (a Balkan word game), slovko.app and slovko.sk.
-- [ ] **High priority: put slovko.eu in an eligible holder's name.** A .eu
-  holder must be an EU or EEA citizen (living anywhere), someone who lives in
-  the EU or EEA, or a company there. It was registered with the owner's US
-  address and a citizenship claim that doesn't hold. The registry checks;
-  failing that, the domain is suspended (it stops working), then withdrawn.
-  A suspended domain can't change holder. So move it now to the partner, who
-  lives in Slovakia, with his real name, address and an email he reads (at
-  Porkbun, the domain's registrant contact, or ask their support for a
-  "change of holder"). The app shell must not point at slovko.eu before this
-  is done.
+- [x] **Put slovko.eu in an eligible holder's name** (2026-11-05, the owner).
+  It was first registered with the owner's US address. A .eu holder must be an
+  EU or EEA citizen, someone living in the EU or EEA, or a company there. The
+  registration is now in the partner's name; he lives in Slovakia. The Porkbun
+  account stays the owner's. Keep the holder's email one he reads: the
+  registry's checks go there.
 - [x] **Check the "Slovko" name before investing in the brand** (2026-11-05).
   No trademark "Slovko", registered or applied for, anywhere in TMview. That
   covers the EUIPO, every EU office (Slovak and Czech among them), Ukraine,
@@ -111,14 +107,14 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     (`we_1UYVkiBFKEU0K2zyZRAbYZRx`), with its secret only in Vercel. The old
     endpoint, `we_1UQfYvBFKEU0K2zyCkRy9pA4`, is disabled, not deleted.
 
+  - Signing in on slovko.eu works; the owner checked it on 2026-11-05.
+
   Still open:
-  - A real sign-in on slovko.eu.
   - Google Auth Platform → Branding: home page, privacy policy link,
     authorized domain.
   - Verifying the domain in Resend.
   - The app shell: `SLOVKO_APP_URL` in `capacitor.config.ts` and
-    `WKAppBoundDomains` in Info.plist, then a new build. This waits for the
-    holder fix above.
+    `WKAppBoundDomains` in Info.plist, then a new build.
   - Sending browsers from slovko-eight.vercel.app to slovko.eu once no
     installed shell opens the old address. Sessions are per address, so
     people sign in again there.
