@@ -172,6 +172,42 @@ export function playTile(word: string, exercise?: string, style?: TileStyle) {
   void playSlovak(exercise ? { text: word, in: exercise, style } : word);
 }
 
+// While a learner slides along a lesson's exercise bars (bar-swipe.ts), every exercise
+// passed would start its clip: autoplay waits instead, and the last clip asked for plays
+// when the finger lifts, if its exercise is still open.
+let autoplayHeld = false;
+let waitingClip: (() => void) | null = null;
+
+/** Holds autoplay (`autoplaySlovak`), stopping what plays. */
+export function holdAutoplay() {
+  autoplayHeld = true;
+  stopSlovak();
+}
+
+/** Ends the hold: the clip that waited, if any, plays now. */
+export function releaseAutoplay() {
+  autoplayHeld = false;
+  const play = waitingClip;
+  waitingClip = null;
+  play?.();
+}
+
+/**
+ * Plays a clip as an exercise opens, or, while autoplay is held, keeps it for the
+ * release. Returns the cleanup for when the exercise closes, which drops a waiting clip.
+ */
+export function autoplaySlovak(clip: Clip): () => void {
+  if (!autoplayHeld) {
+    void playSlovak(clip);
+    return () => {};
+  }
+  const play = () => void playSlovak(clip);
+  waitingClip = play;
+  return () => {
+    if (waitingClip === play) waitingClip = null;
+  };
+}
+
 export async function playSlovak(clip: Clip, { slow = false } = {}) {
   stopSlovak();
   const text = typeof clip === "string" ? clip : clip.text;

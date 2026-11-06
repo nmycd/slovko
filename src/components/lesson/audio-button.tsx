@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { useApp } from "@/components/app-provider";
 import { SpeakerIcon, TurtleIcon } from "@/components/icons";
-import { playSlovak, preloadSlovak } from "@/lib/audio";
+import { autoplaySlovak, playSlovak, preloadSlovak } from "@/lib/audio";
 
 export function AudioButton({
   text,
@@ -19,7 +19,7 @@ export function AudioButton({
   const { t } = useApp();
   useEffect(() => {
     preloadSlovak(text);
-    if (autoPlay) void playSlovak(text);
+    if (autoPlay) return autoplaySlovak(text);
   }, [text, autoPlay]);
 
   const big = size === "lg";

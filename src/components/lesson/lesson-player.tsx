@@ -39,6 +39,7 @@ import { readingLines } from "@/lib/course/cast";
 import { courseById, courseOpen, type Course, type CourseId } from "@/lib/course/courses";
 import { fillSentence, LESSON_TILE_STYLE, readAnswer, speakableTexts, stripMarkup, tileWords } from "@/lib/course/helpers";
 import { usePlace, WordPointersContext } from "@/components/lesson/word-pointers";
+import { useBarSwipe } from "@/components/lesson/bar-swipe";
 import type { Ref, TestCourseData } from "@/lib/model-test/types";
 import type { Illustration } from "@/lib/course/illustrations";
 import { properNames } from "@/lib/course/names";
@@ -267,6 +268,9 @@ function Player({
   const wordPointers = useMemo(() => (pointers ? { data: pointers, openCard: setOpenCard } : null), [pointers]);
   const router = useRouter();
   const { hasCourse, dev, completeLesson, t, locale, progress } = useApp();
+  // Sliding along the exercise bars flips through them: followed here, on an element that
+  // stays while the exercise (and the bars with it) remounts.
+  const barSwipe = useBarSwipe();
   const course = courseById(courseId);
   // Writing practice: the memorize rounds' words are dealt afresh each time the lesson
   // starts, by weight (the same pool in every language, so a language switch keeps the deal).
@@ -418,7 +422,7 @@ function Player({
 
   return (
     <WordPointersContext.Provider value={wordPointers}>
-    <div className="flex min-h-dvh flex-col">
+    <div className="flex min-h-dvh flex-col" {...barSwipe}>
       <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>
         <div className="flex items-center gap-3">
           <Link
@@ -1070,7 +1074,8 @@ function RuleSheet({ rule, onClose }: { rule: RuleCard; onClose: () => void }) {
 /**
  * The lesson in the order it's played: one bar per exercise, then, after a gap, a
  * second try for each one missed (added as mistakes happen). Finished ones can be
- * opened again; the current one returns to playing. In dev mode every bar opens.
+ * opened again, by a tap or by sliding along the bars (bar-swipe.ts); the current one
+ * returns to playing. In dev mode every bar opens.
  */
 function StepNav({
   queue,
@@ -1105,13 +1110,17 @@ function StepNav({
   }, [pos, viewing, queue.length]);
 
   return (
-    <nav aria-label={t("lesson.nav")} className="w-full">
+    // data-step-nav: sliding along the bars flips through them (bar-swipe.ts), which the
+    // lesson's swipe to go on leaves alone (data-no-swipe); touch-pan-y keeps the page's own
+    // vertical scrolling.
+    <nav aria-label={t("lesson.nav")} className="w-full" data-step-nav data-no-swipe>
       {/* Bars have a fixed size (--bar; small enough on phones for the longest lesson,
           23), and the lesson's own bars stay centred: second tries extend to the right,
-          so a wrong answer moves and squeezes nothing. Too many to fit, and it scrolls. */}
+          so a wrong answer moves and squeezes nothing. Too many to fit, and it scrolls
+          to keep the open bar in view. */}
       <ol
         ref={list}
-        className="flex gap-(--gap) overflow-x-auto [--bar:0.625rem] [--gap:0.25rem] [scrollbar-width:none] sm:[--bar:2rem] sm:[--gap:0.375rem]"
+        className="flex touch-pan-y gap-(--gap) overflow-x-auto [--bar:0.625rem] [--gap:0.25rem] [scrollbar-width:none] sm:[--bar:2rem] sm:[--gap:0.375rem]"
         style={{ paddingLeft: `max(0px, calc((100% - ${exercises} * (var(--bar) + var(--gap)) + var(--gap)) / 2))` }}
       >
         {queue.map((item, i) => {
