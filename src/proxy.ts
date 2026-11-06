@@ -62,7 +62,8 @@ const OPEN_IN_APP = ["/login", "/auth", "/privacy", "/contact"];
 
 export const config = {
   matcher: [
-    // Skip static files, images, the service worker's files and the Stripe webhook (it has no session).
-    "/((?!_next/static|_next/image|favicon.ico|sw.js|offline.html|manifest.webmanifest|api/stripe/webhook|.*\\.(?:svg|png|jpg|jpeg|gif|webp|mp3)$).*)",
+    // Skip static files, images, the service worker's files, and the Stripe webhook and
+    // Supabase's email hook (they have no session).
+    "/((?!_next/static|_next/image|favicon.ico|sw.js|offline.html|manifest.webmanifest|api/stripe/webhook|api/auth/send-email|.*\\.(?:svg|png|jpg|jpeg|gif|webp|mp3)$).*)",
   ],
 };

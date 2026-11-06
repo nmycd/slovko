@@ -14,13 +14,22 @@ push to `main`). After changing a Vercel environment variable, redeploy.
 
 ### High priority
 
-- [ ] **Sign-up emails: set up custom SMTP in Supabase.** The built-in sender
-  is meant for testing: it allows only a few auth emails an hour and often
-  lands in spam. Real users signing up with email and password may never get
-  their confirmation email. Supabase → Project Settings → Authentication → SMTP:
-  enable custom SMTP with Resend (or another provider). This needs a verified
-  sender domain (see *Domain* below). Until then, Google sign-in avoids the
-  problem.
+- [ ] **Sign-up emails from slovko.eu.** Supabase's built-in sender is meant
+  for testing: it allows only a few auth emails an hour and often lands in
+  spam, so real users signing up with email and password may never get their
+  confirmation email. Built (November 2026): Supabase's Send Email hook calls
+  `/api/auth/send-email`, which sends Slovko's own email through Resend, in
+  the learner's language (README, *Resend*). Still the owner's:
+  1. A Resend account; add `slovko.eu` (Ireland) and its DNS records at
+     Porkbun; an API key with sending access into `.env.local` as
+     `RESEND_API_KEY` (then copied to Vercel).
+  2. Supabase → Authentication → Hooks → Send Email, HTTPS,
+     `https://slovko.eu/api/auth/send-email`; its secret into `.env.local` as
+     `SEND_EMAIL_HOOK_SECRET` (copied to Vercel and deployed before the hook
+     is switched on).
+  3. Optional: Porkbun's email forwarding for `hello@slovko.eu`, so replies
+     reach a real inbox.
+  The uz and ka wording wants a native speaker's read.
 - [ ] **Rotate the Gemini API keys.** Two Gemini keys were pasted into a chat
   on 2026-10-14. In Google AI Studio, delete the unused one (the free-tier key
   starting `AQ.`) and rotate the live one, then update `GEMINI_API_KEY` in
@@ -118,7 +127,7 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   Still open:
   - Google Auth Platform → Branding: home page, privacy policy link,
     authorized domain.
-  - Verifying the domain in Resend.
+  - Verifying the domain in Resend (see *Sign-up emails from slovko.eu*).
   - Sending browsers from slovko-eight.vercel.app to slovko.eu once no
     installed shell opens the old address. Sessions are per address, so
     people sign in again there.

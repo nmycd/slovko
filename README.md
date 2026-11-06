@@ -132,7 +132,16 @@ costs 20% more. Every answer is logged in the `stt_attempts` table: the
 sentence, what was heard and the grade, but no audio (read it in the Supabase
 Table Editor to see where speaking goes wrong).
 
-### Resend (contact form email, optional)
+### Resend (sign-up emails and contact form email)
+
+Sign-up confirmation emails come from Slovko, not Supabase: Supabase's Send
+Email hook (Authentication → Hooks, HTTPS) calls `/api/auth/send-email`, which
+writes the email in the learner's language and sends it through Resend from
+`AUTH_EMAIL_FROM` (default `Slovko <hello@slovko.eu>`; the domain must be
+verified in Resend). Its link leads to `/auth/confirm`, which signs the learner
+in wherever it's opened. It needs `RESEND_API_KEY` and `SEND_EMAIL_HOOK_SECRET`
+(the hook's secret); while the hook is on and they're missing, sign-ups fail.
+The words are in `src/lib/email/auth-email-copy.ts`.
 
 Messages from `/contact` are stored in the `contact_messages` table (read them
 in the Supabase Table Editor). To also get each one by email, create an API key
