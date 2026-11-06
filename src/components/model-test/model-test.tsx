@@ -149,14 +149,27 @@ export function ModelTestPage({ test, course }: { test: ModelTest; course: TestP
             ? t(test.draft ? "test.closed.body" : "test.locked.body", { level: test.level })
             : t("app.purchase.soon")}
         </p>
-        <Link href={test.draft || !stripe ? "/learn" : "/pricing"} className="btn btn-ok mt-6">
-          {t(test.draft || !stripe ? "test.closed.back" : "test.locked.cta")}
-        </Link>
+        {test.draft || !stripe ? (
+          <Link href={pathOf(test)} scroll={false} className="btn btn-ok mt-6">
+            {t("test.closed.back")}
+          </Link>
+        ) : (
+          <Link href="/pricing" className="btn btn-ok mt-6">
+            {t("test.locked.cta")}
+          </Link>
+        )}
       </div>
     );
   }
   return <TestBody test={test} course={course} />;
 }
+
+/**
+ * Back to the test's course path (A1's is /learn itself), where the test was opened from.
+ * Every way back keeps the path's place (`scroll={false}`), as a lesson's exits do: the
+ * path puts back where the learner left it, at its end (useKeptScroll in course-path).
+ */
+const pathOf = (test: ModelTest) => courses.find((c) => c.level === test.level)?.path ?? "/learn";
 
 /** A part's tasks all checked: handed in (exam mode), or done (practice). */
 const handedIn = (part: Part, state: TestState) => part.sections.every((id) => state.checked[id]);
@@ -261,9 +274,9 @@ function TestBody({ test, course }: { test: ModelTest; course: TestPageData }) {
       <div className="min-h-dvh pb-28">
         <header data-test-header className="sticky top-[var(--safe-top,0px)] z-30 border-b border-border bg-bg">
           <div className={`flex items-center gap-3 pt-3 pb-2 ${FRAME}`}>
-            {/* Back to the test's course: A1's path is /learn itself. */}
             <Link
-              href={courses.find((c) => c.level === test.level)?.path ?? "/learn"}
+              href={pathOf(test)}
+              scroll={false}
               aria-label={t("test.close")}
               className="shrink-0 text-muted hover:text-text"
             >
