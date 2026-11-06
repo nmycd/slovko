@@ -470,6 +470,8 @@ export const ru: Messages = {
   "test.tasks": "Задания",
   "test.score": "Баллы",
   "test.result": "Результат",
+  "test.toTask": "Наверх к заданию",
+  "test.toOpen": "Вниз к первому вопросу без ответа",
   "test.minutes": "{n} мин",
   "test.points": "{n} б.",
   "test.answered": "Ответы: {n} из {total}",

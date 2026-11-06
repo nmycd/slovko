@@ -480,6 +480,8 @@ export const uz: Messages = {
   "test.tasks": "Topshiriqlar",
   "test.score": "Ball",
   "test.result": "Natija",
+  "test.toTask": "Yuqoriga, topshiriqqa",
+  "test.toOpen": "Pastga, birinchi javobsiz savolga",
   "test.minutes": "{n} daq",
   "test.points": "{n} ball",
   "test.answered": "Javob berildi: {n} / {total}",

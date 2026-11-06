@@ -485,6 +485,8 @@ export const en = {
   "test.tasks": "Tasks",
   "test.score": "Score",
   "test.result": "Result",
+  "test.toTask": "Up to the task",
+  "test.toOpen": "Down to the first unanswered question",
   "test.minutes": "{n} min",
   "test.points": "{n} pts",
   "test.answered": "{n} of {total} answered",

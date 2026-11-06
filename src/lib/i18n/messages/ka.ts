@@ -480,6 +480,8 @@ export const ka: Messages = {
   "test.tasks": "დავალებები",
   "test.score": "ქულა",
   "test.result": "შედეგი",
+  "test.toTask": "ზემოთ, დავალებაზე",
+  "test.toOpen": "ქვემოთ, პირველ უპასუხო კითხვაზე",
   "test.minutes": "{n} წთ",
   "test.points": "{n} ქულა",
   "test.answered": "პასუხი გაცემულია: {n} / {total}",

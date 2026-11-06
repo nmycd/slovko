@@ -4,7 +4,7 @@ import Link from "next/link";
 import { createContext, Fragment, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
-import { BookIcon, CheckIcon, CloseIcon, EyeIcon, EyeOffIcon } from "@/components/icons";
+import { BookIcon, CheckIcon, ChevronDownIcon, CloseIcon, EyeIcon, EyeOffIcon } from "@/components/icons";
 import { useStripeShown } from "@/lib/app-screens";
 import { Ghost, GlossWord, glossRuns } from "@/components/lesson/exercises";
 import { PICTURE_FRAME, Step } from "@/components/lesson/lesson-player";
@@ -660,7 +660,11 @@ function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers:
     </li>
   );
   return (
-    <nav aria-label={t("test.tasks")} className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto py-4 [scrollbar-width:none] xl:py-6">
+    // Narrow screens: opaque and on top, so the jump buttons beside the tasks pass under it.
+    <nav
+      aria-label={t("test.tasks")}
+      className="sticky top-24 z-20 max-h-[calc(100dvh-7rem)] overflow-y-auto bg-bg py-4 [scrollbar-width:none] min-[52rem]:bg-transparent xl:py-6"
+    >
       <div className="mb-3 pl-4 xl:pl-6">
         <p className="hidden text-xs font-semibold tracking-wide text-muted uppercase xl:block">{t("test.score")}</p>
         <p className="leading-tight font-semibold text-brand xl:text-2xl">
@@ -769,6 +773,9 @@ function Legend({ hintsUsed }: { hintsUsed: number }) {
 
 // ------------------------------------------------------------------ sections
 
+/** Inside a task's body: back up to the task's material (null in a writing task). */
+const JumpContext = createContext<(() => void) | null>(null);
+
 function SectionCard({
   section,
   checked,
@@ -788,8 +795,25 @@ function SectionCard({
   const label = section.label ?? section.id;
   const practice = state.mode !== "exam";
   const writing = section.kind === "write";
+  const sectionEl = useRef<HTMLElement>(null);
   return (
-    <section id={`task-${section.id}`} className="mt-12 scroll-mt-32">
+    <section ref={sectionEl} id={`task-${section.id}`} className="relative mt-12 scroll-mt-32">
+      {/* Long tasks on a phone: down to the first question not answered yet (each question has its way back up). */}
+      {!writing && (
+        <JumpButton
+          label={t("test.toOpen")}
+          className="top-0.5"
+          onClick={() => {
+            const el = sectionEl.current;
+            const units = sectionUnits(section);
+            const open = units.find((u) => {
+              const a = state.answers[u.key] ?? state.answers[`${u.key}:0`];
+              return a === undefined || a === "";
+            });
+            jumpTo(el?.querySelector(`[data-unit="${open?.key ?? units[0]?.key}"]`) ?? null);
+          }}
+        />
+      )}
       <div className="flex items-baseline justify-between gap-4 border-b border-border pb-2">
         <h2 className="font-serif text-2xl">Úloha {label}</h2>
         <span className="text-sm font-semibold text-muted">
@@ -806,8 +830,10 @@ function SectionCard({
           ))}
         </div>
       )}
-      <div className="mt-5">
-        <SectionBody section={section} checked={checked} />
+      <div data-task-body className="mt-5">
+        <JumpContext.Provider value={writing ? null : () => sectionEl.current && jumpTo(taskTop(sectionEl.current))}>
+          <SectionBody section={section} checked={checked} />
+        </JumpContext.Provider>
       </div>
       {/* In an exam part the whole part is handed in at its end; checked, it shows its score. */}
       {(practice || checked) && (
@@ -883,6 +909,46 @@ function SectionBody({ section, checked }: { section: Section; checked: boolean 
 
 type Of<K extends Section["kind"]> = Extract<Section, { kind: K }>;
 
+// ---- Jumping between a task and its questions (narrow screens)
+
+/** Where a jump puts its target: just under the test's sticky header. */
+function jumpTo(el: Element | null) {
+  if (!el) return;
+  const header = document.querySelector("[data-test-header]")?.getBoundingClientRect().bottom ?? 0;
+  const top = el.getBoundingClientRect().top + window.scrollY - header - 12;
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  window.scrollTo({ top: Math.max(0, top), behavior: still ? "instant" : "smooth" });
+}
+
+/**
+ * A task's material (the notices, the text, the recording and its options), or, for a task
+ * of items only, its heading: where the up button beside each question goes.
+ */
+function taskTop(section: Element): Element | null {
+  const first = section.querySelector("[data-task-body]")?.firstElementChild;
+  return first && !first.querySelector("[data-unit]") && !first.matches("[data-unit]") ? first : section;
+}
+
+/**
+ * Up beside a question, down beside a task's heading: in the margin left of the test, on
+ * narrow screens. Positioned against the task's section, which is flush with the test column.
+ */
+function JumpButton({ up, label, onClick, className = "" }: { up?: boolean; label: string; onClick: () => void; className?: string }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-label={label}
+      title={label}
+      className={`absolute -left-[3.5rem] grid w-11 place-items-center min-[52rem]:hidden ${className}`}
+    >
+      <span className="grid size-8 place-items-center rounded-full border border-border bg-bg text-muted active:bg-surface-2">
+        <ChevronDownIcon size={18} className={up ? "rotate-180" : ""} />
+      </span>
+    </button>
+  );
+}
+
 /** Items numbered as the exam numbers them: examples aren't. */
 function numbering<T>(items: T[], isExample: (item: T) => boolean): (number | null)[] {
   let n = 0;
@@ -895,6 +961,7 @@ function numbering<T>(items: T[], isExample: (item: T) => boolean): (number | nu
  */
 function Item({
   n,
+  unit,
   hintKey,
   checked,
   verdict,
@@ -904,6 +971,8 @@ function Item({
   children,
 }: {
   n: number | null;
+  /** The item's answer key, for the jump down to the first unanswered one (default: `hintKey`). */
+  unit?: string;
   /** The hint's key, when the item has one. */
   hintKey?: string;
   /** What the hint does instead of showing something (each press): counted as used under `hintKey`. */
@@ -916,9 +985,17 @@ function Item({
 }) {
   const { state, toggleHint, markHint, exam } = useTest();
   const { t } = useApp();
+  const toTask = useContext(JumpContext);
   const example = n === null;
+  const key = unit ?? hintKey;
   return (
-    <li className={`flex gap-3 border-t border-border py-4 first:border-t-0 ${example ? "opacity-70" : ""}`}>
+    <li
+      data-unit={example ? undefined : key}
+      className={`flex gap-3 border-t border-border py-4 first:border-t-0 ${example ? "opacity-70" : ""}`}
+    >
+      {/* Placed against the task (the nearest positioned box), so it lines up in the margin however
+          deep the list sits (some lists are inside a card); its height is the item's own. */}
+      {toTask && !example && <JumpButton up label={t("test.toTask")} className="-mt-1" onClick={toTask} />}
       <span className="w-6 shrink-0 pt-1 text-right text-sm font-semibold text-muted sm:w-8">{example ? "" : `${n}.`}</span>
       <div className="min-w-0 flex-1">
         {example && (
@@ -1426,6 +1503,7 @@ function ChoiceItemView({
   return (
     <Item
       n={n}
+      unit={key}
       hintKey={ruleOut || item.nudge || onHint ? key : undefined}
       onHint={onHint}
       checked={checked}
@@ -1863,6 +1941,7 @@ function ListenMatchBody({ section, checked }: { section: Of<"listen-match">; ch
           return (
             <Item
               key={key}
+              unit={key}
               n={nums[i]}
               checked={checked}
               verdict={chosen === item.answer ? "right" : "wrong"}
@@ -1983,6 +2062,7 @@ function ListenTruthBody({ section, checked }: { section: Of<"listen-truth">; ch
           return (
             <Item
               key={key}
+              unit={key}
               n={nums[i]}
               checked={checked}
               verdict={chosen === item.answer ? "right" : "wrong"}

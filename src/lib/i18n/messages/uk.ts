@@ -470,6 +470,8 @@ export const uk: Messages = {
   "test.tasks": "Завдання",
   "test.score": "Бали",
   "test.result": "Результат",
+  "test.toTask": "Угору до завдання",
+  "test.toOpen": "Униз до першого питання без відповіді",
   "test.minutes": "{n} хв",
   "test.points": "{n} б.",
   "test.answered": "Відповіді: {n} з {total}",
