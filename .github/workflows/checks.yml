@@ -1,0 +1,47 @@
+# The checks that used to run only by hand, on every push to main and every pull
+# request. Vercel builds and deploys on its own; a red run here doesn't stop it.
+# Docs-only pushes are skipped, and a newer push cancels a run still going, to keep
+# within a private repo's free Actions minutes.
+name: Checks
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["**.md"]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      # Route types (PageProps and friends) that `next build` would otherwise write.
+      - run: npx next typegen
+      - name: Types
+        run: npx tsc --noEmit
+      - name: Lint
+        run: npx eslint src
+      - name: Course
+        run: npm run -s validate:course
+      - name: Translations
+        run: npm run -s i18n:sync -- --check
+      - name: App shell
+        run: npm run -s app:check
+      - name: Model tests
+        run: npm run -s model-test:check
+      # Shown, not yet required: new reading words still wait for the word table
+      # (13 on 2026-11-06; AUTHORING.md, "Word forms").
+      - name: Word forms
+        run: npm run -s morph:check
+        continue-on-error: true

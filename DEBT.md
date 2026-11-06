@@ -243,9 +243,13 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   clips (tiles/, and A to D, E1 in tile-styles/) are no longer played anywhere (the
   dev-mode comparison rows are gone) and can be deleted from Storage; `--prune`
   deletes tiles/.
-- **No automated tests or CI.** Checks are `npm run validate:course`,
-  `npm run i18n:sync -- --check`, `npx tsc --noEmit` and `npx eslint src`, all
-  run by hand. Worth a small GitHub Actions workflow running those on push.
+- **No automated tests; checks run in CI** (`.github/workflows/checks.yml`,
+  since November 2026): types (after `next typegen`), lint, the course, the
+  translations, the app shell and the model tests, on every push to main
+  that isn't only docs. A red run doesn't stop Vercel's deploy. The word-forms
+  check runs too but doesn't fail the run yet: 13 reading words were missing
+  from the table on 2026-11-06. The repo is private, so runs use GitHub's free
+  Actions minutes (2,000 a month); a run takes about two minutes.
 - **Offline copies are new** (October 2026). A service worker (`public/sw.js`)
   keeps pages, pictures and audio a learner has opened, for offline use. If it
   misbehaves, the kill switch is `OFFLINE_COPIES` in
@@ -258,8 +262,9 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   an account sends; fine for testers, worth a rate limit or a server route if
   sign-ups open. The device's outbox is shared by its tabs (the last to save
   wins), so a tab closed while offline can lose a few events.
-- **Deleting an account** (Account → Delete account, since November 2026)
-  cancels a Stripe subscription, then deletes the user; every table goes with
+- **Deleting an account** (Account → Delete account, since November 2026;
+  the owner tried it on a spare account) cancels a Stripe subscription, then
+  deletes the user; every table goes with
   it (`on delete cascade`), contact messages keep their text without the
   account. Not done yet: revoking a Sign in with Apple account's token through
   Apple's REST API, which guideline 5.1.1(v) also asks for. That needs the
