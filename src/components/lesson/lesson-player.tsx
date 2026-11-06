@@ -608,11 +608,8 @@ function PointedCardSheet({ data, cardRef, onClose }: { data: TestCourseData; ca
 }
 
 /** One exercise: owns its answer, word tiles and result. Remounted per queue item. Also used by reviews. */
-/**
- * The header's and footer's frame around steps with a picture: as wide as the step itself
- * (Step), whose picture takes what the exercise beside it leaves on wide screens.
- */
-export const PICTURE_FRAME = "max-w-6xl px-4 lg:max-w-[90rem] lg:px-8";
+/** The header's and footer's frame around steps with a picture: as wide as the step itself (Step). */
+export const PICTURE_FRAME = "max-w-6xl px-4 lg:px-8";
 
 export function Step({
   exercise: ex,
@@ -783,17 +780,16 @@ export function Step({
         <div
           className={`mx-auto w-full ${
             illustration
-              ? "grid max-w-6xl items-center gap-6 px-4 lg:max-w-[90rem] lg:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] lg:gap-x-16 lg:px-8"
+              ? "grid max-w-6xl items-center gap-6 px-4 lg:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] lg:gap-x-16 lg:px-8"
               : "max-w-2xl px-4"
           }`}
         >
           {illustration && (
             // Decorative: the exercise's own text says what it shows. Narrow screens: above the
             // exercise, in all the room it leaves (useFitPicture; a quarter of the screen until
-            // measured); wide screens: the right-hand page, as wide as its column and as tall
-            // as the screen allows. Kept back (pictureAfterAnswer): beside the exercise its
-            // place waits empty until the answer; above it a gap would push the exercise
-            // down, so it isn't shown there.
+            // measured); wide screens: the right-hand page. Kept back (pictureAfterAnswer):
+            // beside the exercise its place waits empty until the answer; above it a gap would
+            // push the exercise down, so it isn't shown there.
             <div
               ref={pictureBox}
               className={`h-[calc(var(--app-dvh,100dvh)*0.24)] lg:order-last lg:h-auto ${
@@ -809,7 +805,7 @@ export function Step({
                 alt=""
                 unoptimized
                 preload
-                className={`illustration mx-auto size-full object-contain transition-opacity duration-500 lg:h-auto lg:max-h-[calc(100dvh-14rem)] ${
+                className={`illustration mx-auto size-full object-contain transition-opacity duration-500 lg:h-auto lg:max-h-[calc(100dvh-14rem)] lg:w-auto lg:max-w-full ${
                   pictureAfterAnswer && !result ? "opacity-0" : ""
                 }`}
               />
