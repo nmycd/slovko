@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { createContext, Fragment, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { createContext, Fragment, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
 import { BookIcon, CheckIcon, ChevronDownIcon, CloseIcon, EyeIcon, EyeOffIcon } from "@/components/icons";
@@ -360,6 +360,7 @@ function TestBody({ test, course }: { test: ModelTest; course: TestPageData }) {
           </div>
         )}
       </div>
+      {started && <JumpArrow sections={shown} answers={state.answers} hidden={!!gap} />}
       {gap && <AccentKeys gap={gap} />}
       {card && <CardSheet testId={test.id} cardRef={card} onClose={() => setCard(null)} />}
     </TestContext.Provider>
@@ -660,11 +661,7 @@ function TaskRail({ scores, answers, right, total }: { scores: Score[]; answers:
     </li>
   );
   return (
-    // Narrow screens: opaque and on top, so the jump buttons beside the tasks pass under it.
-    <nav
-      aria-label={t("test.tasks")}
-      className="sticky top-24 z-20 max-h-[calc(100dvh-7rem)] overflow-y-auto bg-bg py-4 [scrollbar-width:none] min-[52rem]:bg-transparent xl:py-6"
-    >
+    <nav aria-label={t("test.tasks")} className="sticky top-24 max-h-[calc(100dvh-7rem)] overflow-y-auto py-4 [scrollbar-width:none] xl:py-6">
       <div className="mb-3 pl-4 xl:pl-6">
         <p className="hidden text-xs font-semibold tracking-wide text-muted uppercase xl:block">{t("test.score")}</p>
         <p className="leading-tight font-semibold text-brand xl:text-2xl">
@@ -773,9 +770,6 @@ function Legend({ hintsUsed }: { hintsUsed: number }) {
 
 // ------------------------------------------------------------------ sections
 
-/** Inside a task's body: back up to the task's material (null in a writing task). */
-const JumpContext = createContext<(() => void) | null>(null);
-
 function SectionCard({
   section,
   checked,
@@ -795,25 +789,9 @@ function SectionCard({
   const label = section.label ?? section.id;
   const practice = state.mode !== "exam";
   const writing = section.kind === "write";
-  const sectionEl = useRef<HTMLElement>(null);
   return (
-    <section ref={sectionEl} id={`task-${section.id}`} className="relative mt-12 scroll-mt-32">
-      {/* Long tasks on a phone: down to the first question not answered yet (each question has its way back up). */}
-      {!writing && (
-        <JumpButton
-          label={t("test.toOpen")}
-          className="top-0.5"
-          onClick={() => {
-            const el = sectionEl.current;
-            const units = sectionUnits(section);
-            const open = units.find((u) => {
-              const a = state.answers[u.key] ?? state.answers[`${u.key}:0`];
-              return a === undefined || a === "";
-            });
-            jumpTo(el?.querySelector(`[data-unit="${open?.key ?? units[0]?.key}"]`) ?? null);
-          }}
-        />
-      )}
+    // data-jump: a task the floating arrow moves within (JumpArrow), all but writing.
+    <section id={`task-${section.id}`} data-jump={writing ? undefined : section.id} className="mt-12 scroll-mt-32">
       <div className="flex items-baseline justify-between gap-4 border-b border-border pb-2">
         <h2 className="font-serif text-2xl">Úloha {label}</h2>
         <span className="text-sm font-semibold text-muted">
@@ -831,9 +809,7 @@ function SectionCard({
         </div>
       )}
       <div data-task-body className="mt-5">
-        <JumpContext.Provider value={writing ? null : () => sectionEl.current && jumpTo(taskTop(sectionEl.current))}>
-          <SectionBody section={section} checked={checked} />
-        </JumpContext.Provider>
+        <SectionBody section={section} checked={checked} />
       </div>
       {/* In an exam part the whole part is handed in at its end; checked, it shows its score. */}
       {(practice || checked) && (
@@ -922,28 +898,108 @@ function jumpTo(el: Element | null) {
 
 /**
  * A task's material (the notices, the text, the recording and its options), or, for a task
- * of items only, its heading: where the up button beside each question goes.
+ * of items only, its heading: where the arrow goes up to.
  */
-function taskTop(section: Element): Element | null {
+function taskTop(section: Element): Element {
   const first = section.querySelector("[data-task-body]")?.firstElementChild;
   return first && !first.querySelector("[data-unit]") && !first.matches("[data-unit]") ? first : section;
 }
 
 /**
- * Up beside a question, down beside a task's heading: in the margin left of the test, on
- * narrow screens. Positioned against the task's section, which is flush with the test column.
+ * Narrow screens: the margin left of the test, below the list of tasks and out to the
+ * screen's edge, is one button for the scrolling between a task's material and its
+ * questions, as a unit's rail is on the course path: a faint line down it and an arrow at
+ * its foot, which points the way. Reading a reading or listening task's material, it goes
+ * down, to the first question not answered yet (the first one once all are); among its
+ * questions, up, back to the material. Elsewhere (a writing task, the result), and while
+ * the accent keys are up, it's away. In the app it also works while the page still glides
+ * (data-scroll-tap).
+ *
+ * Where the reader is: the task under the middle of the screen below the header, measured
+ * as the page scrolls (once a frame at most); it renders only when its direction or task
+ * changes. Its top, just under the list of tasks (which sticks once scrolled to), is set
+ * as it's measured.
  */
-function JumpButton({ up, label, onClick, className = "" }: { up?: boolean; label: string; onClick: () => void; className?: string }) {
+/** The margin's button from just under the list of tasks (or the header) to the screen's foot. */
+function placeStrip(el: HTMLElement | null) {
+  if (!el) return;
+  const header = document.querySelector("[data-test-header]")?.getBoundingClientRect().bottom ?? 0;
+  const list = document.querySelector("aside nav")?.getBoundingClientRect().bottom ?? header;
+  el.style.top = `${Math.max(header, list) + 8}px`;
+}
+
+function JumpArrow({ sections, answers, hidden }: { sections: Section[]; answers: Answers; hidden: boolean }) {
+  const { t } = useApp();
+  const [at, setAt] = useState<{ id: string; up: boolean } | null>(null);
+  const strip = useRef<HTMLButtonElement>(null);
+  // Measured afresh when the part (its tasks) changes, not on every render.
+  const ids = sections.map((s) => s.id).join(" ");
+  useEffect(() => {
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      const header = document.querySelector("[data-test-header]")?.getBoundingClientRect().bottom ?? 0;
+      const line = header + (window.innerHeight - header) / 2;
+      placeStrip(strip.current);
+      const tasks = [...document.querySelectorAll<HTMLElement>("section[id^='task-']")];
+      // A task runs from its top to the next one's, so the gap between two is the first's.
+      const i = tasks.findLastIndex((el) => el.getBoundingClientRect().top <= line);
+      const task = tasks[i];
+      const id = task?.dataset.jump;
+      const next = (id && { id, up: (task.querySelector("[data-unit]")?.getBoundingClientRect().top ?? Infinity) <= line }) || null;
+      setAt((now) => (now?.id === next?.id && now?.up === next?.up ? now : next));
+    };
+    const schedule = () => {
+      if (!frame) frame = requestAnimationFrame(measure);
+    };
+    measure();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+    };
+  }, [ids]);
+
+  // Shown (again): placed before it paints.
+  const shownNow = !!at && !hidden;
+  useLayoutEffect(() => {
+    if (shownNow) placeStrip(strip.current);
+  }, [shownNow]);
+
+  const section = at && sections.find((s) => s.id === at.id);
+  if (!at || !section || hidden) return null;
+  const go = () => {
+    const el = document.getElementById(`task-${section.id}`);
+    if (!el) return;
+    if (at.up) return jumpTo(taskTop(el));
+    const units = sectionUnits(section);
+    const open = units.find((u) => {
+      const a = answers[u.key] ?? answers[`${u.key}:0`];
+      return a === undefined || a === "";
+    });
+    jumpTo(el.querySelector(`[data-unit="${open?.key ?? units[0]?.key}"]`));
+  };
+  const label = t(at.up ? "test.toTask" : "test.toOpen");
+  // From the screen's edge to the gap before the test: the page's padding (1rem), the list's
+  // column (2.75rem) and half the gap (0.375rem); line and arrow down the column's middle.
   return (
     <button
+      ref={strip}
       type="button"
-      onClick={onClick}
+      onClick={go}
       aria-label={label}
       title={label}
-      className={`absolute -left-[3.5rem] grid w-11 place-items-center min-[52rem]:hidden ${className}`}
+      data-scroll-tap
+      className="group fixed bottom-0 left-0 z-20 w-[4.125rem] rounded-r-2xl transition-colors active:bg-surface min-[52rem]:hidden"
     >
-      <span className="grid size-8 place-items-center rounded-full border border-border bg-bg text-muted active:bg-surface-2">
-        <ChevronDownIcon size={18} className={up ? "rotate-180" : ""} />
+      <span aria-hidden className="absolute top-0 bottom-[calc(var(--safe-bottom,0px)+2.75rem)] left-[2.375rem] w-0.5 -translate-x-1/2 rounded-full bg-border" />
+      <span
+        aria-hidden
+        className="absolute bottom-[calc(var(--safe-bottom,0px)+1.25rem)] left-[2.375rem] grid size-9 -translate-x-1/2 place-items-center rounded-full border border-border-strong bg-bg text-brand group-active:bg-surface-2"
+      >
+        <ChevronDownIcon size={20} className={`transition-transform duration-200 ${at.up ? "rotate-180" : ""}`} />
       </span>
     </button>
   );
@@ -985,7 +1041,6 @@ function Item({
 }) {
   const { state, toggleHint, markHint, exam } = useTest();
   const { t } = useApp();
-  const toTask = useContext(JumpContext);
   const example = n === null;
   const key = unit ?? hintKey;
   return (
@@ -993,9 +1048,6 @@ function Item({
       data-unit={example ? undefined : key}
       className={`flex gap-3 border-t border-border py-4 first:border-t-0 ${example ? "opacity-70" : ""}`}
     >
-      {/* Placed against the task (the nearest positioned box), so it lines up in the margin however
-          deep the list sits (some lists are inside a card); its height is the item's own. */}
-      {toTask && !example && <JumpButton up label={t("test.toTask")} className="-mt-1" onClick={toTask} />}
       <span className="w-6 shrink-0 pt-1 text-right text-sm font-semibold text-muted sm:w-8">{example ? "" : `${n}.`}</span>
       <div className="min-w-0 flex-1">
         {example && (
