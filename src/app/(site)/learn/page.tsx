@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { CheckoutBanner } from "@/components/checkout-banner";
-import { CoursePath } from "@/components/course-path";
+import { CourseStack } from "@/components/course-stack";
 import { courseOutlines } from "@/lib/course";
 import { examsFor } from "@/lib/model-test/summaries";
 
@@ -18,7 +18,8 @@ export default function LearnPage() {
       <Suspense>
         <CheckoutBanner />
       </Suspense>
-      <CoursePath course="a1" outlines={courseOutlines("a1")} exams={examsFor("A1")} />
+      {/* With the other courses kept ready, so their tabs switch at once (course-stack.tsx). */}
+      <CourseStack course="a1" outlines={courseOutlines("a1")} exams={examsFor("A1")} />
     </>
   );
 }

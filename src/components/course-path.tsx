@@ -122,20 +122,16 @@ function glideTo(top: number) {
 
 /**
  * A course's path. `outlines` holds it in each native language (titleEn = the translated
- * title); `exams`, the course's mock exams, end it. `preview`: drawn beside the course open
- * for a sideways swipe to slide in (course-swipe.tsx), so it neither moves nor keeps the
- * page's scroll.
+ * title); `exams`, the course's mock exams, end it.
  */
 export function CoursePath({
   course: courseId,
   outlines,
   exams = [],
-  preview = false,
 }: {
   course: CourseId;
   outlines: Record<Locale, UnitOutline[]>;
   exams?: ExamSummary[];
-  preview?: boolean;
 }) {
   const { ready, progress, hasCourse, premiumKnown, authEnabled, authKnown, user, locale, dev, t } = useApp();
   const course = courseById(courseId);
@@ -143,7 +139,7 @@ export function CoursePath({
   // path once that's settled, not a free version first.
   const unlocked = hasCourse(courseId);
   const shown = ready && premiumKnown;
-  useKeptScroll(shown && !preview, course);
+  useKeptScroll(shown, course);
   // A lesson further on, picked by a Premium learner: the notice about order asks first.
   const [ahead, setAhead] = useState<string | null>(null);
   // Draft lessons (not approved yet) are on dev mode's path only, and so is a unit whose
