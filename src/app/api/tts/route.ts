@@ -111,6 +111,12 @@ export async function GET(request: Request) {
   return audio(clip, exercise !== null || word ? "public, max-age=3600" : "public, max-age=31536000, immutable");
 }
 
+// Every clip is public (nothing here depends on who asks), so the CDN may keep it as long
+// as a browser does: `cache-control` alone reaches browsers only, and without
+// `cdn-cache-control` each new learner's request ran this function and fetched the clip
+// from Supabase again. Vercel empties its cache on each deployment.
 function audio(clip: ArrayBuffer, cacheControl: string): Response {
-  return new Response(clip, { headers: { "content-type": "audio/mpeg", "cache-control": cacheControl } });
+  return new Response(clip, {
+    headers: { "content-type": "audio/mpeg", "cache-control": cacheControl, "cdn-cache-control": cacheControl },
+  });
 }
