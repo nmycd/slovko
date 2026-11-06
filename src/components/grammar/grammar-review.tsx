@@ -206,15 +206,24 @@ function LessonList({
   const { progress, hasCourse, t } = useApp();
   const listRef = useRef<HTMLDivElement>(null);
   // A long list: bring the current lesson into view inside it (not the page), unless it
-  // already is, as after picking it here.
+  // already is, as after picking it here. On phones the list sits in a closed <details>,
+  // with no height to scroll in, so again as that opens.
   useLayoutEffect(() => {
     const list = listRef.current;
-    const item = list?.querySelector<HTMLElement>("[aria-current]");
-    if (!list || !item) return;
-    const top = item.offsetTop;
-    if (top < list.scrollTop || top + item.offsetHeight > list.scrollTop + list.clientHeight) {
-      list.scrollTop = top - list.clientHeight / 3;
-    }
+    if (!list) return;
+    const reveal = () => {
+      const item = list.querySelector<HTMLElement>("[aria-current]");
+      if (!item || !list.clientHeight) return;
+      const top = item.offsetTop;
+      if (top < list.scrollTop || top + item.offsetHeight > list.scrollTop + list.clientHeight) {
+        list.scrollTop = top - list.clientHeight / 3;
+      }
+    };
+    reveal();
+    const details = list.closest("details");
+    const opened = () => details?.open && reveal();
+    details?.addEventListener("toggle", opened);
+    return () => details?.removeEventListener("toggle", opened);
   }, [current]);
 
   // It scrolls up and down only: left to overflow-x's default, iOS lets a finger drag it sideways too.
