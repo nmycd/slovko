@@ -66,10 +66,10 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   fails (the app's doesn't use it). MOBILE.md, "Setting up sign-in", step 4.
 - [ ] **Put the app in the App Store.** It's on TestFlight only (internal
   testers), so the site's "Slovko is better in the app" card says "Coming soon
-  to the App Store". Before submitting, code owes: deleting the account from
-  inside the app (guideline 5.1.1(v); for a Sign in with Apple account also
-  revoking its Apple token), and the shell switched to the real domain (see
-  *Domain and name*). In App Store Connect → the Slovko app: description,
+  to the App Store". Before submitting, code owes: revoking a Sign in with
+  Apple account's token when it's deleted (guideline 5.1.1(v); deleting the
+  account itself is in Profile since November 2026, see *Tech debt*). The
+  shell opens slovko.eu since 2026-11-05. In App Store Connect → the Slovko app: description,
   keywords, iPhone screenshots, the support URL (`/contact`) and privacy
   policy URL (`/privacy`), the age rating questions, the App Privacy answers
   (email, progress, tester analytics, speaking answers sent to ElevenLabs for
@@ -250,8 +250,16 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   (insert only, own account, lengths and values), but nothing limits how many
   an account sends; fine for testers, worth a rate limit or a server route if
   sign-ups open. The device's outbox is shared by its tabs (the last to save
-  wins), so a tab closed while offline can lose a few events. There's no
-  self-service account deletion, so deleting a learner's data is by hand.
+  wins), so a tab closed while offline can lose a few events.
+- **Deleting an account** (Account → Delete account, since November 2026)
+  cancels a Stripe subscription, then deletes the user; every table goes with
+  it (`on delete cascade`), contact messages keep their text without the
+  account. Not done yet: revoking a Sign in with Apple account's token through
+  Apple's REST API, which guideline 5.1.1(v) also asks for. That needs the
+  authorization code from sign-in kept on the server (Supabase doesn't keep
+  Apple's refresh token) and the Apple client secret. Once the app sells
+  through In-App Purchase, the dialog must also say that Apple subscriptions
+  are cancelled in the phone's Settings, not by deleting the account.
 - **Light only.** Dark mode was dropped in the Ivory & Sage redesign, because
   the illustrations blend into a light page. Supporting dark mode would need a
   design for the pictures (a paper card behind them, say). The previous design

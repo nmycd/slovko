@@ -118,6 +118,68 @@ export function AccountPanel() {
       >
         {t("account.signOut")}
       </button>
+      <DeleteAccount />
+    </div>
+  );
+}
+
+/**
+ * Deleting the account for good (/api/account/delete): asked once more, then this device's
+ * copy of the progress and review cards goes too, so it can't sync into another account.
+ */
+function DeleteAccount() {
+  const { signOut, t } = useApp();
+  const router = useRouter();
+  const inApp = useInApp();
+  const [open, setOpen] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
+  if (!open) {
+    return (
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        className="mx-auto block text-sm font-semibold text-bad underline-offset-2 hover:underline"
+      >
+        {t("account.delete.open")}
+      </button>
+    );
+  }
+
+  async function remove() {
+    setBusy(true);
+    setError(null);
+    const res = await fetch("/api/account/delete", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ confirm: "delete" }),
+    });
+    const body = (await res.json().catch(() => ({}))) as { error?: string };
+    if (!res.ok) {
+      setBusy(false);
+      setError(body.error ?? t("common.error"));
+      return;
+    }
+    resetProgress();
+    resetReviewCards();
+    await signOut();
+    router.push(inApp ? "/login" : "/");
+  }
+
+  return (
+    <div className="card p-5">
+      <h2 className="text-lg">{t("account.delete.title")}</h2>
+      <p className="mt-1 text-muted">{t("account.delete.body")}</p>
+      <div className="mt-4 grid gap-2 sm:grid-cols-2">
+        <button type="button" disabled={busy} onClick={() => setOpen(false)} className="btn btn-ghost">
+          {t("account.delete.cancel")}
+        </button>
+        <button type="button" disabled={busy} onClick={remove} className="btn btn-bad">
+          {busy ? "…" : t("account.delete.confirm")}
+        </button>
+      </div>
+      {error && <p className="mt-3 text-sm font-bold text-bad">{error}</p>}
     </div>
   );
 }
