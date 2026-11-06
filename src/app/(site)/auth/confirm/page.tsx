@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { ConfirmEmail } from "@/components/confirm-email";
 
-export const metadata: Metadata = { title: "Confirm your email" };
+export const metadata: Metadata = { title: "Sign in" };
 
 // Where the links in Slovko's sign-in emails lead (lib/email/auth-email.ts). Opening it
 // spends nothing: the token is used only when the learner taps the button

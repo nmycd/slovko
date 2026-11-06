@@ -28,9 +28,9 @@ export const authEmailCopy: Record<Locale, AuthEmailCopy> = {
   en: {
     confirm: {
       subject: "Confirm your email for Slovko",
-      preview: "One tap, and your account is ready.",
+      preview: "Confirm your email to finish signing up.",
       heading: "Confirm your email",
-      body: "Tap the button to confirm {email}. Then your account is ready, and your first lesson is waiting.",
+      body: "Tap the button to confirm {email}.",
       button: "Confirm email",
       ignore: "If you didn't sign up for Slovko, ignore this email.",
     },
@@ -57,9 +57,9 @@ export const authEmailCopy: Record<Locale, AuthEmailCopy> = {
   uk: {
     confirm: {
       subject: "Підтвердьте пошту для Slovko",
-      preview: "Один дотик, і акаунт готовий.",
+      preview: "Підтвердьте пошту, щоб завершити реєстрацію.",
       heading: "Підтвердьте пошту",
-      body: "Натисніть кнопку, щоб підтвердити {email}. Тоді ваш акаунт буде готовий, а перший урок уже чекає.",
+      body: "Натисніть кнопку, щоб підтвердити {email}.",
       button: "Підтвердити пошту",
       ignore: "Якщо ви не реєструвалися в Slovko, просто не зважайте на цей лист.",
     },
@@ -86,9 +86,9 @@ export const authEmailCopy: Record<Locale, AuthEmailCopy> = {
   ru: {
     confirm: {
       subject: "Подтвердите почту для Slovko",
-      preview: "Одно касание, и аккаунт готов.",
+      preview: "Подтвердите почту, чтобы завершить регистрацию.",
       heading: "Подтвердите почту",
-      body: "Нажмите кнопку, чтобы подтвердить {email}. После этого ваш аккаунт будет готов, а первый урок уже ждёт.",
+      body: "Нажмите кнопку, чтобы подтвердить {email}.",
       button: "Подтвердить почту",
       ignore: "Если вы не регистрировались в Slovko, просто не обращайте внимания на это письмо.",
     },
@@ -115,9 +115,9 @@ export const authEmailCopy: Record<Locale, AuthEmailCopy> = {
   uz: {
     confirm: {
       subject: "Slovko uchun elektron pochtangizni tasdiqlang",
-      preview: "Bir bosish, va hisobingiz tayyor.",
+      preview: "Roʻyxatdan oʻtishni yakunlash uchun pochtangizni tasdiqlang.",
       heading: "Elektron pochtangizni tasdiqlang",
-      body: "{email} manzilini tasdiqlash uchun tugmani bosing. Shundan soʻng hisobingiz tayyor boʻladi, birinchi dars esa sizni kutmoqda.",
+      body: "{email} manzilini tasdiqlash uchun tugmani bosing.",
       button: "Pochtani tasdiqlash",
       ignore: "Agar Slovkoda roʻyxatdan oʻtmagan boʻlsangiz, bu xatga eʼtibor bermang.",
     },
@@ -144,9 +144,9 @@ export const authEmailCopy: Record<Locale, AuthEmailCopy> = {
   ka: {
     confirm: {
       subject: "დაადასტურეთ ელფოსტა Slovko-სთვის",
-      preview: "ერთი შეხება და ანგარიში მზადაა.",
+      preview: "დაადასტურეთ ელფოსტა რეგისტრაციის დასასრულებლად.",
       heading: "დაადასტურეთ ელფოსტა",
-      body: "დააჭირეთ ღილაკს, რომ დაადასტუროთ {email}. ამის შემდეგ ანგარიში მზად იქნება, პირველი გაკვეთილი კი უკვე გელოდებათ.",
+      body: "დააჭირეთ ღილაკს, რომ დაადასტუროთ {email}.",
       button: "ელფოსტის დადასტურება",
       ignore: "თუ Slovko-ზე არ დარეგისტრირებულხართ, ყურადღებას ნუ მიაქცევთ ამ წერილს.",
     },

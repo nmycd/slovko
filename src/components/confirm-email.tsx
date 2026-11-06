@@ -35,7 +35,6 @@ export function ConfirmEmail() {
       className="card p-6 text-center"
     >
       <h1 className="text-3xl">{t(reset ? "confirm.reset.title" : "confirm.title")}</h1>
-      <p className="mt-2 text-muted">{t(reset ? "confirm.reset.body" : "confirm.body")}</p>
       <input type="hidden" name="token_hash" value={tokenHash} />
       <input type="hidden" name="type" value={type} />
       <input type="hidden" name="next" value={params.get("next") ?? ""} />
