@@ -217,10 +217,11 @@ function LessonList({
     }
   }, [current]);
 
+  // It scrolls up and down only: left to overflow-x's default, iOS lets a finger drag it sideways too.
   return (
     <div
       ref={listRef}
-      className="relative space-y-6 overflow-y-auto pb-6 max-lg:max-h-[calc(var(--app-dvh,100dvh)*0.5)] lg:sticky lg:top-4 lg:max-h-[calc(100dvh-2rem)] lg:pt-8"
+      className="relative space-y-6 overflow-x-hidden overflow-y-auto pb-6 max-lg:max-h-[calc(var(--app-dvh,100dvh)*0.5)] lg:sticky lg:top-4 lg:max-h-[calc(100dvh-2rem)] lg:pt-8"
     >
       {courses.map((c) => {
         const open = isOpen(c.id);
