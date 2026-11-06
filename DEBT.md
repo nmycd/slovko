@@ -171,6 +171,17 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   in test mode there. Move to Vercel Pro (about $20 a month) or a small droplet
   (about $6 a month, `next start` behind Caddy) before switching on live
   payments.
+- [ ] **Move Supabase and the functions to Frankfurt.** The database, sign-in
+  and audio are in Oregon (us-west-2) and the functions in Virginia (`iad1`),
+  while learners are in Slovakia: a browser's request to Supabase takes about
+  210 ms from Bratislava, and would take 30–50 ms from Frankfurt. EU personal
+  data also sits in the US. Supabase can't change a project's region, so it's
+  a new project in eu-central-1 and a migration, with `fra1` for Vercel in the
+  same switch. Everyone is signed out once, and sign-ups pause for about 20
+  minutes. The plan, what moves, the owner's checkpoints, rollback and the
+  measurements: [MIGRATION.md](MIGRATION.md) (2026-11-06; nothing moved yet,
+  waiting for the owner's decision). Leaving Hobby for a droplet instead
+  would mean picking a Frankfurt one.
 - [ ] **Stripe live mode:** live keys and prices, plus a live webhook endpoint
   and its secret, all set on the production host. The single courses need live
   one-time prices with the same lookup keys as in test mode (`course_a1`,
