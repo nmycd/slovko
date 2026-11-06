@@ -358,7 +358,7 @@ export const a2Mock1: ModelTest = {
             { sk: "Ak chcete ísť s nami, prihláste sa na vrátnici do štvrtka." },
           ],
           items: [
-            { sentence: "Kedy bude kuchyňa zatvorená?", before: "V", after: ".", answers: ["stredu"], rule: DAYS },
+            { sentence: "V ktorý deň bude kuchyňa zatvorená?", before: "V", after: ".", answers: ["stredu"], rule: DAYS },
             { sentence: "Dokedy sa musíte prihlásiť na výlet?", before: "Do", after: ".", answers: ["štvrtka"], rule: "a2-u5-l17#grammar-genitive-time" },
           ],
         },

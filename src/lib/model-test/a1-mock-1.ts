@@ -266,7 +266,7 @@ export const a1Mock1: ModelTest = {
             { sk: "Lucia a Tomáš prídu tiež. Ahoj!", who: "Marek" },
           ],
           items: [
-            { sentence: "Kedy varí Marek večeru?", before: "V", after: ".", answers: ["sobotu"], example: true },
+            { sentence: "V ktorý deň varí Marek večeru?", before: "V", after: ".", answers: ["sobotu"], example: true },
             {
               sentence: "O koľkej sa začína večera?",
               before: "O",
@@ -304,7 +304,7 @@ export const a1Mock1: ModelTest = {
             { sk: "Teším sa na vás.", who: "Pani Horváthová", voice: "second" },
           ],
           items: [
-            { sentence: "Kedy bude skúška?", before: "V", after: ".", answers: ["stredu"], rule: DAYS },
+            { sentence: "V ktorý deň bude skúška?", before: "V", after: ".", answers: ["stredu"], rule: DAYS },
             { sentence: "Na ktorom poschodí je skúška?", before: "Na", after: "poschodí.", answers: ["treťom", "3."], rule: DATES },
           ],
         },

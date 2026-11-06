@@ -352,7 +352,7 @@ export const a2Mock3: ModelTest = {
             { sk: "Po stretnutí pôjdeme spolu do knižnice." },
           ],
           items: [
-            { sentence: "Kedy bude stretnutie?", before: "V", after: ".", answers: ["pondelok"], rule: DAYS },
+            { sentence: "V ktorý deň bude stretnutie?", before: "V", after: ".", answers: ["pondelok"], rule: DAYS },
             { sentence: "Čo si máte priniesť okrem pasu?", before: "Jednu", after: ".", answers: ["fotku", "fotografiu"], rule: "u5-l2#grammar-accusative-object-case" },
           ],
         },
