@@ -896,9 +896,11 @@ function Footer({
   const [word] = useState(() => praise[Math.floor(Math.random() * praise.length)]);
   const [ruleOpen, setRuleOpen] = useState(false);
   // The exercise bars have a strip of their own below the footer, the same in every
-  // state, so a long answer or explanation never moves or squeezes them.
+  // state, so a long answer or explanation never moves or squeezes them. Nothing in it
+  // selects: a long press before a slide along the bars (bar-swipe.ts) would otherwise
+  // start iOS's text selection there.
   const navStrip = nav && (
-    <div className="border-t border-border bg-bg">
+    <div className="border-t border-border bg-bg select-none [-webkit-touch-callout:none]">
       <div className={`mx-auto py-1 sm:py-1.5 ${frame}`}>{nav}</div>
     </div>
   );
