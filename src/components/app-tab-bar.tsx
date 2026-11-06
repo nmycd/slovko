@@ -2,17 +2,12 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useSyncExternalStore } from "react";
+import { useEffect } from "react";
 import { useApp } from "@/components/app-provider";
 import { HomeIcon, PencilIcon, RepeatIcon, UserIcon } from "@/components/icons";
 import { useBareInApp, useInApp } from "@/lib/app-screens";
-import { courses } from "@/lib/course/courses";
 import type { MessageKey } from "@/lib/i18n";
-import { createStore } from "@/lib/store";
-
-// The course path the learner was last on, so Learn brings them back to it (A2, say),
-// lessons in between included.
-const lastPath = createStore("/learn");
+import { rememberCoursePath, useCoursePath } from "@/lib/last-path";
 
 type Tab = { href: string; label: MessageKey; icon: React.ReactNode; active: (path: string) => boolean };
 
@@ -27,10 +22,11 @@ export function AppTabBar() {
   // Not on sign-in: signed out, every tab leads back to it (src/proxy.ts).
   const bare = useBareInApp();
   const { t } = useApp();
-  const learnPath = useSyncExternalStore(lastPath.subscribe, lastPath.get, lastPath.get);
-  useEffect(() => {
-    if (courses.some((c) => c.path === pathname)) lastPath.set(pathname);
-  }, [pathname]);
+  // Learn brings them back to the course they were last on (A2, say), lessons in between
+  // included. Noted here, on every page of the site (in a browser too, for the way back
+  // from review and practice).
+  const learnPath = useCoursePath();
+  useEffect(() => rememberCoursePath(pathname), [pathname]);
   if (!inApp || bare) return null;
 
   const tabs: Tab[] = [

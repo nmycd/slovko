@@ -47,17 +47,26 @@ type NodeState = "done" | "current" | "open" | "ahead" | "locked";
 const scrollKey = (course: Course) => (course.id === "a1" ? "slovko:learn-scroll" : `slovko:learn-scroll:${course.id}`);
 
 /**
- * The path keeps its place in the tab: back from a lesson, a review or a word looked
- * up, it opens where the learner left it rather than at the top (those exits navigate
- * with `scroll: false`). The position is saved as they scroll and put back before the
- * page paints, once the cards above the path are in.
+ * The path keeps its place in the tab: however the learner comes back (a lesson's or a
+ * mock exam's ×, a review, a word looked up, the app's Learn tab, a course's tab, Back),
+ * it opens where they left it rather than at the top. The position is saved as they
+ * scroll and put back before the page paints, once the cards above the path are in.
  */
 function useKeptScroll(ready: boolean, course: Course) {
   useLayoutEffect(() => {
     if (!ready) return;
+    let frame = 0;
     try {
       const saved = Number(sessionStorage.getItem(scrollKey(course)));
-      if (saved > 0) window.scrollTo({ top: saved, behavior: "instant" });
+      const restore = () => window.scrollTo({ top: saved, behavior: "instant" });
+      if (saved > 0) {
+        restore();
+        // A link without `scroll={false}` has Next scroll the page it opens to the top, after
+        // this (its own layout effect runs later): put the place back once more, before paint.
+        frame = requestAnimationFrame(() => {
+          if (Math.abs(window.scrollY - saved) > 1) restore();
+        });
+      }
     } catch {}
     // At most once a frame (scroll events come no faster), and cheap: a short string in
     // the tab's own storage. Not the next page's scroll once the address has moved on.
@@ -68,7 +77,10 @@ function useKeptScroll(ready: boolean, course: Course) {
       } catch {}
     };
     window.addEventListener("scroll", save, { passive: true });
-    return () => window.removeEventListener("scroll", save);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", save);
+    };
   }, [ready, course]);
 }
 

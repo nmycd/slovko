@@ -17,6 +17,7 @@ import { courseOf, courseOpen } from "@/lib/course/courses";
 import type { Exercise } from "@/lib/course/types";
 import type { Translate } from "@/lib/i18n";
 import { pickPractice, type LessonOrder, type PracticeItem, type PracticeKind } from "@/lib/practice";
+import { useCoursePath } from "@/lib/last-path";
 
 const frame = "max-w-3xl px-4";
 
@@ -65,6 +66,8 @@ function Session({
 }) {
   const router = useRouter();
   const { progress, dev, staff, locale, t } = useApp();
+  // Back to the course they were last on, where they left it (lib/last-path).
+  const back = useCoursePath();
   // The courses this learner can see (a course not launched yet is for its early access only).
   const [cards] = useState(() =>
     pickPractice(
@@ -107,7 +110,7 @@ function Session({
       <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>
         <div className="flex items-center gap-3">
           {/* Back to the path where the learner left it (useKeptScroll in course-path). */}
-          <Link href="/learn" scroll={false} aria-label={t("lesson.quit")} data-back className="shrink-0 text-muted hover:text-text">
+          <Link href={back} scroll={false} aria-label={t("lesson.quit")} data-back className="shrink-0 text-muted hover:text-text">
             <CloseIcon size={28} />
           </Link>
           <p className="min-w-0 flex-1 truncate font-serif text-lg">{title}</p>
@@ -138,7 +141,7 @@ function Session({
                 label: t("practice.cantSpeak"),
                 onSkip: () => {
                   log(null);
-                  router.push("/learn", { scroll: false });
+                  router.push(back, { scroll: false });
                 },
               }
             : undefined
@@ -160,12 +163,13 @@ function Session({
 }
 
 function Nothing({ kind, t }: { kind: PracticeKind; t: Translate }) {
+  const back = useCoursePath();
   const Icon = kind === "writing" ? PencilIcon : MicIcon;
   return (
     <Screen>
       <Icon size={72} className="text-muted" />
       <p className="text-lg text-muted">{t("practice.empty")}</p>
-      <Link href="/learn" scroll={false} className="btn w-full">
+      <Link href={back} scroll={false} className="btn w-full">
         {t("review.back")}
       </Link>
     </Screen>
@@ -185,6 +189,7 @@ function Done({
   onAgain: () => void;
   t: Translate;
 }) {
+  const back = useCoursePath();
   const Icon = kind === "writing" ? PencilIcon : MicIcon;
   return (
     <Screen>
@@ -206,7 +211,7 @@ function Done({
       <button type="button" onClick={onAgain} className="btn w-full">
         {t("practice.again")}
       </button>
-      <Link href="/learn" scroll={false} className="btn btn-ghost w-full">
+      <Link href={back} scroll={false} className="btn btn-ghost w-full">
         {t("review.back")}
       </Link>
     </Screen>

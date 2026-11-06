@@ -28,6 +28,7 @@ import {
   type SessionCard,
 } from "@/lib/review/session";
 import { addRecallCards, getReviewCards, loadReviewDeck, recordAnswer, useReviewDeck } from "@/lib/review/store";
+import { useCoursePath } from "@/lib/last-path";
 
 /**
  * XP for finishing a session, earned only when it was worth something: at least half
@@ -63,6 +64,8 @@ type Item = { index: number; key: string; retry: boolean };
 
 function Session({ deck }: { deck: ReviewItem[] }) {
   const { t, locale, earnXp } = useApp();
+  // Back to the course they were last on, where they left it (lib/last-path).
+  const back = useCoursePath();
   const items = useMemo(() => new Map(deck.map((item) => [item.id, item])), [deck]);
   const [startedAt] = useState(() => Date.now());
   const [cards] = useState(() => buildSession(deck, getReviewCards(), startedAt));
@@ -162,7 +165,7 @@ function Session({ deck }: { deck: ReviewItem[] }) {
     <div className="flex min-h-dvh flex-col">
       <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>
         <div className="flex items-center gap-3">
-          <Link href="/learn" scroll={false} aria-label={t("lesson.quit")} data-back className="shrink-0 text-muted hover:text-text">
+          <Link href={back} scroll={false} aria-label={t("lesson.quit")} data-back className="shrink-0 text-muted hover:text-text">
             <CloseIcon size={28} />
           </Link>
           <p className="min-w-0 flex-1 truncate font-serif text-lg">{t("review.title")}</p>
@@ -248,6 +251,7 @@ function exerciseFor(
 }
 
 function NothingDue({ t, locale }: { t: Translate; locale: Locale }) {
+  const back = useCoursePath();
   const [now] = useState(() => Date.now());
   const next = nextDue(getReviewCards(), now);
   return (
@@ -259,7 +263,7 @@ function NothingDue({ t, locale }: { t: Translate; locale: Locale }) {
           {next ? t("review.nextAt", { when: formatWhen(next, now, locale) }) : t("review.emptyDeck")}
         </p>
       </div>
-      <Link href="/learn" scroll={false} className="btn w-full">
+      <Link href={back} scroll={false} className="btn w-full">
         {t("review.back")}
       </Link>
     </Screen>
@@ -280,6 +284,7 @@ function Done({
   saturated: boolean;
   t: Translate;
 }) {
+  const back = useCoursePath();
   return (
     <Screen>
       <RewindIcon size={80} className="animate-pop text-gold" />
@@ -301,7 +306,7 @@ function Done({
           {t(saturated && right / total >= PASS ? "review.noXp.known" : "review.noXp.score")}
         </p>
       )}
-      <Link href="/learn" scroll={false} className="btn w-full">
+      <Link href={back} scroll={false} className="btn w-full">
         {t("review.back")}
       </Link>
     </Screen>
