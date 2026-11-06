@@ -7,7 +7,7 @@ import { useApp } from "@/components/app-provider";
 import { BookIcon, CheckIcon, CloseIcon, EyeIcon, EyeOffIcon } from "@/components/icons";
 import { useStripeShown } from "@/lib/app-screens";
 import { Ghost, GlossWord, glossRuns } from "@/components/lesson/exercises";
-import { Step } from "@/components/lesson/lesson-player";
+import { PICTURE_FRAME, Step } from "@/components/lesson/lesson-player";
 import { playSlovak, stopSlovak, useSlovakPlaying, type Clip } from "@/lib/audio";
 import { stripMarkup } from "@/lib/course/helpers";
 import { courses, isCourseId } from "@/lib/course/courses";
@@ -2427,7 +2427,7 @@ function CardSheet({ testId, cardRef, onClose }: { testId: string; cardRef: Ref;
   }
   const { card, place: where, picture } = found;
   // As the lesson's own look-up: a card with a picture gets the wide frame, the picture beside it.
-  const frame = picture ? "max-w-6xl px-4 lg:px-8" : "max-w-3xl px-4";
+  const frame = picture ? PICTURE_FRAME : "max-w-3xl px-4";
 
   return createPortal(
     <div

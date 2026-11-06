@@ -9,7 +9,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, CheckIcon, CloseIcon, RewindIcon } from "@/components/icons";
 import type { Answer, Resolution } from "@/components/lesson/exercises";
-import { Screen, Stat, Step } from "@/components/lesson/lesson-player";
+import { PICTURE_FRAME, Screen, Stat, Step } from "@/components/lesson/lesson-player";
 import { VolumeSlider } from "@/components/lesson/volume-slider";
 import { formatWhen } from "@/components/review/when";
 import { useRun, useShownClock } from "@/lib/analytics";
@@ -108,7 +108,7 @@ function Session({ deck }: { deck: ReviewItem[] }) {
     }
   }, [cards, items, pictures]);
   // With pictures, the wider frame lessons with pictures use (see the lesson player).
-  const frame = pictures.length ? "max-w-6xl px-4 lg:px-8" : "max-w-3xl px-4";
+  const frame = pictures.length ? PICTURE_FRAME : "max-w-3xl px-4";
 
   /** The exercise a queue item asks, in the learner's language. */
   function shownExercise(at: Item): Exercise {

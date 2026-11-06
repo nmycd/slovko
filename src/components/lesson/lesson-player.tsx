@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
+import { useFitPicture } from "@/components/lesson/fit-picture";
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
 import { UnlockButtons } from "@/components/checkout";
@@ -420,7 +421,7 @@ function Player({
   // picture shows the exercise on the left and the picture on the right; steps
   // without one stay centred.
   const book = Object.keys(pictures).length > 0;
-  const frame = book ? "max-w-6xl px-4 lg:px-8" : "max-w-3xl px-4";
+  const frame = book ? PICTURE_FRAME : "max-w-3xl px-4";
 
   const done = courseLessonIds.filter((id) => progress.completed[id]).length;
   const coursePct = Math.round((done / courseLessonIds.length) * 100);
@@ -555,7 +556,7 @@ function PointedCardSheet({ data, cardRef, onClose }: { data: TestCourseData; ca
   const place = usePlace(data, cardRef);
   const { card: cards, place: where, picture } = data.cards[cardRef];
   const card = cards[locale];
-  const frame = picture ? "max-w-6xl px-4 lg:px-8" : "max-w-3xl px-4";
+  const frame = picture ? PICTURE_FRAME : "max-w-3xl px-4";
 
   // Enter and Escape close it, not the lesson behind (where Enter continues).
   useEffect(() => {
@@ -607,6 +608,12 @@ function PointedCardSheet({ data, cardRef, onClose }: { data: TestCourseData; ca
 }
 
 /** One exercise: owns its answer, word tiles and result. Remounted per queue item. Also used by reviews. */
+/**
+ * The header's and footer's frame around steps with a picture: as wide as the step itself
+ * (Step), whose picture takes what the exercise beside it leaves on wide screens.
+ */
+export const PICTURE_FRAME = "max-w-6xl px-4 lg:max-w-[90rem] lg:px-8";
+
 export function Step({
   exercise: ex,
   lessonId,
@@ -652,6 +659,10 @@ export function Step({
   onNext: () => void;
 }) {
   const { t } = useApp();
+  // Narrow screens: the picture takes the room the exercise leaves (fit-picture.ts).
+  const stage = useRef<HTMLDivElement>(null);
+  const pictureBox = useRef<HTMLDivElement>(null);
+  useFitPicture(stage, pictureBox, illustration ? illustration.height / illustration.width : null);
   const [answer, setAnswer] = useState<Answer>(initial?.answer ?? null);
   const [result, setResult] = useState<Resolution | null>(initial?.result ?? null);
   const [tiles] = useState(() =>
@@ -768,32 +779,41 @@ export function Step({
       {/* Centred by a flex column, not by the grid's own content-center: WebKit (iPhone
           Safari, the app) centres a grid that is a flex item against the wrong height and
           pushes the exercise down into the footer. */}
-      <div className="flex w-full flex-1 flex-col justify-center py-4 sm:py-8">
+      <div ref={stage} className="flex w-full flex-1 flex-col justify-center py-4 sm:py-8">
         <div
           className={`mx-auto w-full ${
             illustration
-              ? "grid max-w-6xl items-center gap-6 px-4 lg:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] lg:gap-x-16 lg:px-8"
+              ? "grid max-w-6xl items-center gap-6 px-4 lg:max-w-[90rem] lg:grid-cols-[minmax(0,34rem)_minmax(0,1fr)] lg:gap-x-16 lg:px-8"
               : "max-w-2xl px-4"
           }`}
         >
           {illustration && (
-            // Decorative: the exercise's own text says what it shows. Phones: small, above
-            // the exercise; wide screens: the right-hand page.
-            // Already sized and compressed for the web (render-plan.ts), so served as is:
-            // the same URL the lesson preloads, straight from the cache.
-            <Image
-              src={illustration.src}
-              width={illustration.width}
-              height={illustration.height}
-              alt=""
-              unoptimized
-              preload
-              className={`illustration mx-auto h-auto max-h-[calc(var(--app-dvh,100dvh)*0.24)] w-auto max-w-full transition-opacity duration-500 lg:order-last lg:max-h-[calc(100dvh-14rem)] ${
-                // Kept back: beside the exercise its place waits empty until the answer; above
-                // it (narrow screens) a gap would push the exercise down, so it isn't shown.
-                pictureAfterAnswer ? `max-lg:hidden ${result ? "" : "opacity-0"}` : ""
+            // Decorative: the exercise's own text says what it shows. Narrow screens: above the
+            // exercise, in all the room it leaves (useFitPicture; a quarter of the screen until
+            // measured); wide screens: the right-hand page, as wide as its column and as tall
+            // as the screen allows. Kept back (pictureAfterAnswer): beside the exercise its
+            // place waits empty until the answer; above it a gap would push the exercise
+            // down, so it isn't shown there.
+            <div
+              ref={pictureBox}
+              className={`h-[calc(var(--app-dvh,100dvh)*0.24)] lg:order-last lg:h-auto ${
+                pictureAfterAnswer ? "max-lg:hidden" : ""
               }`}
-            />
+            >
+              {/* Already sized and compressed for the web (render-plan.ts), so served as is:
+                  the same URL the lesson preloads, straight from the cache. */}
+              <Image
+                src={illustration.src}
+                width={illustration.width}
+                height={illustration.height}
+                alt=""
+                unoptimized
+                preload
+                className={`illustration mx-auto size-full object-contain transition-opacity duration-500 lg:h-auto lg:max-h-[calc(100dvh-14rem)] ${
+                  pictureAfterAnswer && !result ? "opacity-0" : ""
+                }`}
+              />
+            </div>
           )}
           <div className="min-w-0">
             {ex.type === "intro" && <IntroView exercise={ex} />}
