@@ -7,6 +7,7 @@ import { ShellGate } from "@/components/shell-gate";
 import { AppNudge } from "@/components/app-nudge";
 import { AppViewport } from "@/components/app-viewport";
 import { ScrollTaps } from "@/components/scroll-taps";
+import { SwipeBack } from "@/components/swipe-back";
 import { launchScreenMedia, launchScreens, launchScreenUrl } from "@/lib/launch-screens";
 import { APP_BOOT_SCRIPT, appStoreId } from "@/lib/platform";
 import "./globals.css";
@@ -87,6 +88,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <ServiceWorker />
         <AppViewport />
         <ScrollTaps />
+        <SwipeBack />
       </body>
     </html>
   );

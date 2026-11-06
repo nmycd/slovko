@@ -95,6 +95,7 @@ export function GrammarFrame({
             href={course.path}
             scroll={false}
             aria-label={t("grammar.close")}
+            data-back
             className="shrink-0 text-muted hover:text-text"
           >
             <CloseIcon size={28} />

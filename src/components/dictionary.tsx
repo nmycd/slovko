@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo } from "react";
 import { useApp } from "@/components/app-provider";
 import { SearchIcon } from "@/components/icons";
@@ -22,6 +22,7 @@ import {
 export function Dictionary({ className = "" }: { className?: string }) {
   const { locale, authEnabled, authKnown, user, dev, staff, t } = useApp();
   const router = useRouter();
+  const pathname = usePathname();
   const query = useDictionaryQuery();
   const all = useDictionaryEntries();
   // Every course's entries; the box searches those the learner can see, and names the
@@ -37,11 +38,12 @@ export function Dictionary({ className = "" }: { className?: string }) {
   useEffect(() => {
     if (query && !entries) loadDictionary();
   }, [query, entries]);
-  // A result opens its intro card on its own (the lesson player's look-up); lessons
-  // need an account, so signed-out visitors sign in first and come back.
+  // A result opens its intro card on its own (the lesson player's look-up), which leads
+  // back to this page (`from`: a course's path, or the app's Practice tab); lessons need
+  // an account, so signed-out visitors sign in first and come back.
   const signedOut = authEnabled && authKnown && !user;
   const hrefFor = (entry: DictionaryEntry) => {
-    const card = `/lesson/${entry.lessonId}?card=${entry.card}`;
+    const card = `/lesson/${entry.lessonId}?card=${entry.card}&from=${encodeURIComponent(pathname)}`;
     return signedOut ? `/login?next=${encodeURIComponent(card)}` : card;
   };
 

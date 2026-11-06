@@ -225,7 +225,13 @@ export function LessonPlayer(props: PlayerProps) {
   // (bfcacheId) and by the card a dictionary result asks for.
   const card = search.get("card");
   return (
-    <Player key={`${lessonId}:${router.bfcacheId}:${card}`} {...props} card={card} step={search.get("step")} />
+    <Player
+      key={`${lessonId}:${router.bfcacheId}:${card}`}
+      {...props}
+      card={card}
+      from={search.get("from")}
+      step={search.get("step")}
+    />
   );
 }
 
@@ -241,9 +247,9 @@ function startStep(exercises: Exercise[], param: string | null, dev: boolean): n
 }
 
 /**
- * `?card=<exercise id>`, from the dictionary on /learn: just that teaching card, then
- * back to /learn. Its place in the lesson; null for a normal run (or if that exercise
- * isn't a teaching card).
+ * `?card=<exercise id>`, from the dictionary: just that teaching card, then back to the
+ * page the dictionary was on (`?from=`: a course's path, or the app's Practice tab). Its
+ * place in the lesson; null for a normal run (or if that exercise isn't a teaching card).
  */
 function lookUpCard(exercises: Exercise[], param: string | null): number | null {
   const card = exercises.findIndex((ex) => ex.id === param);
@@ -261,8 +267,9 @@ function Player({
   courseLessonIds,
   pointers,
   card,
+  from,
   step,
-}: PlayerProps & { card: string | null; step: string | null }) {
+}: PlayerProps & { card: string | null; from: string | null; step: string | null }) {
   // A card a reading text's word points at, open over the lesson.
   const [openCard, setOpenCard] = useState<Ref | null>(null);
   const wordPointers = useMemo(() => (pointers ? { data: pointers, openCard: setOpenCard } : null), [pointers]);
@@ -290,6 +297,9 @@ function Player({
   const [pos, setPos] = useState(() => startStep(lesson.exercises, step, dev));
   // Looking a word up: one card, open in any unit (its word and meaning already show in the search).
   const lookUp = lookUpCard(lesson.exercises, card);
+  // Where the lesson's exits lead: a looked-up card goes back to the dictionary's page (only
+  // one of the site's own /learn pages); anything else, the course's path.
+  const exit = lookUp !== null && from && /^\/learn(\/[a-z-]+)?$/.test(from) ? from : course.path;
   const [phase, setPhase] = useState<Phase>(() =>
     lookUp === null && premiumUnit && !hasCourse(courseId) && !unlockAllLessons ? "paywall" : "playing",
   );
@@ -425,10 +435,12 @@ function Player({
     <div className="flex min-h-dvh flex-col" {...barSwipe}>
       <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>
         <div className="flex items-center gap-3">
+          {/* data-back: the app's swipe to the right presses it too (swipe-back.tsx). */}
           <Link
-            href={course.path}
+            href={exit}
             scroll={false}
             aria-label={t("lesson.quit")}
+            data-back
             className="shrink-0 text-muted hover:text-text"
             onClick={(e) => {
               if (pos > 0 && !confirm(t("lesson.quitConfirm"))) e.preventDefault();
@@ -480,7 +492,7 @@ function Player({
           onNext={() => {
             // Back to the dictionary with an empty search box.
             setDictionaryQuery("");
-            router.push(course.path, { scroll: false });
+            router.push(exit, { scroll: false });
           }}
         />
       ) : (

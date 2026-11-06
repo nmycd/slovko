@@ -107,7 +107,7 @@ function Session({
       <header className={`mx-auto w-full pt-3 sm:pt-5 ${frame}`}>
         <div className="flex items-center gap-3">
           {/* Back to the path where the learner left it (useKeptScroll in course-path). */}
-          <Link href="/learn" scroll={false} aria-label={t("lesson.quit")} className="shrink-0 text-muted hover:text-text">
+          <Link href="/learn" scroll={false} aria-label={t("lesson.quit")} data-back className="shrink-0 text-muted hover:text-text">
             <CloseIcon size={28} />
           </Link>
           <p className="min-w-0 flex-1 truncate font-serif text-lg">{title}</p>

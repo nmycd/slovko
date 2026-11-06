@@ -274,10 +274,13 @@ function TestBody({ test, course }: { test: ModelTest; course: TestPageData }) {
       <div className="min-h-dvh pb-28">
         <header data-test-header className="sticky top-[var(--safe-top,0px)] z-30 border-b border-border bg-bg">
           <div className={`flex items-center gap-3 pt-3 pb-2 ${FRAME}`}>
+            {/* The app's swipe to the right (swipe-back.tsx) closes a test from its first screen
+                only: under way, it leaves the test alone. */}
             <Link
               href={pathOf(test)}
               scroll={false}
               aria-label={t("test.close")}
+              data-back={parts && !mode ? "" : "off"}
               className="shrink-0 text-muted hover:text-text"
             >
               <CloseIcon size={28} />

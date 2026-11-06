@@ -408,6 +408,7 @@ export function GlossWord({ text, meaning }: { text: string; meaning: string }) 
       ref={word}
       tabIndex={0}
       aria-describedby={id}
+      data-swipe-dismiss
       onPointerEnter={(e) => {
         if (e.pointerType !== "mouse") return;
         place();
