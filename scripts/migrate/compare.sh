@@ -2,6 +2,8 @@
 # Row counts of everything that moves to the new Supabase project (MIGRATION.md): every
 # table in public, auth.users and auth.identities, the audio bucket's objects and bytes,
 # and the pg_cron jobs, on the old project and the new one side by side. Read-only.
+# The audio rows count only the clips copy-storage.ts copies: not tiles/, and of
+# tile-styles/ only the style lessons play (LESSON_TILE_STYLE in src/lib/course/helpers.ts).
 #
 #   scripts/migrate/compare.sh            # both projects; exits 1 if any count differs
 #   scripts/migrate/compare.sh new        # only one side: old or new
@@ -18,17 +20,23 @@ PSQL="$(command -v psql || echo /opt/homebrew/opt/libpq/bin/psql)"
 [[ -f "$ENV_FILE" ]] || { echo "$ENV_FILE not found" >&2; exit 2; }
 
 get() { grep -E "^$1=" "$ENV_FILE" | head -1 | cut -d= -f2-; }
+# The tile style lessons play; empty when it's null, and then no tile-styles/ clip counts.
+STYLE="$(grep -E '^export const LESSON_TILE_STYLE' "$(dirname "$0")/../../src/lib/course/helpers.ts" | grep -oE '"[a-z0-9]+"' | tr -d '"' || true)"
 
 read -r -d '' COUNTS <<'SQL' || true
+with played as (
+  select metadata from storage.objects
+  where bucket_id = 'tts' and name not like 'tiles/%'
+    and (name not like 'tile-styles/%' or name like 'tile-styles/' || :'style' || '/%'))
 select table_schema || '.' || table_name,
        (xpath('/row/n/text()', query_to_xml(format('select count(*) as n from %I.%I', table_schema, table_name), false, true, '')))[1]::text
 from information_schema.tables
 where table_type = 'BASE TABLE'
   and (table_schema = 'public' or (table_schema = 'auth' and table_name in ('users', 'identities')))
 union all
-select 'storage: tts objects', count(*)::text from storage.objects where bucket_id = 'tts'
+select 'storage: tts objects played', count(*)::text from played
 union all
-select 'storage: tts bytes', coalesce(sum((metadata ->> 'size')::bigint), 0)::text from storage.objects where bucket_id = 'tts'
+select 'storage: tts bytes played', coalesce(sum((metadata ->> 'size')::bigint), 0)::text from played
 union all
 select 'cron jobs', case when to_regclass('cron.job') is null then 'none'
   else coalesce((xpath('/row/n/text()', query_to_xml('select string_agg(jobname || '' '' || schedule, '', '' order by jobname) as n from cron.job', false, true, '')))[1]::text, 'none') end
@@ -42,7 +50,8 @@ count() { # $1 = OLD or NEW: "name|count" lines
   [[ -n "$url" && -n "$password" ]] || { echo "$1_DB_URL or $1_DB_PASSWORD is empty in $ENV_FILE" >&2; exit 2; }
   url="${url/:\[YOUR-PASSWORD\]/}"
   [[ "$url" == *"?"* ]] || url="$url?sslmode=require"
-  PGPASSWORD="$password" "$PSQL" "$url" -X -A -t -F '|' -v ON_ERROR_STOP=1 -c "$COUNTS"
+  # On stdin rather than -c, so that psql fills in :'style'.
+  PGPASSWORD="$password" "$PSQL" "$url" -X -A -t -F '|' -v ON_ERROR_STOP=1 -v style="$STYLE" <<<"$COUNTS"
 }
 
 case "${1:-both}" in

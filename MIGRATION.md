@@ -10,7 +10,7 @@ from DEBT.md.
 - **2026-11-06, preparation started.** The owner said go (checkpoint A) and
   made the new project, `lmscciqhxwtfdyvymios`. Its database address is in
   AWS's eu-central-1 range. It runs Postgres 17.11, like the old one.
-- Done: 1.1, 1.2, 1.3 and 1.4. Checkpoint B was given the same day.
+- Done: 1.1, 1.2, 1.3, 1.4 and 1.6. Checkpoint B was given the same day.
 - **What the live project holds** (read-only, 2026-11-06):
   - *Schema:* `public` matches what migrations 0001–0010 build, exactly. A
     `pg_dump --schema-only` of each was compared: 401 lines, 92 tables,
@@ -46,9 +46,23 @@ from DEBT.md.
     project's 1 GB of storage, and downloading it uses 836 MB of the old
     project's 5 GB monthly egress.
 - **The new project now** has migrations 0001–0010: the same tables, the
-  `auth.users` trigger, the cron job and the empty private `tts` bucket.
-- **Next:** the owner's settings (1.5), and the audio copy (1.6) on the
-  owner's word.
+  `auth.users` trigger, the cron job, and the private `tts` bucket with the
+  audio.
+- **The audio copy (1.6)** ran 2026-11-06 from 21:10 to 23:28 UTC: 26,997
+  files, 836.4 MB, none failed, in 2 h 18 min (about 3.3 files a second).
+  Checked three ways:
+  - Another `copy-storage.ts --dry-run` finds every file in the new bucket
+    at its old size, with nothing left to copy.
+  - `compare.sh` shows the same objects and bytes on both sides.
+  - `generate:audio --dry-run` for A1, A2 and B1, each also with
+    `--readings` and `--drafts`, and `--tests`, run against both projects
+    with a dummy ElevenLabs key, finds the same on both. The only
+    difference is the 894 dead `tiles/` clips that stayed behind. Both
+    already lack 12 tile clips (A1 2, A2 10) and 3 single-word takes
+    (about 360 characters). That's a gap from before the move, for the
+    next audio batch.
+- **Next:** the owner's settings (1.5), then the rehearsal (1.7). Run the copy
+  again just before 2.1; it takes only what's new or changed.
 - Where things are:
   - Both projects' values are in `.env.migration.local`, in the worktree of
     the session doing the move (`.claude/worktrees/dreamy-leakey-f79141`).
@@ -227,8 +241,9 @@ live in the session's scratchpad, never in the repo, and are deleted in step
   two scripts:
   - `scripts/migrate/compare.sh`: row counts for every table above, plus the
     audio bucket's files and bytes and the cron jobs, on both projects side
-    by side. It exits 1 when anything differs. `compare.sh new` (or `old`)
-    shows one side.
+    by side. The audio rows count only the clips the copy takes, so they
+    match after it. It exits 1 when anything differs. `compare.sh new` (or
+    `old`) shows one side.
   - `scripts/migrate/copy-storage.ts`: copies `tts` from the old project to
     the new one, skipping dead prefixes and any file already there at the
     same size, 8 at a time. `--dry-run` sizes the job. It prints totals and

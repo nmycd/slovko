@@ -135,7 +135,10 @@ async function main() {
       for (let next = queue.shift(); next; next = queue.shift()) {
         const [path, entry] = next;
         try {
-          bytes += await copyOne(from, to, path, entry);
+          // Not `bytes += await …`: that reads `bytes` before the await, and the workers'
+          // sums overwrite each other.
+          const size = await copyOne(from, to, path, entry);
+          bytes += size;
         } catch (err) {
           failed.push(`${path}: ${(err as Error).message}`);
         }
