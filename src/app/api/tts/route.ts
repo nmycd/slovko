@@ -1,14 +1,7 @@
-import {
-  draftTextSet,
-  isTileStyle,
-  LESSON_TILE_STYLE,
-  singleWords,
-  speakableSet,
-  tileExercises,
-  tileWords,
-  womenReadingVoices,
-  WORD_CLIPS,
-} from "@/lib/course";
+// Not "@/lib/course", which builds every course in every language as it loads: this
+// route's first request after idling took 7–8 s with it (2026-11-06).
+import { draftTextSet, singleWords, speakableSet, tileExercises, womenReadingVoices } from "@/lib/course/audio";
+import { isTileStyle, LESSON_TILE_STYLE, tileWords, WORD_CLIPS } from "@/lib/course/helpers";
 import { isElevenLabsConfigured, secondVoiceId, thirdVoiceId } from "@/lib/elevenlabs";
 import { testLineVoices, voiceIdOf } from "@/lib/model-test/lines";
 import {

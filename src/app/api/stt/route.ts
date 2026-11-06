@@ -1,6 +1,6 @@
 import { after } from "next/server";
 import { checkSpoken } from "@/lib/answers";
-import { speakTargets } from "@/lib/course";
+import { speakTargets } from "@/lib/course/audio";
 import { properNames } from "@/lib/course/names";
 import { isSupabaseConfigured } from "@/lib/env";
 import { isElevenLabsConfigured, keytermsFor, sttModel, transcribe } from "@/lib/elevenlabs";

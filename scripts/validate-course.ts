@@ -10,7 +10,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { normalize, toTiles } from "../src/lib/answers";
-import { inCast } from "../src/lib/course/cast";
+import { inCast, readingLines } from "../src/lib/course/cast";
 import { fillSentence, speakableTexts } from "../src/lib/course/helpers";
 import { lexicon } from "../src/lib/course/lexicon";
 import { capitalisedWords, properNames } from "../src/lib/course/names";
@@ -752,6 +752,31 @@ function checkPictures(units: Unit[]) {
   }
 }
 
+// ---- What the course says aloud (audio.ts) ---------------------------------
+
+// The audio sets (what /api/tts accepts and generate:audio voices) are read from the
+// lessons as written plus their spelling cards, so /api/tts starts without building the
+// course. The lessons as played (findLesson) must say nothing more.
+async function checkAudio() {
+  const { localizedCourse } = await import("../src/lib/course");
+  const { spokenLessons } = await import("../src/lib/course/audio");
+  const spoken = new Map(spokenLessons[course.id].map((l) => [l.id, l]));
+  const says = (l: Lesson) =>
+    JSON.stringify([
+      !!l.draft,
+      l.kind === "listening" ? "reading" : l.kind,
+      l.exercises.map((ex) => [ex.id, speakableTexts(ex), ex.type === "read" ? readingLines(ex) : []]),
+    ]);
+  for (const lesson of localizedCourse(course.id, "en").flatMap((u) => u.lessons)) {
+    const read = spoken.get(lesson.id);
+    check(
+      lesson.id,
+      read && says(read) === says(lesson),
+      "as played it says something src/lib/course/audio.ts doesn't read: have audio.ts read it too",
+    );
+  }
+}
+
 async function main() {
   const seenIds = new Set<string>();
   const { units, all } = await loadUnits();
@@ -781,6 +806,7 @@ async function main() {
   checkLexicon(units, all && courses.flatMap((c) => all(c.id)));
   if (!onlyUnit) checkRefs(units, earlier);
   checkPictures(units);
+  if (!onlyUnit) await checkAudio();
 
   if (warnings.length) {
     console.log(`\n${warnings.length} warning(s):`);

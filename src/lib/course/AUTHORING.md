@@ -19,7 +19,7 @@ never change. B1 works exactly like A2, with `b1` for `a2`:
 
 | | A1 | A2 (B1: `b1` for `a2`) |
 | --- | --- | --- |
-| Unit file | `units/unitN.ts`, exports `unitN` | `a2/units/unitN.ts`, exports `unitN` too; add it to `a2/index.ts` with its four catalogs |
+| Unit file | `units/unitN.ts`, exports `unitN` | `a2/units/unitN.ts`, exports `unitN` too; add it to `a2/index.ts`, and its four catalogs to `a2/catalogs.ts` |
 | Unit id and number | `u3`, `number: 3` | `a2-u3`, `number: 3` (units 1–10 within A2) |
 | Lesson ids | `u3-l1`, `u3-rodina`, `u3-pisanie` | `a2-u3-l1`, `a2-u3-vianoce`, `a2-u3-pisanie` |
 | Exercise pointers | `u3-l1#dobry-den` | `a2-u3-l1#dobry-den` |

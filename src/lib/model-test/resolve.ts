@@ -1,6 +1,6 @@
 // What a model test's page needs from the course, worked out on the server: the cards its
 // items and words point at, in every native language. Server only (it reads the whole course).
-import { courseOf, dictionary, localizedCourses } from "@/lib/course";
+import { courseOf, dictionary, localizedCourse } from "@/lib/course";
 import { courses } from "@/lib/course/courses";
 import { lessonIllustrations } from "@/lib/course/illustrations";
 import { properNames } from "@/lib/course/names";
@@ -9,8 +9,9 @@ import { analyze, lemmasOf, type Analysis } from "@/lib/course/morphology";
 import { stripDiacritics } from "@/lib/answers";
 import { stripMarkup } from "@/lib/course/helpers";
 import { locales, type Locale } from "@/lib/i18n/locales";
-import type { LocaleCard, ModelTest, Recording, Ref, TestCard, TestCourseData, TestPageData, Voice } from "./types";
+import type { LocaleCard, ModelTest, Ref, TestCard, TestCourseData, TestPageData } from "./types";
 import { sectionRules } from "./grade";
+import { heard } from "./lines";
 import { littleWordCards } from "./little-word-cards";
 
 /**
@@ -76,28 +77,6 @@ export function slovakTexts(test: ModelTest): string[] {
   return out.map((t) => t.replace(/__/g, "")).filter(Boolean);
 }
 
-/** What a recording says, line by line. */
-export const heard = (recording: Recording): string[] => recording.map((l) => l.sk);
-
-/** Every recording a test plays. */
-export const recordingsOf = (test: ModelTest): Recording[] =>
-  test.sections.flatMap((s) =>
-    s.kind === "listen-match" || s.kind === "listen-choice"
-      ? s.items.map((i) => i.recording)
-      : s.kind === "listen-gaps"
-        ? s.clips.map((c) => c.recording)
-        : s.kind === "listen-truth" || s.kind === "listen-questions"
-          ? [s.recording]
-          : [],
-  );
-
-/** Every line a test's recordings say, with its voice: what `generate:audio --tests` voices and /api/tts serves. */
-export function testLines(test: ModelTest): { sk: string; voice: Voice }[] {
-  return recordingsOf(test)
-    .flat()
-    .map((l) => ({ sk: l.sk, voice: l.voice ?? "main" }));
-}
-
 /** The words of a text, lowercase, with the sentence position each starts at (to tell names). */
 export function wordsOf(text: string): { word: string; start: boolean; capital: boolean }[] {
   const out: { word: string; start: boolean; capital: boolean }[] = [];
@@ -117,7 +96,7 @@ export function wordsOf(text: string): { word: string; start: boolean; capital: 
 function lookUp(ref: Ref, locale: Locale) {
   const [lessonId, id] = ref.split("#");
   const course = courseOf(lessonId);
-  for (const unit of localizedCourses[course.id][locale]) {
+  for (const unit of localizedCourse(course.id, locale)) {
     const at = unit.lessons.findIndex((l) => l.id === lessonId);
     if (at < 0) continue;
     const lesson = unit.lessons[at];
@@ -168,7 +147,7 @@ function teach(tier: Tier, w: string, ref: Ref) {
  */
 function buildTiers(cap: number): Tier[] {
   const tiers: Tier[] = [0, 1, 2, 3].map(() => ({ forms: new Map(), lemmas: new Map() }));
-  for (const entry of dictionary) {
+  for (const entry of dictionary()) {
     if (rankOfLesson(entry.lessonId) > cap) continue;
     const ref = `${entry.lessonId}#${entry.card}`;
     if (entry.kind === "grammar" || (entry.kind === "phrase" && lookUp(ref, "en")?.card.type !== "grammar")) continue;
@@ -179,7 +158,7 @@ function buildTiers(cap: number): Tier[] {
   // Bold Slovak in an intro card's note or a grammar card's explanation: only words the
   // word table knows (not endings like **-ov**).
   for (const course of courses.slice(0, cap + 1))
-    for (const unit of localizedCourses[course.id].en)
+    for (const unit of localizedCourse(course.id, "en"))
       for (const lesson of unit.lessons)
         for (const ex of lesson.exercises) {
           const text = ex.type === "intro" ? (ex.note ?? "") : ex.type === "grammar" ? ex.body.join(" ") : "";
@@ -256,7 +235,7 @@ const isLittle = (word: string) => {
  */
 const taughtPhrases = (() => {
   const out: { words: string[]; ref: Ref }[] = [];
-  for (const entry of dictionary) {
+  for (const entry of dictionary()) {
     if (entry.kind !== "word") continue;
     for (const clause of entry.sk.toLocaleLowerCase("sk").split(/[,;:.!?…–]+/)) {
       const words = clause.match(/\p{L}+/gu) ?? [];

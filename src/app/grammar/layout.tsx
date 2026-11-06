@@ -11,7 +11,7 @@ const grammarCourses = Object.fromEntries(
     courses
       .map((course) => ({
         id: course.id,
-        units: courseOutlines[course.id][locale]
+        units: courseOutlines(course.id)[locale]
           .map((u) => ({
             number: u.number,
             premium: u.premium,

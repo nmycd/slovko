@@ -41,7 +41,7 @@ without it) and the course's own files:
 | Units (stage 2) | `src/lib/course/units/unitN.ts` | `src/lib/course/a2/units/unitN.ts`, listed in `a2/index.ts` | `src/lib/course/b1/units/unitN.ts`, listed in `b1/index.ts` |
 | Ids | `u3`, `u3-l1`, `u3-rodina` | `a2-u3`, `a2-u3-l1`, `a2-u3-vianoce` | `b1-u3`, `b1-u3-l1`, `b1-u3-pisanie` |
 | Checks (3) | `validate:course -- u3`, `course:coverage -- u3` | `validate:course -- --course a2 a2-u3`, `course:coverage -- a2 a2-u3` | `validate:course -- --course b1 b1-u3`, `course:coverage -- b1 b1-u3` |
-| Translations (5) | `translations/<locale>/unitN.json` | `a2/translations/<locale>/unitN.json` | `b1/translations/<locale>/unitN.json` |
+| Translations (5) | `translations/<locale>/unitN.json` | `a2/translations/<locale>/unitN.json`, listed in `a2/catalogs.ts` | `b1/translations/<locale>/unitN.json`, listed in `b1/catalogs.ts` |
 | Spelling cards (6) | `spelling.json` | `a2/spelling.json` | `b1/spelling.json` |
 | Picture plan (7) | `illustrations/plan/`, crops in `illustrations/book-refs/` | `illustrations/plan/a2/`, crops in `illustrations/book-refs/a2/` | `illustrations/plan/b1/`, crops in `illustrations/book-refs/b1/` |
 | Pictures (8) | `illustrations.json` | `a2/illustrations.json` | `b1/illustrations.json` |

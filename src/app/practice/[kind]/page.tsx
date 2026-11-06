@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { PracticePlayer } from "@/components/practice/practice-player";
-import { courses, localizedCourses } from "@/lib/course";
+import { courses, localizedCourse } from "@/lib/course";
 import { locales, type Locale } from "@/lib/i18n/locales";
 import type { LessonOrder, PracticeItem, PracticeKind } from "@/lib/practice";
 
@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/practice/[kind]">
 function pool(kind: PracticeKind): { order: LessonOrder; items: PracticeItem[] } {
   const type = kinds[kind];
   const lessons = courses.flatMap((c) =>
-    localizedCourses[c.id].en.flatMap((u, ui) =>
+    localizedCourse(c.id, "en").flatMap((u, ui) =>
       u.lessons.map((lesson, li) => ({ lesson, course: c.id, ui, li })),
     ),
   );
@@ -32,7 +32,7 @@ function pool(kind: PracticeKind): { order: LessonOrder; items: PracticeItem[] }
       // The same exercise in each language, for its meaning.
       const en = Object.fromEntries(
         locales.map((locale) => {
-          const same = localizedCourses[course][locale][ui].lessons[li].exercises[ei];
+          const same = localizedCourse(course, locale)[ui].lessons[li].exercises[ei];
           return [locale, "en" in same ? same.en : ""];
         }),
       ) as Record<Locale, string>;

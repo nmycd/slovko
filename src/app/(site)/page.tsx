@@ -109,7 +109,7 @@ function grammarSample(): GrammarSample {
 const reviewWord = "vianočný stromček";
 
 function reviewSample(): ReviewSample {
-  const item = reviewDeck.find((i) => i.id === reviewItemId(reviewWord));
+  const item = reviewDeck().find((i) => i.id === reviewItemId(reviewWord));
   const found = item && findLesson(item.lessons[0]);
   if (!item?.picture || !found) throw new Error(`Landing: no review word ${reviewWord}`);
   const [first, second = ""] = item.sk.split(" ");

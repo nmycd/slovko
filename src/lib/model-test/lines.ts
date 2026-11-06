@@ -1,10 +1,32 @@
 // The lines every model test's recordings say, and in which voices: what /api/tts serves
 // for a test (from the cache only: `generate:audio -- --tests` fills it) and what that
-// batch voices. Server only.
+// batch voices. Server only. Kept apart from ./resolve, which reads the whole course in
+// every language: /api/tts loads this when it starts.
 import { secondVoiceId, thirdVoiceId, voiceId } from "@/lib/elevenlabs";
-import { testLines } from "./resolve";
 import { modelTests } from "./tests";
-import type { Voice } from "./types";
+import type { ModelTest, Recording, Voice } from "./types";
+
+/** What a recording says, line by line. */
+export const heard = (recording: Recording): string[] => recording.map((l) => l.sk);
+
+/** Every recording a test plays. */
+export const recordingsOf = (test: ModelTest): Recording[] =>
+  test.sections.flatMap((s) =>
+    s.kind === "listen-match" || s.kind === "listen-choice"
+      ? s.items.map((i) => i.recording)
+      : s.kind === "listen-gaps"
+        ? s.clips.map((c) => c.recording)
+        : s.kind === "listen-truth" || s.kind === "listen-questions"
+          ? [s.recording]
+          : [],
+  );
+
+/** Every line a test's recordings say, with its voice: what `generate:audio --tests` voices and /api/tts serves. */
+export function testLines(test: ModelTest): { sk: string; voice: Voice }[] {
+  return recordingsOf(test)
+    .flat()
+    .map((l) => ({ sk: l.sk, voice: l.voice ?? "main" }));
+}
 
 /** A line's text → the voices it's said in. */
 export const testLineVoices: ReadonlyMap<string, ReadonlySet<Voice>> = (() => {

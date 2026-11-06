@@ -39,20 +39,69 @@ type Names = {
   uncased: (word: string) => boolean;
 };
 
+/** A run of text between spaces, as names are told by it. */
+type Token = {
+  /** The word in it, without the quotes, brackets or stops around it. */
+  word: string;
+  /** The word starts in lowercase. */
+  lower: boolean;
+  /** The token starts with a capital (not a quote, bold or a bracket around the word). */
+  capital: boolean;
+  /** It ends a sentence: the next token starts one. */
+  ends: boolean;
+};
+
+function readToken(token: string): Token {
+  const word = token.replace(/^\P{L}+|[^\p{L}'’]+$/gu, "");
+  return { word, lower: /^\p{Ll}/u.test(word), capital: /^\p{Lu}/u.test(token), ends: /[.!?…:—–/-]\P{L}*$/u.test(token) };
+}
+
+type Words = { lowercase: string[]; midSentence: string[] };
+
+/**
+ * Each lesson's words written in lowercase, and those capitalised mid-sentence, read once:
+ * a later course's names read every lesson before it again (A1's three times), and this
+ * reading was most of the time a server took to load the course (2026-11-06).
+ */
+const lessonWords = new WeakMap<Lesson, Words>();
+
+function wordsOf(lesson: Lesson, read: (token: string) => Token): Words {
+  let words = lessonWords.get(lesson);
+  if (!words) {
+    const lowercase = new Set<string>();
+    const midSentence = new Set<string>();
+    for (const text of strings(lesson.exercises)) {
+      let start = true;
+      for (const token of text.split(/\s+/)) {
+        const t = read(token);
+        if (t.lower) lowercase.add(t.word);
+        // Mid-sentence, and the word itself: not quoted, bold or in brackets, which
+        // explanations do to any word ("say „Dobrý deň“").
+        else if (t.capital && !start) midSentence.add(t.word);
+        start = t.ends;
+      }
+    }
+    words = { lowercase: [...lowercase], midSentence: [...midSentence] };
+    lessonWords.set(lesson, words);
+  }
+  return words;
+}
+
 /** Tests for names (see above). */
 export function namesIn(lessons: Lesson[]): Names {
+  // The same token turns up again and again (334,000 in English's lessons, 54,000 unlike).
+  const tokens = new Map<string, Token>();
+  const read = (token: string) => {
+    let t = tokens.get(token);
+    if (!t) tokens.set(token, (t = readToken(token)));
+    return t;
+  };
   const lowercase = new Set<string>();
   const midSentence = new Set<string>();
-  for (const text of strings(lessons.map((l) => l.exercises))) {
-    const tokens = text.split(/\s+/);
-    tokens.forEach((token, i) => {
-      const word = token.replace(/^\P{L}+|[^\p{L}'’]+$/gu, "");
-      if (/^\p{Ll}/u.test(word)) lowercase.add(word);
-      // Mid-sentence, and the word itself: not quoted, bold or in brackets, which
-      // explanations do to any word ("say „Dobrý deň“").
-      const start = i === 0 || /[.!?…:—–/-]\P{L}*$/u.test(tokens[i - 1]);
-      if (!start && /^\p{Lu}/u.test(token)) midSentence.add(word);
-    });
+  for (const lesson of lessons) {
+    const words = wordsOf(lesson, read);
+    for (const word of words.lowercase) lowercase.add(word);
+    for (const word of words.midSentence) midSentence.add(word);
   }
   const uncased = (word: string) => /^\p{Lu}/u.test(word) && !lowercase.has(word.toLocaleLowerCase());
   const names = [...midSentence].filter(uncased);

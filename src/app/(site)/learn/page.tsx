@@ -14,7 +14,7 @@ export default function LearnPage() {
       <Suspense>
         <CheckoutBanner />
       </Suspense>
-      <CoursePath course="a1" outlines={courseOutlines.a1} exams={examsFor("A1")} />
+      <CoursePath course="a1" outlines={courseOutlines("a1")} exams={examsFor("A1")} />
     </>
   );
 }

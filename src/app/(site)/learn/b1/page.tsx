@@ -14,7 +14,7 @@ export default function B1Page() {
       <Suspense>
         <CheckoutBanner />
       </Suspense>
-      <CoursePage course="b1" outlines={courseOutlines.b1} exams={examsFor("B1")} />
+      <CoursePage course="b1" outlines={courseOutlines("b1")} exams={examsFor("B1")} />
     </>
   );
 }

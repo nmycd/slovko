@@ -19,7 +19,8 @@ import { stripMarkup } from "../src/lib/course/helpers";
 import { littleWords } from "../src/lib/course/little-words";
 import { properNames } from "../src/lib/course/names";
 import { untranslated } from "../src/lib/model-test/instructions";
-import { heard, recordingsOf, testCourseData, wordsOf } from "../src/lib/model-test/resolve";
+import { heard, recordingsOf } from "../src/lib/model-test/lines";
+import { testCourseData, wordsOf } from "../src/lib/model-test/resolve";
 import { modelTests } from "../src/lib/model-test/tests";
 import type { ModelTest, Ref } from "../src/lib/model-test/types";
 

@@ -252,6 +252,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   client knows the learner's language, so the wrong language never flashes.
   That costs a moment of blank page, and some SEO. The alternative,
   server-side language routing via Accept-Language, was declined for now.
+- **`/api/test-card` still builds the whole course when it starts.** It reads
+  cards in every language (`lib/model-test/resolve.ts`, through `dictionary()`),
+  so a cold instance builds all five languages first: about 1 s on a fast Mac,
+  more on Vercel, not timed there. `/api/tts` and `/api/stt` stopped doing that
+  on 2026-11-06 by reading `lib/course/audio.ts` alone (cold `/api/tts` was
+  7–8.5 s from Slovakia); the same split would help here if it feels slow.
 - **Speaking errors are vague.** Any non-JSON reply from `/api/stt` (such as a
   proxy error page) shows "Couldn't reach the server". A clearer split between
   network, server and quota errors would help support.
