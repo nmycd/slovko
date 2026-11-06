@@ -35,8 +35,8 @@ export function emailLocale(userMetadata: unknown): Locale {
 }
 
 /**
- * The link in the email: this site's /auth/confirm, which verifies the token and signs the
- * learner in (in whichever browser opens it), then continues where sign-up meant to.
+ * The link in the email: this site's /auth/confirm. Its button verifies the token and signs
+ * the learner in (in whichever browser opens it), then continues where sign-up meant to.
  */
 export function confirmLink(data: HookEmailData): string {
   let origin = data.site_url;
