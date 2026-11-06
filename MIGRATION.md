@@ -9,10 +9,46 @@ from DEBT.md.
 
 - **2026-11-06, preparation started.** The owner said go (checkpoint A) and
   made the new project, `lmscciqhxwtfdyvymios`. Its database address is in
-  AWS's eu-central-1 range. It runs Postgres 17.11 and is empty.
-- Done: 1.1, 1.2 and 1.3. Both scripts were tried on the new project only;
-  the live project hasn't been read.
-- **Next: checkpoint B.**
+  AWS's eu-central-1 range. It runs Postgres 17.11, like the old one.
+- Done: 1.1, 1.2, 1.3 and 1.4. Checkpoint B was given the same day.
+- **What the live project holds** (read-only, 2026-11-06):
+  - *Schema:* `public` matches what migrations 0001–0010 build, exactly. A
+    `pg_dump --schema-only` of each was compared: 401 lines, 92 tables,
+    policies, functions, grants and RLS switches, no difference. So there's
+    no `0011`.
+  - *Outside `public`:* one trigger of ours (`on_auth_user_created`) and one
+    cron job (`purge-tester-analytics`, 03:17 UTC), and the private `tts`
+    bucket. No schemas, roles, publications, database webhooks, Vault
+    secrets or MFA factors of our own. Extensions are the same on both.
+  - *Data*, about 3,500 rows:
+
+    | Table | Rows |
+    | --- | --- |
+    | `auth.users` (2 with dev mode, 1 unconfirmed) | 7 |
+    | `auth.identities` (4 email, 3 Google, 1 Apple) | 8 |
+    | `profiles` | 7 |
+    | `lesson_progress` | 754 |
+    | `review_cards` | 1,718 |
+    | `answer_events` | 455 |
+    | `lesson_events` | 451 |
+    | `stt_attempts` | 91 |
+    | `stt_usage` | 12 |
+    | `course_entitlements` | 9 |
+    | `contact_messages` | 4 |
+    | `subscriptions` | 2 |
+    | `problem_reports` | 0 |
+
+  - *Audio:* 31,514 files, 875 MB. The copy takes 26,997 of them (836 MB):
+    575 MB of phrases, 127 MB of `takes/`, 94 MB of `tile-styles/e2/`,
+    22 MB of `word-takes/` and 19 MB of `words/`. The 4,517 dead tile clips
+    (38 MB) stay behind. At about 2.5 files a second that's roughly three
+    hours, in the background. On the Free plan it fills 84 % of the new
+    project's 1 GB of storage, and downloading it uses 836 MB of the old
+    project's 5 GB monthly egress.
+- **The new project now** has migrations 0001–0010: the same tables, the
+  `auth.users` trigger, the cron job and the empty private `tts` bucket.
+- **Next:** the owner's settings (1.5), and the audio copy (1.6) on the
+  owner's word.
 - Where things are:
   - Both projects' values are in `.env.migration.local`, in the worktree of
     the session doing the move (`.claude/worktrees/dreamy-leakey-f79141`).
