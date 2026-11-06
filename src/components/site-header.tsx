@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { useCallback } from "react";
 import { useApp } from "@/components/app-provider";
 import { MortarboardIcon } from "@/components/icons";
 import { Logo } from "@/components/logo";
@@ -13,11 +14,20 @@ export function SiteHeader() {
   const { user, authEnabled, isPremium, premiumKnown, t } = useApp();
   const onLanding = pathname === "/";
   const inApp = useInApp();
+  // Its height, for what sticks below it: the course tabs on a phone (course-tabs.tsx).
+  const measure = useCallback((el: HTMLElement | null) => {
+    if (!el) return;
+    const set = () => document.documentElement.style.setProperty("--site-header", `${el.offsetHeight}px`);
+    set();
+    const observer = new ResizeObserver(set);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
   if (useBareInApp()) return null;
   // The app: the streak, XP and daily goal only; its tabs do the rest (app-tab-bar).
   if (inApp) {
     return (
-      <header className="sticky top-[var(--safe-top)] z-20 border-b-2 border-border bg-bg/90 backdrop-blur">
+      <header ref={measure} className="sticky top-[var(--safe-top)] z-20 border-b-2 border-border bg-bg/90 backdrop-blur">
         <div className="flex h-12 items-center justify-center px-4">
           <StatsBar />
         </div>
@@ -26,7 +36,7 @@ export function SiteHeader() {
   }
 
   return (
-    <header className="sticky top-0 z-20 border-b-2 border-border bg-bg/90 backdrop-blur">
+    <header ref={measure} className="sticky top-0 z-20 border-b-2 border-border bg-bg/90 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between gap-4 px-4">
         <Logo href={user ? "/learn" : "/"} />
         <nav className="flex items-center gap-3 sm:gap-5">

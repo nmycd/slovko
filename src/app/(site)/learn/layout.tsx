@@ -1,3 +1,4 @@
+import { CourseSwipe } from "@/components/course-swipe";
 import { CourseTabs } from "@/components/course-tabs";
 import { LearnFrame } from "@/components/learn-frame";
 import { courseUnits, courses, isRequiredLesson, type CourseId } from "@/lib/course";
@@ -36,9 +37,12 @@ export default function LearnLayout({ children }: { children: React.ReactNode })
   return (
     <>
       <CourseTabs />
-      <LearnFrame reviewOpensAfter={reviewOpensAfter} grammarLessons={grammarLessons} sampleTests={sampleTests}>
-        {children}
-      </LearnFrame>
+      {/* On a touch screen, a sideways swipe on a path goes to the course beside it. */}
+      <CourseSwipe frame={{ reviewOpensAfter, grammarLessons, sampleTests }}>
+        <LearnFrame reviewOpensAfter={reviewOpensAfter} grammarLessons={grammarLessons} sampleTests={sampleTests}>
+          {children}
+        </LearnFrame>
+      </CourseSwipe>
     </>
   );
 }

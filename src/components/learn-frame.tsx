@@ -23,8 +23,11 @@ export function LearnFrame({
   reviewOpensAfter,
   grammarLessons,
   sampleTests,
+  path,
   children,
 }: {
+  /** The page it frames, if not the one open: a course beside it, for a sideways swipe (course-swipe.tsx). */
+  path?: string;
   /** Word review opens once one of these sets of lessons is done. */
   reviewOpensAfter: string[][];
   /** Each course's grammar lessons, in order. */
@@ -33,7 +36,8 @@ export function LearnFrame({
   sampleTests: CourseId[];
   children: React.ReactNode;
 }) {
-  const pathname = usePathname();
+  const open = usePathname();
+  const pathname = path ?? open;
   const { ready, progress, hasCourse, premiumKnown, dev, staff, t } = useApp();
   const inApp = useInApp();
   if (pathname === "/learn/resources") return children;

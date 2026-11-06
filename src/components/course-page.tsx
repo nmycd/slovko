@@ -16,13 +16,17 @@ export function CoursePage({
   course,
   outlines,
   exams,
+  preview,
 }: {
   course: CourseId;
   outlines: Record<Locale, UnitOutline[]>;
   exams?: ExamSummary[];
+  /** Drawn beside the course open, for a sideways swipe (course-swipe.tsx). */
+  preview?: boolean;
 }) {
   const { dev, staff } = useApp();
   const info = courseById(course);
-  if (courseOpen(info, { dev, staff })) return <CoursePath course={course} outlines={outlines} exams={exams} />;
+  if (courseOpen(info, { dev, staff }))
+    return <CoursePath course={course} outlines={outlines} exams={exams} preview={preview} />;
   return info.soon ? <CourseComingSoon title={info.soon.title} body={info.soon.body} /> : null;
 }

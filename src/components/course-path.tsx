@@ -46,6 +46,15 @@ type NodeState = "done" | "current" | "open" | "ahead" | "locked";
 /** Where a course's path keeps its scroll position (A1's key is from before there were more). */
 const scrollKey = (course: Course) => (course.id === "a1" ? "slovko:learn-scroll" : `slovko:learn-scroll:${course.id}`);
 
+/** Where a course's path was left in this tab: the page's scroll, 0 before any. */
+export function keptPathScroll(course: Course): number {
+  try {
+    return Math.max(0, Number(sessionStorage.getItem(scrollKey(course))) || 0);
+  } catch {
+    return 0;
+  }
+}
+
 /**
  * The path keeps its place in the tab: however the learner comes back (a lesson's or a
  * mock exam's ×, a review, a word looked up, the app's Learn tab, a course's tab, Back),
@@ -113,16 +122,20 @@ function glideTo(top: number) {
 
 /**
  * A course's path. `outlines` holds it in each native language (titleEn = the translated
- * title); `exams`, the course's mock exams, end it.
+ * title); `exams`, the course's mock exams, end it. `preview`: drawn beside the course open
+ * for a sideways swipe to slide in (course-swipe.tsx), so it neither moves nor keeps the
+ * page's scroll.
  */
 export function CoursePath({
   course: courseId,
   outlines,
   exams = [],
+  preview = false,
 }: {
   course: CourseId;
   outlines: Record<Locale, UnitOutline[]>;
   exams?: ExamSummary[];
+  preview?: boolean;
 }) {
   const { ready, progress, hasCourse, premiumKnown, authEnabled, authKnown, user, locale, dev, t } = useApp();
   const course = courseById(courseId);
@@ -130,7 +143,7 @@ export function CoursePath({
   // path once that's settled, not a free version first.
   const unlocked = hasCourse(courseId);
   const shown = ready && premiumKnown;
-  useKeptScroll(shown, course);
+  useKeptScroll(shown && !preview, course);
   // A lesson further on, picked by a Premium learner: the notice about order asks first.
   const [ahead, setAhead] = useState<string | null>(null);
   // Draft lessons (not approved yet) are on dev mode's path only, and so is a unit whose
@@ -246,7 +259,7 @@ function ExamsSection({ exams, unlocked, dev, t }: { exams: ExamSummary[]; unloc
   if (!shown.length) return null;
   const closed = !dev && !unlocked;
   return (
-    <section aria-labelledby="path-exams" className="mt-16 mb-12 scroll-mt-24">
+    <section aria-labelledby="path-exams" className="mt-16 mb-12 scroll-mt-24 max-lg:scroll-mt-[calc(var(--safe-top,0px)+var(--site-header,4rem)+var(--course-tabs,0px)+1rem)]">
       <div className="flex items-center gap-4 rounded-2xl border-2 border-border-strong p-5">
         <ClipboardIcon size={34} className="shrink-0 text-brand" />
         <div>
@@ -426,7 +439,7 @@ function UnitSection({
   };
 
   return (
-    <section ref={section} className={`scroll-mt-24 ${folded ? "mb-6" : "mb-12"}`}>
+    <section ref={section} className={`scroll-mt-24 max-lg:scroll-mt-[calc(var(--safe-top,0px)+var(--site-header,4rem)+var(--course-tabs,0px)+1rem)] ${folded ? "mb-6" : "mb-12"}`}>
       <div
         className="relative flex items-center gap-4 rounded-2xl p-5 text-bg"
         style={{ background: color }}
