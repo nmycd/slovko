@@ -140,6 +140,7 @@ simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 | **Updating** | Always the latest | The web part always the latest; below `MIN_SHELL`, "please update" | Live (never shown yet) |
 | **Navigation** | The site header (logo, numbers, Premium, account) and footer (contact, language) | No site header or footer. A slim bar on top with the streak, XP and daily goal; four tabs at the bottom: Learn (back to the course last open), Review, Practice (extra practice and the dictionary, which a phone's browser shows above the path, `/learn/practice`) and Profile (language, contact and the privacy policy are there; signing out opens sign-in). Sign-in is a screen of its own, with its logo, language choice and privacy link, and no tabs. The tab bar clears the home indicator (see Safe areas) ([app-screens.ts](src/lib/app-screens.ts), [app-tab-bar.tsx](src/components/app-tab-bar.tsx)) | Live (in the simulator) |
 | **Start page** | Whatever was opened; the installed site starts on /learn. Signed out, the landing page and the course path are open; lessons, review and practice ask to sign in | /learn, signed in. Signed out, every page but sign-in, its return (`/auth`), privacy and contact opens on sign-in, and comes back after it ([proxy.ts](src/proxy.ts), by the request's user agent through `platform.ts`): without an account the app has nothing to show. Shell 5 and up; older shells keep the course path open (see The shell) | Live |
+| **The old address** (slovko-eight.vercel.app) | Every page goes on to the same page on slovko.eu (308, [proxy.ts](src/proxy.ts)). API calls and Next's data requests from a tab left open there still get answers | Shells from before 2026-11-05 open it and may load no other site, so they still get every page there (`shellVersion` in [platform.ts](src/lib/platform.ts)) | Live (November 2026) |
 | **Rotation** | Any | iPhone: portrait only; iPad: any | In the shell |
 | **Safe areas** (notch, home indicator) | The browser's bars keep the page clear | iOS adds no insets (`contentInset: "never"`, `SlovkoApp/4`): the page runs under the status bar and the home indicator and keeps clear of them itself. [platform.ts](src/lib/platform.ts)' boot script marks the page `data-app` and adds `viewport-fit=cover` to its viewport tags, which [app-viewport.tsx](src/components/app-viewport.tsx) puts back whenever Next re-renders them. [globals.css](src/app/globals.css) then pads the body by `--safe-top` and `--safe-bottom`, keeps an opaque strip under the status bar, and sets `--app-dvh`, the screen's usable height: `min-h-dvh` uses it, and so does anything sized as a share of the screen (`var(--app-dvh, 100dvh)`). Bars pinned to an edge (the stats bar, the tabs, a lesson's overlays, the mock test's bars) add `--safe-top` or `--safe-bottom` themselves; in a browser both are unset | In the shell (path, lessons, Profile, tabs in the simulator) |
 | **Zooming** | Pinching zooms anywhere. On an iPhone or iPad, a focused text field doesn't zoom the page in, as iOS does for text under 16px (the site's is 14.4px on a phone): `viewportExtras` in [platform.ts](src/lib/platform.ts) adds `maximum-scale=1` to the viewport tags there ([app-viewport.tsx](src/components/app-viewport.tsx) keeps it on), which Safari heeds for that zoom only, not for pinching | No pinch-zoom (Capacitor's default), and a focused field doesn't zoom either (`maximum-scale=1`, as in Safari on iOS): before, the page stayed zoomed in, since nobody could pinch back out | Live; in the simulator, a focused field zooms neither Safari nor the shell, and Safari still pinches |
@@ -270,11 +271,12 @@ Taken by the owner on 2026-10-27:
    every copy: https://slovko.eu since the TestFlight build of 2026-11-05,
    and only it among the App-Bound Domains (`WKAppBoundDomains` in Info.plist,
    with `localhost` for local tests). Earlier TestFlight builds open
-   slovko-eight.vercel.app, which stays up without a redirect while any are
-   installed (DEBT.md, *Domain and name*). The shell's version stayed 5: the
-   web code needn't tell the two apart, and the address a request came to
-   does. Any later move needs a new shell while old ones keep opening the old
-   address, which would have to stay up and redirect.
+   slovko-eight.vercel.app, which keeps answering them while any are
+   installed; browsers there go on to slovko.eu since 2026-11-06 (see
+   [Differences](#differences), DEBT.md, *Domain and name*). The shell's
+   version stayed 5: the web code needn't tell the two apart, and the address
+   a request came to does. Any later move needs a new shell while old ones
+   keep opening the old address, which would have to stay up and redirect.
 6. **The Apple Developer Program:** joined as an individual (the store shows
    the owner's name as the seller).
 

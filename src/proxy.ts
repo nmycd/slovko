@@ -1,13 +1,17 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
-import { isSupabaseConfigured, supabasePublishableKey, supabaseUrl } from "@/lib/env";
-import { wholeSiteInShell } from "@/lib/platform";
+import { canonicalOrigin, isSupabaseConfigured, supabasePublishableKey, supabaseUrl } from "@/lib/env";
+import { shellVersion, wholeSiteInShell } from "@/lib/platform";
 
+// Sends browsers on the old vercel.app address to the same page on slovko.eu.
 // Keeps the Supabase auth session fresh: refreshes an expired access token
 // and writes the new cookies onto both the request and the response.
 // Also sends signed-out visitors from lessons and reviews (in the app, from everything) to
 // the sign-in page, and signed-in users from the landing page to their learning path.
 export async function proxy(request: NextRequest) {
+  const moved = movedAddress(request);
+  if (moved) return NextResponse.redirect(moved, 308);
+
   if (!isSupabaseConfigured) return NextResponse.next();
 
   let response = NextResponse.next({ request });
@@ -55,6 +59,24 @@ export async function proxy(request: NextRequest) {
     return redirectTo(login);
   }
   return response;
+}
+
+/** The site's address until 2026-11-05 (DEBT.md, "Domain and name"). */
+const OLD_HOST = "slovko-eight.vercel.app";
+
+/**
+ * Where a request to the old address belongs on slovko.eu, or null to answer it there.
+ * Only a browser's page loads move. The app stays: shells from before 2026-11-05 open the
+ * old address and may load no other (MOBILE.md, "Differences"). So do API calls and the
+ * router's data requests (`RSC`), which a tab left open from before would make across sites.
+ */
+function movedAddress(request: NextRequest): URL | null {
+  const { hostname, pathname, search } = request.nextUrl;
+  if (hostname !== OLD_HOST) return null;
+  if (request.method !== "GET" && request.method !== "HEAD") return null;
+  if (pathname.startsWith("/api/") || request.headers.has("rsc")) return null;
+  if (shellVersion(request.headers.get("user-agent") ?? "") !== null) return null;
+  return new URL(pathname + search, canonicalOrigin);
 }
 
 /** What a signed-out learner may open in the app: sign-in and its return, and the pages that help. */
