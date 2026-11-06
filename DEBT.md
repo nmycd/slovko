@@ -138,14 +138,26 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     slovko.eu.
 
   Still open:
-  - Google Auth Platform → Branding: home page `https://slovko.eu`, privacy
-    policy `https://slovko.eu/privacy`, authorized domain `slovko.eu`.
-  - Google Search Console: add `slovko.eu` as a Domain property (a TXT record
-    at Porkbun), then submit `https://slovko.eu/sitemap.xml`. The same
-    verification lets Branding show "Slovko" and a logo on Google's sign-in
-    screen (Verify branding). The site has a robots.txt, a sitemap and
-    canonical links to slovko.eu since November 2026; the vercel.app address
-    answers with `X-Robots-Tag: noindex`.
+  - **Google's sign-in screen still names Supabase:** "Choose an account to
+    continue to vjcabyqwiylgclxyjxkj.supabase.co" (seen 2026-11-06), although
+    Branding (home page `https://slovko.eu`, privacy policy, authorized domain
+    `slovko.eu`) was verified and published that day. Google shows the address
+    it sends people back to, which is Supabase's. Look again on 2026-11-07 in a
+    private window, since Google can take hours. If it still names Supabase,
+    there are two fixes:
+    - Google's own sign-in button on the site (Google Identity Services,
+      free): its ID token goes to `supabase.auth.signInWithIdToken`, as the
+      app's does (`src/lib/native-sign-in.ts`), and Google's window names
+      slovko.eu. Needs `https://slovko.eu` in the web OAuth client's
+      Authorized JavaScript origins (Google Cloud → Credentials). The better
+      fix.
+    - A Supabase custom domain such as `auth.slovko.eu` (a paid add-on on
+      the Pro plan, around $10 a month), then the new callback address in
+      Google's and Apple's settings.
+  - Google Search Console: `slovko.eu` is verified there (for Branding);
+    submit `https://slovko.eu/sitemap.xml` if not done yet. The site has a
+    robots.txt, a sitemap and canonical links to slovko.eu since November
+    2026; the vercel.app address answers with `X-Robots-Tag: noindex`.
 - [ ] **If the name changes: Apple's and Google's identifiers.** What people
   see changes freely: the app's name (`appName` in `capacitor.config.ts`, then
   `npm run app:sync`), its App Store name, and the Services ID's description,
