@@ -6,6 +6,7 @@ import { ServiceWorker } from "@/components/service-worker";
 import { ShellGate } from "@/components/shell-gate";
 import { AppNudge } from "@/components/app-nudge";
 import { AppViewport } from "@/components/app-viewport";
+import { ScrollTaps } from "@/components/scroll-taps";
 import { launchScreenMedia, launchScreens, launchScreenUrl } from "@/lib/launch-screens";
 import { APP_BOOT_SCRIPT, appStoreId } from "@/lib/platform";
 import "./globals.css";
@@ -78,6 +79,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </AppProvider>
         <ServiceWorker />
         <AppViewport />
+        <ScrollTaps />
       </body>
     </html>
   );

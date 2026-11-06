@@ -492,10 +492,12 @@ function UnitSection({
         <div className="relative mt-14">
           {/* The rail and everything left of it, out to the screen's edge, is the button: a faint
               line down the unit's edge and a caret that stays at the bottom of the screen while
-              the unit scrolls past. (Overflow to the left never scrolls the page.) */}
+              the unit scrolls past. (Overflow to the left never scrolls the page.) In the app it
+              works even while the page still glides after a flick (data-scroll-tap, scroll-taps.tsx). */}
           <button
             type="button"
             onClick={toTop}
+            data-scroll-tap
             aria-label={t("path.unitTop", { n: unit.number })}
             title={t("path.unitTop", { n: unit.number })}
             className="group absolute inset-y-0 -left-[100vw] right-[calc(100%-2.5rem)] flex cursor-pointer flex-col items-end justify-end focus-visible:outline-2 focus-visible:outline-brand"
