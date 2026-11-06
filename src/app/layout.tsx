@@ -10,6 +10,7 @@ import { ScrollTaps } from "@/components/scroll-taps";
 import { launchScreenMedia, launchScreens, launchScreenUrl } from "@/lib/launch-screens";
 import { APP_BOOT_SCRIPT, appStoreId } from "@/lib/platform";
 import "./globals.css";
+import { canonicalOrigin } from "@/lib/env";
 
 // latin-ext covers Slovak letters like ľ, ĺ, ŕ, ď, ť, ň, ô (and Uzbek); cyrillic
 // covers Ukrainian and Russian. Literata sets Slovak text and headings, Onest the
@@ -43,9 +44,15 @@ const notoSerifGeorgian = Noto_Serif_Georgian({
   preload: false,
 });
 
+const description =
+  "A Slovak course from A1 to B1 for people living in Slovakia, explained in English, Ukrainian, Russian, Uzbek or Georgian, with native audio and speaking practice.";
+
 export const metadata: Metadata = {
+  // Canonical links (each public page sets its own) and Open Graph resolve against this.
+  metadataBase: new URL(canonicalOrigin),
   title: { default: "Slovko · Learn Slovak", template: "%s · Slovko" },
-  description: "Learn Slovak with short, playful lessons, real voice audio and speaking practice.",
+  description,
+  openGraph: { siteName: "Slovko", type: "website", title: "Slovko · Learn Slovak", description },
   // Added to the home screen from Safari: its name there, and a launch screen per device.
   appleWebApp: {
     capable: true,

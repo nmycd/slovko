@@ -3,7 +3,7 @@ import { PricingPlans } from "@/components/pricing-plans";
 import { courses, courseUnits, type CourseId } from "@/lib/course";
 import { examsFor } from "@/lib/model-test/summaries";
 
-export const metadata: Metadata = { title: "Premium" };
+export const metadata: Metadata = { title: "Premium", alternates: { canonical: "/pricing" } };
 
 // Each course's lessons behind Premium (drafts left out), for its card.
 const lockedLessons = Object.fromEntries(

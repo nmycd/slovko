@@ -3,7 +3,7 @@ import { AccountPanel } from "@/components/account-panel";
 import { GetTheAppSection } from "@/components/get-the-app";
 import { ReminderSettings } from "@/components/reminders";
 
-export const metadata: Metadata = { title: "Account" };
+export const metadata: Metadata = { title: "Account", robots: { index: false } };
 
 export default function AccountPage() {
   return (

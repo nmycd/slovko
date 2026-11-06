@@ -31,7 +31,9 @@ push to `main`). After changing a Vercel environment variable, redeploy.
     reach a real inbox (they bounce today).
 - [x] **"Forgot password?"** (2026-11-06). Sign-in's link asks for the
   email; Supabase sends the reset email through the hook; its link signs the
-  learner in (`/auth/confirm`) and goes on to `/account/password`.
+  learner in (`/auth/confirm`) and goes on to `/account/password`. The owner
+  tested it the same day, after raising Supabase's email rate limit
+  (Authentication → Rate Limits; the default allows 2 emails an hour).
 - [ ] **Rotate the Gemini API keys.** Two Gemini keys were pasted into a chat
   on 2026-10-14. In Google AI Studio, delete the unused one (the free-tier key
   starting `AQ.`) and rotate the live one, then update `GEMINI_API_KEY` in
@@ -129,8 +131,14 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     slovko-eight.vercel.app.
 
   Still open:
-  - Google Auth Platform → Branding: home page, privacy policy link,
-    authorized domain.
+  - Google Auth Platform → Branding: home page `https://slovko.eu`, privacy
+    policy `https://slovko.eu/privacy`, authorized domain `slovko.eu`.
+  - Google Search Console: add `slovko.eu` as a Domain property (a TXT record
+    at Porkbun), then submit `https://slovko.eu/sitemap.xml`. The same
+    verification lets Branding show "Slovko" and a logo on Google's sign-in
+    screen (Verify branding). The site has a robots.txt, a sitemap and
+    canonical links to slovko.eu since November 2026; the vercel.app address
+    answers with `X-Robots-Tag: noindex`.
   - Sending browsers from slovko-eight.vercel.app to slovko.eu once no
     installed shell opens the old address. Sessions are per address, so
     people sign in again there.

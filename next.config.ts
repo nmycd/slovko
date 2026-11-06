@@ -7,6 +7,13 @@ const nextConfig: NextConfig = {
   // so a file never changes: browsers, the CDN and the offline copies can keep it forever.
   async headers() {
     return [
+      // The old address (slovko-eight.vercel.app, still opened by older app shells) shows the
+      // same pages as slovko.eu: kept out of search engines, so they don't count it twice.
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: ".*\\.vercel\\.app" }],
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
       {
         source: "/illustrations/:file*",
         headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],

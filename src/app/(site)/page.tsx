@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Landing } from "@/components/landing";
 import type { ExamSheet } from "@/components/landing-exam";
 import type { GrammarSample, ReadingSample, ReviewSample } from "@/components/landing-skills";
@@ -20,6 +21,9 @@ import { locales, type Locale, type MessageKey } from "@/lib/i18n";
 import { sectionScore } from "@/lib/model-test/grade";
 import { modelTests } from "@/lib/model-test/tests";
 import { reviewItemId } from "@/lib/review/items";
+
+// The title and description are the site's own (app/layout.tsx).
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 // The story strip: Emma and her friends from A1's first lesson to the end of B1, four
 // frames a course, each a lesson picture with that exercise's Slovak. The last one is

@@ -5,7 +5,11 @@ import { CoursePage } from "@/components/course-page";
 import { courseOutlines } from "@/lib/course";
 import { examsFor } from "@/lib/model-test/summaries";
 
-export const metadata: Metadata = { title: "B1" };
+export const metadata: Metadata = {
+  title: "Slovak B1 course",
+  description: "The B1 course, covering the topics and grammar of the official B1 exam in Slovak as a foreign language.",
+  alternates: { canonical: "/learn/b1" },
+};
 
 export default function B1Page() {
   return (

@@ -5,7 +5,11 @@ import { CoursePath } from "@/components/course-path";
 import { courseOutlines } from "@/lib/course";
 import { examsFor } from "@/lib/model-test/summaries";
 
-export const metadata: Metadata = { title: "Learn" };
+export const metadata: Metadata = {
+  title: "Slovak A1 course",
+  description: "The A1 course: Slovak for beginners, unit by unit, with grammar explained in your language.",
+  alternates: { canonical: "/learn" },
+};
 
 export default function LearnPage() {
   return (

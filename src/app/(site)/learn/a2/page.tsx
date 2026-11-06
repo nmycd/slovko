@@ -5,7 +5,11 @@ import { CoursePage } from "@/components/course-page";
 import { courseOutlines } from "@/lib/course";
 import { examsFor } from "@/lib/model-test/summaries";
 
-export const metadata: Metadata = { title: "A2" };
+export const metadata: Metadata = {
+  title: "Slovak A2 course",
+  description: "The A2 course, covering the topics and grammar of the official A2 exam in Slovak as a foreign language.",
+  alternates: { canonical: "/learn/a2" },
+};
 
 export default function A2Page() {
   return (

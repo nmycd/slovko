@@ -19,6 +19,13 @@ export const unlockAllLessons = process.env.NEXT_PUBLIC_UNLOCK_ALL_LESSONS === "
  */
 export const everyoneTests = true;
 
+/**
+ * The address search engines should know the site by: canonical links, the sitemap and
+ * robots.txt. Always the production domain, even in development and on the old
+ * slovko-eight.vercel.app address (which next.config.ts marks noindex).
+ */
+export const canonicalOrigin = "https://slovko.eu";
+
 /** Absolute site URL for redirects (Stripe, auth emails). */
 export function siteUrl(request?: Request): string {
   const configured = process.env.NEXT_PUBLIC_SITE_URL;

@@ -65,6 +65,6 @@ export const config = {
     // Skip static files, images, the service worker's files, the Stripe webhook and
     // Supabase's email hook (they have no session), and the course's audio (/api/tts: the
     // same clip for everyone, and a cold request waited for this proxy to start too).
-    "/((?!_next/static|_next/image|favicon.ico|sw.js|offline.html|manifest.webmanifest|api/stripe/webhook|api/auth/send-email|api/tts|.*\\.(?:svg|png|jpg|jpeg|gif|webp|mp3)$).*)",
+    "/((?!_next/static|_next/image|favicon.ico|sw.js|offline.html|manifest.webmanifest|robots.txt|sitemap.xml|api/stripe/webhook|api/auth/send-email|api/tts|.*\\.(?:svg|png|jpg|jpeg|gif|webp|mp3)$).*)",
   ],
 };
