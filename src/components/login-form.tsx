@@ -26,9 +26,11 @@ export function LoginForm() {
   // signed out (the logo's /learn, a lesson's link) still hold "sign in first", and would
   // bring the learner straight back here (in the app, to "You're signed in" and no way on).
   const goOn = () => window.location.assign(next);
-  const [mode, setMode] = useState<"signin" | "signup">(
-    params.get("mode") === "signup" ? "signup" : "signin",
-  );
+  // "reset": a forgotten password, asked for by email (the link leads to /account/password).
+  const [mode, setMode] = useState<"signin" | "signup" | "reset">(() => {
+    const asked = params.get("mode");
+    return asked === "signup" || asked === "reset" ? asked : "signin";
+  });
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
@@ -70,6 +72,15 @@ export function LoginForm() {
     if (!supabase) return;
     setBusy(true);
     setMessage(null);
+    if (mode === "reset") {
+      // Supabase answers the same whether or not the address has an account.
+      const { error } = await supabase.auth.resetPasswordForEmail(email, {
+        redirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent("/account/password")}`,
+      });
+      setBusy(false);
+      setMessage(error ? { kind: "error", text: error.message } : { kind: "info", text: t("login.reset.sent", { email }) });
+      return;
+    }
     const { data, error } =
       mode === "signin"
         ? await supabase.auth.signInWithPassword({ email, password })
@@ -121,10 +132,18 @@ export function LoginForm() {
         </div>
       )}
       <h1 className="text-center text-3xl">
-        {t(mode === "signup" ? "login.title.signUp" : fromLesson ? "login.title.fromLesson" : "login.title.signIn")}
+        {t(
+          mode === "reset"
+            ? "login.reset.title"
+            : mode === "signup"
+              ? "login.title.signUp"
+              : fromLesson
+                ? "login.title.fromLesson"
+                : "login.title.signIn",
+        )}
       </h1>
       <p className="mt-2 text-center text-muted">
-        {t(mode === "signin" ? "login.sub.signIn" : "login.sub.signUp")}
+        {t(mode === "reset" ? "login.reset.sub" : mode === "signin" ? "login.sub.signIn" : "login.sub.signUp")}
       </p>
 
       <form onSubmit={submit} className="mt-8 space-y-3">
@@ -144,16 +163,32 @@ export function LoginForm() {
           onChange={(e) => setEmail(e.target.value)}
           className="w-full rounded-xl border-[1.5px] border-border-strong bg-bg px-4 py-3 outline-none focus:border-accent"
         />
-        <input
-          type="password"
-          required
-          minLength={8}
-          autoComplete={mode === "signin" ? "current-password" : "new-password"}
-          placeholder={t("login.password")}
-          value={password}
-          onChange={(e) => setPassword(e.target.value)}
-          className="w-full rounded-xl border-[1.5px] border-border-strong bg-bg px-4 py-3 outline-none focus:border-accent"
-        />
+        {mode !== "reset" && (
+          <input
+            type="password"
+            required
+            minLength={8}
+            autoComplete={mode === "signin" ? "current-password" : "new-password"}
+            placeholder={t("login.password")}
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            className="w-full rounded-xl border-[1.5px] border-border-strong bg-bg px-4 py-3 outline-none focus:border-accent"
+          />
+        )}
+        {mode === "signin" && (
+          <div className="text-right">
+            <button
+              type="button"
+              onClick={() => {
+                setMode("reset");
+                setMessage(null);
+              }}
+              className="text-sm font-semibold text-brand underline-offset-2 hover:underline"
+            >
+              {t("login.forgot")}
+            </button>
+          </div>
+        )}
         {message && (
           <p className={`text-sm font-bold ${message.kind === "info" ? "text-ok-dark" : "text-bad"}`}>
             {message.text}
@@ -175,16 +210,16 @@ export function LoginForm() {
           </p>
         )}
         <button type="submit" disabled={busy} className="btn w-full">
-          {busy ? "…" : t(mode === "signin" ? "login.signIn" : "login.createAccount")}
+          {busy ? "…" : t(mode === "reset" ? "login.reset.send" : mode === "signin" ? "login.signIn" : "login.createAccount")}
         </button>
       </form>
 
-      {(!inApp || native.length > 0) && (
+      {mode !== "reset" && (!inApp || native.length > 0) && (
         <div className="my-6 flex items-center gap-3 text-sm font-bold text-muted">
           <span className="h-0.5 flex-1 bg-border" /> {t("login.or")} <span className="h-0.5 flex-1 bg-border" />
         </div>
       )}
-      {inApp ? (
+      {mode === "reset" ? null : inApp ? (
         <div className="space-y-3">
           {native.map((provider) => (
             <button
@@ -212,17 +247,32 @@ export function LoginForm() {
       )}
 
       <p className="mt-8 text-center text-muted">
-        {t(mode === "signin" ? "login.newHere" : "login.haveAccount")}{" "}
-        <button
-          type="button"
-          onClick={() => {
-            setMode(mode === "signin" ? "signup" : "signin");
-            setMessage(null);
-          }}
-          className="font-semibold text-brand"
-        >
-          {t(mode === "signin" ? "login.toSignUp" : "login.toSignIn")}
-        </button>
+        {mode === "reset" ? (
+          <button
+            type="button"
+            onClick={() => {
+              setMode("signin");
+              setMessage(null);
+            }}
+            className="font-semibold text-brand"
+          >
+            {t("login.reset.back")}
+          </button>
+        ) : (
+          <>
+            {t(mode === "signin" ? "login.newHere" : "login.haveAccount")}{" "}
+            <button
+              type="button"
+              onClick={() => {
+                setMode(mode === "signin" ? "signup" : "signin");
+                setMessage(null);
+              }}
+              className="font-semibold text-brand"
+            >
+              {t(mode === "signin" ? "login.toSignUp" : "login.toSignIn")}
+            </button>
+          </>
+        )}
       </p>
       {/* In the app, what the site's footer has: the language and the privacy policy. */}
       {inApp && (

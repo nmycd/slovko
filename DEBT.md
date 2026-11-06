@@ -29,10 +29,9 @@ push to `main`). After changing a Vercel environment variable, redeploy.
     few weeks.
   - Optional: Porkbun's email forwarding for `hello@slovko.eu`, so replies
     reach a real inbox (they bounce today).
-- [ ] **No "Forgot password?".** Someone who forgets their password can't get
-  back in without writing to us. The reset email is written in all five
-  languages (`reset` in `src/lib/email/auth-email-copy.ts`); missing are the
-  link on sign-in and a page to choose the new password.
+- [x] **"Forgot password?"** (2026-11-06). Sign-in's link asks for the
+  email; Supabase sends the reset email through the hook; its link signs the
+  learner in (`/auth/confirm`) and goes on to `/account/password`.
 - [ ] **Rotate the Gemini API keys.** Two Gemini keys were pasted into a chat
   on 2026-10-14. In Google AI Studio, delete the unused one (the free-tier key
   starting `AQ.`) and rotate the live one, then update `GEMINI_API_KEY` in

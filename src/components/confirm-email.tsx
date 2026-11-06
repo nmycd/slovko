@@ -13,6 +13,8 @@ export function ConfirmEmail() {
   const [busy, setBusy] = useState(false);
   const tokenHash = params.get("token_hash");
   const type = params.get("type");
+  // A password reset goes on to choosing the new password (/account/password).
+  const reset = type === "recovery";
 
   if (!tokenHash || !type) {
     return (
@@ -32,13 +34,13 @@ export function ConfirmEmail() {
       onSubmit={() => setBusy(true)}
       className="card p-6 text-center"
     >
-      <h1 className="text-3xl">{t("confirm.title")}</h1>
-      <p className="mt-2 text-muted">{t("confirm.body")}</p>
+      <h1 className="text-3xl">{t(reset ? "confirm.reset.title" : "confirm.title")}</h1>
+      <p className="mt-2 text-muted">{t(reset ? "confirm.reset.body" : "confirm.body")}</p>
       <input type="hidden" name="token_hash" value={tokenHash} />
       <input type="hidden" name="type" value={type} />
       <input type="hidden" name="next" value={params.get("next") ?? ""} />
       <button type="submit" disabled={busy} className="btn mt-6 w-full">
-        {t("confirm.button")}
+        {t(reset ? "confirm.reset.button" : "confirm.button")}
       </button>
     </form>
   );

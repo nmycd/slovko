@@ -141,7 +141,8 @@ writes the email in the learner's language and sends it through Resend from
 verified in Resend). Its link leads to `/auth/confirm`, a page with one button:
 the token is used only on that tap, since mail filters open every link to
 check it (Microsoft's did within seconds and spent the first one). The tap
-signs the learner in wherever the link was opened. It needs `RESEND_API_KEY` and `SEND_EMAIL_HOOK_SECRET`
+signs the learner in wherever the link was opened. Sign-in's "Forgot password?"
+sends the same kind of email, whose link goes on to `/account/password`. It needs `RESEND_API_KEY` and `SEND_EMAIL_HOOK_SECRET`
 (the hook's secret); while the hook is on and they're missing, sign-ups fail.
 The words are in `src/lib/email/auth-email-copy.ts`.
 
