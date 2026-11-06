@@ -236,7 +236,7 @@ export function CoursePath({
           t={t}
         />
       ))}
-      <ExamsSection exams={exams} unlocked={unlocked} dev={dev} t={t} />
+      <ExamsSection course={courseId} exams={exams} unlocked={unlocked} dev={dev} t={t} />
       {ahead && <AheadNotice href={ahead} onClose={() => setAhead(null)} t={t} />}
     </div>
   );
@@ -249,17 +249,32 @@ export function CoursePath({
  * which sells nothing yet (lib/app-screens), only marked. A free one (A1's) is open to all,
  * and the top of the path points at it (learn-frame's SampleTestHint, which scrolls here).
  */
-function ExamsSection({ exams, unlocked, dev, t }: { exams: ExamSummary[]; unlocked: boolean; dev: boolean; t: Translate }) {
+/** The id of a course's mock exams heading: one per course, since a page keeps the others' paths too (course-stack.tsx). */
+export const examsId = (course: CourseId) => `path-exams-${course}`;
+
+function ExamsSection({
+  course,
+  exams,
+  unlocked,
+  dev,
+  t,
+}: {
+  course: CourseId;
+  exams: ExamSummary[];
+  unlocked: boolean;
+  dev: boolean;
+  t: Translate;
+}) {
   const stripe = useStripeShown();
   const shown = exams.filter((e) => dev || (!e.draft && !e.experiment));
   if (!shown.length) return null;
   const closed = !dev && !unlocked;
   return (
-    <section aria-labelledby="path-exams" className="mt-16 mb-12 scroll-mt-24 max-lg:scroll-mt-[calc(var(--safe-top,0px)+var(--site-header,4rem)+var(--course-tabs,0px)+1rem)]">
+    <section aria-labelledby={examsId(course)} className="mt-16 mb-12 scroll-mt-24 max-lg:scroll-mt-[calc(var(--safe-top,0px)+var(--site-header,4rem)+var(--course-tabs,0px)+1rem)]">
       <div className="flex items-center gap-4 rounded-2xl border-2 border-border-strong p-5">
         <ClipboardIcon size={34} className="shrink-0 text-brand" />
         <div>
-          <h2 id="path-exams" className="text-2xl">
+          <h2 id={examsId(course)} className="text-2xl">
             {t("path.exams.title")}
           </h2>
           <p className="mt-1 text-sm text-muted">{t("path.exams.body")}</p>

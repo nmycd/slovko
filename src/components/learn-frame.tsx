@@ -11,6 +11,8 @@ import { useInApp } from "@/lib/app-screens";
 import { ReviewCard } from "@/components/review/review-card";
 import { courseOpen, courses, type CourseId } from "@/lib/course/courses";
 import { GetTheAppCard } from "@/components/get-the-app";
+import { examsId } from "@/components/course-path";
+import { byIdOnScreen } from "@/lib/on-screen";
 import type { Translate } from "@/lib/i18n";
 import { createStore } from "@/lib/store";
 
@@ -44,7 +46,7 @@ export function LearnFrame({
   // the free test at the end of the path, first thing.
   const paidNothing = ready && premiumKnown && !courses.some((c) => hasCourse(c.id));
   const sampleHint = course && paidNothing && sampleTests.includes(course.id) && (
-    <SampleTestHint level={course.level} t={t} />
+    <SampleTestHint course={course.id} level={course.level} t={t} />
   );
   // They read the device's storage (review cards, the search text), so they wait for the app.
   // The review page is the card at length, so it goes without the card.
@@ -169,7 +171,7 @@ const sampleHintClosed = createStore<boolean>(
  * The top of a course path: there's a free test at its end (course-path's exam section,
  * which "Show me" scrolls to). Closed once, gone on this device.
  */
-function SampleTestHint({ level, t }: { level: string; t: Translate }) {
+function SampleTestHint({ course, level, t }: { course: CourseId; level: string; t: Translate }) {
   const closed = useSyncExternalStore(sampleHintClosed.subscribe, sampleHintClosed.get, () => true);
   if (closed) return null;
   return (
@@ -179,7 +181,7 @@ function SampleTestHint({ level, t }: { level: string; t: Translate }) {
         {t("path.sample.body", { level })}{" "}
         <button
           type="button"
-          onClick={() => document.getElementById("path-exams")?.scrollIntoView({ behavior: "smooth", block: "start" })}
+          onClick={() => byIdOnScreen(examsId(course))?.scrollIntoView({ behavior: "smooth", block: "start" })}
           className="font-semibold whitespace-nowrap text-brand hover:underline"
         >
           {t("path.sample.go")} ↓

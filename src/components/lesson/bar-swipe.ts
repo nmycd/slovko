@@ -4,9 +4,10 @@ import { useRef } from "react";
 import type { PointerEvent } from "react";
 import { holdAutoplay, releaseAutoplay } from "@/lib/audio";
 import { selectionHaptic } from "@/lib/haptics";
+import { onScreen } from "@/lib/on-screen";
 
-// The exercise bars of a lesson (StepNav, marked data-step-nav), as buttons in order.
-const bars = () => [...document.querySelectorAll<HTMLButtonElement>("[data-step-nav] li > button")];
+// The exercise bars of the lesson shown (StepNav, marked data-step-nav), as buttons in order.
+const bars = () => onScreen<HTMLButtonElement>("[data-step-nav] li > button");
 
 /**
  * Sliding a finger (or a pressed mouse) along a lesson's exercise bars opens each bar it

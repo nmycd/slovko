@@ -6,6 +6,7 @@ import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
 import { BookIcon, CheckIcon, ChevronDownIcon, CloseIcon, EyeIcon, EyeOffIcon } from "@/components/icons";
 import { useStripeShown } from "@/lib/app-screens";
+import { byIdOnScreen, firstOnScreen, onScreen } from "@/lib/on-screen";
 import { Ghost, GlossWord, glossRuns } from "@/components/lesson/exercises";
 import { PICTURE_FRAME, Step } from "@/components/lesson/lesson-player";
 import { playSlovak, stopSlovak, useSlovakPlaying, type Clip } from "@/lib/audio";
@@ -603,9 +604,9 @@ function useRailDot(
       if (!frame) frame = requestAnimationFrame(tick);
     };
     const measure = () => {
-      starts = ids.map((id) => (document.getElementById(`task-${id}`)?.getBoundingClientRect().top ?? 0) + window.scrollY);
+      starts = ids.map((id) => (byIdOnScreen(`task-${id}`)?.getBoundingClientRect().top ?? 0) + window.scrollY);
       end = document.documentElement.scrollHeight;
-      head = document.querySelector<HTMLElement>("[data-test-header]")?.offsetHeight ?? 0;
+      head = firstOnScreen("[data-test-header]")?.offsetHeight ?? 0;
       // Each row's place in the list's box (the dot's too: both are in the same positioned box).
       rows = [...ol.children].map((li) => ({ top: (li as HTMLElement).offsetTop, height: (li as HTMLElement).offsetHeight }));
       schedule();
@@ -890,7 +891,7 @@ type Of<K extends Section["kind"]> = Extract<Section, { kind: K }>;
 /** Where a jump puts its target: just under the test's sticky header. */
 function jumpTo(el: Element | null) {
   if (!el) return;
-  const header = document.querySelector("[data-test-header]")?.getBoundingClientRect().bottom ?? 0;
+  const header = firstOnScreen("[data-test-header]")?.getBoundingClientRect().bottom ?? 0;
   const top = el.getBoundingClientRect().top + window.scrollY - header - 12;
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   window.scrollTo({ top: Math.max(0, top), behavior: still ? "instant" : "smooth" });
@@ -923,8 +924,8 @@ function taskTop(section: Element): Element {
 /** The margin's button from just under the list of tasks (or the header) to the screen's foot. */
 function placeStrip(el: HTMLElement | null) {
   if (!el) return;
-  const header = document.querySelector("[data-test-header]")?.getBoundingClientRect().bottom ?? 0;
-  const list = document.querySelector("aside nav")?.getBoundingClientRect().bottom ?? header;
+  const header = firstOnScreen("[data-test-header]")?.getBoundingClientRect().bottom ?? 0;
+  const list = firstOnScreen("aside nav")?.getBoundingClientRect().bottom ?? header;
   el.style.top = `${Math.max(header, list) + 8}px`;
 }
 
@@ -938,10 +939,10 @@ function JumpArrow({ sections, answers, hidden }: { sections: Section[]; answers
     let frame = 0;
     const measure = () => {
       frame = 0;
-      const header = document.querySelector("[data-test-header]")?.getBoundingClientRect().bottom ?? 0;
+      const header = firstOnScreen("[data-test-header]")?.getBoundingClientRect().bottom ?? 0;
       const line = header + (window.innerHeight - header) / 2;
       placeStrip(strip.current);
-      const tasks = [...document.querySelectorAll<HTMLElement>("section[id^='task-']")];
+      const tasks = onScreen("section[id^='task-']");
       // A task runs from its top to the next one's, so the gap between two is the first's.
       const i = tasks.findLastIndex((el) => el.getBoundingClientRect().top <= line);
       const task = tasks[i];
@@ -971,7 +972,7 @@ function JumpArrow({ sections, answers, hidden }: { sections: Section[]; answers
   const section = at && sections.find((s) => s.id === at.id);
   if (!at || !section || hidden) return null;
   const go = () => {
-    const el = document.getElementById(`task-${section.id}`);
+    const el = byIdOnScreen(`task-${section.id}`);
     if (!el) return;
     if (at.up) return jumpTo(taskTop(el));
     const units = sectionUnits(section);
@@ -1320,7 +1321,7 @@ function GapInput({
         onKeyDown={(e) => {
           if (e.key !== "Enter") return;
           e.preventDefault();
-          const gaps = [...document.querySelectorAll<HTMLInputElement>("input[data-gap]:not(:disabled)")];
+          const gaps = onScreen<HTMLInputElement>("input[data-gap]:not(:disabled)");
           gaps[gaps.indexOf(e.currentTarget) + 1]?.focus();
         }}
         lang="sk"
@@ -1812,7 +1813,7 @@ function ReadBody({ section, checked }: { section: Of<"read">; checked: boolean 
   const show = (sentence: number) => {
     const el = text.current?.querySelector<HTMLElement>(`[data-sentence="${sentence}"]`);
     if (!el) return;
-    const head = document.querySelector<HTMLElement>("[data-test-header]")?.offsetHeight ?? 0;
+    const head = firstOnScreen("[data-test-header]")?.offsetHeight ?? 0;
     const box = el.getBoundingClientRect();
     const inView = box.top >= head && box.bottom <= window.innerHeight;
     if (inView) return setFlash([sentence]);
