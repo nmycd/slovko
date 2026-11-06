@@ -4,8 +4,8 @@ import Link from "next/link";
 import { createContext, Fragment, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
-import { BookIcon, CheckIcon, CloseIcon, EyeIcon, EyeOffIcon, LaptopIcon } from "@/components/icons";
-import { usePhoneApp, useStripeShown } from "@/lib/app-screens";
+import { BookIcon, CheckIcon, CloseIcon, EyeIcon, EyeOffIcon } from "@/components/icons";
+import { useStripeShown } from "@/lib/app-screens";
 import { Ghost, GlossWord, glossRuns } from "@/components/lesson/exercises";
 import { Step } from "@/components/lesson/lesson-player";
 import { playSlovak, stopSlovak, useSlovakPlaying, type Clip } from "@/lib/audio";
@@ -422,7 +422,6 @@ function PartTabs({
 /** A test in parts, before it starts: what it is, and the two ways to take it. */
 function ModeChooser({ test, onPick }: { test: ModelTest; onPick: (mode: Mode) => void }) {
   const { t, locale } = useApp();
-  const phoneApp = usePhoneApp();
   const parts = test.parts!;
   const points = (p: Part) =>
     test.sections.filter((s) => p.sections.includes(s.id)).reduce((n, s) => n + sectionScore(s, {}).total, 0);
@@ -446,7 +445,6 @@ function ModeChooser({ test, onPick }: { test: ModelTest; onPick: (mode: Mode) =
           </li>
         ))}
       </ol>
-      {phoneApp && <ComputerNote />}
       <div className="mt-6 grid gap-3 sm:grid-cols-2">
         <button type="button" onClick={() => onPick("practice")} className="tile flex flex-col items-start gap-1 p-4 text-left">
           <span className="font-semibold">{t("test.mode.practice")}</span>
@@ -459,23 +457,6 @@ function ModeChooser({ test, onPick }: { test: ModelTest; onPick: (mode: Mode) =
       </div>
       <p className="mt-4 text-xs text-muted">{test.levelCheck ? t("test.check.ours", { level: test.level }) : t("test.mock.ours")}</p>
     </section>
-  );
-}
-
-/**
- * In the app on a phone (MOBILE.md, "Mock exams"): long texts, answers to type and a clock
- * are closer to the real exam on a computer, at this same site. Before the test starts only.
- */
-function ComputerNote() {
-  const { t } = useApp();
-  return (
-    <div className="mt-5 flex gap-3 rounded-xl bg-surface p-4 text-sm">
-      <LaptopIcon size={22} className="shrink-0 text-brand" />
-      <p>
-        <span className="font-semibold">{t("test.computer.title")}</span>{" "}
-        <span className="text-muted">{t("test.computer.body", { site: location.host })}</span>
-      </p>
-    </div>
   );
 }
 

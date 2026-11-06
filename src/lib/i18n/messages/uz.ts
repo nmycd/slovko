@@ -465,8 +465,6 @@ export const uz: Messages = {
   "test.mock.ours": "Rasmiy imtihondan faqat tuzilishi olingan. Barcha matn, yozuv va topshiriqlarni oʻzimiz yozganmiz.",
   "test.check.about": "Rasmiy imtihonlarga oʻxshatib tuzilgan {level} darajasini tekshirish: vaqtli uchta qism, jami {minutes} daqiqa. Javoblaringiz shu qurilmada saqlanadi.",
   "test.check.ours": "Rasmiy {level} imtihoni yoʻq, shuning uchun bu A2 imtihonining qisqartirilgan varianti. Barcha matn, yozuv va topshiriqlarni oʻzimiz yozganmiz.",
-  "test.computer.title": "Kompyuterda qulayroq.",
-  "test.computer.body": "Uzun matnlar, yoziladigan javoblar va vaqt: katta ekran va klaviatura bilan bu haqiqiy imtihonga yaqinroq. {site} saytini brauzerda oching va bu yerdagidek kiring.",
   "test.mode.practice": "Mashq",
   "test.mode.practiceBody": "Har bir topshiriqni tugatgach tekshiring, ishoralar, soʻz havolalari va qoidalar bilan. Vaqt cheklanmaydi.",
   "test.mode.exam": "Imtihon",

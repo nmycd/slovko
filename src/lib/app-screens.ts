@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useSyncExternalStore } from "react";
-import { isApp, phoneScreen } from "@/lib/platform";
+import { isApp } from "@/lib/platform";
 
 // How the app frames the site's pages (MOBILE.md, "Differences"): no site header or
 // footer, a bar with the streak and XP on top, tabs at the bottom (app-tab-bar.tsx).
@@ -15,14 +15,6 @@ const noopSubscribe = () => () => {};
 /** Whether this page runs inside the app: false while server-rendering and hydrating. */
 export function useInApp(): boolean {
   return useSyncExternalStore(noopSubscribe, isApp, () => false);
-}
-
-/**
- * Whether this page runs in the app on a phone, not a tablet: for what's better done on a
- * bigger screen (the mock exams). False while server-rendering and hydrating.
- */
-export function usePhoneApp(): boolean {
-  return useSyncExternalStore(noopSubscribe, () => isApp() && phoneScreen(), () => false);
 }
 
 /**

@@ -119,15 +119,6 @@ export function viewportExtras(ua = userAgent()): string[] {
   return extras;
 }
 
-/**
- * Whether this device is a phone, by its screen's short side in CSS pixels: phones stay under
- * 500, the smallest iPad has 744. The user agent can't tell: an iPad's Safari, and the app
- * on one, introduce themselves as a Mac.
- */
-export function phoneScreen(): boolean {
-  return typeof screen !== "undefined" && Math.min(screen.width, screen.height) < 600;
-}
-
 /** The stores the app is listed in, for "get the app" (get-the-app.tsx): none until it's listed. */
 export function listedStores(): { platform: AppPlatform; url: string }[] {
   return (Object.keys(STORE_URLS) as AppPlatform[]).flatMap((platform) => {

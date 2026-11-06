@@ -470,8 +470,6 @@ export const en = {
   "test.mock.ours": "Only the structure comes from the official exam. We wrote every text, recording and task ourselves.",
   "test.check.about": "A {level} level check, built like the official exams: three timed parts, {minutes} minutes altogether. Your answers stay on this device.",
   "test.check.ours": "There's no official {level} exam, so this is a shorter version of the A2 one. We wrote every text, recording and task ourselves.",
-  "test.computer.title": "Best done on a computer.",
-  "test.computer.body": "Long texts, answers to type and a clock: a bigger screen and a keyboard bring it closer to the real exam. Open {site} in a browser and sign in as you do here.",
   "test.mode.practice": "Practice",
   "test.mode.practiceBody": "Check each task when you're done with it, with hints, word links and rules. No clock.",
   "test.mode.exam": "Exam",
