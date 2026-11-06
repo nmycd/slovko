@@ -8,7 +8,7 @@ What's unfinished, half-done or waiting on someone. Two kinds:
   them involves.
 
 Production is https://slovko.eu (Vercel Hobby, deploys every push to
-`main`); the old https://slovko-eight.vercel.app sends browsers there. After
+`main`); the old https://slovko-eight.vercel.app sends page loads there. After
 changing a Vercel environment variable, redeploy.
 
 ## Needs the owner
@@ -128,12 +128,14 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     `WKAppBoundDomains` lists slovko.eu instead of the vercel.app address;
     TestFlight build of 2026-11-05. Native Apple and Google sign-in use ID
     tokens, not redirects, so they don't depend on the address (both sheets
-    open in the simulator). Earlier TestFlight builds still open
-    slovko-eight.vercel.app.
-  - Browsers on slovko-eight.vercel.app go on to the same page on slovko.eu
-    (a 308 from `src/proxy.ts`, 2026-11-06). The app still gets every page
-    there, and so do API calls and Next's data requests from a tab left open.
-    Sessions are per address, so people sign in again on slovko.eu.
+    open in the simulator). Earlier TestFlight builds opened
+    slovko-eight.vercel.app; none is installed any more (the owner,
+    2026-11-06).
+  - Page loads on slovko-eight.vercel.app, in browsers and the app alike, go
+    on to the same page on slovko.eu (a 308 from `src/proxy.ts`, 2026-11-06).
+    API calls and Next's data requests from a tab left open still get
+    answers there. Sessions are per address, so people sign in again on
+    slovko.eu.
 
   Still open:
   - Google Auth Platform → Branding: home page `https://slovko.eu`, privacy
@@ -144,11 +146,6 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     screen (Verify branding). The site has a robots.txt, a sitemap and
     canonical links to slovko.eu since November 2026; the vercel.app address
     answers with `X-Robots-Tag: noindex`.
-  - Redirecting the app on slovko-eight.vercel.app too, once no installed
-    shell opens it: then a redirect in Vercel → Domains can replace the one
-    in `src/proxy.ts`. Expire the TestFlight builds from before 2026-11-05 in
-    App Store Connect (TestFlight → the build → Expire Build) to get there
-    sooner; otherwise they expire 90 days after upload.
 - [ ] **If the name changes: Apple's and Google's identifiers.** What people
   see changes freely: the app's name (`appName` in `capacitor.config.ts`, then
   `npm run app:sync`), its App Store name, and the Services ID's description,

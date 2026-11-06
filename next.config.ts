@@ -7,8 +7,8 @@ const nextConfig: NextConfig = {
   // so a file never changes: browsers, the CDN and the offline copies can keep it forever.
   async headers() {
     return [
-      // The old address (slovko-eight.vercel.app, still opened by older app shells) shows the
-      // same pages as slovko.eu: kept out of search engines, so they don't count it twice.
+      // The old address (slovko-eight.vercel.app) sends page loads on to slovko.eu (src/proxy.ts);
+      // whatever it still answers itself is kept out of search engines, so they don't count it twice.
       {
         source: "/:path*",
         has: [{ type: "host", value: ".*\\.vercel\\.app" }],

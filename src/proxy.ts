@@ -1,9 +1,9 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { canonicalOrigin, isSupabaseConfigured, supabasePublishableKey, supabaseUrl } from "@/lib/env";
-import { shellVersion, wholeSiteInShell } from "@/lib/platform";
+import { wholeSiteInShell } from "@/lib/platform";
 
-// Sends browsers on the old vercel.app address to the same page on slovko.eu.
+// Sends page loads on the old vercel.app address to the same page on slovko.eu.
 // Keeps the Supabase auth session fresh: refreshes an expired access token
 // and writes the new cookies onto both the request and the response.
 // Also sends signed-out visitors from lessons and reviews (in the app, from everything) to
@@ -66,16 +66,15 @@ const OLD_HOST = "slovko-eight.vercel.app";
 
 /**
  * Where a request to the old address belongs on slovko.eu, or null to answer it there.
- * Only a browser's page loads move. The app stays: shells from before 2026-11-05 open the
- * old address and may load no other (MOBILE.md, "Differences"). So do API calls and the
- * router's data requests (`RSC`), which a tab left open from before would make across sites.
+ * Every page load moves, in browsers and in the app alike: no installed shell opens the old
+ * address any more (the owner, 2026-11-06). API calls and the router's data requests
+ * (`RSC`) stay, since a tab left open from before would make them across sites.
  */
 function movedAddress(request: NextRequest): URL | null {
   const { hostname, pathname, search } = request.nextUrl;
   if (hostname !== OLD_HOST) return null;
   if (request.method !== "GET" && request.method !== "HEAD") return null;
   if (pathname.startsWith("/api/") || request.headers.has("rsc")) return null;
-  if (shellVersion(request.headers.get("user-agent") ?? "") !== null) return null;
   return new URL(pathname + search, canonicalOrigin);
 }
 
