@@ -23,7 +23,7 @@ import {
   type Answers,
   type Verdict,
 } from "@/lib/model-test/grade";
-import { instruction } from "@/lib/model-test/instructions";
+import { instruction, withoutExample } from "@/lib/model-test/instructions";
 import type {
   ChoiceItem,
   Gap,
@@ -2181,7 +2181,7 @@ function Summary({
                   </a>
                 </td>
                 <td className="py-1.5 pr-3 text-muted">
-                  {instruction(section.taskEn, locale)}
+                  {withoutExample(instruction(section.taskEn, locale))}
                   {section.kind === "write" && <span className="ml-1">({t("test.selfMarkedShort")})</span>}
                 </td>
                 <td className="py-1.5 text-right whitespace-nowrap">{checked ? `${right} / ${total}` : `– / ${total}`}</td>

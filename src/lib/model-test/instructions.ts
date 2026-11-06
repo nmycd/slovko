@@ -830,6 +830,20 @@ const INSTRUCTIONS: Record<string, Translations> = {
 export const instruction = (en: string, locale: Locale): string =>
   (locale !== "en" && INSTRUCTIONS[en]?.[locale]) || en;
 
+// The sentence that names a task's worked example ("Sentence 0 is the example.", "Речення 0
+// — приклад.", "0-gap — namuna."…), in any of the languages.
+const EXAMPLE_SENTENCE = /(?:\b(?:is|are) the example|— (?:приклад|пример|namuna)|ნიმუშია)\.$/u;
+
+/**
+ * An instruction without its example sentence, for the result's list of tasks, where
+ * the same "0 is the example" on every row says nothing.
+ */
+export const withoutExample = (text: string): string =>
+  text
+    .split(/(?<=[.!?])\s+/u)
+    .filter((sentence) => !EXAMPLE_SENTENCE.test(sentence))
+    .join(" ");
+
 /** The English instructions without a translation in some language (for a check). */
 export const untranslated = (texts: string[]): string[] =>
   texts.filter((en) => (["uk", "ru", "uz", "ka"] as const).some((l) => !INSTRUCTIONS[en]?.[l]));
