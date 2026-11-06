@@ -14,22 +14,25 @@ push to `main`). After changing a Vercel environment variable, redeploy.
 
 ### High priority
 
-- [ ] **Sign-up emails from slovko.eu.** Supabase's built-in sender is meant
+- [x] **Sign-up emails from slovko.eu.** Supabase's built-in sender is meant
   for testing: it allows only a few auth emails an hour and often lands in
-  spam, so real users signing up with email and password may never get their
-  confirmation email. Built (November 2026): Supabase's Send Email hook calls
-  `/api/auth/send-email`, which sends Slovko's own email through Resend, in
-  the learner's language (README, *Resend*). Still the owner's:
-  1. A Resend account; add `slovko.eu` (Ireland) and its DNS records at
-     Porkbun; an API key with sending access into `.env.local` as
-     `RESEND_API_KEY` (then copied to Vercel).
-  2. Supabase → Authentication → Hooks → Send Email, HTTPS,
-     `https://slovko.eu/api/auth/send-email`; its secret into `.env.local` as
-     `SEND_EMAIL_HOOK_SECRET` (copied to Vercel and deployed before the hook
-     is switched on).
-  3. Optional: Porkbun's email forwarding for `hello@slovko.eu`, so replies
-     reach a real inbox.
-  The uz and ka wording wants a native speaker's read.
+  spam. Since 2026-11-06 Supabase's Send Email hook (on) calls
+  `/api/auth/send-email`, which sends Slovko's own email through Resend from
+  `hello@slovko.eu`, in the learner's language (README, *Resend*). `slovko.eu`
+  is verified in Resend (Ireland), with its records and a `_dmarc` policy
+  (`p=none`) at Porkbun; `RESEND_API_KEY` and `SEND_EMAIL_HOOK_SECRET` are on
+  Vercel. The owner's Gmail test arrived, and its link signed in. Left:
+  - The uz and ka wording wants a native speaker's read.
+  - Microsoft 365 (an iu.edu test address) opened the link with its robot and
+    the email never reached the inbox or Junk (quarantined or dropped): a new
+    domain has no reputation yet. Check again with a Microsoft address in a
+    few weeks.
+  - Optional: Porkbun's email forwarding for `hello@slovko.eu`, so replies
+    reach a real inbox (they bounce today).
+- [ ] **No "Forgot password?".** Someone who forgets their password can't get
+  back in without writing to us. The reset email is written in all five
+  languages (`reset` in `src/lib/email/auth-email-copy.ts`); missing are the
+  link on sign-in and a page to choose the new password.
 - [ ] **Rotate the Gemini API keys.** Two Gemini keys were pasted into a chat
   on 2026-10-14. In Google AI Studio, delete the unused one (the free-tier key
   starting `AQ.`) and rotate the live one, then update `GEMINI_API_KEY` in
@@ -117,6 +120,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     endpoint, `we_1UQfYvBFKEU0K2zyCkRy9pA4`, is disabled, not deleted.
 
   - Signing in on slovko.eu works; the owner checked it on 2026-11-05.
+  - Resend verified `slovko.eu` on 2026-11-06 (see *Sign-up emails from
+    slovko.eu*).
   - The app shell opens `https://slovko.eu` (`capacitor.config.ts`), and
     `WKAppBoundDomains` lists slovko.eu instead of the vercel.app address;
     TestFlight build of 2026-11-05. Native Apple and Google sign-in use ID
@@ -127,7 +132,6 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   Still open:
   - Google Auth Platform → Branding: home page, privacy policy link,
     authorized domain.
-  - Verifying the domain in Resend (see *Sign-up emails from slovko.eu*).
   - Sending browsers from slovko-eight.vercel.app to slovko.eu once no
     installed shell opens the old address. Sessions are per address, so
     people sign in again there.
