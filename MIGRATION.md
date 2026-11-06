@@ -2,8 +2,24 @@
 
 A plan for moving the Supabase project from AWS us-west-2 (Oregon) to
 eu-central-1 (Frankfurt), and Vercel's functions from `iad1` (Virginia) to
-`fra1` (Frankfurt), before the real launch. **Nothing has moved yet.** Written
-on 2026-11-06; the owner decides whether and when. Linked from DEBT.md.
+`fra1` (Frankfurt), before the real launch. Written on 2026-11-06. Linked
+from DEBT.md.
+
+## Progress
+
+- **2026-11-06, preparation started.** The owner said go (checkpoint A) and
+  made the new project, `lmscciqhxwtfdyvymios`. Its database address is in
+  AWS's eu-central-1 range. It runs Postgres 17.11 and is empty.
+- Done: 1.1, 1.2 and 1.3. Both scripts were tried on the new project only;
+  the live project hasn't been read.
+- **Next: checkpoint B.**
+- Where things are:
+  - Both projects' values are in `.env.migration.local`, in the worktree of
+    the session doing the move (`.claude/worktrees/dreamy-leakey-f79141`).
+    The repo's guard keeps sessions from writing to the main checkout.
+  - The old project's values were copied there from `.env.local`, so they
+    survive the switch for the rollback and step 3.2.
+  - `psql` and `pg_dump` 18.6 are installed (Homebrew `libpq`).
 
 ## Why
 
@@ -168,17 +184,21 @@ live in the session's scratchpad, never in the repo, and are deleted in step
 
 - 1.1 **Owner:** create the project, Central EU (Frankfurt), on the chosen
   plan, with a strong database password. Put the new URL, publishable key,
-  secret key and session-pooler connection string, plus the old project's
-  connection string, in `.env.migration.local` in the main checkout
-  (git-ignored by `.env*`).
+  secret key, session-pooler connection string and password in
+  `.env.migration.local` (git-ignored by `.env*`; see *Progress* for where it
+  is).
 - 1.2 **Code:** install `libpq` with Homebrew (for `pg_dump` and `psql`). Write
   two scripts:
-  - `scripts/migrate/compare.mjs`: row counts for every table above, on both
-    projects, side by side.
+  - `scripts/migrate/compare.sh`: row counts for every table above, plus the
+    audio bucket's files and bytes and the cron jobs, on both projects side
+    by side. It exits 1 when anything differs. `compare.sh new` (or `old`)
+    shows one side.
   - `scripts/migrate/copy-storage.ts`: copies `tts` from the old project to
-    the new one, skipping dead prefixes and any object already there at the
-    same size, with a few at a time in parallel. It prints totals and can be
-    stopped and run again.
+    the new one, skipping dead prefixes and any file already there at the
+    same size, 8 at a time. `--dry-run` sizes the job. It prints totals and
+    can be stopped and run again. On the new project's Storage API it moved
+    about 2.5 files a second, so the real bucket takes a while: run it in
+    the background.
 - 1.3 **Code:** let `SEND_EMAIL_HOOK_SECRET` hold two secrets, separated by a
   space, accepting a signature from either. Then both projects' hooks work
   during the rehearsal and a rollback. A small change to
@@ -206,7 +226,7 @@ live in the session's scratchpad, never in the repo, and are deleted in step
     `auth.identities`) and restore it into the new project. That's one `psql`
     transaction, starting with `SET session_replication_role = replica`, so
     triggers don't fire twice and foreign keys wait.
-  - `compare.mjs` must match table for table.
+  - `compare.sh` must match table for table.
   - Run the site locally (`npm run dev`, with `.env.local` pointing at the
     new project) and test: the owner's password sign-in; Google and Apple on
     the web; progress, Premium and bought courses; the review deck; audio; a
@@ -232,10 +252,10 @@ nothing is lost."
   "Allow new users to sign up". Note the time: T0.
 - 2.2 **Code:** clear the rehearsal's rows from the new project:
   `delete from auth.users` (it cascades to every learner table), then
-  `delete from public.contact_messages`. `compare.mjs` shows zeros on the new
+  `delete from public.contact_messages`. `compare.sh` shows zeros on the new
   side.
 - 2.3 **Code:** the final data dump from the old project, restored as in the
-  rehearsal (a few minutes at tester scale). `compare.mjs` must match.
+  rehearsal (a few minutes at tester scale). `compare.sh` must match.
 
 ✋ **D: the counts match.** Switch.
 
