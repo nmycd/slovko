@@ -101,6 +101,11 @@ function grade(ex: Exercise, answer: Answer, tiles: string[], typed = false): Re
       return { ...result, why: whys.length ? whys.join(" ") : undefined };
     }
     case "listen":
+      // Built from tiles as it's heard (A1's first units, see course/typing).
+      if (ex.distractors) {
+        const words = Array.isArray(answer) ? (answer as number[]).map((i) => tiles[i]) : [];
+        return checkBuiltAnswer(words, [ex.sk]);
+      }
       return {
         ...checkTyped(typeof answer === "string" ? answer : "", [ex.sk], (word) => properNames.has(word)),
         solution: ex.sk,
@@ -129,8 +134,8 @@ function grade(ex: Exercise, answer: Answer, tiles: string[], typed = false): Re
  * the learner must have met the form: its grammar card is in an earlier lesson, or
  * it's in a review lesson, or among the later half of a grammar lesson's forms, or it's
  * the second try of one missed; and its coin, flipped as the lesson starts (`coin`, 0–1),
- * must fall under its `chance` (0.4 early in A1, rising to 1 by the end of A2). Otherwise
- * it's picked from the options, as before.
+ * must fall under its `chance` (0 in A1's units 1–2, 0.4 from unit 3, rising to 1 by the
+ * end of A2: course/typing). Otherwise it's picked from the options, as before.
  */
 function typesForm(lesson: Lesson, index: number, retry: boolean, coin: number): boolean {
   const ex = lesson.exercises[index];
@@ -695,7 +700,9 @@ export function Step({
       ? initial.tiles
       : ex.type === "build"
         ? shuffle([...toTiles(ex.answers[0]), ...ex.distractors])
-        : [],
+        : ex.type === "listen" && ex.distractors
+          ? shuffle([...toTiles(ex.sk), ...ex.distractors])
+          : [],
   );
   // Choice and fill options in a new order (most are written with the answer first): one
   // permutation of the indexes, so it fits the options in any language. Answers stay
@@ -887,7 +894,7 @@ export function Step({
               />
             )}
             {ex.type === "listen" && (
-              <ListenView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} />
+              <ListenView exercise={ex} tiles={tiles} answer={answer} setAnswer={setAnswer} locked={locked} />
             )}
             {ex.type === "spell" && (
               <SpellView exercise={ex} answer={answer} setAnswer={setAnswer} locked={locked} />

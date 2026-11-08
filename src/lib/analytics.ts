@@ -225,7 +225,7 @@ function createRun(info: RunInfo) {
     event("quit", {
       position: place?.position ?? null,
       exercise_id: place?.exercise.id ?? null,
-      exercise_type: place?.exercise.type ?? null,
+      exercise_type: place ? (tiledListen(place.exercise) ? "listen-tiles" : place.exercise.type) : null,
       answered,
       ms: Date.now() - startedAt,
       detail: place?.retry ? { retry: true } : null,
@@ -254,7 +254,13 @@ function createRun(info: RunInfo) {
         unit: from.unit ?? null,
         lesson_id: a.lessonId ?? info.lessonId ?? null,
         exercise_id: a.exercise.id,
-        exercise_type: a.typed ? `${a.exercise.type}-typed` : a.heard ? `${a.exercise.type}-heard` : a.exercise.type,
+        exercise_type: a.typed
+          ? `${a.exercise.type}-typed`
+          : a.heard
+            ? `${a.exercise.type}-heard`
+            : tiledListen(a.exercise)
+              ? "listen-tiles"
+              : a.exercise.type,
         position: a.position,
         retry: a.retry,
         skipped: !r,
@@ -263,7 +269,7 @@ function createRun(info: RunInfo) {
         score: r?.score ?? (r?.tally ? Math.round((r.tally.right / Math.max(r.tally.total, 1)) * 100) : null),
         answer: r && a.answer !== undefined ? answerText(a.exercise, a.answer, a.tiles ?? []) : null,
         ms: Math.max(0, Math.round(a.ms)),
-        hint: TYPED.has(a.exercise.type) || a.typed ? hintOn() : a.heard ? a.heard.shown : null,
+        hint: (TYPED.has(a.exercise.type) && !tiledListen(a.exercise)) || a.typed ? hintOn() : a.heard ? a.heard.shown : null,
         drill: a.drill ?? null,
         rating: a.rating ?? null,
         locale: localeStore.get(),
@@ -368,6 +374,11 @@ export function reportProblem(
 /** Exercises with the typing hint (see hint-pref). */
 const TYPED = new Set<string>(["listen", "spell", "memorize"]);
 
+/** A dictation built from tiles, not typed (A1's first units, course/typing): logged as "listen-tiles". */
+function tiledListen(ex: Exercise): boolean {
+  return ex.type === "listen" && !!ex.distractors;
+}
+
 /** How the grader took an answer: a forgiven slip of any kind (see `CheckResult.note`) is a typo. */
 function markOf(r: Resolution): "right" | "accents" | "typo" | "wrong" {
   if (!r.correct) return "wrong";
@@ -383,7 +394,7 @@ function answerText(ex: Exercise, answer: Answer, tiles: string[]): string | nul
     text = ex.type === "choice" || ex.type === "fill" ? (ex.options[answer] ?? null) : String(answer);
   } else if (Array.isArray(answer)) {
     text =
-      ex.type === "build"
+      ex.type === "build" || ex.type === "listen"
         ? (answer as number[]).map((i) => tiles[i]).join(" ")
         : answer.join(ex.type === "memorize" ? " | " : ",");
   }

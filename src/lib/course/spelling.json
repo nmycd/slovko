@@ -1,13 +1,4 @@
 {
-  "u1-l1": [
-    {"after":"choice-dobry-den","sk":"pán"},
-    {"after":"dobre-rano","sk":"ráno"},
-    {"after":"dobry-vecer","sk":"dobré"}
-  ],
-  "u1-l3": [
-    {"after":"mam-sa-zle","sk":"mám"},
-    {"after":"match-mam-sa","sk":"výborne"}
-  ],
   "u3-l1": [
     {"after":"choice-kupelna","sk":"kúpeľňa","gloss":"u3-l1#kupelna"},
     {"after":"hore-dole","sk":"hore"}
@@ -22,6 +13,9 @@
   ],
   "u5-l2": [
     {"after":"grammar-adjectives-change-too","sk":"kávu"}
+  ],
+  "u5-obchod": [
+    {"after":"obchod","sk":"mám"}
   ],
   "u5-l6": [
     {"after":"kytica","sk":"dnes"}

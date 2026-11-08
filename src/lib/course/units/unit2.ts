@@ -114,7 +114,13 @@ export const unit2: Unit = {
           answer: 0,
           why: "After z, Amerika changes -a to **-y**: z Amerik**y**. And it stays z: zo is only for words starting with s, z, š or ž.",
         },
-        { id: "listen-odkial-si-som", type: "listen", sk: "Odkiaľ si? Som z Poľska.", en: "Where are you from? I'm from Poland." },
+        {
+          id: "listen-odkial-si-som",
+          type: "listen",
+          sk: "Odkiaľ si? Som z Poľska.",
+          en: "Where are you from? I'm from Poland.",
+          distractors: ["ste", "Poľsko"],
+        },
         {
           id: "som-irka",
           type: "intro",

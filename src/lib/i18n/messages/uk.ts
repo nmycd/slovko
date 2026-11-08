@@ -239,6 +239,7 @@ export const uk: Messages = {
   "ex.writeSlovak": "Напишіть словацькою",
   "ex.writeNative": "Напишіть українською",
   "ex.listen": "Напишіть, що чуєте",
+  "ex.listenTiles": "Складіть, що чуєте",
   "ex.spell": "Напишіть слово, яке чуєте",
   "ex.spellPlaceholder": "Напишіть слово",
   "ex.listenPlaceholder": "Пишіть словацькою (діакритика не обов'язкова)",

@@ -73,12 +73,24 @@ export type BuildExercise = {
   keepCase?: string[];
 };
 
-/** Type what you hear. */
+/**
+ * Type what you hear (a dictation), or, with `distractors`, build it from word tiles as
+ * it's heard: how A1's first units play it, where nothing is typed (see ./typing).
+ */
 export type ListenExercise = {
   id: ExerciseId;
   type: "listen";
   sk: string;
   en: string;
+  /**
+   * Extra wrong tiles, one word each: the sentence is then built from its words and these
+   * ("Tap what you hear"), not typed, and needs no spelling cards. Required before typing
+   * starts (A1 units 1–2, writing lessons aside); words that sound close make good ones
+   * (dobrý for dobré, máš for mám).
+   */
+  distractors?: string[];
+  /** Tiles shown with their capital (names), as `BuildExercise.keepCase`. Filled in as the course loads. */
+  keepCase?: string[];
 };
 
 /**
@@ -200,8 +212,9 @@ export type TypedForm = {
   /** Its grammar card (`ref`) is in an earlier lesson (of this unit, an earlier one, or an earlier course). */
   recycled: boolean;
   /**
-   * The chance it's typed once the learner has met the form: 0.4 in A1's first lesson,
-   * rising lesson by lesson to 1 in A2's last, and 1 after (the owner, 2026-11-03).
+   * The chance it's typed once the learner has met the form: 0 in A1's units 1–2, where
+   * nothing is typed (the owner, 2026-11-08); 0.4 in unit 3's first lesson, rising lesson
+   * by lesson to 1 in A2's last, and 1 after (the owner, 2026-11-03). See ./typing.
    */
   chance: number;
 };

@@ -187,10 +187,11 @@ from the lessons that present and drill words and grammar:
     back once at the end.
   - **The unit's dictations** (`listen`): one after the second round, the rest at
     the back, using the words the rounds practised.
-- **Standard lessons keep very few dictations**: two in unit 1, so learners see
-  early that the course asks them to write, and one in every later unit. A new
-  dictation goes into the writing lesson, not a standard one. Only these few
-  sentences get spelling cards (stage 6), about two dozen across the course.
+- **Standard lessons keep very few dictations**: two in unit 1 and one in every
+  later unit. A1's units 1–2 build theirs from tiles (`distractors`), so nothing is
+  typed in their lessons ([AUTHORING.md](src/lib/course/AUTHORING.md), "How much
+  typing"). A new dictation goes into the writing lesson, not a standard one. Only
+  the typed ones get spelling cards (stage 6), about two dozen across the course.
 - **Optional on the path**: a writing lesson opens once the learner reaches it, and
   never locks what follows. Unit completion, the course percentage and word review's
   unlock after unit 1 all leave it out.
@@ -792,7 +793,9 @@ usage limit; ten at once hit it twice.
 ## 6. Spelling cards
 
 Before a word turns up in a typed sentence ("Type what you hear") in a standard
-lesson, the learner types it once on its own, on a spelling card. Sentences in a
+lesson, the learner types it once on its own, on a spelling card. A1's units 1–2
+type nothing, so they get none, and a word shown only there gets its card near
+the sentence, as if never shown. Sentences in a
 writing lesson don't get cards: its memorize rounds practise the unit's spelling
 instead, so only the few dictations left in standard lessons do (tentative: see
 stage 2, "Writing practice"). A script places

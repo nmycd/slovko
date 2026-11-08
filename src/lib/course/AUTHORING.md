@@ -102,7 +102,7 @@ nickname, but not the book's Zuzana Šoltýsová).
   `uN-pisanie` (`a2-uN-pisanie`), title "Píšeme". Most of the unit's writing happens here: up to five
   `memorize` rounds, then the unit's dictations (`listen`), one of them early. The
   standard lessons keep very few dictations (two in unit 1, one in every later
-  unit), so learners see from the start that the course asks them to write.
+  unit); A1's units 1–2 build theirs from tiles (see "How much typing").
 - `kind: "reading"` (tentative): one reading text (`read`) and nothing else, id
   `uN-citanie-` and a name (`u7-citanie-budik`), title the text's title. Two a unit
   (A1 from unit 3): one around the middle, after the lesson whose situation it reads,
@@ -138,7 +138,7 @@ nickname, but not the book's Zuzana Šoltýsová).
 | `choice` | Recognition | English `question`; 3 options (2–4 allowed); `optionsLang` says which language the options are in; optional `sk` shows and plays a Slovak phrase (it may mark in `**bold**` the part a question asks about: "Which question asks about the part in bold?"); `audioOnly: true` plays it without showing it until the answer is checked (a listening item); optional `why` (see "Explanations after a wrong answer"). |
 | `fill` | Endings, forms, small words | `before` + gap + `after`; 2–4 options that are real forms (e.g. `študent` / `študentka` / `študenti`); `en` is the translation of the full sentence; optional `why` (see "Explanations after a wrong answer"). When the options are forms of one word, the player sometimes asks for the form typed from that word in brackets, with no options (`typesForm` in lesson-player.tsx): so `en` must settle which form is meant ("We'll be in the mountains", not a sentence where *sme* would do as well as *budeme*). |
 | `build` | Producing sentences | `answers[0]` is split into word tiles (punctuation dropped), so it must be buildable from its own words. Add alternative correct answers (e.g. with/without the pronoun). `distractors`: 1–3 single words that are **not** in `answers[0]`, plausibly wrong (wrong ending, gender, case). For `promptLang: "sk"`, answers are English. With a Slovak answer, add `traps` for the distractors that compete with one tile (see "Explanations after a wrong answer"). |
-| `listen` | Hearing | A short sentence (≤8 words) typed back; checking forgives missing accents. Mostly in the unit's writing lesson. |
+| `listen` | Hearing | A short sentence (≤8 words) typed back; checking forgives missing accents. Mostly in the unit's writing lesson. With `distractors` (one word each; words that sound close make good ones: *dobrý* for *dobré*, *máš* for *mám*) it's built from tiles as it's heard ("Tap what you hear") instead: required outside writing lessons in A1's units 1–2, where nothing is typed (see "How much typing"). |
 | `memorize` | Spelling (writing lessons only) | A bare stub, `{ id: "memorize-1", type: "memorize" }`. When the lesson starts it's dealt words from the intro cards since the previous writing lesson (those word review takes: up to three words), about 36 letters a round: 2–5 words, more short ones or fewer long ones. The learner studies them, then types each from its meaning once the rows have blurred and cleared with the meanings in a new order. Only letter-perfect words count, accents included; the score is the share of words right. Rounds the words can't fill are left out. |
 | `speak` | Pronunciation | ≤6 words, a common phrase. |
 | `match` | Vocabulary sets | 4–5 pairs; both sides unique. |
@@ -265,10 +265,28 @@ show up as missing/stale in `translations/uk` and `translations/ru` and need
 translating (see `TRANSLATING.md`). Keep English notes free of jokes or
 references that only work in English; they get translated.
 
+## How much typing
+
+Typing Slovak is the course's hardest ask, so it comes in gradually and keeps
+growing, since the exams have learners write (the owner, 2026-11-08; the rule is
+in [typing.ts](typing.ts)):
+
+- **A1 units 1–2** (the free units): nothing typed in their standard lessons. Their
+  dictations have `distractors` and are built from tiles, they get no spelling cards,
+  and a `fill` is always picked from its options.
+- **From A1 unit 3**: dictations are typed, with spelling cards before them, and a
+  `fill` whose options are forms of one word is typed by chance once the form has
+  been met: 0.4 at unit 3, rising lesson by lesson to always by A2's last lesson.
+  B1 types every met form.
+- **Writing lessons**, optional, are all typing, in every unit from the first.
+
+`validate:course` fails a dictation without distractors in A1's units 1–2.
+
 ## Spelling cards
 
-Before a word turns up in a `listen` sentence, the learner types it once on its
-own, on a "spell" card. Don't write these: `npm run plan:spelling` places them
+Before a word turns up in a typed `listen` sentence, the learner types it once on its
+own, on a "spell" card (a dictation built from tiles needs none, and A1's units 1–2,
+which type nothing, get none). Don't write these: `npm run plan:spelling` places them
 (in `spelling.json`, see `spelling.ts`), skipping names and little words. Rerun
 it after adding or changing lessons; `npm run validate:course` (whole course)
 fails until you do. New spelling words need audio: `npm run generate:audio`.

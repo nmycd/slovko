@@ -247,6 +247,7 @@ export const ka: Messages = {
   "ex.writeSlovak": "დაწერეთ სლოვაკურად",
   "ex.writeNative": "დაწერეთ ქართულად",
   "ex.listen": "დაწერეთ, რაც გესმით",
+  "ex.listenTiles": "ააწყვეთ, რაც გესმით",
   "ex.spell": "დაწერეთ სიტყვა, რომელიც გესმით",
   "ex.spellPlaceholder": "დაწერეთ სიტყვა",
   "ex.listenPlaceholder": "დაწერეთ სლოვაკურად (დიაკრიტიკა არასავალდებულოა)",

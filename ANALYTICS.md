@@ -18,7 +18,8 @@ account is logged, dev-mode accounts too (the queries below leave those out).
 - **`answer_events`**: one row per answered exercise, in a lesson, a word
   review or a writing or pronunciation practice session. Which exercise
   (`exercise_id`, `exercise_type` ("fill-typed" for a fill whose form was typed
-  instead of picked, "read-heard" for a dialogue heard before it's read),
+  instead of picked, "read-heard" for a dialogue heard before it's read,
+  "listen-tiles" for a dictation built from tiles, not typed),
   `lesson_id`, `unit`, `course`, `position` in
   the lesson), whether it was right the first time (`correct`; `retry` marks the
   second try at the end of a lesson), how the grader took it (`mark`: right,

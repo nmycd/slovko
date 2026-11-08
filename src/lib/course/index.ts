@@ -17,6 +17,7 @@ import { lexicon } from "./lexicon";
 import { analyze, lemmasOf, lexemesOf } from "./morphology";
 import { addSpelling } from "./spelling";
 import { namesIn, withTileCase } from "./tile-case";
+import { typingChance } from "./typing";
 import { localizeUnit, type Catalog } from "./translatable";
 import type { Exercise, ExerciseId, Lesson, MemoWord, RuleCard, TypedForm, Unit, UnitOutline } from "./types";
 import { byCourse, courseLessons, courseUnits } from "./written";
@@ -84,19 +85,6 @@ const catalogs: Record<CourseId, Record<TranslatedLocale, Catalog[]>> = {
 
 /** Each fill's `TypedForm` (or none), by "lessonId#exerciseId": the options are Slovak, the same in every language. */
 const typedForms = new Map<string, TypedForm | null>();
-
-/**
- * How likely a met form is typed in each lesson (`TypedForm.chance`): 0.4 in A1's first
- * lesson, rising evenly lesson by lesson to 1 in A2's last; 1 in any later course.
- */
-const typingChance: (lessonId: string) => number = (() => {
-  const order = [...courseLessons("a1"), ...courseLessons("a2")].map((l) => l.id);
-  const at = new Map(order.map((id, i) => [id, i]));
-  return (lessonId) => {
-    const i = at.get(lessonId);
-    return i === undefined ? 1 : Math.round((0.4 + (0.6 * i) / Math.max(order.length - 1, 1)) * 1000) / 1000;
-  };
-})();
 
 /** A value worked out the first time it's asked for. */
 function once<T>(make: () => T): () => T {

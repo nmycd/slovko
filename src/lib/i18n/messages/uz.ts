@@ -247,6 +247,7 @@ export const uz: Messages = {
   "ex.writeSlovak": "Slovak tilida yozing",
   "ex.writeNative": "Oʻzbek tilida yozing",
   "ex.listen": "Eshitganingizni yozing",
+  "ex.listenTiles": "Eshitganingizni tuzing",
   "ex.spell": "Eshitgan soʻzingizni yozing",
   "ex.spellPlaceholder": "Soʻzni yozing",
   "ex.listenPlaceholder": "Slovak tilida yozing (diakritik belgilar shart emas)",

@@ -690,10 +690,7 @@ export function BuildView({
   clipsIn?: string;
 }) {
   const { t } = useApp();
-  const picked = Array.isArray(answer) ? (answer as number[]) : [];
   const toSk = exercise.promptLang === "en";
-  // Lowercase, or the capitalised tile would give the first word away; names keep theirs.
-  const label = (tile: string) => (exercise.keepCase?.includes(tile) ? tile : tile.toLocaleLowerCase());
 
   return (
     <div className="space-y-8">
@@ -704,7 +701,36 @@ export function BuildView({
           {exercise.prompt}
         </span>
       </div>
+      <TileBoard
+        tiles={tiles}
+        keepCase={exercise.keepCase}
+        onTap={toSk ? (word) => playTile(word, LESSON_TILE_STYLE ? clipsIn : undefined) : undefined}
+        answer={answer}
+        setAnswer={setAnswer}
+        locked={locked}
+      />
+    </div>
+  );
+}
 
+/**
+ * A sentence built from word tiles: the answer line, tapped tiles in order (a tap there
+ * takes one back), and the word bank. `onTap` plays a tile as it's picked.
+ */
+function TileBoard({
+  tiles,
+  keepCase,
+  onTap,
+  answer,
+  setAnswer,
+  locked,
+}: Omit<Props<unknown>, "exercise"> & { tiles: string[]; keepCase?: string[]; onTap?: (word: string) => void }) {
+  const picked = Array.isArray(answer) ? (answer as number[]) : [];
+  // Lowercase, or the capitalised tile would give the first word away; names keep theirs.
+  const label = (tile: string) => (keepCase?.includes(tile) ? tile : tile.toLocaleLowerCase());
+
+  return (
+    <>
       {/* Answer line. data-no-turn: until answered, a tap on it, empty or not, isn't a turn back (turn-halves.tsx). */}
       <div data-no-turn={locked ? undefined : ""} className="flex min-h-[7.5rem] flex-wrap content-start gap-2 border-y-2 border-border py-3">
         {picked.map((tileIndex, i) => (
@@ -730,7 +756,7 @@ export function BuildView({
               type="button"
               disabled={locked || used}
               onClick={() => {
-                if (toSk) playTile(word, LESSON_TILE_STYLE ? clipsIn : undefined);
+                onTap?.(word);
                 setAnswer([...picked, i]);
               }}
               data-state={used ? "done" : undefined}
@@ -741,27 +767,36 @@ export function BuildView({
           );
         })}
       </div>
-
-    </div>
+    </>
   );
 }
 
-export function ListenView({ exercise, answer, setAnswer, locked }: Props<ListenExercise>) {
+/**
+ * A dictation: the sentence heard, then typed, or, with distractors (A1's first units,
+ * where nothing is typed: course/typing), built from tiles. Its tiles are silent: the
+ * sentence is what's listened to.
+ */
+export function ListenView({ exercise, tiles, answer, setAnswer, locked }: Props<ListenExercise> & { tiles: string[] }) {
   const { t } = useApp();
+  const tiled = !!exercise.distractors;
   return (
-    <div className="space-y-4 sm:space-y-8">
-      <Title>{t("ex.listen")}</Title>
+    <div className={tiled ? "space-y-8" : "space-y-4 sm:space-y-8"}>
+      <Title>{t(tiled ? "ex.listenTiles" : "ex.listen")}</Title>
       <div className="flex justify-center">
         <AudioButton text={exercise.sk} autoPlay size="lg" withSlow />
       </div>
-      <TypedAnswer
-        answer={answer}
-        setAnswer={setAnswer}
-        locked={locked}
-        rows={2}
-        placeholder={t("ex.listenPlaceholder")}
-        target={exercise.sk}
-      />
+      {tiled ? (
+        <TileBoard tiles={tiles} keepCase={exercise.keepCase} answer={answer} setAnswer={setAnswer} locked={locked} />
+      ) : (
+        <TypedAnswer
+          answer={answer}
+          setAnswer={setAnswer}
+          locked={locked}
+          rows={2}
+          placeholder={t("ex.listenPlaceholder")}
+          target={exercise.sk}
+        />
+      )}
     </div>
   );
 }

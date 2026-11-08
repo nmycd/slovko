@@ -25,6 +25,7 @@ import {
 import type { Exercise, Lesson, Unit } from "../src/lib/course/types";
 import { isReviewable, reviewItemId } from "../src/lib/review/items";
 import { courses } from "../src/lib/course/courses";
+import { FIRST_TYPED_UNIT, typingStarted } from "../src/lib/course/typing";
 import { courseArg, earlierCourses, loadUnitFile, unitNumber, type CourseFiles } from "./course-files";
 
 const { files, rest: args } = courseArg();
@@ -178,6 +179,18 @@ function checkExercise(where: string, ex: Exercise) {
     case "listen":
       slovak(where, ex.sk);
       hint(where, ex.sk.length <= 80, "listen sentence over 80 characters");
+      // Built from tiles as it's heard: the sentence's words and these.
+      if (ex.distractors) {
+        const tiles = new Set(toTiles(ex.sk).map(normalize));
+        check(where, ex.distractors.length >= 1, "distractors, when given, need at least one");
+        hint(where, tiles.size + ex.distractors.length <= 12, "more than 12 tiles is hard to read");
+        check(where, unique(ex.distractors), "distractors must be unique");
+        for (const d of ex.distractors) {
+          check(where, !tiles.has(normalize(d)), `distractor "${d}" is also in the sentence (ambiguous)`);
+          check(where, toTiles(d).length === 1, `distractor "${d}" must be one word`);
+          slovak(where, d);
+        }
+      }
       // Names are graded leniently, so the grader has to know every one.
       for (const word of unlistedCapitals(ex.sk)) {
         check(where, false, `"${word}" is capitalised: add it to properNames or capitalisedWords in src/lib/course/names.ts`);
@@ -367,6 +380,18 @@ function checkLesson(unit: Unit, lesson: Lesson, index: number) {
       ? "a writing lesson holds memorize rounds and dictations only"
       : "memorize rounds belong in writing lessons",
   );
+
+  // Nothing is typed before typing starts (src/lib/course/typing.ts), writing lessons aside.
+  if (lesson.kind !== "writing" && !typingStarted(lesson.id)) {
+    lesson.exercises.forEach((ex, i) => {
+      if (ex.type !== "listen") return;
+      check(
+        at(lesson, ex, i),
+        ex.distractors?.length,
+        `nothing is typed before A1 unit ${FIRST_TYPED_UNIT} (typing.ts): give this dictation distractors, so it's built from tiles`,
+      );
+    });
+  }
 
   if (lesson.kind === "grammar") {
     const firstGrammar = lesson.exercises.findIndex(
@@ -648,6 +673,11 @@ function checkSpelling(units: Unit[], earlier: Unit[]) {
   );
   const needed = new Set<string>();
   for (const lesson of lessons) {
+    check(
+      `${lesson.id} spelling`,
+      typingStarted(lesson.id) || !spellingPlan[lesson.id]?.length,
+      `a spelling card before A1 unit ${FIRST_TYPED_UNIT}, where nothing is typed (typing.ts): ${rerun}`,
+    );
     for (const card of spellingPlan[lesson.id] ?? []) {
       check(
         `${lesson.id} spelling`,
@@ -667,7 +697,8 @@ function checkSpelling(units: Unit[], earlier: Unit[]) {
       if (ex.type === "spell") spelled.add(ex.sk.toLowerCase());
       // A writing lesson's sentences lean on its memorize rounds instead; a draft gets no
       // cards until it's approved (plan-spelling.ts leaves drafts out).
-      if (ex.type !== "listen" || lesson.kind === "writing" || lesson.draft) return;
+      // A dictation built from tiles types nothing.
+      if (ex.type !== "listen" || ex.distractors || lesson.kind === "writing" || lesson.draft) return;
       for (const word of sentenceWords(ex.sk).filter(needsSpelling)) {
         needed.add(word);
         check(lesson.id, spelled.has(word), `"${word}" is typed before it was spelled on its own: ${rerun}`);

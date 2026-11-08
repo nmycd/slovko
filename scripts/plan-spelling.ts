@@ -10,7 +10,9 @@
 // before all of A2).
 //
 // Every word a typed sentence in a standard lesson needs gets one card (a writing
-// lesson's sentences lean on its memorize rounds instead):
+// lesson's sentences lean on its memorize rounds instead; a dictation built from tiles
+// types nothing). No card goes where nothing is typed (A1's units 1–2, see
+// src/lib/course/typing.ts), and a word shown only there counts as never shown:
 // - 2–5 cards after the word first appears in writing (a fixed pick per word),
 //   and at least 2 cards before the first sentence that needs it;
 // - a word never shown before its sentence gets a card a few cards before that
@@ -31,6 +33,7 @@ import {
   type SpellCard,
 } from "../src/lib/course/spelling";
 import type { Exercise } from "../src/lib/course/types";
+import { typingStarted } from "../src/lib/course/typing";
 import { courseArg, earlierCourses } from "./course-files";
 
 const { files } = courseArg();
@@ -105,7 +108,7 @@ const stats = { cards: 0, shown: 0, neverShown: 0, glossed: 0, gaps: [] as numbe
 
 slots.forEach((slot, g) => {
   if (!slot.own) return;
-  if (slot.ex.type === "listen" && !slot.writing) {
+  if (slot.ex.type === "listen" && !slot.writing && !slot.ex.distractors) {
     const start = lessonStart.get(slot.lesson)!;
     for (const word of sentenceWords(slot.ex.sk)) {
       if (!needsSpelling(word) || planned.has(word)) continue;
@@ -155,6 +158,8 @@ slots.forEach((slot, g) => {
       stats.gaps.push(g - p - 1);
     }
   }
+  // Shown where nothing is typed: a card can't go there, so it doesn't count.
+  if (!typingStarted(slot.lesson)) return;
   for (const word of shownText(slot.ex).flatMap(sentenceWords)) {
     if (!firstShown.has(word)) firstShown.set(word, g);
   }

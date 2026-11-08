@@ -55,7 +55,13 @@ export const unit1: Unit = {
             { sk: "Dobrý večer.", en: "Good evening." },
           ],
         },
-        { id: "listen-dobre-rano-pan", type: "listen", sk: "Dobré ráno, pán Kováč.", en: "Good morning, Mr Kováč." },
+        {
+          id: "listen-dobre-rano-pan",
+          type: "listen",
+          sk: "Dobré ráno, pán Kováč.",
+          en: "Good morning, Mr Kováč.",
+          distractors: ["Dobrý", "večer"],
+        },
         {
           id: "dovidenia",
           type: "intro",
@@ -389,7 +395,13 @@ export const unit1: Unit = {
           en: "Hi! How are you, Tomáš?",
           why: "You're asking Tomáš about himself, so it's **máš** (you). Mám is for “I”: Mám sa dobre = I'm fine.",
         },
-        { id: "listen-mam-sa-vyborne", type: "listen", sk: "Mám sa výborne, a ty?", en: "I'm great, and you?" },
+        {
+          id: "listen-mam-sa-vyborne",
+          type: "listen",
+          sk: "Mám sa výborne, a ty?",
+          en: "I'm great, and you?",
+          distractors: ["máš", "dobre"],
+        },
         {
           id: "ako-sa-volas",
           type: "intro",

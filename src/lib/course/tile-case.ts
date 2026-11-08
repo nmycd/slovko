@@ -120,14 +120,18 @@ export function namesIn(lessons: Lesson[]): Names {
   return { isName, uncased };
 }
 
-/** A word-order exercise with its name tiles marked (see `BuildExercise.keepCase`). */
+/**
+ * A word-order exercise, or a dictation built from tiles, with its name tiles marked (see
+ * `BuildExercise.keepCase`).
+ */
 export function withTileCase(ex: Exercise, { isName, uncased }: Names): Exercise {
-  if (ex.type !== "build") return ex;
+  if (ex.type !== "build" && !(ex.type === "listen" && ex.distractors)) return ex;
+  const [answer, distractors] = ex.type === "build" ? [ex.answers[0], ex.distractors] : [ex.sk, ex.distractors ?? []];
   // "Tomáš's" keeps its capital when "Tomáš" does.
   const name = (tile: string) => isName(tile) || isName(tile.split(/['’]/)[0]);
-  const named = toTiles(ex.answers[0]).filter(name);
+  const named = toTiles(answer).filter(name);
   // A wrong tile made from one of them: "Словенії" for "Словаччини".
   const variant = (tile: string) => uncased(tile) && named.some((n) => sharedStart(tile, n) >= 4);
-  const keepCase = [...new Set([...named, ...ex.distractors.filter((d) => name(d) || variant(d))])];
+  const keepCase = [...new Set([...named, ...distractors.filter((d) => name(d) || variant(d))])];
   return keepCase.length ? { ...ex, keepCase } : ex;
 }

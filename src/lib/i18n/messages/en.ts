@@ -252,6 +252,7 @@ export const en = {
   "ex.writeSlovak": "Write this in Slovak",
   "ex.writeNative": "Write this in English",
   "ex.listen": "Type what you hear",
+  "ex.listenTiles": "Tap what you hear",
   "ex.spell": "Type the word you hear",
   "ex.spellPlaceholder": "Type the word",
   "ex.listenPlaceholder": "Type in Slovak (accents are optional)",
