@@ -247,8 +247,8 @@ export function checkSpelled(input: string, word: string): CheckResult {
 }
 
 /**
- * A built answer (word tiles in order) against its accepted orders. When it's wrong:
- * the accepted answer it's closest to, to show as the solution, with its words marked
+ * A built answer (word tiles in order) against its accepted orders. When it's right:
+ * the accepted answer built. When it's wrong: the accepted answer it's closest to, to show as the solution, with its words marked
  * (bad: not used, often because a wrong tile took its place; soft: used, but somewhere
  * else), and the explanations of the wrong tiles used (`traps`), in the order used.
  */
@@ -258,7 +258,9 @@ export function checkBuiltAnswer(
   traps: { wrong: string; right: string; why: string }[] = [],
 ): CheckResult & { solution: string; whys: string[] } {
   const given = words.map(normalize).filter(Boolean);
-  if (accepted.some((a) => normalize(a) === given.join(" "))) return { correct: true, solution: accepted[0], whys: [] };
+  // Right: the answer built, as written (its audio is said after).
+  const built = accepted.find((a) => normalize(a) === given.join(" "));
+  if (built !== undefined) return { correct: true, solution: built, whys: [] };
 
   const targets = accepted.map((a) => toTiles(a).map(normalize));
   const distances = targets.map((target) => tileDistance(given, target));

@@ -1,7 +1,7 @@
 // Content-free helpers, safe to import from client components (unlike
 // ./index, which pulls in every unit's lessons).
-import { toTiles } from "@/lib/answers";
-import type { Exercise, Lesson, ReadQuestion } from "./types";
+import { normalize, toTiles } from "@/lib/answers";
+import type { BuildExercise, Exercise, Lesson, ReadQuestion } from "./types";
 
 /** Removes **highlight** markup, e.g. for audio. */
 export function stripMarkup(text: string): string {
@@ -109,6 +109,24 @@ export function tileWords(ex: Exercise): string[] {
   return [...new Set([...toTiles(ex.answers[0]), ...ex.distractors])].filter((w) => !isSilentTile(w));
 }
 
+/**
+ * A word-order exercise's accepted answers that its word bank (the first answer's
+ * words and the distractors) can build, the first answer first. An answer with a word
+ * no tile has ("Ja som…" beside "Som…") is never built, so it's never shown or said.
+ */
+export function buildableAnswers(ex: BuildExercise): string[] {
+  const bank = [...toTiles(ex.answers[0]), ...ex.distractors].map(normalize);
+  return ex.answers.filter((answer) => {
+    const left = [...bank];
+    return toTiles(answer)
+      .map(normalize)
+      .every((word) => {
+        const i = left.indexOf(word);
+        return i >= 0 && left.splice(i, 1).length > 0;
+      });
+  });
+}
+
 /** Slovak strings an exercise may play as audio. */
 export function speakableTexts(ex: Exercise): string[] {
   const texts = ((): (string | undefined)[] => {
@@ -122,8 +140,9 @@ export function speakableTexts(ex: Exercise): string[] {
         return [ex.sk, ex.optionsLang === "sk" ? ex.options[ex.answer] : undefined];
       case "build":
         // Building Slovak: tapping a word tile speaks that word. Its clip is cut from the
-        // sentence; the word's own clip stands in until it is.
-        return ex.promptLang === "sk" ? [ex.prompt] : [ex.answers[0], ...tileWords(ex)];
+        // sentence; the word's own clip stands in until it is. Once checked, the sentence
+        // built is said, or the one nearest it: any answer the tiles can build.
+        return ex.promptLang === "sk" ? [ex.prompt] : [...buildableAnswers(ex), ...tileWords(ex)];
       case "match":
         return ex.pairs.map((p) => p.sk);
       case "memorize":

@@ -38,7 +38,15 @@ import { checkBuiltAnswer, checkForm, checkMemorized, checkSpelled, checkTyped, 
 import { playSlovak, preloadLesson, stopSlovak, type Clip } from "@/lib/audio";
 import { readingLines } from "@/lib/course/cast";
 import { courseById, courseOpen, type Course, type CourseId } from "@/lib/course/courses";
-import { fillSentence, LESSON_TILE_STYLE, readAnswer, speakableTexts, stripMarkup, tileWords } from "@/lib/course/helpers";
+import {
+  buildableAnswers,
+  fillSentence,
+  LESSON_TILE_STYLE,
+  readAnswer,
+  speakableTexts,
+  stripMarkup,
+  tileWords,
+} from "@/lib/course/helpers";
 import { usePlace, WordPointersContext } from "@/components/lesson/word-pointers";
 import { useBarSwipe } from "@/components/lesson/bar-swipe";
 import type { Ref, TestCourseData } from "@/lib/model-test/types";
@@ -86,7 +94,9 @@ function grade(ex: Exercise, answer: Answer, tiles: string[], typed = false): Re
       };
     case "build": {
       const words = Array.isArray(answer) ? (answer as number[]).map((i) => tiles[i]) : [];
-      const { whys, ...result } = checkBuiltAnswer(words, ex.answers, ex.traps);
+      // Only answers the tiles can build: a wrong one is shown the nearest of those, and said.
+      const accepted = ex.promptLang === "en" ? buildableAnswers(ex) : ex.answers;
+      const { whys, ...result } = checkBuiltAnswer(words, accepted, ex.traps);
       return { ...result, why: whys.length ? whys.join(" ") : undefined };
     }
     case "listen":
@@ -144,15 +154,18 @@ function lessonClips(lesson: Lesson): Clip[] {
   });
 }
 
-/** The Slovak text to read aloud after an answer is checked, if any. */
-function solutionAudio(ex: Exercise): string | null {
+/**
+ * The Slovak text to read aloud after an answer is checked (`result`), if any: for a
+ * sentence built, the one built when it's right, else the one shown.
+ */
+function solutionAudio(ex: Exercise, result: Resolution): string | null {
   switch (ex.type) {
     case "choice":
       return ex.optionsLang === "sk" ? ex.options[ex.answer] : null;
     case "fill":
       return fillSentence(ex.before, ex.options[ex.answer], ex.after);
     case "build":
-      return ex.promptLang === "en" ? ex.answers[0] : null;
+      return ex.promptLang === "en" ? (result.solution ?? ex.answers[0]) : null;
     default:
       return null;
   }
@@ -376,7 +389,7 @@ function Player({
     if (!r.correct && !item.retry && !queue.some((q) => q.key === `${item.key}r`)) {
       setQueue((q) => [...q, { index: item.index, key: `${item.key}r`, retry: true }]);
     }
-    const audio = solutionAudio(exercise);
+    const audio = solutionAudio(exercise, r);
     if (audio) void playSlovak(audio);
   }
 
