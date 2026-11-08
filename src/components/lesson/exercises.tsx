@@ -705,8 +705,8 @@ export function BuildView({
         </span>
       </div>
 
-      {/* Answer line */}
-      <div className="flex min-h-[7.5rem] flex-wrap content-start gap-2 border-y-2 border-border py-3">
+      {/* Answer line. data-no-turn: until answered, a tap on it, empty or not, isn't a turn back (turn-halves.tsx). */}
+      <div data-no-turn={locked ? undefined : ""} className="flex min-h-[7.5rem] flex-wrap content-start gap-2 border-y-2 border-border py-3">
         {picked.map((tileIndex, i) => (
           <button
             key={tileIndex}

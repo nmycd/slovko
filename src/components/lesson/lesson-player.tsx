@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { useFitPicture } from "@/components/lesson/fit-picture";
-import { TurnArrows, turnOnTap, type Turn } from "@/components/lesson/turn-halves";
+import { noteTyping, TurnArrows, turnOnTap, type Turn } from "@/components/lesson/turn-halves";
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
 import { UnlockButtons } from "@/components/checkout";
@@ -674,9 +674,10 @@ export function Step({
   /** Where the exercise is from, for "Report a problem" (none: no report button). */
   report?: ReportFrom;
   /**
-   * In a lesson, on a teaching card or an exercise once answered (or looked back at): where a
-   * tap on the screen's left or right half turns, with small arrows at its edges
-   * (turn-halves.tsx; narrow screens). `next` left out: the step's own Continue.
+   * In a lesson: where a tap on the screen's left or right half turns, with small arrows at
+   * its edges (turn-halves.tsx; narrow screens). On a teaching card or an exercise once
+   * answered (or looked back at), either way, `next` left out being the step's own Continue;
+   * on the exercise still to answer, back only.
    */
   turn?: Turn;
   onGraded: (r: Resolution, answer: Answer, tiles: string[], order: number[]) => void;
@@ -719,9 +720,16 @@ export function Step({
   const isIntro = ex.type === "intro" || ex.type === "grammar";
   const selfGraded = ex.type === "match" || ex.type === "speak";
   const locked = result !== null || review;
-  // A tap on either half turns to the step before or after (narrow screens): on every step but
-  // the exercise still to answer, teaching cards among them.
-  const turning: Turn | null = turn && (locked || isIntro) ? { prev: turn.prev, next: turn.next ?? onNext } : null;
+  // A tap on either half turns to the step before or after (narrow screens): teaching cards and
+  // finished exercises. The exercise still to answer turns back only, from its left half.
+  const open = !locked && !isIntro;
+  const turning: Turn | null = !turn
+    ? null
+    : !open
+      ? { prev: turn.prev, next: turn.next ?? onNext }
+      : turn.prev
+        ? { prev: turn.prev }
+        : null;
   // Memorize rounds start with studying the words; "I'm ready" hides them and shows the
   // boxes, and Check needs every box filled.
   const memorize = ex.type === "memorize";
@@ -808,12 +816,20 @@ export function Step({
           pushes the exercise down into the footer. */}
       <div
         ref={stage}
-        onClick={turning ? (e) => turnOnTap(e, turning) : undefined}
+        onPointerDownCapture={turning && open ? noteTyping : undefined}
+        onClick={turning ? (e) => turnOnTap(e, turning, open) : undefined}
         className={`relative flex w-full flex-1 flex-col justify-center py-4 sm:py-8 ${
-          turning ? "max-lg:[&_button:disabled]:pointer-events-none" : ""
+          turning && !open ? "max-lg:[&_button:disabled]:pointer-events-none" : ""
         }`}
       >
-        {turning && <TurnArrows turn={turning} stage={stage} labels={{ prev: t("lesson.turnPrev"), next: t("lesson.turnNext") }} />}
+        {turning && (
+          <TurnArrows
+            turn={turning}
+            stage={stage}
+            open={open}
+            labels={{ prev: t("lesson.turnPrev"), next: t("lesson.turnNext") }}
+          />
+        )}
         <div
           className={`mx-auto w-full ${
             illustration
