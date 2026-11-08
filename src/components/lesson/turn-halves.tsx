@@ -5,7 +5,7 @@ import { ChevronDownIcon } from "@/components/icons";
 /** Narrow screens, where the picture sits above the exercise and the halves are big enough to tap. */
 const NARROW = "(max-width: 63.99rem)";
 
-/** What a tap on a finished exercise turns to: the exercise before, the one after (none: that side does nothing). */
+/** What a tap on a step turns to: the step before, the one after (none: that side does nothing). */
 export type Turn = { prev?: () => void; next?: () => void };
 
 // What a tap in the step lands on that does something of its own: it does that, not turn.
@@ -49,8 +49,8 @@ export function turnTo(side: "prev" | "next", turn: Turn, stage: HTMLElement | n
 }
 
 /**
- * On a narrow screen, a tap on a finished exercise's left or right half turns to the
- * exercise before or after it, unless it lands on something with its own tap (an audio
+ * On a narrow screen, a tap on a step's left or right half (a teaching card, a finished
+ * exercise) turns to the step before or after it, unless it lands on something with its own tap (an audio
  * button, a sentence that plays, a word's meaning, a link). Answer tiles, disabled once
  * answered, let taps through to here (the step's class).
  */
@@ -62,23 +62,26 @@ export function turnOnTap(e: React.MouseEvent<HTMLElement>, turn: Turn) {
 }
 
 /**
- * The small arrows at the screen's edges that say a finished exercise turns: narrow, as there's
- * little room beside a picture; the tap they stand for is the whole half (turnOnTap).
+ * The small arrows at the screen's edges that say a step turns: narrow, as there's little room
+ * beside a picture; the tap they stand for is the whole half (turnOnTap). Each in a column the
+ * step's height, held at the screen's middle as a long card scrolls (sticky).
  */
 export function TurnArrows({ turn, stage, labels }: { turn: Turn; stage: React.RefObject<HTMLElement | null>; labels: { prev: string; next: string } }) {
   const arrow = (side: "prev" | "next") => (
-    <button
-      type="button"
-      onClick={() => turnTo(side, turn, stage.current)}
-      aria-label={labels[side]}
-      title={labels[side]}
-      data-scroll-tap
-      className={`absolute top-1/2 grid h-14 w-4 -translate-y-1/2 place-items-center border border-border bg-surface/90 text-muted lg:hidden ${
-        side === "prev" ? "left-0 rounded-r-lg border-l-0" : "right-0 rounded-l-lg border-r-0"
-      }`}
-    >
-      <ChevronDownIcon size={14} className={side === "prev" ? "rotate-90" : "-rotate-90"} />
-    </button>
+    <div className={`pointer-events-none absolute inset-y-0 z-10 lg:hidden ${side === "prev" ? "left-0" : "right-0"}`}>
+      <button
+        type="button"
+        onClick={() => turnTo(side, turn, stage.current)}
+        aria-label={labels[side]}
+        title={labels[side]}
+        data-scroll-tap
+        className={`pointer-events-auto sticky top-[calc(50dvh-1.75rem)] grid h-14 w-4 place-items-center border border-border bg-surface/90 text-muted ${
+          side === "prev" ? "rounded-r-lg border-l-0" : "rounded-l-lg border-r-0"
+        }`}
+      >
+        <ChevronDownIcon size={14} className={side === "prev" ? "rotate-90" : "-rotate-90"} />
+      </button>
+    </div>
   );
   return (
     <>

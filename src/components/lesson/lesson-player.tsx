@@ -674,9 +674,9 @@ export function Step({
   /** Where the exercise is from, for "Report a problem" (none: no report button). */
   report?: ReportFrom;
   /**
-   * In a lesson, once answered (or looked back at): where a tap on the screen's left or
-   * right half turns, with small arrows at its edges (turn-halves.tsx; narrow screens).
-   * `next` left out: the step's own Continue.
+   * In a lesson, on a teaching card or an exercise once answered (or looked back at): where a
+   * tap on the screen's left or right half turns, with small arrows at its edges
+   * (turn-halves.tsx; narrow screens). `next` left out: the step's own Continue.
    */
   turn?: Turn;
   onGraded: (r: Resolution, answer: Answer, tiles: string[], order: number[]) => void;
@@ -719,8 +719,9 @@ export function Step({
   const isIntro = ex.type === "intro" || ex.type === "grammar";
   const selfGraded = ex.type === "match" || ex.type === "speak";
   const locked = result !== null || review;
-  // A finished exercise turns to the one before or after with a tap on either half (narrow screens).
-  const turning: Turn | null = turn && locked ? { prev: turn.prev, next: turn.next ?? onNext } : null;
+  // A tap on either half turns to the step before or after (narrow screens): on every step but
+  // the exercise still to answer, teaching cards among them.
+  const turning: Turn | null = turn && (locked || isIntro) ? { prev: turn.prev, next: turn.next ?? onNext } : null;
   // Memorize rounds start with studying the words; "I'm ready" hides them and shows the
   // boxes, and Check needs every box filled.
   const memorize = ex.type === "memorize";
