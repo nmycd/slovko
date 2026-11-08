@@ -1125,6 +1125,9 @@ function StepNav({
   const { t } = useApp();
   const firstRetry = queue.findIndex((item) => item.retry);
   const exercises = firstRetry < 0 ? queue.length : firstRetry;
+  // The exercise open (one looked back at, else the current one): the bar before it is where
+  // the app's swipe to the right goes (data-back-step, swipe-back.tsx); from the first, it closes.
+  const opened = viewing ?? pos;
   const list = useRef<HTMLOListElement>(null);
 
   // A long lesson with many second tries may not fit: keep the current bar in view,
@@ -1172,6 +1175,7 @@ function StepNav({
                 type="button"
                 disabled={i > pos && !dev}
                 onClick={() => onPick(i)}
+                data-back-step={i === opened - 1 ? "" : undefined}
                 aria-label={label}
                 title={label}
                 aria-current={open ? "step" : undefined}

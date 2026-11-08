@@ -25,15 +25,22 @@ const shown = (el: Element) => el.getClientRects().length > 0;
 
 /**
  * One step back: the overlay on top, if any (a word's card, a rule, a dialog), as Escape
- * closes it; else the screen's own close, marked `data-back` (a lesson's ×, which asks first
- * once the lesson is under way); `data-back="off"`, a close the swipe leaves alone (a mock
- * exam under way); else back in the history, except from a tab's own screen.
+ * closes it; else a step within the screen, marked `data-back-step` (in a lesson, the bar of
+ * the exercise before the one open); else the screen's own close, marked `data-back` (a
+ * lesson's ×, from its first exercise, which asks first once the lesson is under way);
+ * `data-back="off"`, a close the swipe leaves alone (a mock exam under way); else back in the
+ * history, except from a tab's own screen.
  */
 function goBack() {
   const overlay = [...document.querySelectorAll<HTMLElement>("dialog[open], [aria-modal='true']")].filter(shown).at(-1);
   if (overlay) {
     if (overlay instanceof HTMLDialogElement) overlay.close();
     else window.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
+    return;
+  }
+  const step = [...document.querySelectorAll<HTMLElement>("[data-back-step]")].filter(shown).at(-1);
+  if (step) {
+    step.click();
     return;
   }
   const close = [...document.querySelectorAll<HTMLElement>("[data-back]")].filter(shown).at(-1);
