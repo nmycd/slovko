@@ -38,7 +38,8 @@ changing a Vercel environment variable, redeploy.
   (`src/lib/auth-errors.ts`), and a used or replaced link says so. Worth
   knowing: when an unconfirmed email sign-up later signs in with Google for
   the same address, Supabase merges them and drops the password (that
-  tester's account is Google-only now).
+  tester's account is Google-only now). The owner clicked the new sign-up
+  through the same day.
 - [x] **"Forgot password?"** (2026-11-06). Sign-in's link asks for the
   email; Supabase sends the reset email through the hook; its link signs the
   learner in (`/auth/confirm`) and goes on to `/account/password`. The owner
