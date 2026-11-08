@@ -24,5 +24,7 @@ export async function POST(request: Request) {
     if (!error) return NextResponse.redirect(new URL(next, origin), 303);
     console.error(`Email link (${type}) refused: ${error.code ?? error.status} ${error.message}`);
   }
-  return NextResponse.redirect(new URL("/login?error=auth", origin), 303);
+  // Used already, or replaced: Supabase keeps only an address's newest link, so a second
+  // sign-up press or "send again" ends the first email's link.
+  return NextResponse.redirect(new URL("/login?error=link", origin), 303);
 }

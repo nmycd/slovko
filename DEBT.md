@@ -30,6 +30,15 @@ changing a Vercel environment variable, redeploy.
     few weeks.
   - Optional: Porkbun's email forwarding for `hello@slovko.eu`, so replies
     reach a real inbox (they bounce today).
+- [x] **Sign-up presses and dead links** (2026-11-08). A tester pressed
+  "Create account" again and met Supabase's one-email-a-minute limit, in
+  English; a later press sent a second email, and Supabase keeps only the
+  newest link, so the first one died. Sign-up now turns into "Check your
+  email" with a timed "Send it again", Supabase's errors are translated
+  (`src/lib/auth-errors.ts`), and a used or replaced link says so. Worth
+  knowing: when an unconfirmed email sign-up later signs in with Google for
+  the same address, Supabase merges them and drops the password (that
+  tester's account is Google-only now).
 - [x] **"Forgot password?"** (2026-11-06). Sign-in's link asks for the
   email; Supabase sends the reset email through the hook; its link signs the
   learner in (`/auth/confirm`) and goes on to `/account/password`. The owner

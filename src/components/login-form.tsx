@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
 import { AppleIcon } from "@/components/icons";
 import { LanguageCards, LanguageSelect } from "@/components/language-picker";
 import { Logo } from "@/components/logo";
+import { authErrorKey, recentEmailWait } from "@/lib/auth-errors";
 import { nativeProviders, signInNatively, type NativeProvider } from "@/lib/native-sign-in";
 import { isApp } from "@/lib/platform";
 import { safeNext } from "@/lib/redirect";
@@ -34,10 +35,22 @@ export function LoginForm() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [busy, setBusy] = useState(false);
-  // "taken": a sign-up for an email that already has an account (offers to sign in instead).
-  const [message, setMessage] = useState<{ kind: "error" | "info" | "taken"; text: string } | null>(
-    params.get("error") ? { kind: "error", text: t("login.linkError") } : null,
+  // "taken": a sign-up for an email that already has an account (offers to sign in instead);
+  // "unconfirmed": a sign-in before confirming the email (offers to send the link again).
+  const [message, setMessage] = useState<{ kind: "error" | "info" | "taken" | "unconfirmed"; text: string } | null>(
+    params.get("error") ? { kind: "error", text: t(params.get("error") === "link" ? "login.linkUsed" : "login.linkError") } : null,
   );
+  // Once a confirmation email is on its way, the form gives way to "check your email", with
+  // a way to send it again once Supabase allows (one email a minute per address). Pressing
+  // "Create account" again only met that limit, in English.
+  // `left`: seconds until it can be sent again.
+  const [sent, setSent] = useState<{ email: string; left: number; resent: boolean } | null>(null);
+  const counting = sent !== null && sent.left > 0;
+  useEffect(() => {
+    if (!counting) return;
+    const tick = setInterval(() => setSent((s) => (s && s.left > 0 ? { ...s, left: s.left - 1 } : s)), 1000);
+    return () => clearInterval(tick);
+  }, [counting]);
   // In the app, Google refuses its web sign-in (web views), so only the phone's own
   // sign-in is offered there (MOBILE.md, "Sign-in"); a shell without it offers email only.
   const inApp = useSyncExternalStore(noopSubscribe, isApp, () => false);
@@ -78,7 +91,7 @@ export function LoginForm() {
         redirectTo: `${window.location.origin}/auth/callback?next=${encodeURIComponent("/account/password")}`,
       });
       setBusy(false);
-      setMessage(error ? { kind: "error", text: error.message } : { kind: "info", text: t("login.reset.sent", { email }) });
+      setMessage(error ? { kind: "error", text: t(authErrorKey(error)) } : { kind: "info", text: t("login.reset.sent", { email }) });
       return;
     }
     const { data, error } =
@@ -91,18 +104,40 @@ export function LoginForm() {
             options: { emailRedirectTo: redirectTo(), data: { native_language: locale } },
           });
     setBusy(false);
-    if (error) {
-      setMessage({ kind: "error", text: error.message });
+    // The account exists and its email went out moments ago: that email is the way on.
+    const wait = mode === "signup" && error ? recentEmailWait(error) : null;
+    if (wait !== null) {
+      showSent(email, wait, false);
+    } else if (error) {
+      setMessage({ kind: error.code === "email_not_confirmed" ? "unconfirmed" : "error", text: t(authErrorKey(error)) });
     } else if (mode === "signup" && data.user?.identities?.length === 0) {
       // Supabase answers a sign-up for an email that already has an account with a stand-in
       // user (no identities, no error, no email sent), so as not to reveal who's registered.
       // A learning app gains more from saying so than it risks.
       setMessage({ kind: "taken", text: t("login.emailTaken") });
     } else if (mode === "signup" && !data.session) {
-      setMessage({ kind: "info", text: t("login.checkEmail") });
+      showSent(email, 60, false);
     } else {
       goOn();
     }
+  }
+
+  function showSent(address: string, seconds: number, resent: boolean) {
+    setMessage(null);
+    setSent({ email: address, left: seconds, resent });
+  }
+
+  // The confirmation email again, from "check your email" or a sign-in before confirming.
+  async function sendAgain(address: string) {
+    if (!supabase) return;
+    setBusy(true);
+    setMessage(null);
+    const { error } = await supabase.auth.resend({ type: "signup", email: address, options: { emailRedirectTo: redirectTo() } });
+    setBusy(false);
+    const wait = error ? recentEmailWait(error) : null;
+    if (wait !== null) showSent(address, wait, false);
+    else if (error) setMessage({ kind: "error", text: t(authErrorKey(error)) });
+    else showSent(address, 60, true);
   }
 
   // On the web, Apple and Google sign in through Supabase's redirect.
@@ -121,6 +156,43 @@ export function LoginForm() {
       setMessage({ kind: "error", text: t("login.nativeFailed") });
     }
     setBusy(false);
+  }
+
+  if (sent) {
+    const { left } = sent;
+    return (
+      <div>
+        {inApp && (
+          <div className="mb-10 flex justify-center">
+            <Logo href="/learn" />
+          </div>
+        )}
+        <div className="card p-6 text-center">
+          <h1 className="text-2xl">{t("login.sent.title")}</h1>
+          <p className="mt-2 text-muted">{t("login.sent.body", { email: sent.email })}</p>
+          {sent.resent && <p className="mt-3 text-sm font-bold text-ok-dark">{t("login.sent.resent")}</p>}
+          {message && <p className="mt-3 text-sm font-bold text-bad">{message.text}</p>}
+          <button
+            type="button"
+            disabled={busy || left > 0}
+            onClick={() => void sendAgain(sent.email)}
+            className="btn btn-ghost mt-6 w-full"
+          >
+            {left > 0 ? t("login.sent.againIn", { seconds: left }) : t("login.sent.again")}
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setSent(null);
+              setMessage(null);
+            }}
+            className="mt-4 text-sm font-semibold text-brand"
+          >
+            {t("login.sent.change")}
+          </button>
+        </div>
+      </div>
+    );
   }
 
   return (
@@ -192,6 +264,19 @@ export function LoginForm() {
         {message && (
           <p className={`text-sm font-bold ${message.kind === "info" ? "text-ok-dark" : "text-bad"}`}>
             {message.text}
+            {message.kind === "unconfirmed" && (
+              <>
+                {" "}
+                <button
+                  type="button"
+                  disabled={busy}
+                  onClick={() => void sendAgain(email)}
+                  className="font-semibold text-brand underline-offset-2 hover:underline"
+                >
+                  {t("auth.error.sendAgain")}
+                </button>
+              </>
+            )}
             {message.kind === "taken" && (
               <>
                 {" "}

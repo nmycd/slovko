@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { useApp } from "@/components/app-provider";
+import { authErrorKey } from "@/lib/auth-errors";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
 
 // Choosing a new password (app/(site)/account/password), signed in by the reset email's link.
@@ -45,7 +46,7 @@ export function NewPasswordForm() {
     setError(null);
     const { error } = await supabase.auth.updateUser({ password });
     setBusy(false);
-    if (error) setError(error.message);
+    if (error) setError(t(authErrorKey(error)));
     else setSaved(true);
   }
 
