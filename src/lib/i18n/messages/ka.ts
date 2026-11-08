@@ -192,6 +192,8 @@ export const ka: Messages = {
   "lesson.navRetry": "სავარჯიშო {n} ხელახლა",
   "lesson.return": "დაბრუნება",
   "lesson.backTo": "სავარჯიშო {n}-ზე დაბრუნება",
+  "lesson.turnPrev": "წინა სავარჯიშო",
+  "lesson.turnNext": "შემდეგი სავარჯიშო",
   "lesson.correctSolution": "სწორი პასუხი:",
   "lesson.weHeard": "გავიგონეთ: „{text}“",
   "lesson.continue": "გაგრძელება",

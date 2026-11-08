@@ -192,6 +192,8 @@ export const uz: Messages = {
   "lesson.navRetry": "{n}-mashq (qayta)",
   "lesson.return": "Qaytish",
   "lesson.backTo": "{n}-mashqqa qaytish",
+  "lesson.turnPrev": "Oldingi mashq",
+  "lesson.turnNext": "Keyingi mashq",
   "lesson.correctSolution": "Toʻgʻri javob:",
   "lesson.weHeard": "Biz shuni eshitdik: «{text}»",
   "lesson.continue": "Davom etish",

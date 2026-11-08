@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { useFitPicture } from "@/components/lesson/fit-picture";
+import { TurnArrows, turnOnTap, type Turn } from "@/components/lesson/turn-halves";
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
 import { UnlockButtons } from "@/components/checkout";
@@ -522,6 +523,12 @@ function Player({
           dev={dev}
           typedForm={typed(shown)}
           report={{ source: "lesson", lessonId: lesson.id }}
+          // Back one exercise, or on to the next: from a look back, the one after it (the current
+          // one last); from the current one, once answered, its Continue.
+          turn={{
+            prev: (viewing ?? pos) > 0 ? () => setViewing((viewing ?? pos) - 1) : undefined,
+            next: viewing !== null ? () => setViewing(viewing + 1 < pos ? viewing + 1 : null) : undefined,
+          }}
           nextLabel={reviewing ? t("lesson.backTo", { n: item.index + 1 }) : undefined}
           skip={
             !reviewing && exercise.type === "speak"
@@ -620,10 +627,10 @@ function PointedCardSheet({ data, cardRef, onClose }: { data: TestCourseData; ca
   );
 }
 
-/** One exercise: owns its answer, word tiles and result. Remounted per queue item. Also used by reviews. */
 /** The header's and footer's frame around steps with a picture: as wide as the step itself (Step). */
 export const PICTURE_FRAME = "max-w-6xl px-4 lg:px-8";
 
+/** One exercise: owns its answer, word tiles and result. Remounted per queue item. Also used by reviews. */
 export function Step({
   exercise: ex,
   lessonId,
@@ -638,6 +645,7 @@ export function Step({
   nav,
   skip,
   report,
+  turn,
   onGraded,
   onNext,
 }: {
@@ -665,6 +673,12 @@ export function Step({
   skip?: { label: string; onSkip: () => void };
   /** Where the exercise is from, for "Report a problem" (none: no report button). */
   report?: ReportFrom;
+  /**
+   * In a lesson, once answered (or looked back at): where a tap on the screen's left or
+   * right half turns, with small arrows at its edges (turn-halves.tsx; narrow screens).
+   * `next` left out: the step's own Continue.
+   */
+  turn?: Turn;
   onGraded: (r: Resolution, answer: Answer, tiles: string[], order: number[]) => void;
   onNext: () => void;
 }) {
@@ -705,6 +719,8 @@ export function Step({
   const isIntro = ex.type === "intro" || ex.type === "grammar";
   const selfGraded = ex.type === "match" || ex.type === "speak";
   const locked = result !== null || review;
+  // A finished exercise turns to the one before or after with a tap on either half (narrow screens).
+  const turning: Turn | null = turn && locked ? { prev: turn.prev, next: turn.next ?? onNext } : null;
   // Memorize rounds start with studying the words; "I'm ready" hides them and shows the
   // boxes, and Check needs every box filled.
   const memorize = ex.type === "memorize";
@@ -789,7 +805,14 @@ export function Step({
       {/* Centred by a flex column, not by the grid's own content-center: WebKit (iPhone
           Safari, the app) centres a grid that is a flex item against the wrong height and
           pushes the exercise down into the footer. */}
-      <div ref={stage} className="flex w-full flex-1 flex-col justify-center py-4 sm:py-8">
+      <div
+        ref={stage}
+        onClick={turning ? (e) => turnOnTap(e, turning) : undefined}
+        className={`relative flex w-full flex-1 flex-col justify-center py-4 sm:py-8 ${
+          turning ? "max-lg:[&_button:disabled]:pointer-events-none" : ""
+        }`}
+      >
+        {turning && <TurnArrows turn={turning} stage={stage} labels={{ prev: t("lesson.turnPrev"), next: t("lesson.turnNext") }} />}
         <div
           className={`mx-auto w-full ${
             illustration

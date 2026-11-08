@@ -185,6 +185,8 @@ export const ru: Messages = {
   "lesson.navRetry": "Упражнение {n} ещё раз",
   "lesson.return": "Вернуться",
   "lesson.backTo": "Назад к упражнению {n}",
+  "lesson.turnPrev": "Предыдущее упражнение",
+  "lesson.turnNext": "Следующее упражнение",
   "lesson.correctSolution": "Правильный ответ:",
   "lesson.weHeard": "Мы услышали: «{text}»",
   "lesson.continue": "Дальше",

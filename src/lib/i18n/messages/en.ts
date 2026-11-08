@@ -197,6 +197,8 @@ export const en = {
   "lesson.navRetry": "Exercise {n} again",
   "lesson.return": "Return",
   "lesson.backTo": "Back to exercise {n}",
+  "lesson.turnPrev": "Previous exercise",
+  "lesson.turnNext": "Next exercise",
   "lesson.correctSolution": "Correct solution:",
   "lesson.weHeard": "We heard: “{text}”",
   "lesson.continue": "Continue",

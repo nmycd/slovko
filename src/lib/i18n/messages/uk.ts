@@ -185,6 +185,8 @@ export const uk: Messages = {
   "lesson.navRetry": "Вправа {n} ще раз",
   "lesson.return": "Повернутися",
   "lesson.backTo": "Назад до вправи {n}",
+  "lesson.turnPrev": "Попередня вправа",
+  "lesson.turnNext": "Наступна вправа",
   "lesson.correctSolution": "Правильна відповідь:",
   "lesson.weHeard": "Ми почули: «{text}»",
   "lesson.continue": "Далі",
