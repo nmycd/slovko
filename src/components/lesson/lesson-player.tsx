@@ -832,7 +832,6 @@ export function Step({
         {turning && (
           <TurnArrows
             turn={turning}
-            stage={stage}
             open={open}
             labels={{ prev: t("lesson.turnPrev"), next: t("lesson.turnNext") }}
           />

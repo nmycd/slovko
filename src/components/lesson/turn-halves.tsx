@@ -32,41 +32,9 @@ function nearOwn(stage: HTMLElement, x: number, y: number): boolean {
   return false;
 }
 
-/**
- * Shows the half of the screen a tap turned with, grey for a tenth of a second: the whole
- * half is the button, not just the small arrow at its edge. Drawn over the page, so it
- * outlasts the exercise it turned from (the next one mounts at once).
- */
-function flash(side: "prev" | "next", stage: HTMLElement) {
-  const box = stage.getBoundingClientRect();
-  const top = Math.max(0, box.top);
-  const bottom = Math.min(window.innerHeight, box.bottom);
-  if (bottom <= top) return;
-  const half = document.createElement("div");
-  Object.assign(half.style, {
-    position: "fixed",
-    top: `${top}px`,
-    height: `${bottom - top}px`,
-    left: side === "prev" ? "0" : "50%",
-    width: "50%",
-    background: "color-mix(in srgb, var(--text) 9%, transparent)",
-    pointerEvents: "none",
-    zIndex: "40",
-    transition: "opacity 150ms ease",
-  });
-  document.body.append(half);
-  window.setTimeout(() => {
-    half.style.opacity = "0";
-    window.setTimeout(() => half.remove(), 160);
-  }, 100);
-}
-
-/** Turns to `side`, if there's somewhere to turn: with the half's flash. */
-export function turnTo(side: "prev" | "next", turn: Turn, stage: HTMLElement | null) {
-  const go = side === "prev" ? turn.prev : turn.next;
-  if (!go) return;
-  if (stage) flash(side, stage);
-  go();
+/** Turns to `side`, if there's somewhere to turn. */
+export function turnTo(side: "prev" | "next", turn: Turn) {
+  (side === "prev" ? turn.prev : turn.next)?.();
 }
 
 /**
@@ -82,7 +50,7 @@ export function turnOnTap(e: React.MouseEvent<HTMLElement>, turn: Turn, open = f
   const target = e.target as Element | null;
   if (target?.closest?.(open ? OWN_OPEN : OWN)) return;
   if (open && (typing || nearOwn(e.currentTarget, e.clientX, e.clientY))) return;
-  turnTo(e.clientX < window.innerWidth / 2 ? "prev" : "next", turn, e.currentTarget);
+  turnTo(e.clientX < window.innerWidth / 2 ? "prev" : "next", turn);
 }
 
 /**
@@ -94,12 +62,10 @@ export function turnOnTap(e: React.MouseEvent<HTMLElement>, turn: Turn, open = f
  */
 export function TurnArrows({
   turn,
-  stage,
   labels,
   open = false,
 }: {
   turn: Turn;
-  stage: React.RefObject<HTMLElement | null>;
   labels: { prev: string; next: string };
   open?: boolean;
 }) {
@@ -107,7 +73,7 @@ export function TurnArrows({
     <div className={`pointer-events-none absolute inset-y-0 z-10 lg:hidden ${side === "prev" ? "left-0" : "right-0"}`}>
       <button
         type="button"
-        onClick={() => turnTo(side, turn, stage.current)}
+        onClick={() => turnTo(side, turn)}
         aria-label={labels[side]}
         title={labels[side]}
         data-scroll-tap
