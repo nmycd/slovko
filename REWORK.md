@@ -4,8 +4,9 @@ A plan. Done on 2026-11-09: part 1 (the texts went live), part 3 (exercises
 played by ear, speaking moved off the end of lessons) and part 5 (word review,
 the pair and list cards split into single words included). Done on 2026-11-10:
 the first step of part 4 (earlier exercises come back into lessons and review
-lessons, and misses are remembered). Not built: part 2, and of part 4 the recap
-lessons and grammar in review. It answers the review of 2026-11-09: listening was
+lessons, and misses are remembered). Skipped by the owner on 2026-11-10: part 2
+(grammar lessons moved) and the recap lessons that went with it. Not built:
+grammar in review (part 4e). It answers the review of 2026-11-09: listening was
 under 1% of the path, the path didn't bring old material back, a word was first
 typed from its meaning about 80 days after it was learned, and A2 and B1 ran
 long blocks of one kind of lesson.
@@ -32,6 +33,7 @@ reading and listening texts counted as live. Measure again before quoting one.
 | 4 | Two exercises from earlier lessons in every lesson | **Decided and done**, 2026-11-10 ("then part4"): two, and four or five in a unit's review lesson (part 4). |
 | 5 | Pair and list cards ("chlieb a maslo", "víno, pivo a džús") become one review word each | **Decided and done**, 2026-11-09: 130 cards name 278 words; 121 single-word clips made, 1,081 characters. See the end of part 5. |
 | 6 | A picture for each text | No. The texts work without; it's 149 pictures, about $8, if you want them later. |
+| 7 | Grammar lessons moved up into the vocabulary runs before them, with recap lessons where a run stays long | **Decided**, 2026-11-10: skipped ("Skip this step"). Six units keep a run of five to nine lessons of one kind (part 2). |
 
 ## Part 1: the texts go live (done)
 
@@ -74,7 +76,27 @@ Every batch of texts has had its second reader (A1's first sixteen, the 93 of
 October, and the 40 older A2 and B1 texts whose questions were reworked), so
 none is owed.
 
-## Part 2: lesson order
+## Part 2: lesson order (skipped)
+
+Skipped by the owner on 2026-11-10, with the recap lessons (part 4c). None of it
+is built; the plan as it stood is below.
+
+What it was for: one of the review's findings was that A2 and B1 ran long
+blocks of one kind of lesson. Putting the texts live did most of the work
+(part 1). Where it stands, measured on 2026-11-10 as the longest run of
+vocabulary-only or grammar-only lessons in a unit: A1 is never over 3, most A2
+and B1 units are at 4 or under, and six are over:
+
+| Unit | Longest run |
+| --- | --- |
+| A2 unit 5 | 6 vocabulary lessons |
+| A2 unit 9 | 5 vocabulary lessons |
+| A2 unit 10 | 5 vocabulary lessons |
+| B1 unit 4 | 8 vocabulary lessons |
+| B1 unit 6 | 9 grammar lessons |
+| B1 unit 7 | 6 vocabulary lessons |
+
+The plan:
 
 A1 needs no moves once its texts are live.
 
@@ -191,7 +213,7 @@ nobody has played the 478 lessons through.
 **Words from memory.** Lessons can't do much here: only 53–59 exercises per
 course ask for a word by its meaning. Word review carries this (part 5).
 
-## Part 4: older material comes back (a, b and d done)
+## Part 4: older material comes back (a, b and d done; c skipped)
 
 The path left old material behind: a single word taught on a card and never used
 in a later lesson was 19% of A1's such words, 23% of A2's and 38% of B1's
@@ -283,12 +305,16 @@ brought-back exercise by ear in the browser, the two new queries in ANALYTICS.md
 (no database here to run them on), and the label as it reads in Ukrainian,
 Russian, Uzbek and Georgian.
 
-Still planned:
+Skipped with part 2 (the owner, 2026-11-10):
 
 - **c. Recap lessons** in the long A2 and B1 units: a lesson made of pointers to
   exercises already in the unit, no new sentences. About two per A2 unit and
   three per B1 unit, placed to break the runs part 2 can't. Each needs a title
-  in five languages. They go with part 2.
+  in five languages. Their other job, bringing a unit's earlier exercises back,
+  is done by every lesson since 4a.
+
+Still planned:
+
 - **e. Grammar in review.** 351, 882 and 1,204 exercises already point at the
   grammar card they rest on. A card with three or more becomes a review item,
   asked with a different one each time, so the rule is tested and not the
@@ -309,12 +335,19 @@ Built on 2026-11-09 (the rules are in `src/lib/review/session.ts`):
 - **No typing for a learner who has finished no lesson that types** (A1's units
   1–2): choices only, whatever the word's strength.
 - **A ceiling.** No new words join a session while more than 30 are due, and a
-  day offers 40 reviews. Past that the path, the review card and the review page
-  say "That's enough for today"; "Review more anyway" starts another session.
+  day offers 40 reviews. Past that the review card and the review page say
+  "That's enough for today" and the path's stops show a tick; "Review more
+  anyway" starts another session.
 - **XP for finishing any session** whose answers moved a word's schedule,
   whatever the score.
-- **One review stop on the path**, right before the current lesson, and only
-  while words are waiting. It replaces the stop after every third lesson.
+- **A review stop right before the current lesson**, while words are waiting.
+  As built on 2026-11-09 it was the path's only stop, in place of the one after
+  every third lesson: 31, 68 and 94 stops went from the three paths, and the
+  owner took it for a fault the next day ("suddenly we have veeery few word
+  reviews"). The stops after every third lesson came back on 2026-11-10, as
+  they were (a lock until the learner gets there, then the words waiting, or a
+  tick); the one before the current lesson stays as an extra, where no regular
+  stop already stands.
 - **The recall card joins after the first right recognition.** It did already;
   the code now says so (`RECALL_AFTER`).
 - **The scheduler's own settings stay** (90% recall, a year at most). Refit
@@ -359,6 +392,12 @@ them one by one, and the card itself shows as before.
 - **Word review grew from about 1,490 words to 1,655**: 270 new words came in
   and 112 pairs went out. A1's numbers, colours and countries, which were lists
   and so in no review at all, are in it now.
+- **The pairs' old cards.** An account or device that had met the pairs kept
+  their review cards, and those counted as waiting with no session able to ask
+  them: the path said "3 to review" and the session "All caught up". Found on
+  2026-11-10 and fixed that day: when the deck loads, the device drops the
+  cards of words it no longer has (`dropStrays` in `src/lib/review/store.ts`).
+  The account's rows stay, untouched.
 - **Meanings in the four other languages** were cut from each card's own
   translation, so they are the words already approved there ("хліб і масло"
   gives "хліб", "масло"). 52 of 520 were set by hand, where the cut didn't
@@ -400,8 +439,9 @@ Not caused by the plan, found on the way:
 
 For scale, B1's audio was about 193,000 characters.
 
-Text to translate into four languages, no audio: about 50 recap lesson titles
-and a dozen interface strings (the split's word meanings are done).
+Text to translate into four languages, no audio: a dozen interface strings (the
+split's word meanings are done; the 50 or so recap lesson titles went with the
+recap lessons).
 
 ## Order of work
 
@@ -413,7 +453,8 @@ Each step ships by itself and can be undone by itself.
 3. Exercises by ear, and speaking moved (part 3). **Done**, 2026-11-09.
 4. Earlier exercises in lessons and review lessons; misses remembered (4a, b, d).
    **Done**, 2026-11-10, misses on the device only.
-5. Grammar lessons moved, recap lessons added (parts 2 and 4c).
+5. Grammar lessons moved, recap lessons added (parts 2 and 4c). **Skipped** by
+   the owner, 2026-11-10.
 6. Grammar in review (4e).
 7. Measure again, with the script kept in the repo (`course:mix`), and read
    tester answers for the new kinds.
@@ -428,5 +469,3 @@ Each step ships by itself and can be undone by itself.
 - Whether two more exercises make a lesson feel long. I read no timing data.
 - How many misses come back. Each has one place kept for it; the query is in
   ANALYTICS.md.
-- Forms used before they're taught when a grammar lesson moves. Only a reader
-  catches those.

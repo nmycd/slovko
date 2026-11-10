@@ -349,9 +349,14 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   Done (2026-11-09): the reading and listening texts are live as ordinary
   lessons, and word review asks for a word typed from its meaning at 4 days'
   strength instead of 21, counts a hinted answer as hard, stops at 40 reviews a
-  day and shows one stop on the path while words wait; and 130 cards that taught
+  day and puts a stop on the path right before the current lesson while words
+  wait (for a day that was the path's only stop; the stops after every third
+  lesson came back on 2026-11-10); and 130 cards that taught
   two or more words at once ("chlieb a maslo") now name each word (`words`), so
-  word review asks them singly: 278 words. Their audio is all made (121
+  word review asks them singly: 278 words. An account that had reviewed the
+  pairs still holds their cards (`review_cards` rows of words the deck no longer
+  has): the device drops them, so they don't count as waiting; the rows stay
+  until the owner wants them deleted. Their audio is all made (121
   single-word clips and 74 phrase clips, 1,553 characters; a dry run of each
   course shows nothing left to voice). The new words' meanings in Uzbek and Georgian
   were cut from each card's own translation and want the same native read as
@@ -370,8 +375,11 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   owner's yes); a lesson page is about twice as heavy as it was (the candidates
   travel in five languages); the label "From earlier · …" wants a native read in
   the four other languages; the two new queries in ANALYTICS.md haven't been run.
-  Planned, not built: grammar coming back in review, recap lessons, and A2's and
-  B1's long runs of one kind of lesson broken up. Three of the owner's decisions are still open at the
+  Planned, not built: grammar coming back in review. Skipped by the owner
+  (2026-11-10): moving grammar lessons to break up A2's and B1's long runs of one
+  kind of lesson, and the recap lessons that went with it; six units still run
+  five to nine lessons of one kind in a row (A2 units 5, 9 and 10; B1 units 4, 6
+  and 7). Two of the owner's decisions are still open at the
   top of that file. The state before any of it is the tag `pre-course-rework`;
   before exercises by ear and the speaking move, the tag `pre-by-ear`.
 - **Writing lessons are an experiment** (October 2026). Each unit has a writing
