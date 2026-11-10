@@ -162,19 +162,21 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     Slovko's privacy policy and terms. The client is a new web client
     ("slovko web") in the Google Cloud project "slovko" (974006441459), beside
     the iOS client; its ID and secret are `GOOGLE_WEB_CLIENT_ID` and
-    `GOOGLE_WEB_CLIENT_SECRET` on Vercel, and its only redirect URI is
-    `https://slovko.eu/auth/google/callback`. Supabase's Google provider lists
-    three Client IDs: the old web client first (project 668612214320, still
-    used by Supabase's own redirect: local and preview sign-ins), then the iOS
-    one, then the new web one.
+    `GOOGLE_WEB_CLIENT_SECRET` on Vercel and in .env.local, and its redirect
+    URIs are `https://slovko.eu/auth/google/callback` and
+    `http://localhost:3000/auth/google/callback`. Since de6f895 every Google
+    sign-in on the web goes through it, locally too; Supabase's own Google
+    redirect is no longer used, so Supabase only checks ID tokens (from the
+    site and the app). Supabase's Google Client IDs: the old web client
+    (project 668612214320, kept first, harmless), the iOS one, slovko web.
     - [x] The owner's own Google sign-in on slovko.eu, start to finish, in a
-      private window (2026-11-09): it worked.
-    - [ ] Retire the old project: let local sign-ins use the new client too
-      (`http://localhost:3000/auth/google/callback` as a second redirect URI,
-      and `googleWebClient` accepting localhost), make the new client first in
-      Supabase with its secret, then remove the old one. Don't give the new
-      client Supabase's callback: supabase.co would join this project's
-      authorized domains, which branding wants verified as ours.
+      private window (2026-11-09): it worked. A local one reaches Google's
+      "continue to Slovko" page.
+    - [ ] Owner: delete the old web client `668612214320-oniqjv…` and, if the
+      project holds nothing else (API keys such as Gemini's, billing), shut
+      project 668612214320 down. Don't give slovko web Supabase's callback:
+      supabase.co would join the project's authorized domains, which
+      branding wants verified as ours.
   - Google Search Console: `slovko.eu` is verified there (for Branding);
     submit `https://slovko.eu/sitemap.xml` if not done yet. The site has a
     robots.txt, a sitemap and canonical links to slovko.eu since November
