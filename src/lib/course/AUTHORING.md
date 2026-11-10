@@ -121,6 +121,16 @@ nickname, but not the book's Zuzana Šoltýsová).
 - Use at least 4 exercise types per lesson. Aim for ≥1 `listen` and ≥1
   `speak` per lesson, and at most 2 `match`.
 - Never end a lesson on a teaching card.
+- Speaking goes where its phrase is being learned, not at the lesson's end (it sat
+  there in almost every lesson until November 2026, when a script moved it):
+  right after the card that teaches the phrase; or right after the first exercise
+  that has the learner work the sentence out (built, picked, filled in or heard),
+  so that saying it comes once it's known and never just before, where it would
+  give the answer away; otherwise somewhere in the middle of the lesson, after a
+  practice exercise. Always after every new word of the phrase has been shown and
+  after the card of any of its words; never right after a grammar card, next to
+  another speaking exercise or just before a dictation. It ends a lesson only when
+  its words come up at the very end (`validate:course` mentions those).
 - Lesson ids are names, like exercise ids: learners' progress (on the device
   and in Supabase), translation keys, `ref`s, pictures and spelling cards point
   at them, so a lesson never changes its id. The first lessons were numbered
@@ -140,7 +150,7 @@ nickname, but not the book's Zuzana Šoltýsová).
 | `build` | Producing sentences | `answers[0]` is split into word tiles (punctuation dropped), so it must be buildable from its own words. Add alternative correct answers (e.g. with/without the pronoun). `distractors`: 1–3 single words that are **not** in `answers[0]`, plausibly wrong (wrong ending, gender, case). For `promptLang: "sk"`, answers are English. With a Slovak answer, add `traps` for the distractors that compete with one tile (see "Explanations after a wrong answer"). |
 | `listen` | Hearing | A short sentence (≤8 words) typed back; checking forgives missing accents. Mostly in the unit's writing lesson. With `distractors` (one word each; words that sound close make good ones: *dobrý* for *dobré*, *máš* for *mám*) it's built from tiles as it's heard ("Tap what you hear") instead: required outside writing lessons in A1's units 1–2, where nothing is typed (see "How much typing"). |
 | `memorize` | Spelling (writing lessons only) | A bare stub, `{ id: "memorize-1", type: "memorize" }`. When the lesson starts it's dealt words from the intro cards since the previous writing lesson (those word review takes: up to three words), about 36 letters a round: 2–5 words, more short ones or fewer long ones. The learner studies them, then types each from its meaning once the rows have blurred and cleared with the meanings in a new order. Only letter-perfect words count, accents included; the score is the share of words right. Rounds the words can't fill are left out. |
-| `speak` | Pronunciation | ≤6 words, a common phrase. |
+| `speak` | Pronunciation | ≤6 words, a common phrase. Where it goes in the lesson: "Lesson rules". |
 | `match` | Vocabulary sets | 4–5 pairs; both sides unique. |
 | `read` | Reading (alone in a reading lesson) | A short Slovak `text` (a sentence per item), optional Slovak `title`, every word taught before it, or a word of the book's glossary (this unit's book lesson or earlier) listed in `glosses` with a meaning in your own words, never the book's (`course:coverage`, part 5). A dialogue adds `speakers`, a name (or null for the narrator) for each sentence, and drops the quotes and "hovorí"; each name is in the cast (`cast.ts`), which gives each speaker a voice (two women's voices, one man's), and a dialogue in two voices or more is heard before it's read, its lesson shown as a listening lesson, unless it's an exchange of written messages (a chat, a note, a postcard): mark that one `written: true` (CONTENT-PIPELINE.md, "Voices and listening"). 3–6 English `questions` in the text's order: yes or no (`answer: true`/`false`) or with 2–4 `options` (`answer`: index); each names the `sentence` that answers it (index from 0), or the sentences an answer joins (`[2, 6]`); at A2 some ask what only the whole text tells (CONTENT-PIPELINE.md, "Questions that need understanding"). `draft: true` on its lesson until the owner approves it. See CONTENT-PIPELINE.md, "Graded reading". |
 

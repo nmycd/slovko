@@ -30,6 +30,7 @@ export const unit5: Unit = {
           en: "What do we need for the party?",
           note: "Emma and Lucia are planning a party (oslava). potrebovať = to need: potrebuj**em**, potrebuj**eš**, potrebuj**e**…",
         },
+        { id: "speak-co-potrebujeme-na", type: "speak", sk: "Čo potrebujeme na oslavu?", en: "What do we need for the party?" },
         {
           id: "chlieb-a-maslo",
           type: "intro",
@@ -168,7 +169,6 @@ export const unit5: Unit = {
           why: "To say not, put **ne-** on the verb as one word: máme → **nemáme**. Nie sme is the not form of byť (we aren't), and nemajú is for oni.",
           ref: "u2-l5#grammar-not-ne-verb",
         },
-        { id: "speak-co-potrebujeme-na", type: "speak", sk: "Čo potrebujeme na oslavu?", en: "What do we need for the party?" },
       ],
     },
     {
@@ -310,6 +310,7 @@ export const unit5: Unit = {
           why: "A brother is a person and the object of má, so the masculine noun adds **-a**: brat → **brata**. Only masculine things stay the same.",
           ref: "u5-l2#grammar-people-koho",
         },
+        { id: "speak-hladam-pana-kovaca", type: "speak", sk: "Hľadám pána Kováča.", en: "I'm looking for Mr Kováč." },
         {
           id: "choice-koho-hladas",
           type: "choice",
@@ -352,7 +353,6 @@ export const unit5: Unit = {
           answers: ["We need fresh ham.", "We need some fresh ham."],
           distractors: ["cheese", "buy"],
         },
-        { id: "speak-hladam-pana-kovaca", type: "speak", sk: "Hľadám pána Kováča.", en: "I'm looking for Mr Kováč." },
       ],
     },
     {
@@ -471,6 +471,7 @@ export const unit5: Unit = {
           en: "I'm paying by card.",
           note: "**platiť** = to pay: platím, platíš, platí… In cash: **Platím v hotovosti.** You pay at the **pokladňa** (till).",
         },
+        { id: "speak-platim-kartou", type: "speak", sk: "Platím kartou.", en: "I'm paying by card." },
         {
           id: "choice-platim-v-hotovosti",
           type: "choice",
@@ -488,7 +489,6 @@ export const unit5: Unit = {
           answers: ["Do you have fresh vegetables?", "Have you got fresh vegetables?"],
           distractors: ["fruit", "need"],
         },
-        { id: "speak-platim-kartou", type: "speak", sk: "Platím kartou.", en: "I'm paying by card." },
       ],
     },
     {
@@ -608,6 +608,7 @@ export const unit5: Unit = {
           en: "I want a black T-shirt.",
           note: "chcieť = to want: chcem, chceš, chce… The colour takes the accusative too: čiern**u** sukň**u**.",
         },
+        { id: "speak-chcem-cierne-tricko", type: "speak", sk: "Chcem čierne tričko.", en: "I want a black T-shirt." },
         {
           id: "fill-hladam-ciernu-suknu",
           type: "fill",
@@ -686,7 +687,6 @@ export const unit5: Unit = {
           answers: ["Lucia likes yellow.", "Lucia likes the colour yellow.", "Lucia likes the color yellow."],
           distractors: ["green", "has"],
         },
-        { id: "speak-chcem-cierne-tricko", type: "speak", sk: "Chcem čierne tričko.", en: "I want a black T-shirt." },
       ],
     },
     {
@@ -821,6 +821,7 @@ export const unit5: Unit = {
           why: "After a preposition like **pre**, pronouns use their long forms: pre **teba**. Ťa is the short form, used without a preposition: hľadám ťa.",
           ref: "u5-l4#grammar-pre-accusative",
         },
+        { id: "speak-to-je-pre", type: "speak", sk: "To je pre teba.", en: "This is for you." },
         {
           id: "fill-darcek-je-pre",
           type: "fill",
@@ -910,7 +911,6 @@ export const unit5: Unit = {
           answers: ["I'm waiting for you.", "I am waiting for you."],
           distractors: ["looking", "me"],
         },
-        { id: "speak-to-je-pre", type: "speak", sk: "To je pre teba.", en: "This is for you." },
       ],
     },
     {
@@ -1008,6 +1008,7 @@ export const unit5: Unit = {
           why: "The cooks are men and the object, so their adjective ends in **-ých**: mlad**ých**. Mladí is the subject form, mladé for women and things.",
           ref: "u5-mnozne#grammar-plural-objects-men",
         },
+        { id: "speak-mam-dvoch-bratov", type: "speak", sk: "Mám dvoch bratov.", en: "I have two brothers." },
         {
           id: "choice-pozyvam-studentov",
           type: "choice",
@@ -1038,7 +1039,6 @@ export const unit5: Unit = {
           answers: ["I'll buy green apples and tomatoes.", "I will buy green apples and tomatoes."],
           distractors: ["red", "potatoes"],
         },
-        { id: "speak-mam-dvoch-bratov", type: "speak", sk: "Mám dvoch bratov.", en: "I have two brothers." },
       ],
     },
     {
@@ -1126,6 +1126,7 @@ export const unit5: Unit = {
           why: "Rád changes with the person who likes: Lucia is a woman, so **rada**. Rád is for a man.",
           ref: "u5-mam-rad#grammar-mat-rad-like",
         },
+        { id: "speak-rad-pocuvam-hudbu", type: "speak", sk: "Rád počúvam hudbu.", en: "I like listening to music." },
         {
           id: "fill-tomas-rad-hra",
           type: "fill",
@@ -1203,7 +1204,6 @@ export const unit5: Unit = {
             { sk: "tancovať", en: "to dance" },
           ],
         },
-        { id: "speak-rad-pocuvam-hudbu", type: "speak", sk: "Rád počúvam hudbu.", en: "I like listening to music." },
       ],
     },
     {
@@ -1340,6 +1340,7 @@ export const unit5: Unit = {
           why: "The speaker is **ja**, so musieť takes the ja form **musím**, followed by the infinitive ísť. Musia is for oni; môže means he or she can.",
           ref: "u5-l5#grammar-want-can-must",
         },
+        { id: "speak-musim-ist", type: "speak", sk: "Musím ísť.", en: "I have to go." },
         {
           id: "build-mozes-kupit-chlieb",
           type: "build",
@@ -1444,7 +1445,6 @@ export const unit5: Unit = {
           why: "Going through a place is **cez** + accusative: ideme cez park. **Na** is for going to an event, like na oslavu.",
           ref: "u5-l5#grammar-ist-go",
         },
-        { id: "speak-musim-ist", type: "speak", sk: "Musím ísť.", en: "I have to go." },
       ],
     },
     {
@@ -1466,6 +1466,7 @@ export const unit5: Unit = {
           en: "Happy birthday! / All the best!",
           note: "The standard wish for birthdays and name days.",
         },
+        { id: "speak-vsetko-najlepsie", type: "speak", sk: "Všetko najlepšie!", en: "Happy birthday!" },
         {
           id: "choice-vsetko-najlepsie",
           type: "choice",
@@ -1598,7 +1599,6 @@ export const unit5: Unit = {
             { wrong: "Lucia", right: "Luciu", why: "**Pre** (for) takes the accusative, and Lucia follows the feminine -u rule: Lucia → **Luciu**." },
           ],
         },
-        { id: "speak-vsetko-najlepsie", type: "speak", sk: "Všetko najlepšie!", en: "Happy birthday!" },
       ],
     },
     // Written practice: memorize rounds (four words at a time, dealt from the cards
@@ -1753,6 +1753,7 @@ export const unit5: Unit = {
           why: "With **oni** (they), ísť ends in **-ú**: idú. Ide goes with on or ona, idem with ja.",
           ref: "u5-l5#grammar-ist-go",
         },
+        { id: "speak-pozyvam-ta-na", type: "speak", sk: "Pozývam ťa na oslavu.", en: "I'm inviting you to the party." },
         {
           id: "choice-ides-na-oslavu",
           type: "choice",
@@ -1795,7 +1796,6 @@ export const unit5: Unit = {
           answers: ["I like him.", "I like it."],
           distractors: ["her", "have"],
         },
-        { id: "speak-pozyvam-ta-na", type: "speak", sk: "Pozývam ťa na oslavu.", en: "I'm inviting you to the party." },
       ],
     },
   ],

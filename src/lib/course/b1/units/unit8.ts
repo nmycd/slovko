@@ -144,6 +144,7 @@ export const unit8: Unit = {
           en: "Damn it!",
           note: "A mild swear word, fine among friends: Do kelu, kde mám kľúče?",
         },
+        { id: "speak-do-kelu-bicykel", type: "speak", sk: "Do kelu, bicykel je preč!", en: "Damn it, the bike's gone!" },
         {
           id: "match-prec",
           type: "match",
@@ -155,7 +156,6 @@ export const unit8: Unit = {
             { sk: "podozrivý", en: "suspicious" },
           ],
         },
-        { id: "speak-do-kelu-bicykel", type: "speak", sk: "Do kelu, bicykel je preč!", en: "Damn it, the bike's gone!" },
         {
           id: "build-zamok-bol-poskodeny",
           type: "build",
@@ -215,6 +215,7 @@ export const unit8: Unit = {
           otherGender: { sk: "Ja som ti to hovoril!", gender: "m" },
           note: "The stress is on **ja**. Without it, it's just a fact: Hovorila som ti to. = I told you. Emma objects: Nie je to moja **vina**! (vina = fault, guilt)",
         },
+        { id: "speak-ja-som-ti-to", type: "speak", sk: "Ja som ti to hovorila!", en: "I told you so!" },
         {
           id: "choice-co-povie-lucia",
           type: "choice",
@@ -302,7 +303,6 @@ export const unit8: Unit = {
             { sk: "polícia", en: "the police" },
           ],
         },
-        { id: "speak-ja-som-ti-to", type: "speak", sk: "Ja som ti to hovorila!", en: "I told you so!" },
         {
           id: "build-na-skuske-som-mala",
           type: "build",
@@ -439,6 +439,7 @@ export const unit8: Unit = {
           en: "to report a theft",
           note: "You know **nahlásiť krádež** from unit 1. **Krádež** is feminine. Prišla som nahlásiť krádež. = I've come to report a theft.",
         },
+        { id: "speak-prisla-som-nahlasit", type: "speak", sk: "Prišla som nahlásiť krádež.", en: "I've come to report a theft." },
         {
           id: "choice-co-povie-emma",
           type: "choice",
@@ -560,7 +561,6 @@ export const unit8: Unit = {
             { wrong: "šancu", right: "šanca", why: "Šanca is the subject of **je** (there is), so it keeps the basic form: nejaká **šanca**." },
           ],
         },
-        { id: "speak-prisla-som-nahlasit", type: "speak", sk: "Prišla som nahlásiť krádež.", en: "I've come to report a theft." },
         { id: "listen-vcera-v-noci-mi", type: "listen", sk: "Včera v noci mi ukradli bicykel.", en: "My bike was stolen last night." },
         {
           id: "build-v-karlovej-vsi-mame",
@@ -637,6 +637,7 @@ export const unit8: Unit = {
           why: "The participle agrees with **bicykel**, a masculine noun: mám bicykel **poistený**. Poistenie is the insurance itself.",
           ref: "a2-u9-l13#grammar-participles-agree",
         },
+        { id: "speak-mam-bicykel-poisteny", type: "speak", sk: "Mám bicykel poistený.", en: "My bike is insured." },
         {
           id: "potvrdenie-o-kradezi",
           type: "intro",
@@ -716,7 +717,6 @@ export const unit8: Unit = {
             { sk: "cenné veci", en: "valuables" },
           ],
         },
-        { id: "speak-mam-bicykel-poisteny", type: "speak", sk: "Mám bicykel poistený.", en: "My bike is insured." },
         {
           id: "build-policajtka-mi-dala",
           type: "build",
@@ -817,6 +817,7 @@ export const unit8: Unit = {
           why: "The scar is what he had, the object, so jazva changes -a to **-u**: mal **jazvu**.",
           ref: "u5-l2#grammar-accusative-object-case",
         },
+        { id: "speak-mal-kratke-tmave", type: "speak", sk: "Mal krátke tmavé vlasy a fúzy.", en: "He had short dark hair and a moustache." },
         {
           id: "choice-policajny-popis",
           type: "choice",
@@ -860,7 +861,6 @@ export const unit8: Unit = {
             { sk: "páchateľ", en: "offender" },
           ],
         },
-        { id: "speak-mal-kratke-tmave", type: "speak", sk: "Mal krátke tmavé vlasy a fúzy.", en: "He had short dark hair and a moustache." },
         {
           id: "build-svedkyna-povedala",
           type: "build",
@@ -1013,6 +1013,7 @@ export const unit8: Unit = {
           why: "**kedy** (when) + **-koľvek** = at any time at all.",
           ref: "b1-u8-l6#grammar-kolvek-any",
         },
+        { id: "speak-zavolajte-nam-kedykolvek", type: "speak", sk: "Zavolajte nám kedykoľvek.", en: "Call us any time." },
         {
           id: "fill-ak-mate-akekolvek",
           type: "fill",
@@ -1111,7 +1112,6 @@ export const unit8: Unit = {
           answers: ["The thief could be anywhere.", "The thief can be anywhere.", "The thief may be anywhere."],
           distractors: ["nowhere", "anyone"],
         },
-        { id: "speak-zavolajte-nam-kedykolvek", type: "speak", sk: "Zavolajte nám kedykoľvek.", en: "Call us any time." },
       ],
     },
     // Marek orders a coffee machine for the bistro from an e-shop at half price: it never
@@ -1211,6 +1211,7 @@ export const unit8: Unit = {
           why: "After **trestné** you need a noun: **oznámenie**, made from oznámiť like potvrdenie from potvrdiť. Oznámiť is the verb.",
           ref: "a2-u2-l7#grammar-verbs-into-nouns",
         },
+        { id: "speak-to-je-podvod", type: "speak", sk: "To je podvod!", en: "It's a scam!" },
         {
           id: "obet",
           type: "intro",
@@ -1265,7 +1266,6 @@ export const unit8: Unit = {
             { sk: "trestné oznámenie", en: "criminal complaint" },
           ],
         },
-        { id: "speak-to-je-podvod", type: "speak", sk: "To je podvod!", en: "It's a scam!" },
         {
           id: "build-banka-mu-zablokovala",
           type: "build",
@@ -1394,6 +1394,7 @@ export const unit8: Unit = {
           why: "**Oznámiť** (to inform) passes on a fact with **že**. Poprosiť and prikázať pass on requests, with aby.",
           ref: "b1-u8-l8#grammar-reporting-verbs",
         },
+        { id: "speak-marek-priznal-ze", type: "speak", sk: "Marek priznal, že to bol podvod.", en: "Marek admitted it was a scam." },
         {
           id: "build-lucia-ma-poprosila",
           type: "build",
@@ -1451,7 +1452,6 @@ export const unit8: Unit = {
           ],
           distractors: ["admitted", "morning"],
         },
-        { id: "speak-marek-priznal-ze", type: "speak", sk: "Marek priznal, že to bol podvod.", en: "Marek admitted it was a scam." },
         {
           id: "build-banka-ho-poziadala",
           type: "build",
@@ -1657,6 +1657,7 @@ export const unit8: Unit = {
           why: "**Nikto** (nobody) goes with the masculine singular: nebol nikto **zranený** (from zraniť, to injure).",
           ref: "a2-u9-l14#grammar-byt-participle",
         },
+        { id: "speak-nikto-nebol-zraneny", type: "speak", sk: "Nikto nebol zranený.", en: "Nobody was hurt." },
         {
           id: "build-lupic-utiekol",
           type: "build",
@@ -1687,7 +1688,6 @@ export const unit8: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
-        { id: "speak-nikto-nebol-zraneny", type: "speak", sk: "Nikto nebol zranený.", en: "Nobody was hurt." },
         {
           id: "build-radsej-citam-seriozne",
           type: "build",
@@ -1791,6 +1791,7 @@ export const unit8: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-kto-je-vrah", type: "speak", sk: "Kto je vrah?", en: "Who's the murderer?" },
         {
           id: "match-zlodej",
           type: "match",
@@ -1865,7 +1866,6 @@ export const unit8: Unit = {
           why: "The police are looking for a person, so **zlodej**, in the object form: hľadá **zlodeja**. Krádež and podvod are crimes, not people.",
           ref: "u5-l2#grammar-people-koho",
         },
-        { id: "speak-kto-je-vrah", type: "speak", sk: "Kto je vrah?", en: "Who's the murderer?" },
         {
           id: "build-z-galerie-v-nitre",
           type: "build",
@@ -1999,6 +1999,7 @@ export const unit8: Unit = {
           why: "**Za** here takes the object form, and for a man the adjective ends in **-ého**, like nového kamaráta: za **vinného**.",
           ref: "u5-l2#grammar-people-koho",
         },
+        { id: "speak-sud-ho-uznal", type: "speak", sk: "Súd ho uznal za vinného.", en: "The court found him guilty." },
         {
           id: "odsudit",
           type: "intro",
@@ -2038,7 +2039,6 @@ export const unit8: Unit = {
             { sk: "trest", en: "punishment" },
           ],
         },
-        { id: "speak-sud-ho-uznal", type: "speak", sk: "Súd ho uznal za vinného.", en: "The court found him guilty." },
         {
           id: "build-podla-mna-je-to",
           type: "build",
@@ -2281,6 +2281,7 @@ export const unit8: Unit = {
           why: "They're still looking for him, so the imperfective participle, in the genitive after fotka: **hľadaného** muža. Nájdený would mean they've found him.",
           ref: "b1-u8-l12#grammar-participle-imperfective",
         },
+        { id: "speak-zamok-bol-poskodeny", type: "speak", sk: "Zámok bol poškodený.", en: "The lock was damaged." },
         {
           id: "fill-pripad-je-este",
           type: "fill",
@@ -2326,7 +2327,6 @@ export const unit8: Unit = {
           ],
           distractors: ["thirteen", "bought"],
         },
-        { id: "speak-zamok-bol-poskodeny", type: "speak", sk: "Zámok bol poškodený.", en: "The lock was damaged." },
         {
           id: "build-zatknuty-muz-predaval",
           type: "build",
@@ -2428,6 +2428,7 @@ export const unit8: Unit = {
           why: "The doer goes in the with form, with no s: polícia → **políciou**.",
           ref: "b1-u8-l13#grammar-passive-agent",
         },
+        { id: "speak-zlodej-bol-chyteny", type: "speak", sk: "Zlodej bol chytený.", en: "The thief has been caught." },
         {
           id: "fill-podvodnik-bol-odsudeny",
           type: "fill",
@@ -2494,7 +2495,6 @@ export const unit8: Unit = {
           why: "The trial is still to come, so the future: **bude** + the participle.",
           ref: "b1-u8-l13#grammar-passive-events",
         },
-        { id: "speak-zlodej-bol-chyteny", type: "speak", sk: "Zlodej bol chytený.", en: "The thief has been caught." },
         {
           id: "build-pachatel-bol-vypatrany",
           type: "build",
@@ -2610,6 +2610,7 @@ export const unit8: Unit = {
           why: "**Z** takes the genitive. Krádež ends in a consonant, so it takes **-e**: z **krádeže**, like do lekárne.",
           ref: "a2-u5-l12#grammar-genitive-feminine",
         },
+        { id: "speak-nakoniec-to-dobre", type: "speak", sk: "Nakoniec to dobre dopadlo.", en: "It turned out well in the end." },
         {
           id: "choice-ktory-titulok",
           type: "choice",
@@ -2633,7 +2634,6 @@ export const unit8: Unit = {
             { sk: "Dobre to dopadlo.", en: "It turned out well." },
           ],
         },
-        { id: "speak-nakoniec-to-dobre", type: "speak", sk: "Nakoniec to dobre dopadlo.", en: "It turned out well in the end." },
         {
           id: "build-muz-predaval-cez",
           type: "build",
@@ -2803,6 +2803,7 @@ export const unit8: Unit = {
           why: "Running away is **utiecť**: utiekol. Tiecť, without u-, is what water does: voda tečie.",
           ref: "b1-u8-l15#grammar-prefix-new-meaning",
         },
+        { id: "speak-zlodej-utiekol", type: "speak", sk: "Zlodej utiekol z miesta činu.", en: "The thief fled the scene of the crime." },
         {
           id: "fill-lekarka-ma-vysetrila",
           type: "fill",
@@ -2848,7 +2849,6 @@ export const unit8: Unit = {
             { wrong: "Bednárová", right: "Bednárovú", why: "She's the object, so -á changes to **-ú**: pani **Bednárovú**." },
           ],
         },
-        { id: "speak-zlodej-utiekol", type: "speak", sk: "Zlodej utiekol z miesta činu.", en: "The thief fled the scene of the crime." },
       ],
     },
     // Lucia finishes her article on scams; Marek's new coffee machine, bought in a real shop;
@@ -2959,6 +2959,7 @@ export const unit8: Unit = {
           why: "Putting something away is **od-**: odložiť, odložila.",
           ref: "b1-u8-l16#grammar-prefix-roz-od",
         },
+        { id: "speak-pockaj-este-to", type: "speak", sk: "Počkaj, ešte to dopíšem.", en: "Hang on, I'll just finish writing it." },
         {
           id: "fill-zlodej-rozbil",
           type: "fill",
@@ -3003,7 +3004,6 @@ export const unit8: Unit = {
             { wrong: "večerom", right: "večer", why: "**Za** + the object form says how long it took: za jeden **večer**." },
           ],
         },
-        { id: "speak-pockaj-este-to", type: "speak", sk: "Počkaj, ešte to dopíšem.", en: "Hang on, I'll just finish writing it." },
         {
           id: "build-marek-odniesol",
           type: "build",
@@ -3558,6 +3558,7 @@ export const unit8: Unit = {
             { wrong: "chytia", right: "nechytia", why: "If they **don't** catch him: ne- + chytia, written as one word: **nechytia**." },
           ],
         },
+        { id: "speak-uz-sme-ho-chytili", type: "speak", sk: "Už sme ho chytili.", en: "We've already caught him." },
         {
           id: "fill-policia-v-lete-casto",
           type: "fill",
@@ -3603,7 +3604,6 @@ export const unit8: Unit = {
             { wrong: "chytali", right: "chytili", why: "They managed to catch him, a result: **chytili**." },
           ],
         },
-        { id: "speak-uz-sme-ho-chytili", type: "speak", sk: "Už sme ho chytili.", en: "We've already caught him." },
         {
           id: "build-este-stale-hladaju",
           type: "build",

@@ -85,6 +85,7 @@ export const unit5: Unit = {
           en: "What have you got on offer?",
           note: "**ponuka** = offer: **mať v ponuke** = to offer, to have available. You choose **z ponuky**, from what's on offer.",
         },
+        { id: "speak-co-mate-v-ponuke", type: "speak", sk: "Čo máte v ponuke na apríl?", en: "What have you got on offer for April?" },
         {
           id: "fill-tento-mesiac-mame",
           type: "fill",
@@ -183,7 +184,6 @@ export const unit5: Unit = {
             { wrong: "drahý", right: "drahé", why: "**To** (it) is neuter, so the adjective ends in **-é**: je to **drahé**." },
           ],
         },
-        { id: "speak-co-mate-v-ponuke", type: "speak", sk: "Čo máte v ponuke na apríl?", en: "What have you got on offer for April?" },
         {
           id: "match-cestovna-kancelaria",
           type: "match",
@@ -299,6 +299,7 @@ export const unit5: Unit = {
           why: "The room is what they booked, the object: feminine -á becomes **-ú**, **dvojlôžkovú** izbu.",
           ref: "u5-l2#grammar-adjectives-change-too",
         },
+        { id: "speak-je-to-tisic-metrov", type: "speak", sk: "Je to tisíc metrov nad morom.", en: "It's a thousand metres above sea level." },
         {
           id: "stvorhviezdickovy-hotel",
           type: "intro",
@@ -339,7 +340,6 @@ export const unit5: Unit = {
             { wrong: "cenu", right: "cene", why: "**V cene** (in the price) is v + the locative: cena → v **cene**." },
           ],
         },
-        { id: "speak-je-to-tisic-metrov", type: "speak", sk: "Je to tisíc metrov nad morom.", en: "It's a thousand metres above sea level." },
         {
           id: "build-je-v-cene-aj-doprava",
           type: "build",
@@ -723,6 +723,7 @@ export const unit5: Unit = {
           why: "You prefer one thing **pred** another, and pred takes the instrumental: more → pred **morom**, like pred domom.",
           ref: "u6-l5#grammar-where-pred-za",
         },
+        { id: "speak-ja-by-som-uprednostnila", type: "speak", sk: "Ja by som uprednostnila hory.", en: "I'd prefer the mountains. (a woman speaking)" },
         {
           id: "choice-aka-dovolenka-je",
           type: "choice",
@@ -775,7 +776,6 @@ export const unit5: Unit = {
           why: "The result of opaľovať sa is **opáliť sa**, and its participle says what she's like now: pekne **opálená**.",
           ref: "a2-u9-l13#grammar-passive-participles",
         },
-        { id: "speak-ja-by-som-uprednostnila", type: "speak", sk: "Ja by som uprednostnila hory.", en: "I'd prefer the mountains. (a woman speaking)" },
         {
           id: "build-emma-radsej-snorchluje",
           type: "build",
@@ -900,6 +900,7 @@ export const unit5: Unit = {
           why: "Where something is: **na** + the locative, na **východe**. Na východ is where you're going.",
           ref: "b1-u5-l5#grammar-north-na-sever",
         },
+        { id: "speak-ideme-na-juh", type: "speak", sk: "Ideme na juh, k moru.", en: "We're going south, to the sea." },
         {
           id: "choice-severne-irsko",
           type: "choice",
@@ -949,7 +950,6 @@ export const unit5: Unit = {
           why: "**Rieka** is feminine, so the superlative ends in -ia: **najdlhšia** rieka.",
           ref: "a2-u3-najlepsi#grammar-superlative-naj",
         },
-        { id: "speak-ideme-na-juh", type: "speak", sk: "Ideme na juh, k moru.", en: "We're going south, to the sea." },
         {
           id: "match-kontinent",
           type: "match",
@@ -1073,6 +1073,7 @@ export const unit5: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-papier-a-plasty", type: "speak", sk: "Papier a plasty môžeme recyklovať.", en: "We can recycle paper and plastic." },
         {
           id: "znecistenie-ovzdusia",
           type: "intro",
@@ -1115,7 +1116,6 @@ export const unit5: Unit = {
             { wrong: "príroda", right: "prírodu", why: "Nature is what you protect, the object: príroda → **prírodu**." },
           ],
         },
-        { id: "speak-papier-a-plasty", type: "speak", sk: "Papier a plasty môžeme recyklovať.", en: "We can recycle paper and plastic." },
         {
           id: "match-zivotne-prostredie",
           type: "match",
@@ -1354,6 +1354,7 @@ export const unit5: Unit = {
           why: "Going for a walk is **prejsť sa**: sme sa **prešli** po meste.",
           ref: "b1-u5-l7#grammar-ist-with-prefix",
         },
+        { id: "speak-vyjdem-vytahom", type: "speak", sk: "Vyjdem výťahom na štvrté poschodie.", en: "I'll take the lift up to the fourth floor." },
         {
           id: "fill-k-chate-sme-dosli",
           type: "fill",
@@ -1411,7 +1412,6 @@ export const unit5: Unit = {
           why: "**Vychádzam z** = I'm coming out of: the imperfective shows it's happening right now.",
           ref: "b1-u5-l7#grammar-ist-with-prefix",
         },
-        { id: "speak-vyjdem-vytahom", type: "speak", sk: "Vyjdem výťahom na štvrté poschodie.", en: "I'll take the lift up to the fourth floor." },
         {
           id: "match-vojst",
           type: "match",
@@ -1600,6 +1600,7 @@ export const unit5: Unit = {
           why: "Every week is a habit, so the imperfective: kto **vynáša** smeti. Vynesie and vyniesol are one time.",
           ref: "b1-u5-l8#grammar-niest-viezt-prefixes",
         },
+        { id: "speak-zideme-sa-pri-vchode", type: "speak", sk: "Zídeme sa pri vchode.", en: "We'll meet at the entrance." },
         {
           id: "fill-po-ture-nas-tomas",
           type: "fill",
@@ -1643,7 +1644,6 @@ export const unit5: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-zideme-sa-pri-vchode", type: "speak", sk: "Zídeme sa pri vchode.", en: "We'll meet at the entrance." },
         {
           id: "choice-prepacte-kde-je",
           type: "choice",
@@ -1767,6 +1767,7 @@ export const unit5: Unit = {
           why: "Bara is a woman, and it's the past: sa **spálila**. Sa stays with the verb: spáliť sa, to get sunburnt.",
           ref: "u9-l4#grammar-sa-si-past",
         },
+        { id: "speak-rano-svietilo-slnko", type: "speak", sk: "Ráno svietilo slnko, potom pršalo.", en: "In the morning the sun was shining, then it rained." },
         {
           id: "upal",
           type: "intro",
@@ -1795,7 +1796,6 @@ export const unit5: Unit = {
           answer: 0,
         },
         { id: "listen-bara-prisla-na-turu", type: "listen", sk: "Bara prišla na túru v teniskách.", en: "Bara came on the hike in trainers." },
-        { id: "speak-rano-svietilo-slnko", type: "speak", sk: "Ráno svietilo slnko, potom pršalo.", en: "In the morning the sun was shining, then it rained." },
         {
           id: "match-turisticke-topanky",
           type: "match",
@@ -1882,6 +1882,7 @@ export const unit5: Unit = {
           why: "Bara said pomôž **mi** (me); passed on, me becomes her: aby **jej** pomohol.",
           ref: "b1-u5-l10#grammar-passing-it-on",
         },
+        { id: "speak-boli-sme-mokri", type: "speak", sk: "Boli sme mokrí, ale šťastní.", en: "We were wet, but happy." },
         {
           id: "fill-marek-povedal-ze-je",
           type: "fill",
@@ -1970,7 +1971,6 @@ export const unit5: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-boli-sme-mokri", type: "speak", sk: "Boli sme mokrí, ale šťastní.", en: "We were wet, but happy." },
       ],
     },
     // Graded reading (draft): Tomáš's post about the hike up Chleb, with comments from Bara,
@@ -2166,6 +2166,7 @@ export const unit5: Unit = {
           why: "A choice **of** tours: the genitive plural, **zájazdov**.",
           ref: "b1-u5-l11#grammar-genitive-plural-jobs",
         },
+        { id: "speak-v-lete-je-pri-mori", type: "speak", sk: "V lete je pri mori množstvo turistov.", en: "In summer the seaside is full of tourists." },
         {
           id: "build-byvame-na-chate",
           type: "build",
@@ -2254,7 +2255,6 @@ export const unit5: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-v-lete-je-pri-mori", type: "speak", sk: "V lete je pri mori množstvo turistov.", en: "In summer the seaside is full of tourists." },
       ],
     },
     // Harder genitive plurals: -ísk, -í, -ctiev, and some to learn by heart.
@@ -2355,6 +2355,7 @@ export const unit5: Unit = {
           why: "Múzeum drops -um and takes **-í**: **múzeí**. The adjective ends in -ých: zaujímavých.",
           ref: "b1-u5-l12#grammar-isko-isk-io-um",
         },
+        { id: "speak-v-meste-je-malo", type: "speak", sk: "V meste je málo parkovísk.", en: "There are few car parks in town." },
         {
           id: "fill-pani-bednarova-ma-doma",
           type: "fill",
@@ -2444,7 +2445,6 @@ export const unit5: Unit = {
           why: "Dovolenka drops -a, and n-k gets **-ie-** between them after a short syllable: dovolen**ie**k.",
           ref: "a2-u5-l15#grammar-genitive-plural-longer",
         },
-        { id: "speak-v-meste-je-malo", type: "speak", sk: "V meste je málo parkovísk.", en: "There are few car parks in town." },
       ],
     },
     // Graded reading (draft): a catalogue page of four offers in Croatia, with Emma's and
@@ -2662,6 +2662,7 @@ export const unit5: Unit = {
           why: "**Každý** (every) goes with a singular noun and verb: každý hosť dostal.",
           ref: "b1-u5-l13#grammar-piati-kazdy-vsetci",
         },
+        { id: "speak-vsetci-boli-spokojni", type: "speak", sk: "Všetci boli spokojní.", en: "Everyone was happy." },
         {
           id: "fill-vsetci-hostia-sa",
           type: "fill",
@@ -2707,7 +2708,6 @@ export const unit5: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-vsetci-boli-spokojni", type: "speak", sk: "Všetci boli spokojní.", en: "Everyone was happy." },
       ],
     },
     // Verbs that take the genitive: what you can't wait for, would give up, got a fright at.
@@ -2845,6 +2845,7 @@ export const unit5: Unit = {
           why: "**Báť sa** takes sa and the genitive: nebojím **sa pavúkov**.",
           ref: "a2-u5-l18#grammar-verbs-with-genitive",
         },
+        { id: "speak-vzdavam-sa-vyhrala", type: "speak", sk: "Vzdávam sa, vyhrala si!", en: "I give up, you've won!" },
         {
           id: "fill-po-ture-sme-sa",
           type: "fill",
@@ -2867,7 +2868,6 @@ export const unit5: Unit = {
           why: "**Napiť sa** takes the genitive: pivo → **piva**.",
           ref: "b1-u5-l14#grammar-najest-sa-napit-sa",
         },
-        { id: "speak-vzdavam-sa-vyhrala", type: "speak", sk: "Vzdávam sa, vyhrala si!", en: "I give up, you've won!" },
         {
           id: "build-samko-sa-zlakol",
           type: "build",
@@ -3012,6 +3012,7 @@ export const unit5: Unit = {
           why: "For a while, with len (just): the imperfective, **oddychovali**, and the imperfective has no si.",
           ref: "b1-u5-l15#grammar-oddychovat-oddychnut-si",
         },
+        { id: "speak-som-zavisla-od-kavy", type: "speak", sk: "Som závislá od kávy.", en: "I'm addicted to coffee. (a woman speaking)" },
         {
           id: "fill-po-skuskach-si-emma",
           type: "fill",
@@ -3045,7 +3046,6 @@ export const unit5: Unit = {
           why: "The question asks **od čoho**, so the answer keeps od + the genitive: **od kávy**.",
           ref: "b1-u5-l15#grammar-od-do-z-phrases",
         },
-        { id: "speak-som-zavisla-od-kavy", type: "speak", sk: "Som závislá od kávy.", en: "I'm addicted to coffee. (a woman speaking)" },
       ],
     },
     // Marek and Veronika's postcard from the spa week: prepositions with the genitive.
@@ -3151,6 +3151,7 @@ export const unit5: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-posielame-vam-srdecny", type: "speak", sk: "Posielame vám srdečný pozdrav!", en: "Warmest greetings to you all!" },
         {
           id: "build-pozdrav-z-nizkych",
           type: "build",
@@ -3229,7 +3230,6 @@ export const unit5: Unit = {
           answer: 0,
           why: "A card to friends is informal: **Majte sa krásne!** S úctou belongs in a formal letter.",
         },
-        { id: "speak-posielame-vam-srdecny", type: "speak", sk: "Posielame vám srdečný pozdrav!", en: "Warmest greetings to you all!" },
       ],
     },
     // Graded reading (draft): the spa-week postcard to the girls in full, Veronika's text and
@@ -3429,6 +3429,7 @@ export const unit5: Unit = {
           why: "The owner takes two words, so the genitive goes after: byt **môjho** brata. In one word: bratov byt.",
           ref: "b1-u5-l17#grammar-possessive-or-genitive",
         },
+        { id: "speak-to-je-byt-mojho-brata", type: "speak", sk: "To je byt môjho brata.", en: "That's my brother's flat." },
         {
           id: "build-dom-luciinych-rodicov",
           type: "build",
@@ -3515,7 +3516,6 @@ export const unit5: Unit = {
           why: "**SNP** stands for a whole name, the Slovak National Uprising, so it goes after the noun like a genitive. The other two are adjectives from one name.",
           ref: "b1-u5-l17#grammar-street-names",
         },
-        { id: "speak-to-je-byt-mojho-brata", type: "speak", sk: "To je byt môjho brata.", en: "That's my brother's flat." },
       ],
     },
     // Verbs whose sa or si changes the meaning.
@@ -3602,6 +3602,7 @@ export const unit5: Unit = {
           why: "To get lost is **stratiť sa**, and Emma is a woman: sa **stratila**.",
           ref: "b1-u5-l18#grammar-sa-si-new-verb",
         },
+        { id: "speak-predstav-si-ze-sme", type: "speak", sk: "Predstav si, že sme pri mori!", en: "Imagine we're by the sea!" },
         {
           id: "fill-na-ture-som-stratila",
           type: "fill",
@@ -3680,7 +3681,6 @@ export const unit5: Unit = {
           why: "**Dostať sa** = to get somewhere: Ako sa **dostanem**…? Without sa, dostať means to receive.",
           ref: "b1-u5-l18#grammar-sa-si-you-know",
         },
-        { id: "speak-predstav-si-ze-sme", type: "speak", sk: "Predstav si, že sme pri mori!", en: "Imagine we're by the sea!" },
         {
           id: "match-predstavit-si",
           type: "match",
@@ -3768,6 +3768,7 @@ export const unit5: Unit = {
           why: "Thinking something over is **zamyslieť sa nad** + the instrumental: sa **zamyslel**.",
           ref: "b1-u5-l19#grammar-za-sa-za-si",
         },
+        { id: "speak-zacitala-som-sa", type: "speak", sk: "Začítala som sa do knihy.", en: "I got lost in my book. (a woman speaking)" },
         {
           id: "choice-zapocuvala-som-sa",
           type: "choice",
@@ -3857,7 +3858,6 @@ export const unit5: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-zacitala-som-sa", type: "speak", sk: "Začítala som sa do knihy.", en: "I got lost in my book. (a woman speaking)" },
       ],
     },
     // Lucia's poll for Bodka: the best holiday of your life.
@@ -3915,6 +3915,7 @@ export const unit5: Unit = {
           en: "It was worth it.",
           note: "Stojí to za to. = It's worth it. Nestojí to za to. = It isn't worth it.",
         },
+        { id: "speak-stalo-to-za-to", type: "speak", sk: "Stálo to za to!", en: "It was worth it!" },
         {
           id: "fill-bolo-to-drahe-ale",
           type: "fill",
@@ -4012,7 +4013,6 @@ export const unit5: Unit = {
             { wrong: "mne", right: "mi", why: "Unstressed, next to sa: páči sa **mi**." },
           ],
         },
-        { id: "speak-stalo-to-za-to", type: "speak", sk: "Stálo to za to!", en: "It was worth it!" },
         {
           id: "build-marekova-dovolenka-bola",
           type: "build",
@@ -4278,6 +4278,7 @@ export const unit5: Unit = {
           en: "I request a refund.",
           note: "**žiadať o** + the object form = to ask for, formally: žiadam o **náhradu** (compensation), o **odškodnenie** (damages). Before it: **Z uvedených dôvodov…** (For the reasons given above…)",
         },
+        { id: "speak-ziadam-o-vratenie", type: "speak", sk: "Žiadam o vrátenie peňazí.", en: "I request a refund." },
         {
           id: "build-z-uvedenych-dovodov",
           type: "build",
@@ -4379,7 +4380,6 @@ export const unit5: Unit = {
             { wrong: "ktorý", right: "ktoré", why: "**Ktoré** refers back to masáže, a plural of things: masáže, **ktoré** mali byť v cene." },
           ],
         },
-        { id: "speak-ziadam-o-vratenie", type: "speak", sk: "Žiadam o vrátenie peňazí.", en: "I request a refund." },
         {
           id: "fill-svoj-slub-ste",
           type: "fill",
@@ -4549,6 +4549,7 @@ export const unit5: Unit = {
           why: "**V** + the locative: v **Tomášovom** aute, like v mojom.",
           ref: "b1-u5-l17#grammar-possessives-every-case",
         },
+        { id: "speak-triedime-odpad", type: "speak", sk: "Triedime odpad a šetríme energiu.", en: "We sort our rubbish and save energy." },
         {
           id: "fill-predstav-si-veronika",
           type: "fill",
@@ -4625,7 +4626,6 @@ export const unit5: Unit = {
           why: "Going round something is **obísť**: musíme ho **obísť**.",
           ref: "b1-u5-l7#grammar-ist-with-prefix",
         },
-        { id: "speak-triedime-odpad", type: "speak", sk: "Triedime odpad a šetríme energiu.", en: "We sort our rubbish and save energy." },
         {
           id: "build-v-cene-pobytu-je",
           type: "build",

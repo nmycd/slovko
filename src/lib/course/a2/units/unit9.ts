@@ -121,6 +121,7 @@ export const unit9: Unit = {
           optionsLang: "sk",
           answer: 1,
         },
+        { id: "speak-uz-sa-neviem", type: "speak", sk: "Už sa neviem dočkať!", en: "I can't wait!" },
         {
           id: "fill-brat-a-sestra",
           type: "fill",
@@ -140,7 +141,6 @@ export const unit9: Unit = {
           answers: ["I've got visitors from Ireland.", "I have visitors from Ireland."],
           distractors: ["friends", "Scotland"],
         },
-        { id: "speak-uz-sa-neviem", type: "speak", sk: "Už sa neviem dočkať!", en: "I can't wait!" },
       ],
     },
     {
@@ -223,6 +223,7 @@ export const unit9: Unit = {
           en: "Which animal do you like best?",
           note: "**najradšej** = best of all. Najradšej mám opice. = I like monkeys best.",
         },
+        { id: "speak-ktore-zviera-mas", type: "speak", sk: "Ktoré zviera máš najradšej?", en: "Which animal do you like best?" },
         {
           id: "choice-najradsej-mam-zirafy",
           type: "choice",
@@ -286,7 +287,6 @@ export const unit9: Unit = {
           why: "Family gets ty and **Ahoj**; mami is how you call your mum. Emma is there with Liam and Sarah, so “we are”: **sme**.",
           ref: "u1-l4#grammar-same-phrase-ty",
         },
-        { id: "speak-ktore-zviera-mas", type: "speak", sk: "Ktoré zviera máš najradšej?", en: "Which animal do you like best?" },
       ],
     },
     {
@@ -444,6 +444,7 @@ export const unit9: Unit = {
           why: "Bears count like things: **dva** medvede. Dvaja is only for men, and the -ov form comes after five.",
           ref: "a2-u9-l3#grammar-counting-animals",
         },
+        { id: "speak-v-zoo-su-dva", type: "speak", sk: "V zoo sú dva slony.", en: "There are two elephants at the zoo." },
         {
           id: "fill-v-zoo-je-pat",
           type: "fill",
@@ -489,7 +490,6 @@ export const unit9: Unit = {
             { wrong: "levy", right: "levov", why: "After five comes the -ov form: päť **levov**. Levy is for two to four." },
           ],
         },
-        { id: "speak-v-zoo-su-dva", type: "speak", sk: "V zoo sú dva slony.", en: "There are two elephants at the zoo." },
       ],
     },
     {
@@ -602,6 +602,7 @@ export const unit9: Unit = {
           why: "Liam is talking about himself, ja, so the verb ends in **-m**: uznáva**m**.",
           ref: "u2-l4#grammar-verbs-ending-each",
         },
+        { id: "speak-uznavam-mas-pravdu", type: "speak", sk: "Uznávam, máš pravdu.", en: "I admit you're right." },
         {
           id: "zmenit-nazor",
           type: "intro",
@@ -684,7 +685,6 @@ export const unit9: Unit = {
           answers: ["In my opinion it's cruelty to animals."],
           distractors: ["kindness", "children"],
         },
-        { id: "speak-uznavam-mas-pravdu", type: "speak", sk: "Uznávam, máš pravdu.", en: "I admit you're right." },
       ],
     },
     {
@@ -783,6 +783,7 @@ export const unit9: Unit = {
           en: "That was an exciting show!",
           why: "Predstavenie is neuter, so the adjective takes the neuter ending, here **-e**: vzrušujúc**e**.",
         },
+        { id: "speak-predstavenie-bolo-vzrusujuce", type: "speak", sk: "Predstavenie bolo vzrušujúce!", en: "The show was exciting!" },
         {
           id: "match-v-cirkuse",
           type: "match",
@@ -823,7 +824,6 @@ export const unit9: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-predstavenie-bolo-vzrusujuce", type: "speak", sk: "Predstavenie bolo vzrušujúce!", en: "The show was exciting!" },
       ],
     },
     {
@@ -955,6 +955,7 @@ export const unit9: Unit = {
           optionsLang: "en",
           answer: 1,
         },
+        { id: "speak-tam-je-spiaci", type: "speak", sk: "Tam je spiaci lev.", en: "There's a sleeping lion." },
         {
           id: "build-buduci-tyzden-idu",
           type: "build",
@@ -1020,7 +1021,6 @@ export const unit9: Unit = {
           answers: ["The passengers are waiting for the bus."],
           distractors: ["drivers", "is"],
         },
-        { id: "speak-tam-je-spiaci", type: "speak", sk: "Tam je spiaci lev.", en: "There's a sleeping lion." },
       ],
     },
     {
@@ -1201,6 +1201,7 @@ export const unit9: Unit = {
             { wrong: "nebojte", right: "neboj", why: "To one person you say ty: **neboj** sa. Nebojte sa is for vy." },
           ],
         },
+        { id: "speak-neboj-sa-zvladnem", type: "speak", sk: "Neboj sa, zvládnem to.", en: "Don't worry, I'll manage." },
         {
           id: "match-babkin-recept",
           type: "match",
@@ -1232,7 +1233,6 @@ export const unit9: Unit = {
           answers: ["Are you sure you'll manage?", "Are you sure you will manage?"],
           distractors: ["I'll", "we"],
         },
-        { id: "speak-neboj-sa-zvladnem", type: "speak", sk: "Neboj sa, zvládnem to.", en: "Don't worry, I'll manage." },
       ],
     },
     {
@@ -1360,6 +1360,7 @@ export const unit9: Unit = {
           en: "You're a treasure!",
           note: "**poklad** = treasure. Babka answers: Ďakujem, **zlatko**! (darling) Or **synček**, “my boy”, the way grandmothers talk to grandsons.",
         },
+        { id: "speak-babi-si-poklad", type: "speak", sk: "Babi, si poklad!", en: "Grandma, you're a treasure!" },
         {
           id: "choice-babi-si-poklad",
           type: "choice",
@@ -1376,7 +1377,6 @@ export const unit9: Unit = {
           answers: ["Thank you, my boy. You're my treasure too."],
           distractors: ["girl", "cake"],
         },
-        { id: "speak-babi-si-poklad", type: "speak", sk: "Babi, si poklad!", en: "Grandma, you're a treasure!" },
       ],
     },
     {
@@ -1434,6 +1434,7 @@ export const unit9: Unit = {
           why: "After a quantity like pol kila, the food takes the of-form: **jahôd**.",
           ref: "a2-u9-l9#grammar-quantities-genitive",
         },
+        { id: "speak-prosim-si-pol", type: "speak", sk: "Prosím si pol kila jahôd.", en: "Half a kilo of strawberries, please." },
         {
           id: "lyzica",
           type: "intro",
@@ -1543,7 +1544,6 @@ export const unit9: Unit = {
           sk: "Potrebujem kilo jahôd a šesť vajec.",
           en: "I need a kilo of strawberries and six eggs.",
         },
-        { id: "speak-prosim-si-pol", type: "speak", sk: "Prosím si pol kila jahôd.", en: "Half a kilo of strawberries, please." },
       ],
     },
     {
@@ -1576,6 +1576,7 @@ export const unit9: Unit = {
           why: "**Upečiem** is perfective, so its present form means the future, like napíšem.",
           ref: "a2-u7-l3#grammar-perfective-no-present",
         },
+        { id: "speak-zajtra-upeciem-kolac", type: "speak", sk: "Zajtra upečiem koláč.", en: "I'll bake a cake tomorrow." },
         {
           id: "miesat-vymiesat",
           type: "intro",
@@ -1695,7 +1696,6 @@ export const unit9: Unit = {
           optionsLang: "en",
           answer: 2,
         },
-        { id: "speak-zajtra-upeciem-kolac", type: "speak", sk: "Zajtra upečiem koláč.", en: "I'll bake a cake tomorrow." },
       ],
     },
     {
@@ -1841,6 +1841,7 @@ export const unit9: Unit = {
           why: "**Ozdob**, with no -te, is the ty command: for one person you know well. To two people: ozdobte.",
           ref: "a2-u9-l11#grammar-recipe-commands",
         },
+        { id: "speak-nakoniec-ho-ozdob", type: "speak", sk: "Nakoniec ho ozdob šľahačkou.", en: "Finally, decorate it with whipped cream." },
         {
           id: "build-babi-kolac-som",
           type: "build",
@@ -1853,7 +1854,6 @@ export const unit9: Unit = {
             { wrong: "pečiem", right: "upiekol", why: "The cake is done, so the past of the perfective upiecť: **upiekol**. Pečiem means it's still in the oven." },
           ],
         },
-        { id: "speak-nakoniec-ho-ozdob", type: "speak", sk: "Nakoniec ho ozdob šľahačkou.", en: "Finally, decorate it with whipped cream." },
       ],
     },
     {
@@ -2019,6 +2019,7 @@ export const unit9: Unit = {
           why: "**To** (that) is the subject, so the verb takes the on, ona, ono form: to sa mi **hodí**, like páči sa mi.",
           ref: "u5-mam-rad#grammar-paci-sa-mi",
         },
+        { id: "speak-hodi-sa-ti", type: "speak", sk: "Hodí sa ti to v piatok?", en: "Does Friday suit you?" },
         {
           id: "vynimocny",
           type: "intro",
@@ -2066,7 +2067,6 @@ export const unit9: Unit = {
           answer: 2,
           why: "**Bývajú** says what usually happens. Boli is last Friday, and budú is next Friday.",
         },
-        { id: "speak-hodi-sa-ti", type: "speak", sk: "Hodí sa ti to v piatok?", en: "Does Friday suit you?" },
       ],
     },
     {
@@ -2220,6 +2220,7 @@ export const unit9: Unit = {
           why: "A man and a woman together count like men, so **-í**: najeden**í**.",
           ref: "a2-u9-l13#grammar-participles-agree",
         },
+        { id: "speak-stol-je-prestrety", type: "speak", sk: "Stôl je prestretý.", en: "The table is laid." },
         {
           id: "build-sviecky-su-zapalene",
           type: "build",
@@ -2266,7 +2267,6 @@ export const unit9: Unit = {
             { wrong: "upečená", right: "upečený", why: "Koláč is masculine: **upečený**." },
           ],
         },
-        { id: "speak-stol-je-prestrety", type: "speak", sk: "Stôl je prestretý.", en: "The table is laid." },
       ],
     },
     {
@@ -2423,6 +2423,7 @@ export const unit9: Unit = {
             { wrong: "býva", right: "bývam", why: "About yourself, ja: **bývam**." },
           ],
         },
+        { id: "speak-vsetko-je-pripravene", type: "speak", sk: "Všetko je pripravené!", en: "Everything is ready!" },
         {
           id: "fill-moj-mobil-je",
           type: "fill",
@@ -2464,7 +2465,6 @@ export const unit9: Unit = {
           answers: ["There are still unwashed dishes in the kitchen."],
           distractors: ["clean", "no"],
         },
-        { id: "speak-vsetko-je-pripravene", type: "speak", sk: "Všetko je pripravené!", en: "Everything is ready!" },
       ],
     },
     {
@@ -2663,6 +2663,7 @@ export const unit9: Unit = {
           en: "Enjoy your evening!",
           note: "**užiť si** = to enjoy. To one friend: Uži si to!",
         },
+        { id: "speak-uzite-si-vecer", type: "speak", sk: "Užite si večer!", en: "Enjoy your evening!" },
         {
           id: "choice-nebudem-vas-rusit",
           type: "choice",
@@ -2696,7 +2697,6 @@ export const unit9: Unit = {
             { sk: "neskôr", en: "later" },
           ],
         },
-        { id: "speak-uzite-si-vecer", type: "speak", sk: "Užite si večer!", en: "Enjoy your evening!" },
       ],
     },
     {
@@ -2780,6 +2780,7 @@ export const unit9: Unit = {
           en: "What are we celebrating?",
           note: "**oslavovať** = to celebrate. Aký je **dôvod**? = What's the reason?",
         },
+        { id: "speak-na-zdravie-co", type: "speak", sk: "Na zdravie! Čo oslavujeme?", en: "Cheers! What are we celebrating?" },
         {
           id: "choice-aky-je-dovod",
           type: "choice",
@@ -2846,7 +2847,6 @@ export const unit9: Unit = {
           answers: ["I'm full, but I'll still have some cake."],
           distractors: ["hungry", "won't"],
         },
-        { id: "speak-na-zdravie-co", type: "speak", sk: "Na zdravie! Čo oslavujeme?", en: "Cheers! What are we celebrating?" },
       ],
     },
     {
@@ -2910,6 +2910,7 @@ export const unit9: Unit = {
           why: "Do takes the genitive, and after a preposition a pronoun takes its long form: do **teba**, like od teba.",
           ref: "a2-u5-zamena#grammar-genitive-pronouns",
         },
+        { id: "speak-zalubil-som-sa", type: "speak", sk: "Zaľúbil som sa do teba.", en: "I've fallen in love with you." },
         {
           id: "zlomena-ruka",
           type: "intro",
@@ -3009,7 +3010,6 @@ export const unit9: Unit = {
           answers: ["I love you, Veronika."],
           distractors: ["like", "her"],
         },
-        { id: "speak-zalubil-som-sa", type: "speak", sk: "Zaľúbil som sa do teba.", en: "I've fallen in love with you." },
       ],
     },
     {
@@ -3033,6 +3033,7 @@ export const unit9: Unit = {
           otherGender: { sk: "Myslel som, že sa toho nedožijem!", gender: "m" },
           note: "**dožiť sa** = to live to see. Lucia laughs: her big brother has a girlfriend!",
         },
+        { id: "speak-myslela-som-ze", type: "speak", sk: "Myslela som, že sa toho nedožijem!", en: "I thought I'd never live to see it!" },
         {
           id: "choice-marek-ma-priatelku",
           type: "choice",
@@ -3163,7 +3164,6 @@ export const unit9: Unit = {
           optionsLang: "en",
           answer: 1,
         },
-        { id: "speak-myslela-som-ze", type: "speak", sk: "Myslela som, že sa toho nedožijem!", en: "I thought I'd never live to see it!" },
       ],
     },
     {
@@ -3354,6 +3354,7 @@ export const unit9: Unit = {
           why: "Do takes the genitive, and after a preposition a pronoun takes its long form: do **neho**, like bez neho.",
           ref: "a2-u5-zamena#grammar-genitive-pronouns",
         },
+        { id: "speak-chces-so-mnou", type: "speak", sk: "Chceš so mnou chodiť?", en: "Will you go out with me?" },
         {
           id: "choice-lucia-je-moja",
           type: "choice",
@@ -3403,7 +3404,6 @@ export const unit9: Unit = {
             { wrong: "vychladený", right: "vychladené", why: "Šampanské is neuter: **vychladené**." },
           ],
         },
-        { id: "speak-chces-so-mnou", type: "speak", sk: "Chceš so mnou chodiť?", en: "Will you go out with me?" },
       ],
     },
   ],

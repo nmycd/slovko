@@ -39,6 +39,7 @@ export const unit10: Unit = {
           en: "student magazine",
           note: "You know **časopis** from A1. This autumn Lucia starts writing for the university's magazine: Lucia píše **pre študentský časopis**.",
         },
+        { id: "speak-pisem-pre-studentsky", type: "speak", sk: "Píšem pre študentský časopis.", en: "I write for the student magazine." },
         {
           id: "redakcia",
           type: "intro",
@@ -191,7 +192,6 @@ export const unit10: Unit = {
           why: "Emma and Lucia are friends, so Emma uses **ty**, and the verb ends in **-š**: píše**š**. Píšete is for vy, píše for on or ona.",
           ref: "u1-l4#grammar-two-ways-say",
         },
-        { id: "speak-pisem-pre-studentsky", type: "speak", sk: "Píšem pre študentský časopis.", en: "I write for the student magazine." },
       ],
     },
     {
@@ -316,6 +316,7 @@ export const unit10: Unit = {
           why: "Doprava is feminine, so the comparative ends in **-ia**: horš**ia**.",
           ref: "a2-u3-najlepsi#grammar-irregular-comparative",
         },
+        { id: "speak-mesto-sa-velmi", type: "speak", sk: "Mesto sa veľmi zmenilo.", en: "The town has changed a lot." },
         {
           id: "fill-pan-kovac-hovori",
           type: "fill",
@@ -348,7 +349,6 @@ export const unit10: Unit = {
           ],
         },
         { id: "listen-bratislava-sa-velmi", type: "listen", sk: "Bratislava sa veľmi zmenila.", en: "Bratislava has changed a lot." },
-        { id: "speak-mesto-sa-velmi", type: "speak", sk: "Mesto sa veľmi zmenilo.", en: "The town has changed a lot." },
       ],
     },
     {
@@ -363,6 +363,7 @@ export const unit10: Unit = {
           en: "Have you got a moment?",
           note: "A polite way to stop someone in the street: **Prepáčte, máte chvíľku?** To a friend: Máš chvíľku?",
         },
+        { id: "speak-prepacte-mate-chvilku", type: "speak", sk: "Prepáčte, máte chvíľku?", en: "Excuse me, have you got a moment?" },
         {
           id: "turista",
           type: "intro",
@@ -513,7 +514,6 @@ export const unit10: Unit = {
             { sk: "zábava", en: "fun" },
           ],
         },
-        { id: "speak-prepacte-mate-chvilku", type: "speak", sk: "Prepáčte, máte chvíľku?", en: "Excuse me, have you got a moment?" },
       ],
     },
     {
@@ -535,6 +535,7 @@ export const unit10: Unit = {
           en: "flat to rent",
           note: "Ads often say **Prenajmem byt.** (I'll let a flat.) To rent one for yourself is **prenajať si** byt.",
         },
+        { id: "speak-hladame-byt-na", type: "speak", sk: "Hľadáme byt na prenájom.", en: "We're looking for a flat to rent." },
         {
           id: "choice-lucia-chce-byvat",
           type: "choice",
@@ -665,7 +666,6 @@ export const unit10: Unit = {
           answers: ["Emma and Lucia are reading the ads.", "Emma and Lucia are reading ads."],
           distractors: ["writing", "flat"],
         },
-        { id: "speak-hladame-byt-na", type: "speak", sk: "Hľadáme byt na prenájom.", en: "We're looking for a flat to rent." },
       ],
     },
     {
@@ -729,6 +729,7 @@ export const unit10: Unit = {
           en: "Can we have a look at the flat?",
           note: "**pozrieť si** = to have a look at (once): pozriem si, pozrieš si… pozrú si. The si comes second: Môžeme **si** byt pozrieť?",
         },
+        { id: "speak-mozeme-si-byt", type: "speak", sk: "Môžeme si byt pozrieť?", en: "Can we have a look at the flat?" },
         {
           id: "fill-mozeme-si-zajtra",
           type: "fill",
@@ -832,7 +833,6 @@ export const unit10: Unit = {
             { sk: "voľný", en: "available" },
           ],
         },
-        { id: "speak-mozeme-si-byt", type: "speak", sk: "Môžeme si byt pozrieť?", en: "Can we have a look at the flat?" },
       ],
     },
     {
@@ -896,6 +896,7 @@ export const unit10: Unit = {
           en: "I've got my hands full.",
           note: "Literally “I have hands full of work” (**plný** = full). It's Emma's busiest day at her internship; in the evening she even **zmeškala** autobus (zmeškať = to miss).",
         },
+        { id: "speak-mam-plne-ruky", type: "speak", sk: "Mám plné ruky práce.", en: "I've got my hands full." },
         {
           id: "termin",
           type: "intro",
@@ -1043,7 +1044,6 @@ export const unit10: Unit = {
             { wrong: "piatok", right: "piatku", why: "**Do** (by, until) takes the genitive: do **piatku**, like do kina." },
           ],
         },
-        { id: "speak-mam-plne-ruky", type: "speak", sk: "Mám plné ruky práce.", en: "I've got my hands full." },
       ],
     },
     {
@@ -1191,6 +1191,7 @@ export const unit10: Unit = {
           why: "Emma is passing on advice to herself (ja), so aby takes **som**: aby som išla.",
           ref: "a2-u10-l7#grammar-reporting-ze-ci",
         },
+        { id: "speak-mala-by-si", type: "speak", sk: "Mala by si viac oddychovať.", en: "You should rest more." },
         {
           id: "fill-tomas-sa-pyta",
           type: "fill",
@@ -1245,7 +1246,6 @@ export const unit10: Unit = {
           answers: ["It would be best if you took some time off.", "It would be best if you took time off."],
           distractors: ["should", "holiday"],
         },
-        { id: "speak-mala-by-si", type: "speak", sk: "Mala by si viac oddychovať.", en: "You should rest more." },
       ],
     },
     {
@@ -1403,6 +1403,7 @@ export const unit10: Unit = {
           why: "Pán Kováč gets **vy**, so the verb is **ste**: V akom ste znamení? Si is for a friend.",
           ref: "u2-l2#grammar-ty-or-vy",
         },
+        { id: "speak-v-akom-si", type: "speak", sk: "V akom si znamení?", en: "What's your star sign?" },
         {
           id: "build-levi-su-veseli",
           type: "build",
@@ -1411,7 +1412,6 @@ export const unit10: Unit = {
           answers: ["Leos are cheerful, but sometimes lazy.", "Leos are cheerful, but they're sometimes lazy."],
           distractors: ["sad", "always"],
         },
-        { id: "speak-v-akom-si", type: "speak", sk: "V akom si znamení?", en: "What's your star sign?" },
       ],
     },
     {
@@ -1451,6 +1451,7 @@ export const unit10: Unit = {
           en: "Be careful with money.",
           note: "**dávať si pozor na** + the object form = to watch out for something; **peniaze** = money. **Dávajte si pozor na jazyk.** = Watch your tongue. For one moment: **Daj si pozor!** = Watch out!",
         },
+        { id: "speak-davajte-si-pozor", type: "speak", sk: "Dávajte si pozor na peniaze.", en: "Be careful with money." },
         {
           id: "fill-raci-davajte-si",
           type: "fill",
@@ -1582,7 +1583,6 @@ export const unit10: Unit = {
           answers: ["Sagittarians, watch your tongue.", "Sagittarius, watch your tongue."],
           distractors: ["money", "listen"],
         },
-        { id: "speak-davajte-si-pozor", type: "speak", sk: "Dávajte si pozor na peniaze.", en: "Be careful with money." },
       ],
     },
     {
@@ -1963,6 +1963,7 @@ export const unit10: Unit = {
           why: "Lucia uses **vy** with a teacher, so the possessive is **váš**. Tvoj is for a friend, jej means hers.",
           ref: "u3-l4#grammar-my-your-our",
         },
+        { id: "speak-aky-je-vas", type: "speak", sk: "Aký je váš názor?", en: "What's your opinion?" },
         {
           id: "match-kariera",
           type: "match",
@@ -1974,7 +1975,6 @@ export const unit10: Unit = {
             { sk: "tínedžer", en: "teenager" },
           ],
         },
-        { id: "speak-aky-je-vas", type: "speak", sk: "Aký je váš názor?", en: "What's your opinion?" },
       ],
     },
     {
@@ -2068,6 +2068,7 @@ export const unit10: Unit = {
           en: "Two hundred students voted.",
           note: "**hlasovať** = to vote. After a number from five up the verb is singular, in the past **-lo**: hlasovalo, odpovedalo. **opýtať sa** = to ask (once). One reader **vyhrá** (wins) **lístky do kina** (cinema tickets).",
         },
+        { id: "speak-hlasovalo-dvesto-studentov", type: "speak", sk: "Hlasovalo dvesto študentov.", en: "Two hundred students voted." },
         {
           id: "percento",
           type: "intro",
@@ -2249,7 +2250,6 @@ export const unit10: Unit = {
           answers: ["Send us your opinion and win cinema tickets!", "Send us your opinion and win tickets to the cinema!"],
           distractors: ["read", "money"],
         },
-        { id: "speak-hlasovalo-dvesto-studentov", type: "speak", sk: "Hlasovalo dvesto študentov.", en: "Two hundred students voted." },
       ],
     },
     {
@@ -2354,6 +2354,7 @@ export const unit10: Unit = {
           why: "A reason starts with **lebo** or pretože (because). Preto (that's why) gives a result, not a reason.",
           ref: "a2-u4-l13#grammar-lebo-preto",
         },
+        { id: "speak-zostanem-tu-este", type: "speak", sk: "Zostanem tu ešte jeden rok.", en: "I'll stay here one more year." },
         {
           id: "fill-mam-tu-pracu",
           type: "fill",
@@ -2399,7 +2400,6 @@ export const unit10: Unit = {
             { sk: "štipendium", en: "scholarship" },
           ],
         },
-        { id: "speak-zostanem-tu-este", type: "speak", sk: "Zostanem tu ešte jeden rok.", en: "I'll stay here one more year." },
       ],
     },
     {
@@ -2521,6 +2521,7 @@ export const unit10: Unit = {
             { wrong: "žiadny", right: "žiadnych", why: "Kamarátov is the men's object form, so žiadny ends like an adjective there: **žiadnych** kamarátov, like nových kamarátov." },
           ],
         },
+        { id: "speak-tesim-sa-na", type: "speak", sk: "Teším sa na budúcnosť.", en: "I'm looking forward to the future." },
         {
           id: "fill-dnes-nemam-ziadny",
           type: "fill",
@@ -2593,7 +2594,6 @@ export const unit10: Unit = {
             { sk: "opäť", en: "again" },
           ],
         },
-        { id: "speak-tesim-sa-na", type: "speak", sk: "Teším sa na budúcnosť.", en: "I'm looking forward to the future." },
       ],
     },
     // Written practice: memorize rounds (dealt from the unit's intro cards), then the

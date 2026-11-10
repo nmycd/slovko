@@ -47,6 +47,7 @@ export const unit3: Unit = {
           en: "Do you want to come to us for Christmas?",
           note: "**k nám** = to our place. Lucia is inviting Emma home to her family in Žilina.",
         },
+        { id: "speak-chces-prist-k-nam", type: "speak", sk: "Chceš prísť k nám na Vianoce?", en: "Do you want to come to us for Christmas?" },
         {
           id: "choice-chces-prist-k-nam",
           type: "choice",
@@ -159,7 +160,6 @@ export const unit3: Unit = {
           ],
         },
         { id: "listen-na-vianoce-idem", type: "listen", sk: "Na Vianoce idem domov.", en: "I'm going home for Christmas." },
-        { id: "speak-chces-prist-k-nam", type: "speak", sk: "Chceš prísť k nám na Vianoce?", en: "Do you want to come to us for Christmas?" },
       ],
     },
     {
@@ -275,6 +275,7 @@ export const unit3: Unit = {
             { wrong: "mamina", right: "otcova", why: "Mamina means Mum's. Babka Helena is Dad's mum: otec drops its e and adds -ov, **otcova**." },
           ],
         },
+        { id: "speak-otec-pracuje", type: "speak", sk: "Otec pracuje ako šofér.", en: "Dad works as a driver." },
         {
           id: "pribuzny",
           type: "intro",
@@ -343,7 +344,6 @@ export const unit3: Unit = {
             { wrong: "rodina", right: "rodinu", why: "As the object, rodina changes -a to **-u**: mám **rodinu**." },
           ],
         },
-        { id: "speak-otec-pracuje", type: "speak", sk: "Otec pracuje ako šofér.", en: "Dad works as a driver." },
       ],
     },
     {
@@ -358,6 +358,7 @@ export const unit3: Unit = {
           en: "What does he (she) look like?",
           note: "**vyzerať** = to look (like): vyzerám, vyzeráš, vyzerá… Your face is your **tvár**.",
         },
+        { id: "speak-ako-vyzera-tvoj", type: "speak", sk: "Ako vyzerá tvoj bratranec?", en: "What does your cousin look like?" },
         {
           id: "fuzy",
           type: "intro",
@@ -480,7 +481,6 @@ export const unit3: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
-        { id: "speak-ako-vyzera-tvoj", type: "speak", sk: "Ako vyzerá tvoj bratranec?", en: "What does your cousin look like?" },
       ],
     },
     {
@@ -730,6 +730,7 @@ export const unit3: Unit = {
           why: "Hlučný has two consonants (čn) before the ending, so it takes **-ejší**, and Samko is a boy: hlučn**ejší**.",
           ref: "a2-u3-starsi#grammar-comparative",
         },
+        { id: "speak-marek-je-starsi", type: "speak", sk: "Marek je starší ako ja.", en: "Marek is older than me." },
         {
           id: "choice-marek-o-devat-rokov",
           type: "choice",
@@ -801,7 +802,6 @@ export const unit3: Unit = {
             { sk: "vážnejší", en: "more serious" },
           ],
         },
-        { id: "speak-marek-je-starsi", type: "speak", sk: "Marek je starší ako ja.", en: "Marek is older than me." },
       ],
     },
     {
@@ -907,6 +907,7 @@ export const unit3: Unit = {
           why: "After **môžem** comes the infinitive, the -ť form: môžem **vymeniť**.",
           ref: "u5-l5#grammar-want-can-must",
         },
+        { id: "speak-mozem-to-vymenit", type: "speak", sk: "Môžem to vymeniť?", en: "Can I exchange it?" },
         {
           id: "omyl",
           type: "intro",
@@ -956,7 +957,6 @@ export const unit3: Unit = {
           answers: ["Mum likes reading detective stories.", "Mum likes to read detective stories."],
           distractors: ["novels", "writes"],
         },
-        { id: "speak-mozem-to-vymenit", type: "speak", sk: "Môžem to vymeniť?", en: "Can I exchange it?" },
       ],
     },
     {
@@ -1057,6 +1057,7 @@ export const unit3: Unit = {
             { wrong: "lepší", right: "najlepší", why: "The best of all takes **naj-**: **naj**lepší. Lepší is just better." },
           ],
         },
+        { id: "speak-to-je-najlepsi", type: "speak", sk: "To je najlepší darček!", en: "That's the best present!" },
         {
           id: "fill-samko-je-najmladsi",
           type: "fill",
@@ -1130,7 +1131,6 @@ export const unit3: Unit = {
             { sk: "krajší", en: "nicer, prettier" },
           ],
         },
-        { id: "speak-to-je-najlepsi", type: "speak", sk: "To je najlepší darček!", en: "That's the best present!" },
       ],
     },
     {
@@ -1341,6 +1341,7 @@ export const unit3: Unit = {
           why: "Samkovi is in the dative, so its adjective is too: for him, **-ému**, mal**ému** Samkovi. Malého is the object form.",
           ref: "a2-u3-komu#grammar-dative-ii-u",
         },
+        { id: "speak-co-kupime-babke", type: "speak", sk: "Čo kúpime babke?", en: "What shall we buy Grandma?" },
         {
           id: "fill-kupim-to-starej-mame",
           type: "fill",
@@ -1430,7 +1431,6 @@ export const unit3: Unit = {
           why: "Pánovi is in the dative, so “that” is too: **tomu** pánovi. Toho is the object form.",
           ref: "a2-u3-komu#grammar-dative-ii-u",
         },
-        { id: "speak-co-kupime-babke", type: "speak", sk: "Čo kúpime babke?", en: "What shall we buy Grandma?" },
       ],
     },
     {
@@ -1477,6 +1477,7 @@ export const unit3: Unit = {
           why: "Phoning someone is zavolať + the dative, and masculine plurals end in **-om**: rodič**om**. Rodičoch is the locative.",
           ref: "a2-u3-rodicom#grammar-dative-plural",
         },
+        { id: "speak-zavolam-rodicom", type: "speak", sk: "Zavolám rodičom.", en: "I'll phone my parents." },
         {
           id: "fill-kupime-darceky-detom",
           type: "fill",
@@ -1574,7 +1575,6 @@ export const unit3: Unit = {
           answers: ["I'll send my parents photos.", "I'll send photos to my parents.", "I'll send my parents some photos."],
           distractors: ["children", "sent"],
         },
-        { id: "speak-zavolam-rodicom", type: "speak", sk: "Zavolám rodičom.", en: "I'll phone my parents." },
       ],
     },
     {
@@ -1589,6 +1589,7 @@ export const unit3: Unit = {
           en: "Welcome (to our home)!",
           note: "Emma and Lucia arrive in Žilina by train. **u nás** = at our place. Lucia's mum says vitajte to both girls; to one friend: Vitaj u nás!",
         },
+        { id: "speak-vitajte-u-nas", type: "speak", sk: "Vitajte u nás!", en: "Welcome to our home!" },
         {
           id: "choice-mama-otvara-dvere",
           type: "choice",
@@ -1721,7 +1722,6 @@ export const unit3: Unit = {
             { sk: "dom", en: "house" },
           ],
         },
-        { id: "speak-vitajte-u-nas", type: "speak", sk: "Vitajte u nás!", en: "Welcome to our home!" },
       ],
     },
     {
@@ -1900,6 +1900,7 @@ export const unit3: Unit = {
           why: "Who feels like sleeping is in the dative. Babka is ona, so **jej**. Ju is the object form.",
           ref: "a2-u3-mi-mne#grammar-je-mi-zima",
         },
+        { id: "speak-je-mi-zima", type: "speak", sk: "Je mi zima.", en: "I'm cold." },
         {
           id: "build-ako-sa-vam-dari",
           type: "build",
@@ -1941,7 +1942,6 @@ export const unit3: Unit = {
           why: "The one who is sorry is in the dative: je **mi** to ľúto. Ma is the object form.",
           ref: "a2-u3-mi-mne#grammar-je-mi-zima",
         },
-        { id: "speak-je-mi-zima", type: "speak", sk: "Je mi zima.", en: "I'm cold." },
       ],
     },
     {
@@ -2041,6 +2041,7 @@ export const unit3: Unit = {
             { wrong: "páči", right: "páčia", why: "Papuče is plural, so the verb is **páčia** sa." },
           ],
         },
+        { id: "speak-kupim-to-svojej", type: "speak", sk: "Kúpim to svojej mame.", en: "I'll buy it for my mum." },
         {
           id: "choice-emma-kupi-jej-mame",
           type: "choice",
@@ -2092,7 +2093,6 @@ export const unit3: Unit = {
           answers: ["I'll give it to his mum.", "I'll give it to his mother."],
           distractors: ["her", "my"],
         },
-        { id: "speak-kupim-to-svojej", type: "speak", sk: "Kúpim to svojej mame.", en: "I'll buy it for my mum." },
       ],
     },
     {
@@ -2172,6 +2172,7 @@ export const unit3: Unit = {
           en: "Merry Christmas!",
           note: "Children's presents come from **Ježiško**, baby Jesus, not from Father Christmas, and children write him a **list**, a letter.",
         },
+        { id: "speak-vesele-vianoce", type: "speak", sk: "Veselé Vianoce!", en: "Merry Christmas!" },
         {
           id: "fill-deti-pisu-list-jeziskovi",
           type: "fill",
@@ -2246,7 +2247,6 @@ export const unit3: Unit = {
           answers: ["Grandma makes the best sauerkraut soup.", "Grandma cooks the best sauerkraut soup."],
           distractors: ["worst", "Mum"],
         },
-        { id: "speak-vesele-vianoce", type: "speak", sk: "Veselé Vianoce!", en: "Merry Christmas!" },
       ],
     },
     {
@@ -2355,6 +2355,7 @@ export const unit3: Unit = {
           why: "One tree, so the verb is singular: **Páči** sa mi stromček. Páčia is for more than one thing.",
           ref: "u5-mam-rad#grammar-paci-sa-mi",
         },
+        { id: "speak-paci-sa-mi-vas", type: "speak", sk: "Páči sa mi váš stromček.", en: "I like your Christmas tree." },
         {
           id: "fill-babke-sa-pacia-koledy",
           type: "fill",
@@ -2459,7 +2460,6 @@ export const unit3: Unit = {
           why: "Koláče is plural, so the verb is plural too: **chutia**.",
           ref: "a2-u3-paci-sa#grammar-paci-pacia",
         },
-        { id: "speak-paci-sa-mi-vas", type: "speak", sk: "Páči sa mi váš stromček.", en: "I like your Christmas tree." },
       ],
     },
     {
@@ -2519,6 +2519,7 @@ export const unit3: Unit = {
           why: "You thank someone **za** (for) something: ďakujem ti **za** darček.",
           ref: "a2-u3-slovesa#grammar-dakovat-za",
         },
+        { id: "speak-dakujem-ti-za-darcek", type: "speak", sk: "Ďakujem ti za darček.", en: "Thank you for the present." },
         {
           id: "fill-lucia-pomaha-mame",
           type: "fill",
@@ -2664,7 +2665,6 @@ export const unit3: Unit = {
           answers: ["That scarf belongs to Emma, not Lucia.", "That scarf belongs to Emma, not to Lucia."],
           distractors: ["gives", "mine"],
         },
-        { id: "speak-dakujem-ti-za-darcek", type: "speak", sk: "Ďakujem ti za darček.", en: "Thank you for the present." },
       ],
     },
     {
@@ -2768,6 +2768,7 @@ export const unit3: Unit = {
           why: "Samko is on, so the verb has no ending: **bojí** sa. Bojím goes with ja, boja with oni.",
           ref: "u9-l2#grammar-verbs-sa",
         },
+        { id: "speak-som-velmi-stastna", type: "speak", sk: "Som veľmi šťastná!", en: "I'm very happy! (a woman speaking)" },
         {
           id: "match-stastny",
           type: "match",
@@ -2816,7 +2817,6 @@ export const unit3: Unit = {
           answers: ["What a surprise!", "That's a surprise!", "It's a surprise!"],
           distractors: ["pity", "present"],
         },
-        { id: "speak-som-velmi-stastna", type: "speak", sk: "Som veľmi šťastná!", en: "I'm very happy! (a woman speaking)" },
       ],
     },
     {
@@ -3016,6 +3016,7 @@ export const unit3: Unit = {
           why: "After a preposition, oni starts with n-: k **nim**.",
           ref: "a2-u3-k-ujovi#grammar-k-ku",
         },
+        { id: "speak-na-vianoce-ideme-k-babke", type: "speak", sk: "Na Vianoce ideme k babke.", en: "We're going to Grandma's for Christmas." },
         {
           id: "fill-kostol-je-oproti",
           type: "fill",
@@ -3109,7 +3110,6 @@ export const unit3: Unit = {
           why: "**Ku** comes before a word starting with k or g: **ku** kamarátovi. Otherwise it's k: k ujovi, k babke.",
           ref: "a2-u3-k-ujovi#grammar-k-ku",
         },
-        { id: "speak-na-vianoce-ideme-k-babke", type: "speak", sk: "Na Vianoce ideme k babke.", en: "We're going to Grandma's for Christmas." },
       ],
     },
     {
@@ -3176,6 +3176,7 @@ export const unit3: Unit = {
           en: "Happy name day!",
           note: "**k** + the dative gives the occasion: k narodeninám (birthday), k Vianociam.",
         },
+        { id: "speak-vsetko-najlepsie-k-meninam", type: "speak", sk: "Všetko najlepšie k meninám!", en: "Happy name day!" },
         {
           id: "fill-vsetko-najlepsie-k-narodeninam",
           type: "fill",
@@ -3263,7 +3264,6 @@ export const unit3: Unit = {
           answer: 1,
           why: "26 December is Štefan's name day, so you wish him **všetko najlepšie k meninám**.",
         },
-        { id: "speak-vsetko-najlepsie-k-meninam", type: "speak", sk: "Všetko najlepšie k meninám!", en: "Happy name day!" },
       ],
     },
     {
@@ -3310,6 +3310,7 @@ export const unit3: Unit = {
           en: "Happy New Year!",
           note: "On cards you'll see both wishes together: **Veselé Vianoce a šťastný nový rok!**",
         },
+        { id: "speak-stastny-novy-rok", type: "speak", sk: "Šťastný nový rok!", en: "Happy New Year!" },
         {
           id: "choice-o-polnoci-co-povedia",
           type: "choice",
@@ -3398,7 +3399,6 @@ export const unit3: Unit = {
           answers: ["At midnight we drank champagne.", "We drank champagne at midnight."],
           distractors: ["wine", "Christmas"],
         },
-        { id: "speak-stastny-novy-rok", type: "speak", sk: "Šťastný nový rok!", en: "Happy New Year!" },
       ],
     },
     {
@@ -3589,6 +3589,7 @@ export const unit3: Unit = {
           answers: ["Thanks to Mum, Christmas at our place is lovely.", "Thanks to Mum, Christmas is lovely at our place."],
           distractors: ["because", "Dad"],
         },
+        { id: "speak-vesele-vianoce-a-stastny", type: "speak", sk: "Veselé Vianoce a šťastný nový rok!", en: "Merry Christmas and a happy New Year!" },
         {
           id: "fill-chutia-ti-oplatky",
           type: "fill",
@@ -3634,7 +3635,6 @@ export const unit3: Unit = {
           why: "Bratovi is masculine dative, so svoj takes **-mu**: svoj**mu** bratovi.",
           ref: "a2-u3-mojej-mame#grammar-svoj-dative",
         },
-        { id: "speak-vesele-vianoce-a-stastny", type: "speak", sk: "Veselé Vianoce a šťastný nový rok!", en: "Merry Christmas and a happy New Year!" },
       ],
     },
   ],

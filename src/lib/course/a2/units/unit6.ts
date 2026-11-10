@@ -109,6 +109,7 @@ export const unit6: Unit = {
             { sk: "Daj mi vedieť.", en: "Let me know." },
           ],
         },
+        { id: "speak-ahoj-marek-nerusim", type: "speak", sk: "Ahoj, Marek, neruším?", en: "Hi, Marek, am I disturbing you?" },
         {
           id: "build-overim-si-to-a",
           type: "build",
@@ -179,7 +180,6 @@ export const unit6: Unit = {
           ],
           distractors: ["call", "tomorrow"],
         },
-        { id: "speak-ahoj-marek-nerusim", type: "speak", sk: "Ahoj, Marek, neruším?", en: "Hi, Marek, am I disturbing you?" },
       ],
     },
     {
@@ -201,6 +201,7 @@ export const unit6: Unit = {
           en: "I can't hear you well.",
           note: "You know **Nepočujem dobre** from unit 5; ťa says who. To someone you call vy: Nepočujem **vás** dobre.",
         },
+        { id: "speak-pocujeme-sa-nepocujem", type: "speak", sk: "Počujeme sa? Nepočujem ťa dobre.", en: "Can you hear me? I can't hear you well." },
         {
           id: "choice-nepocujem-ta-dobre",
           type: "choice",
@@ -330,7 +331,6 @@ export const unit6: Unit = {
           optionsLang: "en",
           answer: 1,
         },
-        { id: "speak-pocujeme-sa-nepocujem", type: "speak", sk: "Počujeme sa? Nepočujem ťa dobre.", en: "Can you hear me? I can't hear you well." },
       ],
     },
     {
@@ -423,6 +423,7 @@ export const unit6: Unit = {
           en: "One moment, I'll put you through.",
           note: "**prepojiť** = to put through. When the person is close by: **Moment, hneď ho zavolám.** = One moment, I'll get him right away (**hneď** = right away).",
         },
+        { id: "speak-moment-prepojim-vas", type: "speak", sk: "Moment, prepojím vás.", en: "One moment, I'll put you through." },
         {
           id: "pan-inzinier-pani-inzinierka",
           type: "intro",
@@ -492,7 +493,6 @@ export const unit6: Unit = {
             { wrong: "pánom", right: "pani", why: "Kollárová is a woman, so it's **pani**, which never changes. Pánom is for a man." },
           ],
         },
-        { id: "speak-moment-prepojim-vas", type: "speak", sk: "Moment, prepojím vás.", en: "One moment, I'll put you through." },
       ],
     },
     {
@@ -659,6 +659,7 @@ export const unit6: Unit = {
           answer: 1,
           why: "Emma is asking the caller (vy) to call: **Zavolajte**. Zavolám would mean Emma will call, and nechaj is for a friend.",
         },
+        { id: "speak-zavolam-neskor-dopocutia", type: "speak", sk: "Zavolám neskôr. Dopočutia!", en: "I'll call back later. Goodbye!" },
         {
           id: "poviem-mu-to",
           type: "intro",
@@ -753,7 +754,6 @@ export const unit6: Unit = {
             { wrong: "volal", right: "volala", why: "Pani Kollárová is a woman, so the past form ends in **-la**: **volala**." },
           ],
         },
-        { id: "speak-zavolam-neskor-dopocutia", type: "speak", sk: "Zavolám neskôr. Dopočutia!", en: "I'll call back later. Goodbye!" },
       ],
     },
     {
@@ -854,6 +854,7 @@ export const unit6: Unit = {
           why: "“Let's” is the my form, the stem + **-me**: daj → **Dajme** si kávu. Dajte and daj tell other people to have one.",
           ref: "a2-u6-l5#grammar-imperative",
         },
+        { id: "speak-zavolajte-neskor-prosim", type: "speak", sk: "Zavolajte neskôr, prosím.", en: "Please call back later." },
         {
           id: "grammar-small-words-after",
           type: "grammar",
@@ -920,7 +921,6 @@ export const unit6: Unit = {
           answers: ["Write me an e-mail and call me tomorrow.", "Send me an e-mail and call me tomorrow."],
           distractors: ["today", "text"],
         },
-        { id: "speak-zavolajte-neskor-prosim", type: "speak", sk: "Zavolajte neskôr, prosím.", en: "Please call back later." },
       ],
     },
     {
@@ -1029,6 +1029,7 @@ export const unit6: Unit = {
           why: "Lucia asked a yes-or-no question, and that's passed on with **či** (whether). Že is for statements.",
           ref: "a2-u6-l6#grammar-reported-ci",
         },
+        { id: "speak-povedal-ze-zavola", type: "speak", sk: "Povedal, že zavolá neskôr.", en: "He said he'd call back later." },
         {
           id: "fill-pytal-sa-kedy-prides",
           type: "fill",
@@ -1100,7 +1101,6 @@ export const unit6: Unit = {
           why: "**Opýtať sa** takes the genitive, so Petra changes -a to **-y**: opýtala sa **Petry**. Petru is the object form.",
           ref: "a2-u5-l18#grammar-verbs-with-genitive",
         },
-        { id: "speak-povedal-ze-zavola", type: "speak", sk: "Povedal, že zavolá neskôr.", en: "He said he'd call back later." },
       ],
     },
     {
@@ -1191,6 +1191,7 @@ export const unit6: Unit = {
             { wrong: "že", right: "aby", why: "Wanting someone to do something takes **aby**; že passes on a fact." },
           ],
         },
+        { id: "speak-povedzte-mu-aby", type: "speak", sk: "Povedzte mu, aby mi zavolal.", en: "Tell him to call me." },
         {
           id: "grammar-ze-or-aby",
           type: "grammar",
@@ -1259,7 +1260,6 @@ export const unit6: Unit = {
           why: "Wanting someone else to do something takes **aby** + the past form: chce, **aby** som zavolala.",
           ref: "a2-u6-l7#grammar-reported-aby",
         },
-        { id: "speak-povedzte-mu-aby", type: "speak", sk: "Povedzte mu, aby mi zavolal.", en: "Tell him to call me." },
       ],
     },
     {
@@ -1370,6 +1370,7 @@ export const unit6: Unit = {
           why: "After **pre** (for), pronouns take their long forms: pre **teba**.",
           ref: "u5-l4#grammar-pre-accusative",
         },
+        { id: "speak-mam-pre-teba-navrh", type: "speak", sk: "Mám pre teba návrh.", en: "I've got a suggestion for you." },
         {
           id: "fill-mili-kamarati",
           type: "fill",
@@ -1496,7 +1497,6 @@ export const unit6: Unit = {
             { wrong: "neskôr", right: "skôr", why: "Sooner is **skôr**, as in čím skôr. Neskôr means later." },
           ],
         },
-        { id: "speak-mam-pre-teba-navrh", type: "speak", sk: "Mám pre teba návrh.", en: "I've got a suggestion for you." },
       ],
     },
     {
@@ -1572,6 +1572,7 @@ export const unit6: Unit = {
           en: "Thank you for your reply.",
           note: "You know **odpoveď** from otázka a odpoveď (unit 1); it's feminine. **odpovedať** = to reply: Pani Sokolová mi odpovedala.",
         },
+        { id: "speak-dakujem-za-odpoved", type: "speak", sk: "Ďakujem za odpoveď.", en: "Thank you for your reply." },
         {
           id: "s-pozdravom",
           type: "intro",
@@ -1665,7 +1666,6 @@ export const unit6: Unit = {
           optionsLang: "en",
           answer: 1,
         },
-        { id: "speak-dakujem-za-odpoved", type: "speak", sk: "Ďakujem za odpoveď.", en: "Thank you for your reply." },
       ],
     },
     {
@@ -1771,6 +1771,7 @@ export const unit6: Unit = {
           why: "**Prihlásiť sa na** takes the object form; seminár is a masculine thing, so it stays the same: na **seminár**. Na seminári means at the seminar.",
           ref: "u5-l4#grammar-na-accusative",
         },
+        { id: "speak-aka-je-vasa-adresa", type: "speak", sk: "Aká je vaša adresa?", en: "What's your address?" },
         {
           id: "choice-emma-sa-prihlasuje",
           type: "choice",
@@ -1830,7 +1831,6 @@ export const unit6: Unit = {
             { sk: "zavináč", en: "@ (at)" },
           ],
         },
-        { id: "speak-aka-je-vasa-adresa", type: "speak", sk: "Aká je vaša adresa?", en: "What's your address?" },
       ],
     },
     {
@@ -1863,6 +1863,7 @@ export const unit6: Unit = {
           en: "I'll be late.",
           note: "**meškať** = to be late. **Prepáč, nehnevaj sa, budem meškať desať minút.** = Sorry, don't be cross, I'll be ten minutes late.",
         },
+        { id: "speak-prepac-budem-meskat", type: "speak", sk: "Prepáč, budem meškať.", en: "Sorry, I'll be late." },
         {
           id: "choice-prepac-budem-meskat",
           type: "choice",
@@ -1992,7 +1993,6 @@ export const unit6: Unit = {
           optionsLang: "sk",
           answer: 1,
         },
-        { id: "speak-prepac-budem-meskat", type: "speak", sk: "Prepáč, budem meškať.", en: "Sorry, I'll be late." },
       ],
     },
     {
@@ -2128,6 +2128,7 @@ export const unit6: Unit = {
           why: "Poslať → pošlú: the stem pošl- ends in two consonants, so add **-i**: **Pošli**. Pošle means he or she sends.",
           ref: "a2-u6-l12#grammar-two-consonants-i",
         },
+        { id: "speak-prid-o-siedmej", type: "speak", sk: "Príď o siedmej!", en: "Come at seven!" },
         {
           id: "build-vysvetlite-mi-to",
           type: "build",
@@ -2175,7 +2176,6 @@ export const unit6: Unit = {
           ],
           distractors: ["stand", "tea"],
         },
-        { id: "speak-prid-o-siedmej", type: "speak", sk: "Príď o siedmej!", en: "Come at seven!" },
       ],
     },
     {
@@ -2345,6 +2345,7 @@ export const unit6: Unit = {
           why: "**Poďme** is “let's go”, the my form of poď.",
           ref: "a2-u6-l13#grammar-chod-or-pod",
         },
+        { id: "speak-podme-na-obed", type: "speak", sk: "Poďme na obed!", en: "Let's go for lunch!" },
         {
           id: "choice-chod-prec",
           type: "choice",
@@ -2401,7 +2402,6 @@ export const unit6: Unit = {
             { sk: "poď", en: "come!" },
           ],
         },
-        { id: "speak-podme-na-obed", type: "speak", sk: "Poďme na obed!", en: "Let's go for lunch!" },
       ],
     },
     {
@@ -2458,6 +2458,7 @@ export const unit6: Unit = {
           why: "A warning: **Nezabudni** keeps its verb, with ne- in front. Zabudni would mean forget it!",
           ref: "a2-u6-l14#grammar-negative-imperative",
         },
+        { id: "speak-nezabudni-na-stretnutie", type: "speak", sk: "Nezabudni na stretnutie!", en: "Don't forget the meeting!" },
         {
           id: "choice-nekupuj-chlieb",
           type: "choice",
@@ -2577,7 +2578,6 @@ export const unit6: Unit = {
             { sk: "nečakaj", en: "don't wait" },
           ],
         },
-        { id: "speak-nezabudni-na-stretnutie", type: "speak", sk: "Nezabudni na stretnutie!", en: "Don't forget the meeting!" },
       ],
     },
     {
@@ -2606,6 +2606,7 @@ export const unit6: Unit = {
           en: "How much is a stamp to Ireland?",
           note: "You know **známka** and **pohľadnica** from pán Kováč's collection (unit 2). A stamp for a postcard: známka na pohľadnicu.",
         },
+        { id: "speak-kolko-stoji-znamka", type: "speak", sk: "Koľko stojí známka do Írska?", en: "How much is a stamp to Ireland?" },
         {
           id: "fill-potrebujem-dve-znamky",
           type: "fill",
@@ -2755,7 +2756,6 @@ export const unit6: Unit = {
             { wrong: "listu", right: "list", why: "The letter is the object, and list is a masculine thing, so it doesn't change: tento **list**." },
           ],
         },
-        { id: "speak-kolko-stoji-znamka", type: "speak", sk: "Koľko stojí známka do Írska?", en: "How much is a stamp to Ireland?" },
       ],
     },
     {
@@ -2942,6 +2942,7 @@ export const unit6: Unit = {
             { wrong: "eurá", right: "eur", why: "From five up, Slovak uses the short form: desať **eur**." },
           ],
         },
+        { id: "speak-poslem-ti-ho-zajtra", type: "speak", sk: "Pošlem ti ho zajtra.", en: "I'll send it to you tomorrow." },
         {
           id: "build-dik-vratim-ti-ich",
           type: "build",
@@ -2994,7 +2995,6 @@ export const unit6: Unit = {
           answers: ["The parcel? I'll give it to you this evening.", "The parcel? I'll give it to you in the evening.", "The parcel? I'll give you it this evening."],
           distractors: ["her", "morning"],
         },
-        { id: "speak-poslem-ti-ho-zajtra", type: "speak", sk: "Pošlem ti ho zajtra.", en: "I'll send it to you tomorrow." },
       ],
     },
     // Written practice: memorize rounds (dealt from this unit's intro cards), then most
@@ -3209,6 +3209,7 @@ export const unit6: Unit = {
           why: "To you is the short dative **ti**, and it comes first: Dám **ti ho**.",
           ref: "a2-u6-l16#grammar-dative-first",
         },
+        { id: "speak-prepac-budem-meskat-desat", type: "speak", sk: "Prepáč, budem meškať desať minút.", en: "Sorry, I'll be ten minutes late." },
         {
           id: "choice-odkaz-od-pani-kollarovej",
           type: "choice",
@@ -3264,7 +3265,6 @@ export const unit6: Unit = {
           why: "After 2, 3 and 4, use the plural: tri **známky**.",
           ref: "u4-l5#grammar-two-three-four",
         },
-        { id: "speak-prepac-budem-meskat-desat", type: "speak", sk: "Prepáč, budem meškať desať minút.", en: "Sorry, I'll be ten minutes late." },
       ],
     },
   ],

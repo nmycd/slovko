@@ -95,6 +95,7 @@ export const unit7: Unit = {
           en: "What should I wear?",
           note: "You know **obliecť si** (to put on) from A2. **Mám** + an infinitive asks what you're supposed to do: Kedy mám prísť? = When should I come?",
         },
+        { id: "speak-co-si-mam-obliect", type: "speak", sk: "Čo si mám obliecť do divadla?", en: "What should I wear to the theatre?" },
         {
           id: "spolocenske-oblecenie",
           type: "intro",
@@ -168,7 +169,6 @@ export const unit7: Unit = {
             { wrong: "obleku", right: "oblek", why: "The suit is the object, and a masculine thing stays as it is: **oblek**." },
           ],
         },
-        { id: "speak-co-si-mam-obliect", type: "speak", sk: "Čo si mám obliecť do divadla?", en: "What should I wear to the theatre?" },
         {
           id: "build-nie-je-to-svadba",
           type: "build",
@@ -246,6 +246,7 @@ export const unit7: Unit = {
             { wrong: "rad", right: "rade", why: "Where? **V** + the locative: v ktorom **rade**." },
           ],
         },
+        { id: "speak-v-ktorom-rade-sedime", type: "speak", sk: "V ktorom rade sedíme?", en: "Which row are we sitting in?" },
         {
           id: "choice-prepacte-to-je",
           type: "choice",
@@ -329,7 +330,6 @@ export const unit7: Unit = {
           ],
           distractors: ["early", "end"],
         },
-        { id: "speak-v-ktorom-rade-sedime", type: "speak", sk: "V ktorom rade sedíme?", en: "Which row are we sitting in?" },
       ],
     },
     // The interval: a glass of champagne, first verdicts, the acts, the dancers and costumes.
@@ -600,6 +600,7 @@ export const unit7: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-kazde-predstavenie-je", type: "speak", sk: "Každé predstavenie je jedinečné.", en: "Every performance is unique." },
         {
           id: "build-mam-radsej-divadlo",
           type: "build",
@@ -640,7 +641,6 @@ export const unit7: Unit = {
             { wrong: "najradšej", right: "radšej", why: "Comparing two things: **radšej**. Najradšej means best of all." },
           ],
         },
-        { id: "speak-kazde-predstavenie-je", type: "speak", sk: "Každé predstavenie je jedinečné.", en: "Every performance is unique." },
         {
           id: "build-nie-podla-mna",
           type: "build",
@@ -772,6 +772,7 @@ export const unit7: Unit = {
           why: "**Do** takes the genitive, and the adjective follows it: do **bábkového** divadla.",
           ref: "a2-u5-l14#grammar-genitive-adjectives-ten",
         },
+        { id: "speak-mam-rada-komedie", type: "speak", sk: "Mám rada komédie aj tragédie.", en: "I like comedies and tragedies alike." },
         {
           id: "choice-statne-divadlo",
           type: "choice",
@@ -823,7 +824,6 @@ export const unit7: Unit = {
           answers: ["There's a student theatre in Bratislava too.", "There's also a student theatre in Bratislava.", "Bratislava has a student theatre too."],
           distractors: ["puppet", "town"],
         },
-        { id: "speak-mam-rada-komedie", type: "speak", sk: "Mám rada komédie aj tragédie.", en: "I like comedies and tragedies alike." },
       ],
     },
     // Lucia's poll for the magazine: why don't young people go to the theatre? Reasons, memories, ideas.
@@ -875,6 +875,7 @@ export const unit7: Unit = {
             { wrong: "som", right: "si", why: "You're asking about ty: **si** bola." },
           ],
         },
+        { id: "speak-kedy-si-bola", type: "speak", sk: "Kedy si bola naposledy v divadle?", en: "When were you last at the theatre?" },
         {
           id: "ked-som-bola-mala",
           type: "intro",
@@ -960,7 +961,6 @@ export const unit7: Unit = {
             { wrong: "lacné", right: "lacnejšie", why: "Cheaper: the comparative, **lacnejšie**." },
           ],
         },
-        { id: "speak-kedy-si-bola", type: "speak", sk: "Kedy si bola naposledy v divadle?", en: "When were you last at the theatre?" },
         {
           id: "match-dovod",
           type: "match",
@@ -1151,6 +1151,7 @@ export const unit7: Unit = {
           why: "After **mojím obľúbeným**, the noun is in the instrumental too: **žánrom**, as in Mojím koníčkom je…",
           ref: "a2-u2-l7#grammar-moj-konicek-je",
         },
+        { id: "speak-mojim-oblubenym-zanrom", type: "speak", sk: "Mojím obľúbeným žánrom je komédia.", en: "My favourite genre is comedy." },
         {
           id: "na-dnesny-vecer-by",
           type: "intro",
@@ -1199,7 +1200,6 @@ export const unit7: Unit = {
           why: "What you buy is the object. Masculine things look like their plain plural there: kúpim si **pukance**.",
           ref: "u5-mnozne#grammar-plural-objects-things",
         },
-        { id: "speak-mojim-oblubenym-zanrom", type: "speak", sk: "Mojím obľúbeným žánrom je komédia.", en: "My favourite genre is comedy." },
         {
           id: "build-tomas-ma-rad",
           type: "build",
@@ -1309,6 +1309,7 @@ export const unit7: Unit = {
           why: "The one who pays for a film and runs it is named after produkcia: **producent**. A kameraman works the camera, a strihač edits.",
           ref: "b1-u7-l8#grammar-film-jobs",
         },
+        { id: "speak-kto-napisal-scenar", type: "speak", sk: "Kto napísal scenár k filmu?", en: "Who wrote the script for the film?" },
         {
           id: "build-kto-napisal-scenar",
           type: "build",
@@ -1377,7 +1378,6 @@ export const unit7: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-kto-napisal-scenar", type: "speak", sk: "Kto napísal scenár k filmu?", en: "Who wrote the script for the film?" },
         {
           id: "build-film-natocili-za",
           type: "build",
@@ -1556,6 +1556,7 @@ export const unit7: Unit = {
             { wrong: "výborný", right: "výborná", why: "Postava is feminine, so its adjective is too: **výborná**." },
           ],
         },
+        { id: "speak-dej-bol-trochu", type: "speak", sk: "Dej bol trochu pomalý.", en: "The plot was a bit slow." },
         {
           id: "fill-film-sa-mi",
           type: "fill",
@@ -1567,7 +1568,6 @@ export const unit7: Unit = {
           why: "**Film** is the subject of páčiť sa, and it's masculine, so the past form is **páčil**.",
           ref: "a2-u3-paci-sa#grammar-paci-pacia",
         },
-        { id: "speak-dej-bol-trochu", type: "speak", sk: "Dej bol trochu pomalý.", en: "The plot was a bit slow." },
       ],
     },
     // Graded reading (draft): a film review on the magazine's website by Filip (A2's student with
@@ -1781,6 +1781,7 @@ export const unit7: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
+        { id: "speak-ta-fotografia-je", type: "speak", sk: "Tá fotografia je výnimočná!", en: "That photo is exceptional!" },
         {
           id: "build-na-tomto-portrete",
           type: "build",
@@ -1804,7 +1805,6 @@ export const unit7: Unit = {
             { sk: "výnimočný", en: "exceptional" },
           ],
         },
-        { id: "speak-ta-fotografia-je", type: "speak", sk: "Tá fotografia je výnimočná!", en: "That photo is exceptional!" },
         {
           id: "build-zdalo-sa-mi",
           type: "build",
@@ -1961,6 +1961,7 @@ export const unit7: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-vytvarne-umenie-mam", type: "speak", sk: "Výtvarné umenie mám v malíčku.", en: "I know art inside out." },
         {
           id: "fill-pred-galeriou-stoji",
           type: "fill",
@@ -1972,7 +1973,6 @@ export const unit7: Unit = {
           why: "Where? **Pred** takes the instrumental: pred **galériou**.",
           ref: "u6-l5#grammar-where-pred-za",
         },
-        { id: "speak-vytvarne-umenie-mam", type: "speak", sk: "Výtvarné umenie mám v malíčku.", en: "I know art inside out." },
       ],
     },
     // Graded reading (draft): Kristína's report for Bodka on Lucia's opening: the full gallery,
@@ -2142,6 +2142,7 @@ export const unit7: Unit = {
           why: "What she reads is the object, and for feminine nouns in the plural it's the plain plural: **rozprávky**.",
           ref: "u5-mnozne#grammar-plural-objects-things",
         },
+        { id: "speak-babka-mi-citala", type: "speak", sk: "Babka mi čítala rozprávky.", en: "My grandma used to read me fairy tales." },
         {
           id: "literatura",
           type: "intro",
@@ -2199,7 +2200,6 @@ export const unit7: Unit = {
             { sk: "rozprávka", en: "fairy tale" },
           ],
         },
-        { id: "speak-babka-mi-citala", type: "speak", sk: "Babka mi čítala rozprávky.", en: "My grandma used to read me fairy tales." },
         {
           id: "build-slovensku-literaturu-poznam",
           type: "build",
@@ -2311,6 +2311,7 @@ export const unit7: Unit = {
           why: "Until the end of May is a span: the exhibition goes on, so the imperfective **vystavuje**.",
           ref: "b1-u7-l13#grammar-unit-pairs",
         },
+        { id: "speak-na-konci-vsetci", type: "speak", sk: "Na konci všetci zatlieskali.", en: "At the end everyone clapped." },
         {
           id: "choice-kazdy-rok-vyhrava",
           type: "choice",
@@ -2355,7 +2356,6 @@ export const unit7: Unit = {
           why: "One result, right after the premiere: the perfective **dosiahol**. Its past is irregular: dosiahol, dosiahla.",
           ref: "b1-u7-l13#grammar-unit-pairs",
         },
-        { id: "speak-na-konci-vsetci", type: "speak", sk: "Na konci všetci zatlieskali.", en: "At the end everyone clapped." },
         {
           id: "build-maliar-tvoril-obrazy",
           type: "build",
@@ -2464,6 +2464,7 @@ export const unit7: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-moda-sa-stale", type: "speak", sk: "Móda sa stále vracia.", en: "Fashion keeps coming back." },
         {
           id: "trend",
           type: "intro",
@@ -2501,7 +2502,6 @@ export const unit7: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-moda-sa-stale", type: "speak", sk: "Móda sa stále vracia.", en: "Fashion keeps coming back." },
         {
           id: "build-kedysi-si-zeny",
           type: "build",
@@ -2586,6 +2586,7 @@ export const unit7: Unit = {
           why: "**Čo** (what) goes with the neuter: Čo máš **oblečené**?",
           ref: "b1-u7-l15#grammar-mat-oblecene-nosit",
         },
+        { id: "speak-co-mas-dnes", type: "speak", sk: "Čo máš dnes oblečené?", en: "What have you got on today?" },
         {
           id: "fill-mam-oblecenu-novu",
           type: "fill",
@@ -2651,7 +2652,6 @@ export const unit7: Unit = {
           why: "One action, tomorrow: the perfective **oblečie**, whose present form points to the future.",
           ref: "a2-u8-l9#grammar-putting-clothes-shoes",
         },
-        { id: "speak-co-mas-dnes", type: "speak", sk: "Čo máš dnes oblečené?", en: "What have you got on today?" },
         {
           id: "choice-oblek-oblecenie",
           type: "choice",
@@ -2750,6 +2750,7 @@ export const unit7: Unit = {
             { wrong: "bol", right: "bola", why: "The subject is žena, so the past form is feminine: **bola**." },
           ],
         },
+        { id: "speak-idealom-krasy-bola", type: "speak", sk: "Ideálom krásy bola štíhla žena.", en: "The ideal of beauty was a slim woman." },
         {
           id: "parochna",
           type: "intro",
@@ -2789,7 +2790,6 @@ export const unit7: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-idealom-krasy-bola", type: "speak", sk: "Ideálom krásy bola štíhla žena.", en: "The ideal of beauty was a slim woman." },
         {
           id: "build-sperky-dostala-od",
           type: "build",
@@ -2813,6 +2813,7 @@ export const unit7: Unit = {
           en: "Clothes make the man.",
           note: "A Slovak saying: what you wear tells people who you are.",
         },
+        { id: "speak-saty-robia-cloveka", type: "speak", sk: "Šaty robia človeka.", en: "Clothes make the man." },
         {
           id: "vizitka",
           type: "intro",
@@ -2973,7 +2974,6 @@ export const unit7: Unit = {
             { sk: "vizitka", en: "calling card" },
           ],
         },
-        { id: "speak-saty-robia-cloveka", type: "speak", sk: "Šaty robia človeka.", en: "Clothes make the man." },
       ],
     },
     // Lucia writes about a young designer: recycled clothes, accessories, money, fashion in fifty years.
@@ -3087,6 +3087,7 @@ export const unit7: Unit = {
             { wrong: "uprednostňujete", right: "Uprednostňuješ", why: "To a friend, ty: **uprednostňuješ**." },
           ],
         },
+        { id: "speak-uprednostnujem-prakticke", type: "speak", sk: "Uprednostňujem praktické oblečenie.", en: "I prefer practical clothes." },
         {
           id: "minat",
           type: "intro",
@@ -3124,7 +3125,6 @@ export const unit7: Unit = {
           answers: ["I spend little on clothes, I buy second-hand things.", "I don't spend much on clothes, I buy second-hand things."],
           distractors: ["much", "new"],
         },
-        { id: "speak-uprednostnujem-prakticke", type: "speak", sk: "Uprednostňujem praktické oblečenie.", en: "I prefer practical clothes." },
         {
           id: "match-navrhar",
           type: "match",
@@ -3324,6 +3324,7 @@ export const unit7: Unit = {
           why: "At the start of the sentence, the stressed form: **Jeho** som nevidela. Ho never comes first; neho needs a preposition.",
           ref: "b1-u7-l19#grammar-long-forms-first",
         },
+        { id: "speak-jeho-poznam-ju", type: "speak", sk: "Jeho poznám, ju nie.", en: "Him I know, her I don't." },
         {
           id: "fill-rodicia-pridu-o",
           type: "fill",
@@ -3367,7 +3368,6 @@ export const unit7: Unit = {
           why: "After a preposition, on takes n-: k **nemu**. Jemu and mu stand without a preposition.",
           ref: "b1-u7-l19#grammar-pronoun-forms",
         },
-        { id: "speak-jeho-poznam-ju", type: "speak", sk: "Jeho poznám, ju nie.", en: "Him I know, her I don't." },
         {
           id: "build-jemu-sa-vystava",
           type: "build",
@@ -3510,6 +3510,7 @@ export const unit7: Unit = {
           why: "Before mnou, nad adds an -o: **nado** mnou.",
           ref: "b1-u7-l20#grammar-predo-mnou",
         },
+        { id: "speak-cakame-nanho-uz", type: "speak", sk: "Čakáme naňho už pol hodiny.", en: "We've been waiting for him for half an hour." },
         {
           id: "fill-filip-prisiel-na",
           type: "fill",
@@ -3544,7 +3545,6 @@ export const unit7: Unit = {
             { wrong: "mňa", right: "mnou", why: "Where? Pred takes the instrumental: predo **mnou**." },
           ],
         },
-        { id: "speak-cakame-nanho-uz", type: "speak", sk: "Čakáme naňho už pol hodiny.", en: "We've been waiting for him for half an hour." },
       ],
     },
     // Lending and choosing: the order of the short words when several meet.
@@ -3679,6 +3679,7 @@ export const unit7: Unit = {
           why: "One si goes with the past (ty si kúpila), the other belongs to kúpiť si. Both stay: **si si** ho.",
           ref: "b1-u7-l21#grammar-si-si",
         },
+        { id: "speak-rada-ti-ju", type: "speak", sk: "Rada ti ju požičiam.", en: "I'll gladly lend it to you." },
         {
           id: "choice-prepacte-mohla-by",
           type: "choice",
@@ -3693,7 +3694,6 @@ export const unit7: Unit = {
           why: "By, then som, then sa, then vás: **by som sa vás**.",
           ref: "b1-u7-l21#grammar-short-words-order",
         },
-        { id: "speak-rada-ti-ju", type: "speak", sk: "Rada ti ju požičiam.", en: "I'll gladly lend it to you." },
         {
           id: "build-povedala-som-ti",
           type: "build",
@@ -3824,6 +3824,7 @@ export const unit7: Unit = {
           answers: ["Lucia takes family, wedding and documentary photos.", "Lucia does family, wedding and documentary photos."],
           distractors: ["fashion", "paints"],
         },
+        { id: "speak-samko-sa-podoba", type: "speak", sk: "Samko sa podobá na otca.", en: "Samko looks like his dad." },
         {
           id: "original",
           type: "intro",
@@ -3850,7 +3851,6 @@ export const unit7: Unit = {
             { sk: "originál", en: "the original" },
           ],
         },
-        { id: "speak-samko-sa-podoba", type: "speak", sk: "Samko sa podobá na otca.", en: "Samko looks like his dad." },
       ],
     },
     // Graded reading (draft): the Šimkos at the girls' flat the day after the opening (l22), a
@@ -4034,6 +4034,7 @@ export const unit7: Unit = {
           why: "**Keďže** opens the sentence with the cause. In the other two, pršalo is first too, but takže and a tak introduce the result.",
           ref: "b1-u7-l23#grammar-kedze-totiz",
         },
+        { id: "speak-kedze-prsalo-zostali", type: "speak", sk: "Keďže pršalo, zostali sme doma.", en: "As it was raining, we stayed at home." },
         {
           id: "grammar-a-to",
           type: "grammar",
@@ -4089,7 +4090,6 @@ export const unit7: Unit = {
           why: "A good result: **vďaka tomu, že** (thanks to the fact that). Kvôli tomu, že is for a cause of something you don't like.",
           ref: "a2-u3-k-ujovi#grammar-oproti-vdaka",
         },
-        { id: "speak-kedze-prsalo-zostali", type: "speak", sk: "Keďže pršalo, zostali sme doma.", en: "As it was raining, we stayed at home." },
         {
           id: "build-marek-pracoval-do",
           type: "build",
@@ -4225,6 +4225,7 @@ export const unit7: Unit = {
           why: "Rain, and a walk anyway: **Napriek tomu** (all the same). Preto would mean the rain was the reason.",
           ref: "b1-u7-l24#grammar-a-predsa",
         },
+        { id: "speak-hoci-prsalo-isli", type: "speak", sk: "Hoci pršalo, išli sme von.", en: "Although it was raining, we went out." },
         {
           id: "build-lucia-ma-prvu",
           type: "build",
@@ -4265,7 +4266,6 @@ export const unit7: Unit = {
           why: "**Aj keď** (even though) grants his point and still asks. Keďže would make it a reason to go.",
           ref: "b1-u7-l24#grammar-hoci-aj-ked",
         },
-        { id: "speak-hoci-prsalo-isli", type: "speak", sk: "Hoci pršalo, išli sme von.", en: "Although it was raining, we went out." },
         {
           id: "build-napriek-tomu-ze",
           type: "build",
@@ -4373,6 +4373,7 @@ export const unit7: Unit = {
           why: "Emma and Lucia are two people, so the past form is plural: obdivova**li**.",
           ref: "u7-l5#grammar-past-tense-l",
         },
+        { id: "speak-muzeum-je-otvorene", type: "speak", sk: "Múzeum je otvorené do polnoci.", en: "The museum is open until midnight." },
         {
           id: "choice-v-tvorivej-dielni",
           type: "choice",
@@ -4410,7 +4411,6 @@ export const unit7: Unit = {
             { sk: "obdivovať", en: "to admire" },
           ],
         },
-        { id: "speak-muzeum-je-otvorene", type: "speak", sk: "Múzeum je otvorené do polnoci.", en: "The museum is open until midnight." },
       ],
     },
     {

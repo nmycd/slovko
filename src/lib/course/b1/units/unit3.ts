@@ -144,6 +144,7 @@ export const unit3: Unit = {
           why: "Lucia is the one who enjoys it, the object, so she's in the accusative: **Luciu** baví varenie. Varenie is the subject. Lucia baví varenie would mean Lucia entertains the cooking.",
           ref: "b1-u3-l1#grammar-bavi-ma",
         },
+        { id: "speak-varenie-ma-bavi", type: "speak", sk: "Varenie ma baví, žehlenie nie.", en: "I enjoy cooking, but not ironing." },
         {
           id: "domacnost",
           type: "intro",
@@ -191,7 +192,6 @@ export const unit3: Unit = {
           ],
         },
         { id: "listen-v-sobotu-mame-navstevu", type: "listen", sk: "V sobotu máme návštevu, musíme upratať.", en: "We've got guests on Saturday, we have to tidy up." },
-        { id: "speak-varenie-ma-bavi", type: "speak", sk: "Varenie ma baví, žehlenie nie.", en: "I enjoy cooking, but not ironing." },
         {
           id: "build-emmu-nebavi-zehlit",
           type: "build",
@@ -327,6 +327,7 @@ export const unit3: Unit = {
             { wrong: "musel", right: "musela", why: "A woman is speaking: som **musela**." },
           ],
         },
+        { id: "speak-kto-umyje-riad", type: "speak", sk: "Kto umyje riad? Ja ho umyjem.", en: "Who'll wash up? I will." },
         {
           id: "choice-nevysavaj-teraz",
           type: "choice",
@@ -358,7 +359,6 @@ export const unit3: Unit = {
           why: "While Emma is away the plants need water again and again: the imperfective **polievaj**. Polej is to water them once, now.",
           ref: "a2-u7-l5#grammar-again-or-once",
         },
-        { id: "speak-kto-umyje-riad", type: "speak", sk: "Kto umyje riad? Ja ho umyjem.", en: "Who'll wash up? I will." },
         {
           id: "build-marek-montoval-lampu",
           type: "build",
@@ -483,6 +483,7 @@ export const unit3: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-prides-na-nas-vecierok", type: "speak", sk: "Prídeš na náš večierok?", en: "Will you come to our party?" },
         {
           id: "prist-s-prazdnymi-rukami",
           type: "intro",
@@ -527,7 +528,6 @@ export const unit3: Unit = {
             { sk: "naša partia", en: "our crowd" },
           ],
         },
-        { id: "speak-prides-na-nas-vecierok", type: "speak", sk: "Prídeš na náš večierok?", en: "Will you come to our party?" },
         {
           id: "build-vecierok-doma-je-lacnejsi",
           type: "build",
@@ -552,6 +552,7 @@ export const unit3: Unit = {
           otherGender: { sk: "Som rád, že ste prišli.", gender: "m" },
           note: "To one friend: Som rada, že si prišiel (or **prišla**).",
         },
+        { id: "speak-som-rada-ze-ste", type: "speak", sk: "Som rada, že ste prišli.", en: "I'm glad you've come." },
         {
           id: "fill-som-rada-ze",
           type: "fill",
@@ -690,7 +691,6 @@ export const unit3: Unit = {
           why: "Hostia (the guests) are plural, so the past form ends in **-li**: pochválili. Pochválil is for one man.",
           ref: "u7-l5#grammar-past-tense-l",
         },
-        { id: "speak-som-rada-ze-ste", type: "speak", sk: "Som rada, že ste prišli.", en: "I'm glad you've come." },
         {
           id: "build-tomas-priniesol-kvety",
           type: "build",
@@ -737,6 +737,7 @@ export const unit3: Unit = {
           en: "I'll sort it out.",
           note: "**poriadok** = order. You know **v poriadku** (all right) from A1.",
         },
+        { id: "speak-nevadi-dam-to", type: "speak", sk: "Nevadí, dám to do poriadku.", en: "Never mind, I'll sort it out." },
         {
           id: "choice-host-vylial-dzus",
           type: "choice",
@@ -842,7 +843,6 @@ export const unit3: Unit = {
             { sk: "stíšiť hudbu", en: "to turn the music down" },
           ],
         },
-        { id: "speak-nevadi-dam-to", type: "speak", sk: "Nevadí, dám to do poriadku.", en: "Never mind, I'll sort it out." },
         {
           id: "build-mame-prisnych-susedov",
           type: "build",
@@ -952,6 +952,7 @@ export const unit3: Unit = {
           answer: 0,
           why: "Prepáč has á and č (from prepáčiť). The ty form of hnevať sa is **hneváš**: hnevám, hneváš, hnevá.",
         },
+        { id: "speak-prepac-nemyslela-som", type: "speak", sk: "Prepáč, nemyslela som to tak.", en: "Sorry, I didn't mean it like that." },
         {
           id: "build-nehnevaj-sa-nemyslela",
           type: "build",
@@ -1000,7 +1001,6 @@ export const unit3: Unit = {
           why: "Lucia (ona) did it once, in the past: **pohádala** sa. With whom takes s + the instrumental: s Tomášom.",
           ref: "b1-u3-urazit-sa#grammar-verb-and-its-sa",
         },
-        { id: "speak-prepac-nemyslela-som", type: "speak", sk: "Prepáč, nemyslela som to tak.", en: "Sorry, I didn't mean it like that." },
         {
           id: "build-samko-sa-doma-nudi",
           type: "build",
@@ -1159,6 +1159,7 @@ export const unit3: Unit = {
           en: "I'm very sorry about it.",
           note: "**mrzieť** works like baviť: what you're sorry about is the subject, you're the object. **Mrzí ma, že** sme vás vyrušili.",
         },
+        { id: "speak-velmi-ma-to-mrzi", type: "speak", sk: "Veľmi ma to mrzí.", en: "I'm very sorry about it." },
         {
           id: "build-velmi-ma-mrzi-ze",
           type: "build",
@@ -1240,7 +1241,6 @@ export const unit3: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-velmi-ma-to-mrzi", type: "speak", sk: "Veľmi ma to mrzí.", en: "I'm very sorry about it." },
       ],
     },
     // Looking back on the party: what would have happened if…
@@ -1317,6 +1317,7 @@ export const unit3: Unit = {
           why: "In the past conditional, keby sme takes **boli** and the -li form: keby sme **boli** vedeli.",
           ref: "b1-u3-keby#grammar-keby-sme-boli-vedeli",
         },
+        { id: "speak-keby-sme-boli-vedeli", type: "speak", sk: "Keby sme boli vedeli!", en: "If only we'd known!" },
         {
           id: "choice-which-is-would-have",
           type: "choice",
@@ -1391,7 +1392,6 @@ export const unit3: Unit = {
             { wrong: "bar", right: "baru", why: "Do (to, into) takes the genitive: do **baru**." },
           ],
         },
-        { id: "speak-keby-sme-boli-vedeli", type: "speak", sk: "Keby sme boli vedeli!", en: "If only we'd known!" },
         {
           id: "build-keby-tomas-nebol-tancoval",
           type: "build",
@@ -1532,6 +1532,7 @@ export const unit3: Unit = {
           why: "Saving up for something: na + the accusative, and byt doesn't change: šetriť na **byt**. Na byte would be saving on the flat.",
           ref: "b1-u3-generacie#grammar-setrit-na",
         },
+        { id: "speak-kedysi-to-bolo-inak", type: "speak", sk: "Kedysi to bolo inak.", en: "It was different in the old days." },
         {
           id: "fill-usetrime-na-napojoch",
           type: "fill",
@@ -1554,7 +1555,6 @@ export const unit3: Unit = {
             { sk: "v súčasnosti", en: "at present" },
           ],
         },
-        { id: "speak-kedysi-to-bolo-inak", type: "speak", sk: "Kedysi to bolo inak.", en: "It was different in the old days." },
         {
           id: "build-rodina-bola-pre-mna",
           type: "build",
@@ -1639,6 +1639,7 @@ export const unit3: Unit = {
           answer: 0,
           why: "**Práve naopak!** contradicts firmly: quite the opposite. Áno, máte pravdu agrees.",
         },
+        { id: "speak-v-buducnosti-to-bude-inak", type: "speak", sk: "V budúcnosti to bude inak.", en: "It'll be different in the future." },
         {
           id: "fill-zeny-pracuju-preto",
           type: "fill",
@@ -1650,7 +1651,6 @@ export const unit3: Unit = {
           why: "The cause comes first, so the result follows **preto** (so). Pretože and lebo would bring a cause.",
           ref: "a2-u4-l13#grammar-lebo-preto",
         },
-        { id: "speak-v-buducnosti-to-bude-inak", type: "speak", sk: "V budúcnosti to bude inak.", en: "It'll be different in the future." },
         {
           id: "build-myslim-si-ze-muzi-budu-varit",
           type: "build",
@@ -1853,6 +1853,7 @@ export const unit3: Unit = {
           why: "Mali sme (we had) needs a noun as its object: **voľnosť**, the -osť noun from voľný.",
           ref: "b1-u3-detstvo#grammar-nouns-in-ost",
         },
+        { id: "speak-mali-sme-velku-volnost", type: "speak", sk: "Mali sme veľkú voľnosť.", en: "We had a lot of freedom." },
         {
           id: "fill-starsi-mali-zodpovednost",
           type: "fill",
@@ -1921,7 +1922,6 @@ export const unit3: Unit = {
             { sk: "rovnaký", en: "the same" },
           ],
         },
-        { id: "speak-mali-sme-velku-volnost", type: "speak", sk: "Mali sme veľkú voľnosť.", en: "We had a lot of freedom." },
         {
           id: "build-ako-dieta-som-bola",
           type: "build",
@@ -2039,6 +2039,7 @@ export const unit3: Unit = {
           why: "Prestať (to stop) takes the imperfective infinitive: prestaň **vysávať**.",
           ref: "b1-u3-hravali#grammar-zacat-prestat",
         },
+        { id: "speak-hravali-sme-sa-vonku", type: "speak", sk: "Hrávali sme sa vonku.", en: "We used to play outside." },
         {
           id: "fill-prestan-nechavat-riad",
           type: "fill",
@@ -2081,7 +2082,6 @@ export const unit3: Unit = {
           why: "Tomáš, a man, in the past: **navigoval**. Navigovať has no perfective, so the same verb tells the whole story.",
           ref: "b1-u3-hravali#grammar-zacat-prestat",
         },
-        { id: "speak-hravali-sme-sa-vonku", type: "speak", sk: "Hrávali sme sa vonku.", en: "We used to play outside." },
         {
           id: "build-kedysi-sme-chodievali-do-kina",
           type: "build",
@@ -2303,6 +2303,7 @@ export const unit3: Unit = {
           en: "The world has got faster.",
           note: "From **rýchly** (fast). Today **stačí jedno kliknutie** (one click is enough), and children **sa vyznajú** v počítačoch (know all about computers).",
         },
+        { id: "speak-svet-sa-zrychlil", type: "speak", sk: "Svet sa zrýchlil.", en: "The world has got faster." },
         {
           id: "choice-dnes-je-lepsie",
           type: "choice",
@@ -2334,7 +2335,6 @@ export const unit3: Unit = {
             { sk: "Stačí jedno kliknutie.", en: "One click is enough." },
           ],
         },
-        { id: "speak-svet-sa-zrychlil", type: "speak", sk: "Svet sa zrýchlil.", en: "The world has got faster." },
         {
           id: "build-vsetky-deti-chcu",
           type: "build",
@@ -2411,6 +2411,7 @@ export const unit3: Unit = {
           why: "It's about time: kedy + -koľvek = **kedykoľvek**, any time.",
           ref: "b1-u3-kolvek#grammar-kolvek",
         },
+        { id: "speak-zavolaj-mi-kedykolvek", type: "speak", sk: "Zavolaj mi kedykoľvek.", en: "Call me any time." },
         {
           id: "fill-s-kymkolvek",
           type: "fill",
@@ -2518,7 +2519,6 @@ export const unit3: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-zavolaj-mi-kedykolvek", type: "speak", sk: "Zavolaj mi kedykoľvek.", en: "Call me any time." },
         {
           id: "build-na-internete-najdes-cokolvek",
           type: "build",
@@ -2622,6 +2622,7 @@ export const unit3: Unit = {
           why: "S takes the instrumental plural: hosť → s **hosťami**.",
           ref: "b1-u3-mnozne#grammar-plural-object-or-with",
         },
+        { id: "speak-pridem-s-dvomi", type: "speak", sk: "Prídem s dvomi kolegyňami.", en: "I'll come with two colleagues." },
         {
           id: "choice-autom-or-s-autom",
           type: "choice",
@@ -2671,7 +2672,6 @@ export const unit3: Unit = {
             { wrong: "roky", right: "rokmi", why: "Pred takes the instrumental: pred dvomi **rokmi**." },
           ],
         },
-        { id: "speak-pridem-s-dvomi", type: "speak", sk: "Prídem s dvomi kolegyňami.", en: "I'll come with two colleagues." },
         {
           id: "build-pozval-aj-s-partnermi",
           type: "build",
@@ -2726,6 +2726,7 @@ export const unit3: Unit = {
           why: "Daj (put) is movement, kam?, so pod takes the accusative: pod **stromček**.",
           ref: "b1-u3-kam-kde#grammar-kam-kde-pod",
         },
+        { id: "speak-daj-darceky-pod", type: "speak", sk: "Daj darčeky pod stromček.", en: "Put the presents under the tree." },
         {
           id: "fill-darceky-su-pod",
           type: "fill",
@@ -2846,7 +2847,6 @@ export const unit3: Unit = {
           why: "Za + time (in a week) takes the accusative: za **týždeň**. Týždňom goes with pred: pred týždňom.",
           ref: "b1-u3-kam-kde#grammar-pred-za-time",
         },
-        { id: "speak-daj-darceky-pod", type: "speak", sk: "Daj darčeky pod stromček.", en: "Put the presents under the tree." },
         {
           id: "build-spoza-dveri-hudbu",
           type: "build",
@@ -2995,6 +2995,7 @@ export const unit3: Unit = {
           why: "Považovať za (to consider) takes the accusative: za **dobrý nápad**.",
           ref: "b1-u3-slovesa#grammar-za-medzi",
         },
+        { id: "speak-dakujem-za-pozvanie", type: "speak", sk: "Ďakujem za pozvanie.", en: "Thank you for the invitation." },
         {
           id: "grammar-nad-pred-s",
           type: "grammar",
@@ -3052,7 +3053,6 @@ export const unit3: Unit = {
             { wrong: "si", right: "sa", why: "It's **poradiť sa**, with sa." },
           ],
         },
-        { id: "speak-dakujem-za-pozvanie", type: "speak", sk: "Ďakujem za pozvanie.", en: "Thank you for the invitation." },
       ],
     },
     // Samko's ice hockey match: Lucia goes to watch with teta Mirka.
@@ -3167,6 +3167,7 @@ export const unit3: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-samko-dal-gol", type: "speak", sk: "Samko dal gól!", en: "Samko has scored!" },
         {
           id: "grammar-lyzovat-or-lyzovat-sa",
           type: "grammar",
@@ -3217,7 +3218,6 @@ export const unit3: Unit = {
             { sk: "finále", en: "final" },
           ],
         },
-        { id: "speak-samko-dal-gol", type: "speak", sk: "Samko dal gól!", en: "Samko has scored!" },
         {
           id: "build-hokej-dal-samkovi",
           type: "build",
@@ -3451,6 +3451,7 @@ export const unit3: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-co-sa-tu-deje", type: "speak", sk: "Čo sa tu deje?", en: "What's going on here?" },
         {
           id: "fill-samkovi-sa-dari",
           type: "fill",
@@ -3473,7 +3474,6 @@ export const unit3: Unit = {
           why: "Čudovať sa (to be surprised) always has **sa**.",
           ref: "b1-u3-sa-si#grammar-always-with-sa",
         },
-        { id: "speak-co-sa-tu-deje", type: "speak", sk: "Čo sa tu deje?", en: "What's going on here?" },
         {
           id: "build-snazil-sa-ale-prehral",
           type: "build",
@@ -3497,6 +3497,7 @@ export const unit3: Unit = {
           en: "That's not done.",
           note: "**patriť sa** = to be proper, only in the it form: **Patrí sa** pozdraviť. Without sa, patriť is to belong: Tá taška patrí mne.",
         },
+        { id: "speak-to-sa-nepatri", type: "speak", sk: "To sa nepatrí.", en: "That's not done." },
         {
           id: "slusny-a-zdvorily",
           type: "intro",
@@ -3647,7 +3648,6 @@ export const unit3: Unit = {
             { sk: "pravidlá slušného správania", en: "good manners" },
           ],
         },
-        { id: "speak-to-sa-nepatri", type: "speak", sk: "To sa nepatrí.", en: "That's not done." },
       ],
     },
     // Mr Hudák's invitation, what to wear, and he offers everyone ty.
@@ -3764,6 +3764,7 @@ export const unit3: Unit = {
             { wrong: "vykať", right: "tykať", why: "Vykať is saying vy. Saying ty is **tykať**." },
           ],
         },
+        { id: "speak-mozeme-si-tykat", type: "speak", sk: "Môžeme si tykať?", en: "Shall we say ty to each other?" },
         {
           id: "fill-rada-by-som-vas-pozvala",
           type: "fill",
@@ -3775,7 +3776,6 @@ export const unit3: Unit = {
           why: "Rada (a woman), so the conditional takes the -la form: by som vás **pozvala**.",
           ref: "a2-u4-l14#grammar-conditional-would",
         },
-        { id: "speak-mozeme-si-tykat", type: "speak", sk: "Môžeme si tykať?", en: "Shall we say ty to each other?" },
         {
           id: "build-uprednostnujem-pohodlie",
           type: "build",
@@ -3827,6 +3827,7 @@ export const unit3: Unit = {
           en: "What do you mean by that?",
           note: "Ask it when a remark sounds odd: Na **cudzinku** (for a foreigner) hovoríš **celkom** (quite) dobre. To vy: **Čo tým chcete povedať?**",
         },
+        { id: "speak-co-tym-chces-povedat", type: "speak", sk: "Čo tým chceš povedať?", en: "What do you mean by that?" },
         {
           id: "choice-na-cudzinku",
           type: "choice",
@@ -3932,7 +3933,6 @@ export const unit3: Unit = {
             { sk: "Inými slovami…", en: "In other words…" },
           ],
         },
-        { id: "speak-co-tym-chces-povedat", type: "speak", sk: "Čo tým chceš povedať?", en: "What do you mean by that?" },
         {
           id: "build-cas-su-peniaze",
           type: "build",
@@ -4140,6 +4140,7 @@ export const unit3: Unit = {
           why: "With no person, záleží na tom = it depends: **Záleží na tom**, kedy sa vrátim. Záleží mi na… is caring about something.",
           ref: "b1-u3-dublin#grammar-zalezi-mi-na",
         },
+        { id: "speak-na-com-ti-zalezi", type: "speak", sk: "Na čom ti záleží?", en: "What matters to you?" },
         {
           id: "cudovat-sa",
           type: "intro",
@@ -4157,7 +4158,6 @@ export const unit3: Unit = {
           en: "Lucia was surprised when she heard that the Irish eat turkey at Christmas.",
           why: "Lucia (ona), once, in the past: **začudovala** sa, the perfective of čudovať sa.",
         },
-        { id: "speak-na-com-ti-zalezi", type: "speak", sk: "Na čom ti záleží?", en: "What matters to you?" },
         {
           id: "build-na-com-ti-najviac-zalezi",
           type: "build",
@@ -4295,6 +4295,7 @@ export const unit3: Unit = {
           en: "The whole family is delighted with the dog.",
           why: "Mať radosť z niečoho (to be delighted with) needs the noun: **radosť**.",
         },
+        { id: "speak-sarah-je-nadsena", type: "speak", sk: "Sarah je nadšená!", en: "Sarah is thrilled!" },
         {
           id: "choice-liam-sklamany",
           type: "choice",
@@ -4329,7 +4330,6 @@ export const unit3: Unit = {
             { sk: "závidieť", en: "to envy" },
           ],
         },
-        { id: "speak-sarah-je-nadsena", type: "speak", sk: "Sarah je nadšená!", en: "Sarah is thrilled!" },
         {
           id: "build-na-dialku-sa-nemozem",
           type: "build",
@@ -4498,6 +4498,7 @@ export const unit3: Unit = {
           why: "A woman speaking: keby som bola **vedela**, with the -la form.",
           ref: "b1-u3-keby#grammar-keby-sme-boli-vedeli",
         },
+        { id: "speak-to-bola-katastrofa", type: "speak", sk: "To bola katastrofa!", en: "It was a disaster!" },
         {
           id: "fill-chodievali-sme-k-babke",
           type: "fill",
@@ -4585,7 +4586,6 @@ export const unit3: Unit = {
           why: "**Nezáleží mi na tom** = it doesn't matter to me. Záleží na tom is it depends; záleží mi na tom, I care about it.",
           ref: "b1-u3-dublin#grammar-zalezi-mi-na",
         },
-        { id: "speak-to-bola-katastrofa", type: "speak", sk: "To bola katastrofa!", en: "It was a disaster!" },
         {
           id: "build-nechaj-to-dam-to",
           type: "build",

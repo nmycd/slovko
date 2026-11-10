@@ -105,6 +105,7 @@ export const unit4: Unit = {
             { sk: "Šťastnú cestu!", en: "Have a good trip!" },
           ],
         },
+        { id: "speak-dakujeme-za-vsetko", type: "speak", sk: "Ďakujeme za všetko!", en: "Thank you for everything!" },
         {
           id: "cestovny-poriadok",
           type: "intro",
@@ -194,7 +195,6 @@ export const unit4: Unit = {
           answers: ["The journey by IC takes two hours."],
           distractors: ["minutes", "bus"],
         },
-        { id: "speak-dakujeme-za-vsetko", type: "speak", sk: "Ďakujeme za všetko!", en: "Thank you for everything!" },
       ],
     },
     {
@@ -250,6 +250,7 @@ export const unit4: Unit = {
           en: "student ticket",
           note: "The clerk asks: **Máte študentský preukaz?** (a student card). A full fare is a **celý** lístok, a half fare for children a **polovičný** lístok.",
         },
+        { id: "speak-jeden-studentsky-listok", type: "speak", sk: "Jeden študentský lístok, prosím.", en: "One student ticket, please." },
         {
           id: "fill-jeden-cely-a",
           type: "fill",
@@ -359,7 +360,6 @@ export const unit4: Unit = {
             { wrong: "okno", right: "okne", why: "**Pri** (by, next to) takes the locative: pri okn**e**." },
           ],
         },
-        { id: "speak-jeden-studentsky-listok", type: "speak", sk: "Jeden študentský lístok, prosím.", en: "One student ticket, please." },
       ],
     },
     {
@@ -446,6 +446,7 @@ export const unit4: Unit = {
             { wrong: "si", right: "ste", why: "Emma is asking a stranger, vy, so it's by **ste**. By si is for a friend." },
           ],
         },
+        { id: "speak-prepacte-mate-tu", type: "speak", sk: "Prepáčte, máte tu voľné?", en: "Excuse me, is this seat free?" },
         {
           id: "fill-mozem-otvorit-okno",
           type: "fill",
@@ -517,7 +518,6 @@ export const unit4: Unit = {
           answers: ["Lucia forgot her student card in Žilina."],
           distractors: ["ticket", "Bratislava"],
         },
-        { id: "speak-prepacte-mate-tu", type: "speak", sk: "Prepáčte, máte tu voľné?", en: "Excuse me, is this seat free?" },
       ],
     },
     {
@@ -617,6 +617,7 @@ export const unit4: Unit = {
             { wrong: "so", right: "s", why: "**So** is only for words that start with s, z, š or ž (so syrom). Before Emmou it's just **s**." },
           ],
         },
+        { id: "speak-mozem-platit-kartou", type: "speak", sk: "Môžem platiť kartou?", en: "Can I pay by card?" },
         {
           id: "v-hotovosti",
           type: "intro",
@@ -691,7 +692,6 @@ export const unit4: Unit = {
           answers: ["Tomáš is writing with a pencil, not a pen."],
           distractors: ["by", "pens"],
         },
-        { id: "speak-mozem-platit-kartou", type: "speak", sk: "Môžem platiť kartou?", en: "Can I pay by card?" },
       ],
     },
     {
@@ -771,6 +771,7 @@ export const unit4: Unit = {
           why: "He's asking how she'll pay, and with no cash she answers with the means: **kartou** (by card).",
           ref: "a2-u4-l4#grammar-instrumental-means",
         },
+        { id: "speak-na-hlavnu-stanicu", type: "speak", sk: "Na hlavnú stanicu, prosím.", en: "To the main station, please." },
         {
           id: "ja-to-zaplatim",
           type: "intro",
@@ -843,7 +844,6 @@ export const unit4: Unit = {
           optionsLang: "en",
           answer: 1,
         },
-        { id: "speak-na-hlavnu-stanicu", type: "speak", sk: "Na hlavnú stanicu, prosím.", en: "To the main station, please." },
       ],
     },
     {
@@ -997,6 +997,7 @@ export const unit4: Unit = {
           en: "What name should the ticket be in?",
           note: "Asked for any booking. Short: **Na aké meno?**",
         },
+        { id: "speak-na-ake-meno", type: "speak", sk: "Na aké meno bude letenka?", en: "What name should the ticket be in?" },
         {
           id: "odlet-a-prilet",
           type: "intro",
@@ -1067,7 +1068,6 @@ export const unit4: Unit = {
             { wrong: "lístok", right: "letenku", why: "A ticket for a plane is a **letenka**, here as the object: letenk**u**. Lístok is for trains and buses." },
           ],
         },
-        { id: "speak-na-ake-meno", type: "speak", sk: "Na aké meno bude letenka?", en: "What name should the ticket be in?" },
       ],
     },
     {
@@ -1200,6 +1200,7 @@ export const unit4: Unit = {
           en: "Have a pleasant flight!",
           note: "What the check-in staff or a friend wish you. On a train or a bus: Šťastnú cestu!",
         },
+        { id: "speak-prijemny-let", type: "speak", sk: "Príjemný let!", en: "Have a pleasant flight!" },
         {
           id: "choice-letuska-hovori",
           type: "choice",
@@ -1238,7 +1239,6 @@ export const unit4: Unit = {
           answers: ["Emma is waiting in the departures hall."],
           distractors: ["arrivals", "plane"],
         },
-        { id: "speak-prijemny-let", type: "speak", sk: "Príjemný let!", en: "Have a pleasant flight!" },
       ],
     },
     {
@@ -1329,6 +1329,7 @@ export const unit4: Unit = {
           why: "It says how she speaks, so it's the adverb of dobrý: **dobre**.",
           ref: "a2-u4-l8#grammar-adverbs-o-e",
         },
+        { id: "speak-cestujeme-pohodlne-a", type: "speak", sk: "Cestujeme pohodlne a lacno.", en: "We travel comfortably and cheaply." },
         {
           id: "fill-moj-kufor-je",
           type: "fill",
@@ -1414,7 +1415,6 @@ export const unit4: Unit = {
           why: "It says how the train goes, so it's the adverb, with **-y**: pomal**y**. Pomalý goes with a noun: pomalý vlak.",
           ref: "a2-u4-l8#grammar-adverbs-y-soft-n",
         },
-        { id: "speak-cestujeme-pohodlne-a", type: "speak", sk: "Cestujeme pohodlne a lacno.", en: "We travel comfortably and cheaply." },
       ],
     },
     {
@@ -1529,6 +1529,7 @@ export const unit4: Unit = {
           why: "Dobre is irregular: dobre → **lepšie**. There's no dobrejšie, and lepší is the adjective.",
           ref: "a2-u4-l9#grammar-irregular-adverbs",
         },
+        { id: "speak-vlakom-je-to", type: "speak", sk: "Vlakom je to najpohodlnejšie.", en: "By train is the most comfortable." },
         {
           id: "build-najradsej-cestujem-vlakom",
           type: "build",
@@ -1593,7 +1594,6 @@ export const unit4: Unit = {
           answers: ["The worst thing is waiting at the airport."],
           distractors: ["best", "station"],
         },
-        { id: "speak-vlakom-je-to", type: "speak", sk: "Vlakom je to najpohodlnejšie.", en: "By train is the most comfortable." },
       ],
     },
     {
@@ -1718,6 +1718,7 @@ export const unit4: Unit = {
           optionsLang: "en",
           answer: 2,
         },
+        { id: "speak-urcite-pridem-nacas", type: "speak", sk: "Určite prídem načas!", en: "I'll definitely be on time!" },
         {
           id: "build-vlak-pride-nacas",
           type: "build",
@@ -1761,7 +1762,6 @@ export const unit4: Unit = {
           answers: ["Tomorrow I have to get up early.", "I have to get up early tomorrow."],
           distractors: ["late", "today"],
         },
-        { id: "speak-urcite-pridem-nacas", type: "speak", sk: "Určite prídem načas!", en: "I'll definitely be on time!" },
       ],
     },
     {
@@ -1930,6 +1930,7 @@ export const unit4: Unit = {
             { wrong: "Košice", right: "Košiciach", why: "Košice is plural, and living there is the locative: v Košic**iach**." },
           ],
         },
+        { id: "speak-to-je-vlak", type: "speak", sk: "To je vlak, ktorý mešká.", en: "That's the train that's late." },
         {
           id: "choice-letusky-nemaju-rady",
           type: "choice",
@@ -2043,7 +2044,6 @@ export const unit4: Unit = {
           answers: ["The suitcase I was looking for is in the compartment."],
           distractors: ["station", "found"],
         },
-        { id: "speak-to-je-vlak", type: "speak", sk: "To je vlak, ktorý mešká.", en: "That's the train that's late." },
       ],
     },
     {
@@ -2136,6 +2136,7 @@ export const unit4: Unit = {
           why: "**Na** + where? takes the locative, and after k the ending is **-u**: na notebook**u**.",
           ref: "u8-l5#grammar-masculine-nouns-v",
         },
+        { id: "speak-vacsinou-pracujem-z", type: "speak", sk: "Väčšinou pracujem z domu.", en: "Most days I work from home." },
         {
           id: "choice-cesta-ic-ckom",
           type: "choice",
@@ -2216,7 +2217,6 @@ export const unit4: Unit = {
             { sk: "pracovať z domu", en: "to work from home" },
           ],
         },
-        { id: "speak-vacsinou-pracujem-z", type: "speak", sk: "Väčšinou pracujem z domu.", en: "Most days I work from home." },
       ],
     },
     {
@@ -2350,6 +2350,7 @@ export const unit4: Unit = {
             { wrong: "taxík", right: "taxíkom", why: "How you go takes the instrumental: taxík**om**." },
           ],
         },
+        { id: "speak-prepac-vlak-meska", type: "speak", sk: "Prepáč, vlak mešká, preto meškám.", en: "Sorry, the train's late, so I'm late." },
         {
           id: "build-emma-je-unavena",
           type: "build",
@@ -2418,7 +2419,6 @@ export const unit4: Unit = {
           why: "Getting up early is the result of living far away, so it's **preto** (so).",
           ref: "a2-u4-l13#grammar-lebo-preto",
         },
-        { id: "speak-prepac-vlak-meska", type: "speak", sk: "Prepáč, vlak mešká, preto meškám.", en: "Sorry, the train's late, so I'm late." },
       ],
     },
     {
@@ -2536,6 +2536,7 @@ export const unit4: Unit = {
           why: "To a stranger, use vy, and the conditional makes it softer: **Mohli by ste**…? Môžeš and pomôžeš are ty forms, for friends.",
           ref: "a2-u4-l14#grammar-polite-requests-wishes",
         },
+        { id: "speak-chcela-by-som", type: "speak", sk: "Chcela by som kávu, prosím.", en: "I'd like a coffee, please." },
         {
           id: "fill-priniesli-by-ste",
           type: "fill",
@@ -2604,7 +2605,6 @@ export const unit4: Unit = {
           answers: ["I'd have tea with lemon."],
           distractors: ["coffee", "had"],
         },
-        { id: "speak-chcela-by-som", type: "speak", sk: "Chcela by som kávu, prosím.", en: "I'd like a coffee, please." },
       ],
     },
     {
@@ -2648,6 +2648,7 @@ export const unit4: Unit = {
           why: "A suggestion for us: the past form with -li + **by sme**: **Mohli** by sme. Môžeme is plain can, and mohla is one woman.",
           ref: "a2-u4-l15#grammar-suggestions-advice",
         },
+        { id: "speak-mohli-by-sme", type: "speak", sk: "Mohli by sme ísť spolu.", en: "We could go together." },
         {
           id: "choice-mala-by-si",
           type: "choice",
@@ -2776,7 +2777,6 @@ export const unit4: Unit = {
           answers: ["If I were you, I'd go by train."],
           distractors: ["plane", "went"],
         },
-        { id: "speak-mohli-by-sme", type: "speak", sk: "Mohli by sme ísť spolu.", en: "We could go together." },
       ],
     },
     {
@@ -2888,6 +2888,7 @@ export const unit4: Unit = {
           why: "Keby already contains by, so don't add another: keby **som**. The other half needs by: prišla **by som**.",
           ref: "a2-u4-l16#grammar-keby-if",
         },
+        { id: "speak-keby-som-mala", type: "speak", sk: "Keby som mala čas, prišla by som.", en: "If I had time, I'd come." },
         {
           id: "build-co-by-ste",
           type: "build",
@@ -2930,7 +2931,6 @@ export const unit4: Unit = {
           why: "With my, the past form ends in **-li**: **išli** by sme.",
           ref: "a2-u4-l16#grammar-keby-if",
         },
-        { id: "speak-keby-som-mala", type: "speak", sk: "Keby som mala čas, prišla by som.", en: "If I had time, I'd come." },
       ],
     },
     {
@@ -3107,6 +3107,7 @@ export const unit4: Unit = {
           otherGender: { sk: "Mal som smolu.", gender: "m" },
           note: "**smola** = bad luck. The opposite: Mala som šťastie. = I was lucky.",
         },
+        { id: "speak-no-co-uz", type: "speak", sk: "No čo už, mala som smolu.", en: "Oh well, I was unlucky." },
         {
           id: "co-ti-je",
           type: "intro",
@@ -3171,7 +3172,6 @@ export const unit4: Unit = {
           answers: ["Emma left on Thursday and arrived on Monday."],
           distractors: ["Tuesday", "flew"],
         },
-        { id: "speak-no-co-uz", type: "speak", sk: "No čo už, mala som smolu.", en: "Oh well, I was unlucky." },
       ],
     },
     {
@@ -3333,6 +3333,7 @@ export const unit4: Unit = {
             { wrong: "meškal", right: "meškalo", why: "Lietadlo is neuter, so the past form ends in **-lo**: meška**lo**." },
           ],
         },
+        { id: "speak-pomohli-by-ste", type: "speak", sk: "Pomohli by ste mi s kufrom?", en: "Could you help me with my suitcase?" },
         {
           id: "choice-kedy-by-si",
           type: "choice",
@@ -3411,7 +3412,6 @@ export const unit4: Unit = {
           answers: ["Emma waited two hours in the waiting hall."],
           distractors: ["minutes", "station"],
         },
-        { id: "speak-pomohli-by-ste", type: "speak", sk: "Pomohli by ste mi s kufrom?", en: "Could you help me with my suitcase?" },
       ],
     },
   ],

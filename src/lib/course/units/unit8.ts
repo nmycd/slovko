@@ -112,6 +112,7 @@ export const unit8: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
+        { id: "speak-dnes-mam-poradu", type: "speak", sk: "Dnes mám poradu.", en: "I have a meeting today." },
         {
           id: "build-firma-hlada-noveho",
           type: "build",
@@ -156,7 +157,6 @@ export const unit8: Unit = {
           answers: ["The job interview is at nine.", "The interview is at nine."],
           distractors: ["ten", "meeting"],
         },
-        { id: "speak-dnes-mam-poradu", type: "speak", sk: "Dnes mám poradu.", en: "I have a meeting today." },
       ],
     },
     {
@@ -300,6 +300,7 @@ export const unit8: Unit = {
             { sk: "v decembri", en: "in December" },
           ],
         },
+        { id: "speak-v-pondelok-mam", type: "speak", sk: "V pondelok mám poradu.", en: "I have a meeting on Monday." },
         {
           id: "fill-lucia-ma-narodeniny",
           type: "fill",
@@ -346,7 +347,6 @@ export const unit8: Unit = {
           ],
           distractors: ["summer", "Slovakia"],
         },
-        { id: "speak-v-pondelok-mam", type: "speak", sk: "V pondelok mám poradu.", en: "I have a meeting on Monday." },
       ],
     },
     {
@@ -468,6 +468,7 @@ export const unit8: Unit = {
           why: "**Ktorého** asks for an ordinal in its date form, like prvého or piateho mája, so it asks for the date, not the day or the time.",
           ref: "u8-l3#grammar-ordinal-numbers-dates",
         },
+        { id: "speak-ktoreho-je-dnes", type: "speak", sk: "Ktorého je dnes?", en: "What's the date today?" },
         {
           id: "fill-dnes-je-piateho",
           type: "fill",
@@ -583,7 +584,6 @@ export const unit8: Unit = {
           why: "In 21st, 22nd… both parts take the date form: dvadsiateho **druhého**. Druhý is the plain ordinal, and dva is just “two”.",
           ref: "u8-l3#grammar-when-were-you",
         },
-        { id: "speak-ktoreho-je-dnes", type: "speak", sk: "Ktorého je dnes?", en: "What's the date today?" },
       ],
     },
     {
@@ -686,6 +686,7 @@ export const unit8: Unit = {
           why: "Hundreds join the number and **sto** into one word: tri**sto**. Tridsať is 30, trinásť 13.",
           ref: "u8-rok#grammar-hundreds-thousands",
         },
+        { id: "speak-mam-narodeniny-v", type: "speak", sk: "Mám narodeniny v lete.", en: "My birthday is in summer." },
         {
           id: "choice-dvetisicdvadsatsest",
           type: "choice",
@@ -719,7 +720,6 @@ export const unit8: Unit = {
           en: "Christmas is in winter.",
           why: "Summer and winter take **v**: v lete, v zime. Na is for spring and autumn: na jar, na jeseň.",
         },
-        { id: "speak-mam-narodeniny-v", type: "speak", sk: "Mám narodeniny v lete.", en: "My birthday is in summer." },
       ],
     },
     {
@@ -878,6 +878,7 @@ export const unit8: Unit = {
             { sk: "nikdy", en: "never" },
           ],
         },
+        { id: "speak-nikdy-nemeskam", type: "speak", sk: "Nikdy nemeškám.", en: "I'm never late." },
         {
           id: "fill-marek-doma-nikdy",
           type: "fill",
@@ -920,7 +921,6 @@ export const unit8: Unit = {
           answers: ["Lucia usually gets up at seven."],
           distractors: ["never", "eight"],
         },
-        { id: "speak-nikdy-nemeskam", type: "speak", sk: "Nikdy nemeškám.", en: "I'm never late." },
       ],
     },
     {
@@ -1069,6 +1069,7 @@ export const unit8: Unit = {
           why: "Izba is feminine, so in the locative its adjective ends in **-ej**: mal**ej**. Malom is for masculine and neuter nouns; malá is the basic form.",
           ref: "u8-l5#grammar-adjectives-locative",
         },
+        { id: "speak-som-v-praci", type: "speak", sk: "Som v práci.", en: "I'm at work." },
         {
           id: "fill-lucia-chce-pracovat",
           type: "fill",
@@ -1110,7 +1111,6 @@ export const unit8: Unit = {
           why: "Slovensko takes **na** (learn it as a set phrase), and in the locative -ko becomes **-ku**: Slovensk**u**, not Slovenske.",
           ref: "u8-l5#grammar-where-locative-case",
         },
-        { id: "speak-som-v-praci", type: "speak", sk: "Som v práci.", en: "I'm at work." },
       ],
     },
     {
@@ -1226,6 +1226,7 @@ export const unit8: Unit = {
           answers: ["Tomáš is sitting by the window.", "Tomáš is sitting next to the window.", "Tomáš sits by the window."],
           distractors: ["table", "after"],
         },
+        { id: "speak-mozem-sediet-pri", type: "speak", sk: "Môžem sedieť pri okne?", en: "Can I sit by the window?" },
         {
           id: "match-o-mne",
           type: "match",
@@ -1272,7 +1273,6 @@ export const unit8: Unit = {
           why: "**Nej** is ona after a preposition: v nej = in it, in the firma just mentioned. The office is what you have there, and “in me” would be vo mne.",
           ref: "u8-l6#grammar-pronouns-o-mne",
         },
-        { id: "speak-mozem-sediet-pri", type: "speak", sk: "Môžem sedieť pri okne?", en: "Can I sit by the window?" },
       ],
     },
     {
@@ -1380,6 +1380,7 @@ export const unit8: Unit = {
           why: "In the locative plural, adjectives end in **-ých**: star**ých**. Staré is the subject form, starom is for one masculine or neuter thing.",
           ref: "u8-mnozne#grammar-locative-plural",
         },
+        { id: "speak-byvame-na-internatoch", type: "speak", sk: "Bývame na internátoch.", en: "We live in dormitories." },
         {
           id: "choice-na-uliciach",
           type: "choice",
@@ -1422,7 +1423,6 @@ export const unit8: Unit = {
           answers: ["There are no big shops in small towns.", "In small towns there are no big shops."],
           distractors: ["villages", "cheap"],
         },
-        { id: "speak-byvame-na-internatoch", type: "speak", sk: "Bývame na internátoch.", en: "We live in dormitories." },
       ],
     },
     // Written practice: memorize rounds (four words at a time, dealt from the cards

@@ -81,6 +81,7 @@ export const unit2: Unit = {
           en: "What kind of property are you interested in?",
           note: "**nehnuteľnosť** = property: a flat, a house or land. **mať záujem o** + the object form = to be interested in. Politer still: O akú nehnuteľnosť **by ste mali** záujem?",
         },
+        { id: "speak-mam-zaujem-o-byt", type: "speak", sk: "Mám záujem o byt na predaj.", en: "I'm interested in a flat for sale." },
         {
           id: "fill-mam-zaujem-o",
           type: "fill",
@@ -173,7 +174,6 @@ export const unit2: Unit = {
           ],
         },
         { id: "listen-zaujala-ma-vasa", type: "listen", sk: "Zaujala ma vaša ponuka.", en: "Your offer caught my interest." },
-        { id: "speak-mam-zaujem-o-byt", type: "speak", sk: "Mám záujem o byt na predaj.", en: "I'm interested in a flat for sale." },
         {
           id: "fill-zaujali-ste-ma-svojou",
           type: "fill",
@@ -256,6 +256,7 @@ export const unit2: Unit = {
           why: "**Záležať na** takes the locative; for vy that's **vás**: záleží na vás. Vami goes with s.",
           ref: "u8-l6#grammar-pronouns-o-mne",
         },
+        { id: "speak-vyhodou-je-velka", type: "speak", sk: "Výhodou je veľká záhrada.", en: "The advantage is the big garden." },
         {
           id: "porovnatelny",
           type: "intro",
@@ -317,7 +318,6 @@ export const unit2: Unit = {
           why: "Tomáš gives a reason, so it's **lebo** (because). Ale would need a contrast, and aby a purpose.",
           ref: "a2-u4-l13#grammar-lebo-preto",
         },
-        { id: "speak-vyhodou-je-velka", type: "speak", sk: "Výhodou je veľká záhrada.", en: "The advantage is the big garden." },
         {
           id: "build-starsi-byt-potrebuje",
           type: "build",
@@ -416,6 +416,7 @@ export const unit2: Unit = {
           en: "The monthly housing costs are about 150 euros.",
           why: "**Na** + the object form says what the money is for: náklady na **bývanie**. Bývanie is neuter, so it doesn't change.",
         },
+        { id: "speak-byt-ma-lodziu-orientovanu", type: "speak", sk: "Byt má lodžiu orientovanú na juh.", en: "The flat has a south-facing loggia." },
         {
           id: "match-trojizbovy-byt",
           type: "match",
@@ -496,7 +497,6 @@ export const unit2: Unit = {
           why: "After **dve** (two), the plural: kúpeľňa → dve **kúpeľne**, like dve ulice.",
           ref: "u4-l5#grammar-two-three-four",
         },
-        { id: "speak-byt-ma-lodziu-orientovanu", type: "speak", sk: "Byt má lodžiu orientovanú na juh.", en: "The flat has a south-facing loggia." },
         {
           id: "build-garsonka-v-centre",
           type: "build",
@@ -531,6 +531,7 @@ export const unit2: Unit = {
           en: "When would suit you?",
           note: "You know **Vyhovuje ti to?** from A2: vyhovovať + the to-whom form = to suit. Here it's polite and in the conditional. The answer can be **Čím skôr, tým lepšie.** = The sooner, the better.",
         },
+        { id: "speak-kedy-by-vam-to", type: "speak", sk: "Kedy by vám to vyhovovalo?", en: "When would suit you?" },
         {
           id: "choice-kedy-by-ste-chceli",
           type: "choice",
@@ -630,7 +631,6 @@ export const unit2: Unit = {
             { sk: "vyhovovať", en: "to suit" },
           ],
         },
-        { id: "speak-kedy-by-vam-to", type: "speak", sk: "Kedy by vám to vyhovovalo?", en: "When would suit you?" },
         {
           id: "build-emma-a-lucia-sa-pridali",
           type: "build",
@@ -820,6 +820,7 @@ export const unit2: Unit = {
           why: "**Na** saying where takes the locative: na druhej **strane**, like na jednej strane.",
           ref: "u8-l5#grammar-where-locative-case",
         },
+        { id: "speak-suhlasim-je-to", type: "speak", sk: "Súhlasím, je to výborný nápad.", en: "I agree, it's an excellent idea." },
         {
           id: "to-stale-plati",
           type: "intro",
@@ -864,7 +865,6 @@ export const unit2: Unit = {
           why: "Pani Bednárová is someone you call **vy**, so not s tebou, and **Prepáčte, ale…** softens it. Mám toho po krk would be rude.",
           ref: "u1-l4#grammar-two-ways-say",
         },
-        { id: "speak-suhlasim-je-to", type: "speak", sk: "Súhlasím, je to výborný nápad.", en: "I agree, it's an excellent idea." },
         {
           id: "build-uz-ma-nebavi-platit",
           type: "build",
@@ -932,6 +932,7 @@ export const unit2: Unit = {
           why: "You want Emma to advise **you**: poradiť + the to-whom form, **mi**, with no sa.",
           ref: "b1-u2-l6#grammar-radit-or-radit-sa",
         },
+        { id: "speak-porad-mi-prosim", type: "speak", sk: "Poraď mi, prosím.", en: "Give me some advice, please." },
         {
           id: "fill-tomas-sa-chce",
           type: "fill",
@@ -1052,7 +1053,6 @@ export const unit2: Unit = {
             { wrong: "vy", right: "vami", why: "**S** takes the with form: s **vami**." },
           ],
         },
-        { id: "speak-porad-mi-prosim", type: "speak", sk: "Poraď mi, prosím.", en: "Give me some advice, please." },
       ],
     },
     // Tomáš talks money with Marek, then asks the bank about a mortgage.
@@ -1136,6 +1136,7 @@ export const unit2: Unit = {
           why: "**Šetriť na** (save up for) points to a goal, so na takes the object form: na **byt**. Na byte would be where.",
           ref: "u5-l4#grammar-na-accusative",
         },
+        { id: "speak-sporim-na-vlastny-byt", type: "speak", sk: "Sporím na vlastný byt.", en: "I'm saving for a flat of my own." },
         {
           id: "investovat",
           type: "intro",
@@ -1209,7 +1210,6 @@ export const unit2: Unit = {
             { wrong: "banku", right: "banke", why: "Sending **to** someone takes the to-whom form: banka → **banke**." },
           ],
         },
-        { id: "speak-sporim-na-vlastny-byt", type: "speak", sk: "Sporím na vlastný byt.", en: "I'm saving for a flat of my own." },
         {
           id: "build-ked-tomas-splati",
           type: "build",
@@ -1320,6 +1320,7 @@ export const unit2: Unit = {
           why: "A condition is something you want to happen, so it's **aby** + the past form: aby byt **mal**…",
           ref: "b1-u2-l8#grammar-aby-wishes-conditions",
         },
+        { id: "speak-mojou-podmienkou-je", type: "speak", sk: "Mojou podmienkou je, aby mal výťah.", en: "My condition is that it has a lift." },
         {
           id: "fill-mojou-podmienkou-nebol",
           type: "fill",
@@ -1380,7 +1381,6 @@ export const unit2: Unit = {
             { wrong: "byt", right: "byte", why: "**Vo** saying where takes the locative: vo svojom **byte**." },
           ],
         },
-        { id: "speak-mojou-podmienkou-je", type: "speak", sk: "Mojou podmienkou je, aby mal výťah.", en: "My condition is that it has a lift." },
         {
           id: "build-nechcela-by-som-byvat",
           type: "build",
@@ -1541,6 +1541,7 @@ export const unit2: Unit = {
           why: "After **dve**, the plural, and words like morča add **-at-**: dve **morčatá**, like dievčatá.",
           ref: "u4-l5#grammar-two-three-four",
         },
+        { id: "speak-byvame-v-paneliaku", type: "speak", sk: "Bývame v paneláku na sídlisku.", en: "We live in a block of flats on a housing estate." },
         {
           id: "korytnacka-a-had",
           type: "intro",
@@ -1584,7 +1585,6 @@ export const unit2: Unit = {
             { wrong: "naše", right: "našom", why: "**Na** saying where takes the locative: na **našom** sídlisku." },
           ],
         },
-        { id: "speak-byvame-v-paneliaku", type: "speak", sk: "Bývame v paneláku na sídlisku.", en: "We live in a block of flats on a housing estate." },
         {
           id: "build-korytnacka-a-rybicky",
           type: "build",
@@ -1686,6 +1686,7 @@ export const unit2: Unit = {
           why: "From five up, the genitive plural: sliepka → desať **sliepok**. With dve it's the plural you know: dve kačky.",
           ref: "a2-u5-l16#grammar-from-five-up",
         },
+        { id: "speak-na-dedine-je-pokoj", type: "speak", sk: "Na dedine je pokoj.", en: "It's peaceful in the village." },
         {
           id: "ovocny-strom",
           type: "intro",
@@ -1745,7 +1746,6 @@ export const unit2: Unit = {
             { wrong: "strecha", right: "strechu", why: "The roof is what they repaired, the object: strecha → **strechu**." },
           ],
         },
-        { id: "speak-na-dedine-je-pokoj", type: "speak", sk: "Na dedine je pokoj.", en: "It's peaceful in the village." },
         {
           id: "build-za-dedinou-su-polia",
           type: "build",
@@ -1958,6 +1958,7 @@ export const unit2: Unit = {
           why: "Before -ka, h changes to **ž**: kniha → kni**ž**ka. You hear š, but you write ž.",
           ref: "b1-u2-l11#grammar-diminutive-sound-changes",
         },
+        { id: "speak-mame-maly-domcek", type: "speak", sk: "Máme malý domček so záhradkou.", en: "We have a little house with a little garden." },
         {
           id: "fill-samkova-rucka-je",
           type: "fill",
@@ -2023,7 +2024,6 @@ export const unit2: Unit = {
             { sk: "slniečko", en: "the (dear) sun" },
           ],
         },
-        { id: "speak-mame-maly-domcek", type: "speak", sk: "Máme malý domček so záhradkou.", en: "We have a little house with a little garden." },
         {
           id: "build-samko-sa-hra",
           type: "build",
@@ -2137,6 +2137,7 @@ export const unit2: Unit = {
           why: "**Vedieť o** (to know of) takes the locative, like hovoriť o: o nejakom lacnom **byte**.",
           ref: "u8-l6#grammar-o-po-pri",
         },
+        { id: "speak-stahujem-sa-v-januari", type: "speak", sk: "Sťahujem sa v januári.", en: "I'm moving in January." },
         {
           id: "choice-prenajimatel-mi-vrati",
           type: "choice",
@@ -2190,7 +2191,6 @@ export const unit2: Unit = {
           answer: 0,
           why: "**Čím** + a comparative, **tým** + a comparative = the more…, the less…",
         },
-        { id: "speak-stahujem-sa-v-januari", type: "speak", sk: "Sťahujem sa v januári.", en: "I'm moving in January." },
         {
           id: "build-marek-a-veronika-budu",
           type: "build",
@@ -2232,6 +2232,7 @@ export const unit2: Unit = {
           answer: 0,
           why: "A dripping tap is a job for the **inštalatér**: as the object, inštalatér**a**.",
         },
+        { id: "speak-kvapka-kohutik-v", type: "speak", sk: "Kvapká kohútik v kúpeľni.", en: "The bathroom tap is dripping." },
         {
           id: "upchal-sa-odtok",
           type: "intro",
@@ -2355,7 +2356,6 @@ export const unit2: Unit = {
           why: "One repair, finished, in the future: the perfective's present form, **opraví**.",
           ref: "a2-u7-l3#grammar-perfective-no-present",
         },
-        { id: "speak-kvapka-kohutik-v", type: "speak", sk: "Kvapká kohútik v kúpeľni.", en: "The bathroom tap is dripping." },
         {
           id: "build-instalater-zajtra-opravi",
           type: "build",
@@ -2543,6 +2543,7 @@ export const unit2: Unit = {
           why: "The subject is **zápchy**, more than one, so the oni form: **lezú**.",
           ref: "u2-l4#grammar-verbs-ending-each",
         },
+        { id: "speak-mesto-mi-lezie", type: "speak", sk: "Mesto mi lezie na nervy.", en: "Town gets on my nerves." },
         {
           id: "kompromis",
           type: "intro",
@@ -2607,7 +2608,6 @@ export const unit2: Unit = {
           why: "Tomáš is a friend, so **s tebou**; Lucia gives a reason (na dedine je pokoj) and a middle way, a **kompromis**. The others agree, or say vy and give no reason.",
           ref: "u1-l4#grammar-two-ways-say",
         },
-        { id: "speak-mesto-mi-lezie", type: "speak", sk: "Mesto mi lezie na nervy.", en: "Town gets on my nerves." },
         {
           id: "build-na-jednej-strane-je-tu",
           type: "build",
@@ -2748,6 +2748,7 @@ export const unit2: Unit = {
           why: "**Sen** drops its e and takes the with form after je: mojím **snom**.",
           ref: "b1-u2-l15#grammar-mojim-snom-je",
         },
+        { id: "speak-mojim-snom-je", type: "speak", sk: "Mojím snom je domček pri mori.", en: "My dream is a little house by the sea." },
         {
           id: "build-mojim-snom-je-vlastny",
           type: "build",
@@ -2784,7 +2785,6 @@ export const unit2: Unit = {
           why: "**Dilema** is feminine and, after je, takes the with form: mojou **dilemou**.",
           ref: "b1-u2-l15#grammar-mojim-snom-je",
         },
-        { id: "speak-mojim-snom-je", type: "speak", sk: "Mojím snom je domček pri mori.", en: "My dream is a little house by the sea." },
         {
           id: "build-najvacsim-problemom",
           type: "build",
@@ -2916,6 +2916,7 @@ export const unit2: Unit = {
           why: "Both halves need a comparative: skôr (sooner), **lepšie** (better).",
           ref: "b1-u2-l16#grammar-cim-tym",
         },
+        { id: "speak-cim-skor-tym-lepsie", type: "speak", sk: "Čím skôr, tým lepšie.", en: "The sooner, the better." },
         {
           id: "fill-zavolajte-instalatera-co",
           type: "fill",
@@ -2947,7 +2948,6 @@ export const unit2: Unit = {
           distractors: ["drahý", "ako"],
           traps: [{ wrong: "drahý", right: "drahšie", why: "Both halves need a comparative: **drahšie**, dearer." }],
         },
-        { id: "speak-cim-skor-tym-lepsie", type: "speak", sk: "Čím skôr, tým lepšie.", en: "The sooner, the better." },
         {
           id: "build-novy-byt-je-omnoho",
           type: "build",
@@ -3054,6 +3054,7 @@ export const unit2: Unit = {
           why: "**Splatiť** is perfective, so its present form is the future: **splatí**. A perfective never takes bude.",
           ref: "a2-u7-l7#grammar-future-both-aspects",
         },
+        { id: "speak-nakoniec-sme-to", type: "speak", sk: "Nakoniec sme to vyriešili.", en: "In the end we sorted it out." },
         {
           id: "fill-v-januari-budu-rodicia",
           type: "fill",
@@ -3106,7 +3107,6 @@ export const unit2: Unit = {
           why: "**Vždy** (always) means again and again: the imperfective **radí**. Poradí is one piece of advice, in the future.",
           ref: "a2-u7-l5#grammar-again-or-once",
         },
-        { id: "speak-nakoniec-sme-to", type: "speak", sk: "Nakoniec sme to vyriešili.", en: "In the end we sorted it out." },
         {
           id: "build-pan-mraz-ponukol",
           type: "build",
@@ -3265,6 +3265,7 @@ export const unit2: Unit = {
           why: "**Za** takes the object form here, and nápad is a masculine thing, so it doesn't change: za **dobrý** nápad.",
           ref: "b1-u2-l18#grammar-imperfective-only",
         },
+        { id: "speak-povazujem-to-za", type: "speak", sk: "Považujem to za dobrý nápad.", en: "I think it's a good idea." },
         {
           id: "fill-ta-otazka-sa",
           type: "fill",
@@ -3329,7 +3330,6 @@ export const unit2: Unit = {
           distractors: ["budeme", "desiatich"],
           traps: [{ wrong: "desiatich", right: "desať", why: "**Za** takes the object form: za **desať** rokov." }],
         },
-        { id: "speak-povazujem-to-za", type: "speak", sk: "Považujem to za dobrý nápad.", en: "I think it's a good idea." },
         {
           id: "build-po-obhliadke-nasledovala",
           type: "build",
@@ -3448,6 +3448,7 @@ export const unit2: Unit = {
           why: "**Po** + the object form = for the whole stretch: po **celú** noc.",
           ref: "b1-u2-l19#grammar-time-accusative-locative",
         },
+        { id: "speak-chodte-po-namestie", type: "speak", sk: "Choďte po námestie a doprava.", en: "Go as far as the square and turn right." },
         {
           id: "fill-po-obede-ideme",
           type: "fill",
@@ -3493,7 +3494,6 @@ export const unit2: Unit = {
             { wrong: "opraví", right: "opravil", why: "It already happened: the past form, **opravil**." },
           ],
         },
-        { id: "speak-chodte-po-namestie", type: "speak", sk: "Choďte po námestie a doprava.", en: "Go as far as the square and turn right." },
         {
           id: "build-tomas-byval-v-kosiciach",
           type: "build",
@@ -3618,6 +3618,7 @@ export const unit2: Unit = {
           why: "Asking about something is **pýtať sa na** + the object form. **O** goes with požiadať, asking for something.",
           ref: "b1-u2-l20#grammar-verbs-na-o-accusative",
         },
+        { id: "speak-myslim-na-teba", type: "speak", sk: "Myslím na teba.", en: "I'm thinking of you." },
         {
           id: "grammar-verbs-v-pre-od",
           type: "grammar",
@@ -3687,7 +3688,6 @@ export const unit2: Unit = {
             { wrong: "o", right: "na", why: "Getting used to something is **zvyknúť si na**." },
           ],
         },
-        { id: "speak-myslim-na-teba", type: "speak", sk: "Myslím na teba.", en: "I'm thinking of you." },
       ],
     },
     {
@@ -3783,6 +3783,7 @@ export const unit2: Unit = {
           why: "**Zúčastniť sa na** + the locative: na **diskusii**.",
           ref: "b1-u2-l21#grammar-verbs-locative",
         },
+        { id: "speak-tuzim-po-pokoji", type: "speak", sk: "Túžim po pokoji.", en: "I long for some peace and quiet." },
         {
           id: "grammar-setrit-na",
           type: "grammar",
@@ -3836,7 +3837,6 @@ export const unit2: Unit = {
             { wrong: "eurá", right: "eur", why: "From five up, the genitive plural: päťdesiat **eur**." },
           ],
         },
-        { id: "speak-tuzim-po-pokoji", type: "speak", sk: "Túžim po pokoji.", en: "I long for some peace and quiet." },
         {
           id: "build-vsetci-sa-dlho-smiali",
           type: "build",
@@ -3950,6 +3950,7 @@ export const unit2: Unit = {
           en: "It's shaped like an upside-down table.",
           note: "**tvar** = shape. The **Slovenský rozhlas** (Slovak Radio) building is an upside-down pyramid, and people joke that **Bratislavský hrad**, with its four **veže** (towers), looks like an upside-down table.",
         },
+        { id: "speak-hrad-ma-tvar", type: "speak", sk: "Hrad má tvar obráteného stola.", en: "The castle is shaped like an upside-down table." },
         {
           id: "fill-budova-slovenskeho-rozhlasu",
           type: "fill",
@@ -4003,7 +4004,6 @@ export const unit2: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-hrad-ma-tvar", type: "speak", sk: "Hrad má tvar obráteného stola.", en: "The castle is shaped like an upside-down table." },
         {
           id: "build-na-moste-snp",
           type: "build",
@@ -4039,6 +4039,7 @@ export const unit2: Unit = {
           en: "There's no place like home.",
           note: "Literally: everywhere is good, home is best. **Doma je doma** says the same.",
         },
+        { id: "speak-vsade-dobre-doma", type: "speak", sk: "Všade dobre, doma najlepšie.", en: "There's no place like home." },
         {
           id: "choice-babka-vsade-dobre",
           type: "choice",
@@ -4157,7 +4158,6 @@ export const unit2: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-vsade-dobre-doma", type: "speak", sk: "Všade dobre, doma najlepšie.", en: "There's no place like home." },
         {
           id: "build-dobra-rada-nad-zlato",
           type: "build",
@@ -4356,6 +4356,7 @@ export const unit2: Unit = {
           why: "Výhoda takes the with form after je; the thing itself stays in its basic form: **Výhodou** je **cena**.",
           ref: "b1-u2-l15#grammar-vyhodou-je",
         },
+        { id: "speak-cite-sa-ako-doma", type: "speak", sk: "Cíťte sa ako doma!", en: "Make yourselves at home!" },
         {
           id: "fill-dom-je-ovela-vacsi",
           type: "fill",
@@ -4412,7 +4413,6 @@ export const unit2: Unit = {
           why: "**V** saying where takes the locative; záhradka is feminine like záhrada: v **záhradke**.",
           ref: "u8-l5#grammar-where-locative-case",
         },
-        { id: "speak-cite-sa-ako-doma", type: "speak", sk: "Cíťte sa ako doma!", en: "Make yourselves at home!" },
         {
           id: "choice-pridate-sa",
           type: "choice",

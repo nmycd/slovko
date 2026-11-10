@@ -149,6 +149,7 @@ export const unit8: Unit = {
             { wrong: "sme", right: "Budeme", why: "The festival is still to come: **budeme** + the infinitive, budeme spať. Sme is now." },
           ],
         },
+        { id: "speak-ides-s-nami", type: "speak", sk: "Ideš s nami na festival?", en: "Are you coming to the festival with us?" },
         {
           id: "choice-mohli-by-sme",
           type: "choice",
@@ -190,7 +191,6 @@ export const unit8: Unit = {
           ],
         },
         { id: "listen-v-juli-ideme", type: "listen", sk: "V júli ideme na festival.", en: "In July we're going to a festival." },
-        { id: "speak-ides-s-nami", type: "speak", sk: "Ideš s nami na festival?", en: "Are you coming to the festival with us?" },
       ],
     },
     {
@@ -487,6 +487,7 @@ export const unit8: Unit = {
           answer: 0,
           why: "You lend something **to** someone, so the to-whom form: požičiam **ti**, as in Zavolám ti. Ťa is the object form, and požičiaš mi would have Emma lending one.",
         },
+        { id: "speak-zober-si-dazdnik", type: "speak", sk: "Zober si dáždnik!", en: "Take an umbrella!" },
         {
           id: "build-tomas-mi-pozicia",
           type: "build",
@@ -537,7 +538,6 @@ export const unit8: Unit = {
             { wrong: "pomohla", right: "pomôže", why: "The help is still to come: **pomôže** = will help. Pomohla is the past." },
           ],
         },
-        { id: "speak-zober-si-dazdnik", type: "speak", sk: "Zober si dáždnik!", en: "Take an umbrella!" },
       ],
     },
     {
@@ -687,6 +687,7 @@ export const unit8: Unit = {
           en: "How about…?",
           note: "You know it from unit 4: Čo keby sme išli taxíkom? At the festival: **Čo keby sme išli** na koncert? = How about going to the concert?",
         },
+        { id: "speak-co-keby-sme", type: "speak", sk: "Čo keby sme išli na koncert?", en: "How about going to the concert?" },
         {
           id: "build-co-keby-sme",
           type: "build",
@@ -721,7 +722,6 @@ export const unit8: Unit = {
             { sk: "hlavný stan", en: "main tent" },
           ],
         },
-        { id: "speak-co-keby-sme", type: "speak", sk: "Čo keby sme išli na koncert?", en: "How about going to the concert?" },
       ],
     },
     {
@@ -794,6 +794,7 @@ export const unit8: Unit = {
           en: "It wasn't bad.",
           note: "**zlý** = bad. Not your kind of music? **To nie je môj štýl.** = It's not my style.",
         },
+        { id: "speak-nebolo-to-zle", type: "speak", sk: "Nebolo to zlé.", en: "It wasn't bad." },
         {
           id: "fill-pacila-sa-ti",
           type: "fill",
@@ -929,7 +930,6 @@ export const unit8: Unit = {
             { sk: "bubny", en: "drums" },
           ],
         },
-        { id: "speak-nebolo-to-zle", type: "speak", sk: "Nebolo to zlé.", en: "It wasn't bad." },
       ],
     },
     {
@@ -971,6 +971,7 @@ export const unit8: Unit = {
           en: "That can't be true!",
           note: "**pravda** = the truth. Also: **Škoda!** = What a pity!",
         },
+        { id: "speak-to-nemoze-byt", type: "speak", sk: "To nemôže byť pravda!", en: "That can't be true!" },
         {
           id: "vraj",
           type: "intro",
@@ -1112,7 +1113,6 @@ export const unit8: Unit = {
             { sk: "havária", en: "crash" },
           ],
         },
-        { id: "speak-to-nemoze-byt", type: "speak", sk: "To nemôže byť pravda!", en: "That can't be true!" },
       ],
     },
     {
@@ -1265,6 +1265,7 @@ export const unit8: Unit = {
           why: "The one freezing is ja, so mrznúť takes **-em**: **mrznem**. Mrzne is for the weather, or for on and ona.",
           ref: "a2-u8-l7#grammar-fukat-mrznut-subject",
         },
+        { id: "speak-je-mi-zima", type: "speak", sk: "Je mi zima. Mrznem!", en: "I'm cold. I'm freezing!" },
         {
           id: "choice-vcera-bolo-pekne",
           type: "choice",
@@ -1339,7 +1340,6 @@ export const unit8: Unit = {
             { sk: "fúkať", en: "to blow" },
           ],
         },
-        { id: "speak-je-mi-zima", type: "speak", sk: "Je mi zima. Mrznem!", en: "I'm cold. I'm freezing!" },
       ],
     },
     {
@@ -1504,6 +1504,7 @@ export const unit8: Unit = {
             { wrong: "obliekam", right: "Oblečiem", why: "Putting something on, once and later, is **oblečiem si** (I'll put on). Obliekam sa means I'm getting dressed." },
           ],
         },
+        { id: "speak-oblec-si-nieco", type: "speak", sk: "Obleč si niečo teplé!", en: "Put on something warm!" },
         {
           id: "choice-co-si-oblecies",
           type: "choice",
@@ -1552,7 +1553,6 @@ export const unit8: Unit = {
             { wrong: "sa", right: "si", why: "**Zobrať si** takes si, with the thing you take after it: zober **si** čiapku." },
           ],
         },
-        { id: "speak-oblec-si-nieco", type: "speak", sk: "Obleč si niečo teplé!", en: "Put on something warm!" },
       ],
     },
     {
@@ -1698,6 +1698,7 @@ export const unit8: Unit = {
           optionsLang: "sk",
           answer: 1,
         },
+        { id: "speak-mozem-si-to", type: "speak", sk: "Môžem si to vyskúšať?", en: "Can I try it on?" },
         {
           id: "build-emma-ma-na",
           type: "build",
@@ -1710,7 +1711,6 @@ export const unit8: Unit = {
             { wrong: "sebou", right: "sebe", why: "What you're wearing is **na sebe**, on yourself, a locative form. Sebou goes with s: so sebou (with you)." },
           ],
         },
-        { id: "speak-mozem-si-to", type: "speak", sk: "Môžem si to vyskúšať?", en: "Can I try it on?" },
       ],
     },
     {
@@ -1841,6 +1841,7 @@ export const unit8: Unit = {
             { wrong: "juh", right: "juhu", why: "In the south answers “where?”, so **na** takes the locative; after h the ending is **-u**: na **juhu**." },
           ],
         },
+        { id: "speak-ake-bude-zajtra", type: "speak", sk: "Aké bude zajtra počasie?", en: "What will the weather be like tomorrow?" },
         {
           id: "fill-zajtra-by-malo",
           type: "fill",
@@ -1923,7 +1924,6 @@ export const unit8: Unit = {
             { sk: "pod nulou", en: "below zero" },
           ],
         },
-        { id: "speak-ake-bude-zajtra", type: "speak", sk: "Aké bude zajtra počasie?", en: "What will the weather be like tomorrow?" },
       ],
     },
     {
@@ -2007,6 +2007,7 @@ export const unit8: Unit = {
           why: "About the future, both halves are future: ak **bude pršať**, **pôjdeme**. Bude needs the infinitive pršať after it, and išli sme is the past.",
           ref: "a2-u8-l11#grammar-ak-real-conditions",
         },
+        { id: "speak-ak-bude-prsat", type: "speak", sk: "Ak bude pršať, pôjdeme do stanu.", en: "If it rains, we'll go to the tent." },
         {
           id: "build-ak-si-bol",
           type: "build",
@@ -2094,7 +2095,6 @@ export const unit8: Unit = {
             { wrong: "obliekam", right: "oblečiem", why: "One action in the future: **oblečiem** si. Obliekam sa means I'm getting dressed." },
           ],
         },
-        { id: "speak-ak-bude-prsat", type: "speak", sk: "Ak bude pršať, pôjdeme do stanu.", en: "If it rains, we'll go to the tent." },
       ],
     },
     {
@@ -2172,6 +2172,7 @@ export const unit8: Unit = {
           answers: ["If I were at home, I'd be sleeping.", "If I was at home, I'd be sleeping."],
           distractors: ["will", "am"],
         },
+        { id: "speak-keby-neprsalo-boli", type: "speak", sk: "Keby nepršalo, boli by sme vonku.", en: "If it weren't raining, we'd be outside." },
         {
           id: "grammar-ak-or-keby",
           type: "grammar",
@@ -2266,7 +2267,6 @@ export const unit8: Unit = {
           why: "He does have to work, so it's imagined: **keby** + the past form (nemusel), and **by** in the result: išiel **by som**.",
           ref: "a2-u8-l12#grammar-ak-or-keby",
         },
-        { id: "speak-keby-neprsalo-boli", type: "speak", sk: "Keby nepršalo, boli by sme vonku.", en: "If it weren't raining, we'd be outside." },
       ],
     },
     {
@@ -2411,6 +2411,7 @@ export const unit8: Unit = {
           optionsLang: "sk",
           answer: 1,
         },
+        { id: "speak-napisem-ti-esemesku", type: "speak", sk: "Napíšem ti esemesku.", en: "I'll text you." },
         {
           id: "kocka-a-figurka",
           type: "intro",
@@ -2511,7 +2512,6 @@ export const unit8: Unit = {
             { sk: "nuda", en: "boredom" },
           ],
         },
-        { id: "speak-napisem-ti-esemesku", type: "speak", sk: "Napíšem ti esemesku.", en: "I'll text you." },
       ],
     },
     {
@@ -2685,6 +2685,7 @@ export const unit8: Unit = {
           why: "Keby takes the past form, and here the wind is the subject (on): keby **nefúkal** vietor. Nefúkalo would have no subject.",
           ref: "a2-u8-l12#grammar-keby-imagined-conditions",
         },
+        { id: "speak-ak-bude-prsat", type: "speak", sk: "Ak bude pršať, zostaneme v stane.", en: "If it rains, we'll stay in the tent." },
         {
           id: "build-na-vychode-bude",
           type: "build",
@@ -2770,7 +2771,6 @@ export const unit8: Unit = {
           ],
           distractors: ["definitely", "morning"],
         },
-        { id: "speak-ak-bude-prsat", type: "speak", sk: "Ak bude pršať, zostaneme v stane.", en: "If it rains, we'll stay in the tent." },
       ],
     },
   ],

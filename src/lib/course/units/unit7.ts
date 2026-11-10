@@ -118,6 +118,7 @@ export const unit7: Unit = {
           en: "Sorry I'm late. (formal)",
           note: "**meškať** = to be late. A kind reply: **To sa stáva.** (It happens.)",
         },
+        { id: "speak-prepacte-ze-meskam", type: "speak", sk: "Prepáčte, že meškám.", en: "Sorry I'm late." },
         {
           id: "choice-to-sa-stava",
           type: "choice",
@@ -162,7 +163,6 @@ export const unit7: Unit = {
             { wrong: "Prosím", right: "Prepáčte", why: "Sorry is **Prepáčte**, the vy form of prepáč, for a teacher or a stranger. Prosím means please." },
           ],
         },
-        { id: "speak-prepacte-ze-meskam", type: "speak", sk: "Prepáčte, že meškám.", en: "Sorry I'm late." },
       ],
     },
     {
@@ -177,6 +177,7 @@ export const unit7: Unit = {
           en: "What time is it?",
           note: "Literally “How many hours is it?”",
         },
+        { id: "speak-kolko-je-hodin", type: "speak", sk: "Koľko je hodín?", en: "What time is it?" },
         {
           id: "grammar-telling-time",
           type: "grammar",
@@ -344,7 +345,6 @@ export const unit7: Unit = {
           why: "At a time is **o** + the **-ej** form: o siedm**ej**. Sedem is the plain number, for counting.",
           ref: "u7-l2#grammar-at-one-at",
         },
-        { id: "speak-kolko-je-hodin", type: "speak", sk: "Koľko je hodín?", en: "What time is it?" },
       ],
     },
     // Times read from figures, the "digital" way (8:30 = osem tridsať), the 24-hour hours
@@ -456,6 +456,7 @@ export const unit7: Unit = {
             { sk: "o dvadsiatej", en: "at 20:00" },
           ],
         },
+        { id: "speak-mam-prednasku-o", type: "speak", sk: "Mám prednášku o štrnástej tridsať.", en: "I have a lecture at 14:30." },
         {
           id: "choice-o-strnastej-desat",
           type: "choice",
@@ -541,7 +542,6 @@ export const unit7: Unit = {
             { wrong: "vlakom", right: "vlak", why: "The train itself is what goes, so it's plain **vlak**. Vlakom means by train: Idem vlakom." },
           ],
         },
-        { id: "speak-mam-prednasku-o", type: "speak", sk: "Mám prednášku o štrnástej tridsať.", en: "I have a lecture at 14:30." },
       ],
     },
     {
@@ -585,6 +585,7 @@ export const unit7: Unit = {
           en: "In the morning I get up at seven.",
           note: "**vstávať** = to get up: vstávam, vstávaš, vstáva…",
         },
+        { id: "speak-rano-vstavam-o", type: "speak", sk: "Ráno vstávam o siedmej.", en: "I get up at seven in the morning." },
         {
           id: "sprchujem-sa",
           type: "intro",
@@ -725,7 +726,6 @@ export const unit7: Unit = {
           ],
           distractors: ["morning", "writes"],
         },
-        { id: "speak-rano-vstavam-o", type: "speak", sk: "Ráno vstávam o siedmej.", en: "I get up at seven in the morning." },
       ],
     },
     {
@@ -845,6 +845,7 @@ export const unit7: Unit = {
             { wrong: "Kedy", right: "Kde", why: "Where? is **Kde**. Kedy means when: Kedy sa stretneme? = When shall we meet?" },
           ],
         },
+        { id: "speak-kde-sa-stretneme", type: "speak", sk: "Kde sa stretneme?", en: "Where shall we meet?" },
         {
           id: "grammar-more-verbs-like",
           type: "grammar",
@@ -959,7 +960,6 @@ export const unit7: Unit = {
           answers: ["Lucia is sitting and reading.", "Lucia sits and reads."],
           distractors: ["sleeping", "sees"],
         },
-        { id: "speak-kde-sa-stretneme", type: "speak", sk: "Kde sa stretneme?", en: "Where shall we meet?" },
       ],
     },
     {
@@ -1291,6 +1291,7 @@ export const unit7: Unit = {
           why: "**Ešte** means still: Lucia is still asleep. Už spí would mean she's already asleep.",
           ref: "u7-l6#grammar-este-uz",
         },
+        { id: "speak-uz-je-osem", type: "speak", sk: "Už je osem hodín!", en: "It's already eight!" },
         {
           id: "choice-este-nie",
           type: "choice",
@@ -1362,7 +1363,6 @@ export const unit7: Unit = {
           why: "Not yet is **ešte nie**. Už nie means not any more, as if she used to go and stopped.",
           ref: "u7-l6#grammar-este-uz",
         },
-        { id: "speak-uz-je-osem", type: "speak", sk: "Už je osem hodín!", en: "It's already eight!" },
       ],
     },
     // Written practice: memorize rounds (four words at a time, dealt from the cards
@@ -1492,6 +1492,7 @@ export const unit7: Unit = {
           why: "Emma and Lucia are oni (they), so spať ends in **-ia**: sp**ia**. Spí is for one person, spíme for my.",
           ref: "u7-l4#grammar-three-new-verb",
         },
+        { id: "speak-vcera-sme-boli", type: "speak", sk: "Včera sme boli v knižnici.", en: "Yesterday we were in the library." },
         {
           id: "build-stretneme-sa-o",
           type: "build",
@@ -1578,7 +1579,6 @@ export const unit7: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-vcera-sme-boli", type: "speak", sk: "Včera sme boli v knižnici.", en: "Yesterday we were in the library." },
       ],
     },
   ],

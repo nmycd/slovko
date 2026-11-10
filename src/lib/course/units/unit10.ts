@@ -59,6 +59,7 @@ export const unit10: Unit = {
             { sk: "časopis", en: "magazine" },
           ],
         },
+        { id: "speak-citam-noviny", type: "speak", sk: "Čítam noviny.", en: "I'm reading the newspaper." },
         {
           id: "emma-cita-slovenske",
           type: "intro",
@@ -129,7 +130,6 @@ export const unit10: Unit = {
           answers: ["Tomáš doesn't read newspapers."],
           distractors: ["magazines", "reads"],
         },
-        { id: "speak-citam-noviny", type: "speak", sk: "Čítam noviny.", en: "I'm reading the newspaper." },
       ],
     },
     {
@@ -226,6 +226,7 @@ export const unit10: Unit = {
             { sk: "Je zima.", en: "It's cold." },
           ],
         },
+        { id: "speak-ake-je-dnes", type: "speak", sk: "Aké je dnes počasie?", en: "What's the weather like today?" },
         {
           id: "build-v-kosiciach-je",
           type: "build",
@@ -288,7 +289,6 @@ export const unit10: Unit = {
           optionsLang: "sk",
           answer: 1,
         },
-        { id: "speak-ake-je-dnes", type: "speak", sk: "Aké je dnes počasie?", en: "What's the weather like today?" },
       ],
     },
     {
@@ -444,6 +444,7 @@ export const unit10: Unit = {
           why: "**V** (in, where?) takes the locative, and nouns in -ia get **-ii**: v **reštaurácii**. Reštauráciu is the object form.",
           ref: "u10-l3#grammar-prepositions-choose-case",
         },
+        { id: "speak-byvam-s-kamaratkou", type: "speak", sk: "Bývam s kamarátkou.", en: "I live with a friend." },
         {
           id: "fill-teraz-idem-na",
           type: "fill",
@@ -498,7 +499,6 @@ export const unit10: Unit = {
           answers: ["Mr Kováč is sitting in front of the dorm."],
           distractors: ["behind", "inside"],
         },
-        { id: "speak-byvam-s-kamaratkou", type: "speak", sk: "Bývam s kamarátkou.", en: "I live with a friend." },
       ],
     },
     {
@@ -611,6 +611,7 @@ export const unit10: Unit = {
           why: "Ísť has its own past form: **išla** for a woman like Emma. Išiel is for a man, išli for more people.",
           ref: "u10-l4#grammar-special-past-forms",
         },
+        { id: "speak-vcera-sme-boli", type: "speak", sk: "Včera sme boli v kine.", en: "Yesterday we were at the cinema." },
         {
           id: "fill-vcera-som-sa",
           type: "fill",
@@ -664,7 +665,6 @@ export const unit10: Unit = {
           answers: ["Tomáš couldn't come."],
           distractors: ["can't", "go"],
         },
-        { id: "speak-vcera-sme-boli", type: "speak", sk: "Včera sme boli v kine.", en: "Yesterday we were at the cinema." },
       ],
     },
     {
@@ -767,6 +767,7 @@ export const unit10: Unit = {
           why: "After **budem** comes the infinitive, the -ť form: budem **čítať**. Čítam is now, čítala the past.",
           ref: "u10-budem#grammar-budem-infinitive",
         },
+        { id: "speak-zajtra-budem-doma", type: "speak", sk: "Zajtra budem doma.", en: "I'll be at home tomorrow." },
         {
           id: "choice-zajtra-kupim-chlieb",
           type: "choice",
@@ -797,7 +798,6 @@ export const unit10: Unit = {
           answers: ["Tomorrow I won't be at school, I'll be working.", "I won't be at school tomorrow, I'll be working."],
           distractors: ["was", "study"],
         },
-        { id: "speak-zajtra-budem-doma", type: "speak", sk: "Zajtra budem doma.", en: "I'll be at home tomorrow." },
       ],
     },
     {
@@ -918,6 +918,7 @@ export const unit10: Unit = {
           answers: ["Marek works as a cook in a restaurant."],
           distractors: ["waiter", "teacher"],
         },
+        { id: "speak-to-je-zaujimavy", type: "speak", sk: "To je zaujímavý článok.", en: "That's an interesting article." },
         {
           id: "choice-si-v-novinach",
           type: "choice",
@@ -987,7 +988,6 @@ export const unit10: Unit = {
           answers: ["Yesterday I saw Marek in town.", "I saw Marek in town yesterday."],
           distractors: ["see", "city"],
         },
-        { id: "speak-to-je-zaujimavy", type: "speak", sk: "To je zaujímavý článok.", en: "That's an interesting article." },
       ],
     },
     // Written practice: memorize rounds (four words at a time, dealt from the cards
@@ -1122,6 +1122,7 @@ export const unit10: Unit = {
             { sk: "smiem", en: "I'm allowed to" },
           ],
         },
+        { id: "speak-uz-hovorim-po", type: "speak", sk: "Už hovorím po slovensky!", en: "I can speak Slovak now!" },
         {
           id: "fill-marek-vie-varit",
           type: "fill",
@@ -1196,7 +1197,6 @@ export const unit10: Unit = {
           why: "After **s** (with), ty becomes **tebou**: s **tebou**. Teba goes with pre (pre teba), tebe with o (o tebe).",
           ref: "u6-l5#grammar-me-you",
         },
-        { id: "speak-uz-hovorim-po", type: "speak", sk: "Už hovorím po slovensky!", en: "I can speak Slovak now!" },
       ],
     },
   ],

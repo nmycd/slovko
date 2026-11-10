@@ -106,6 +106,7 @@ export const unit9: Unit = {
           en: "Are you kidding me?",
           note: "Informal: **robiť si srandu z** + the genitive = to make fun of, to joke about. A serious answer: **Nie, myslím to vážne.** (No, I mean it.)",
         },
+        { id: "speak-co-sa-deje-robis", type: "speak", sk: "Čo sa deje? Robíš si srandu?", en: "What's going on? Are you joking?" },
         {
           id: "choice-robis-si-srandu",
           type: "choice",
@@ -189,7 +190,6 @@ export const unit9: Unit = {
           ],
         },
         { id: "listen-ujo-pavol-kandiduje", type: "listen", sk: "Ujo Pavol kandiduje za starostu.", en: "Ujo Pavol is standing for mayor." },
-        { id: "speak-co-sa-deje-robis", type: "speak", sk: "Čo sa deje? Robíš si srandu?", en: "What's going on? Are you joking?" },
       ],
     },
     // Emma prepares her talk for pani Horváthová's seminar on Slovakia today: heads of
@@ -269,6 +269,7 @@ export const unit9: Unit = {
           en: "What's the difference?",
           note: "Or name the two: Aký je **rozdiel medzi** prezidentom **a** kráľom? After medzi, both take the instrumental.",
         },
+        { id: "speak-aky-je-v-tom-rozdiel", type: "speak", sk: "Aký je v tom rozdiel?", en: "What's the difference?" },
         {
           id: "fill-rozdiel-medzi-prezidentom",
           type: "fill",
@@ -346,7 +347,6 @@ export const unit9: Unit = {
             { sk: "hlava štátu", en: "head of state" },
           ],
         },
-        { id: "speak-aky-je-v-tom-rozdiel", type: "speak", sk: "Aký je v tom rozdiel?", en: "What's the difference?" },
         {
           id: "build-emma-je-irska-obcianka",
           type: "build",
@@ -495,6 +495,7 @@ export const unit9: Unit = {
           why: "The laws are the object. For things, the plural object form is the same as the plural: **zákony**.",
           ref: "u5-mnozne#grammar-plural-objects-things",
         },
+        { id: "speak-parlament-schvaluje-zakony", type: "speak", sk: "Parlament schvaľuje zákony.", en: "Parliament passes laws." },
         {
           id: "fill-zakon-bol-schvaleny",
           type: "fill",
@@ -517,7 +518,6 @@ export const unit9: Unit = {
             { sk: "zákon", en: "law" },
           ],
         },
-        { id: "speak-parlament-schvaluje-zakony", type: "speak", sk: "Parlament schvaľuje zákony.", en: "Parliament passes laws." },
         {
           id: "build-novy-zakon-bol-schvaleny",
           type: "build",
@@ -620,6 +620,7 @@ export const unit9: Unit = {
             { wrong: "divadlách", right: "divadlá", why: "**Starať sa o** takes the object form, and neuter plurals keep their basic form: o **divadlá**." },
           ],
         },
+        { id: "speak-ministerstvo-zahranicnych-veci", type: "speak", sk: "Ministerstvo zahraničných vecí.", en: "The ministry of foreign affairs." },
         {
           id: "fill-minister-zahranicnych",
           type: "fill",
@@ -687,7 +688,6 @@ export const unit9: Unit = {
             { wrong: "celej", right: "celú", why: "Celý changes like an adjective, and here it's the object form: **celú** dedinu." },
           ],
         },
-        { id: "speak-ministerstvo-zahranicnych-veci", type: "speak", sk: "Ministerstvo zahraničných vecí.", en: "The ministry of foreign affairs." },
       ],
     },
     // Emma's talk: the facts about Slovakia that don't date. Lucia corrects a year.
@@ -772,6 +772,7 @@ export const unit9: Unit = {
           why: "**Do** takes the genitive, and -ia becomes **-ie**, as in kancelária → kancelárie: do **únie**.",
           ref: "a2-u5-l12#grammar-genitive-feminine",
         },
+        { id: "speak-slovensko-je-v-unii", type: "speak", sk: "Slovensko je v Európskej únii.", en: "Slovakia is in the European Union." },
         {
           id: "fill-euro-od-roku",
           type: "fill",
@@ -837,7 +838,6 @@ export const unit9: Unit = {
             { sk: "výročie", en: "anniversary" },
           ],
         },
-        { id: "speak-slovensko-je-v-unii", type: "speak", sk: "Slovensko je v Európskej únii.", en: "Slovakia is in the European Union." },
         {
           id: "build-emma-preto-nemoze-volit",
           type: "build",
@@ -950,6 +950,7 @@ export const unit9: Unit = {
             { wrong: "rokov", right: "roky", why: "After štyri the noun is the plain plural: **roky**. Rokov comes from five up." },
           ],
         },
+        { id: "speak-volby-su-raz-za", type: "speak", sk: "Voľby sú raz za štyri roky.", en: "There's an election once every four years." },
         {
           id: "fill-lucia-kazdy-druhy-vikend",
           type: "fill",
@@ -1005,7 +1006,6 @@ export const unit9: Unit = {
             { sk: "každý deň", en: "every day" },
           ],
         },
-        { id: "speak-volby-su-raz-za", type: "speak", sk: "Voľby sú raz za štyri roky.", en: "There's an election once every four years." },
         {
           id: "choice-ako-casto-su-volby",
           type: "choice",
@@ -1122,6 +1122,7 @@ export const unit9: Unit = {
           why: "The anthem is what we sing, the object, so hymna changes -a to **-u**: **hymnu**.",
           ref: "u5-l2#grammar-accusative-object-case",
         },
+        { id: "speak-kedy-spievate-hymnu", type: "speak", sk: "Kedy spievate hymnu?", en: "When do you sing the national anthem?" },
         {
           id: "choice-vlajka-eu",
           type: "choice",
@@ -1158,7 +1159,6 @@ export const unit9: Unit = {
             { sk: "mier", en: "peace" },
           ],
         },
-        { id: "speak-kedy-spievate-hymnu", type: "speak", sk: "Kedy spievate hymnu?", en: "When do you sing the national anthem?" },
         {
           id: "build-co-symbolizuju-farby",
           type: "build",
@@ -1504,6 +1504,7 @@ export const unit9: Unit = {
             { wrong: "slovenčina", right: "slovenčine", why: "**O** (about) takes the locative: o **slovenčine**." },
           ],
         },
+        { id: "speak-narodil-sa-v-devatnastom", type: "speak", sk: "Narodil sa v devätnástom storočí.", en: "He was born in the 19th century." },
         {
           id: "fill-stur-bol-zvoleny",
           type: "fill",
@@ -1573,7 +1574,6 @@ export const unit9: Unit = {
             { sk: "osobnosť", en: "famous figure" },
           ],
         },
-        { id: "speak-narodil-sa-v-devatnastom", type: "speak", sk: "Narodil sa v devätnástom storočí.", en: "He was born in the 19th century." },
         {
           id: "build-narodil-sa-studoval-zomrel",
           type: "build",
@@ -1703,6 +1703,7 @@ export const unit9: Unit = {
           answer: 0,
           why: "**Nechaj to tak** asks someone to drop the subject. The other two ask about something.",
         },
+        { id: "speak-nezaujimam-sa-o-politiku", type: "speak", sk: "Nezaujímam sa o politiku.", en: "I'm not interested in politics." },
         {
           id: "zvlastne",
           type: "intro",
@@ -1745,7 +1746,6 @@ export const unit9: Unit = {
             { sk: "Zvláštne.", en: "That's odd." },
           ],
         },
-        { id: "speak-nezaujimam-sa-o-politiku", type: "speak", sk: "Nezaujímam sa o politiku.", en: "I'm not interested in politics." },
       ],
     },
     // Graded reading (draft): Lucia's blog post on the student magazine's website: a
@@ -1900,6 +1900,7 @@ export const unit9: Unit = {
           why: "After **aby** comes the past form, even about later, and Lucia is a woman: aby si **prišla**.",
           ref: "b1-u9-l11#grammar-je-dolezite-aby",
         },
+        { id: "speak-je-dolezite-aby-si-prisla", type: "speak", sk: "Je dôležité, aby si prišla.", en: "It's important that you come." },
         {
           id: "build-treba-aby-sme-prisli",
           type: "build",
@@ -1999,7 +2000,6 @@ export const unit9: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-je-dolezite-aby-si-prisla", type: "speak", sk: "Je dôležité, aby si prišla.", en: "It's important that you come." },
         {
           id: "build-vazeny-pan-starosta",
           type: "build",
@@ -2298,6 +2298,7 @@ export const unit9: Unit = {
             { wrong: "daň", right: "dane", why: "Taxes, more than one: **dane**." },
           ],
         },
+        { id: "speak-nebudem-zvysovat-dane", type: "speak", sk: "Nebudem zvyšovať dane.", en: "I won't raise taxes." },
         {
           id: "rozpocet",
           type: "intro",
@@ -2357,7 +2358,6 @@ export const unit9: Unit = {
           why: "Firma is the object of má, so the feminine adjective takes **-ú**: súkromn**ú** firmu.",
           ref: "u5-l2#grammar-adjectives-change-too",
         },
-        { id: "speak-nebudem-zvysovat-dane", type: "speak", sk: "Nebudem zvyšovať dane.", en: "I won't raise taxes." },
       ],
     },
     // Graded reading (draft): ujo Pavol's leaflet: why the election, why he stands, his
@@ -2500,6 +2500,7 @@ export const unit9: Unit = {
           why: "**Hlasovať za** + the object form: **Za** koho?",
           ref: "b1-u9-l14#grammar-verbs-and-their-cases",
         },
+        { id: "speak-za-koho-budes-hlasovat", type: "speak", sk: "Za koho budeš hlasovať?", en: "Who are you going to vote for?" },
         {
           id: "fill-hlasovali-proti-novemu",
           type: "fill",
@@ -2645,7 +2646,6 @@ export const unit9: Unit = {
             { wrong: "dedine", right: "dedinu", why: "**Zodpovedný za** takes the object form: za celú **dedinu**." },
           ],
         },
-        { id: "speak-za-koho-budes-hlasovat", type: "speak", sk: "Za koho budeš hlasovať?", en: "Who are you going to vote for?" },
       ],
     },
     // Ktorý in every case: defining people, places and parties.
@@ -2777,6 +2777,7 @@ export const unit9: Unit = {
           why: "**O** (about) takes the locative; in the plural it's **ktorých**.",
           ref: "b1-u9-l15#grammar-ktory-plural",
         },
+        { id: "speak-kandidat-za-ktoreho", type: "speak", sk: "Kandidát, za ktorého hlasujem.", en: "The candidate I'm voting for." },
         {
           id: "build-dedina-v-ktorej-vyrastala",
           type: "build",
@@ -2826,7 +2827,6 @@ export const unit9: Unit = {
           why: "**Veriť** takes the dative: **ktorému**.",
           ref: "b1-u9-l15#grammar-ktory-every-case",
         },
-        { id: "speak-kandidat-za-ktoreho", type: "speak", sk: "Kandidát, za ktorého hlasujem.", en: "The candidate I'm voting for." },
       ],
     },
     // The regional radio interviews the candidates; Emma and Lucia listen.
@@ -2942,6 +2942,7 @@ export const unit9: Unit = {
           en: "I don't agree with that.",
           note: "**súhlasiť s** + the instrumental = to agree with: Súhlasím s tebou. Disagreeing that something should happen: **Nesúhlasím s tým, aby**… + the past form.",
         },
+        { id: "speak-nesuhlasim-s-tym", type: "speak", sk: "Nesúhlasím s tým.", en: "I don't agree with that." },
         {
           id: "build-nesuhlasim-aby-obec-zvysila",
           type: "build",
@@ -2994,7 +2995,6 @@ export const unit9: Unit = {
             { sk: "médiá", en: "the media" },
           ],
         },
-        { id: "speak-nesuhlasim-s-tym", type: "speak", sk: "Nesúhlasím s tým.", en: "I don't agree with that." },
       ],
     },
     // Graded reading (draft): the radio interview Emma and Lucia hear: both candidates at the
@@ -3208,6 +3208,7 @@ export const unit9: Unit = {
           why: "**Pokiaľ** + the ordinary verb is a real condition. The keby sentences only imagine it.",
           ref: "b1-u9-l17#grammar-pokial-v-pripade-ze",
         },
+        { id: "speak-pokial-ma-zvolite", type: "speak", sk: "Pokiaľ ma zvolíte, opravím cestu.", en: "If you elect me, I'll repair the road." },
         {
           id: "build-pokial-mas-cas",
           type: "build",
@@ -3254,7 +3255,6 @@ export const unit9: Unit = {
             { wrong: "prišiel", right: "prišla", why: "A woman speaking: **prišla** by som." },
           ],
         },
-        { id: "speak-pokial-ma-zvolite", type: "speak", sk: "Pokiaľ ma zvolíte, opravím cestu.", en: "If you elect me, I'll repair the road." },
         {
           id: "build-pokial-prsi",
           type: "build",
@@ -3374,6 +3374,7 @@ export const unit9: Unit = {
           why: "Pán Mikula is one man, so the adjective ends in **-ý**: sklaman**ý**.",
           ref: "u3-l2#grammar-one-adjective-three",
         },
+        { id: "speak-zvolili-ho-za-starostu", type: "speak", sk: "Zvolili ho za starostu!", en: "They've elected him mayor!" },
         {
           id: "ulavilo-sa-mi",
           type: "intro",
@@ -3411,7 +3412,6 @@ export const unit9: Unit = {
           answer: 0,
           why: "Good news calls for **Gratulujem!** To ma mrzí is for bad news, and Je mi to jedno says you don't care.",
         },
-        { id: "speak-zvolili-ho-za-starostu", type: "speak", sk: "Zvolili ho za starostu!", en: "They've elected him mayor!" },
         {
           id: "choice-to-ma-mrzi-mikula",
           type: "choice",
@@ -3623,6 +3623,7 @@ export const unit9: Unit = {
           why: "The right is what they have, the object, and neuter právo doesn't change: volebné **právo**.",
           ref: "u5-l2#grammar-accusative-object-case",
         },
+        { id: "speak-podla-mna-mate-pravdu", type: "speak", sk: "Podľa mňa máte pravdu.", en: "In my opinion, you're right." },
         {
           id: "aky-mate-nazor",
           type: "intro",
@@ -3676,7 +3677,6 @@ export const unit9: Unit = {
             { sk: "väčšinou", en: "mostly" },
           ],
         },
-        { id: "speak-podla-mna-mate-pravdu", type: "speak", sk: "Podľa mňa máte pravdu.", en: "In my opinion, you're right." },
       ],
     },
     {

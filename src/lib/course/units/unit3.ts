@@ -103,6 +103,7 @@ export const unit3: Unit = {
             { wrong: "hore", right: "Kde", why: "Where? is **kde**, and it starts the question. Hore means upstairs: it's an answer, as in Kúpeľňa je hore." },
           ],
         },
+        { id: "speak-kde-je-kupelna", type: "speak", sk: "Kde je kúpeľňa?", en: "Where is the bathroom?" },
         {
           id: "build-izba-je-hore",
           type: "build",
@@ -134,7 +135,6 @@ export const unit3: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
-        { id: "speak-kde-je-kupelna", type: "speak", sk: "Kde je kúpeľňa?", en: "Where is the bathroom?" },
       ],
     },
     {
@@ -242,6 +242,7 @@ export const unit3: Unit = {
           why: "**Aký?** changes like an adjective. Kúpeľňa ends in -a, so it's feminine: **aká**.",
           ref: "u3-l2#grammar-aky-what-it",
         },
+        { id: "speak-izba-je-velka", type: "speak", sk: "Izba je veľká a pekná.", en: "The room is big and nice." },
         {
           id: "choice-aky-je-balkon",
           type: "choice",
@@ -295,7 +296,6 @@ export const unit3: Unit = {
           why: "Each adjective matches its own noun. Kuchyňa is feminine, so **malá**, even though veľký before it goes with internát, which is masculine.",
           ref: "u3-l2#grammar-one-adjective-three",
         },
-        { id: "speak-izba-je-velka", type: "speak", sk: "Izba je veľká a pekná.", en: "The room is big and nice." },
       ],
     },
     {
@@ -339,6 +339,7 @@ export const unit3: Unit = {
           ],
           note: "**milý** = kind, sweet; **sympatický** = likeable, someone you warm to.",
         },
+        { id: "speak-aky-je-tomas", type: "speak", sk: "Aký je Tomáš? Je milý.", en: "What's Tomáš like? He's kind." },
         {
           id: "fill-lucia-je-vesela",
           type: "fill",
@@ -440,7 +441,6 @@ export const unit3: Unit = {
           ],
           distractors: ["weak", "She's"],
         },
-        { id: "speak-aky-je-tomas", type: "speak", sk: "Aký je Tomáš? Je milý.", en: "What's Tomáš like? He's kind." },
       ],
     },
     {
@@ -540,6 +540,7 @@ export const unit3: Unit = {
           answer: 0,
           en: "The desk is on the left.",
         },
+        { id: "speak-lampa-je-vlavo", type: "speak", sk: "Lampa je vľavo.", en: "The lamp is on the left." },
         { id: "vpredu-vzadu", type: "intro", sk: "vpredu – vzadu", en: "at the front – at the back" },
         {
           id: "choice-skrina-je-vzadu",
@@ -595,7 +596,6 @@ export const unit3: Unit = {
           ],
           distractors: ["bed", "left"],
         },
-        { id: "speak-lampa-je-vlavo", type: "speak", sk: "Lampa je vľavo.", en: "The lamp is on the left." },
       ],
     },
     {
@@ -683,6 +683,7 @@ export const unit3: Unit = {
           why: "Possessives match the gender of the thing owned. Izba is feminine, so **moja**. Watch the vowel: môj for masculine, but moja.",
           ref: "u3-l4#grammar-my-your-our",
         },
+        { id: "speak-to-je-moja", type: "speak", sk: "To je moja izba.", en: "That's my room." },
         {
           id: "fill-kde-je-tvoj",
           type: "fill",
@@ -798,7 +799,6 @@ export const unit3: Unit = {
             { wrong: "dole", right: "hore", why: "Upstairs is **hore**. Dole is its opposite, downstairs." },
           ],
         },
-        { id: "speak-to-je-moja", type: "speak", sk: "To je moja izba.", en: "That's my room." },
       ],
     },
     {
@@ -820,6 +820,7 @@ export const unit3: Unit = {
           en: "Come in!",
           note: "To two or more people, or formally. To one friend: **Poď ďalej!**",
         },
+        { id: "speak-podte-dalej", type: "speak", sk: "Poďte ďalej!", en: "Come in!" },
         {
           id: "choice-podte-dalej",
           type: "choice",
@@ -929,7 +930,6 @@ export const unit3: Unit = {
           why: "Byt is masculine (it ends in a consonant), so the adjective takes **-ý**: lacn**ý**, just like drahý.",
           ref: "u3-l2#grammar-one-adjective-three",
         },
-        { id: "speak-podte-dalej", type: "speak", sk: "Poďte ďalej!", en: "Come in!" },
       ],
     },
     {
@@ -971,6 +971,7 @@ export const unit3: Unit = {
           why: "**Ktorý?** changes like an adjective. Izba is feminine, so **ktorá**.",
           ref: "u3-l6#grammar-ktory-which-one",
         },
+        { id: "speak-ktora-izba-je", type: "speak", sk: "Ktorá izba je tvoja?", en: "Which room is yours?" },
         {
           id: "fill-ktory-stol-je",
           type: "fill",
@@ -1092,7 +1093,6 @@ export const unit3: Unit = {
           why: "The answer says what the flat is like, so the question is **Aký?** Ktorý asks which one, čí asks whose.",
           ref: "u3-l2#grammar-aky-what-it",
         },
-        { id: "speak-ktora-izba-je", type: "speak", sk: "Ktorá izba je tvoja?", en: "Which room is yours?" },
       ],
     },
     {
@@ -1282,6 +1282,7 @@ export const unit3: Unit = {
           why: "Lampa is feminine, so Emmin adds **-a**: Emmin**a**.",
           ref: "u3-l6#grammar-whose-tomas-s",
         },
+        { id: "speak-aka-je-tvoja", type: "speak", sk: "Aká je tvoja izba?", en: "What's your room like?" },
         {
           id: "choice-mala-a-tmava",
           type: "choice",
@@ -1343,7 +1344,6 @@ export const unit3: Unit = {
             { wrong: "vpredu", right: "vzadu", why: "At the back is **vzadu**. Vpredu is its opposite, at the front." },
           ],
         },
-        { id: "speak-aka-je-tvoja", type: "speak", sk: "Aká je tvoja izba?", en: "What's your room like?" },
       ],
     },
   ],

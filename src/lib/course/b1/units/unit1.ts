@@ -102,6 +102,7 @@ export const unit1: Unit = {
           en: "At last!",
           note: "Relief, with a little reproach, when someone at last turns up or something at last happens. **konečne** = at last, finally.",
         },
+        { id: "speak-no-konecne-sedime", type: "speak", sk: "No konečne! Sedíme v treťom rade.", en: "At last! We're sitting in the third row." },
         {
           id: "build-prepac-meskam-autobus",
           type: "build",
@@ -182,7 +183,6 @@ export const unit1: Unit = {
             { sk: "dekan", en: "dean" },
           ],
         },
-        { id: "speak-no-konecne-sedime", type: "speak", sk: "No konečne! Sedíme v treťom rade.", en: "At last! We're sitting in the third row." },
         {
           id: "build-pani-dekanka-mala",
           type: "build",
@@ -463,6 +463,7 @@ export const unit1: Unit = {
             { wrong: "konal", right: "konala", why: "Promócia is feminine, so the past ends in **-la**: konala." },
           ],
         },
+        { id: "speak-promocia-sa-konala", type: "speak", sk: "Promócia sa konala v aule.", en: "The ceremony took place in the great hall." },
         {
           id: "zucastnit-sa",
           type: "intro",
@@ -591,7 +592,6 @@ export const unit1: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-promocia-sa-konala", type: "speak", sk: "Promócia sa konala v aule.", en: "The ceremony took place in the great hall." },
         {
           id: "match-konat-sa",
           type: "match",
@@ -709,6 +709,7 @@ export const unit1: Unit = {
           why: "The subject is **väčšina**, a feminine noun, so the verb is singular and feminine: **našla**.",
           ref: "b1-u1-l4#grammar-vacsina-mensina",
         },
+        { id: "speak-vacsina-z-nich-si", type: "speak", sk: "Väčšina z nich si našla prácu.", en: "Most of them found a job." },
         {
           id: "build-vacsina-z-nich-chce",
           type: "build",
@@ -790,7 +791,6 @@ export const unit1: Unit = {
           ],
           distractors: ["fewer", "most"],
         },
-        { id: "speak-vacsina-z-nich-si", type: "speak", sk: "Väčšina z nich si našla prácu.", en: "Most of them found a job." },
       ],
     },
     // Bc., Mgr., Ing., MUDr.: titles and how Slovaks use them; what people are and want to become.
@@ -883,6 +883,7 @@ export const unit1: Unit = {
           ],
           distractors: ["teacher", "rare"],
         },
+        { id: "speak-cim-sa-chces-stat", type: "speak", sk: "Čím sa chceš stať?", en: "What do you want to become?" },
         {
           id: "prekladatel",
           type: "intro",
@@ -962,7 +963,6 @@ export const unit1: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
-        { id: "speak-cim-sa-chces-stat", type: "speak", sk: "Čím sa chceš stať?", en: "What do you want to become?" },
       ],
     },
     // Schools in Slovakia, from the škôlka to lifelong learning; Lucia's and Emma's way so far.
@@ -1052,6 +1052,7 @@ export const unit1: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-chodila-som-na-gymnazium", type: "speak", sk: "Chodila som na gymnázium.", en: "I went to a grammar school." },
         {
           id: "prestupit",
           type: "intro",
@@ -1137,7 +1138,6 @@ export const unit1: Unit = {
             { sk: "vysoká škola", en: "university" },
           ],
         },
-        { id: "speak-chodila-som-na-gymnazium", type: "speak", sk: "Chodila som na gymnázium.", en: "I went to a grammar school." },
       ],
     },
     // October: Emma and Lucia start the last year of their bachelor's: theses, credits, state exams.
@@ -1223,6 +1223,7 @@ export const unit1: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-v-juni-mame-statnice", type: "speak", sk: "V júni máme štátnice.", en: "We've got our state exams in June." },
         {
           id: "fill-na-skuske-ma-skusal",
           type: "fill",
@@ -1301,7 +1302,6 @@ export const unit1: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-v-juni-mame-statnice", type: "speak", sk: "V júni máme štátnice.", en: "We've got our state exams in June." },
       ],
     },
     // Graded reading (draft): Emma's column for Lucia's magazine at the start of her final year:
@@ -1454,6 +1454,7 @@ export const unit1: Unit = {
           en: "Peter found a better job, so he handed in his notice.",
           why: "He's leaving by choice, so he **dal** výpoveď, handed it in. Dostať výpoveď would mean the firm sent him away.",
         },
+        { id: "speak-hladam-si-pracu", type: "speak", sk: "Hľadám si prácu.", en: "I'm looking for a job." },
         {
           id: "grammar-one-root-zamestn",
           type: "grammar",
@@ -1550,7 +1551,6 @@ export const unit1: Unit = {
             { sk: "zarábať", en: "to earn" },
           ],
         },
-        { id: "speak-hladam-si-pracu", type: "speak", sk: "Hľadám si prácu.", en: "I'm looking for a job." },
       ],
     },
     // Defining people and places: ten, kto…; to, čo…; miesto, kde, kam, odkiaľ.
@@ -1658,6 +1658,7 @@ export const unit1: Unit = {
           why: "She came from there: **odkiaľ**, where from, as in Odkiaľ si?",
           ref: "b1-u1-l9#grammar-miesto-kde",
         },
+        { id: "speak-rob-to-co-ta", type: "speak", sk: "Rob to, čo ťa teší.", en: "Do what makes you happy." },
         {
           id: "build-zamestnavatel-je-ten",
           type: "build",
@@ -1722,7 +1723,6 @@ export const unit1: Unit = {
           why: "A thing: **to, čo**.",
           ref: "b1-u1-l9#grammar-ten-kto-to-co",
         },
-        { id: "speak-rob-to-co-ta", type: "speak", sk: "Rob to, čo ťa teší.", en: "Do what makes you happy." },
       ],
     },
     // Particles: the small words that carry relief, certainty, limits, and a question tag.
@@ -1856,6 +1856,7 @@ export const unit1: Unit = {
             { wrong: "aspoň", right: "Vôbec", why: "Not at all is **vôbec**; aspoň means “at least”." },
           ],
         },
+        { id: "speak-konecne-mam-volny", type: "speak", sk: "Konečne mám voľný víkend!", en: "At last I've got a free weekend!" },
         {
           id: "fill-este-vobec-nie",
           type: "fill",
@@ -1924,7 +1925,6 @@ export const unit1: Unit = {
           why: "At the end of a question, **však** asks the other person to agree.",
           ref: "b1-u1-l10#grammar-vsak-question-tag",
         },
-        { id: "speak-konecne-mam-volny", type: "speak", sk: "Konečne mám voľný víkend!", en: "At last I've got a free weekend!" },
       ],
     },
     // Conjunctions in two parts, and where aj and tiež go; lebo, preto and ako revisited.
@@ -2063,6 +2063,7 @@ export const unit1: Unit = {
           why: "**Ani …, ani …** needs a negative verb, as nikto and nič do: **nemám**.",
           ref: "u8-l4#grammar-double-negation",
         },
+        { id: "speak-nemam-ani-cas", type: "speak", sk: "Nemám ani čas, ani peniaze.", en: "I've got neither time nor money." },
         {
           id: "fill-bakalarska-praca-je-kratsia",
           type: "fill",
@@ -2094,7 +2095,6 @@ export const unit1: Unit = {
           answers: ["The interview was easier than I expected.", "The interview was easier than I'd expected."],
           distractors: ["harder", "longer"],
         },
-        { id: "speak-nemam-ani-cas", type: "speak", sk: "Nemám ani čas, ani peniaze.", en: "I've got neither time nor money." },
       ],
     },
     // Martina registers at the job centre: the ticket, the clerk, her papers, her address.
@@ -2189,6 +2189,7 @@ export const unit1: Unit = {
             { wrong: "preukazu", right: "preukaz", why: "It's what you have, the object, and masculine things don't change: **preukaz**." },
           ],
         },
+        { id: "speak-chcem-sa-zaevidovat", type: "speak", sk: "Chcem sa zaevidovať na úrade práce.", en: "I'd like to register at the job centre." },
         {
           id: "trvaly-pobyt",
           type: "intro",
@@ -2234,7 +2235,6 @@ export const unit1: Unit = {
           ref: "a2-u6-l6#grammar-reported-ci",
         },
         { id: "listen-martina-sa-zaevidovala", type: "listen", sk: "Martina sa zaevidovala na úrade práce.", en: "Martina has registered at the job centre." },
-        { id: "speak-chcem-sa-zaevidovat", type: "speak", sk: "Chcem sa zaevidovať na úrade práce.", en: "I'd like to register at the job centre." },
       ],
     },
     // Graded reading (draft): Lucia interviews Martina for Bodka about her job hunt. Knows
@@ -2444,6 +2444,7 @@ export const unit1: Unit = {
           answers: ["Do you know if I can pay by card here?", "Do you know if I can pay here by card?"],
           distractors: ["when", "cash"],
         },
+        { id: "speak-viete-ci-je-tu-bankomat", type: "speak", sk: "Viete, či je tu bankomat?", en: "Do you know if there's a cash machine here?" },
         {
           id: "fill-viete-kto-mi-pomoze",
           type: "fill",
@@ -2478,7 +2479,6 @@ export const unit1: Unit = {
             { wrong: "kam", right: "kde", why: "Where you can do something: **kde**, as in Kde si môžem vziať…? Kam asks where to." },
           ],
         },
-        { id: "speak-viete-ci-je-tu-bankomat", type: "speak", sk: "Viete, či je tu bankomat?", en: "Do you know if there's a cash machine here?" },
       ],
     },
     // Rooms, trams and grades called by their numbers: päťka, deviatka, dvadsaťpäťka.
@@ -2593,6 +2593,7 @@ export const unit1: Unit = {
             { sk: "dvadsaťpäťka", en: "number twenty-five" },
           ],
         },
+        { id: "speak-chodte-na-dvadsatpatku", type: "speak", sk: "Choďte na dvadsaťpäťku.", en: "Go to room 25." },
         {
           id: "choice-mami-dostal-som-patku",
           type: "choice",
@@ -2635,7 +2636,6 @@ export const unit1: Unit = {
           answers: ["Why are we wasting time here?", "Why are we wasting our time here?"],
           distractors: ["losing", "money"],
         },
-        { id: "speak-chodte-na-dvadsatpatku", type: "speak", sk: "Choďte na dvadsaťpäťku.", en: "Go to room 25." },
       ],
     },
     // Men in the plural as subject and object, and the freer word order the endings allow.
@@ -2747,6 +2747,7 @@ export const unit1: Unit = {
             { wrong: "programátori", right: "programátorov", why: "Men as the object take **-ov**: **programátorov**." },
           ],
         },
+        { id: "speak-pan-hudak-pozval-troch", type: "speak", sk: "Pán Hudák pozval troch uchádzačov.", en: "Mr Hudák invited three candidates." },
         {
           id: "choice-ktora-otazka-klesa",
           type: "choice",
@@ -2781,7 +2782,6 @@ export const unit1: Unit = {
           ],
           distractors: ["gave", "one"],
         },
-        { id: "speak-pan-hudak-pozval-troch", type: "speak", sk: "Pán Hudák pozval troch uchádzačov.", en: "Mr Hudák invited three candidates." },
       ],
     },
     // Aspect again, with this unit's verbs: two-aspect absolvovať and promovať, and new pairs.
@@ -2960,6 +2960,7 @@ export const unit1: Unit = {
           why: "**Vždy**, again and again: the imperfective **pripomína**.",
           ref: "a2-u7-l5#grammar-again-or-once",
         },
+        { id: "speak-martina-promovala-v", type: "speak", sk: "Martina promovala v októbri.", en: "Martina graduated in October." },
         {
           id: "fill-este-dnes-zistim",
           type: "fill",
@@ -3015,7 +3016,6 @@ export const unit1: Unit = {
           why: "**Promovať** is imperfective and perfective at once, so its present form can point to the future, as a perfective's does.",
           ref: "b1-u1-l15#grammar-both-aspects",
         },
-        { id: "speak-martina-promovala-v", type: "speak", sk: "Martina promovala v októbri.", en: "Martina graduated in October." },
       ],
     },
     // Martina asks Emma to help with a cover letter for a radio job: the ad and the letter.
@@ -3122,6 +3122,12 @@ export const unit1: Unit = {
           ],
         },
         {
+          id: "speak-uchadzam-sa-o-miesto",
+          type: "speak",
+          sk: "Uchádzam sa o miesto redaktorky.",
+          en: "I'm applying for the post of editor.",
+        },
+        {
           id: "choice-ako-martina-ukonci-list",
           type: "choice",
           question: "How does Martina end her letter to the radio station?",
@@ -3151,12 +3157,6 @@ export const unit1: Unit = {
             "The firm is looking for people with qualifications and experience.",
           ],
           distractors: ["children", "without"],
-        },
-        {
-          id: "speak-uchadzam-sa-o-miesto",
-          type: "speak",
-          sk: "Uchádzam sa o miesto redaktorky.",
-          en: "I'm applying for the post of editor.",
         },
         {
           id: "build-martina-bola-uspesna",
@@ -3337,6 +3337,7 @@ export const unit1: Unit = {
           answer: 0,
           en: "Everyone here has a contract; nobody works off the books.",
         },
+        { id: "speak-kedy-mozem-zacat", type: "speak", sk: "Kedy môžem začať?", en: "When can I start?" },
         {
           id: "build-kedy-mozete-zacat",
           type: "build",
@@ -3396,7 +3397,6 @@ export const unit1: Unit = {
             { wrong: "hodiny", right: "hodín", why: "From five up, the genitive plural: dvadsať **hodín**." },
           ],
         },
-        { id: "speak-kedy-mozem-zacat", type: "speak", sk: "Kedy môžem začať?", en: "When can I start?" },
       ],
     },
     // Emma's personal details form for her contract, and the numbers of everyday life.
@@ -3507,6 +3507,7 @@ export const unit1: Unit = {
           answer: 0,
           why: "**Nedá sa nič robiť** accepts what you can't change. No konečne is relief, Blahoželám congratulations.",
         },
+        { id: "speak-dvadsat-deka-sunky", type: "speak", sk: "Dvadsať deka šunky, prosím.", en: "Two hundred grams of ham, please." },
         {
           id: "fill-staci-vam-dvadsat-deka",
           type: "fill",
@@ -3546,7 +3547,6 @@ export const unit1: Unit = {
             { sk: "poradové číslo", en: "queue number" },
           ],
         },
-        { id: "speak-dvadsat-deka-sunky", type: "speak", sk: "Dvadsať deka šunky, prosím.", en: "Two hundred grams of ham, please." },
       ],
     },
     // Graded reading (draft): Hudák's side of the interviews, told to Petra at reception on the
@@ -3759,6 +3759,7 @@ export const unit1: Unit = {
           why: "Asking about a time keeps the question word, as in Kedy bude…?: **kedy**. Či is only for yes/no questions.",
           ref: "b1-u1-viete-kde#grammar-viete-kde-ci",
         },
+        { id: "speak-prisla-som-nahlasit", type: "speak", sk: "Prišla som nahlásiť novú adresu.", en: "I've come to report my new address." },
         {
           id: "vybavit",
           type: "intro",
@@ -3820,7 +3821,6 @@ export const unit1: Unit = {
             { sk: "pečiatka", en: "stamp" },
           ],
         },
-        { id: "speak-prisla-som-nahlasit", type: "speak", sk: "Prišla som nahlásiť novú adresu.", en: "I've come to report my new address." },
       ],
     },
     // People in the plural: nationalities and jobs in -i, -ia, -ovia, and in every case.
@@ -3954,6 +3954,7 @@ export const unit1: Unit = {
             { wrong: "potrebujú", right: "nepotrebujú", why: "Don't need: **ne**potrebujú." },
           ],
         },
+        { id: "speak-uradnici-boli-velmi", type: "speak", sk: "Úradníci boli veľmi milí.", en: "The officials were very nice." },
         {
           id: "fill-firma-posiela-vyplatu",
           type: "fill",
@@ -3997,7 +3998,6 @@ export const unit1: Unit = {
           why: "After a number from five up, and tisíc, the genitive plural: **obyvateľov**.",
           ref: "a2-u5-l16#grammar-from-five-up",
         },
-        { id: "speak-uradnici-boli-velmi", type: "speak", sk: "Úradníci boli veľmi milí.", en: "The officials were very nice." },
       ],
     },
     // Written practice: memorize rounds from the unit's cards, then the dictations.
@@ -4214,6 +4214,7 @@ export const unit1: Unit = {
             { wrong: "uchádzači", right: "uchádzačov", why: "Men as the object take **-ov**: **uchádzačov**." },
           ],
         },
+        { id: "speak-ty-to-zvladnes", type: "speak", sk: "Ty to zvládneš!", en: "You can do it!" },
         {
           id: "fill-martina-v-oktobri",
           type: "fill",
@@ -4247,7 +4248,6 @@ export const unit1: Unit = {
           why: "They're the subject, so men take -i: traja **uchádzači**.",
           ref: "u4-l5#grammar-counting-men-dvaja",
         },
-        { id: "speak-ty-to-zvladnes", type: "speak", sk: "Ty to zvládneš!", en: "You can do it!" },
         {
           id: "build-emma-podpisala-zmluvu",
           type: "build",

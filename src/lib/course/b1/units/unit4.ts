@@ -107,6 +107,7 @@ export const unit4: Unit = {
           en: "I didn't feel like it.",
           note: "You know **Chce sa mi spať** from A2. In the past it's **chcelo sa mi**: with no subject, the verb ends in -lo, whoever is speaking. Nechcelo sa mi umývať riad o druhej v noci.",
         },
+        { id: "speak-prepac-nechcelo-sa", type: "speak", sk: "Prepáč, nechcelo sa mi.", en: "Sorry, I didn't feel like it." },
         {
           id: "fill-v-noci-sa-mi",
           type: "fill",
@@ -185,7 +186,6 @@ export const unit4: Unit = {
           why: "Lucia tells her friend to stop: the ty imperative. Prestanú drops its ending and the n goes soft: **Prestaň**. Prestaňte is for vy.",
           ref: "a2-u6-l12#grammar-soft-endings",
         },
-        { id: "speak-prepac-nechcelo-sa", type: "speak", sk: "Prepáč, nechcelo sa mi.", en: "Sorry, I didn't feel like it." },
         {
           id: "build-nestalo-sa-to",
           type: "build",
@@ -252,6 +252,7 @@ export const unit4: Unit = {
           en: "Who's in favour?",
           note: "To call a vote. Then: **Kto je proti?** (Who's against?) To answer: **Som za.** or **Som proti.**",
         },
+        { id: "speak-kto-je-za", type: "speak", sk: "Kto je za? Kto je proti?", en: "Who's in favour? Who's against?" },
         {
           id: "je-to-nerozhodne",
           type: "intro",
@@ -363,7 +364,6 @@ export const unit4: Unit = {
           why: "A yes-or-no question is passed on with **či** (whether): opýtal sa, **či** môže…",
           ref: "a2-u6-l6#grammar-reported-ci",
         },
-        { id: "speak-kto-je-za", type: "speak", sk: "Kto je za? Kto je proti?", en: "Who's in favour? Who's against?" },
       ],
     },
     // Emma talks about the people around her: Tomáš, team leader since November, Rasťo at
@@ -470,6 +470,7 @@ export const unit4: Unit = {
           en: "Rasťo never gets anything done on time. He's unreliable.",
           why: "You can't rely on someone who's never on time: **ne**spoľahlivý.",
         },
+        { id: "speak-ma-velmi-dobru", type: "speak", sk: "Má veľmi dobrú povahu.", en: "He's very good-natured." },
         {
           id: "naivny-a-empaticky",
           type: "intro",
@@ -525,7 +526,6 @@ export const unit4: Unit = {
           answer: 0,
           why: "To his boss Marek says **vy** (Prepáčte), and he gives a reason. Nechcelo sa mi would be no excuse at all.",
         },
-        { id: "speak-ma-velmi-dobru", type: "speak", sk: "Má veľmi dobrú povahu.", en: "He's very good-natured." },
         {
           id: "build-kristina-je-skromna",
           type: "build",
@@ -683,6 +683,7 @@ export const unit4: Unit = {
           answer: 0,
           why: "Sociable and cheerful is the **sangvinik**, and a woman is a sangvinička. A melancholik is quiet, a flegmatik calm.",
         },
+        { id: "speak-som-skor-optimista", type: "speak", sk: "Som skôr optimista.", en: "I'm more of an optimist." },
         {
           id: "build-som-skor-extrovert",
           type: "build",
@@ -718,7 +719,6 @@ export const unit4: Unit = {
           why: "Something imagined takes the conditional, the past form + by: čo by si **robila**.",
           ref: "a2-u4-l16#grammar-keby-if",
         },
-        { id: "speak-som-skor-optimista", type: "speak", sk: "Som skôr optimista.", en: "I'm more of an optimist." },
         {
           id: "build-sebecky-clovek-mysli",
           type: "build",
@@ -838,6 +838,7 @@ export const unit4: Unit = {
             { wrong: "dôležitejší", right: "dôležitejšia", why: "It describes strava, which is feminine: **dôležitejšia**." },
           ],
         },
+        { id: "speak-jem-pestru-a", type: "speak", sk: "Jem pestrú a výživnú stravu.", en: "I eat a varied, nourishing diet." },
         {
           id: "fill-keby-si-pravidelne",
           type: "fill",
@@ -872,7 +873,6 @@ export const unit4: Unit = {
             { sk: "pozitívne myslenie", en: "positive thinking" },
           ],
         },
-        { id: "speak-jem-pestru-a", type: "speak", sk: "Jem pestrú a výživnú stravu.", en: "I eat a varied, nourishing diet." },
         {
           id: "build-bielkoviny-su-v",
           type: "build",
@@ -986,6 +986,7 @@ export const unit4: Unit = {
           en: "You're panicking for nothing.",
           note: "**zbytočný** = unnecessary. To cheer someone up: **Nebuď smutná!** **To zvládneš!**",
         },
+        { id: "speak-robis-zbytocnu-paniku", type: "speak", sk: "Robíš zbytočnú paniku.", en: "You're panicking for nothing." },
         {
           id: "choice-nezvladnem-to",
           type: "choice",
@@ -1016,7 +1017,6 @@ export const unit4: Unit = {
           why: "After buď the adjective agrees with the person: Emma is a woman, so **smutná**.",
           ref: "a2-u6-l13#grammar-irregular-imperatives",
         },
-        { id: "speak-robis-zbytocnu-paniku", type: "speak", sk: "Robíš zbytočnú paniku.", en: "You're panicking for nothing." },
         {
           id: "build-ked-som-vystresovana",
           type: "build",
@@ -1152,6 +1152,7 @@ export const unit4: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
+        { id: "speak-pacient-sa-rychlo", type: "speak", sk: "Pacient sa rýchlo vylieči.", en: "The patient will soon get better." },
         {
           id: "fill-rana-velmi-krvaca",
           type: "fill",
@@ -1163,7 +1164,6 @@ export const unit4: Unit = {
           why: "Rana (the wound) is the subject, ona: **krváca**.",
           ref: "u2-l4#grammar-verbs-ending-each",
         },
-        { id: "speak-pacient-sa-rychlo", type: "speak", sk: "Pacient sa rýchlo vylieči.", en: "The patient will soon get better." },
         {
           id: "build-po-operacii-musi",
           type: "build",
@@ -1276,6 +1276,7 @@ export const unit4: Unit = {
           why: "**Škodiť** takes the dative. Pečeň is feminine and ends in a consonant, so it takes **-i**, like neter → neteri.",
           ref: "a2-u3-komu#grammar-dative-ii-u",
         },
+        { id: "speak-prevencia-je-lepsia", type: "speak", sk: "Prevencia je lepšia ako liečba.", en: "Prevention is better than cure." },
         {
           id: "fill-fajcenie-skodi",
           type: "fill",
@@ -1314,7 +1315,6 @@ export const unit4: Unit = {
           why: "**Dostatok** (enough) works like veľa: the genitive follows, spánok → **spánku**.",
           ref: "a2-u5-l16#grammar-quantity-words",
         },
-        { id: "speak-prevencia-je-lepsia", type: "speak", sk: "Prevencia je lepšia ako liečba.", en: "Prevention is better than cure." },
         {
           id: "build-lekarka-mi-dala",
           type: "build",
@@ -1535,6 +1535,7 @@ export const unit4: Unit = {
             { wrong: "kolegyne", right: "kolegyniam", why: "To whom: the dative plural. Kolegyňa is soft, so **-iam**: kolegyn**iam**." },
           ],
         },
+        { id: "speak-dakujem-vsetkym-kolegyniam", type: "speak", sk: "Ďakujem všetkým kolegyniam.", en: "Thank you to all my colleagues." },
         {
           id: "grammar-accusative-and-dative",
           type: "grammar",
@@ -1591,7 +1592,6 @@ export const unit4: Unit = {
           why: "The girls are who she shows them to, the dative. Dievča is neuter, so the plural takes **-ám**: dievčat**ám**.",
           ref: "b1-u4-l9#grammar-dative-plural-iam",
         },
-        { id: "speak-dakujem-vsetkym-kolegyniam", type: "speak", sk: "Ďakujem všetkým kolegyniam.", en: "Thank you to all my colleagues." },
         {
           id: "build-lucia-poslala-nove",
           type: "build",
@@ -1743,6 +1743,7 @@ export const unit4: Unit = {
           why: "With **chýbať** the quality is the subject, trpezlivosť, one thing: **chýba**. The person is in the dative: cholerik**ovi**.",
           ref: "b1-u4-l10#grammar-nema-chyba-mu",
         },
+        { id: "speak-mrzi-ma-ze", type: "speak", sk: "Mrzí ma, že nemôžem prísť.", en: "I'm sorry I can't come." },
         {
           id: "fill-kristine-chyba",
           type: "fill",
@@ -1777,7 +1778,6 @@ export const unit4: Unit = {
           why: "**Chce sa mi** has no subject, so it's always **chce**, whoever wants: chce sa mi, chce sa jej.",
           ref: "a2-u3-mi-mne#grammar-je-mi-zima",
         },
-        { id: "speak-mrzi-ma-ze", type: "speak", sk: "Mrzí ma, že nemôžem prísť.", en: "I'm sorry I can't come." },
       ],
     },
     // Verbs with the dative: vyhýbať sa, podliehať, slúžiť, vďačiť, venovať sa, veriť; and
@@ -1900,6 +1900,7 @@ export const unit4: Unit = {
           why: "To an older stranger, Emma says vy: she **vyká** jej. Tykať is saying ty.",
           ref: "b1-u4-l11#grammar-tykat-vykat",
         },
+        { id: "speak-mozeme-si-tykat", type: "speak", sk: "Môžeme si tykať?", en: "Shall we say ty to each other?" },
         {
           id: "fill-emma-sa-ozvala",
           type: "fill",
@@ -1922,7 +1923,6 @@ export const unit4: Unit = {
             { sk: "venovať sa", en: "to spend time on" },
           ],
         },
-        { id: "speak-mozeme-si-tykat", type: "speak", sk: "Môžeme si tykať?", en: "Shall we say ty to each other?" },
       ],
     },
     // K + the dative after verbs and nouns (patriť k, pridať sa k, priznať sa k, vyjadriť sa
@@ -1989,6 +1989,7 @@ export const unit4: Unit = {
           why: "**Pridať sa** takes **k** + the dative: k nám. Ku is only before k, g and mne.",
           ref: "b1-u4-l12#grammar-k-verbs",
         },
+        { id: "speak-pridas-sa-k", type: "speak", sk: "Pridáš sa k nám?", en: "Will you join us?" },
         {
           id: "fill-tomas-sa-pridal",
           type: "fill",
@@ -2077,7 +2078,6 @@ export const unit4: Unit = {
           why: "In spite of is **napriek**. Vďaka is thanks to, proti is against.",
           ref: "a2-u3-k-ujovi#grammar-oproti-vdaka",
         },
-        { id: "speak-pridas-sa-k", type: "speak", sk: "Pridáš sa k nám?", en: "Will you join us?" },
       ],
     },
     // Tomáš's first Sundays in his new flat in Rača. He rings his parents in Košice and
@@ -2171,6 +2171,7 @@ export const unit4: Unit = {
           why: "Mama is the one sending word, ona, and -ovať verbs go like študovať: odkaz**uje**.",
           ref: "u2-l4#grammar-studovat-rozumiet",
         },
+        { id: "speak-mama-ti-odkazuje", type: "speak", sk: "Mama ti odkazuje, aby si zavolal.", en: "Mum says you should ring her." },
         {
           id: "build-odkaz-jej-ze",
           type: "build",
@@ -2204,7 +2205,6 @@ export const unit4: Unit = {
           ],
           distractors: ["never", "week"],
         },
-        { id: "speak-mama-ti-odkazuje", type: "speak", sk: "Mama ti odkazuje, aby si zavolal.", en: "Mum says you should ring her." },
         {
           id: "fill-ako-travis-nedelu",
           type: "fill",
@@ -2240,6 +2240,7 @@ export const unit4: Unit = {
           en: "lonely",
           note: "Sám says nobody else is there; **osamelý** says you feel alone. Loneliness is **osamelosť**; being on your own is **samota**.",
         },
+        { id: "speak-nie-som-osamely", type: "speak", sk: "Nie som osamelý, len som sám.", en: "I'm not lonely, I'm just on my own." },
         {
           id: "choice-prva-nedela-v",
           type: "choice",
@@ -2381,7 +2382,6 @@ export const unit4: Unit = {
             { sk: "samostatný", en: "independent" },
           ],
         },
-        { id: "speak-nie-som-osamely", type: "speak", sk: "Nie som osamelý, len som sám.", en: "I'm not lonely, I'm just on my own." },
       ],
     },
     // Graded reading (draft): Tomáš's longer reply to Emma's "Ako to myslíš, že si sám?" (l14) on
@@ -2541,6 +2541,7 @@ export const unit4: Unit = {
           answer: 0,
           why: "In a **kompromis** each side gives something: Emma takes the dishes, Lucia the bathroom. The other replies refuse or only apologise.",
         },
+        { id: "speak-dohodnime-sa-na", type: "speak", sk: "Dohodnime sa na pravidlách.", en: "Let's agree on the rules." },
         {
           id: "ohladuplny",
           type: "intro",
@@ -2570,7 +2571,6 @@ export const unit4: Unit = {
           why: "A direct request to a friend: the ty imperative, **Vysvetli**. Vysvetlite is for vy.",
           ref: "a2-u6-l12#grammar-two-consonants-i",
         },
-        { id: "speak-dohodnime-sa-na", type: "speak", sk: "Dohodnime sa na pravidlách.", en: "Let's agree on the rules." },
         {
           id: "build-nakoniec-sme-sa",
           type: "build",
@@ -2668,6 +2668,7 @@ export const unit4: Unit = {
           why: "Something you may do **je dovolené** (is allowed). Je zakázané is the opposite, and netreba only says there's no need.",
           ref: "b1-u4-treba#grammar-treba-zakazane",
         },
+        { id: "speak-netreba-dakujem", type: "speak", sk: "Netreba, ďakujem.", en: "No need, thanks." },
         {
           id: "fill-keby-si-chcela",
           type: "fill",
@@ -2718,7 +2719,6 @@ export const unit4: Unit = {
           why: "**Je nutné** = it's necessary, a formal must, like je potrebné.",
           ref: "b1-u4-treba#grammar-treba-zakazane",
         },
-        { id: "speak-netreba-dakujem", type: "speak", sk: "Netreba, ďakujem.", en: "No need, thanks." },
         {
           id: "build-po-desiatej-je",
           type: "build",
@@ -2847,6 +2847,7 @@ export const unit4: Unit = {
           en: "It gets on my nerves.",
           note: "You know **liezť na nervy** from unit 2: Zápchy mi lezú na nervy. With a person: Rasťo mi lezie na nervy.",
         },
+        { id: "speak-lezie-mi-to", type: "speak", sk: "Lezie mi to na nervy.", en: "It gets on my nerves." },
         {
           id: "mlci-ako-ryba",
           type: "intro",
@@ -2956,7 +2957,6 @@ export const unit4: Unit = {
           ],
           distractors: ["never", "him"],
         },
-        { id: "speak-lezie-mi-to", type: "speak", sk: "Lezie mi to na nervy.", en: "It gets on my nerves." },
       ],
     },
     // Seba in every case: the short sa and si you know, the long forms after prepositions,
@@ -3079,6 +3079,7 @@ export const unit4: Unit = {
             { wrong: "seba", right: "sebou", why: "Byť sám sebou takes the instrumental: **sebou**." },
           ],
         },
+        { id: "speak-zober-si-to", type: "speak", sk: "Zober si to so sebou.", en: "Take it with you." },
         {
           id: "fill-kristina-neveri-sama",
           type: "fill",
@@ -3109,7 +3110,6 @@ export const unit4: Unit = {
           answers: ["Rasťo only thinks about himself.", "Rasťo thinks only about himself.", "Rasťo only thinks of himself.", "Rasťo thinks only of himself."],
           distractors: ["her", "us"],
         },
-        { id: "speak-zober-si-to", type: "speak", sk: "Zober si to so sebou.", en: "Take it with you." },
       ],
     },
     // Graded reading (draft): Kristína's column in Bodka: quiet at meetings, not with Daniel and
@@ -3294,6 +3294,7 @@ export const unit4: Unit = {
           why: "Nothing follows the verb, so it's the whole person: **sa**.",
           ref: "b1-u4-l18#grammar-sa-or-si-dressing",
         },
+        { id: "speak-oblec-si-teply", type: "speak", sk: "Obleč si teplý sveter!", en: "Put on a warm jumper!" },
         {
           id: "fill-obuj-si-teple",
           type: "fill",
@@ -3328,7 +3329,6 @@ export const unit4: Unit = {
             { wrong: "brada", right: "bradu", why: "The beard is the object: brada → **bradu**." },
           ],
         },
-        { id: "speak-oblec-si-teply", type: "speak", sk: "Obleč si teplý sveter!", en: "Put on a warm jumper!" },
         {
           id: "build-lucia-si-upratala",
           type: "build",
@@ -3447,6 +3447,7 @@ export const unit4: Unit = {
           why: "Two people quarrelled, so the past form ends in **-li**: hádali sa.",
           ref: "u7-l5#grammar-past-tense-l",
         },
+        { id: "speak-s-luciou-si", type: "speak", sk: "S Luciou si rozumieme.", en: "Lucia and I get on well." },
         {
           id: "grammar-rozpravat-sa",
           type: "grammar",
@@ -3484,7 +3485,6 @@ export const unit4: Unit = {
           why: "Telling someone something: **rozprávať** niekomu, without sa.",
           ref: "b1-u4-l19#grammar-rozpravat-sa",
         },
-        { id: "speak-s-luciou-si", type: "speak", sk: "S Luciou si rozumieme.", en: "Lucia and I get on well." },
         {
           id: "build-kedysi-sme-si",
           type: "build",
@@ -3629,6 +3629,7 @@ export const unit4: Unit = {
           why: "**Uvedomiť si** always takes si.",
           ref: "b1-u4-l20#grammar-si-mind-verbs",
         },
+        { id: "speak-velmi-si-to", type: "speak", sk: "Veľmi si to vážim.", en: "I really appreciate it." },
         {
           id: "fill-velmi-si-vazim",
           type: "fill",
@@ -3651,7 +3652,6 @@ export const unit4: Unit = {
           why: "Emma is a woman, so the past form ends in **-la**: zvykla si.",
           ref: "u7-l5#grammar-past-tense-l",
         },
-        { id: "speak-velmi-si-to", type: "speak", sk: "Veľmi si to vážim.", en: "I really appreciate it." },
         {
           id: "build-tomas-si-uvedomil",
           type: "build",
@@ -3778,6 +3778,7 @@ export const unit4: Unit = {
           why: "Once, yesterday: the perfective **odkázala**.",
           ref: "a2-u7-l5#grammar-again-or-once",
         },
+        { id: "speak-odloz-to-na", type: "speak", sk: "Odlož to na inokedy.", en: "Leave it for another time." },
         {
           id: "build-odlozme-to-na-pondelok",
           type: "build",
@@ -3822,7 +3823,6 @@ export const unit4: Unit = {
           why: "Každý deň (every day) means a habit: the imperfective **mažem**, from mazať. Zmazať is the perfective.",
           ref: "a2-u7-l5#grammar-again-or-once",
         },
-        { id: "speak-odloz-to-na", type: "speak", sk: "Odlož to na inokedy.", en: "Leave it for another time." },
       ],
     },
     // February: Hudák's office goes to the mountains for a team-building weekend run by an
@@ -3930,6 +3930,7 @@ export const unit4: Unit = {
             { wrong: "znamená", right: "znamenajú", why: "Vzťahy, more than one, is the subject: **znamenajú**." },
           ],
         },
+        { id: "speak-vztahy-v-time", type: "speak", sk: "Vzťahy v tíme sa vyjasnili.", en: "Relations in the team have cleared up." },
         {
           id: "vyrazilo-mi-to-dych",
           type: "intro",
@@ -3957,7 +3958,6 @@ export const unit4: Unit = {
             { wrong: "agentúra", right: "agentúru", why: "The agency is what you recommend, the object: **agentúru**." },
           ],
         },
-        { id: "speak-vztahy-v-time", type: "speak", sk: "Vzťahy v tíme sa vyjasnili.", en: "Relations in the team have cleared up." },
         {
           id: "build-po-teambuildingu-sa",
           type: "build",
@@ -4164,6 +4164,7 @@ export const unit4: Unit = {
           why: "Správanie (behaviour) needs an adjective: riziko → **rizikový**, with -é for the neuter správanie.",
           ref: "b1-u4-l23#grammar-adjectives-for-qualities",
         },
+        { id: "speak-radsej-sa-stretnem", type: "speak", sk: "Radšej sa stretnem naživo.", en: "I'd rather meet in person." },
         {
           id: "fill-na-jednej-strane",
           type: "fill",
@@ -4223,7 +4224,6 @@ export const unit4: Unit = {
             { sk: "závislosť", en: "addiction" },
           ],
         },
-        { id: "speak-radsej-sa-stretnem", type: "speak", sk: "Radšej sa stretnem naživo.", en: "I'd rather meet in person." },
         {
           id: "build-tomas-a-bara",
           type: "build",
@@ -4335,6 +4335,7 @@ export const unit4: Unit = {
           why: "**V** for where takes the locative: aplikácia → v **aplikácii**, as Lucia → o Lucii.",
           ref: "u8-l5#grammar-where-locative-case",
         },
+        { id: "speak-stiahni-si-tuto", type: "speak", sk: "Stiahni si túto aplikáciu!", en: "Download this app!" },
         {
           id: "fill-na-internete-si",
           type: "fill",
@@ -4366,7 +4367,6 @@ export const unit4: Unit = {
             { wrong: "auto", right: "aute", why: "**V** for where takes the locative: v **aute**." },
           ],
         },
-        { id: "speak-stiahni-si-tuto", type: "speak", sk: "Stiahni si túto aplikáciu!", en: "Download this app!" },
       ],
     },
     // February: after weeks of chess and chat, Tomáš and Bara meet at last. She has no photo
@@ -4383,6 +4383,7 @@ export const unit4: Unit = {
           en: "Let's meet at last!",
           note: "**konečne** = at last. Stretnime is the let's form of stretnúť sa. Bara writes back: Rada by som ťa **spoznala** naživo. (spoznať = to get to know; to recognise)",
         },
+        { id: "speak-stretnime-sa-konecne", type: "speak", sk: "Stretnime sa konečne!", en: "Let's meet at last!" },
         {
           id: "choice-rada-by-som",
           type: "choice",
@@ -4512,7 +4513,6 @@ export const unit4: Unit = {
             { wrong: "išiel", right: "išli", why: "Two people went: **išli**." },
           ],
         },
-        { id: "speak-stretnime-sa-konecne", type: "speak", sk: "Stretnime sa konečne!", en: "Let's meet at last!" },
       ],
     },
     // Bodka's poll for February: what matters in a relationship? Trust, faithfulness,
@@ -4629,6 +4629,7 @@ export const unit4: Unit = {
           why: "**Odpustiť** takes the dative: odpusť **mi**. Ma is the accusative.",
           ref: "a2-u3-mi-mne#grammar-dative-pronouns",
         },
+        { id: "speak-odpust-mi-prosim", type: "speak", sk: "Odpusť mi, prosím.", en: "Please forgive me." },
         {
           id: "fill-po-hadke-si",
           type: "fill",
@@ -4653,7 +4654,6 @@ export const unit4: Unit = {
           ],
           distractors: ["never", "three"],
         },
-        { id: "speak-odpust-mi-prosim", type: "speak", sk: "Odpusť mi, prosím.", en: "Please forgive me." },
       ],
     },
     // Written practice: memorize rounds from the unit's cards, then the dictations.
@@ -4910,6 +4910,7 @@ export const unit4: Unit = {
           why: "A piece of clothing follows the verb, so it's **si**.",
           ref: "b1-u4-l18#grammar-sa-or-si-dressing",
         },
+        { id: "speak-dakujem-len-ochutnam", type: "speak", sk: "Ďakujem, len ochutnám.", en: "Thank you, I'll just have a taste." },
         {
           id: "fill-rasto-stale-odklada",
           type: "fill",
@@ -4950,7 +4951,6 @@ export const unit4: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
-        { id: "speak-dakujem-len-ochutnam", type: "speak", sk: "Ďakujem, len ochutnám.", en: "Thank you, I'll just have a taste." },
         {
           id: "build-veronika-osetrila-ranu",
           type: "build",

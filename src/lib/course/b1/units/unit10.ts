@@ -106,6 +106,7 @@ export const unit10: Unit = {
           en: "It's been ages!",
           note: "**vek** = an age, an era; **celé veky** = whole ages. Also: Dlho sme sa nevideli. = We haven't seen each other for a long time.",
         },
+        { id: "speak-su-to-uz", type: "speak", sk: "Sú to už celé veky!", en: "It's been ages!" },
         {
           id: "choice-daniel-su-to",
           type: "choice",
@@ -172,7 +173,6 @@ export const unit10: Unit = {
           distractors: ["before", "friends"],
         },
         { id: "listen-gratulujem-k-promocii", type: "listen", sk: "Gratulujem k promócii, Emma!", en: "Congratulations on your graduation, Emma!" },
-        { id: "speak-su-to-uz", type: "speak", sk: "Sú to už celé veky!", en: "It's been ages!" },
         {
           id: "match-promocia",
           type: "match",
@@ -280,6 +280,7 @@ export const unit10: Unit = {
           why: "**S** (with) takes the instrumental, and -ovci ends in **-ami** there: so Šimkov**cami**.",
           ref: "b1-u10-l2#grammar-ovci-cases",
         },
+        { id: "speak-dnes-veceriame-u", type: "speak", sk: "Dnes večeriame u Šimkovcov.", en: "Tonight we're having dinner at the Šimkos'." },
         {
           id: "fill-simkovci-sa-stale",
           type: "fill",
@@ -370,7 +371,6 @@ export const unit10: Unit = {
             { wrong: "Žilina", right: "Žiliny", why: "**Zo** (from) takes the genitive: zo **Žiliny**." },
           ],
         },
-        { id: "speak-dnes-veceriame-u", type: "speak", sk: "Dnes večeriame u Šimkovcov.", en: "Tonight we're having dinner at the Šimkos'." },
       ],
     },
     // Graded reading (draft): the evening of the graduation (l1), the Šimkos driving home to
@@ -538,6 +538,7 @@ export const unit10: Unit = {
           answer: 0,
           why: "**Nie je to až také zlé** disagrees gently and gives a reason. Máš pravdu agrees, and To nie je tvoja vec (that's none of your business) is rude.",
         },
+        { id: "speak-podla-mna-je", type: "speak", sk: "Podľa mňa je to dobrý plán.", en: "In my opinion it's a good plan." },
         {
           id: "dat-dokopy",
           type: "intro",
@@ -611,7 +612,6 @@ export const unit10: Unit = {
             { wrong: "penzión", right: "penzióne", why: "**V** for where you stay takes the locative: v **penzióne**." },
           ],
         },
-        { id: "speak-podla-mna-je", type: "speak", sk: "Podľa mňa je to dobrý plán.", en: "In my opinion it's a good plan." },
         {
           id: "match-pozriet-si",
           type: "match",
@@ -721,6 +721,7 @@ export const unit10: Unit = {
           why: "**V** + týždeň takes the locative: v posledn**om** júnovom týždni. Týždeň is masculine, so -om, not -ej.",
           ref: "b1-u10-l4#grammar-when-two-ways",
         },
+        { id: "speak-uvidime-sa-prvy", type: "speak", sk: "Uvidíme sa prvý júlový víkend!", en: "See you on the first weekend in July!" },
         {
           id: "choice-v-poslednom-augustovom",
           type: "choice",
@@ -782,7 +783,6 @@ export const unit10: Unit = {
             { sk: "marcové ráno", en: "a March morning" },
           ],
         },
-        { id: "speak-uvidime-sa-prvy", type: "speak", sk: "Uvidíme sa prvý júlový víkend!", en: "See you on the first weekend in July!" },
       ],
     },
     // Day one of the Walshes' week: Spiš Castle and Levoča. Emma sums up the guide for her parents.
@@ -882,6 +882,7 @@ export const unit10: Unit = {
           en: "in short",
           note: "Emma sums up for her parents what the guide said. **zhrnúť** = to sum up: **Zhrniem vám to.** = I'll sum it up for you. V skratke: … = In short: …",
         },
+        { id: "speak-zhrniem-vam-to", type: "speak", sk: "Zhrniem vám to v skratke.", en: "I'll sum it up for you in short." },
         {
           id: "choice-hrad-v-roku",
           type: "choice",
@@ -951,7 +952,6 @@ export const unit10: Unit = {
             { wrong: "aby", right: "že", why: "Emma passes on a fact, so it's **že**. Aby passes on a request." },
           ],
         },
-        { id: "speak-zhrniem-vam-to", type: "speak", sk: "Zhrniem vám to v skratke.", en: "I'll sum it up for you in short." },
         {
           id: "match-zrucanina",
           type: "match",
@@ -1061,6 +1061,7 @@ export const unit10: Unit = {
           why: "**Z** (from) takes the genitive: z prvej polovic**e**, like z ulice.",
           ref: "b1-u10-l6#grammar-start-end-half",
         },
+        { id: "speak-je-to-z", type: "speak", sk: "Je to z trinásteho storočia.", en: "It's from the 13th century." },
         {
           id: "build-tieto-domy-su",
           type: "build",
@@ -1135,7 +1136,6 @@ export const unit10: Unit = {
             { sk: "pol.", en: "half" },
           ],
         },
-        { id: "speak-je-to-z", type: "speak", sk: "Je to z trinásteho storočia.", en: "It's from the 13th century." },
       ],
     },
     // The passive with sa: how castles were built, what is sold and celebrated; Tu sa nefajčí.
@@ -1276,6 +1276,7 @@ export const unit10: Unit = {
           why: "A rule with no subject takes sa and the on form: sa **nefotí**.",
           ref: "b1-u10-l7#grammar-sa-no-subject",
         },
+        { id: "speak-v-jaskyni-sa", type: "speak", sk: "V jaskyni sa nefotí.", en: "No photos in the cave." },
         {
           id: "choice-ako-sa-ide",
           type: "choice",
@@ -1294,7 +1295,6 @@ export const unit10: Unit = {
           answers: ["In the past people danced all night in the village.", "People used to dance all night in the village."],
           distractors: ["today", "town"],
         },
-        { id: "speak-v-jaskyni-sa", type: "speak", sk: "V jaskyni sa nefotí.", en: "No photos in the cave." },
       ],
     },
     // Day two: the ice cave, the mining town of Banská Štiavnica and the wooden village of
@@ -1357,6 +1357,7 @@ export const unit10: Unit = {
             { wrong: "bývali", right: "bývajú", why: "They still live there now, so it's the present: **bývajú**." },
           ],
         },
+        { id: "speak-aj-v-lete", type: "speak", sk: "Aj v lete je tam zima.", en: "It's cold there even in summer." },
         {
           id: "prales",
           type: "intro",
@@ -1408,7 +1409,6 @@ export const unit10: Unit = {
           answers: ["Dobšinská Ice Cave is a UNESCO site.", "The Dobšinská Ice Cave is a UNESCO site."],
           distractors: ["castle", "isn't"],
         },
-        { id: "speak-aj-v-lete", type: "speak", sk: "Aj v lete je tam zima.", en: "It's cold there even in summer." },
         {
           id: "match-lad",
           type: "match",
@@ -1522,6 +1522,7 @@ export const unit10: Unit = {
             { wrong: "dedina", right: "dedine", why: "**V** for where takes the locative: v **dedine**." },
           ],
         },
+        { id: "speak-je-to-goticky", type: "speak", sk: "Je to gotický kostol.", en: "It's a Gothic church." },
         {
           id: "fill-emma-si-kupila",
           type: "fill",
@@ -1599,7 +1600,6 @@ export const unit10: Unit = {
           why: "**Baroko** is the noun, the style; barokový and baroková are adjectives: barokový zámok.",
           ref: "b1-u10-l9#grammar-styles",
         },
-        { id: "speak-je-to-goticky", type: "speak", sk: "Je to gotický kostol.", en: "It's a Gothic church." },
       ],
     },
     // Graded reading (draft): the tip sheet Emma finds in the Levoča guesthouse (l3), from its
@@ -1688,6 +1688,7 @@ export const unit10: Unit = {
           en: "The chateau looks like something out of a fairy tale.",
           note: "**rozprávka** = a fairy tale. Bojnický zámok patrí k **najnavštevovanejším** pamiatkam na Slovensku: it's one of the most visited.",
         },
+        { id: "speak-zamok-vyzera-ako", type: "speak", sk: "Zámok vyzerá ako z rozprávky.", en: "The chateau looks like something out of a fairy tale." },
         {
           id: "choice-bojnicky-zamok-patri",
           type: "choice",
@@ -1836,7 +1837,6 @@ export const unit10: Unit = {
           distractors: ["štát"],
           traps: [{ wrong: "štát", right: "štátu", why: "**Patriť** takes the dative, the person or body it belongs to: patril **štátu**." }],
         },
-        { id: "speak-zamok-vyzera-ako", type: "speak", sk: "Zámok vyzerá ako z rozprávky.", en: "The chateau looks like something out of a fairy tale." },
         {
           id: "match-zbierka",
           type: "match",
@@ -1940,6 +1940,7 @@ export const unit10: Unit = {
           answers: ["At the fair, Mum bought some lace and some embroidery.", "At the fair Mum bought lace and embroidery."],
           distractors: ["sold", "shoes"],
         },
+        { id: "speak-festival-sa-kona", type: "speak", sk: "Festival sa koná na Liptove.", en: "The festival takes place in Liptov." },
         {
           id: "grammar-v-or-na-places",
           type: "grammar",
@@ -1991,7 +1992,6 @@ export const unit10: Unit = {
           answers: ["People sang folk songs and danced until morning.", "People sang folk songs and danced till the morning."],
           distractors: ["rock", "evening"],
         },
-        { id: "speak-festival-sa-kona", type: "speak", sk: "Festival sa koná na Liptove.", en: "The festival takes place in Liptov." },
         {
           id: "match-kroj",
           type: "match",
@@ -2045,6 +2045,7 @@ export const unit10: Unit = {
           why: "Tomáš is one man: **Košičan**. Košičanka is a woman, Košičania more people.",
           ref: "b1-u10-l12#grammar-people-from-towns",
         },
+        { id: "speak-tomas-je-kosican", type: "speak", sk: "Tomáš je Košičan.", en: "Tomáš is from Košice." },
         {
           id: "fill-lucia-je-ako",
           type: "fill",
@@ -2166,7 +2167,6 @@ export const unit10: Unit = {
             { sk: "obyvateľ", en: "resident" },
           ],
         },
-        { id: "speak-tomas-je-kosican", type: "speak", sk: "Tomáš je Košičan.", en: "Tomáš is from Košice." },
       ],
     },
     // After the festival: lunch at a salaš. Emma's mum is a vegetarian; tastes; Irish food.
@@ -2281,6 +2281,7 @@ export const unit10: Unit = {
           why: "Halušky is plural, so the adjective ends in **-é**: mastn**é**.",
           ref: "u4-l4#grammar-plural-places-things",
         },
+        { id: "speak-bez-slaniny-prosim", type: "speak", sk: "Bez slaniny, prosím.", en: "Without bacon, please." },
         {
           id: "build-je-polievka-stiplava",
           type: "build",
@@ -2334,7 +2335,6 @@ export const unit10: Unit = {
             { sk: "klobása", en: "sausage" },
           ],
         },
-        { id: "speak-bez-slaniny-prosim", type: "speak", sk: "Bez slaniny, prosím.", en: "Without bacon, please." },
       ],
     },
     // Dinner at the Šimkos' in Žilina: homemade brandy, beer or wine, toasts, tap water.
@@ -2384,6 +2384,7 @@ export const unit10: Unit = {
           why: "To drink to someone: **pripiť si na** + the object form, like čakať na.",
           ref: "u5-l4#grammar-na-accusative",
         },
+        { id: "speak-pripime-si-na", type: "speak", sk: "Pripime si na Emmu!", en: "Let's drink to Emma!" },
         {
           id: "fill-na-silvestra-si",
           type: "fill",
@@ -2491,7 +2492,6 @@ export const unit10: Unit = {
           answer: 0,
           why: "An alcoholic drink made from plums (slivky) is **slivovica**. Borovička is made from juniper.",
         },
-        { id: "speak-pripime-si-na", type: "speak", sk: "Pripime si na Emmu!", en: "Let's drink to Emma!" },
         {
           id: "match-napoj",
           type: "match",
@@ -2652,6 +2652,7 @@ export const unit10: Unit = {
           why: "Buchty is plural, so the participle ends in **-é**: paren**é** buchty.",
           ref: "b1-u10-l15#grammar-dishes-participles",
         },
+        { id: "speak-babka-robi-parene", type: "speak", sk: "Babka robí parené buchty.", en: "Grandma makes steamed buns." },
         {
           id: "fill-na-buchty-potrebujeme",
           type: "fill",
@@ -2774,7 +2775,6 @@ export const unit10: Unit = {
             { sk: "kysnuté cesto", en: "yeast dough" },
           ],
         },
-        { id: "speak-babka-robi-parene", type: "speak", sk: "Babka robí parené buchty.", en: "Grandma makes steamed buns." },
       ],
     },
     // Marek prepares the bistro's menu from babka Helena's recipe for bryndzové halušky.
@@ -2840,6 +2840,7 @@ export const unit10: Unit = {
             { wrong: "zemiakov", right: "zemiaky", why: "The potatoes are the object, plural: **zemiaky**." },
           ],
         },
+        { id: "speak-zemiaky-osupte-a", type: "speak", sk: "Zemiaky ošúpte a postrúhajte.", en: "Peel and grate the potatoes." },
         {
           id: "choice-babka-hovori-ako",
           type: "choice",
@@ -2903,7 +2904,6 @@ export const unit10: Unit = {
           why: "**Trochu** (a little) takes the genitive: trochu **vody**.",
           ref: "a2-u5-l16#grammar-quantity-words",
         },
-        { id: "speak-zemiaky-osupte-a", type: "speak", sk: "Zemiaky ošúpte a postrúhajte.", en: "Peel and grate the potatoes." },
         {
           id: "match-osupat",
           type: "match",
@@ -3141,6 +3141,7 @@ export const unit10: Unit = {
           why: "Polovica is the subject here, so it's in the basic form, with a singular verb: **Polovica** hostí bola…",
           ref: "b1-u10-l17#grammar-fractions",
         },
+        { id: "speak-polovica-hosti-bola", type: "speak", sk: "Polovica hostí bola z Írska.", en: "Half the guests were from Ireland." },
         {
           id: "choice-tretina-studentov-v",
           type: "choice",
@@ -3173,7 +3174,6 @@ export const unit10: Unit = {
             { sk: "štvrtina", en: "a quarter" },
           ],
         },
-        { id: "speak-polovica-hosti-bola", type: "speak", sk: "Polovica hostí bola z Írska.", en: "Half the guests were from Ireland." },
       ],
     },
     // The Walshes' last evening: the opening night of Bistro Helena. Emma stays another year.
@@ -3295,6 +3295,7 @@ export const unit10: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-vela-uspechov-marek", type: "speak", sk: "Veľa úspechov, Marek!", en: "Every success, Marek!" },
         {
           id: "build-vazena-pani-bednarova",
           type: "build",
@@ -3334,7 +3335,6 @@ export const unit10: Unit = {
           answers: ["The Walshes flew home on Sunday morning."],
           distractors: ["Saturday", "arrived"],
         },
-        { id: "speak-vela-uspechov-marek", type: "speak", sk: "Veľa úspechov, Marek!", en: "Every success, Marek!" },
         {
           id: "match-slavnostne-otvorenie",
           type: "match",
@@ -3421,6 +3421,7 @@ export const unit10: Unit = {
           why: "Bara is a woman: -ista drops its a and adds **-ka**: huslist**ka**.",
           ref: "b1-u10-l19#grammar-artists",
         },
+        { id: "speak-bara-hra-na", type: "speak", sk: "Bara hrá na husliach.", en: "Bara plays the violin." },
         {
           id: "fill-na-festivale-vystupia",
           type: "fill",
@@ -3515,7 +3516,6 @@ export const unit10: Unit = {
             { wrong: "ktorý", right: "ktorí", why: "It goes back to všetci, people in the plural: **ktorí**." },
           ],
         },
-        { id: "speak-bara-hra-na", type: "speak", sk: "Bara hrá na husliach.", en: "Bara plays the violin." },
         {
           id: "match-skladatel",
           type: "match",
@@ -3632,6 +3632,7 @@ export const unit10: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-rodina-pochadza-z", type: "speak", sk: "Rodina pochádza z Írska.", en: "The family comes from Ireland." },
         {
           id: "fill-pisem-clanok-o",
           type: "fill",
@@ -3685,7 +3686,6 @@ export const unit10: Unit = {
             { sk: "prichádzať", en: "to arrive" },
           ],
         },
-        { id: "speak-rodina-pochadza-z", type: "speak", sk: "Rodina pochádza z Írska.", en: "The family comes from Ireland." },
       ],
     },
     // Emma's column for the magazine: myths about Slovaks and the Irish, and Lucia's poll.
@@ -3766,6 +3766,7 @@ export const unit10: Unit = {
             { wrong: "existuje", right: "neexistuje", why: "Doesn't exist: ne- + the verb, **neexistuje**." },
           ],
         },
+        { id: "speak-to-je-len", type: "speak", sk: "To je len stereotyp.", en: "That's just a stereotype." },
         {
           id: "v-porovnani-s",
           type: "intro",
@@ -3824,7 +3825,6 @@ export const unit10: Unit = {
           answers: ["Every country has its stereotypes and prejudices.", "Every country has its own stereotypes and prejudices."],
           distractors: ["no", "myths"],
         },
-        { id: "speak-to-je-len", type: "speak", sk: "To je len stereotyp.", en: "That's just a stereotype." },
         {
           id: "match-stereotyp",
           type: "match",
@@ -3961,6 +3961,7 @@ export const unit10: Unit = {
           why: "**O** takes the locative: o **tom**, že… = about the fact that…",
           ref: "u8-l6#grammar-o-po-pri",
         },
+        { id: "speak-o-com-sa", type: "speak", sk: "O čom sa bavíte?", en: "What are you talking about?" },
         {
           id: "fill-na-dedinach-sa",
           type: "fill",
@@ -4046,7 +4047,6 @@ export const unit10: Unit = {
           why: "**Ani ja** (me neither) agrees with something negative, so the verb is negative too: ani ja si **nemyslím**.",
           ref: "u8-l4#grammar-double-negation",
         },
-        { id: "speak-o-com-sa", type: "speak", sk: "O čom sa bavíte?", en: "What are you talking about?" },
         {
           id: "match-zvyk",
           type: "match",
@@ -4124,6 +4124,7 @@ export const unit10: Unit = {
           answers: ["The children recited a poem for St Nicholas and got sweets.", "The children recited a poem to St Nicholas and got sweets."],
           distractors: ["sang"],
         },
+        { id: "speak-na-dusicky-ideme", type: "speak", sk: "Na Dušičky ideme na cintorín.", en: "On All Souls' Day we go to the cemetery." },
         {
           id: "postit-sa",
           type: "intro",
@@ -4174,7 +4175,6 @@ export const unit10: Unit = {
           answer: 0,
           why: "A koledník is a person, so the explanation starts **človek, ktorý**…; miesto, kde is for places, vec, ktorú for things.",
         },
-        { id: "speak-na-dusicky-ideme", type: "speak", sk: "Na Dušičky ideme na cintorín.", en: "On All Souls' Day we go to the cemetery." },
         {
           id: "match-cintorin",
           type: "match",
@@ -4266,6 +4266,7 @@ export const unit10: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-ako-zvycajne-travite", type: "speak", sk: "Ako zvyčajne trávite Vianoce?", en: "How do you usually spend Christmas?" },
         {
           id: "fill-den-matiek-je",
           type: "fill",
@@ -4318,7 +4319,6 @@ export const unit10: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-ako-zvycajne-travite", type: "speak", sk: "Ako zvyčajne trávite Vianoce?", en: "How do you usually spend Christmas?" },
         {
           id: "match-velka-noc",
           type: "match",
@@ -4387,6 +4387,7 @@ export const unit10: Unit = {
           why: "Only a holiday's own name takes a capital: **Vianoce**. Adjectives made from it, like vianočný, are lower case.",
           ref: "b1-u10-l25#grammar-capitals-holidays",
         },
+        { id: "speak-vsetko-dobre-v", type: "speak", sk: "Všetko dobré v novom roku!", en: "All the best in the new year!" },
         {
           id: "vela-zdravia-a-stastia",
           type: "intro",
@@ -4524,7 +4525,6 @@ export const unit10: Unit = {
             { sk: "viera", en: "faith" },
           ],
         },
-        { id: "speak-vsetko-dobre-v", type: "speak", sk: "Všetko dobré v novom roku!", en: "All the best in the new year!" },
       ],
     },
     // Written practice: memorize rounds (dealt from the unit's intro cards), then the
@@ -4728,6 +4728,7 @@ export const unit10: Unit = {
           why: "Slanina is the object, so the participle takes **-ú**: opražen**ú** slaninu.",
           ref: "b1-u10-l15#grammar-participles-in-cases",
         },
+        { id: "speak-veselu-velku-noc", type: "speak", sk: "Veselú Veľkú noc!", en: "Happy Easter!" },
         {
           id: "fill-emma-bola-v",
           type: "fill",
@@ -4801,7 +4802,6 @@ export const unit10: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-veselu-velku-noc", type: "speak", sk: "Veselú Veľkú noc!", en: "Happy Easter!" },
       ],
     },
   ],

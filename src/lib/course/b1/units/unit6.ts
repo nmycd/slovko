@@ -286,6 +286,7 @@ export const unit6: Unit = {
           answer: 0,
           why: "**Na jednej strane… na druhej strane** sets one side against the other: a plus (pohodlný) and a minus (nič nevyskúšam).",
         },
+        { id: "speak-po-prve-setrim-cas", type: "speak", sk: "Po prvé, šetrím čas.", en: "Firstly, I save time." },
         {
           id: "okrem-toho",
           type: "intro",
@@ -355,7 +356,6 @@ export const unit6: Unit = {
             { wrong: "šetrí", right: "šetrím", why: "You're talking about yourself (ja): **šetrím**." },
           ],
         },
-        { id: "speak-po-prve-setrim-cas", type: "speak", sk: "Po prvé, šetrím čas.", en: "Firstly, I save time." },
       ],
     },
     // Lucia's headphones break after three months: a complaint at the shop, with the
@@ -456,6 +456,7 @@ export const unit6: Unit = {
           why: "A shop assistant says **vy** to a customer: **Máte**…? Máš is for friends.",
           ref: "u1-l4#grammar-two-ways-say",
         },
+        { id: "speak-chcela-by-som-to", type: "speak", sk: "Chcela by som to reklamovať.", en: "I'd like to return it under guarantee." },
         {
           id: "choice-sluchadla-posleme-do",
           type: "choice",
@@ -516,7 +517,6 @@ export const unit6: Unit = {
             { wrong: "ti", right: "mi", why: "The money comes back to you (ja): **mi**." },
           ],
         },
-        { id: "speak-chcela-by-som-to", type: "speak", sk: "Chcela by som to reklamovať.", en: "I'd like to return it under guarantee." },
         {
           id: "match-zaruka",
           type: "match",
@@ -706,6 +706,7 @@ export const unit6: Unit = {
           answer: 0,
           why: "**Odoslať** = to send, so what you've sent is in **odoslané správy**. Doručené správy are the ones you've received.",
         },
+        { id: "speak-zabudla-som-heslo", type: "speak", sk: "Zabudla som heslo.", en: "I've forgotten my password." },
         {
           id: "obrazovka",
           type: "intro",
@@ -733,7 +734,6 @@ export const unit6: Unit = {
           en: "Don't forget to log out at the end!",
           why: "At the end you log **out**: **odhlásiť sa**. Prihlásiť sa is how you start.",
         },
-        { id: "speak-zabudla-som-heslo", type: "speak", sk: "Zabudla som heslo.", en: "I've forgotten my password." },
         {
           id: "build-fotky-od-rodiny-najdete",
           type: "build",
@@ -983,6 +983,7 @@ export const unit6: Unit = {
           en: "Marek will ask the bank for a loan.",
           why: "**Požiadať o** (to ask for) takes the accusative, and úver doesn't change: o **úver**.",
         },
+        { id: "speak-chcem-si-otvorit-ucet", type: "speak", sk: "Chcem si otvoriť účet.", en: "I want to open an account." },
         {
           id: "choice-pozicka-alebo-uver",
           type: "choice",
@@ -1001,7 +1002,6 @@ export const unit6: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-chcem-si-otvorit-ucet", type: "speak", sk: "Chcem si otvoriť účet.", en: "I want to open an account." },
         {
           id: "build-bez-uveru-marek-bistro",
           type: "build",
@@ -1045,6 +1045,7 @@ export const unit6: Unit = {
           en: "I'm going to have my hair cut.",
           note: "**dať sa** + an infinitive = to have something done for you: Dám sa ostrihať aj zafarbiť.",
         },
+        { id: "speak-dam-sa-ostrihat", type: "speak", sk: "Dám sa ostrihať.", en: "I'm going to have my hair cut." },
         {
           id: "choice-lucia-ide-ku-kadernicke",
           type: "choice",
@@ -1153,7 +1154,6 @@ export const unit6: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
-        { id: "speak-dam-sa-ostrihat", type: "speak", sk: "Dám sa ostrihať.", en: "I'm going to have my hair cut." },
         {
           id: "match-kadernicka",
           type: "match",
@@ -1363,6 +1363,7 @@ export const unit6: Unit = {
             { wrong: "vyzdvihujem", right: "vyzdvihnem", why: "One finished action in the future: the perfective present, **vyzdvihnem**." },
           ],
         },
+        { id: "speak-balik-vyzdvihnem-zajtra", type: "speak", sk: "Balík vyzdvihnem zajtra.", en: "I'll pick the parcel up tomorrow." },
         {
           id: "fill-kadernicka-ma-ostrihala",
           type: "fill",
@@ -1397,7 +1398,6 @@ export const unit6: Unit = {
           why: "**Práve** = right now, still going on: the imperfective present, **posielam**. Pošlem would be the future.",
           ref: "a2-u7-l3#grammar-perfective-no-present",
         },
-        { id: "speak-balik-vyzdvihnem-zajtra", type: "speak", sk: "Balík vyzdvihnem zajtra.", en: "I'll pick the parcel up tomorrow." },
         {
           id: "build-e-shopy-nahradzaju",
           type: "build",
@@ -1515,6 +1515,7 @@ export const unit6: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
+        { id: "speak-tu-nesmies-predbiehat", type: "speak", sk: "Tu nesmieš predbiehať.", en: "You mustn't overtake here." },
         {
           id: "fill-instruktor-je-clovek",
           type: "fill",
@@ -1553,7 +1554,6 @@ export const unit6: Unit = {
             { wrong: "nehoda", right: "nehodu", why: "The accident is what he had, the object: nehoda → **nehodu**." },
           ],
         },
-        { id: "speak-tu-nesmies-predbiehat", type: "speak", sk: "Tu nesmieš predbiehať.", en: "You mustn't overtake here." },
         {
           id: "match-krizovatka",
           type: "match",
@@ -1646,6 +1646,7 @@ export const unit6: Unit = {
           en: "Times are changing.",
           note: "**meniť sa** = to change. Veronika: Časy sa menia, aj **lekárske povolanie**.",
         },
+        { id: "speak-casy-sa-menia", type: "speak", sk: "Časy sa menia.", en: "Times are changing." },
         {
           id: "v-minulosti",
           type: "intro",
@@ -1778,7 +1779,6 @@ export const unit6: Unit = {
             { wrong: "minulosť", right: "minulosti", why: "**V** saying when takes the locative: v **minulosti**." },
           ],
         },
-        { id: "speak-casy-sa-menia", type: "speak", sk: "Časy sa menia.", en: "Times are changing." },
         {
           id: "match-pokrok",
           type: "match",
@@ -1859,6 +1859,7 @@ export const unit6: Unit = {
             { wrong: "notebook", right: "notebooky", why: "Many pupils, many laptops: the plural, **notebooky**." },
           ],
         },
+        { id: "speak-v-triede-bol-poriadok", type: "speak", sk: "V triede bol poriadok.", en: "There was order in the classroom." },
         {
           id: "vazit-si",
           type: "intro",
@@ -1906,7 +1907,6 @@ export const unit6: Unit = {
           answers: ["In the past this profession had more respect.", "This profession used to have more respect.", "In the past this profession was more respected."],
           distractors: ["less", "today"],
         },
-        { id: "speak-v-triede-bol-poriadok", type: "speak", sk: "V triede bol poriadok.", en: "There was order in the classroom." },
         {
           id: "match-respekt",
           type: "match",
@@ -2098,6 +2098,7 @@ export const unit6: Unit = {
             { wrong: "chudnutia", right: "Chudnutie", why: "It's the subject, so the basic form: **chudnutie**." },
           ],
         },
+        { id: "speak-chudnutie-nie-je-lahke", type: "speak", sk: "Chudnutie nie je ľahké.", en: "Losing weight isn't easy." },
         {
           id: "grammar-verbal-noun-genitive",
           type: "grammar",
@@ -2199,7 +2200,6 @@ export const unit6: Unit = {
             { wrong: "stoja", right: "stojí", why: "Umytie is one thing (ono), so the verb is singular: **stojí**." },
           ],
         },
-        { id: "speak-chudnutie-nie-je-lahke", type: "speak", sk: "Chudnutie nie je ľahké.", en: "Losing weight isn't easy." },
         {
           id: "build-liecba-tejto-choroby",
           type: "build",
@@ -2295,6 +2295,7 @@ export const unit6: Unit = {
           why: "**Počas** takes the genitive: počas **čakania**.",
           ref: "b1-u6-l13#grammar-verbal-nouns-after-prepositions",
         },
+        { id: "speak-fajcenie-zakazane", type: "speak", sk: "Fajčenie zakázané.", en: "No smoking." },
         {
           id: "choice-parkovanie-zakazane",
           type: "choice",
@@ -2361,7 +2362,6 @@ export const unit6: Unit = {
           why: "It's the subject of the sentence, so the basic form: **telefonovanie**.",
           ref: "b1-u6-l13#grammar-notices-fajcenie-zakazane",
         },
-        { id: "speak-fajcenie-zakazane", type: "speak", sk: "Fajčenie zakázané.", en: "No smoking." },
       ],
     },
     // Where to or where: pred, za, nad, pod, medzi + the accusative or the instrumental;
@@ -2450,6 +2450,7 @@ export const unit6: Unit = {
           why: "Postaviť puts it somewhere (kam?), so pred takes the accusative: pred **dom**.",
           ref: "b1-u6-l14#grammar-where-to-accusative",
         },
+        { id: "speak-daj-to-pod-stol", type: "speak", sk: "Daj to pod stôl.", en: "Put it under the table." },
         {
           id: "fill-v-bistre-dame-stoly-medzi",
           type: "fill",
@@ -2505,7 +2506,6 @@ export const unit6: Unit = {
           why: "Coming away from a person: **od** + the genitive, od kaderníčky.",
           ref: "b1-u6-l14#grammar-kam-kde-odkial",
         },
-        { id: "speak-daj-to-pod-stol", type: "speak", sk: "Daj to pod stôl.", en: "Put it under the table." },
         {
           id: "build-kufor-som-dala-pod",
           type: "build",
@@ -2578,6 +2578,7 @@ export const unit6: Unit = {
           why: "**Neďaleko** takes the genitive: zastávka → neďaleko **zastávky**.",
           ref: "b1-u5-l16#grammar-nedaleko-pozdlz-vratane",
         },
+        { id: "speak-bistro-bude-nedaleko", type: "speak", sk: "Bistro bude neďaleko zastávky.", en: "The bistro will be near the stop." },
         {
           id: "fill-cez-vikend-je-mimo",
           type: "fill",
@@ -2675,7 +2676,6 @@ export const unit6: Unit = {
           optionsLang: "en",
           answer: 0,
         },
-        { id: "speak-bistro-bude-nedaleko", type: "speak", sk: "Bistro bude neďaleko zastávky.", en: "The bistro will be near the stop." },
         {
           id: "build-kadial-ides-do-prace-cez",
           type: "build",
@@ -2772,6 +2772,7 @@ export const unit6: Unit = {
           why: "Counting from now: **o** + the accusative, o päť minút.",
           ref: "b1-u6-l16#grammar-o-za-na-time",
         },
+        { id: "speak-som-tam-o-pat-minut", type: "speak", sk: "Som tam o päť minút.", en: "I'll be there in five minutes." },
         {
           id: "fill-tomas-prisiel-pred",
           type: "fill",
@@ -2835,7 +2836,6 @@ export const unit6: Unit = {
           answers: ["Next year I'm going to the seaside for a week.", "I'm going to the seaside for a week next year."],
           distractors: ["last", "month"],
         },
-        { id: "speak-som-tam-o-pat-minut", type: "speak", sk: "Som tam o päť minút.", en: "I'll be there in five minutes." },
       ],
     },
     // Joining two events in time: len čo, hneď ako, zatiaľ čo; až kým, odkedy, odvtedy.
@@ -2921,6 +2921,7 @@ export const unit6: Unit = {
             { wrong: "zavolá", right: "zavolám", why: "You're the one who'll call (ja): **zavolám**." },
           ],
         },
+        { id: "speak-len-co-pridem-zavolam", type: "speak", sk: "Len čo prídem, zavolám.", en: "As soon as I arrive, I'll call." },
         {
           id: "fill-odkedy-ma-emma-bicykel",
           type: "fill",
@@ -2977,7 +2978,6 @@ export const unit6: Unit = {
             { wrong: "jazdila", right: "jazdím", why: "It's still going on, so Slovak uses the present: **jazdím**." },
           ],
         },
-        { id: "speak-len-co-pridem-zavolam", type: "speak", sk: "Len čo prídem, zavolám.", en: "As soon as I arrive, I'll call." },
         {
           id: "build-zatial-co-marek-vari",
           type: "build",
@@ -3097,6 +3097,7 @@ export const unit6: Unit = {
           why: "After vďaka (dative), on is **nemu**, with n-. Neho goes with prepositions that take the genitive or the accusative.",
           ref: "b1-u6-l18#grammar-dative-relations-pronouns",
         },
+        { id: "speak-vdaka-nemu-mame-internet", type: "speak", sk: "Vďaka nemu máme internet.", en: "Thanks to him we've got the internet." },
         {
           id: "choice-vdaka-comu",
           type: "choice",
@@ -3130,7 +3131,6 @@ export const unit6: Unit = {
           why: "Being against something is **proti** + the dative.",
           ref: "b1-u6-l18#grammar-dative-relations",
         },
-        { id: "speak-vdaka-nemu-mame-internet", type: "speak", sk: "Vďaka nemu máme internet.", en: "Thanks to him we've got the internet." },
         {
           id: "build-kvoli-pocasiu-sme",
           type: "build",
@@ -3226,6 +3226,7 @@ export const unit6: Unit = {
           why: "**Cez** takes the accusative, and internet doesn't change: cez **internet**.",
           ref: "b1-u6-l19#grammar-pomocou-prostrednictvom-cez",
         },
+        { id: "speak-platim-cez-internet", type: "speak", sk: "Platím cez internet.", en: "I pay online." },
         {
           id: "fill-pomocou-mapy",
           type: "fill",
@@ -3291,7 +3292,6 @@ export const unit6: Unit = {
           why: "**Podľa čoho?** = according to what?, on what basis?",
           ref: "a2-u5-l17#grammar-bez-okrem-namiesto",
         },
-        { id: "speak-platim-cez-internet", type: "speak", sk: "Platím cez internet.", en: "I pay online." },
         {
           id: "build-cena-je-vratane-postovneho",
           type: "build",
@@ -3395,6 +3395,7 @@ export const unit6: Unit = {
           why: "**Presviedčať o** takes the locative: o svojom **pláne**.",
           ref: "b1-u6-l20#grammar-verbs-o",
         },
+        { id: "speak-spolieham-sa-na-teba", type: "speak", sk: "Spolieham sa na teba.", en: "I'm counting on you." },
         {
           id: "fill-emma-ma-zaujem-o",
           type: "fill",
@@ -3447,7 +3448,6 @@ export const unit6: Unit = {
           answers: ["The cook lost his job.", "The cook has lost his job."],
           distractors: ["found", "came"],
         },
-        { id: "speak-spolieham-sa-na-teba", type: "speak", sk: "Spolieham sa na teba.", en: "I'm counting on you." },
       ],
     },
     // Pán Kováč retires: the dorm is getting electronic gates. Which jobs are disappearing,
@@ -3527,6 +3527,7 @@ export const unit6: Unit = {
             { wrong: "nahradia", right: "nahrádzajú", why: "It's happening now, a process: the imperfective **nahrádzajú**. Nahradia means they will replace." },
           ],
         },
+        { id: "speak-pan-kovac-ide-do-dochodku", type: "speak", sk: "Pán Kováč ide do dôchodku.", en: "Pán Kováč is retiring." },
         {
           id: "fill-profesia-vratnika-pomaly",
           type: "fill",
@@ -3610,7 +3611,6 @@ export const unit6: Unit = {
             { wrong: "nahradia", right: "nenahradia", why: "Machines won't replace them: the verb takes ne-, **nenahradia**." },
           ],
         },
-        { id: "speak-pan-kovac-ide-do-dochodku", type: "speak", sk: "Pán Kováč ide do dôchodku.", en: "Pán Kováč is retiring." },
         {
           id: "match-vratnik",
           type: "match",
@@ -3661,6 +3661,7 @@ export const unit6: Unit = {
           en: "Money doesn't grow on trees.",
           note: "Literally, money won't fall from the sky. Veronika: Mal by si sa **vrátiť späť na zem**. = You should come back down to earth.",
         },
+        { id: "speak-peniaze-nespadnu-z-neba", type: "speak", sk: "Peniaze nespadnú z neba.", en: "Money doesn't grow on trees." },
         {
           id: "choice-mal-by-si-sa-vratit",
           type: "choice",
@@ -3781,7 +3782,6 @@ export const unit6: Unit = {
             { wrong: "veľký", right: "veľké", why: "Riziko is neuter, so the adjective ends in **-é**: veľké riziko." },
           ],
         },
-        { id: "speak-peniaze-nespadnu-z-neba", type: "speak", sk: "Peniaze nespadnú z neba.", en: "Money doesn't grow on trees." },
         {
           id: "match-riziko",
           type: "match",
@@ -3930,6 +3930,7 @@ export const unit6: Unit = {
           en: "pros and cons",
           note: "Emma zvažuje **pre a proti**. A živnostník je **sám sebe pánom** (his own boss): sám si určuje (sets) pracovný čas.",
         },
+        { id: "speak-ake-su-pre-a-proti", type: "speak", sk: "Aké sú pre a proti?", en: "What are the pros and cons?" },
         {
           id: "fill-zivnostnik-je-sam-sebe",
           type: "fill",
@@ -4035,7 +4036,6 @@ export const unit6: Unit = {
             { wrong: "pracovná", right: "pracovnú", why: "The contract is what she takes, the object: **pracovnú** zmluvu." },
           ],
         },
-        { id: "speak-ake-su-pre-a-proti", type: "speak", sk: "Aké sú pre a proti?", en: "What are the pros and cons?" },
         {
           id: "match-plny-uvazok",
           type: "match",
@@ -4131,6 +4131,7 @@ export const unit6: Unit = {
           why: "The promotion is what he got, the object, and a neuter -ie noun doesn't change: **povýšenie**.",
           ref: "u5-l2#grammar-accusative-object-case",
         },
+        { id: "speak-v-praci-mame-dobry", type: "speak", sk: "V práci máme dobrý kolektív.", en: "We've got a good team at work." },
         {
           id: "dat-vypoved",
           type: "intro",
@@ -4179,7 +4180,6 @@ export const unit6: Unit = {
           answers: ["Working hours are from nine to five.", "The working hours are from nine to five.", "Working hours are nine to five."],
           distractors: ["eight", "until"],
         },
-        { id: "speak-v-praci-mame-dobry", type: "speak", sk: "V práci máme dobrý kolektív.", en: "We've got a good team at work." },
         {
           id: "match-pracovna-doba",
           type: "match",
@@ -4287,6 +4287,7 @@ export const unit6: Unit = {
           why: "Asking **for** something is **vypýtať si**. Opýtať sa na is asking about it.",
           ref: "b1-u6-l25#grammar-pytat-si-pytat-sa",
         },
+        { id: "speak-vypytam-si-volno", type: "speak", sk: "Vypýtam si voľno.", en: "I'll ask for time off." },
         {
           id: "build-chcela-by-som-vas-poziadat",
           type: "build",
@@ -4352,7 +4353,6 @@ export const unit6: Unit = {
           answers: ["Can I ask you something?", "May I ask you something?", "Could I ask you something?"],
           distractors: ["give", "tell"],
         },
-        { id: "speak-vypytam-si-volno", type: "speak", sk: "Vypýtam si voľno.", en: "I'll ask for time off." },
       ],
     },
     // Written practice: memorize rounds from the unit's cards, then the dictations.
@@ -4545,6 +4545,7 @@ export const unit6: Unit = {
           why: "How long it's planned for: **na** + the accusative, na víkend.",
           ref: "b1-u6-l16#grammar-o-za-na-time",
         },
+        { id: "speak-mam-plne-zuby-nadcasov", type: "speak", sk: "Mám plné zuby nadčasov.", en: "I'm fed up with overtime." },
         {
           id: "fill-len-co-pridem-domov",
           type: "fill",
@@ -4609,7 +4610,6 @@ export const unit6: Unit = {
           why: "Asking **for** something, with si: **vypýtať si**. Opýtať sa goes with sa and means asking about.",
           ref: "b1-u6-l25#grammar-pytat-si-pytat-sa",
         },
-        { id: "speak-mam-plne-zuby-nadcasov", type: "speak", sk: "Mám plné zuby nadčasov.", en: "I'm fed up with overtime." },
         {
           id: "build-profesia-vratnika-pomaly",
           type: "build",

@@ -9,19 +9,20 @@
     {"after":"fill-vacsina-absolventov-si","sk":"máme"}
   ],
   "b1-u1-l6": [
-    {"after":"ziak","sk":"včera"}
+    {"after":"choice-samko-je-ziak","sk":"včera"}
   ],
   "b1-u1-l7": [
     {"after":"choice-na-martininom-diplome","sk":"práce"}
   ],
   "b1-u1-l8": [
+    {"after":"urad-prace","sk":"nevedela"},
     {"after":"choice-martina-posiela","sk":"úrade"}
   ],
   "b1-u1-l9": [
-    {"after":"fill-kancelaria-kam-ideme","sk":"prišla"}
+    {"after":"choice-ktora-veta-nezamestnany","sk":"prišla"}
   ],
   "b1-u1-l10": [
-    {"after":"fill-martina-urcite-dostane","sk":"sobotu"}
+    {"after":"fill-este-vobec-nie","sk":"sobotu"}
   ],
   "b1-u1-l11": [
     {"after":"grammar-aj-or-tiez","sk":"musíme"}
@@ -35,24 +36,21 @@
   "b1-u2-l1": [
     {"after":"fill-zaujal-ma-ten","sk":"zaujala"}
   ],
-  "b1-u2-l3": [
-    {"after":"stvorcovy-meter","sk":"veľká"}
+  "b1-u2-l2": [
+    {"after":"pokoj-a-sukromie","sk":"veľká"}
   ],
   "b1-u2-l10": [
-    {"after":"fill-teta-mirka-isla-na","sk":"ujo"}
+    {"after":"build-ujo-pavol-chova","sk":"ujo"}
   ],
   "b1-u3-l1": [
     {"after":"domacnost","sk":"návštevu"},
     {"after":"umyvat-podlahu","sk":"upratať"}
   ],
-  "b1-u3-hravali": [
-    {"after":"build-kedysi-sme-chodievali-do-kina","sk":"nevedela"}
+  "b1-u3-detstvo": [
+    {"after":"fill-kamarati-z-detstva","sk":"noci"}
   ],
   "b1-u3-firemny-vecierok": [
     {"after":"choice-kto-ponuka-tykanie","sk":"teniskách"}
-  ],
-  "b1-u3-sarah": [
-    {"after":"choice-liam-sklamany","sk":"noci"}
   ],
   "b1-u4-l1": [
     {"after":"nechcelo-sa-mi","sk":"prekáža"}
@@ -61,7 +59,7 @@
     {"after":"choice-emma-chce-aby","sk":"gratulujem","gloss":"a2-u1-l14#gratulujem"}
   ],
   "b1-u5-l9": [
-    {"after":"fill-bara-sa-spalila","sk":"túru"}
+    {"after":"speak-rano-svietilo-slnko","sk":"túru"}
   ],
   "b1-u6-l1": [
     {"after":"choice-bunda-mi-nesedi","sk":"bunda"},

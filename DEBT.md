@@ -355,7 +355,15 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   single-word clips and 74 phrase clips, 1,553 characters; a dry run of each
   course shows nothing left to voice). The new words' meanings in Uzbek and Georgian
   were cut from each card's own translation and want the same native read as
-  the rest. Planned, not built: exercises already written played by ear, older exercises
+  the rest. Also done that day: some choices and built sentences are played by
+  ear, the Slovak heard and not shown (none in A1's unit 1, more with each lesson
+  of A1, three in four of those that may after it; about 8% of A1's exercises and
+  13% of A2's and B1's are now heard without their text, from under 2%), and 482
+  speaking exercises moved from the end of their lessons to where their phrase is
+  learned. Owed for those: a listen on a phone (the sound was checked on the live
+  site's clip route, not in a browser), the new title "Write what you hear in …"
+  read in the four other languages, and a play-through of some moved lessons,
+  which were placed by rule. Planned, not built: older exercises
   and grammar coming back inside the path, and A2's and B1's long runs of one
   kind of lesson broken up. Three of the owner's decisions are still open at the
   top of that file. The state before any of it is the tag `pre-course-rework`.

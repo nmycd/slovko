@@ -30,6 +30,7 @@ export const unit6: Unit = {
           en: "menu",
           note: "Ask for it politely: Jedálny lístok, prosím.",
         },
+        { id: "speak-jedalny-listok-prosim", type: "speak", sk: "Jedálny lístok, prosím.", en: "The menu, please." },
         {
           id: "polievka",
           type: "intro",
@@ -162,7 +163,6 @@ export const unit6: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
-        { id: "speak-jedalny-listok-prosim", type: "speak", sk: "Jedálny lístok, prosím.", en: "The menu, please." },
       ],
     },
     {
@@ -212,6 +212,7 @@ export const unit6: Unit = {
           en: "And to drink?",
           note: "Answer the same way: Dám si minerálku. Or: Prosím si minerálku.",
         },
+        { id: "speak-a-na-pitie", type: "speak", sk: "A na pitie?", en: "And to drink?" },
         {
           id: "build-dam-si-kavu",
           type: "build",
@@ -309,7 +310,6 @@ export const unit6: Unit = {
           answers: ["Do you like the soup?"],
           distractors: ["fish", "where"],
         },
-        { id: "speak-a-na-pitie", type: "speak", sk: "A na pitie?", en: "And to drink?" },
       ],
     },
     {
@@ -431,6 +431,7 @@ export const unit6: Unit = {
           why: "After **s** (with), neuter nouns change -o to **-om**: mlieko → mliek**om**.",
           ref: "u6-l3#grammar-s-instrumental",
         },
+        { id: "speak-kava-s-mliekom", type: "speak", sk: "Káva s mliekom, prosím.", en: "Coffee with milk, please." },
         {
           id: "fill-dam-si-rybu",
           type: "fill",
@@ -548,7 +549,6 @@ export const unit6: Unit = {
           answers: ["Emma lives with Lucia."],
           distractors: ["works", "Marek"],
         },
-        { id: "speak-kava-s-mliekom", type: "speak", sk: "Káva s mliekom, prosím.", en: "Coffee with milk, please." },
       ],
     },
     {
@@ -603,6 +603,7 @@ export const unit6: Unit = {
           en: "The bill, please.",
           note: "To say you're paying: Zaplatím. (I'll pay.)",
         },
+        { id: "speak-ucet-prosim", type: "speak", sk: "Účet, prosím.", en: "The bill, please." },
         {
           id: "spolu-alebo-osobitne",
           type: "intro",
@@ -754,7 +755,6 @@ export const unit6: Unit = {
           en: "Lucia is going home with her friends.",
           why: "Her friends are more than one, and after **s** plural nouns end in **-mi** or **-ami**: kamarátky → kamarátk**ami**.",
         },
-        { id: "speak-ucet-prosim", type: "speak", sk: "Účet, prosím.", en: "The bill, please." },
       ],
     },
     {
@@ -847,6 +847,7 @@ export const unit6: Unit = {
           why: "Deti has its own form after s: s **deťmi**. Deti is the subject form.",
           ref: "u6-mnozne#grammar-deti-ludia",
         },
+        { id: "speak-idem-s-kamaratmi", type: "speak", sk: "Idem s kamarátmi.", en: "I'm going with friends." },
         {
           id: "choice-s-rodicmi",
           type: "choice",
@@ -877,7 +878,6 @@ export const unit6: Unit = {
           answers: ["Lucia likes talking to people.", "Lucia likes talking with people.", "Lucia likes to talk to people."],
           distractors: ["children", "dancing"],
         },
-        { id: "speak-idem-s-kamaratmi", type: "speak", sk: "Idem s kamarátmi.", en: "I'm going with friends." },
       ],
     },
     {
@@ -925,6 +925,7 @@ export const unit6: Unit = {
           why: "**So mnou** is with me (with us would be s nami), and ideš is the ty form: are you coming?",
           ref: "u6-l5#grammar-me-you",
         },
+        { id: "speak-ides-so-mnou", type: "speak", sk: "Ideš so mnou?", en: "Are you coming with me?" },
         {
           id: "fill-tomas-je-tu",
           type: "fill",
@@ -1058,7 +1059,6 @@ export const unit6: Unit = {
           answers: ["Mr Kováč is standing in front of the dorm."],
           distractors: ["behind", "under"],
         },
-        { id: "speak-ides-so-mnou", type: "speak", sk: "Ideš so mnou?", en: "Are you coming with me?" },
       ],
     },
     {
@@ -1229,6 +1229,7 @@ export const unit6: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
+        { id: "speak-pozvem-ta-na", type: "speak", sk: "Pozvem ťa na večeru.", en: "I'll invite you to dinner." },
         {
           id: "dobre",
           type: "intro",
@@ -1309,7 +1310,6 @@ export const unit6: Unit = {
           why: "After **chcieť**, the next verb is an infinitive, the -ť form: chcem sa **stať**. Stanem already means “I'll become”.",
           ref: "u5-l5#grammar-want-can-must",
         },
-        { id: "speak-pozvem-ta-na", type: "speak", sk: "Pozvem ťa na večeru.", en: "I'll invite you to dinner." },
       ],
     },
     // Written practice: memorize rounds (four words at a time, dealt from the cards
@@ -1449,6 +1449,7 @@ export const unit6: Unit = {
           why: "For how you travel, the vehicle takes the instrumental without s: taxík**om**. S taxíkom would mean “with a taxi”.",
           ref: "u6-l4#grammar-how-you-travel",
         },
+        { id: "speak-dam-si-kavu", type: "speak", sk: "Dám si kávu s mliekom.", en: "I'll have coffee with milk." },
         {
           id: "choice-ucet-prosim",
           type: "choice",
@@ -1534,7 +1535,6 @@ export const unit6: Unit = {
           why: "Pani Horváthová is a teacher, so use polite **vy**: id**ete**. Ideš is for a friend (ty), idú for oni.",
           ref: "u1-l4#grammar-two-ways-say",
         },
-        { id: "speak-dam-si-kavu", type: "speak", sk: "Dám si kávu s mliekom.", en: "I'll have coffee with milk." },
       ],
     },
   ],

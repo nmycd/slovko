@@ -93,6 +93,7 @@ export const unit5: Unit = {
           en: "I've got a runny nose.",
           note: "**nádcha** is a cold in the nose. Like horúčka, it's what you have, the object, so -a changes to -u: mám nádch**u**.",
         },
+        { id: "speak-necitim-sa-dobre-mam", type: "speak", sk: "Necítim sa dobre, mám nádchu.", en: "I don't feel well, I've got a runny nose." },
         {
           id: "kaslem",
           type: "intro",
@@ -152,7 +153,6 @@ export const unit5: Unit = {
           why: "You promise to pass the greeting on, so it's the ja form: **Pozdravím** (I'll greet him). Pozdrav is the request itself.",
         },
         { id: "listen-kaslem-a-boli", type: "listen", sk: "Kašlem a bolí ma hrdlo.", en: "I've got a cough and a sore throat." },
-        { id: "speak-necitim-sa-dobre-mam", type: "speak", sk: "Necítim sa dobre, mám nádchu.", en: "I don't feel well, I've got a runny nose." },
         {
           id: "build-tomas-ide-zajtra",
           type: "build",
@@ -183,6 +183,7 @@ export const unit5: Unit = {
           en: "You're pale. (to a woman)",
           otherGender: { sk: "Si bledý.", gender: "m" },
         },
+        { id: "speak-vyzeras-zle-si", type: "speak", sk: "Vyzeráš zle, si bledá.", en: "You look ill, you're pale." },
         {
           id: "fill-marek-si-velmi",
           type: "fill",
@@ -312,7 +313,6 @@ export const unit5: Unit = {
             { wrong: "stupne", right: "stupňov", why: "From five up the noun takes a special form, as in päť eur: tridsaťosem **stupňov**. Stupne goes with 2, 3 and 4." },
           ],
         },
-        { id: "speak-vyzeras-zle-si", type: "speak", sk: "Vyzeráš zle, si bledá.", en: "You look ill, you're pale." },
         {
           id: "build-babka-hovori-ze",
           type: "build",
@@ -439,6 +439,7 @@ export const unit5: Unit = {
           why: "Lucia is a friend, so it's ty: Čo **ti** je? Čo vám je? is for someone you call vy, like a patient.",
           ref: "u1-l4#grammar-two-ways-say",
         },
+        { id: "speak-som-z-irska", type: "speak", sk: "Som z Írska, mám európsky preukaz.", en: "I'm from Ireland, I've got a European card." },
         {
           id: "build-emma-caka-na",
           type: "build",
@@ -462,7 +463,6 @@ export const unit5: Unit = {
             { sk: "poisťovňa", en: "insurance company" },
           ],
         },
-        { id: "speak-som-z-irska", type: "speak", sk: "Som z Írska, mám európsky preukaz.", en: "I'm from Ireland, I've got a European card." },
         {
           id: "build-v-cakarni-sedi",
           type: "build",
@@ -497,6 +497,7 @@ export const unit5: Unit = {
           en: "Breathe deeply.",
           note: "**dýchať** = to breathe, **zhlboka** = deeply. The doctor listens to your **hruď** (chest), then: **Nedýchajte.** = Hold your breath.",
         },
+        { id: "speak-dychajte-zhlboka", type: "speak", sk: "Dýchajte zhlboka.", en: "Breathe deeply." },
         {
           id: "choice-lekarka-chce-vyzlecte",
           type: "choice",
@@ -623,7 +624,6 @@ export const unit5: Unit = {
             { sk: "tekutiny", en: "fluids" },
           ],
         },
-        { id: "speak-dychajte-zhlboka", type: "speak", sk: "Dýchajte zhlboka.", en: "Breathe deeply." },
         {
           id: "build-lekarka-mi-napisala",
           type: "build",
@@ -746,6 +746,7 @@ export const unit5: Unit = {
           optionsLang: "en",
           answer: 1,
         },
+        { id: "speak-mam-recept-od", type: "speak", sk: "Dobrý deň, mám recept od lekárky.", en: "Hello, I've got a prescription from the doctor." },
         {
           id: "fill-lekarnicka-pracuje-v",
           type: "fill",
@@ -768,7 +769,6 @@ export const unit5: Unit = {
             { sk: "trikrát denne", en: "three times a day" },
           ],
         },
-        { id: "speak-mam-recept-od", type: "speak", sk: "Dobrý deň, mám recept od lekárky.", en: "Hello, I've got a prescription from the doctor." },
         {
           id: "build-v-lekarni-plati",
           type: "build",
@@ -819,6 +819,7 @@ export const unit5: Unit = {
           en: "What do you recommend?",
           note: "**odporúčať**, **odporučiť** = to recommend. The pharmacist answers: **Odporúčam vám** tento sirup.",
         },
+        { id: "speak-co-mi-odporucate", type: "speak", sk: "Čo mi odporúčate na kašeľ?", en: "What do you recommend for a cough?" },
         {
           id: "fill-odporucam-vam-tento",
           type: "fill",
@@ -917,7 +918,6 @@ export const unit5: Unit = {
             { wrong: "Máš", right: "Máte", why: "You call the pharmacist **vy**, so it's **Máte**…? Máš is for a friend." },
           ],
         },
-        { id: "speak-co-mi-odporucate", type: "speak", sk: "Čo mi odporúčate na kašeľ?", en: "What do you recommend for a cough?" },
         {
           id: "build-emma-zabudla-peniaze",
           type: "build",
@@ -1047,6 +1047,7 @@ export const unit5: Unit = {
           en: "Call an ambulance!",
           note: "**sanitka** = ambulance. The emergency number in Slovakia, as in the whole EU, is **112**, a free call; the ambulance alone is 155.",
         },
+        { id: "speak-zavolaj-sanitku-marek", type: "speak", sk: "Zavolaj sanitku! Marek spadol.", en: "Call an ambulance! Marek has fallen." },
         {
           id: "choice-marek-nemoze-vstat",
           type: "choice",
@@ -1104,7 +1105,6 @@ export const unit5: Unit = {
             { sk: "pohotovosť", en: "A&E" },
           ],
         },
-        { id: "speak-zavolaj-sanitku-marek", type: "speak", sk: "Zavolaj sanitku! Marek spadol.", en: "Call an ambulance! Marek has fallen." },
         {
           id: "build-tomas-isiel-s",
           type: "build",
@@ -1132,6 +1132,7 @@ export const unit5: Unit = {
           en: "Where does it hurt?",
           note: "To a friend: **Kde ťa bolí?** The answer can be just **Tu.** (Here.)",
         },
+        { id: "speak-kde-vas-boli", type: "speak", sk: "Kde vás bolí?", en: "Where does it hurt?" },
         {
           id: "choice-dobry-den-volam",
           type: "choice",
@@ -1256,7 +1257,6 @@ export const unit5: Unit = {
           optionsLang: "en",
           answer: 1,
         },
-        { id: "speak-kde-vas-boli", type: "speak", sk: "Kde vás bolí?", en: "Where does it hurt?" },
         {
           id: "build-ta-mlada-lekarka",
           type: "build",
@@ -1460,6 +1460,7 @@ export const unit5: Unit = {
           why: "Nohy (legs) are more than one thing, and they're the subject, so the verb is **bolia**. Bolí is for one thing.",
           ref: "a2-u5-l9#grammar-boli-or-bolia",
         },
+        { id: "speak-boli-ma-chrbat", type: "speak", sk: "Bolí ma chrbát.", en: "My back hurts." },
         {
           id: "fill-mareka-boli",
           type: "fill",
@@ -1552,7 +1553,6 @@ export const unit5: Unit = {
           answers: ["Lucia can't write, her finger hurts.", "Lucia can't write because her finger hurts."],
           distractors: ["hand", "his"],
         },
-        { id: "speak-boli-ma-chrbat", type: "speak", sk: "Bolí ma chrbát.", en: "My back hurts." },
       ],
     },
     // The face and looks: Marek tells Lucia what the young doctor looks like.
@@ -1632,6 +1632,7 @@ export const unit5: Unit = {
           why: "Her figure is what she has, the object, so postava changes -a to **-u**, like štíhla → štíhl**u**: má štíhlu **postavu**.",
           ref: "u5-l2#grammar-adjectives-change-too",
         },
+        { id: "speak-ma-modre-oci", type: "speak", sk: "Má modré oči a dlhé vlasy.", en: "She has blue eyes and long hair." },
         {
           id: "build-veronika-je-vysoka",
           type: "build",
@@ -1667,7 +1668,6 @@ export const unit5: Unit = {
           en: "Tomáš is taller than Marek.",
           why: "Comparing two people: **vyšší ako** = taller than.",
         },
-        { id: "speak-ma-modre-oci", type: "speak", sk: "Má modré oči a dlhé vlasy.", en: "She has blue eyes and long hair." },
         {
           id: "build-lucia-ma-okuliare",
           type: "build",
@@ -1770,6 +1770,7 @@ export const unit5: Unit = {
           why: "**Detský** comes from dieťa (child), and a woman doctor takes the feminine ending: **detská** lekárka.",
           ref: "a2-u5-l11#grammar-adjectives-from-nouns",
         },
+        { id: "speak-prepacte-nepocujem-dobre", type: "speak", sk: "Prepáčte, nepočujem dobre.", en: "Sorry, I can't hear well." },
         {
           id: "bolest",
           type: "intro",
@@ -1819,7 +1820,6 @@ export const unit5: Unit = {
           why: "He can't hear well, and you hear with your ears, **uši**: the ear doctor, the **ušný** lekár.",
           ref: "a2-u5-l11#grammar-adjectives-from-nouns",
         },
-        { id: "speak-prepacte-nepocujem-dobre", type: "speak", sk: "Prepáčte, nepočujem dobre.", en: "Sorry, I can't hear well." },
         {
           id: "build-luciina-mama-pracuje",
           type: "build",
@@ -1973,6 +1973,7 @@ export const unit5: Unit = {
           why: "**Bez** takes the genitive, and neuter mlieko changes -o to **-a**: bez **mlieka**. S mliekom is with milk.",
           ref: "a2-u5-l12#grammar-genitive-neuter",
         },
+        { id: "speak-idem-do-lekarne", type: "speak", sk: "Idem do lekárne.", en: "I'm going to the pharmacy." },
         {
           id: "fill-tomas-ide-do",
           type: "fill",
@@ -2007,7 +2008,6 @@ export const unit5: Unit = {
             { wrong: "lekárni", right: "lekárne", why: "Coming out of somewhere is **z** + the genitive: z **lekárne**. V lekárni is being inside." },
           ],
         },
-        { id: "speak-idem-do-lekarne", type: "speak", sk: "Idem do lekárne.", en: "I'm going to the pharmacy." },
         {
           id: "build-lucia-ma-darcek",
           type: "build",
@@ -2146,6 +2146,7 @@ export const unit5: Unit = {
           why: "**Vystúpiť z** (to get off) takes the genitive, and vlak takes **-u**: z **vlaku**. Vlakom is by train.",
           ref: "a2-u5-l13#grammar-genitive-masculine-things",
         },
+        { id: "speak-bola-som-u", type: "speak", sk: "Bola som u lekára.", en: "I've been to the doctor's." },
         {
           id: "build-kde-mam-vystupit",
           type: "build",
@@ -2203,7 +2204,6 @@ export const unit5: Unit = {
           why: "Parts of the body usually take **-a**: bez **zuba**. Čaj and recept take -u: bez čaju, bez receptu.",
           ref: "a2-u5-l13#grammar-genitive-masculine-things",
         },
-        { id: "speak-bola-som-u", type: "speak", sk: "Bola som u lekára.", en: "I've been to the doctor's." },
         {
           id: "build-tomas-prisiel-z",
           type: "build",
@@ -2409,6 +2409,7 @@ export const unit5: Unit = {
           why: "The owner comes after the thing, in the genitive: Emma → preukaz **Emmy**.",
           ref: "a2-u5-l14#grammar-genitive-whose",
         },
+        { id: "speak-koho-je-to", type: "speak", sk: "Koho je to auto?", en: "Whose car is this?" },
         {
           id: "build-to-je-telefon",
           type: "build",
@@ -2455,7 +2456,6 @@ export const unit5: Unit = {
           why: "The centre **of** the town: the genitive after centre, **mesta**.",
           ref: "a2-u5-l14#grammar-genitive-whose",
         },
-        { id: "speak-koho-je-to", type: "speak", sk: "Koho je to auto?", en: "Whose car is this?" },
         {
           id: "build-sestra-mojej-kamaratky",
           type: "build",
@@ -2623,6 +2623,7 @@ export const unit5: Unit = {
           why: "**Od** takes the genitive. In the plural kamarátka has no ending; t-k gets **-o-** between them, after the long á: **kamarátok**.",
           ref: "a2-u5-l15#grammar-genitive-plural-longer",
         },
+        { id: "speak-som-bez-penazi", type: "speak", sk: "Som bez peňazí.", en: "I've got no money on me." },
         {
           id: "fill-prisla-som-bez",
           type: "fill",
@@ -2691,7 +2692,6 @@ export const unit5: Unit = {
           why: "Ľudí is the genitive plural, and its adjective ends in **-ých**, for every gender: veľa **mladých** ľudí.",
           ref: "a2-u5-l15#grammar-genitive-plural-masculine",
         },
-        { id: "speak-som-bez-penazi", type: "speak", sk: "Som bez peňazí.", en: "I've got no money on me." },
         {
           id: "build-lucia-sa-vratila",
           type: "build",
@@ -2851,6 +2851,7 @@ export const unit5: Unit = {
           why: "A cup **of** tea: after šálka, the genitive: čaj → **čaju**.",
           ref: "a2-u5-l16#grammar-containers",
         },
+        { id: "speak-salku-caju-s", type: "speak", sk: "Šálku čaju s medom, prosím.", en: "A cup of tea with honey, please." },
         {
           id: "build-potrebujem-kilo-jablk",
           type: "build",
@@ -2897,7 +2898,6 @@ export const unit5: Unit = {
           why: "**Koľko** takes the genitive, and medicines can be counted, so it's plural: **liekov**.",
           ref: "a2-u5-l16#grammar-quantity-words",
         },
-        { id: "speak-salku-caju-s", type: "speak", sk: "Šálku čaju s medom, prosím.", en: "A cup of tea with honey, please." },
         {
           id: "build-marekovi-sme-kupili",
           type: "build",
@@ -2978,6 +2978,7 @@ export const unit5: Unit = {
           why: "**Blízko** takes the genitive: internát → blízko **internátu**.",
           ref: "a2-u5-l17#grammar-genitive-place",
         },
+        { id: "speak-lekaren-je-blizko", type: "speak", sk: "Lekáreň je blízko internátu.", en: "The pharmacy is near the dorm." },
         {
           id: "fill-ordinacia-je-vedla",
           type: "fill",
@@ -3099,7 +3100,6 @@ export const unit5: Unit = {
             { wrong: "bezplatný", right: "bezplatné", why: "Číslo is neuter, so the adjective ends in **-é**: **bezplatné**." },
           ],
         },
-        { id: "speak-lekaren-je-blizko", type: "speak", sk: "Lekáreň je blízko internátu.", en: "The pharmacy is near the dorm." },
         {
           id: "build-pocas-zimy-je-tu",
           type: "build",
@@ -3238,6 +3238,7 @@ export const unit5: Unit = {
           why: "Before mňa, od becomes **odo**: **odo** mňa.",
           ref: "a2-u5-zamena#grammar-genitive-pronouns",
         },
+        { id: "speak-ten-darcek-je", type: "speak", sk: "Ten darček je odo mňa.", en: "That present is from me." },
         {
           id: "fill-vecer-je-u",
           type: "fill",
@@ -3305,7 +3306,6 @@ export const unit5: Unit = {
           why: "After **od**, oni is **nich**. Ich is the form without a preposition, nimi goes with s.",
           ref: "a2-u5-zamena#grammar-genitive-pronouns",
         },
-        { id: "speak-ten-darcek-je", type: "speak", sk: "Ten darček je odo mňa.", en: "That present is from me." },
         {
           id: "build-lekaren-je-blizko-nas",
           type: "build",
@@ -3427,6 +3427,7 @@ export const unit5: Unit = {
           why: "**Báť sa** takes the genitive, so the question is **Koho**?, and the answer, zubára, is in the genitive too.",
           ref: "a2-u5-l18#grammar-six-cases",
         },
+        { id: "speak-mozem-sa-ta", type: "speak", sk: "Môžem sa ťa niečo opýtať?", en: "Can I ask you something?" },
         {
           id: "choice-ktory-pad-po",
           type: "choice",
@@ -3459,7 +3460,6 @@ export const unit5: Unit = {
           why: "**Pri** (by) takes the locative: pri **pošte**. Vedľa, with the same meaning, takes the genitive: vedľa pošty.",
           ref: "u8-l6#grammar-o-po-pri",
         },
-        { id: "speak-mozem-sa-ta", type: "speak", sk: "Môžem sa ťa niečo opýtať?", en: "Can I ask you something?" },
         {
           id: "build-marek-sa-opytal",
           type: "build",

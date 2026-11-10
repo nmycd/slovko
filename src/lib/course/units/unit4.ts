@@ -105,6 +105,7 @@ export const unit4: Unit = {
           ref: "u3-l2#grammar-one-adjective-three",
         },
         { id: "listen-lucia-kde-je", type: "listen", sk: "Lucia, kde je hrad?", en: "Lucia, where's the castle?" },
+        { id: "speak-to-je-stare", type: "speak", sk: "To je Staré Mesto.", en: "That's the Old Town." },
         {
           id: "build-mesto-je-male",
           type: "build",
@@ -141,7 +142,6 @@ export const unit4: Unit = {
           answers: ["The castle is old and the church is new.", "The castle is old and the church new."],
           distractors: ["bridge", "young"],
         },
-        { id: "speak-to-je-stare", type: "speak", sk: "To je Staré Mesto.", en: "That's the Old Town." },
       ],
     },
     {
@@ -156,6 +156,7 @@ export const unit4: Unit = {
           en: "Excuse me, where's the post office?",
           note: "**Kde je…?** works for any place: Kde je **banka** (the bank)? Kde je **hotel**?",
         },
+        { id: "speak-prepacte-kde-je", type: "speak", sk: "Prepáčte, kde je pošta?", en: "Excuse me, where's the post office?" },
         {
           id: "kaviaren",
           type: "intro",
@@ -274,7 +275,6 @@ export const unit4: Unit = {
           answers: ["The post office is opposite, the bank is on the left."],
           distractors: ["right"],
         },
-        { id: "speak-prepacte-kde-je", type: "speak", sk: "Prepáčte, kde je pošta?", en: "Excuse me, where's the post office?" },
       ],
     },
     // Everyday signs on doors, shops, offices and stations. Opening hours with figures
@@ -436,6 +436,7 @@ export const unit4: Unit = {
           answer: 0,
           why: "**Informácie** is where you ask about trains. At the pokladňa you buy tickets, and Východ is the way out.",
         },
+        { id: "speak-prepacte-kde-je-pokladna", type: "speak", sk: "Prepáčte, kde je pokladňa?", en: "Excuse me, where's the ticket office?" },
         {
           id: "build-prepacte-kde-je-vychod",
           type: "build",
@@ -448,7 +449,6 @@ export const unit4: Unit = {
             { wrong: "sú", right: "je", why: "Východ is one thing (on), so the verb is **je**: Kde je…? works for any one place. Sú goes with oni, ony." },
           ],
         },
-        { id: "speak-prepacte-kde-je-pokladna", type: "speak", sk: "Prepáčte, kde je pokladňa?", en: "Excuse me, where's the ticket office?" },
       ],
     },
     {
@@ -618,6 +618,7 @@ export const unit4: Unit = {
           why: "A stranger gets **vy**, so the verb ends in **-te**: robí**te**. Čo robíš? is for a friend (ty).",
           ref: "u1-l4#grammar-two-ways-say",
         },
+        { id: "speak-co-robite", type: "speak", sk: "Čo robíte?", en: "What do you do? (formal)" },
         {
           id: "build-tomas-je-programator",
           type: "build",
@@ -626,7 +627,6 @@ export const unit4: Unit = {
           answers: ["Tomáš is a programmer, not a driver."],
           distractors: ["cook", "waiter"],
         },
-        { id: "speak-co-robite", type: "speak", sk: "Čo robíte?", en: "What do you do? (formal)" },
       ],
     },
     {
@@ -788,6 +788,7 @@ export const unit4: Unit = {
           why: "A mixed group of men and women counts as men, so it takes the men's plural: Slovák → **Slováci**. Slovenky would mean women only.",
           ref: "u4-l4#grammar-plural-people",
         },
+        { id: "speak-tie-mosty-su", type: "speak", sk: "Tie mosty sú nové.", en: "Those bridges are new." },
         {
           id: "fill-tomas-a-marek-su-veseli",
           type: "fill",
@@ -833,7 +834,6 @@ export const unit4: Unit = {
             { wrong: "je", right: "sú", why: "Lucia and Tomáš are two people, oni, so byť is **sú**. Je is for one person." },
           ],
         },
-        { id: "speak-tie-mosty-su", type: "speak", sk: "Tie mosty sú nové.", en: "Those bridges are new." },
       ],
     },
     {
@@ -879,6 +879,7 @@ export const unit4: Unit = {
           en: "my family",
           note: "Emma is showing Lucia photos of her family in Ireland. **rodina** = family.",
         },
+        { id: "speak-to-je-moja", type: "speak", sk: "To je moja rodina.", en: "This is my family." },
         {
           id: "mama-a-otec",
           type: "intro",
@@ -1026,7 +1027,6 @@ export const unit4: Unit = {
           answers: ["Mrs Horváthová is married and her son is a journalist.", "Mrs Horváthová is married and her son is a reporter."],
           distractors: ["single", "daughter"],
         },
-        { id: "speak-to-je-moja", type: "speak", sk: "To je moja rodina.", en: "This is my family." },
       ],
     },
     {
@@ -1146,6 +1146,7 @@ export const unit4: Unit = {
           why: "Kamarátky are women, and women keep **tri**. Traja is only for men or a mixed group.",
           ref: "u4-l5#grammar-counting-men-dvaja",
         },
+        { id: "speak-bratislava-ma-dva", type: "speak", sk: "Bratislava má dva hrady.", en: "Bratislava has two castles." },
         {
           id: "choice-traja-kuchari",
           type: "choice",
@@ -1176,7 +1177,6 @@ export const unit4: Unit = {
           answers: ["The town has two hotels and three cafés."],
           distractors: ["four", "museums"],
         },
-        { id: "speak-bratislava-ma-dva", type: "speak", sk: "Bratislava má dva hrady.", en: "Bratislava has two castles." },
       ],
     },
     {
@@ -1283,6 +1283,7 @@ export const unit4: Unit = {
           why: "To (it) is one thing, so the verb is **stojí**. Stoja is for two or more things, stojím for ja.",
           ref: "u4-l6#grammar-stat-cost-stand",
         },
+        { id: "speak-kolko-to-stoji", type: "speak", sk: "Koľko to stojí?", en: "How much is it?" },
         {
           id: "fill-mobil-stoji-sto",
           type: "fill",
@@ -1400,7 +1401,6 @@ export const unit4: Unit = {
             { wrong: "moja", right: "moje", why: "Words that go with hodinky are plural, since it's always plural: **moje**. Moja is for one feminine thing." },
           ],
         },
-        { id: "speak-kolko-to-stoji", type: "speak", sk: "Koľko to stojí?", en: "How much is it?" },
       ],
     },
     // Written practice: memorize rounds (four words at a time, dealt from the cards

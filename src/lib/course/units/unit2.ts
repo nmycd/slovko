@@ -42,6 +42,7 @@ export const unit2: Unit = {
           en: "I'm from Ireland.",
           note: "Írsko = Ireland. After **z** (from), the -o at the end changes to **-a**: z Írsk**a**.",
         },
+        { id: "speak-som-z-irska", type: "speak", sk: "Som z Írska.", en: "I'm from Ireland." },
         {
           id: "choice-odkial-ste",
           type: "choice",
@@ -182,7 +183,6 @@ export const unit2: Unit = {
           answers: ["Lucia is Slovak. She is from Slovakia."],
           distractors: ["Slovenia", "He"],
         },
-        { id: "speak-som-z-irska", type: "speak", sk: "Som z Írska.", en: "I'm from Ireland." },
       ],
     },
     {
@@ -239,6 +239,7 @@ export const unit2: Unit = {
           why: "With **ja** (I), byť is **som**. Si goes with ty, je with on or ona.",
           ref: "u2-l2#grammar-byt-be",
         },
+        { id: "speak-ja-som-z", type: "speak", sk: "Ja som z Írska.", en: "I'm from Ireland." },
         {
           id: "match-ty-si",
           type: "match",
@@ -335,7 +336,6 @@ export const unit2: Unit = {
           answers: ["They're from Italy.", "They are from Italy."],
           distractors: ["We", "is"],
         },
-        { id: "speak-ja-som-z", type: "speak", sk: "Ja som z Írska.", en: "I'm from Ireland." },
       ],
     },
     {
@@ -477,6 +477,7 @@ export const unit2: Unit = {
           answer: 0,
           why: "A building is a thing, so ask **čo** (what). **Kto** (who) is for people.",
         },
+        { id: "speak-to-je-univerzita", type: "speak", sk: "To je univerzita.", en: "That's the university." },
         {
           id: "build-kto-je-to",
           type: "build",
@@ -534,7 +535,6 @@ export const unit2: Unit = {
             { wrong: "študent", right: "študentka", why: "Eva is a woman, so she takes the feminine form with **-ka**: študent**ka**. Študent is for a man." },
           ],
         },
-        { id: "speak-to-je-univerzita", type: "speak", sk: "To je univerzita.", en: "That's the university." },
       ],
     },
     {
@@ -699,6 +699,7 @@ export const unit2: Unit = {
           why: "Marek is **on**, so the verb has no ending, just like študuje: **pracuje**. Pracujem is ja, pracujú is oni.",
           ref: "u2-l4#grammar-studovat-rozumiet",
         },
+        { id: "speak-studujes-alebo-pracujes", type: "speak", sk: "Študuješ alebo pracuješ?", en: "Do you study or work?" },
         {
           id: "fill-lucia-a-tomas",
           type: "fill",
@@ -767,7 +768,6 @@ export const unit2: Unit = {
           en: "I study and work. — Me too.",
           why: "**Tiež** (too) after ja agrees: Ja tiež. Ja nie would mean you don't, and som (I am) doesn't answer a sentence about studying.",
         },
-        { id: "speak-studujes-alebo-pracujes", type: "speak", sk: "Študuješ alebo pracuješ?", en: "Do you study or work?" },
       ],
     },
     {
@@ -906,6 +906,7 @@ export const unit2: Unit = {
           why: "Byť takes a separate **nie**, and Emma is ona, so **nie je**. Nie si is ty, nie sú is oni.",
           ref: "u2-l5#grammar-not-byt-nie",
         },
+        { id: "speak-nie-nie-som", type: "speak", sk: "Nie, nie som zo Slovenska.", en: "No, I'm not from Slovakia." },
         {
           id: "choice-nie-nie-som",
           type: "choice",
@@ -969,7 +970,6 @@ export const unit2: Unit = {
           why: "With **ja**, the verb ends in **-m**, and ne- goes in front: **nerozumiem**. Nerozumie is on or ona, nerozumejú is oni.",
           ref: "u2-l5#grammar-not-ne-verb",
         },
-        { id: "speak-nie-nie-som", type: "speak", sk: "Nie, nie som zo Slovenska.", en: "No, I'm not from Slovakia." },
       ],
     },
     {
@@ -991,6 +991,7 @@ export const unit2: Unit = {
           en: "Once more, please.",
           note: "**raz** = once, so **ešte raz** = once more, again. Ask it when you didn't catch something.",
         },
+        { id: "speak-este-raz-a-pomaly", type: "speak", sk: "Ešte raz a pomaly, prosím.", en: "Once more, slowly, please." },
         {
           id: "choice-pomaly-prosim",
           type: "choice",
@@ -1118,7 +1119,6 @@ export const unit2: Unit = {
             { wrong: "mi", right: "to", why: "Môžete **to** zopakovať? = can you repeat **that**. Mi (me) belongs in Môžete mi pomôcť?" },
           ],
         },
-        { id: "speak-este-raz-a-pomaly", type: "speak", sk: "Ešte raz a pomaly, prosím.", en: "Once more, slowly, please." },
       ],
     },
     {
@@ -1224,6 +1224,7 @@ export const unit2: Unit = {
           en: "How old are you? (informal)",
           note: "Literally “How many years do you have?” Polite form: Koľko **máte** rokov?",
         },
+        { id: "speak-kolko-mas-rokov", type: "speak", sk: "Koľko máš rokov?", en: "How old are you?" },
         {
           id: "mam-dvadsatpat-rokov",
           type: "intro",
@@ -1285,7 +1286,6 @@ export const unit2: Unit = {
           en: "I have one car.",
           why: "“One” matches the noun's gender. Auto ends in -o, so it's neuter: **jedno**. Jeden is masculine (jeden mobil), jedna feminine (jedna izba).",
         },
-        { id: "speak-kolko-mas-rokov", type: "speak", sk: "Koľko máš rokov?", en: "How old are you?" },
       ],
     },
     {
@@ -1357,6 +1357,7 @@ export const unit2: Unit = {
           en: "It's Emma. (on the phone)",
           note: "Literally “Here is Emma.” To ask who is calling: **Kto volá?** (volať = to call)",
         },
+        { id: "speak-halo-tu-je", type: "speak", sk: "Haló? Tu je Emma.", en: "Hello? It's Emma." },
         {
           id: "choice-halo",
           type: "choice",
@@ -1461,7 +1462,6 @@ export const unit2: Unit = {
           answers: ["I'll call you. Bye!", "I'll call you. Goodbye!", "I will call you. Bye!", "I will call you. Goodbye!"],
           distractors: ["me", "Hello"],
         },
-        { id: "speak-halo-tu-je", type: "speak", sk: "Haló? Tu je Emma.", en: "Hello? It's Emma." },
       ],
     },
     {
@@ -1639,6 +1639,7 @@ export const unit2: Unit = {
           answers: ["Lucia doesn't speak German."],
           distractors: ["speaks", "English"],
         },
+        { id: "speak-nehovorim-po-nemecky", type: "speak", sk: "Nehovorím po nemecky.", en: "I don't speak German." },
         {
           id: "fill-vy-studujete-alebo",
           type: "fill",
@@ -1703,7 +1704,6 @@ export const unit2: Unit = {
             { sk: "sto", en: "100" },
           ],
         },
-        { id: "speak-nehovorim-po-nemecky", type: "speak", sk: "Nehovorím po nemecky.", en: "I don't speak German." },
       ],
     },
   ],

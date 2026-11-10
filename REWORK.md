@@ -1,8 +1,9 @@
 # Course rework (plan, November 2026)
 
-A plan. Done: part 1 (the texts went live on 2026-11-09) and part 5 (word
-review, the same day, the pair and list cards split into single words
-included). Parts 2 to 4 are not built. It answers the review of 2026-11-09: listening was
+A plan. Done, all on 2026-11-09: part 1 (the texts went live), part 3
+(exercises played by ear, speaking moved off the end of lessons) and part 5
+(word review, the pair and list cards split into single words included). Parts
+2 and 4 are not built. It answers the review of 2026-11-09: listening was
 under 1% of the path, the path didn't bring old material back, a word was first
 typed from its meaning about 80 days after it was learned, and A2 and B1 ran
 long blocks of one kind of lesson.
@@ -90,35 +91,94 @@ inside the run (part 4c), which needs nothing taught first.
 
 The script that proposes the moves, unit by unit, is part of this step.
 
-## Part 3: what a lesson asks for
+## Part 3: what a lesson asks for (done)
 
-Rules in the lesson player, like the one that already turns a picked word form
-into a typed one. No lesson file changes except the last point.
+Built on 2026-11-09. Hearing is a rule in the lesson player, like the one that
+turns a picked word form into a typed one (`src/lib/course/by-ear.ts`); the
+speaking move was a script over the unit files.
 
-**Hearing.** Every sentence in the course has its clip, so four kinds of
-exercise can be played by ear with what exists:
+**Hearing.** Every sentence in the course has its clip, so three kinds of
+exercise are played by ear with what exists (how many of each a course has):
 
-| Exercise today | Played by ear | A1 | A2 | B1 |
+| Exercise as written | Played by ear | A1 | A2 | B1 |
 | --- | --- | --- | --- | --- |
-| Slovak shown, pick the meaning | Slovak heard, pick the meaning | 57 | 156 | 281 |
+| Slovak shown, pick the meaning | Slovak heard, pick the meaning | 53 | 126 | 242 |
 | Slovak shown, build the English | Slovak heard, build the English | 74 | 146 | 176 |
-| English shown, build the Slovak | Slovak heard, build it from the same tiles | 160 | 382 | 473 |
-| Pick the word form | Sentence heard, pick the form you heard | 288 | 702 | 1,065 |
+| English shown, build the Slovak | Slovak heard, built from the same tiles | 160 | 382 | 473 |
 
-Heard without the text today: 1.8%, 1.4% and 1.2% of exercises, texts included.
-Playing a third of those four by ear gives 17–18%. Target: 12–15%.
+- **Nothing is typed.** Each kind is answered by tapping.
+- **Only what the learner has met**: in a review lesson, in the later half of any
+  other lesson, or on a second try. An exercise brought back from an earlier
+  lesson will count too, once part 4 brings them back.
+- **It fades in** (the owner, while it was being built: "not to burden people at
+  the start"). None in A1's unit 1. From unit 2 the chance that such an exercise
+  goes by ear rises with every lesson of A1, from 0.6% to three in four at A1's
+  last lesson, and stays at three in four in A2 and B1. A1's units 1–2 play only
+  the third kind, as their dictations are.
+- **Heard without the text, texts included**: A1 1.8% → 8.1%, A2 1.4% → 13.4%,
+  B1 1.2% → 13.5% (the target was 12–15%). On average that is under one
+  exercise by ear in an A1 lesson, one or two in an A2 or B1 lesson and three or
+  four in a review lesson; five at most.
+- **The fourth kind was dropped**: a word form picked for a gap, with the
+  sentence heard. It would have added under 1%, it turns a grammar decision into
+  a matter of hearing, and a form that would be typed is typed.
+- **80 choices have to be seen** and carry `seen: true` (73 live, 7 in A2's unit
+  11): signs, headlines, ads, forms, e-mails, text messages, postcards, and
+  questions about how something is written or about a word in it. Found by
+  reading all 506 choices that could go by ear, unit 11's included, twice. The validator knows the
+  flag; AUTHORING.md, "Played by ear", says when a new choice needs it.
+- **Once answered**, a choice or a sentence built in English shows the Slovak
+  that was heard; a sentence built in Slovak shows what it means.
+- **"Can't listen now"** turns the exercise, and the rest of the lesson, back to
+  how they're written.
+- **Logged** as "choice-heard", "build-heard" and "build-dictated", skips
+  included (ANALYTICS.md).
+- **No new audio.** The clips are the ones that play after an answer today. A dry
+  run finds none missing: 2,316 phrases in A1, 5,258 in A2, 7,349 in B1.
 
-- Only material already met is played by ear: in a review lesson, in the later
-  half of a lesson, on a second try, or an exercise brought back from earlier.
-- A1 units 1–2 use only the tile kind, as now.
-- "Can't listen now" turns them back for the rest of the lesson, as in word
-  review.
-- Each kind is logged under its own name, so tester data can tell them apart.
+**Speaking.** The plan counted where it was the last exercise (98% of A1's
+lessons with speaking, 85% of A2's). B1 hid the same habit one place earlier:
+last in 32% of its lessons, last or last but one in 86%. So the script took
+every speaking exercise among a lesson's last three: 487, in 98% of A1's
+lessons with speaking, 96% of A2's and 95% of B1's. It moved 482 of them, in
+478 lessons:
 
-**Speaking.** It is the last exercise in 94% of A1 lessons and 85% of A2's. Move
-it: right after its phrase's card where the lesson has one (27–38% of them),
-otherwise after the lesson's first third. Lessons then end on building a
-sentence. A script moves the exercise in the unit files; ids stay.
+| Where it went | How many |
+| --- | --- |
+| Right after the card that teaches its phrase | 69 |
+| After the last of several cards that are parts of the phrase | 40 |
+| Right after the first exercise that has the learner work the sentence out | 96 |
+| After a practice exercise, between a third and two thirds of the lesson | 277 |
+| Stays: its words only come up at the lesson's end | 5 |
+
+- **Never where it gives an answer away**: not just before an exercise whose
+  answer is the phrase, and not before a dictation.
+- **Never before its words**: after every word of the phrase that is new in the
+  lesson, after the card of any of its words (in that form or another), and
+  after a grammar card that gives the phrase as an example.
+- **Not always in one place**: where nothing else decides, the place between a
+  third and two thirds goes by the lesson. Not right after a grammar card, and
+  not within two places of another speaking exercise.
+- **A1's unit 1 keeps it out of a lesson's first third**, so a first lesson
+  doesn't open on the microphone.
+- **Now**: among the last three exercises in 5% of A1's lessons with speaking,
+  7% of A2's and 5% of B1's. By tenth of the lesson, first to last: 0, 41, 32,
+  31, 79, 78, 113, 93, 32, 13.
+- **How lessons end.** The plan said on building a sentence. Of the 478 changed,
+  284 do; 92 end on matching, 47 on a choice, 45 on a gap, 10 on a dictation.
+- Ids, texts, translations and audio are untouched. The spelling plans were made
+  again: the same 79 cards, 24 of them in a new place.
+
+Checked: the rule, in 717,369 cases (every exercise of every course, first and
+second try, six coins); every lesson before and after the move (same exercises,
+the others in their old order, none ending on a card); all three courses'
+checks; and in a guest copy of the site at phone width, each kind by ear, a
+wrong tile and its explanation, "Can't listen now", A1's units 1 and 2, and
+moved speaking exercises in A1, A2 and B1. Not checked: the sound itself in a
+browser (the guest copy has no access to the clips; the live site serves them),
+a signed-in account, and the new title as it reads in Ukrainian, Russian, Uzbek
+and Georgian. The speaking exercises were placed by rule and the list read once;
+nobody has played the 478 lessons through.
 
 **Words from memory.** Lessons can't do much here: only 53–59 exercises per
 course ask for a word by its meaning. Word review carries this (part 5).
@@ -255,7 +315,7 @@ Each step ships by itself and can be undone by itself.
 1. Texts live (part 1). **Done**, 2026-11-09.
 2. Word review (part 5). **Done**, 2026-11-09, the pair and list cards split
    included.
-3. Exercises by ear, and speaking moved (part 3).
+3. Exercises by ear, and speaking moved (part 3). **Done**, 2026-11-09.
 4. Earlier exercises in lessons and review lessons; misses remembered (4a, b, d).
 5. Grammar lessons moved, recap lessons added (parts 2 and 4c).
 6. Grammar in review (4e).
@@ -265,6 +325,10 @@ Each step ships by itself and can be undone by itself.
 ## What I'm not sure of
 
 - How often typed recall fails. The 4-day pick rests on it.
+- Whether hearing without the text is too much for a beginner even faded in.
+  First-try accuracy of "choice-heard", "build-heard" and "build-dictated"
+  against the same exercises as written will say (ANALYTICS.md), and how often
+  "Can't listen now" is pressed.
 - Whether two more exercises make a lesson feel long. I read no timing data.
 - Forms used before they're taught when a grammar lesson moves. Only a reader
   catches those.

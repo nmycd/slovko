@@ -117,6 +117,7 @@ export const unit2: Unit = {
           why: "Instruments take **na** + the where form, and gitara changes -a to **-e**: na **gitare**, like v škole.",
           ref: "u8-l5#grammar-where-locative-case",
         },
+        { id: "speak-aky-je-tvoj", type: "speak", sk: "Aký je tvoj koníček?", en: "What's your hobby?" },
         {
           id: "match-kreslit",
           type: "match",
@@ -181,7 +182,6 @@ export const unit2: Unit = {
           ref: "u6-mnozne#grammar-with-plural-mi-ami",
         },
         { id: "listen-co-rada-robis", type: "listen", sk: "Čo rada robíš vo voľnom čase?", en: "What do you like doing in your free time? (to a woman)" },
-        { id: "speak-aky-je-tvoj", type: "speak", sk: "Aký je tvoj koníček?", en: "What's your hobby?" },
       ],
     },
     {
@@ -266,6 +266,7 @@ export const unit2: Unit = {
           en: "That sounds good!",
           note: "Also: **To je dobrý nápad!** = That's a good idea!",
         },
+        { id: "speak-to-znie-dobre", type: "speak", sk: "To znie dobre!", en: "That sounds good!" },
         {
           id: "build-to-je-dobry",
           type: "build",
@@ -360,7 +361,6 @@ export const unit2: Unit = {
             { sk: "To znie dobre!", en: "That sounds good!" },
           ],
         },
-        { id: "speak-to-znie-dobre", type: "speak", sk: "To znie dobre!", en: "That sounds good!" },
       ],
     },
     {
@@ -424,6 +424,7 @@ export const unit2: Unit = {
           en: "That's a pity.",
           note: "Or just **Škoda!** = What a shame!",
         },
+        { id: "speak-to-je-skoda", type: "speak", sk: "To je škoda!", en: "That's a pity!" },
         {
           id: "choice-to-je-skoda",
           type: "choice",
@@ -526,7 +527,6 @@ export const unit2: Unit = {
             { sk: "upiecť tortu", en: "to bake a cake" },
           ],
         },
-        { id: "speak-to-je-skoda", type: "speak", sk: "To je škoda!", en: "That's a pity!" },
       ],
     },
     // Graded reading (draft): Tomáš phones to invite Emma and Lucia to the pool; one
@@ -717,6 +717,7 @@ export const unit2: Unit = {
           why: "**Najradšej** marks what you like best: najradšej hrám tenis. Nerád would mean you don't like it.",
           ref: "a2-u2-l4#grammar-most-all-najradsej",
         },
+        { id: "speak-najradsej-spievam", type: "speak", sk: "Najradšej spievam.", en: "I like singing best." },
         {
           id: "build-rady-tancujeme-a",
           type: "build",
@@ -770,7 +771,6 @@ export const unit2: Unit = {
             { wrong: "čítajú", right: "číta", why: "Tomáš is one person, on, so the verb has no ending: **číta**. Čítajú is oni." },
           ],
         },
-        { id: "speak-najradsej-spievam", type: "speak", sk: "Najradšej spievam.", en: "I like singing best." },
       ],
     },
     {
@@ -860,6 +860,7 @@ export const unit2: Unit = {
             { wrong: "rada", right: "rád", why: "Pán Kováč is a man, so it's **rád**. Rada is for a woman." },
           ],
         },
+        { id: "speak-rano-beham-v", type: "speak", sk: "Ráno behám v parku.", en: "I go running in the park in the morning." },
         {
           id: "cvicit-jogu",
           type: "intro",
@@ -945,7 +946,6 @@ export const unit2: Unit = {
             { sk: "cvičiť", en: "to work out" },
           ],
         },
-        { id: "speak-rano-beham-v", type: "speak", sk: "Ráno behám v parku.", en: "I go running in the park in the morning." },
       ],
     },
     {
@@ -1037,6 +1037,7 @@ export const unit2: Unit = {
           answer: 1,
           why: "**Hotový** often means ready or finished, but **som (úplne) hotová** is slang for very tired, unavená.",
         },
+        { id: "speak-neviem-sa-korculovat", type: "speak", sk: "Neviem sa korčuľovať.", en: "I can't skate." },
         {
           id: "fill-tomas-sa-korculoval",
           type: "fill",
@@ -1095,7 +1096,6 @@ export const unit2: Unit = {
           answers: ["I can already skate a little!", "I can skate a little now!", "Now I can skate a little!"],
           distractors: ["ski", "can't"],
         },
-        { id: "speak-neviem-sa-korculovat", type: "speak", sk: "Neviem sa korčuľovať.", en: "I can't skate." },
       ],
     },
     // Graded reading (draft): Emma's first time on the ice. Knows only l1–l6: nothing of
@@ -1262,6 +1262,7 @@ export const unit2: Unit = {
             { sk: "cestovanie", en: "travelling" },
           ],
         },
+        { id: "speak-mojim-konickom-je", type: "speak", sk: "Mojím koníčkom je plávanie.", en: "My hobby is swimming." },
         {
           id: "grammar-they-go-like",
           type: "grammar",
@@ -1336,7 +1337,6 @@ export const unit2: Unit = {
           answers: ["My hobby is singing."],
           distractors: ["dancing", "his"],
         },
-        { id: "speak-mojim-konickom-je", type: "speak", sk: "Mojím koníčkom je plávanie.", en: "My hobby is swimming." },
       ],
     },
     {
@@ -1416,6 +1416,7 @@ export const unit2: Unit = {
           en: "Mrs Horváthová likes animals.",
           why: "Zviera has a special plural, zvier**atá**, and liking animals in general takes the plural, as in mám rada filmy.",
         },
+        { id: "speak-ideme-na-vylet", type: "speak", sk: "Ideme na výlet!", en: "We're going on a trip!" },
         {
           id: "vystava",
           type: "intro",
@@ -1497,7 +1498,6 @@ export const unit2: Unit = {
             { wrong: "záhrade", right: "záhrada", why: "The garden is the subject, so it's the basic form, **záhrada**. Záhrade is the where form: v záhrade." },
           ],
         },
-        { id: "speak-ideme-na-vylet", type: "speak", sk: "Ideme na výlet!", en: "We're going on a trip!" },
       ],
     },
     // Graded reading (draft): a weekend poster (l8: opening hours, discounts, free entry),
@@ -1658,6 +1658,7 @@ export const unit2: Unit = {
             { sk: "minúť", en: "to spend" },
           ],
         },
+        { id: "speak-pozrieme-si-film", type: "speak", sk: "Pozrieme si film?", en: "Shall we watch a film?" },
         {
           id: "fill-pozrieme-si-v",
           type: "fill",
@@ -1727,7 +1728,6 @@ export const unit2: Unit = {
           ],
           distractors: ["buys", "her"],
         },
-        { id: "speak-pozrieme-si-film", type: "speak", sk: "Pozrieme si film?", en: "Shall we watch a film?" },
       ],
     },
     {
@@ -1782,6 +1782,7 @@ export const unit2: Unit = {
           en: "That's unbelievable!",
           note: "Also: **Naozaj?** = Really?",
         },
+        { id: "speak-to-je-neuveritelne", type: "speak", sk: "To je neuveriteľné!", en: "That's unbelievable!" },
         {
           id: "choice-naozaj-to-je",
           type: "choice",
@@ -1884,7 +1885,6 @@ export const unit2: Unit = {
           ],
           distractors: ["cards", "never"],
         },
-        { id: "speak-to-je-neuveritelne", type: "speak", sk: "To je neuveriteľné!", en: "That's unbelievable!" },
       ],
     },
     {
@@ -2004,6 +2004,7 @@ export const unit2: Unit = {
           why: "Korčule is plural, and things take **svoje**. Svojich is for men, svoju for one feminine thing.",
           ref: "a2-u2-l11#grammar-svoj-plural",
         },
+        { id: "speak-prinesiem-svoju-hru", type: "speak", sk: "Prinesiem svoju hru.", en: "I'll bring my game." },
         {
           id: "fill-emma-pride-so",
           type: "fill",
@@ -2048,7 +2049,6 @@ export const unit2: Unit = {
           why: "Známky are things in the plural, so it's **svoje**. Svojich is for men.",
           ref: "a2-u2-l11#grammar-svoj-plural",
         },
-        { id: "speak-prinesiem-svoju-hru", type: "speak", sk: "Prinesiem svoju hru.", en: "I'll bring my game." },
       ],
     },
     // Graded reading (draft): pán Kováč tells how he showed Emma his stamps (l10, and l11's
@@ -2166,6 +2166,7 @@ export const unit2: Unit = {
           why: "Torta is feminine, so the past ends in **-la**: zmiz**la**. Zmizol goes with a masculine word.",
           ref: "u7-l5#grammar-irregular-past-forms",
         },
+        { id: "speak-torta-zmizla", type: "speak", sk: "Torta zmizla!", en: "The cake has disappeared!" },
         {
           id: "svedok",
           type: "intro",
@@ -2248,7 +2249,6 @@ export const unit2: Unit = {
             { wrong: "zlodeja", right: "zlodej", why: "After **je**, the noun stays in the basic form: **zlodej**. Zlodeja is the object form." },
           ],
         },
-        { id: "speak-torta-zmizla", type: "speak", sk: "Torta zmizla!", en: "The cake has disappeared!" },
       ],
     },
     {
@@ -2366,6 +2366,7 @@ export const unit2: Unit = {
           why: "**Kto** takes the he-form in the past, zje**dol**, before anyone knows who it was. And the cake is the object: **tortu**.",
           ref: "a2-u2-l13#grammar-came-left-ate",
         },
+        { id: "speak-kto-zjedol-tortu", type: "speak", sk: "Kto zjedol tortu?", en: "Who ate the cake?" },
         {
           id: "fill-marek-chcel-prist",
           type: "fill",
@@ -2452,7 +2453,6 @@ export const unit2: Unit = {
           answers: ["Marek couldn't come, he had to work.", "Marek couldn't come because he had to work."],
           distractors: ["wanted", "can't"],
         },
-        { id: "speak-kto-zjedol-tortu", type: "speak", sk: "Kto zjedol tortu?", en: "Who ate the cake?" },
       ],
     },
     {
@@ -2571,6 +2571,7 @@ export const unit2: Unit = {
           optionsLang: "en",
           answer: 1,
         },
+        { id: "speak-moj-pes-zjedol", type: "speak", sk: "Môj pes zjedol tortu!", en: "My dog ate the cake!" },
         {
           id: "match-vlasy",
           type: "match",
@@ -2621,7 +2622,6 @@ export const unit2: Unit = {
           answers: ["Filip's dog is small and very friendly."],
           distractors: ["big", "cat"],
         },
-        { id: "speak-moj-pes-zjedol", type: "speak", sk: "Môj pes zjedol tortu!", en: "My dog ate the cake!" },
       ],
     },
     // Written practice: memorize rounds, dealt from the unit's intro cards, then most of
@@ -2811,6 +2811,7 @@ export const unit2: Unit = {
             { wrong: "priniesla", right: "priniesol", why: "Tomáš is a man: **priniesol**. Priniesla is for a woman." },
           ],
         },
+        { id: "speak-mozes-s-nami", type: "speak", sk: "Môžeš s nami počítať.", en: "You can count on us." },
         {
           id: "fill-vezmes-si-plavky",
           type: "fill",
@@ -2862,6 +2863,7 @@ export const unit2: Unit = {
           why: "Tomáš is **on**, so mať is **má**, and ne- goes on the verb: **nemá** rád. Tancovanie is the noun from tancovať.",
           ref: "a2-u2-l4#grammar-not-nerad-nemam",
         },
+        { id: "speak-bohuzial-nemozem", type: "speak", sk: "Bohužiaľ nemôžem.", en: "Unfortunately I can't." },
         {
           id: "build-lucia-nemohla-prist",
           type: "build",
@@ -2882,7 +2884,6 @@ export const unit2: Unit = {
           optionsLang: "sk",
           answer: 1,
         },
-        { id: "speak-mozes-s-nami", type: "speak", sk: "Môžeš s nami počítať.", en: "You can count on us." },
         {
           id: "build-lucia-ma-alergiu",
           type: "build",
@@ -2891,7 +2892,6 @@ export const unit2: Unit = {
           answers: ["Lucia is allergic to cats, but she likes dogs.", "Lucia is allergic to cats but likes dogs."],
           distractors: ["hates", "horses"],
         },
-        { id: "speak-bohuzial-nemozem", type: "speak", sk: "Bohužiaľ nemôžem.", en: "Unfortunately I can't." },
       ],
     },
   ],

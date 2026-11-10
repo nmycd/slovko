@@ -137,6 +137,7 @@ export const unit7: Unit = {
           en: "I can't wait!",
           note: "Say it when you're really looking forward to something. **Teším sa.** (I'm looking forward to it) is the calmer version.",
         },
+        { id: "speak-uz-sa-neviem", type: "speak", sk: "Už sa neviem dočkať!", en: "I can't wait!" },
         {
           id: "fill-v-maji-pojdeme",
           type: "fill",
@@ -182,7 +183,6 @@ export const unit7: Unit = {
           ],
           distractors: ["museum", "went"],
         },
-        { id: "speak-uz-sa-neviem", type: "speak", sk: "Už sa neviem dočkať!", en: "I can't wait!" },
       ],
     },
     {
@@ -251,6 +251,7 @@ export const unit7: Unit = {
           optionsLang: "sk",
           answer: 2,
         },
+        { id: "speak-nerob-si-starosti", type: "speak", sk: "Nerob si starosti, mami.", en: "Don't worry, Mum." },
         {
           id: "fill-okolo-jednej-budeme",
           type: "fill",
@@ -338,7 +339,6 @@ export const unit7: Unit = {
           answers: ["We left Bratislava a moment ago.", "A moment ago we left Bratislava."],
           distractors: ["arrived", "hour"],
         },
-        { id: "speak-nerob-si-starosti", type: "speak", sk: "Nerob si starosti, mami.", en: "Don't worry, Mum." },
       ],
     },
     {
@@ -495,6 +495,7 @@ export const unit7: Unit = {
           why: "One call, later: the perfective **zavolám** already means the future. Volám is now: I'm calling.",
           ref: "a2-u7-l3#grammar-perfective-no-present",
         },
+        { id: "speak-zavolam-ti-vecer", type: "speak", sk: "Zavolám ti večer.", en: "I'll call you this evening." },
         {
           id: "build-vecer-napisem-e-mail",
           type: "build",
@@ -540,7 +541,6 @@ export const unit7: Unit = {
           ],
           distractors: ["yesterday", "started"],
         },
-        { id: "speak-zavolam-ti-vecer", type: "speak", sk: "Zavolám ti večer.", en: "I'll call you this evening." },
       ],
     },
     {
@@ -633,6 +633,7 @@ export const unit7: Unit = {
           why: "The discount is what they have, the object, so zľava changes -a to **-u**: majú **zľavu**.",
           ref: "u5-l2#grammar-accusative-object-case",
         },
+        { id: "speak-tak-to-sa", type: "speak", sk: "Tak to sa vám podarilo!", en: "Well, you've managed it!" },
         {
           id: "priplatok",
           type: "intro",
@@ -707,7 +708,6 @@ export const unit7: Unit = {
           answers: ["Mum and Dad wanted to surprise us."],
           distractors: ["you", "help"],
         },
-        { id: "speak-tak-to-sa", type: "speak", sk: "Tak to sa vám podarilo!", en: "Well, you've managed it!" },
       ],
     },
     {
@@ -871,6 +871,7 @@ export const unit7: Unit = {
           why: "The tickets are here: that's the result, so the perfective **kúpil**. Kupoval is the process, or a habit.",
           ref: "a2-u7-l5#grammar-pairs-suffix-other",
         },
+        { id: "speak-nasli-sme-ho", type: "speak", sk: "Našli sme ho!", en: "We've found it!" },
         {
           id: "choice-tomas-vzdy-kupuje",
           type: "choice",
@@ -949,7 +950,6 @@ export const unit7: Unit = {
             { wrong: "hľadáme", right: "Hľadali", why: "It's over, so the past: **Hľadali**. Hľadáme is now." },
           ],
         },
-        { id: "speak-nasli-sme-ho", type: "speak", sk: "Našli sme ho!", en: "We've found it!" },
       ],
     },
     {
@@ -971,6 +971,7 @@ export const unit7: Unit = {
           en: "I have a reservation.",
           note: "Na aké meno? – **Na meno** Šimková. = In what name? – In the name of Šimková. Emma booked (**rezervovala**) the rooms by e-mail, under Lucia's surname: three nights, Friday to Monday.",
         },
+        { id: "speak-dobry-vecer-mam", type: "speak", sk: "Dobrý večer, mám rezerváciu.", en: "Good evening, I have a reservation." },
         {
           id: "fill-dobry-vecer-mame",
           type: "fill",
@@ -1113,7 +1114,6 @@ export const unit7: Unit = {
             { wrong: "príjemná", right: "príjemný", why: "Pobyt is masculine, so the adjective ends in **-ý**: **príjemný** pobyt." },
           ],
         },
-        { id: "speak-dobry-vecer-mam", type: "speak", sk: "Dobrý večer, mám rezerváciu.", en: "Good evening, I have a reservation." },
       ],
     },
     {
@@ -1240,6 +1240,7 @@ export const unit7: Unit = {
           why: "One action at a moment (o šiestej): the perfective **vstaneme**, which is already the future.",
           ref: "a2-u7-l7#grammar-span-or-moment",
         },
+        { id: "speak-zajtra-vstaneme-o", type: "speak", sk: "Zajtra vstaneme o šiestej.", en: "We'll get up at six tomorrow." },
         {
           id: "build-budeme-ranajkovat-od",
           type: "build",
@@ -1288,7 +1289,6 @@ export const unit7: Unit = {
           ],
           distractors: ["lunch", "went"],
         },
-        { id: "speak-zajtra-vstaneme-o", type: "speak", sk: "Zajtra vstaneme o šiestej.", en: "We'll get up at six tomorrow." },
       ],
     },
     {
@@ -1338,6 +1338,7 @@ export const unit7: Unit = {
           en: "What do you recommend? (polite)",
           note: "**odporúčať** = to recommend: odporúčam, odporúčaš… A likely answer: Tu si **každý príde na svoje**. = There's something for everyone here.",
         },
+        { id: "speak-co-nam-odporucate", type: "speak", sk: "Čo nám odporúčate?", en: "What do you recommend?" },
         {
           id: "build-co-nam-odporucate",
           type: "build",
@@ -1448,7 +1449,6 @@ export const unit7: Unit = {
           answers: ["Here's a brochure and a map, they're free.", "Here are a brochure and a map, they're free."],
           distractors: ["expensive", "ticket"],
         },
-        { id: "speak-co-nam-odporucate", type: "speak", sk: "Čo nám odporúčate?", en: "What do you recommend?" },
       ],
     },
     {
@@ -1511,6 +1511,7 @@ export const unit7: Unit = {
           why: "Hory is plural, so the adjective takes the -é ending, shortened to **-e** after the long á by the rhythmic law: prekrásn**e**.",
           ref: "a2-u1-l10#grammar-two-long-syllables",
         },
+        { id: "speak-hory-su-prekrasne", type: "speak", sk: "Hory sú prekrásne!", en: "The mountains are gorgeous!" },
         {
           id: "chata",
           type: "intro",
@@ -1614,7 +1615,6 @@ export const unit7: Unit = {
             { sk: "kondícia", en: "fitness" },
           ],
         },
-        { id: "speak-hory-su-prekrasne", type: "speak", sk: "Hory sú prekrásne!", en: "The mountains are gorgeous!" },
       ],
     },
     {
@@ -1799,6 +1799,7 @@ export const unit7: Unit = {
           why: "A timetable, every hour: the imperfective **odchádza**. Odíde is one departure, later.",
           ref: "a2-u7-l10#grammar-leaving-arriving",
         },
+        { id: "speak-kedy-odchadza-autobus", type: "speak", sk: "Kedy odchádza autobus?", en: "When does the bus leave?" },
         {
           id: "fill-tomas-odisiel-z",
           type: "fill",
@@ -1851,7 +1852,6 @@ export const unit7: Unit = {
           answers: ["When does the train leave?", "When does the tram leave?"],
           distractors: ["arrive", "where"],
         },
-        { id: "speak-kedy-odchadza-autobus", type: "speak", sk: "Kedy odchádza autobus?", en: "When does the bus leave?" },
       ],
     },
     {
@@ -1866,6 +1866,7 @@ export const unit7: Unit = {
           en: "I have a favour to ask.",
           note: "**prosba** = a request. Then ask politely: **Je možné** …? = Is it possible to …? The answer may be no: Bohužiaľ, máme všetko **obsadené**. = Sorry, we're fully booked.",
         },
+        { id: "speak-mam-jednu-prosbu", type: "speak", sk: "Mám jednu prosbu.", en: "I have a favour to ask." },
         {
           id: "predlzit-pobyt",
           type: "intro",
@@ -2023,7 +2024,6 @@ export const unit7: Unit = {
           answers: ["I'm looking forward to the cave most.", "I'm most looking forward to the cave."],
           distractors: ["castle", "least"],
         },
-        { id: "speak-mam-jednu-prosbu", type: "speak", sk: "Mám jednu prosbu.", en: "I have a favour to ask." },
       ],
     },
     {
@@ -2152,6 +2152,7 @@ export const unit7: Unit = {
           optionsLang: "en",
           answer: 1,
         },
+        { id: "speak-kde-je-tu", type: "speak", sk: "Kde je tu zmenáreň?", en: "Where's an exchange office around here?" },
         {
           id: "bankomat",
           type: "intro",
@@ -2255,7 +2256,6 @@ export const unit7: Unit = {
           ],
           distractors: ["bad", "changed"],
         },
-        { id: "speak-kde-je-tu", type: "speak", sk: "Kde je tu zmenáreň?", en: "Where's an exchange office around here?" },
       ],
     },
     {
@@ -2343,6 +2343,7 @@ export const unit7: Unit = {
             { wrong: "kraj", right: "krajov", why: "After osem (eight) comes the genitive plural: osem **krajov**." },
           ],
         },
+        { id: "speak-som-z-irska", type: "speak", sk: "Som z Írska, je tam krásna príroda.", en: "I'm from Ireland, the countryside there is beautiful." },
         {
           id: "match-sever",
           type: "match",
@@ -2429,7 +2430,6 @@ export const unit7: Unit = {
           why: "**Na** (where?) takes the locative, and masculine things add **-e**: na **západe**, like na severe.",
           ref: "u8-l5#grammar-masculine-nouns-v",
         },
-        { id: "speak-som-z-irska", type: "speak", sk: "Som z Írska, je tam krásna príroda.", en: "I'm from Ireland, the countryside there is beautiful." },
       ],
     },
     {
@@ -2478,6 +2478,7 @@ export const unit7: Unit = {
           en: "How do we get to the open-air museum?",
           note: "**dostať sa** = to get (somewhere): dostanem sa, dostaneš sa… A perfective verb, so dostaneme is about the future.",
         },
+        { id: "speak-ako-sa-dostaneme", type: "speak", sk: "Ako sa dostaneme do skanzenu?", en: "How do we get to the open-air museum?" },
         {
           id: "fill-prepacte-ako-sa",
           type: "fill",
@@ -2555,7 +2556,6 @@ export const unit7: Unit = {
           answers: ["Banská Štiavnica is a UNESCO site.", "Banská Štiavnica is a UNESCO monument."],
           distractors: ["village", "castle"],
         },
-        { id: "speak-ako-sa-dostaneme", type: "speak", sk: "Ako sa dostaneme do skanzenu?", en: "How do we get to the open-air museum?" },
       ],
     },
     {
@@ -2673,6 +2673,7 @@ export const unit7: Unit = {
           en: "Take care! / All the best!",
           note: "The end of a card to several people. To one person: **Maj sa pekne!**",
         },
+        { id: "speak-majte-sa-pekne", type: "speak", sk: "Majte sa pekne!", en: "Take care!" },
         {
           id: "choice-ako-konci-emma",
           type: "choice",
@@ -2714,7 +2715,6 @@ export const unit7: Unit = {
           answers: ["Marek is sending a postcard to Veronika too.", "Marek is also sending a postcard to Veronika."],
           distractors: ["sent", "letter"],
         },
-        { id: "speak-majte-sa-pekne", type: "speak", sk: "Majte sa pekne!", en: "Take care!" },
       ],
     },
     {
@@ -2902,6 +2902,7 @@ export const unit7: Unit = {
             { wrong: "volám", right: "zavolám", why: "One call, later: **zavolám**, the perfective future. Volám is now." },
           ],
         },
+        { id: "speak-ked-pridem-domov", type: "speak", sk: "Keď prídeme domov, zavolám mame.", en: "When we get home, I'll call Mum." },
         {
           id: "fill-predtym-ako-pojdeme",
           type: "fill",
@@ -2980,7 +2981,6 @@ export const unit7: Unit = {
             { wrong: "si", right: "sa", why: "It's **zastaviť sa**, with sa: sme **sa** zastavili." },
           ],
         },
-        { id: "speak-ked-pridem-domov", type: "speak", sk: "Keď prídeme domov, zavolám mame.", en: "When we get home, I'll call Mum." },
       ],
     },
     // Written practice: memorize rounds (dealt from the unit's cards since A2 unit 6's

@@ -374,6 +374,12 @@ function checkLesson(unit: Unit, lesson: Lesson, index: number) {
     last && last.type !== "intro" && last.type !== "grammar",
     "must not end on a teaching card",
   );
+  // Speaking goes where its phrase is learned (AUTHORING.md, "Lesson rules").
+  hint(
+    where,
+    last?.type !== "speak",
+    "ends on its speaking exercise; fine only if the phrase's words come up at the very end",
+  );
 
   // Writing practice: memorize rounds and dictations only, and rounds nowhere else.
   check(

@@ -106,6 +106,7 @@ export const unit1: Unit = {
           why: "Economics is what Emma studies, the object, so ekonómia changes -a to **-u**: študuje **ekonómiu**.",
           ref: "u5-l2#grammar-accusative-object-case",
         },
+        { id: "speak-v-januari-mam", type: "speak", sk: "V januári mám skúšky.", en: "I have exams in January." },
         {
           id: "build-tento-semester-mam",
           type: "build",
@@ -190,7 +191,6 @@ export const unit1: Unit = {
             { wrong: "Bratislava", right: "Bratislave", why: "In Bratislava answers “where?”, so after v it takes the locative: v **Bratislave**." },
           ],
         },
-        { id: "speak-v-januari-mam", type: "speak", sk: "V januári mám skúšky.", en: "I have exams in January." },
       ],
     },
     {
@@ -260,6 +260,7 @@ export const unit1: Unit = {
             { wrong: "skúška", right: "skúšky", why: "All the exams are more than one, so the plural: všetky **skúšky**." },
           ],
         },
+        { id: "speak-urobila-som-skusku", type: "speak", sk: "Urobila som skúšku!", en: "I passed the exam! (a woman speaking)" },
         {
           id: "rocnik",
           type: "intro",
@@ -320,7 +321,6 @@ export const unit1: Unit = {
             { sk: "seminár", en: "seminar" },
           ],
         },
-        { id: "speak-urobila-som-skusku", type: "speak", sk: "Urobila som skúšku!", en: "I passed the exam! (a woman speaking)" },
       ],
     },
     {
@@ -410,6 +410,7 @@ export const unit1: Unit = {
           why: "She's speaking to several students, so it's the vy form, predstav**te**, as in Vitajte. Introducing yourself also needs **sa**.",
           ref: "u1-l4#grammar-same-phrase-ty",
         },
+        { id: "speak-prosim-predstavte-sa", type: "speak", sk: "Prosím, predstavte sa.", en: "Please introduce yourselves." },
         {
           id: "choice-volam-sa-daniel",
           type: "choice",
@@ -494,7 +495,6 @@ export const unit1: Unit = {
             { sk: "hviezda", en: "star" },
           ],
         },
-        { id: "speak-prosim-predstavte-sa", type: "speak", sk: "Prosím, predstavte sa.", en: "Please introduce yourselves." },
       ],
     },
     // Graded reading (draft): Kristína's e-mail to her mum in the days before the quiz.
@@ -629,6 +629,7 @@ export const unit1: Unit = {
             { wrong: "vieš", right: "Poznáš", why: "You know a person with **poznať**: Poznáš Daniela? Vedieť is for facts: Vieš, odkiaľ je?" },
           ],
         },
+        { id: "speak-ake-cudzie-jazyky", type: "speak", sk: "Aké cudzie jazyky ovládaš?", en: "What foreign languages do you speak?" },
         {
           id: "ako-sa-vola",
           type: "intro",
@@ -725,7 +726,6 @@ export const unit1: Unit = {
           why: "Emma is talking about Lucia, a woman: **moja kamarátka**, and **je** zo Žiliny. Som is only for yourself.",
           ref: "u2-l2#grammar-byt-be",
         },
-        { id: "speak-ake-cudzie-jazyky", type: "speak", sk: "Aké cudzie jazyky ovládaš?", en: "What foreign languages do you speak?" },
       ],
     },
     {
@@ -798,6 +798,7 @@ export const unit1: Unit = {
           why: "From five up, the noun takes **-ov**, as in päť rokov: päť **bodov**. Body goes with dva, tri, štyri.",
           ref: "u4-l6#grammar-prices-euros",
         },
+        { id: "speak-myslim-si-ze", type: "speak", sk: "Myslím si, že je to Dunaj.", en: "I think it's the Danube." },
         {
           id: "pozor",
           type: "intro",
@@ -890,7 +891,6 @@ export const unit1: Unit = {
             { sk: "správny", en: "right, correct" },
           ],
         },
-        { id: "speak-myslim-si-ze", type: "speak", sk: "Myslím si, že je to Dunaj.", en: "I think it's the Danube." },
       ],
     },
     {
@@ -1050,6 +1050,7 @@ export const unit1: Unit = {
             { wrong: "kaviareň", right: "kaviarni", why: "In a café answers “where?”: kaviareň ends in a soft ň, so after v it takes **-i**: v **kaviarni**." },
           ],
         },
+        { id: "speak-cez-leto-som", type: "speak", sk: "Cez leto som mala brigádu.", en: "I had a summer job. (a woman speaking)" },
         {
           id: "choice-dakujem-za-rozhovor",
           type: "choice",
@@ -1069,7 +1070,6 @@ export const unit1: Unit = {
             { sk: "presťahovať sa", en: "to move house" },
           ],
         },
-        { id: "speak-cez-leto-som", type: "speak", sk: "Cez leto som mala brigádu.", en: "I had a summer job. (a woman speaking)" },
       ],
     },
     {
@@ -1144,6 +1144,7 @@ export const unit1: Unit = {
             { wrong: "lenivá", right: "lenivý", why: "Daniel is a man, so the adjective ends in **-ý**: leniv**ý**." },
           ],
         },
+        { id: "speak-daniel-nema-rad", type: "speak", sk: "Daniel nemá rád skúšky.", en: "Daniel doesn't like exams." },
         {
           id: "vlasy-a-oci",
           type: "intro",
@@ -1202,6 +1203,7 @@ export const unit1: Unit = {
           en: "Sorry, it was only a joke!",
           why: "You need the noun, one joke, to go with bol: **vtip**. Vtipný is the adjective, funny; vtipy is the plural.",
         },
+        { id: "speak-kristina-je-hanbliva", type: "speak", sk: "Kristína je hanblivá, ale múdra.", en: "Kristína is shy, but clever." },
         {
           id: "build-daniel-rad-hra",
           type: "build",
@@ -1236,8 +1238,6 @@ export const unit1: Unit = {
           ],
           distractors: ["shy", "reading"],
         },
-        { id: "speak-daniel-nema-rad", type: "speak", sk: "Daniel nemá rád skúšky.", en: "Daniel doesn't like exams." },
-        { id: "speak-kristina-je-hanbliva", type: "speak", sk: "Kristína je hanblivá, ale múdra.", en: "Kristína is shy, but clever." },
       ],
     },
     // Graded reading (draft): Martina's interview with Emma in the quiz's break, after
@@ -1450,6 +1450,7 @@ export const unit1: Unit = {
             { sk: "podpis", en: "signature" },
           ],
         },
+        { id: "speak-na-obraze-je", type: "speak", sk: "Na obraze je hrad.", en: "There's a castle in the picture." },
         {
           id: "grammar-inside-word",
           type: "grammar",
@@ -1533,7 +1534,6 @@ export const unit1: Unit = {
             { wrong: "futbalový", right: "futbalovom", why: "The adjective takes the locative too, masculine **-om**: vo **futbalovom** klube." },
           ],
         },
-        { id: "speak-na-obraze-je", type: "speak", sk: "Na obraze je hrad.", en: "There's a castle in the picture." },
       ],
     },
     {
@@ -1613,6 +1613,7 @@ export const unit1: Unit = {
           why: "Before a word starting with s, z, š or ž, **s** becomes **so**: **so** sestrou. You say it [zo sestrou].",
           ref: "u6-l3#grammar-s-instrumental",
         },
+        { id: "speak-ides-so-mnou", type: "speak", sk: "Ideš so mnou na kvíz?", en: "Are you coming to the quiz with me?" },
         {
           id: "build-v-piatok-mame",
           type: "build",
@@ -1685,6 +1686,7 @@ export const unit1: Unit = {
           why: "**Sme** is the one word where s turns into z before m: [zme]. Inside other words it stays s: smutný. You still write sme.",
           ref: "a2-u1-l8#grammar-before-vowel",
         },
+        { id: "speak-tomas-a-emma", type: "speak", sk: "Tomáš a Emma sú v kaviarni.", en: "Tomáš and Emma are in the café." },
         {
           id: "choice-s-nami-s",
           type: "choice",
@@ -1706,8 +1708,6 @@ export const unit1: Unit = {
             { sk: "z Trenčína", en: "from Trenčín" },
           ],
         },
-        { id: "speak-ides-so-mnou", type: "speak", sk: "Ideš so mnou na kvíz?", en: "Are you coming to the quiz with me?" },
-        { id: "speak-tomas-a-emma", type: "speak", sk: "Tomáš a Emma sú v kaviarni.", en: "Tomáš and Emma are in the café." },
       ],
     },
     {
@@ -1796,6 +1796,7 @@ export const unit1: Unit = {
           why: "In predstaviť the group dst merges into **ct**: [prectaviť]. You still write dst.",
           ref: "a2-u1-l9#grammar-consonant-groups",
         },
+        { id: "speak-daniel-je-mestsky", type: "speak", sk: "Daniel je mestský typ.", en: "Daniel is a city person." },
         {
           id: "choice-dvadsat",
           type: "choice",
@@ -1874,6 +1875,7 @@ export const unit1: Unit = {
           why: "In **krk** the r carries the syllable, so the word needs no vowel. Kino has i and o, kde has e.",
           ref: "a2-u1-l9#grammar-r-l-syllable",
         },
+        { id: "speak-vo-stvrtok-styria", type: "speak", sk: "Vo štvrtok štyria študenti študujú.", en: "On Thursday four students study." },
         {
           id: "match-pst",
           type: "match",
@@ -1893,8 +1895,6 @@ export const unit1: Unit = {
           optionsLang: "sk",
           answer: 2,
         },
-        { id: "speak-vo-stvrtok-styria", type: "speak", sk: "Vo štvrtok štyria študenti študujú.", en: "On Thursday four students study." },
-        { id: "speak-daniel-je-mestsky", type: "speak", sk: "Daniel je mestský typ.", en: "Daniel is a city person." },
       ],
     },
     // Graded reading (draft): the quiz's second round at the Stars' table (l9's "Pst!
@@ -2073,6 +2073,7 @@ export const unit1: Unit = {
           why: "Two people are oni, and their ending **-ia** stays long even after a long syllable: skús**ia**. Skúsi is for one person.",
           ref: "a2-u1-l10#grammar-rhythm-verbs",
         },
+        { id: "speak-je-to-krasny", type: "speak", sk: "Je to krásny deň.", en: "It's a beautiful day." },
         {
           id: "fill-emma-cita-knihu",
           type: "fill",
@@ -2114,7 +2115,6 @@ export const unit1: Unit = {
           answers: ["I don't know, but I'll try.", "I don't know, but I'll give it a try.", "I don't know, but I'll try it."],
           distractors: ["buy", "can"],
         },
-        { id: "speak-je-to-krasny", type: "speak", sk: "Je to krásny deň.", en: "It's a beautiful day." },
       ],
     },
     {
@@ -2248,6 +2248,7 @@ export const unit1: Unit = {
           why: "A mixed group counts as men, so **moji**, like noví. Moje is for women and things.",
           ref: "a2-u1-l11#grammar-possessives-plural",
         },
+        { id: "speak-to-su-moji", type: "speak", sk: "To sú moji noví kamaráti.", en: "These are my new friends." },
         {
           id: "fill-pan-kovac-este",
           type: "fill",
@@ -2326,7 +2327,6 @@ export const unit1: Unit = {
             { wrong: "učiteľka", right: "učiteľke", why: "After o, a feminine noun in -a takes **-e**: o **učiteľke**." },
           ],
         },
-        { id: "speak-to-su-moji", type: "speak", sk: "To sú moji noví kamaráti.", en: "These are my new friends." },
       ],
     },
     {
@@ -2422,6 +2422,7 @@ export const unit1: Unit = {
           en: "What does that mean?",
           note: "**znamenať** = to mean. The answer often starts **To znamená, že…** = It means that…",
         },
+        { id: "speak-prepacte-co-to", type: "speak", sk: "Prepáčte, čo to znamená?", en: "Sorry, what does that mean?" },
         {
           id: "zavinac",
           type: "intro",
@@ -2474,7 +2475,6 @@ export const unit1: Unit = {
             { wrong: "je", right: "bol", why: "The quiz is over, so byť is in the past: kvíz **bol**. Je is now." },
           ],
         },
-        { id: "speak-prepacte-co-to", type: "speak", sk: "Prepáčte, čo to znamená?", en: "Sorry, what does that mean?" },
       ],
     },
     // Graded reading (draft): Martina's poll for the student radio on TV quiz shows (l12),
@@ -2673,6 +2673,7 @@ export const unit1: Unit = {
           why: "Študenti are men (or a mixed group), so the ending is **-í**: nov**í**. Nový is for one man, nové for women and things.",
           ref: "a2-u1-l13#grammar-men-plural-i",
         },
+        { id: "speak-bratislava-uz-nie", type: "speak", sk: "Bratislava už nie je cudzie mesto.", en: "Bratislava isn't a strange city any more." },
         {
           id: "choice-novi-studenti-su",
           type: "choice",
@@ -2724,7 +2725,6 @@ export const unit1: Unit = {
           ],
           distractors: ["friends", "hates"],
         },
-        { id: "speak-bratislava-uz-nie", type: "speak", sk: "Bratislava už nie je cudzie mesto.", en: "Bratislava isn't a strange city any more." },
       ],
     },
     {
@@ -2818,6 +2818,7 @@ export const unit1: Unit = {
           why: "With **vy**, the past always ends in **-li**, even for one person: vyhrali ste.",
           ref: "u7-l5#grammar-i-you-add",
         },
+        { id: "speak-gratulujem-vyhrali-ste", type: "speak", sk: "Gratulujem, vyhrali ste!", en: "Congratulations, you've won!" },
         {
           id: "cena",
           type: "intro",
@@ -2876,7 +2877,6 @@ export const unit1: Unit = {
             { sk: "fanúšik", en: "fan" },
           ],
         },
-        { id: "speak-gratulujem-vyhrali-ste", type: "speak", sk: "Gratulujem, vyhrali ste!", en: "Congratulations, you've won!" },
       ],
     },
     // Written practice: memorize rounds (dealt from this unit's cards), then most of
@@ -3025,6 +3025,7 @@ export const unit1: Unit = {
           why: "Odpoveď is feminine, so **-a**, and it's short after the long á: správn**a**.",
           ref: "a2-u1-l10#grammar-two-long-syllables",
         },
+        { id: "speak-gratulujem-si-nasa", type: "speak", sk: "Gratulujem, si naša hviezda!", en: "Congratulations, you're our star!" },
         {
           id: "choice-which-soft",
           type: "choice",
@@ -3116,7 +3117,6 @@ export const unit1: Unit = {
             { wrong: "jazyk", right: "jazyky", why: "Languages, more than one: **jazyky**." },
           ],
         },
-        { id: "speak-gratulujem-si-nasa", type: "speak", sk: "Gratulujem, si naša hviezda!", en: "Congratulations, you're our star!" },
       ],
     },
   ],

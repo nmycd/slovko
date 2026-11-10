@@ -153,6 +153,12 @@ export const unit11: Unit = {
           ref: "a2-u11-skuska#grammar-true-or-false",
         },
         {
+          id: "speak-prepacte-mozete-to-zopakovat",
+          type: "speak",
+          sk: "Prepáčte, môžete to zopakovať?",
+          en: "Sorry, could you say that again?",
+        },
+        {
           id: "choice-spravne-marek-rad-vari",
           type: "choice",
           question: "Read the text. Statement: Marek rád varí. What do you mark?",
@@ -205,12 +211,6 @@ export const unit11: Unit = {
           answer: 0,
           why: "It answers **both** questions, when and what, between a greeting and a closing. One reply forgets what you want to do; the other has no greeting or name.",
           ref: "a2-u11-skuska#grammar-answer-every-question",
-        },
-        {
-          id: "speak-prepacte-mozete-to-zopakovat",
-          type: "speak",
-          sk: "Prepáčte, môžete to zopakovať?",
-          en: "Sorry, could you say that again?",
         },
         {
           id: "listen-vypocujte-si-nahravku-dvakrat",
@@ -347,6 +347,12 @@ export const unit11: Unit = {
           ref: "a2-u11-napisy#grammar-nesmiete-nemusite",
         },
         {
+          id: "speak-prepacte-mozem-tu-parkovat",
+          type: "speak",
+          sk: "Prepáčte, môžem tu parkovať?",
+          en: "Excuse me, can I park here?",
+        },
+        {
           id: "fill-vstup-do-galerie-je-volny",
           type: "fill",
           before: "Vstup do galérie je voľný,",
@@ -435,12 +441,6 @@ export const unit11: Unit = {
             { sk: "Čerstvo natreté", en: "Wet paint" },
             { sk: "Len pre zamestnancov", en: "Staff only" },
           ],
-        },
-        {
-          id: "speak-prepacte-mozem-tu-parkovat",
-          type: "speak",
-          sk: "Prepáčte, môžem tu parkovať?",
-          en: "Excuse me, can I park here?",
         },
       ],
     },
@@ -909,6 +909,12 @@ export const unit11: Unit = {
           note: "**hotový** = ready, done. At the dry cleaner's: **Bude to hotové v piatok.** And the price: **Koľko to bude stáť?** = How much will it cost?",
         },
         {
+          id: "speak-kedy-to-bude-hotove",
+          type: "speak",
+          sk: "Kedy to bude hotové?",
+          en: "When will it be ready?",
+        },
+        {
           id: "choice-audio-kedy-hotove",
           type: "choice",
           question: "Listen. Emma is at the dry cleaner's. Which reply fits?",
@@ -929,12 +935,6 @@ export const unit11: Unit = {
           en: "And how much will it cost?",
           why: "**To** (it) takes the on, ona, ono form: to **bude** stáť. Budem goes with ja, budú with oni.",
           ref: "u10-budem#grammar-byt-future-budem",
-        },
-        {
-          id: "speak-kedy-to-bude-hotove",
-          type: "speak",
-          sk: "Kedy to bude hotové?",
-          en: "When will it be ready?",
         },
       ],
     },
@@ -976,6 +976,12 @@ export const unit11: Unit = {
           optionsLang: "sk",
           answer: 0,
           why: "The assistant asks how she can help, so Emma says what's wrong and what she wants. To je všetko answers Ešte niečo?",
+        },
+        {
+          id: "speak-chcela-by-som-ju",
+          type: "speak",
+          sk: "Chcela by som ju reklamovať.",
+          en: "I'd like to take it back, it's faulty.",
         },
         {
           id: "uctenka",
@@ -1123,12 +1129,6 @@ export const unit11: Unit = {
           answer: 0,
           why: "**Nie je za čo** answers a thank-you, like prosím. Neprosím si turns down an offer.",
         },
-        {
-          id: "speak-chcela-by-som-ju",
-          type: "speak",
-          sk: "Chcela by som ju reklamovať.",
-          en: "I'd like to take it back, it's faulty.",
-        },
       ],
     },
     {
@@ -1230,6 +1230,12 @@ export const unit11: Unit = {
           sk: "Máš pravdu.",
           en: "You're right.",
           note: "**pravda** = the truth: **To je pravda.** = That's true. To vy: **Máte pravdu.** The opposite: **Nemáš pravdu.** = You're wrong.",
+        },
+        {
+          id: "speak-mas-pravdu-suhlasim",
+          type: "speak",
+          sk: "Máš pravdu, súhlasím s tebou.",
+          en: "You're right, I agree with you.",
         },
         {
           id: "fill-lucia-suhlasim-s-tebou",
@@ -1410,12 +1416,6 @@ export const unit11: Unit = {
             },
           ],
         },
-        {
-          id: "speak-mas-pravdu-suhlasim",
-          type: "speak",
-          sk: "Máš pravdu, súhlasím s tebou.",
-          en: "You're right, I agree with you.",
-        },
       ],
     },
     {
@@ -1594,6 +1594,7 @@ export const unit11: Unit = {
           optionsLang: "en",
           answer: 0,
         },
+        { id: "speak-vybil-sa-mi-mobil", type: "speak", sk: "Vybil sa mi mobil.", en: "My phone's died." },
         {
           id: "fill-pokazil-sa-mi-pocitac",
           type: "fill",
@@ -1616,7 +1617,6 @@ export const unit11: Unit = {
             { sk: "aplikácia", en: "app" },
           ],
         },
-        { id: "speak-vybil-sa-mi-mobil", type: "speak", sk: "Vybil sa mi mobil.", en: "My phone's died." },
       ],
     },
     {
@@ -2516,6 +2516,12 @@ export const unit11: Unit = {
           answer: 0,
         },
         {
+          id: "speak-na-obrazku-je",
+          type: "speak",
+          sk: "Na obrázku je malá kuchyňa.",
+          en: "There's a small kitchen in the picture.",
+        },
+        {
           id: "choice-opis-kuchyne-2",
           type: "choice",
           seen: true,
@@ -2655,12 +2661,6 @@ export const unit11: Unit = {
           en: "At the back, by the window, an old man is sitting.",
         },
         {
-          id: "speak-na-obrazku-je",
-          type: "speak",
-          sk: "Na obrázku je malá kuchyňa.",
-          en: "There's a small kitchen in the picture.",
-        },
-        {
           id: "grammar-picture-checklist",
           type: "grammar",
           title: "At the exam: check your description",
@@ -2790,6 +2790,12 @@ export const unit11: Unit = {
           ],
         },
         {
+          id: "speak-chcel-by-som-to-reklamovat",
+          type: "speak",
+          sk: "Chcel by som to reklamovať.",
+          en: "I'd like to return this (it's faulty).",
+        },
+        {
           id: "choice-audio-ako-vam-mozem",
           type: "choice",
           question: "Listen. The shop assistant speaks to you. Your new phone doesn't work. What do you answer?",
@@ -2861,12 +2867,6 @@ export const unit11: Unit = {
             { sk: "záruka", en: "guarantee" },
             { sk: "heslo", en: "password" },
           ],
-        },
-        {
-          id: "speak-chcel-by-som-to-reklamovat",
-          type: "speak",
-          sk: "Chcel by som to reklamovať.",
-          en: "I'd like to return this (it's faulty).",
         },
       ],
     },

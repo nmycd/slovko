@@ -62,6 +62,7 @@ export const unit1: Unit = {
           en: "Good morning, Mr Kováč.",
           distractors: ["Dobrý", "večer"],
         },
+        { id: "speak-dobry-den", type: "speak", sk: "Dobrý deň.", en: "Hello." },
         {
           id: "dovidenia",
           type: "intro",
@@ -146,7 +147,6 @@ export const unit1: Unit = {
             { wrong: "noc", right: "večer", why: "Good evening is Dobrý **večer**, a greeting when you meet. Dobrú noc is only for bedtime, never a greeting." },
           ],
         },
-        { id: "speak-dobry-den", type: "speak", sk: "Dobrý deň.", en: "Hello." },
       ],
     },
     {
@@ -231,6 +231,7 @@ export const unit1: Unit = {
             { wrong: "Nie", right: "pekne", why: "**Pekne** makes the thanks warmer: thank you very much. Nie, ďakujem means no, thank you, turning an offer down." },
           ],
         },
+        { id: "speak-dakujem-pekne", type: "speak", sk: "Ďakujem pekne.", en: "Thank you very much." },
         {
           id: "prepacte",
           type: "intro",
@@ -287,7 +288,6 @@ export const unit1: Unit = {
           answers: ["No, thank you."],
           distractors: ["please", "Yes"],
         },
-        { id: "speak-dakujem-pekne", type: "speak", sk: "Ďakujem pekne.", en: "Thank you very much." },
       ],
     },
     {
@@ -434,6 +434,7 @@ export const unit1: Unit = {
           en: "Nice to meet you.",
           note: "The answer is **Aj mňa.** = Nice to meet you, too.",
         },
+        { id: "speak-tesi-ma", type: "speak", sk: "Teší ma.", en: "Nice to meet you." },
         {
           id: "choice-aj-mna",
           type: "choice",
@@ -473,7 +474,6 @@ export const unit1: Unit = {
             { wrong: "voláš", right: "máš", why: "How are you? is Ako sa **máš**? Ako sa voláš? asks for someone's name." },
           ],
         },
-        { id: "speak-tesi-ma", type: "speak", sk: "Teší ma.", en: "Nice to meet you." },
       ],
     },
     {
@@ -580,6 +580,7 @@ export const unit1: Unit = {
             { wrong: "Hovoríš", right: "Hovoríte", why: "A polite question takes **vy**, so the verb ends in **-te**: Hovorí**te**. Hovoríš is the ty form, for friends and family." },
           ],
         },
+        { id: "speak-ako-sa-volate", type: "speak", sk: "Ako sa voláte?", en: "What's your name? (polite)" },
         {
           id: "choice-ako-sa-mate-2",
           type: "choice",
@@ -669,7 +670,6 @@ export const unit1: Unit = {
             { sk: "Ahojte!", en: "Hi, everyone!" },
           ],
         },
-        { id: "speak-ako-sa-volate", type: "speak", sk: "Ako sa voláte?", en: "What's your name? (polite)" },
       ],
     },
     {
@@ -835,6 +835,7 @@ export const unit1: Unit = {
           why: "The hook (mäkčeň) on n makes it soft, like “ny” in “canyon”: de**ň**. Noc and ráno have a plain n.",
           ref: "u1-l5#grammar-letters-hook-makcen",
         },
+        { id: "speak-dobru-chut", type: "speak", sk: "Dobrú chuť!", en: "Enjoy your meal!" },
         {
           id: "grammar-o-ia-ie",
           type: "grammar",
@@ -895,7 +896,6 @@ export const unit1: Unit = {
             { wrong: "máš", right: "Mám", why: "You're saying how you are yourself, so it's **Mám** (I). Máš is for “you”: Ako sa máš?" },
           ],
         },
-        { id: "speak-dobru-chut", type: "speak", sk: "Dobrú chuť!", en: "Enjoy your meal!" },
       ],
     },
     // Written practice: memorize rounds (four words at a time, dealt from the cards
@@ -1006,6 +1006,7 @@ export const unit1: Unit = {
           answers: ["Hello, what's your name?"],
           distractors: ["night", "how"],
         },
+        { id: "speak-mam-sa-dobre", type: "speak", sk: "Mám sa dobre, ďakujem.", en: "I'm fine, thank you." },
         {
           id: "choice-prosim",
           type: "choice",
@@ -1075,7 +1076,6 @@ export const unit1: Unit = {
           answer: 0,
           en: "Do you speak Slovak? — Yes, a little.",
         },
-        { id: "speak-mam-sa-dobre", type: "speak", sk: "Mám sa dobre, ďakujem.", en: "I'm fine, thank you." },
       ],
     },
   ],

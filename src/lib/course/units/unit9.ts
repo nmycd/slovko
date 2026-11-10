@@ -127,6 +127,7 @@ export const unit9: Unit = {
           en: "I'm looking forward to the conference.",
           note: "**tešiť sa na** + the object form: Teším sa na prednášku. Tvoja prednáška → na **tvoju** prednášku.",
         },
+        { id: "speak-tesim-sa-na", type: "speak", sk: "Teším sa na konferenciu.", en: "I'm looking forward to the conference." },
         {
           id: "choice-dostala-som-pozvanku",
           type: "choice",
@@ -157,7 +158,6 @@ export const unit9: Unit = {
           answers: ["When is the coffee break?"],
           distractors: ["lecture", "where"],
         },
-        { id: "speak-tesim-sa-na", type: "speak", sk: "Teším sa na konferenciu.", en: "I'm looking forward to the conference." },
       ],
     },
     {
@@ -318,6 +318,7 @@ export const unit9: Unit = {
             { wrong: "konferenciu", right: "konferencii", why: "Meeting at the conference answers “where?”, so **na** takes the locative: na **konferencii**. Na konferenciu is for going there." },
           ],
         },
+        { id: "speak-velmi-sa-tesim", type: "speak", sk: "Veľmi sa teším!", en: "I'm really looking forward to it!" },
         {
           id: "fill-kedy-sa-vratis",
           type: "fill",
@@ -360,7 +361,6 @@ export const unit9: Unit = {
           answers: ["Tomáš is looking forward to the break."],
           distractors: ["lecture", "back"],
         },
-        { id: "speak-velmi-sa-tesim", type: "speak", sk: "Veľmi sa teším!", en: "I'm really looking forward to it!" },
       ],
     },
     {
@@ -415,6 +415,7 @@ export const unit9: Unit = {
           en: "I've got a headache.",
           note: "Literally “the head hurts me”: what hurts is the subject, and **ma** (me) the object. Also: bolí ma **hrdlo** (throat), **brucho** (stomach), **zub** (tooth). More than one: **bolia** ma zuby.",
         },
+        { id: "speak-boli-ma-hlava", type: "speak", sk: "Bolí ma hlava.", en: "I've got a headache." },
         {
           id: "fill-emma-sa-neciti",
           type: "fill",
@@ -514,7 +515,6 @@ export const unit9: Unit = {
           answers: ["The doctor gave me medicine and a prescription.", "The doctor gave me some medicine and a prescription."],
           distractors: ["sold", "pharmacy"],
         },
-        { id: "speak-boli-ma-hlava", type: "speak", sk: "Bolí ma hlava.", en: "I've got a headache." },
       ],
     },
     {
@@ -671,6 +671,7 @@ export const unit9: Unit = {
           optionsLang: "sk",
           answer: 0,
         },
+        { id: "speak-musim-ulozit-subor", type: "speak", sk: "Musím uložiť súbor.", en: "I have to save the file." },
         {
           id: "vytlacit",
           type: "intro",
@@ -716,7 +717,6 @@ export const unit9: Unit = {
           answers: ["Emma can't open the file."],
           distractors: ["save", "can"],
         },
-        { id: "speak-musim-ulozit-subor", type: "speak", sk: "Musím uložiť súbor.", en: "I have to save the file." },
       ],
     },
     {
@@ -848,6 +848,7 @@ export const unit9: Unit = {
           why: "Having something to eat or drink is **dať si**: Dám **si** kávu = I'll have a coffee (for myself).",
           ref: "u9-l4#grammar-si-yourself",
         },
+        { id: "speak-dam-si-kavu", type: "speak", sk: "Dám si kávu.", en: "I'll have a coffee." },
         {
           id: "choice-tomas-sa-umyva",
           type: "choice",
@@ -966,7 +967,6 @@ export const unit9: Unit = {
           why: "The first **si** is ty in the past tense (dal si = you had), the second belongs to **dať si** kávu (to have a coffee). So: Did you have a coffee?",
           ref: "u9-l4#grammar-sa-si-past",
         },
-        { id: "speak-dam-si-kavu", type: "speak", sk: "Dám si kávu.", en: "I'll have a coffee." },
       ],
     },
     {
@@ -1059,6 +1059,7 @@ export const unit9: Unit = {
           en: "Please sign here.",
           note: "**podpísať sa** = to sign (your name). One more verb with sa!",
         },
+        { id: "speak-podpiste-sa-tu", type: "speak", sk: "Podpíšte sa tu, prosím.", en: "Please sign here." },
         {
           id: "fill-emma-vypisala-dotaznik",
           type: "fill",
@@ -1106,7 +1107,6 @@ export const unit9: Unit = {
           answers: ["What is your date of birth?", "What's your date of birth?"],
           distractors: ["address", "where"],
         },
-        { id: "speak-podpiste-sa-tu", type: "speak", sk: "Podpíšte sa tu, prosím.", en: "Please sign here." },
       ],
     },
     // Written practice: memorize rounds (four words at a time, dealt from the cards
@@ -1234,6 +1234,7 @@ export const unit9: Unit = {
           why: "**Ja** in the past tense needs **som**, and it comes before si: Včera **som si** kúpila… (kúpila: a woman is speaking).",
           ref: "u9-l4#grammar-small-words-stick",
         },
+        { id: "speak-stretneme-sa-na", type: "speak", sk: "Stretneme sa na prestávke.", en: "We'll meet during the break." },
         {
           id: "build-kde-sa-mozem",
           type: "build",
@@ -1316,7 +1317,6 @@ export const unit9: Unit = {
           why: "Having a coffee is **dať si** kávu. With Tomáš (on) there's no som or sme, so **si** comes second on its own.",
           ref: "u9-l4#grammar-sa-si-past",
         },
-        { id: "speak-stretneme-sa-na", type: "speak", sk: "Stretneme sa na prestávke.", en: "We'll meet during the break." },
       ],
     },
   ],
