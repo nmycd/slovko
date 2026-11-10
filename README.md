@@ -76,7 +76,11 @@ Every Slovak string in the course is automatically allowed for TTS.
 3. Copy the project URL, publishable key and secret key into `.env.local`.
 4. Authentication → URL Configuration: add `http://localhost:3000/auth/callback`
    (and your production URL) to the redirect URLs.
-5. Optional: enable the Google provider for "Continue with Google".
+5. Optional: enable the Google provider for "Continue with Google". On slovko.eu the
+   button goes through the site's own redirect (`/auth/google`), so Google's screen
+   names slovko.eu, not Supabase: set `GOOGLE_WEB_CLIENT_ID` and
+   `GOOGLE_WEB_CLIENT_SECRET` (that same web client) and add
+   `https://slovko.eu/auth/google/callback` to its redirect URIs in Google Cloud.
 
 Dev mode for lessons is a per-account flag. With it, every exercise bar opens, a checked
 exercise can be answered again ("Change answer"), and `?step=` links work. Set it in

@@ -38,7 +38,18 @@ export function LoginForm() {
   // "taken": a sign-up for an email that already has an account (offers to sign in instead);
   // "unconfirmed": a sign-in before confirming the email (offers to send the link again).
   const [message, setMessage] = useState<{ kind: "error" | "info" | "taken" | "unconfirmed"; text: string } | null>(
-    params.get("error") ? { kind: "error", text: t(params.get("error") === "link" ? "login.linkUsed" : "login.linkError") } : null,
+    params.get("error")
+      ? {
+          kind: "error",
+          text: t(
+            params.get("error") === "link"
+              ? "login.linkUsed"
+              : params.get("error") === "google"
+                ? "login.nativeFailed"
+                : "login.linkError",
+          ),
+        }
+      : null,
   );
   // Once a confirmation email is on its way, the form gives way to "check your email", with
   // a way to send it again once Supabase allows (one email a minute per address). Pressing
@@ -140,8 +151,8 @@ export function LoginForm() {
     else showSent(address, 60, true);
   }
 
-  // On the web, Apple and Google sign in through Supabase's redirect.
-  async function webSignIn(provider: "apple" | "google") {
+  // On the web, Apple signs in through Supabase's redirect; Google's button links to auth/google.
+  async function webSignIn(provider: "apple") {
     await supabase?.auth.signInWithOAuth({ provider, options: { redirectTo: redirectTo() } });
   }
 
@@ -325,9 +336,10 @@ export function LoginForm() {
             <AppleIcon size={18} />
             {t("login.apple")}
           </button>
-          <button type="button" onClick={() => void webSignIn("google")} className="btn btn-ghost w-full">
+          {/* Through slovko.eu's own redirect, so Google's screen names this site (auth/google). */}
+          <a href={`/auth/google?next=${encodeURIComponent(next)}`} className="btn btn-ghost w-full">
             {t("login.google")}
-          </button>
+          </a>
         </div>
       )}
 
