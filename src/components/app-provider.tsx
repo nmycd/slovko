@@ -1,7 +1,8 @@
 "use client";
 
-import type { SupabaseClient, User } from "@supabase/supabase-js";
+import type { AuthChangeEvent, SupabaseClient, User } from "@supabase/supabase-js";
 import { createContext, useContext, useEffect, useState, useSyncExternalStore } from "react";
+import { enterAccount, inAccount, leaveAccount } from "@/lib/account";
 import { connectAnalytics, disconnectAnalytics, logBacklog } from "@/lib/analytics";
 import { isCourseId, type CourseId } from "@/lib/course/courses";
 import { everyoneTests } from "@/lib/env";
@@ -106,28 +107,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     const { data } = supabase.auth.onAuthStateChange((event, session) => {
       setUser(session?.user ?? null);
       setSessionChecked(true);
-      if (event === "SIGNED_OUT") {
-        setProfile(null);
-        progressStore.set(EMPTY_PROGRESS);
-        disconnectReviewAccount();
-        disconnectAnalytics();
-      }
-      if (session?.user && (event === "INITIAL_SESSION" || event === "SIGNED_IN")) {
-        const userId = session.user.id;
-        // Deferred: Supabase calls inside this callback can deadlock the auth lock.
-        setTimeout(async () => {
-          connectAnalytics(supabase, userId);
-          const [profile, courses] = await Promise.all([
-            mergeAccountProgress(supabase, userId),
-            ownedCourses(supabase),
-          ]);
-          // Fall back to a free profile so nothing waits forever if the row is missing.
-          setProfile({ is_premium: false, display_name: null, ...profile, courses });
-          await syncLocale(supabase, userId, profile?.native_language);
-          await connectReviewAccount(supabase, userId);
-          logBacklog();
-        }, 0);
-      }
+      followSession(supabase, event, session?.user ?? null, setProfile);
     });
     return () => data.subscription.unsubscribe();
   }, [supabase]);
@@ -181,11 +161,13 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     },
     async refreshProfile() {
       if (!supabase || !user) return;
+      const userId = user.id;
       const [{ data }, courses] = await Promise.all([
-        supabase.from("profiles").select("is_premium, display_name").eq("id", user.id).single(),
+        supabase.from("profiles").select("is_premium, display_name").eq("id", userId).single(),
         ownedCourses(supabase),
       ]);
-      if (data) setProfile({ ...data, courses });
+      // Not once that account has signed out: it would show as the next one's.
+      if (data && inAccount(userId)) setProfile({ ...data, courses });
     },
     async signOut() {
       // This device only: Supabase's default signs the account out everywhere, so signing
@@ -195,6 +177,60 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   };
 
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
+}
+
+/** The device forgets an account: its profile, progress, review cards and unsent answers. */
+function forgetAccount(setProfile: (profile: Profile | null) => void) {
+  setProfile(null);
+  progressStore.set(EMPTY_PROGRESS);
+  disconnectReviewAccount();
+  disconnectAnalytics();
+}
+
+/**
+ * What a change of session does to the device's data: a sign-out clears it; a sign-in, or
+ * a session found as the page loads, merges the device's progress with the account's and
+ * loads the rest (`loadAccount`).
+ */
+function followSession(
+  supabase: SupabaseClient,
+  event: AuthChangeEvent,
+  user: Pick<User, "id"> | null,
+  setProfile: (profile: Profile | null) => void,
+) {
+  if (event === "SIGNED_OUT") {
+    leaveAccount();
+    forgetAccount(setProfile);
+  }
+  if (user && (event === "INITIAL_SESSION" || event === "SIGNED_IN")) {
+    const userId = user.id;
+    // Another account's data still on the device (its session ended without a sign-out
+    // heard here, or this sign-in replaced it) is dropped, never merged into this one.
+    if (enterAccount(userId)) forgetAccount(setProfile);
+    // Deferred: Supabase calls inside this callback can deadlock the auth lock.
+    setTimeout(() => void loadAccount(supabase, userId, setProfile), 0);
+  }
+}
+
+/**
+ * After a sign-in: merges the device's progress with the account's, then loads its
+ * profile, language and review cards. Every step waits on the network, and meanwhile the
+ * learner may sign out, or another account sign in: after each wait nothing more is
+ * written unless `userId` is still the account signed in (lib/account), or its data would
+ * be left on a signed-out device and merge into the next account to sign in there.
+ */
+async function loadAccount(supabase: SupabaseClient, userId: string, setProfile: (profile: Profile) => void) {
+  if (!inAccount(userId)) return;
+  connectAnalytics(supabase, userId);
+  const [profile, courses] = await Promise.all([mergeAccountProgress(supabase, userId), ownedCourses(supabase)]);
+  if (!inAccount(userId)) return;
+  // Fall back to a free profile so nothing waits forever if the row is missing.
+  setProfile({ is_premium: false, display_name: null, ...profile, courses });
+  await syncLocale(supabase, userId, profile?.native_language);
+  if (!inAccount(userId)) return;
+  // The day's backlog is counted once the account's cards are in: not by a run that a
+  // second sign-in event for the same account overtook.
+  if ((await connectReviewAccount(supabase, userId)) && inAccount(userId)) logBacklog();
 }
 
 /**
@@ -233,7 +269,9 @@ async function mergeAccountProgress(
       .from("lesson_progress")
       .select("lesson_id, best_score, times_completed, first_completed_at, last_completed_at"),
   ]);
-  if (!remote) return null;
+  // No profile row; or signed out (or replaced by another sign-in) while this loaded, when
+  // the answer is no longer the device's to keep.
+  if (!remote || !inAccount(userId)) return null;
 
   progressStore.set((local) => {
     const completed = { ...local.completed };

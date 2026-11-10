@@ -156,13 +156,19 @@ if (typeof window !== "undefined") window.addEventListener("pagehide", () => voi
 const newer = (a: StoredCard, b: StoredCard) =>
   (a.last_review ?? 0) > (b.last_review ?? 0) || ((a.last_review ?? 0) === (b.last_review ?? 0) && a.reps > b.reps);
 
-/** On sign-in: merges the account's cards with the device's and writes back what the account lacks. */
-export async function connectReviewAccount(supabase: SupabaseClient, userId: string) {
-  account = { supabase, userId };
+/**
+ * On sign-in: merges the account's cards with the device's and writes back what the account
+ * lacks. False when a sign-out or a newer sign-in overtook it, and nothing was merged.
+ */
+export async function connectReviewAccount(supabase: SupabaseClient, userId: string): Promise<boolean> {
+  const mine = (account = { supabase, userId });
   const { data, error } = await supabase.from("review_cards").select("item_id, card");
+  // Signed out, or another sign-in, while the cards loaded: they're not this device's to
+  // keep any more (they'd stay on it, and merge into the next account to sign in).
+  if (account !== mine) return false;
   if (error) {
     console.error("Loading reviews failed:", error.message);
-    return;
+    return true;
   }
   const remote = new Map((data ?? []).map((r) => [r.item_id as string, r.card as StoredCard]));
   const local = reviewStore.get().cards;
@@ -171,6 +177,7 @@ export async function connectReviewAccount(supabase: SupabaseClient, userId: str
   reviewStore.set((s) => ({ ...s, cards: merged }));
   queuePush(Object.keys(local).filter((id) => !remote.has(id) || newer(local[id], remote.get(id)!)));
   addFinishedLessons(); // the account's progress has just been merged in too
+  return true;
 }
 
 /** On sign-out: the device forgets the account's cards, as it does lesson progress. */
