@@ -229,6 +229,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   measurements: [MIGRATION.md](MIGRATION.md) (2026-11-06; nothing moved yet,
   waiting for the owner's decision). Leaving Hobby for a droplet instead
   would mean picking a Frankfurt one.
+  - Google sign-in on the new project (Authentication → Sign In / Providers →
+    Google): enabled, "Skip nonce checks" off, Client IDs
+    `974006441459-attgo9hutkgekuv70mps0pskhghk81kj.apps.googleusercontent.com,974006441459-986e1qk6hmd3pfkm168c9iohl2ecm45b.apps.googleusercontent.com`
+    (slovko web, then iOS), and slovko web's secret (`GOOGLE_WEB_CLIENT_SECRET`
+    in .env.local). Nothing changes in Google Cloud: Google sends learners
+    back to slovko.eu, not to Supabase.
 - [ ] **Stripe live mode:** live keys and prices, plus a live webhook endpoint
   and its secret, all set on the production host. The single courses need live
   one-time prices with the same lookup keys as in test mode (`course_a1`,
