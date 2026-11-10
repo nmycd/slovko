@@ -167,8 +167,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     three Client IDs: the old web client first (project 668612214320, still
     used by Supabase's own redirect: local and preview sign-ins), then the iOS
     one, then the new web one.
-    - [ ] The owner's own Google sign-in on slovko.eu, start to finish (the
-      callback and Supabase's acceptance haven't been seen with a real account).
+    - [x] The owner's own Google sign-in on slovko.eu, start to finish, in a
+      private window (2026-11-09): it worked.
     - [ ] Retire the old project: let local sign-ins use the new client too
       (`http://localhost:3000/auth/google/callback` as a second redirect URI,
       and `googleWebClient` accepting localhost), make the new client first in
