@@ -379,9 +379,15 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   (2026-11-10): moving grammar lessons to break up A2's and B1's long runs of one
   kind of lesson, and the recap lessons that went with it; six units still run
   five to nine lessons of one kind in a row (A2 units 5, 9 and 10; B1 units 4, 6
-  and 7). Two of the owner's decisions are still open at the
-  top of that file. The state before any of it is the tag `pre-course-rework`;
-  before exercises by ear and the speaking move, the tag `pre-by-ear`.
+  and 7). The recap lessons were shelved again the same day: as sketched they
+  played a unit's exercises again word for word, which the owner doesn't want,
+  and written with new sentences they are a content job with audio. The earlier
+  exercises now in every lesson are exact repeats in part (74% of A1's, 55% of
+  A2's and 49% of B1's come back as written, the rest heard or typed); whether
+  they should change form whenever they can is not decided. Two of the owner's
+  decisions are still open at the top of that file. The state before any of it
+  is the tag `pre-course-rework`; before exercises by ear and the speaking
+  move, the tag `pre-by-ear`.
 - **Writing lessons are an experiment** (October 2026). Each unit has a writing
   lesson (`uN-pisanie`, before the review lesson) with memorize rounds and most of
   the unit's dictations; standard lessons keep 11 dictations and 24 spelling cards

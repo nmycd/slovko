@@ -5,11 +5,12 @@ played by ear, speaking moved off the end of lessons) and part 5 (word review,
 the pair and list cards split into single words included). Done on 2026-11-10:
 the first step of part 4 (earlier exercises come back into lessons and review
 lessons, and misses are remembered). Skipped by the owner on 2026-11-10: part 2
-(grammar lessons moved) and the recap lessons that went with it. Not built:
-grammar in review (part 4e). It answers the review of 2026-11-09: listening was
-under 1% of the path, the path didn't bring old material back, a word was first
-typed from its meaning about 80 days after it was learned, and A2 and B1 ran
-long blocks of one kind of lesson.
+(grammar lessons moved) and the recap lessons that went with it, which the
+owner shelved again the same day because they would repeat exercises word for
+word (part 4c). Not built: grammar in review (part 4e). It answers the review
+of 2026-11-09: listening was under 1% of the path, the path didn't bring old
+material back, a word was first typed from its meaning about 80 days after it
+was learned, and A2 and B1 ran long blocks of one kind of lesson.
 
 There are no real users yet (the owner, 2026-11-09), so nothing in this plan
 has to protect anyone's progress: no catch-up rules, no migrations of review
@@ -33,7 +34,7 @@ reading and listening texts counted as live. Measure again before quoting one.
 | 4 | Two exercises from earlier lessons in every lesson | **Decided and done**, 2026-11-10 ("then part4"): two, and four or five in a unit's review lesson (part 4). |
 | 5 | Pair and list cards ("chlieb a maslo", "víno, pivo a džús") become one review word each | **Decided and done**, 2026-11-09: 130 cards name 278 words; 121 single-word clips made, 1,081 characters. See the end of part 5. |
 | 6 | A picture for each text | No. The texts work without; it's 149 pictures, about $8, if you want them later. |
-| 7 | Grammar lessons moved up into the vocabulary runs before them, with recap lessons where a run stays long | **Decided**, 2026-11-10: skipped ("Skip this step"). Six units keep a run of five to nine lessons of one kind (part 2). |
+| 7 | Grammar lessons moved up into the vocabulary runs before them, with recap lessons where a run stays long | **Decided**, 2026-11-10: skipped ("Skip this step"). Six units keep a run of five to nine lessons of one kind (part 2). The recap lessons were shelved again the same day ("maybe let's shelf the recap lessons for now"): as sketched they repeated exercises word for word (part 4c). |
 
 ## Part 1: the texts go live (done)
 
@@ -292,6 +293,28 @@ What it costs, and what it doesn't do yet:
 - **A review lesson's five are from earlier units**, as planned, so the learner's
   misses from the unit being reviewed don't feed it: the page can't carry a
   whole unit's exercises.
+- **Many come back just as they were written.** A brought-back exercise is the
+  same sentence and the same task, with its options, tiles or columns in a new
+  order; some are then heard instead of read, or have their word form typed
+  instead of picked. Measured on 2026-11-10 for a learner who misses nothing,
+  over 40 simulated runs of each course:
+
+  | | As written | Heard, not read | Typed, not picked |
+  | --- | --- | --- | --- |
+  | A1 | 74% | 15% | 11% |
+  | A2 | 55% | 24% | 21% |
+  | B1 | 49% | 26% | 25% |
+
+  The dose is small: two in a lesson of about 18, five in a review lesson of
+  about 20, each under its label. The same exercise rarely returns: of those
+  that can (777, 1,769 and 2,431), about 84% never do, 13% do once and 3% more
+  often; a missed one returns on purpose. The owner expects exercises repeated
+  word for word to be noticed and to feel terrible (said of the recap lessons,
+  below), and has not said whether this dose is fine. Not built, not decided: a
+  brought-back exercise that changes form whenever it can would leave 43% (A1),
+  41% (A2) and 40% (B1) as written, namely matching (15–18%), choices that
+  can't be played by ear (10–16%) and gaps that aren't word forms (9–14%).
+  A1's share is high on purpose: hearing and typing come in gently there.
 
 Checked: 73,453 cases over every lesson of every course (each candidate from an
 earlier lesson that isn't a draft, the same in five languages, none the lesson's
@@ -305,13 +328,24 @@ brought-back exercise by ear in the browser, the two new queries in ANALYTICS.md
 (no database here to run them on), and the label as it reads in Ukrainian,
 Russian, Uzbek and Georgian.
 
-Skipped with part 2 (the owner, 2026-11-10):
+Skipped with part 2, then shelved (the owner, 2026-11-10):
 
 - **c. Recap lessons** in the long A2 and B1 units: a lesson made of pointers to
   exercises already in the unit, no new sentences. About two per A2 unit and
-  three per B1 unit, placed to break the runs part 2 can't. Each needs a title
-  in five languages. Their other job, bringing a unit's earlier exercises back,
-  is done by every lesson since 4a.
+  three per B1 unit (about 50, roughly one every eight to ten lessons), placed
+  to break the runs part 2 can't. Each needs a title in five languages. Their
+  other job, bringing a unit's earlier exercises back, is done by every lesson
+  since 4a. Which exercises, and how many a lesson, was never worked out.
+
+  The owner asked what they would hold, expected exercises repeated word for
+  word to be noticed and to feel terrible, and shelved them ("maybe let's shelf
+  the recap lessons for now"). As sketched they were exactly that: a whole
+  lesson of some 15 exercises done days before, played again as they were.
+  Nothing in the course does that. A unit's own review lesson is new sentences:
+  9 of 125 (A1), 10 of 149 (A2) and 13 of 139 (B1) of its choices, gaps and
+  built sentences repeat a sentence of its unit word for word, 7–9%. If recap
+  lessons come back, they are written like those: sentences to write and audio
+  to pay for, not the free step this plan took them for.
 
 Still planned:
 
@@ -467,5 +501,8 @@ Each step ships by itself and can be undone by itself.
   against the same exercises as written will say (ANALYTICS.md), and how often
   "Can't listen now" is pressed.
 - Whether two more exercises make a lesson feel long. I read no timing data.
+- Whether an earlier exercise that comes back just as it was written reads as
+  review or as a rerun (part 4 has the shares). Nobody has said after playing
+  lessons with them.
 - How many misses come back. Each has one place kept for it; the query is in
   ANALYTICS.md.
