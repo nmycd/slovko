@@ -10,7 +10,7 @@ import { useSyncExternalStore } from "react";
 import type { Grade } from "ts-fsrs";
 import { progressStore } from "@/lib/progress-store";
 import { createStore } from "@/lib/store";
-import { cardId, type ReviewItem } from "./items";
+import { cardId, parseCardId, type ReviewItem } from "./items";
 import { graded, moved, newCard, type StoredCard } from "./schedule";
 import { recallReady } from "./session";
 
@@ -63,6 +63,7 @@ export function loadReviewDeck() {
     .then((res) => (res.ok ? (res.json() as Promise<ReviewItem[]>) : Promise.reject(res.status)))
     .then((data) => {
       deckStore.set(data);
+      dropStrays();
       addFinishedLessons();
     })
     .catch(() => {
@@ -102,6 +103,22 @@ export function recordAnswer(id: string, rating: Grade, now = Date.now()): boole
   reviewStore.set((s) => ({ ...s, cards: { ...s.cards, [id]: after } }));
   queuePush([id]);
   return moved(before, after);
+}
+
+/**
+ * Cards of items the deck no longer has leave the device: a word whose card was reworded,
+ * or split in two (November 2026: "chlieb a maslo" became "chlieb" and "maslo"), is never
+ * asked again, so its card would count as waiting for ever, on the path and the review
+ * card, with no session to clear it. The account keeps its copy; a sign-in brings it back
+ * and this drops it again.
+ */
+function dropStrays() {
+  const deck = deckStore.get();
+  if (!deck) return;
+  const known = new Set(deck.map((item) => item.id));
+  const cards = Object.entries(reviewStore.get().cards);
+  const kept = cards.filter(([id]) => known.has(parseCardId(id).itemId));
+  if (kept.length < cards.length) reviewStore.set((s) => ({ ...s, cards: Object.fromEntries(kept) }));
 }
 
 /**
@@ -176,6 +193,7 @@ export async function connectReviewAccount(supabase: SupabaseClient, userId: str
   for (const [id, card] of remote) if (!merged[id] || newer(card, merged[id])) merged[id] = card;
   reviewStore.set((s) => ({ ...s, cards: merged }));
   queuePush(Object.keys(local).filter((id) => !remote.has(id) || newer(local[id], remote.get(id)!)));
+  dropStrays(); // the account may hold cards of words since reworded or split
   addFinishedLessons(); // the account's progress has just been merged in too
   return true;
 }
