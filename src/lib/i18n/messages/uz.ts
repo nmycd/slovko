@@ -330,6 +330,8 @@ export const uz: Messages = {
   "password.title": "Yangi parol tanlang",
   "password.sub": "{email} uchun",
   "password.new": "Yangi parol",
+  "password.show": "Parolni koʻrsatish",
+  "password.hide": "Parolni yashirish",
   "password.save": "Parolni saqlash",
   "password.saved": "Yangi parolingiz saqlandi.",
   "password.newLink": "Yangi havola olish",

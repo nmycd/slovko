@@ -321,6 +321,8 @@ export const uk: Messages = {
   "password.title": "Виберіть новий пароль",
   "password.sub": "Для {email}",
   "password.new": "Новий пароль",
+  "password.show": "Показати пароль",
+  "password.hide": "Сховати пароль",
   "password.save": "Зберегти пароль",
   "password.saved": "Новий пароль збережено.",
   "password.newLink": "Отримати нове посилання",

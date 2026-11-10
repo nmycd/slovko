@@ -7,6 +7,7 @@ import { useApp } from "@/components/app-provider";
 import { AppleIcon } from "@/components/icons";
 import { LanguageCards, LanguageSelect } from "@/components/language-picker";
 import { Logo } from "@/components/logo";
+import { PasswordInput } from "@/components/password-input";
 import { authErrorKey, recentEmailWait } from "@/lib/auth-errors";
 import { nativeProviders, signInNatively, type NativeProvider } from "@/lib/native-sign-in";
 import { isApp } from "@/lib/platform";
@@ -247,15 +248,13 @@ export function LoginForm() {
           className="w-full rounded-xl border-[1.5px] border-border-strong bg-bg px-4 py-3 outline-none focus:border-accent"
         />
         {mode !== "reset" && (
-          <input
-            type="password"
+          <PasswordInput
             required
             minLength={8}
             autoComplete={mode === "signin" ? "current-password" : "new-password"}
             placeholder={t("login.password")}
             value={password}
             onChange={(e) => setPassword(e.target.value)}
-            className="w-full rounded-xl border-[1.5px] border-border-strong bg-bg px-4 py-3 outline-none focus:border-accent"
           />
         )}
         {mode === "signin" && (

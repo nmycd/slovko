@@ -335,6 +335,8 @@ export const en = {
   "password.title": "Choose a new password",
   "password.sub": "For {email}",
   "password.new": "New password",
+  "password.show": "Show password",
+  "password.hide": "Hide password",
   "password.save": "Save password",
   "password.saved": "Your new password is saved.",
   "password.newLink": "Ask for a new link",

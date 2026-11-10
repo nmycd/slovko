@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { useApp } from "@/components/app-provider";
+import { PasswordInput } from "@/components/password-input";
 import { authErrorKey } from "@/lib/auth-errors";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
 
@@ -56,15 +57,13 @@ export function NewPasswordForm() {
       <p className="pb-5 text-center text-muted">{t("password.sub", { email: user.email ?? "" })}</p>
       {/* For password managers, which save the new password under this address. */}
       <input type="email" autoComplete="username" value={user.email ?? ""} readOnly hidden />
-      <input
-        type="password"
+      <PasswordInput
         required
         minLength={8}
         autoComplete="new-password"
         placeholder={t("password.new")}
         value={password}
         onChange={(e) => setPassword(e.target.value)}
-        className="w-full rounded-xl border-[1.5px] border-border-strong bg-bg px-4 py-3 outline-none focus:border-accent"
       />
       {error && <p className="text-sm font-bold text-bad">{error}</p>}
       <button type="submit" disabled={busy} className="btn w-full">

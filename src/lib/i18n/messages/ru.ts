@@ -321,6 +321,8 @@ export const ru: Messages = {
   "password.title": "Выберите новый пароль",
   "password.sub": "Для {email}",
   "password.new": "Новый пароль",
+  "password.show": "Показать пароль",
+  "password.hide": "Скрыть пароль",
   "password.save": "Сохранить пароль",
   "password.saved": "Новый пароль сохранён.",
   "password.newLink": "Получить новую ссылку",

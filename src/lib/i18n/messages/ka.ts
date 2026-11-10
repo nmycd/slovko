@@ -330,6 +330,8 @@ export const ka: Messages = {
   "password.title": "აირჩიეთ ახალი პაროლი",
   "password.sub": "ანგარიში: {email}",
   "password.new": "ახალი პაროლი",
+  "password.show": "პაროლის ჩვენება",
+  "password.hide": "პაროლის დამალვა",
   "password.save": "პაროლის შენახვა",
   "password.saved": "ახალი პაროლი შენახულია.",
   "password.newLink": "ახალი ბმულის მიღება",
