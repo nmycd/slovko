@@ -7,31 +7,42 @@ import { canonicalOrigin } from "@/lib/env";
 // its screen said "continue to <ref>.supabase.co". Ours sends them back to slovko.eu,
 // trades Google's code for an ID token, and hands the token to Supabase
 // (signInWithIdToken), as the app does with the phone's own sheet (native-sign-in.ts).
-// It needs the web OAuth client in Google Cloud (the one Supabase's Google provider
-// lists first) with https://slovko.eu/auth/google/callback among its redirect URIs.
-// Until both variables below are set, and anywhere but slovko.eu (local, preview
-// deploys), sign-in keeps Supabase's redirect.
+// It needs the web OAuth client "slovko web" in the Google Cloud project "slovko"
+// (GOOGLE_WEB_CLIENT_ID and GOOGLE_WEB_CLIENT_SECRET), whose redirect URIs are
+// https://slovko.eu/auth/google/callback and http://localhost:3000/auth/google/callback,
+// and its ID among the Client IDs of Supabase's Google provider. Supabase's own
+// Google redirect isn't used: that client doesn't list Supabase's callback, so that
+// supabase.co stays off the project's authorized domains. Anywhere else (preview
+// deploys, a copy without the variables) Google sign-in reports that it didn't work.
 
 export type GoogleWebClient = { id: string; secret: string; redirectUri: string };
 
-/** The web OAuth client, when this request may use our own redirect. */
+/** Where Google may send the learner back: the site, and `next dev` on this machine. */
+function registered(origin: string): boolean {
+  return origin === canonicalOrigin || (process.env.NODE_ENV !== "production" && origin === "http://localhost:3000");
+}
+
+/** The web OAuth client, when Google can send this request's learner back here. */
 export function googleWebClient(origin: string): GoogleWebClient | null {
   const id = process.env.GOOGLE_WEB_CLIENT_ID;
   const secret = process.env.GOOGLE_WEB_CLIENT_SECRET;
-  if (!id || !secret || origin !== canonicalOrigin) return null;
-  return { id, secret, redirectUri: `${canonicalOrigin}/auth/google/callback` };
+  if (!id || !secret || !registered(origin)) return null;
+  return { id, secret, redirectUri: `${origin}/auth/google/callback` };
 }
 
 /** Holds state, nonce and code verifier between the two routes, ten minutes at most. */
 export const GOOGLE_COOKIE = "google_sign_in";
-export const GOOGLE_COOKIE_OPTIONS = {
-  httpOnly: true,
-  secure: true,
-  // Google's redirect back is a top-level GET from another site, which "lax" lets through.
-  sameSite: "lax" as const,
-  path: "/auth/google",
-  maxAge: 600,
-};
+export function googleCookieOptions(origin: string) {
+  return {
+    httpOnly: true,
+    // Plain http on localhost; Safari drops a Secure cookie there.
+    secure: origin.startsWith("https:"),
+    // Google's redirect back is a top-level GET from another site, which "lax" lets through.
+    sameSite: "lax" as const,
+    path: "/auth/google",
+    maxAge: 600,
+  };
+}
 
 export type GoogleSignInStart = { state: string; nonce: string; verifier: string; next: string };
 

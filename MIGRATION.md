@@ -185,8 +185,11 @@ Open the old and new dashboards side by side and copy each page:
     ID first. The secret key is the client-secret JWT. It names the Services
     ID, not the Supabase project, so the current one works. Or make a fresh
     one from the `.p8`, which resets the 2027-04-30 renewal date in DEBT.md.
-  - Google: the web client ID and secret, then the iOS client ID
-    (`974006441459-…`). "Skip nonce checks" stays off.
+  - Google: Client IDs `<slovko web>,<iOS>` (both `974006441459-…`, the
+    Google Cloud project "slovko"), and slovko web's secret
+    (`GOOGLE_WEB_CLIENT_SECRET`). "Skip nonce checks" stays off. Supabase only
+    checks Google's ID tokens: the site and the app both sign in with
+    `signInWithIdToken`, so Google never redirects to Supabase.
 - **Hooks → Send Email:** HTTPS, `https://slovko.eu/api/auth/send-email`,
   with a new secret (step 1.3).
 - **Rate Limits**, sessions and JWT expiry, password rules, attack
@@ -202,7 +205,7 @@ Open the old and new dashboards side by side and copy each page:
 | Where | What changes |
 | --- | --- |
 | Apple Developer → Identifiers → `com.slovko.app.web` → Sign In with Apple → Configure | Add the domain `<new ref>.supabase.co` and the return URL `https://<new ref>.supabase.co/auth/v1/callback`. Keep the old ones until step 3.3. |
-| Google Cloud → the web OAuth client Supabase uses | Add the redirect URI `https://<new ref>.supabase.co/auth/v1/callback` (for local and preview sign-ins; slovko.eu's own, `https://slovko.eu/auth/google/callback`, stays as it is). In Google Auth Platform → Branding, check that the authorized domains still cover it. The new project's Google provider needs the same web client ID first in Client IDs, or the site's ID tokens are refused. |
+| Google Cloud | Nothing: Google sends learners back to slovko.eu (`/auth/google/callback`), not to Supabase. |
 | Vercel → slovko → Settings → Environment Variables (Production) | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`, `SEND_EMAIL_HOOK_SECRET`. The other eleven stay as they are (`NEXT_PUBLIC_SITE_URL`, `TTS_LIVE_GENERATION`, `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID`, `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_MONTHLY`, `STRIPE_PRICE_YEARLY`, `RESEND_API_KEY`, `GOOGLE_WEB_CLIENT_ID`, `GOOGLE_WEB_CLIENT_SECRET`). `NEXT_PUBLIC_*` values are built into the pages, so they need a new deployment. |
 | Vercel function region | A new `vercel.json` with `"regions": ["fra1"]`, which overrides Project Settings. Hobby allows one region, any one. Pages and the proxy are served from Vercel's edge and don't move. |
 | `.env.local` (this Mac) | `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`, `SUPABASE_DB_PASSWORD`, `SEND_EMAIL_HOOK_SECRET`. The database is reached through the session pooler (IPv4, port 5432), whose host changes from `aws-1-us-west-2.pooler.supabase.com` to the Frankfurt one the new project's Connect dialog shows. |
@@ -223,9 +226,8 @@ live in the session's scratchpad, never in the repo, and are deleted in step
 - 0.1 Read this. Pick a night for the switch: about 21:00 Eastern is 03:00 in
   Bratislava, when testers are asleep and the owner is awake.
 - 0.2 The plan for the new project: Free, as today, or Pro (daily backups, and
-  a custom domain such as `auth.slovko.eu`, which would put slovko.eu on
-  Google's consent screen and keep Apple and Google settings fixed through any
-  future move). The Free plan allows two active projects: check there's room
+  a custom domain such as `auth.slovko.eu`, which would keep Apple's settings
+  fixed through any future move; Google's screen already names Slovko). The Free plan allows two active projects: check there's room
   for a second.
 
 ✋ **A: go ahead with the preparation.**
@@ -264,7 +266,7 @@ live in the session's scratchpad, never in the repo, and are deleted in step
   Then check the trigger, the functions, the grants and the cron job
   (*Inventory*).
 - 1.5 **Owner:** the Supabase settings (*Supabase settings, set by hand*), the
-  Apple and Google redirect additions, and the Send Email hook. Code adds the
+  Apple redirect additions, and the Send Email hook. Code adds the
   new hook secret as the second value in `SEND_EMAIL_HOOK_SECRET` on Vercel
   and redeploys.
 - 1.6 **Code:** copy storage. Check it with
@@ -341,8 +343,7 @@ the account at the next sign-in.
 - 3.3 **Owner**, after two weeks with no rollback (a Free project with no
   traffic pauses after a week; a paused project can be restored for 90 days):
   - Delete the old project.
-  - Remove its domain and return URL from Apple's Services ID, and its
-    redirect URI from Google.
+  - Remove its domain and return URL from Apple's Services ID.
   - Code drops the old secret from `SEND_EMAIL_HOOK_SECRET`.
 - 3.4 **Code:** DEBT.md, MOBILE.md, and the memory notes (pooler host,
   project ref); the privacy page if not already in 1.8. Optionally, the proxy

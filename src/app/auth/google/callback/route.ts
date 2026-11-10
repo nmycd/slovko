@@ -2,7 +2,7 @@ import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 import {
   GOOGLE_COOKIE,
-  GOOGLE_COOKIE_OPTIONS,
+  googleCookieOptions,
   googleIdToken,
   googleWebClient,
   readGoogleSignIn,
@@ -11,14 +11,14 @@ import { safeNext } from "@/lib/redirect";
 import { getSupabaseServer } from "@/lib/supabase/server";
 
 // GET /auth/google/callback?code&state: where Google sends the learner back after
-// "Continue with Google" on slovko.eu (auth/google). Checks the state against the
+// "Continue with Google" (auth/google). Checks the state against the
 // cookie, trades the code for an ID token, and signs in with it at Supabase, which
 // sets the session cookies; then continues where sign-in meant to.
 export async function GET(request: Request) {
   const url = new URL(request.url);
   const store = await cookies();
   const saved = readGoogleSignIn(store.get(GOOGLE_COOKIE)?.value);
-  store.set(GOOGLE_COOKIE, "", { ...GOOGLE_COOKIE_OPTIONS, maxAge: 0 });
+  store.set(GOOGLE_COOKIE, "", { ...googleCookieOptions(url.origin), maxAge: 0 });
 
   const next = safeNext(saved?.next);
   const back = (error?: string) =>
