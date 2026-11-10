@@ -14,7 +14,8 @@ cards.
 
 Nothing here changes a Slovak sentence, and almost nothing needs new audio or
 pictures (see [The tally](#the-tally)). To undo all of it: the tag
-`pre-course-rework`.
+`pre-course-rework`. To undo part 3 alone (exercises by ear and the speaking
+move): the tag `pre-by-ear`, the commit right before it.
 
 Every number below was measured on the course as of 2026-11-09, with the
 reading and listening texts counted as live. Measure again before quoting one.
@@ -159,8 +160,13 @@ lessons with speaking, 96% of A2's and 95% of B1's. It moved 482 of them, in
 - **Not always in one place**: where nothing else decides, the place between a
   third and two thirds goes by the lesson. Not right after a grammar card, and
   not within two places of another speaking exercise.
+- **Nothing was taken out.** Every lesson keeps its speaking exercise, A1's
+  first units too: 7 in unit 1 and 10 in unit 2, about one a lesson, as before
+  (the owner, 2026-11-09: those stay; what units 1–2 hold back is spelling and
+  written dictation, not speaking).
 - **A1's unit 1 keeps it out of a lesson's first third**, so a first lesson
-  doesn't open on the microphone.
+  doesn't open on the microphone. My choice, in two lessons (u1-l1, u1-l4), and
+  about where it comes, not whether.
 - **Now**: among the last three exercises in 5% of A1's lessons with speaking,
   7% of A2's and 5% of B1's. By tenth of the lesson, first to last: 0, 41, 32,
   31, 79, 78, 113, 93, 32, 13.
@@ -240,6 +246,14 @@ What the plan promised against what was built, by the app's own scheduler:
 | At 21 days' strength (before) | day 73 | 6.1 | 43 |
 | At 4 days' strength (built) | day 15 | 7.8 | 56 |
 | From the second review (rejected) | day 3 | 13–16 | 94–113 |
+
+**Typing comes in by mastery**, word by word, not by where the learner is in
+the course (the owner's intent, 2026-11-09). The one course gate (nothing typed
+until a first lesson of A1's unit 3 is done) doesn't release a batch: a strong
+word is typed when it next falls due. With the app's own deck and scheduler, a
+learner doing a lesson a day opens typing on day 24; in the week after, about
+one review answer in ten is typed from its meaning (10 to 16 of 120 to 155),
+nine on the busiest day.
 
 How often typing fails is my assumption (about one answer in four), so check
 these against tester answers two weeks after it ships: `drill = 'type'` in

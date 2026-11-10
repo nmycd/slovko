@@ -366,7 +366,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   which were placed by rule. Planned, not built: older exercises
   and grammar coming back inside the path, and A2's and B1's long runs of one
   kind of lesson broken up. Three of the owner's decisions are still open at the
-  top of that file. The state before any of it is the tag `pre-course-rework`.
+  top of that file. The state before any of it is the tag `pre-course-rework`;
+  before exercises by ear and the speaking move, the tag `pre-by-ear`.
 - **Writing lessons are an experiment** (October 2026). Each unit has a writing
   lesson (`uN-pisanie`, before the review lesson) with memorize rounds and most of
   the unit's dictations; standard lessons keep 11 dictations and 24 spelling cards
