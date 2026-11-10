@@ -172,6 +172,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "babka a dedko",
           en: "grandma and grandpa",
+          words: [
+            { sk: "babka", en: "grandma" },
+            { sk: "dedko", en: "grandpa" },
+          ],
           note: "Lucia is showing Emma photos of her family. Formally they're **stará mama** and **starý otec**, together the **starí rodičia** (grandparents). Babka Helena, Lucia's dad's mum, lives with the family.",
         },
         {
@@ -179,6 +183,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "ujo a teta",
           en: "uncle and aunt",
+          words: [
+            { sk: "ujo", en: "uncle" },
+            { sk: "teta", en: "aunt" },
+          ],
           note: "Ujo Pavol is Lucia's mum's brother, and teta Mirka is his wife. A dad's brother is properly **strýko**, but many Slovaks say ujo for both.",
         },
         {
@@ -208,6 +216,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "bratranec a sesternica",
           en: "cousin (a boy, a girl)",
+          words: [
+            { sk: "bratranec", en: "cousin (a boy)" },
+            { sk: "sesternica", en: "cousin (a girl)" },
+          ],
           note: "Samko, the son of ujo Pavol and teta Mirka, is Lucia's **bratranec**. He's eight.",
         },
         {
@@ -225,6 +237,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "vnuk a vnučka",
           en: "grandson and granddaughter",
+          words: [
+            { sk: "vnuk", en: "grandson" },
+            { sk: "vnučka", en: "granddaughter" },
+          ],
           note: "Lucia is babka Helena's **vnučka**, and Marek is her **vnuk**. Grandchildren together: **vnúčatá**.",
         },
         {
@@ -232,6 +248,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "synovec a neter",
           en: "nephew and niece",
+          words: [
+            { sk: "synovec", en: "nephew" },
+            { sk: "neter", en: "niece" },
+          ],
           note: "To ujo Pavol, Lucia is a **neter**. To Lucia's mum, Samko is a **synovec**.",
         },
         {
@@ -276,6 +296,11 @@ export const unit3: Unit = {
           type: "intro",
           sk: "matka, mama, mamka",
           en: "mother, mum, mummy",
+          words: [
+            { sk: "matka", en: "mother" },
+            { sk: "mama", en: "mum" },
+            { sk: "mamka", en: "mummy" },
+          ],
           note: "**Matka** is formal, for forms and the news; at home it's **mama** or **mamka**. Dad is **otec**, and daddy **ocko**.",
         },
         {
@@ -468,6 +493,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "vážny a vtipný",
           en: "serious and funny",
+          words: [
+            { sk: "vážny", en: "serious" },
+            { sk: "vtipný", en: "funny" },
+          ],
           note: "Ujo Pavol is never **vážny**: he's vtipný and tells jokes all evening. **Taký, taká, také** = so, such: Prečo si dnes taký vážny?",
         },
         {
@@ -785,6 +814,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "román a detektívka",
           en: "a novel and a detective story",
+          words: [
+            { sk: "román", en: "a novel" },
+            { sk: "detektívka", en: "a detective story" },
+          ],
           note: "Emma and Lucia are buying presents. Lucia's mum loves **detektívky**, babka likes **romány**, and Dad likes **ľudová hudba**, folk music.",
         },
         {
@@ -803,6 +836,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "šál a rukavice",
           en: "a scarf and gloves",
+          words: [
+            { sk: "šál", en: "a scarf" },
+            { sk: "rukavice", en: "gloves" },
+          ],
           note: "Shopping is a **nákup**. Gloves come in pairs, so you mostly say **rukavice** (one glove is a rukavica). Warm slippers are **teplé papuče**.",
         },
         {
@@ -2640,6 +2677,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "šťastný a nešťastný",
           en: "happy and unhappy",
+          words: [
+            { sk: "šťastný", en: "happy" },
+            { sk: "nešťastný", en: "unhappy" },
+          ],
           note: "Emma is **šťastná**: there was a present for her under the Šimkos' tree too.",
         },
         {

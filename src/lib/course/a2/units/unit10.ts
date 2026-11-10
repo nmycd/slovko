@@ -754,6 +754,10 @@ export const unit10: Unit = {
           type: "intro",
           sk: "zmluva a kaucia",
           en: "contract and deposit",
+          words: [
+            { sk: "zmluva", en: "contract" },
+            { sk: "kaucia", en: "deposit" },
+          ],
           note: "**podpísať zmluvu** = to sign the contract. The **kaucia** is money you pay at the start and get back when you move out.",
         },
         {

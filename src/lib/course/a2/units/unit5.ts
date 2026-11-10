@@ -414,6 +414,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "lekár a pacient",
           en: "doctor and patient",
+          words: [
+            { sk: "lekár", en: "doctor" },
+            { sk: "pacient", en: "patient" },
+          ],
           otherGender: { sk: "lekárka a pacientka", gender: "f" },
           note: "Patients call a doctor **pán doktor** or **pani doktorka**.",
         },
@@ -652,6 +656,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "na recept, bez receptu",
           en: "on prescription, over the counter",
+          words: [
+            { sk: "na recept", en: "on prescription" },
+            { sk: "bez receptu", en: "over the counter" },
+          ],
           note: "**bez** = without. Medicines you can buy without a prescription are sold at the **voľný predaj** window.",
         },
         {
@@ -1359,6 +1367,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "hlava a krk",
           en: "head and neck",
+          words: [
+            { sk: "hlava", en: "head" },
+            { sk: "krk", en: "neck" },
+          ],
           note: "**krk** = neck. Slovaks also say Bolí ma krk for a sore throat.",
         },
         {
@@ -1366,6 +1378,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "rameno a ruka",
           en: "shoulder and arm",
+          words: [
+            { sk: "rameno", en: "shoulder" },
+            { sk: "ruka", en: "arm" },
+          ],
           note: "**rameno** = shoulder (also **plece**). On the hand: **prsty** (fingers; one is a prst) and the **palec** (thumb).",
         },
         {
@@ -1384,6 +1400,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "chrbát a brucho",
           en: "back and stomach",
+          words: [
+            { sk: "chrbát", en: "back" },
+            { sk: "brucho", en: "stomach" },
+          ],
           note: "Bolí ma chrbát. = My back hurts. Bolí ma brucho. = I've got a stomach ache.",
         },
         {
@@ -1391,6 +1411,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "noha a koleno",
           en: "leg and knee",
+          words: [
+            { sk: "noha", en: "leg" },
+            { sk: "koleno", en: "knee" },
+          ],
           note: "Plurals: **nohy, kolená**. Noha is the leg and the foot.",
         },
         {
@@ -1452,6 +1476,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "lakeť a zápästie",
           en: "elbow and wrist",
+          words: [
+            { sk: "lakeť", en: "elbow" },
+            { sk: "zápästie", en: "wrist" },
+          ],
           note: "On the arm: **lakeť** (elbow), **zápästie** (wrist), **dlaň** (palm).",
         },
         {
@@ -1459,6 +1487,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "členok a päta",
           en: "ankle and heel",
+          words: [
+            { sk: "členok", en: "ankle" },
+            { sk: "päta", en: "heel" },
+          ],
           note: "A skier's injury: **Vyvrtol som si členok.** = I've sprained my ankle.",
         },
         {
@@ -1541,6 +1573,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "oči a uši",
           en: "eyes and ears",
+          words: [
+            { sk: "oči", en: "eyes" },
+            { sk: "uši", en: "ears" },
+          ],
           note: "One eye is **oko** and one ear **ucho**, but two are **oči** and **uši**, plurals of their own: Mám modré oči.",
         },
         {
@@ -1548,6 +1584,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "nos a ústa",
           en: "nose and mouth",
+          words: [
+            { sk: "nos", en: "nose" },
+            { sk: "ústa", en: "mouth" },
+          ],
           note: "**ústa** exists only in the plural: Ústa **sú**… In the mouth are **zuby** (teeth) and the **jazyk** (tongue); around it, the **pery** (lips).",
         },
         {

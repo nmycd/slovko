@@ -116,6 +116,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "spacák a karimatka",
           en: "sleeping bag and sleeping mat",
+          words: [
+            { sk: "spacák", en: "sleeping bag" },
+            { sk: "karimatka", en: "sleeping mat" },
+          ],
           note: "**spacák** is everyday Slovak; the neutral word is **spací vak**.",
         },
         {
@@ -384,6 +388,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "dáždnik a pršiplášť",
           en: "umbrella and raincoat",
+          words: [
+            { sk: "dáždnik", en: "umbrella" },
+            { sk: "pršiplášť", en: "raincoat" },
+          ],
           note: "Both come from the rain: **dážď**, **pršať**. Warm things are **teplé veci**.",
         },
         {
@@ -820,6 +828,11 @@ export const unit8: Unit = {
           type: "intro",
           sk: "rock, folk, džez",
           en: "rock, folk, jazz",
+          words: [
+            { sk: "rock", en: "rock (music)" },
+            { sk: "folk", en: "folk (music)" },
+            { sk: "džez", en: "jazz" },
+          ],
           note: "Also **pop**, **punk** and **metal**. Slovak writes jazz as **džez**: džezový koncert.",
         },
         {
@@ -1170,6 +1183,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "hrom a blesk",
           en: "thunder and lightning",
+          words: [
+            { sk: "hrom", en: "thunder" },
+            { sk: "blesk", en: "lightning" },
+          ],
           note: "**Hrmí.** = It's thundering. **Blýska sa.** = There's lightning. Together they make a **búrka**.",
         },
         {
@@ -1286,6 +1303,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "slnko a dážď",
           en: "sun and rain",
+          words: [
+            { sk: "slnko", en: "sun" },
+            { sk: "dážď", en: "rain" },
+          ],
           note: "**Svieti slnko.** = The sun is shining. **Prší**, there's rain: **dážď** (o daždi).",
         },
         {
@@ -1293,6 +1314,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "sneh a mráz",
           en: "snow and frost",
+          words: [
+            { sk: "sneh", en: "snow" },
+            { sk: "mráz", en: "frost" },
+          ],
           note: "**Sneží.** = It's snowing. **Mrzne.** = It's freezing. Emma still remembers January in Bratislava.",
         },
         {
@@ -1392,6 +1417,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "bunda a kabát",
           en: "jacket and coat",
+          words: [
+            { sk: "bunda", en: "jacket" },
+            { sk: "kabát", en: "coat" },
+          ],
           note: "A **bunda** is short and sporty; a **kabát** is long and warm, for winter.",
         },
         {
@@ -1536,6 +1565,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "topánky a tenisky",
           en: "shoes and trainers",
+          words: [
+            { sk: "topánky", en: "shoes" },
+            { sk: "tenisky", en: "trainers" },
+          ],
           note: "One shoe: **topánka**. **Tenisky** are sports shoes. Socks are **ponožky**.",
         },
         {
@@ -1543,6 +1576,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "sandále a čižmy",
           en: "sandals and boots",
+          words: [
+            { sk: "sandále", en: "sandals" },
+            { sk: "čižmy", en: "boots" },
+          ],
           note: "**gumené čižmy** = rubber boots, good for a muddy festival.",
         },
         {
@@ -1621,6 +1658,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "sako a kravata",
           en: "blazer and tie",
+          words: [
+            { sk: "sako", en: "blazer" },
+            { sk: "kravata", en: "tie" },
+          ],
           note: "A whole suit is an **oblek**. Emma wears a **sako** to the office; Tomáš never wears a tie.",
         },
         {
@@ -2375,6 +2416,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "kocka a figúrka",
           en: "dice and counter",
+          words: [
+            { sk: "kocka", en: "dice" },
+            { sk: "figúrka", en: "counter (in a game)" },
+          ],
           note: "In the tent they play a board game, a **hra**: **Hoď kockou!** = Throw the dice! A square is a **políčko**, a six a **šestka**. To win: **vyhrať**.",
         },
         {

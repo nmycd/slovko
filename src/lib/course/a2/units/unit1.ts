@@ -738,6 +738,10 @@ export const unit1: Unit = {
           type: "intro",
           sk: "otázka a odpoveď",
           en: "question and answer",
+          words: [
+            { sk: "otázka", en: "question" },
+            { sk: "odpoveď", en: "answer" },
+          ],
           note: "Prvá **otázka**: Ktorá rieka tečie cez Bratislavu? (**tiecť** = to flow; Slovak rivers: Dunaj, the Danube, Váh, Hron…) Aká je **odpoveď**?",
         },
         {
@@ -1078,6 +1082,10 @@ export const unit1: Unit = {
           type: "intro",
           sk: "vtipný a priateľský",
           en: "funny and friendly",
+          words: [
+            { sk: "vtipný", en: "funny" },
+            { sk: "priateľský", en: "friendly" },
+          ],
           otherGender: { sk: "vtipná a priateľská", gender: "f" },
           note: "Daniel je vtipný: rád rozpráva **vtipy** (jokes; one is a **vtip**; rozprávať = to tell, to talk).",
         },
@@ -1086,6 +1094,10 @@ export const unit1: Unit = {
           type: "intro",
           sk: "hanblivý a tichý",
           en: "shy and quiet",
+          words: [
+            { sk: "hanblivý", en: "shy" },
+            { sk: "tichý", en: "quiet" },
+          ],
           otherGender: { sk: "hanblivá a tichá", gender: "f" },
         },
         {
@@ -1114,6 +1126,10 @@ export const unit1: Unit = {
           type: "intro",
           sk: "pracovitý a lenivý",
           en: "hard-working and lazy",
+          words: [
+            { sk: "pracovitý", en: "hard-working" },
+            { sk: "lenivý", en: "lazy" },
+          ],
           otherGender: { sk: "pracovitá a lenivá", gender: "f" },
         },
         {
@@ -1133,6 +1149,10 @@ export const unit1: Unit = {
           type: "intro",
           sk: "vlasy a oči",
           en: "hair and eyes",
+          words: [
+            { sk: "vlasy", en: "hair" },
+            { sk: "oči", en: "eyes" },
+          ],
           note: "Both are plural: Kristína má **krátke** (short) **kučeravé** (curly) vlasy a zelené oči. Also: **dlhé** (long), **svetlé** (fair), **tmavé** (dark) vlasy.",
         },
         {

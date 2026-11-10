@@ -843,6 +843,16 @@
     "en": "**podpísať zmluvu** = to sign the contract. The **kaucia** is money you pay at the start and get back when you move out.",
     "t": "**podpísať zmluvu** = підписати договір. **kaucia** (застава) — гроші, які платять на початку й отримують назад, коли виїжджають."
   },
+  "a2-u10-l5.zmluva-a-kaucia.words": {
+    "en": [
+      "contract",
+      "deposit"
+    ],
+    "t": [
+      "договір",
+      "застава"
+    ]
+  },
   "a2-u10-l5.build-zmluvu-podpiseme-v.prompt": {
     "en": "We'll sign the contract on Monday.",
     "t": "Договір ми підпишемо в понеділок."

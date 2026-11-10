@@ -141,7 +141,9 @@ fills in ids and never changes existing ones (AUTHORING.md, "Exercise ids").
 
 **Tag each new review word** in [lexicon.ts](src/lib/course/lexicon.ts): every
 intro card of up to three words (not a list) is a review word, keyed by its Slovak
-in lowercase without final punctuation. Give its part of speech (a noun phrase is a
+in lowercase without final punctuation; a card that teaches several words at once
+("chlieb a maslo", "víno, pivo a džús") names each in its `words`, and each of
+those is a review word instead (AUTHORING.md, the `intro` row). Give its part of speech (a noun phrase is a
 noun; a greeting, question or sentence is an `expression`), a noun's gender (and
 `plural` for words like "noviny"), a topic from the list there, and the register
 where Slovak marks it (ty forms and "Ahoj" informal, vy forms and "Dobrý deň"
@@ -1241,8 +1243,8 @@ These follow from the content; there's nothing to run.
   the next deploy. It holds every course; the search shows the courses a learner
   can see (B1 for staff only, until launch), and names each result's course
   once there's more than one.
-- **Word review deck.** Every intro card of up to three words (not a list)
-  becomes a review item, reviewed both ways (recognition and recall) with FSRS
+- **Word review deck.** Every intro card of up to three words (not a list), or
+  each word of a card that names several (`words`), becomes a review item, reviewed both ways (recognition and recall) with FSRS
   once a learner meets it; served as `/api/review-deck`. A longer intro card
   (a sentence) simply stays out of review. An item takes its intro card's picture
   (the first lesson's with one): review shows it with the question when asking
@@ -1317,6 +1319,7 @@ Gaps in the pipeline, most also tracked in [DEBT.md](DEBT.md):
 - **Spelling cards show a meaning** only for words taught on their own intro card;
   the rest are audio only.
 - **The dictionary knows no synonyms**: "праворуч" doesn't find "направо".
-- **Word tags cover review words only** (intro cards of up to three words), not
+- **Word tags cover review words only** (intro cards of up to three words, and
+  the words a card of several names), not
   the longer sentences or the words inside them, and record no aspect, case or
   declension pattern yet.

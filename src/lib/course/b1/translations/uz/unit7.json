@@ -450,6 +450,16 @@
     "en": "**Kulisy** are the painted walls and things on the stage; one piece is a kulisa.",
     "t": "**Kulisy** — sahnadagi boʻyalgan devorlar va boshqa narsalar; bittasi — kulisa."
   },
+  "b1-u7-l3.kostymy-a-kulisy.words": {
+    "en": [
+      "costumes",
+      "scenery"
+    ],
+    "t": [
+      "kostyumlar",
+      "dekoratsiyalar"
+    ]
+  },
   "b1-u7-l3.build-ako-sa-ti-paci.prompt": {
     "en": "How do you like the show? (to a friend)",
     "t": "Spektakl qalay, senga yoqyaptimi? (sen)"
@@ -601,6 +611,16 @@
   "b1-u7-l4.piskat-a-kricat.note": {
     "en": "In Slovakia an audience **píska** (whistles) when it doesn't like a show. **Kričať** goes kričím, kričíš… kričia: Diváci kričali: Bravo!",
     "t": "Slovakiyada tomoshabinlarga spektakl yoqmasa, ular **píska** (hushtak chaladi). **Kričať** shunday tuslanadi: kričím, kričíš… kričia: Diváci kričali: Bravo! = Tomoshabinlar «Bravo!» deb baqirishdi."
+  },
+  "b1-u7-l4.piskat-a-kricat.words": {
+    "en": [
+      "to whistle",
+      "to shout"
+    ],
+    "t": [
+      "hushtak chalmoq",
+      "baqirmoq"
+    ]
   },
   "b1-u7-l4.fill-ked-sa-divakom.en": {
     "en": "When the audience doesn't like a show, they whistle.",
@@ -791,6 +811,16 @@
   "b1-u7-l5.komedia-a-tragedia.note": {
     "en": "A **komédia** is funny (veselá); a **tragédia** is sad (smutná) and ends badly.",
     "t": "**komédia** — kulgili (veselá); **tragédia** — qaygʻuli (smutná) va yomon tugaydi."
+  },
+  "b1-u7-l5.komedia-a-tragedia.words": {
+    "en": [
+      "comedy",
+      "tragedy"
+    ],
+    "t": [
+      "komediya",
+      "tragediya"
+    ]
   },
   "b1-u7-l5.choice-chces-vesely-vecer.question": {
     "en": "You want a funny evening. Where do you go?",
@@ -1259,6 +1289,16 @@
     "en": "Lucia **horory** nepozerá, ale Tomáš má rád **trilery**.",
     "t": "Lucia **horory** nepozerá, ale Tomáš má rád **trilery**. = Lusiya dahshatli filmlarni koʻrmaydi, Tomash esa trillerlarni yaxshi koʻradi."
   },
+  "b1-u7-l7.horor-a-triler.words": {
+    "en": [
+      "horror film",
+      "thriller"
+    ],
+    "t": [
+      "dahshatli film",
+      "triller"
+    ]
+  },
   "b1-u7-l7.dokumentarny-film.en": {
     "en": "documentary",
     "t": "hujjatli film"
@@ -1432,6 +1472,16 @@
   "b1-u7-l8.kamera-a-strih.note": {
     "en": "**kamera** = the film camera and how it's used; **strih** = the editing, cutting the film together.",
     "t": "**kamera** = kinokamera va u bilan ishlash; **strih** = montaj, filmni kesib-ulab yigʻish."
+  },
+  "b1-u7-l8.kamera-a-strih.words": {
+    "en": [
+      "camera work",
+      "editing"
+    ],
+    "t": [
+      "operatorlik ishi",
+      "montaj"
+    ]
   },
   "b1-u7-l8.grammar-film-jobs.title": {
     "en": "Who makes a film: réžia → režisér",
@@ -2132,6 +2182,16 @@
   "b1-u7-l11.maliar-a-sochar.note": {
     "en": "A maliar **maľuje** obrazy (paints pictures); a sochár makes **sochy** (sculptures, statues). An **ilustrátor** draws the pictures in books.",
     "t": "Maliar obrazy **maľuje** (rasm chizadi, boʻyoq bilan); sochár esa **sochy** (haykallar) yasaydi. **ilustrátor** (illyustrator) kitoblardagi rasmlarni chizadi."
+  },
+  "b1-u7-l11.maliar-a-sochar.words": {
+    "en": [
+      "painter",
+      "sculptor"
+    ],
+    "t": [
+      "rassom",
+      "haykaltarosh"
+    ]
   },
   "b1-u7-l11.choice-vedla-luciinej-vystavy.question": {
     "en": "What else is there in the gallery?",
@@ -2918,6 +2978,16 @@
     "en": "Pani Bednárová: **Látku** sme kupovali v obchode a **vzory** sme si kreslili samy. = We bought the fabric and drew our own patterns.",
     "t": "Bednarova xonim: **Látku** sme kupovali v obchode a **vzory** sme si kreslili samy. = Matoni doʻkondan sotib olardik, andozalarni esa oʻzimiz chizardik."
   },
+  "b1-u7-l14.latka-a-vzor.words": {
+    "en": [
+      "fabric",
+      "pattern"
+    ],
+    "t": [
+      "mato",
+      "andoza"
+    ]
+  },
   "b1-u7-l14.choice-v-sedemdesiatych-rokoch.question": {
     "en": "What was in fashion in the seventies?",
     "t": "Yetmishinchi yillarda nima modada edi?"
@@ -3217,6 +3287,16 @@
   "b1-u7-l16.nausnice-a-nahrdelnik.note": {
     "en": "Usually plural: **náušnice** (a pair); one is a náušnica.",
     "t": "Odatda koʻplikda: **náušnice** (bir juft sirgʻa); bittasi — náušnica."
+  },
+  "b1-u7-l16.nausnice-a-nahrdelnik.words": {
+    "en": [
+      "earrings",
+      "a necklace"
+    ],
+    "t": [
+      "sirgʻalar",
+      "marjon"
+    ]
   },
   "b1-u7-l16.naramok.en": {
     "en": "bracelet",

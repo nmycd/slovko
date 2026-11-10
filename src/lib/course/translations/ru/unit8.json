@@ -1070,6 +1070,16 @@
     "en": "With these two, “in” is **na**: na jar, na jeseň. Summer and winter take v: v lete, v zime.",
     "t": "«Весной» и «осенью» говорят с **na**: na jar, na jeseň. Летом и зимой — с v: v lete, v zime."
   },
+  "u8-rok.jar-a-jesen.words": {
+    "en": [
+      "spring",
+      "autumn"
+    ],
+    "t": [
+      "весна",
+      "осень"
+    ]
+  },
   "u8-rok.fill-tomas-ma-narodeniny-na.en": {
     "en": "Tomáš's birthday is in spring.",
     "t": "У Томаша день рождения весной."
@@ -1086,6 +1096,16 @@
     "en": "Týždeň má sedem **dní** (days, from deň). Rok má dvanásť **mesiacov**. From 5 up, nouns take a counting form, like päť rokov.",
     "t": "Týždeň má sedem **dní** (дней, от deň). Rok má dvanásť **mesiacov** (месяцев). Начиная с 5 существительные стоят в счётной форме, как и в русском: päť rokov — пять лет."
   },
+  "u8-rok.tyzden-a-mesiac.words": {
+    "en": [
+      "a week",
+      "a month"
+    ],
+    "t": [
+      "неделя",
+      "месяц"
+    ]
+  },
   "u8-rok.minuta-a-sekunda.en": {
     "en": "a minute and a second",
     "t": "минута и секунда"
@@ -1093,6 +1113,16 @@
   "u8-rok.minuta-a-sekunda.note": {
     "en": "Hodina má šesťdesiat **minút**. = An hour has sixty minutes.",
     "t": "Hodina má šesťdesiat **minút**. = В часе шестьдесят минут."
+  },
+  "u8-rok.minuta-a-sekunda.words": {
+    "en": [
+      "a minute",
+      "a second"
+    ],
+    "t": [
+      "минута",
+      "секунда"
+    ]
   },
   "u8-rok.match-jar.pairs": {
     "en": [

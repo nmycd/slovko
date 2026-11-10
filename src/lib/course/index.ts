@@ -5,7 +5,7 @@
 // ./written and what they say aloud in ./audio, both light to load (/api/tts imports
 // them alone); this module adds every language and the rest a course is played with.
 import type { DictionaryEntry } from "../dictionary";
-import { isReviewable, reviewItemId, type ReviewItem } from "../review/items";
+import { isReviewable, reviewItemId, reviewWords, type ReviewItem } from "../review/items";
 import { locales, type Locale } from "../i18n/locales";
 import { catalogs as a2Catalogs } from "./a2/catalogs";
 import { catalogs as b1Catalogs } from "./b1/catalogs";
@@ -233,7 +233,8 @@ function withGender(ex: Exercise): Exercise {
 
 /**
  * Gives each writing lesson its `wordPool`: the words taught on intro cards before it
- * (those word review takes too: up to three words, no lists), once each, on one timeline
+ * (those word review takes too, `reviewWords`: a card's word or set phrase, or each word of
+ * a card of several), once each, on one timeline
  * through the courses: called for each course in order, so A2's pools reach back into A1.
  * Words taught since the previous writing lesson are the lesson's own; older ones carry a
  * `weight`, fading strictly backward: a word taught in the d-th lesson before that
@@ -255,10 +256,12 @@ function wordPools(): (units: Unit[]) => Unit[] {
         if (lesson.kind !== "writing") {
           lessons++;
           for (const ex of lesson.exercises) {
-            if (ex.type !== "intro" || !isReviewable(ex.sk)) continue;
-            const sk = stripMarkup(ex.sk);
-            taught.delete(sk.toLowerCase()); // taught again: it counts from here
-            taught.set(sk.toLowerCase(), { word: { sk, en: stripMarkup(ex.en) }, at: lessons });
+            // A card of several words gives each of them (`IntroExercise.words`).
+            for (const taughtWord of reviewWords(ex)) {
+              const sk = stripMarkup(taughtWord.sk);
+              taught.delete(sk.toLowerCase()); // taught again: it counts from here
+              taught.set(sk.toLowerCase(), { word: { sk, en: stripMarkup(taughtWord.en) }, at: lessons });
+            }
           }
           return lesson;
         }
@@ -380,29 +383,29 @@ export const reviewDeck: () => ReviewItem[] = once(() => {
       unit.lessons.forEach((lesson, l) => {
         const pictures = lessonIllustrations(lesson.id);
         lesson.exercises.forEach((ex, i) => {
-          if (ex.type !== "intro" || !isReviewable(ex.sk)) return;
-          const id = reviewItemId(ex.sk);
-          const picture = pictures[ex.id];
-          const item = items.get(id);
-          if (item) {
-            if (!item.lessons.includes(lesson.id)) item.lessons.push(lesson.id);
-            item.picture ??= picture;
-            return;
-          }
-          const meaning = Object.fromEntries(
-            locales.map((locale) => {
-              const same = played(locale)[u].lessons[l].exercises[i];
-              return [locale, same.type === "intro" ? same.en : ex.en];
-            }),
-          ) as Record<Locale, string>;
-          const tags = lexicon[id];
-          items.set(id, {
-            id,
-            sk: stripMarkup(ex.sk),
-            meaning,
-            lessons: [lesson.id],
-            ...(picture && { picture }),
-            ...(tags && { tags }),
+          // A card's word or set phrase, or each word of a card of several (`reviewWords`):
+          // the card's picture goes with every one of them.
+          reviewWords(ex).forEach((word, w) => {
+            const id = reviewItemId(word.sk);
+            const picture = pictures[ex.id];
+            const item = items.get(id);
+            if (item) {
+              if (!item.lessons.includes(lesson.id)) item.lessons.push(lesson.id);
+              item.picture ??= picture;
+              return;
+            }
+            const meaning = Object.fromEntries(
+              locales.map((locale) => [locale, reviewWords(played(locale)[u].lessons[l].exercises[i])[w]?.en ?? word.en]),
+            ) as Record<Locale, string>;
+            const tags = lexicon[id];
+            items.set(id, {
+              id,
+              sk: stripMarkup(word.sk),
+              meaning,
+              lessons: [lesson.id],
+              ...(picture && { picture }),
+              ...(tags && { tags }),
+            });
           });
         });
       }),

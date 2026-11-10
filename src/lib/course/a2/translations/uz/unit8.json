@@ -129,6 +129,16 @@
     "en": "**spacák** is everyday Slovak; the neutral word is **spací vak**.",
     "t": "**spacák** — soʻzlashuv soʻzi; rasmiyroq soʻz — **spací vak**."
   },
+  "a2-u8-l1.spacak-a-karimatka.words": {
+    "en": [
+      "sleeping bag",
+      "sleeping mat"
+    ],
+    "t": [
+      "uyqu xaltasi",
+      "turistik gilamcha"
+    ]
+  },
   "a2-u8-l1.match-koncert.pairs": {
     "en": [
       "concert",
@@ -426,6 +436,16 @@
   "a2-u8-l3.dazdnik-a-prsiplast.note": {
     "en": "Both come from the rain: **dážď**, **pršať**. Warm things are **teplé veci**.",
     "t": "Ikkalasi ham yomgʻir soʻzidan: **dážď** (yomgʻir), **pršať** (yomgʻir yogʻmoq). Issiq kiyimlar — **teplé veci**."
+  },
+  "a2-u8-l3.dazdnik-a-prsiplast.words": {
+    "en": [
+      "umbrella",
+      "raincoat"
+    ],
+    "t": [
+      "soyabon",
+      "yomgʻirpoʻsh"
+    ]
   },
   "a2-u8-l3.match-ruksak.pairs": {
     "en": [
@@ -1043,6 +1063,18 @@
     "en": "Also **pop**, **punk** and **metal**. Slovak writes jazz as **džez**: džezový koncert.",
     "t": "Yana **pop**, **punk** va **metal**. Slovakchada jazz **džez** deb yoziladi: džezový koncert."
   },
+  "a2-u8-l5.rock-folk-dzez.words": {
+    "en": [
+      "rock (music)",
+      "folk (music)",
+      "jazz"
+    ],
+    "t": [
+      "rok",
+      "folk",
+      "jaz"
+    ]
+  },
   "a2-u8-l5.build-folk-nie-je.prompt": {
     "en": "Folk isn't my style.",
     "t": "Folk mening uslubim emas."
@@ -1615,6 +1647,16 @@
     "en": "**Hrmí.** = It's thundering. **Blýska sa.** = There's lightning. Together they make a **búrka**.",
     "t": "**Hrmí.** = Momaqaldiroq gumburlayapti. **Blýska sa.** = Chaqmoq chaqyapti. Ikkalasi birga — **búrka** (boʻron)."
   },
+  "a2-u8-l7.hrom-a-blesk.words": {
+    "en": [
+      "thunder",
+      "lightning"
+    ],
+    "t": [
+      "momaqaldiroq",
+      "chaqmoq"
+    ]
+  },
   "a2-u8-l7.fill-v-noci-hrmelo.en": {
     "en": "In the night there was thunder and lightning.",
     "t": "Kechasi momaqaldiroq gumburladi va chaqmoq chaqdi."
@@ -1801,6 +1843,16 @@
     "en": "**Svieti slnko.** = The sun is shining. **Prší**, there's rain: **dážď** (o daždi).",
     "t": "**Svieti slnko.** = Quyosh charaqlayapti. **Prší** — yomgʻir yogʻyapti, yomgʻirning oʻzi esa **dážď** (o daždi)."
   },
+  "a2-u8-l7.slnko-a-dazd.words": {
+    "en": [
+      "sun",
+      "rain"
+    ],
+    "t": [
+      "quyosh",
+      "yomgʻir"
+    ]
+  },
   "a2-u8-l7.sneh-a-mraz.en": {
     "en": "snow and frost",
     "t": "qor va ayoz"
@@ -1808,6 +1860,16 @@
   "a2-u8-l7.sneh-a-mraz.note": {
     "en": "**Sneží.** = It's snowing. **Mrzne.** = It's freezing. Emma still remembers January in Bratislava.",
     "t": "**Sneží.** = Qor yogʻyapti. **Mrzne.** = Ayoz boʻlyapti. Emma Bratislavadagi yanvarni hali ham eslaydi."
+  },
+  "a2-u8-l7.sneh-a-mraz.words": {
+    "en": [
+      "snow",
+      "frost"
+    ],
+    "t": [
+      "qor",
+      "ayoz"
+    ]
   },
   "a2-u8-l7.build-v-januari-casto.answers": {
     "en": [
@@ -1935,6 +1997,16 @@
   "a2-u8-l8.bunda-a-kabat.note": {
     "en": "A **bunda** is short and sporty; a **kabát** is long and warm, for winter.",
     "t": "**bunda** — kalta, sportcha; **kabát** — uzun va issiq, qish uchun."
+  },
+  "a2-u8-l8.bunda-a-kabat.words": {
+    "en": [
+      "jacket",
+      "coat"
+    ],
+    "t": [
+      "kurtka",
+      "palto"
+    ]
   },
   "a2-u8-l8.fill-vecer-bude-chladno.en": {
     "en": "It'll be chilly this evening. Put on a jacket!",
@@ -2093,6 +2165,16 @@
     "en": "One shoe: **topánka**. **Tenisky** are sports shoes. Socks are **ponožky**.",
     "t": "Bitta poy: **topánka**. **Tenisky** — sport poyabzali. Paypoq — **ponožky**."
   },
+  "a2-u8-l9.topanky-a-tenisky.words": {
+    "en": [
+      "shoes",
+      "trainers"
+    ],
+    "t": [
+      "poyabzal",
+      "krossovka"
+    ]
+  },
   "a2-u8-l9.sandale-a-cizmy.en": {
     "en": "sandals and boots",
     "t": "sandal va etik"
@@ -2100,6 +2182,16 @@
   "a2-u8-l9.sandale-a-cizmy.note": {
     "en": "**gumené čižmy** = rubber boots, good for a muddy festival.",
     "t": "**gumené čižmy** = rezina etik, loy festivalda ayni muddao."
+  },
+  "a2-u8-l9.sandale-a-cizmy.words": {
+    "en": [
+      "sandals",
+      "boots"
+    ],
+    "t": [
+      "sandal",
+      "etik"
+    ]
   },
   "a2-u8-l9.grammar-putting-clothes-shoes.title": {
     "en": "Putting on clothes and shoes",
@@ -2268,6 +2360,16 @@
   "a2-u8-l9.sako-a-kravata.note": {
     "en": "A whole suit is an **oblek**. Emma wears a **sako** to the office; Tomáš never wears a tie.",
     "t": "Toʻliq kostyum — **oblek**. Emma ofisga **sako** kiyadi; Tomash hech qachon galstuk taqmaydi."
+  },
+  "a2-u8-l9.sako-a-kravata.words": {
+    "en": [
+      "blazer",
+      "tie"
+    ],
+    "t": [
+      "pidjak",
+      "galstuk"
+    ]
   },
   "a2-u8-l9.fill-tomas-ma-na.en": {
     "en": "Tomáš is wearing a new suit.",
@@ -3222,6 +3324,16 @@
   "a2-u8-l13.kocka-a-figurka.note": {
     "en": "In the tent they play a board game, a **hra**: **Hoď kockou!** = Throw the dice! A square is a **políčko**, a six a **šestka**. To win: **vyhrať**.",
     "t": "Chodirda stol oʻyini — **hra** oʻynashyapti: **Hoď kockou!** = Zarni tashla! Katak — **políčko**, olti — **šestka**. Yutmoq — **vyhrať**."
+  },
+  "a2-u8-l13.kocka-a-figurka.words": {
+    "en": [
+      "dice",
+      "counter (in a game)"
+    ],
+    "t": [
+      "zar",
+      "fishka"
+    ]
   },
   "a2-u8-l13.fill-teraz-ty-emma.en": {
     "en": "Your turn, Emma. Throw the dice!",

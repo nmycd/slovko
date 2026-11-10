@@ -810,6 +810,16 @@
     "en": "Prvá **otázka**: Ktorá rieka tečie cez Bratislavu? (**tiecť** = to flow; Slovak rivers: Dunaj, the Danube, Váh, Hron…) Aká je **odpoveď**?",
     "t": "Prvá **otázka**: Ktorá rieka tečie cez Bratislavu? = Birinchi savol: Bratislavadan qaysi daryo oqib oʻtadi? (**tiecť** = oqmoq; Slovakiya daryolari: Dunaj — Dunay, Váh, Hron…) Aká je **odpoveď**? = Javob qanday?"
   },
+  "a2-u1-l4.otazka-a-odpoved.words": {
+    "en": [
+      "question",
+      "answer"
+    ],
+    "t": [
+      "savol",
+      "javob"
+    ]
+  },
   "a2-u1-l4.choice-ktora-rieka-tecie.question": {
     "en": "Mrs Horváthová reads the first question. What's the answer?",
     "t": "Horvatova xonim birinchi savolni oʻqiydi. Toʻgʻri javob qaysi?"
@@ -1160,9 +1170,29 @@
     "en": "Daniel je vtipný: rád rozpráva **vtipy** (jokes; one is a **vtip**; rozprávať = to tell, to talk).",
     "t": "Daniel je vtipný: rád rozpráva **vtipy**. = Daniel hazilkash: hazil aytishni yaxshi koʻradi. (bitta hazil — **vtip**; rozprávať = aytib bermoq, gapirmoq)"
   },
+  "a2-u1-l6.vtipny-a-priatelsky.words": {
+    "en": [
+      "funny",
+      "friendly"
+    ],
+    "t": [
+      "hazilkash",
+      "samimiy"
+    ]
+  },
   "a2-u1-l6.hanblivy-a-tichy.en": {
     "en": "shy and quiet",
     "t": "uyatchan va kamgap"
+  },
+  "a2-u1-l6.hanblivy-a-tichy.words": {
+    "en": [
+      "shy",
+      "quiet"
+    ],
+    "t": [
+      "uyatchan",
+      "kamgap"
+    ]
   },
   "a2-u1-l6.fill-kristina-je-trochu.en": {
     "en": "Kristína is a bit shy and quiet, but very clever.",
@@ -1196,6 +1226,16 @@
     "en": "hard-working and lazy",
     "t": "mehnatkash va dangasa"
   },
+  "a2-u1-l6.pracovity-a-lenivy.words": {
+    "en": [
+      "hard-working",
+      "lazy"
+    ],
+    "t": [
+      "mehnatkash",
+      "dangasa"
+    ]
+  },
   "a2-u1-l6.build-lucia-je-pracovita.prompt": {
     "en": "Lucia is hard-working, but Daniel is a bit lazy.",
     "t": "Lusiya mehnatkash, Daniel esa biroz dangasa."
@@ -1217,6 +1257,16 @@
   "a2-u1-l6.vlasy-a-oci.note": {
     "en": "Both are plural: Kristína má **krátke** (short) **kučeravé** (curly) vlasy a zelené oči. Also: **dlhé** (long), **svetlé** (fair), **tmavé** (dark) vlasy.",
     "t": "Slovakchada ikkalasi ham koʻplikda: Kristína má **krátke** (qisqa) **kučeravé** (jingalak) vlasy a zelené oči. = Kristinaning sochi qisqa va jingalak, koʻzlari yashil. Yana: **dlhé** (uzun), **svetlé** (och rangli), **tmavé** (toʻq rangli) vlasy."
+  },
+  "a2-u1-l6.vlasy-a-oci.words": {
+    "en": [
+      "hair",
+      "eyes"
+    ],
+    "t": [
+      "soch",
+      "koʻzlar"
+    ]
   },
   "a2-u1-l6.fill-kristina-ma-kratke.en": {
     "en": "Kristína has short curly hair and green eyes.",

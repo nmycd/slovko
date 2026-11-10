@@ -129,6 +129,16 @@
     "en": "**spacák** is everyday Slovak; the neutral word is **spací vak**.",
     "t": "**spacák** — разговорное слово, как наш «спальник»; нейтральное — **spací vak** (спальный мешок)."
   },
+  "a2-u8-l1.spacak-a-karimatka.words": {
+    "en": [
+      "sleeping bag",
+      "sleeping mat"
+    ],
+    "t": [
+      "спальник",
+      "туристический коврик"
+    ]
+  },
   "a2-u8-l1.match-koncert.pairs": {
     "en": [
       "concert",
@@ -426,6 +436,16 @@
   "a2-u8-l3.dazdnik-a-prsiplast.note": {
     "en": "Both come from the rain: **dážď**, **pršať**. Warm things are **teplé veci**.",
     "t": "Оба слова — от дождя: **dážď**, **pršať**. Тёплые вещи — **teplé veci**."
+  },
+  "a2-u8-l3.dazdnik-a-prsiplast.words": {
+    "en": [
+      "umbrella",
+      "raincoat"
+    ],
+    "t": [
+      "зонт",
+      "дождевик"
+    ]
   },
   "a2-u8-l3.match-ruksak.pairs": {
     "en": [
@@ -1045,6 +1065,18 @@
     "en": "Also **pop**, **punk** and **metal**. Slovak writes jazz as **džez**: džezový koncert.",
     "t": "Ещё **pop**, **punk** и **metal**. Джаз по-словацки пишется **džez**: džezový koncert."
   },
+  "a2-u8-l5.rock-folk-dzez.words": {
+    "en": [
+      "rock (music)",
+      "folk (music)",
+      "jazz"
+    ],
+    "t": [
+      "рок",
+      "фолк",
+      "джаз"
+    ]
+  },
   "a2-u8-l5.build-folk-nie-je.prompt": {
     "en": "Folk isn't my style.",
     "t": "Фолк — не мой стиль."
@@ -1617,6 +1649,16 @@
     "en": "**Hrmí.** = It's thundering. **Blýska sa.** = There's lightning. Together they make a **búrka**.",
     "t": "**Hrmí.** = Гремит гром. **Blýska sa.** = Сверкает молния. Вместе это **búrka** (гроза)."
   },
+  "a2-u8-l7.hrom-a-blesk.words": {
+    "en": [
+      "thunder",
+      "lightning"
+    ],
+    "t": [
+      "гром",
+      "молния"
+    ]
+  },
   "a2-u8-l7.fill-v-noci-hrmelo.en": {
     "en": "In the night there was thunder and lightning.",
     "t": "Ночью гремел гром и сверкала молния."
@@ -1803,6 +1845,16 @@
     "en": "**Svieti slnko.** = The sun is shining. **Prší**, there's rain: **dážď** (o daždi).",
     "t": "**Svieti slnko.** = Светит солнце. **Prší** — идёт дождь: **dážď** (o daždi)."
   },
+  "a2-u8-l7.slnko-a-dazd.words": {
+    "en": [
+      "sun",
+      "rain"
+    ],
+    "t": [
+      "солнце",
+      "дождь"
+    ]
+  },
   "a2-u8-l7.sneh-a-mraz.en": {
     "en": "snow and frost",
     "t": "снег и мороз"
@@ -1810,6 +1862,16 @@
   "a2-u8-l7.sneh-a-mraz.note": {
     "en": "**Sneží.** = It's snowing. **Mrzne.** = It's freezing. Emma still remembers January in Bratislava.",
     "t": "**Sneží.** = Идёт снег. **Mrzne.** = Морозит. Эмма до сих пор помнит январь в Братиславе."
+  },
+  "a2-u8-l7.sneh-a-mraz.words": {
+    "en": [
+      "snow",
+      "frost"
+    ],
+    "t": [
+      "снег",
+      "мороз"
+    ]
   },
   "a2-u8-l7.build-v-januari-casto.answers": {
     "en": [
@@ -1937,6 +1999,16 @@
   "a2-u8-l8.bunda-a-kabat.note": {
     "en": "A **bunda** is short and sporty; a **kabát** is long and warm, for winter.",
     "t": "**Bunda** — короткая, спортивная; **kabát** — длинный и тёплый, на зиму (и мужского рода, в отличие от «пальто»)."
+  },
+  "a2-u8-l8.bunda-a-kabat.words": {
+    "en": [
+      "jacket",
+      "coat"
+    ],
+    "t": [
+      "куртка",
+      "пальто"
+    ]
   },
   "a2-u8-l8.fill-vecer-bude-chladno.en": {
     "en": "It'll be chilly this evening. Put on a jacket!",
@@ -2095,6 +2167,16 @@
     "en": "One shoe: **topánka**. **Tenisky** are sports shoes. Socks are **ponožky**.",
     "t": "Один ботинок или туфля — **topánka**; topánky — это обувь вообще. **Tenisky** — спортивная обувь, кроссовки. Носки — **ponožky**."
   },
+  "a2-u8-l9.topanky-a-tenisky.words": {
+    "en": [
+      "shoes",
+      "trainers"
+    ],
+    "t": [
+      "ботинки",
+      "кроссовки"
+    ]
+  },
   "a2-u8-l9.sandale-a-cizmy.en": {
     "en": "sandals and boots",
     "t": "сандалии и сапоги"
@@ -2102,6 +2184,16 @@
   "a2-u8-l9.sandale-a-cizmy.note": {
     "en": "**gumené čižmy** = rubber boots, good for a muddy festival.",
     "t": "**gumené čižmy** = резиновые сапоги — то, что нужно на грязном фестивале."
+  },
+  "a2-u8-l9.sandale-a-cizmy.words": {
+    "en": [
+      "sandals",
+      "boots"
+    ],
+    "t": [
+      "сандалии",
+      "сапоги"
+    ]
   },
   "a2-u8-l9.grammar-putting-clothes-shoes.title": {
     "en": "Putting on clothes and shoes",
@@ -2270,6 +2362,16 @@
   "a2-u8-l9.sako-a-kravata.note": {
     "en": "A whole suit is an **oblek**. Emma wears a **sako** to the office; Tomáš never wears a tie.",
     "t": "Весь костюм — **oblek**. Эмма ходит в офис в пиджаке (**sako**), а Томаш никогда не носит галстук."
+  },
+  "a2-u8-l9.sako-a-kravata.words": {
+    "en": [
+      "blazer",
+      "tie"
+    ],
+    "t": [
+      "пиджак",
+      "галстук"
+    ]
   },
   "a2-u8-l9.fill-tomas-ma-na.en": {
     "en": "Tomáš is wearing a new suit.",
@@ -3225,6 +3327,16 @@
   "a2-u8-l13.kocka-a-figurka.note": {
     "en": "In the tent they play a board game, a **hra**: **Hoď kockou!** = Throw the dice! A square is a **políčko**, a six a **šestka**. To win: **vyhrať**.",
     "t": "В палатке играют в настольную игру — **hra**: **Hoď kockou!** = Бросай кубик! Клетка на поле — **políčko**, шестёрка — **šestka**. Выиграть — **vyhrať**."
+  },
+  "a2-u8-l13.kocka-a-figurka.words": {
+    "en": [
+      "dice",
+      "counter (in a game)"
+    ],
+    "t": [
+      "кубик",
+      "фишка"
+    ]
   },
   "a2-u8-l13.fill-teraz-ty-emma.en": {
     "en": "Your turn, Emma. Throw the dice!",

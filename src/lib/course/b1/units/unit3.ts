@@ -68,6 +68,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "prať a žehliť",
           en: "to do the washing and the ironing",
+          words: [
+            { sk: "prať", en: "to do the washing" },
+            { sk: "žehliť", en: "to do the ironing" },
+          ],
           note: "**Prať** goes periem, perieš, perie… perú; past pral. **Žehliť** goes like robiť: žehlím, žehlíš.",
         },
         {
@@ -403,6 +407,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "hosť a hostiteľ",
           en: "guest and host",
+          words: [
+            { sk: "hosť", en: "guest" },
+            { sk: "hostiteľ", en: "host" },
+          ],
           note: "**hosť** has the plural **hostia**, and **hostí** as the object: Čakáme hostí. A woman who invites is a **hostiteľka**.",
         },
         {
@@ -753,6 +761,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "sused a susedka",
           en: "neighbours (a man and a woman)",
+          words: [
+            { sk: "sused", en: "neighbour (a man)" },
+            { sk: "susedka", en: "neighbour (a woman)" },
+          ],
           note: "The plural is **susedia**, and **susedov** as the object: Nechceme zobudiť susedov.",
         },
         {
@@ -1435,6 +1447,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "kedysi a dnes",
           en: "in the old days and today",
+          words: [
+            { sk: "kedysi", en: "in the old days" },
+            { sk: "dnes", en: "today" },
+          ],
           note: "**kedysi** = once, in the past; **inak** = differently. More formal: **v minulosti**, **v súčasnosti** (at present), **v budúcnosti** (in the future).",
         },
         {
@@ -3113,6 +3129,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "olympiáda a medaila",
           en: "the Olympics and a medal",
+          words: [
+            { sk: "olympiáda", en: "the Olympics" },
+            { sk: "medaila", en: "a medal" },
+          ],
           note: "**zlatá medaila** = a gold medal. Other big competitions: the **majstrovstvá sveta** (world championship), and at the end, the **finále**.",
         },
         {
@@ -3478,6 +3498,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "slušný a zdvorilý",
           en: "polite and courteous",
+          words: [
+            { sk: "slušný", en: "polite" },
+            { sk: "zdvorilý", en: "courteous" },
+          ],
           note: "**slušný** also means decent: slušný človek. The opposites: **neslušný**, **nezdvorilý**. How you behave: slušne.",
         },
         {
@@ -3699,6 +3723,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "tykať a vykať",
           en: "to say ty and to say vy",
+          words: [
+            { sk: "tykať", en: "to say ty" },
+            { sk: "vykať", en: "to say vy" },
+          ],
           note: "Who offers **tykanie** (saying ty)? The older to the younger, a woman to a man, the boss to the staff. **Môžeme si tykať?**",
         },
         {

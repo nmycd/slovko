@@ -91,6 +91,18 @@
     "en": "Many country names end in -sko or -cko. From Germany: z Nemecka.",
     "t": "Koʻp davlat nomlari -sko yoki -cko bilan tugaydi. Germaniyadan: z Nemecka."
   },
+  "u2-l1.nemecko-taliansko-polsko.words": {
+    "en": [
+      "Germany",
+      "Italy",
+      "Poland"
+    ],
+    "t": [
+      "Germaniya",
+      "Italiya",
+      "Polsha"
+    ]
+  },
   "u2-l1.match-slovensko.pairs": {
     "en": [
       "Slovakia",
@@ -164,6 +176,16 @@
   "u2-l1.slovak-slovenka.note": {
     "en": "Women's forms end in **-ka**: Sloven**ka**, Nem**ka** (German), Talian**ka** (Italian). Men's: Slovák, Nemec, Talian.",
     "t": "Ayollar shakli **-ka** bilan tugaydi: Sloven**ka**, Nem**ka** (nemis), Talian**ka** (italyan). Erkaklar shakli: Slovák, Nemec, Talian."
+  },
+  "u2-l1.slovak-slovenka.words": {
+    "en": [
+      "a Slovak man",
+      "a Slovak woman"
+    ],
+    "t": [
+      "slovak erkak",
+      "slovak ayol"
+    ]
   },
   "u2-l1.match-slovak.pairs": {
     "en": [
@@ -1682,9 +1704,41 @@
     "en": "Zero is **nula**. “One” matches the noun's gender: jeden mobil, jedn**a** izba, jedn**o** auto.",
     "t": "Nol — **nula**. «Bir» soʻzi otning jinsiga moslashadi: jeden mobil (erkak jinsi), jedn**a** izba (ayol jinsi), jedn**o** auto (oʻrta jins)."
   },
+  "u2-l6.jeden-dva-tri.words": {
+    "en": [
+      "one",
+      "two",
+      "three",
+      "four",
+      "five"
+    ],
+    "t": [
+      "bir",
+      "ikki",
+      "uch",
+      "toʻrt",
+      "besh"
+    ]
+  },
   "u2-l6.sest-sedem-osem.en": {
     "en": "six, seven, eight, nine, ten",
     "t": "olti, yetti, sakkiz, toʻqqiz, oʻn"
+  },
+  "u2-l6.sest-sedem-osem.words": {
+    "en": [
+      "six",
+      "seven",
+      "eight",
+      "nine",
+      "ten"
+    ],
+    "t": [
+      "olti",
+      "yetti",
+      "sakkiz",
+      "toʻqqiz",
+      "oʻn"
+    ]
   },
   "u2-l6.match-dva.pairs": {
     "en": [
@@ -1726,6 +1780,18 @@
     "en": "11–19 end in **-násť**: **štr**násť (14, a short form of štyri), pätnásť, šestnásť, sedemnásť, osemnásť, devätnásť.",
     "t": "11–19 **-násť** bilan tugaydi: **štr**násť (14, štyri soʻzining qisqa shakli), pätnásť, šestnásť, sedemnásť, osemnásť, devätnásť."
   },
+  "u2-l6.jedenast-dvanast-trinast.words": {
+    "en": [
+      "eleven",
+      "twelve",
+      "thirteen"
+    ],
+    "t": [
+      "oʻn bir",
+      "oʻn ikki",
+      "oʻn uch"
+    ]
+  },
   "u2-l6.dvadsat-tridsat-styridsat.en": {
     "en": "twenty, thirty, forty",
     "t": "yigirma, oʻttiz, qirq"
@@ -1733,6 +1799,18 @@
   "u2-l6.dvadsat-tridsat-styridsat.note": {
     "en": "From 50 on, tens end in **-desiat**: päťdesiat, šesťdesiat, sedemdesiat… And 100 is **sto**.",
     "t": "Ellikdan boshlab oʻnliklar **-desiat** bilan tugaydi: päťdesiat, šesťdesiat, sedemdesiat… 100 esa **sto**."
+  },
+  "u2-l6.dvadsat-tridsat-styridsat.words": {
+    "en": [
+      "twenty",
+      "thirty",
+      "forty"
+    ],
+    "t": [
+      "yigirma",
+      "oʻttiz",
+      "qirq"
+    ]
   },
   "u2-l6.match-jedenast.pairs": {
     "en": [
@@ -1803,6 +1881,18 @@
   "u2-l6.prvy-druhy-treti.note": {
     "en": "Words for order end in **-ý** or **-í**: prvý, druhý, tretí, štvrtý, piaty.",
     "t": "Tartib sonlar (oʻzbekchadagi -inchi kabi) **-ý** yoki **-í** bilan tugaydi: prvý, druhý, tretí, štvrtý, piaty."
+  },
+  "u2-l6.prvy-druhy-treti.words": {
+    "en": [
+      "first",
+      "second",
+      "third"
+    ],
+    "t": [
+      "birinchi",
+      "ikkinchi",
+      "uchinchi"
+    ]
   },
   "u2-l6.choice-second.question": {
     "en": "What does “druhý” mean?",

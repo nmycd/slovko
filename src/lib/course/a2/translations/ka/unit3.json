@@ -189,6 +189,16 @@
     "en": "Lucia is showing Emma photos of her family. Formally they're **stará mama** and **starý otec**, together the **starí rodičia** (grandparents). Babka Helena, Lucia's dad's mum, lives with the family.",
     "t": "ლუცია ემას ოჯახის ფოტოებს აჩვენებს. ოფიციალურად ისინი არიან **stará mama** და **starý otec**, ერთად კი **starí rodičia** (ბებია-ბაბუა). ბებია ჰელენა, ლუციას მამის დედა, ოჯახთან ერთად ცხოვრობს."
   },
+  "a2-u3-rodina.babka-a-dedko.words": {
+    "en": [
+      "grandma",
+      "grandpa"
+    ],
+    "t": [
+      "ბებია",
+      "ბაბუა"
+    ]
+  },
   "a2-u3-rodina.ujo-a-teta.en": {
     "en": "uncle and aunt",
     "t": "ბიძა და დეიდა, მამიდა"
@@ -196,6 +206,16 @@
   "a2-u3-rodina.ujo-a-teta.note": {
     "en": "Ujo Pavol is Lucia's mum's brother, and teta Mirka is his wife. A dad's brother is properly **strýko**, but many Slovaks say ujo for both.",
     "t": "ბიძა პავოლი ლუციას დედის ძმაა, ბიცოლა მირკა კი მისი ცოლი: teta დეიდაც არის, მამიდაც და ბიცოლაც. მამის ძმას სწორად **strýko** ჰქვია, მაგრამ ბევრი სლოვაკი ორივეს ujo-ს ეძახის, როგორც ქართველი — ბიძას."
+  },
+  "a2-u3-rodina.ujo-a-teta.words": {
+    "en": [
+      "uncle",
+      "aunt"
+    ],
+    "t": [
+      "ბიძა",
+      "დეიდა, მამიდა"
+    ]
   },
   "a2-u3-rodina.match-babka.pairs": {
     "en": [
@@ -229,6 +249,16 @@
     "en": "Samko, the son of ujo Pavol and teta Mirka, is Lucia's **bratranec**. He's eight.",
     "t": "სამკო, ბიძა პავოლისა და ბიცოლა მირკას ვაჟი, ლუციას **bratranec**-ია. რვა წლისაა. ქართული ამბობს, ვისი შვილია (ბიძაშვილი, დეიდაშვილი, მამიდაშვილი), სლოვაკური კი — ბიჭია თუ გოგო: bratranec, sesternica."
   },
+  "a2-u3-rodina.bratranec-a-sesternica.words": {
+    "en": [
+      "cousin (a boy)",
+      "cousin (a girl)"
+    ],
+    "t": [
+      "ბიძაშვილი, დეიდაშვილი (ბიჭი)",
+      "ბიძაშვილი, დეიდაშვილი (გოგო)"
+    ]
+  },
   "a2-u3-rodina.fill-samko-je-luciin.en": {
     "en": "Samko is Lucia's cousin.",
     "t": "სამკო ლუციას ბიძაშვილია."
@@ -245,6 +275,16 @@
     "en": "Lucia is babka Helena's **vnučka**, and Marek is her **vnuk**. Grandchildren together: **vnúčatá**.",
     "t": "ლუცია ბებია ჰელენას **vnučka**-ა, მარეკი კი მისი **vnuk**: სლოვაკურში ბიჭი და გოგო შვილიშვილი სხვადასხვა სიტყვაა. ყველა შვილიშვილი ერთად: **vnúčatá**."
   },
+  "a2-u3-rodina.vnuk-a-vnucka.words": {
+    "en": [
+      "grandson",
+      "granddaughter"
+    ],
+    "t": [
+      "შვილიშვილი (ბიჭი)",
+      "შვილიშვილი (გოგო)"
+    ]
+  },
   "a2-u3-rodina.synovec-a-neter.en": {
     "en": "nephew and niece",
     "t": "ძმისშვილი, დისშვილი (ბიჭი და გოგო)"
@@ -252,6 +292,16 @@
   "a2-u3-rodina.synovec-a-neter.note": {
     "en": "To ujo Pavol, Lucia is a **neter**. To Lucia's mum, Samko is a **synovec**.",
     "t": "ბიძა პავოლისთვის ლუცია **neter**-ია (დისშვილი, გოგო). ლუციას დედისთვის სამკო **synovec**-ია (ძმისშვილი, ბიჭი)."
+  },
+  "a2-u3-rodina.synovec-a-neter.words": {
+    "en": [
+      "nephew",
+      "niece"
+    ],
+    "t": [
+      "ძმისშვილი, დისშვილი (ბიჭი)",
+      "ძმისშვილი, დისშვილი (გოგო)"
+    ]
   },
   "a2-u3-rodina.choice-kto-je-samko-mame.question": {
     "en": "Samko is the son of Lucia's mum's brother. What is he to Lucia's mum?",
@@ -311,6 +361,18 @@
   "a2-u3-rodina.matka-mama-mamka.note": {
     "en": "**Matka** is formal, for forms and the news; at home it's **mama** or **mamka**. Dad is **otec**, and daddy **ocko**.",
     "t": "**Matka** ოფიციალური სიტყვაა, ფორმებისა და ახალი ამბებისთვის; სახლში ამბობენ **mama** ან **mamka** (დედიკო). მამა არის **otec**, მამიკო კი **ocko**."
+  },
+  "a2-u3-rodina.matka-mama-mamka.words": {
+    "en": [
+      "mother",
+      "mum",
+      "mummy"
+    ],
+    "t": [
+      "დედა (ოფიციალურად)",
+      "დედა",
+      "დედიკო"
+    ]
   },
   "a2-u3-rodina.choice-formal-matka.question": {
     "en": "Lucia is filling in a form. Which word for “mother” does the form use?",
@@ -525,6 +587,16 @@
   "a2-u3-povaha.vazny-a-vtipny.note": {
     "en": "Ujo Pavol is never **vážny**: he's vtipný and tells jokes all evening. **Taký, taká, také** = so, such: Prečo si dnes taký vážny?",
     "t": "ბიძა პავოლი არასდროს არის **vážny**: ის vtipný-ია და მთელი საღამო ხუმრობს. **Taký, taká, také** = ასეთი: Prečo si dnes taký vážny? (დღეს რატომ ხარ ასეთი სერიოზული?)"
+  },
+  "a2-u3-povaha.vazny-a-vtipny.words": {
+    "en": [
+      "serious",
+      "funny"
+    ],
+    "t": [
+      "სერიოზული",
+      "იუმორიანი"
+    ]
   },
   "a2-u3-povaha.smiat-sa.en": {
     "en": "to laugh",
@@ -939,6 +1011,16 @@
     "en": "Emma and Lucia are buying presents. Lucia's mum loves **detektívky**, babka likes **romány**, and Dad likes **ľudová hudba**, folk music.",
     "t": "ემა და ლუცია საჩუქრებს ყიდულობენ. ლუციას დედას **detektívky** (დეტექტივები) უყვარს, ბებიას — **romány** (რომანები), მამას კი **ľudová hudba**, ხალხური მუსიკა."
   },
+  "a2-u3-darceky.roman-a-detektivka.words": {
+    "en": [
+      "a novel",
+      "a detective story"
+    ],
+    "t": [
+      "რომანი",
+      "დეტექტივი"
+    ]
+  },
   "a2-u3-darceky.fill-ten-roman-je-pre.en": {
     "en": "That novel is for Grandma.",
     "t": "ეს რომანი ბებიისთვისაა."
@@ -954,6 +1036,16 @@
   "a2-u3-darceky.sal-a-rukavice.note": {
     "en": "Shopping is a **nákup**. Gloves come in pairs, so you mostly say **rukavice** (one glove is a rukavica). Warm slippers are **teplé papuče**.",
     "t": "საყიდლები არის **nákup**. ხელთათმანი წყვილად მოდის, ამიტომ ძირითადად ამბობენ **rukavice** (ერთი ხელთათმანი — rukavica). თბილი ჩუსტები — **teplé papuče**."
+  },
+  "a2-u3-darceky.sal-a-rukavice.words": {
+    "en": [
+      "a scarf",
+      "gloves"
+    ],
+    "t": [
+      "შარფი",
+      "ხელთათმანები"
+    ]
   },
   "a2-u3-darceky.fill-emma-a-lucia-idu-na.en": {
     "en": "Emma and Lucia are going shopping.",
@@ -3506,6 +3598,16 @@
   "a2-u3-pocity.stastny-a-nestastny.note": {
     "en": "Emma is **šťastná**: there was a present for her under the Šimkos' tree too.",
     "t": "ემა **šťastná** არის, ბედნიერი: შიმკოების ნაძვის ხის ქვეშ მისთვისაც იყო საჩუქარი."
+  },
+  "a2-u3-pocity.stastny-a-nestastny.words": {
+    "en": [
+      "happy",
+      "unhappy"
+    ],
+    "t": [
+      "ბედნიერი",
+      "უბედური"
+    ]
   },
   "a2-u3-pocity.fill-emma-je-stastna.en": {
     "en": "Emma is very happy.",

@@ -129,6 +129,16 @@
     "en": "**spacák** is everyday Slovak; the neutral word is **spací vak**.",
     "t": "**spacák** სასაუბრო სიტყვაა; ნეიტრალური სიტყვაა **spací vak**. ტურისტულ ხალიჩას (karimatka) ქართულადაც სასაუბროდ „კარემატს“ ეძახიან."
   },
+  "a2-u8-l1.spacak-a-karimatka.words": {
+    "en": [
+      "sleeping bag",
+      "sleeping mat"
+    ],
+    "t": [
+      "საძილე ტომარა",
+      "ტურისტული ხალიჩა"
+    ]
+  },
   "a2-u8-l1.match-koncert.pairs": {
     "en": [
       "concert",
@@ -425,6 +435,16 @@
   "a2-u8-l3.dazdnik-a-prsiplast.note": {
     "en": "Both come from the rain: **dážď**, **pršať**. Warm things are **teplé veci**.",
     "t": "როგორც ქართული „საწვიმარი“, ორივე წვიმიდან მოდის: **dážď** (წვიმა), **pršať** (წვიმს). თბილი ნივთები არის **teplé veci**."
+  },
+  "a2-u8-l3.dazdnik-a-prsiplast.words": {
+    "en": [
+      "umbrella",
+      "raincoat"
+    ],
+    "t": [
+      "ქოლგა",
+      "საწვიმარი"
+    ]
   },
   "a2-u8-l3.match-ruksak.pairs": {
     "en": [
@@ -1041,6 +1061,18 @@
     "en": "Also **pop**, **punk** and **metal**. Slovak writes jazz as **džez**: džezový koncert.",
     "t": "ასევე **pop**, **punk** და **metal**. ჯაზს სლოვაკურად წერენ **džez**: džezový koncert."
   },
+  "a2-u8-l5.rock-folk-dzez.words": {
+    "en": [
+      "rock (music)",
+      "folk (music)",
+      "jazz"
+    ],
+    "t": [
+      "როკი",
+      "ფოლკი",
+      "ჯაზი"
+    ]
+  },
   "a2-u8-l5.build-folk-nie-je.prompt": {
     "en": "Folk isn't my style.",
     "t": "ფოლკი ჩემი სტილი არ არის."
@@ -1613,6 +1645,16 @@
     "en": "**Hrmí.** = It's thundering. **Blýska sa.** = There's lightning. Together they make a **búrka**.",
     "t": "**Hrmí.** = ქუხს. **Blýska sa.** = ელავს. ერთად კი ეს **búrka**-ა (ჭექა-ქუხილი)."
   },
+  "a2-u8-l7.hrom-a-blesk.words": {
+    "en": [
+      "thunder",
+      "lightning"
+    ],
+    "t": [
+      "ქუხილი",
+      "ელვა"
+    ]
+  },
   "a2-u8-l7.fill-v-noci-hrmelo.en": {
     "en": "In the night there was thunder and lightning.",
     "t": "ღამით ქუხდა და ელავდა."
@@ -1799,6 +1841,16 @@
     "en": "**Svieti slnko.** = The sun is shining. **Prší**, there's rain: **dážď** (o daždi).",
     "t": "**Svieti slnko.** = მზე ანათებს. **Prší** = წვიმს, წვიმა კი არის **dážď** (o daždi)."
   },
+  "a2-u8-l7.slnko-a-dazd.words": {
+    "en": [
+      "sun",
+      "rain"
+    ],
+    "t": [
+      "მზე",
+      "წვიმა"
+    ]
+  },
   "a2-u8-l7.sneh-a-mraz.en": {
     "en": "snow and frost",
     "t": "თოვლი და ყინვა"
@@ -1806,6 +1858,16 @@
   "a2-u8-l7.sneh-a-mraz.note": {
     "en": "**Sneží.** = It's snowing. **Mrzne.** = It's freezing. Emma still remembers January in Bratislava.",
     "t": "**Sneží.** = თოვს. **Mrzne.** = ყინავს. ემას ჯერ კიდევ ახსოვს იანვარი ბრატისლავაში."
+  },
+  "a2-u8-l7.sneh-a-mraz.words": {
+    "en": [
+      "snow",
+      "frost"
+    ],
+    "t": [
+      "თოვლი",
+      "ყინვა"
+    ]
   },
   "a2-u8-l7.build-v-januari-casto.answers": {
     "en": [
@@ -1932,6 +1994,16 @@
   "a2-u8-l8.bunda-a-kabat.note": {
     "en": "A **bunda** is short and sporty; a **kabát** is long and warm, for winter.",
     "t": "**bunda** მოკლე და სპორტულია; **kabát** გრძელი და თბილია, ზამთრისთვის."
+  },
+  "a2-u8-l8.bunda-a-kabat.words": {
+    "en": [
+      "jacket",
+      "coat"
+    ],
+    "t": [
+      "ქურთუკი",
+      "პალტო"
+    ]
   },
   "a2-u8-l8.fill-vecer-bude-chladno.en": {
     "en": "It'll be chilly this evening. Put on a jacket!",
@@ -2090,6 +2162,16 @@
     "en": "One shoe: **topánka**. **Tenisky** are sports shoes. Socks are **ponožky**.",
     "t": "ერთი ფეხსაცმელი: **topánka**. **Tenisky** სპორტული ფეხსაცმელია. წინდები არის **ponožky**."
   },
+  "a2-u8-l9.topanky-a-tenisky.words": {
+    "en": [
+      "shoes",
+      "trainers"
+    ],
+    "t": [
+      "ფეხსაცმელი",
+      "კედები"
+    ]
+  },
   "a2-u8-l9.sandale-a-cizmy.en": {
     "en": "sandals and boots",
     "t": "სანდლები და ჩექმები"
@@ -2097,6 +2179,16 @@
   "a2-u8-l9.sandale-a-cizmy.note": {
     "en": "**gumené čižmy** = rubber boots, good for a muddy festival.",
     "t": "**gumené čižmy** = რეზინის ჩექმები, კარგია ტალახიანი ფესტივალისთვის."
+  },
+  "a2-u8-l9.sandale-a-cizmy.words": {
+    "en": [
+      "sandals",
+      "boots"
+    ],
+    "t": [
+      "სანდლები",
+      "ჩექმები"
+    ]
   },
   "a2-u8-l9.grammar-putting-clothes-shoes.title": {
     "en": "Putting on clothes and shoes",
@@ -2265,6 +2357,16 @@
   "a2-u8-l9.sako-a-kravata.note": {
     "en": "A whole suit is an **oblek**. Emma wears a **sako** to the office; Tomáš never wears a tie.",
     "t": "მთლიანი კოსტიუმი არის **oblek**. ემა ოფისში **sako**-ს (პიჯაკს) ატარებს; ტომაში ჰალსტუხს არასდროს იკეთებს."
+  },
+  "a2-u8-l9.sako-a-kravata.words": {
+    "en": [
+      "blazer",
+      "tie"
+    ],
+    "t": [
+      "პიჯაკი",
+      "ჰალსტუხი"
+    ]
   },
   "a2-u8-l9.fill-tomas-ma-na.en": {
     "en": "Tomáš is wearing a new suit.",
@@ -3218,6 +3320,16 @@
   "a2-u8-l13.kocka-a-figurka.note": {
     "en": "In the tent they play a board game, a **hra**: **Hoď kockou!** = Throw the dice! A square is a **políčko**, a six a **šestka**. To win: **vyhrať**.",
     "t": "კარავში სამაგიდო თამაშს (**hra**) თამაშობენ: **Hoď kockou!** = კამათელი გააგორე! უჯრა არის **políčko**, ექვსიანი — **šestka**. მოგება: **vyhrať**."
+  },
+  "a2-u8-l13.kocka-a-figurka.words": {
+    "en": [
+      "dice",
+      "counter (in a game)"
+    ],
+    "t": [
+      "კამათელი",
+      "ფიგურა"
+    ]
   },
   "a2-u8-l13.fill-teraz-ty-emma.en": {
     "en": "Your turn, Emma. Throw the dice!",

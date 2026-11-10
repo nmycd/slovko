@@ -167,6 +167,16 @@
     "en": "The **rektor** heads a university, the **dekan** a faculty (fakulta). The dean's deputy is a **prodekan**.",
     "t": "**rektor** universitetni, **dekan** esa fakultetni (fakulta) boshqaradi. Dekan oʻrinbosari — **prodekan**."
   },
+  "b1-u1-l1.rektor-a-dekan.words": {
+    "en": [
+      "rector",
+      "dean"
+    ],
+    "t": [
+      "rektor",
+      "dekan"
+    ]
+  },
   "b1-u1-l1.prihovor.en": {
     "en": "(short) speech",
     "t": "(qisqa) nutq"
@@ -940,6 +950,16 @@
   "b1-u1-l5.bakalar-a-magister.note": {
     "en": "**Bc.** = bakalár, **Mgr.** = magister, **Ing.** = inžinier (technical subjects and economics) all go before the name; **PhD.** goes after it. University teachers, who also do research (**výskum**): **doc.** (docent), **prof.** (profesor).",
     "t": "**Bc.** = bakalár (bakalavr), **Mgr.** = magister (magistr), **Ing.** = inžinier (muhandis; texnika fanlari va iqtisodiyot) — bularning hammasi ismdan oldin yoziladi; **PhD.** esa ismdan keyin. Ilmiy tadqiqot (**výskum**) bilan ham shugʻullanadigan universitet oʻqituvchilari: **doc.** (docent — dotsent), **prof.** (profesor — professor)."
+  },
+  "b1-u1-l5.bakalar-a-magister.words": {
+    "en": [
+      "bachelor",
+      "master"
+    ],
+    "t": [
+      "bakalavr",
+      "magistr"
+    ]
   },
   "b1-u1-l5.choice-emma-ziska-titul.question": {
     "en": "Emma is in the last year of her bachelor's in economics. Which title will she get in July?",

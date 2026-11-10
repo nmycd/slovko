@@ -1066,6 +1066,16 @@
     "en": "With these two, “in” is **na**: na jar, na jeseň. Summer and winter take v: v lete, v zime.",
     "t": "Bu ikkisi bilan «…da» — **na**: na jar (bahorda), na jeseň (kuzda). Yoz va qish v bilan keladi: v lete (yozda), v zime (qishda)."
   },
+  "u8-rok.jar-a-jesen.words": {
+    "en": [
+      "spring",
+      "autumn"
+    ],
+    "t": [
+      "bahor",
+      "kuz"
+    ]
+  },
   "u8-rok.fill-tomas-ma-narodeniny-na.en": {
     "en": "Tomáš's birthday is in spring.",
     "t": "Tomashning tugʻilgan kuni bahorda."
@@ -1082,6 +1092,16 @@
     "en": "Týždeň má sedem **dní** (days, from deň). Rok má dvanásť **mesiacov**. From 5 up, nouns take a counting form, like päť rokov.",
     "t": "Týždeň má sedem **dní**. = Haftada yetti kun bor (dní — deň «kun» soʻzidan). Rok má dvanásť **mesiacov**. = Yilda oʻn ikki oy bor. 5 dan boshlab otlar maxsus sanash shaklini oladi, päť rokov kabi."
   },
+  "u8-rok.tyzden-a-mesiac.words": {
+    "en": [
+      "a week",
+      "a month"
+    ],
+    "t": [
+      "hafta",
+      "oy"
+    ]
+  },
   "u8-rok.minuta-a-sekunda.en": {
     "en": "a minute and a second",
     "t": "daqiqa va soniya"
@@ -1089,6 +1109,16 @@
   "u8-rok.minuta-a-sekunda.note": {
     "en": "Hodina má šesťdesiat **minút**. = An hour has sixty minutes.",
     "t": "Hodina má šesťdesiat **minút**. = Bir soatda oltmish daqiqa bor."
+  },
+  "u8-rok.minuta-a-sekunda.words": {
+    "en": [
+      "a minute",
+      "a second"
+    ],
+    "t": [
+      "daqiqa",
+      "soniya"
+    ]
   },
   "u8-rok.match-jar.pairs": {
     "en": [

@@ -63,6 +63,10 @@ export const unit2: Unit = {
           type: "intro",
           sk: "kresliť a fotografovať",
           en: "to draw and to take photos",
+          words: [
+            { sk: "kresliť", en: "to draw" },
+            { sk: "fotografovať", en: "to take photos" },
+          ],
           note: "kreslím, kreslíš… like robiť; fotografujem, like študovať. A photo is a **fotografia**, or a **fotka** for short.",
         },
         {
@@ -226,6 +230,10 @@ export const unit2: Unit = {
           type: "intro",
           sk: "plaváreň a sauna",
           en: "swimming pool and sauna",
+          words: [
+            { sk: "plaváreň", en: "swimming pool" },
+            { sk: "sauna", en: "sauna" },
+          ],
           note: "An indoor pool is a **plaváreň**: ideme na plaváreň, sme na plavárni. A place with a pool, a sauna and massages is a **relaxačné centrum**.",
         },
         {
@@ -806,6 +814,10 @@ export const unit2: Unit = {
           type: "intro",
           sk: "plavec, plavkyňa",
           en: "swimmer (a man, a woman)",
+          words: [
+            { sk: "plavec", en: "swimmer (a man)" },
+            { sk: "plavkyňa", en: "swimmer (a woman)" },
+          ],
           note: "From plávať. Also **športovec, športovkyňa** (sportsman, sportswoman), **lyžiar, lyžiarka** (skier) and **tenista, tenistka** (tennis player). **výborný** = excellent.",
         },
         {
@@ -1782,6 +1794,10 @@ export const unit2: Unit = {
           type: "intro",
           sk: "šach a karty",
           en: "chess and cards",
+          words: [
+            { sk: "šach", en: "chess" },
+            { sk: "karty", en: "cards" },
+          ],
           note: "hrať šach, hrať karty: no na, like futbal. Šach som nehral **už dávno**. = I haven't played chess for ages.",
         },
         {

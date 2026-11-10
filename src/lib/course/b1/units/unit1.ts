@@ -145,6 +145,10 @@ export const unit1: Unit = {
           type: "intro",
           sk: "rektor a dekan",
           en: "rector and dean",
+          words: [
+            { sk: "rektor", en: "rector" },
+            { sk: "dekan", en: "dean" },
+          ],
           otherGender: { sk: "rektorka a dekanka", gender: "f" },
           note: "The **rektor** heads a university, the **dekan** a faculty (fakulta). The dean's deputy is a **prodekan**.",
         },
@@ -805,6 +809,10 @@ export const unit1: Unit = {
           type: "intro",
           sk: "bakalár a magister",
           en: "bachelor and master",
+          words: [
+            { sk: "bakalár", en: "bachelor" },
+            { sk: "magister", en: "master" },
+          ],
           note: "**Bc.** = bakalár, **Mgr.** = magister, **Ing.** = inžinier (technical subjects and economics) all go before the name; **PhD.** goes after it. University teachers, who also do research (**výskum**): **doc.** (docent), **prof.** (profesor).",
         },
         {

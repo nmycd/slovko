@@ -23,7 +23,7 @@ import {
   type Field,
 } from "../src/lib/course/translatable";
 import type { Exercise, Lesson, Unit } from "../src/lib/course/types";
-import { isReviewable, reviewItemId } from "../src/lib/review/items";
+import { isReviewable, reviewItemId, reviewWords } from "../src/lib/review/items";
 import { courses, typingStartedById } from "../src/lib/course/courses";
 import { FIRST_TYPED_UNIT, typingStarted } from "../src/lib/course/typing";
 import { courseArg, earlierCourses, loadUnitFile, unitNumber, type CourseFiles } from "./course-files";
@@ -732,17 +732,31 @@ function checkLexicon(units: Unit[], everyCourse?: Unit[]) {
   const items = new Set<string>();
   for (const lesson of units.flatMap((u) => u.lessons)) {
     lesson.exercises.forEach((ex) => {
-      if (ex.type !== "intro" || !isReviewable(ex.sk)) return;
-      const id = reviewItemId(ex.sk);
-      if (items.has(id)) return;
-      items.add(id);
+      if (ex.type !== "intro") return;
       const where = `${lesson.id}#${ex.id}`;
-      const tags = lexicon[id];
-      check(where, tags, `"${ex.sk}" has no tags in src/lib/course/lexicon.ts (word review needs them)`);
-      if (!tags) return;
-      const punctuated = /[.!?]$/.test(ex.sk.trim());
-      hint(where, punctuated === (tags.pos === "expression"), `"${ex.sk}": tagged ${tags.pos}, but ${punctuated ? "ends like a sentence" : "has no end punctuation"}`);
-      hint(where, (tags.pos === "verb") === /^to /i.test(ex.en), `"${ex.sk}": a verb is glossed "to …" and only a verb is`);
+      // A card of several words (`words`): each a word or set phrase of the card, with a meaning.
+      if (ex.words) {
+        const card = ` ${normalize(ex.sk)} `;
+        check(where, ex.words.length >= 2, "`words` is for a card of two or more words: one word needs none");
+        check(where, new Set(ex.words.map((w) => reviewItemId(w.sk))).size === ex.words.length, "`words` names a word twice");
+        for (const word of ex.words) {
+          check(where, isReviewable(word.sk), `words: "${word.sk}" is a sentence or a list, not a word or set phrase`);
+          check(where, card.includes(` ${normalize(word.sk)} `), `words: "${word.sk}" isn't in the card's Slovak ("${ex.sk}")`);
+          check(where, word.en.trim(), `words: "${word.sk}" has no meaning`);
+        }
+      }
+      // Every word the card puts in word review has its tags.
+      for (const word of reviewWords(ex)) {
+        const id = reviewItemId(word.sk);
+        if (items.has(id)) continue;
+        items.add(id);
+        const tags = lexicon[id];
+        check(where, tags, `"${word.sk}" has no tags in src/lib/course/lexicon.ts (word review needs them)`);
+        if (!tags) continue;
+        const punctuated = /[.!?]$/.test(word.sk.trim());
+        hint(where, punctuated === (tags.pos === "expression"), `"${word.sk}": tagged ${tags.pos}, but ${punctuated ? "ends like a sentence" : "has no end punctuation"}`);
+        hint(where, (tags.pos === "verb") === /^to /i.test(word.en), `"${word.sk}": a verb is glossed "to …" and only a verb is`);
+      }
     });
   }
   // The tags are every course's: one entry per word, wherever it's taught.
@@ -751,7 +765,7 @@ function checkLexicon(units: Unit[], everyCourse?: Unit[]) {
       everyCourse
         .flatMap((u) => u.lessons)
         .flatMap((l) => l.exercises)
-        .flatMap((ex) => (ex.type === "intro" && isReviewable(ex.sk) ? [reviewItemId(ex.sk)] : [])),
+        .flatMap((ex) => reviewWords(ex).map((word) => reviewItemId(word.sk))),
     );
     for (const id of Object.keys(lexicon)) hint("lexicon.ts", taught.has(id), `tags for "${id}", which no intro card teaches`);
   }

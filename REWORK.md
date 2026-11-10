@@ -1,8 +1,8 @@
 # Course rework (plan, November 2026)
 
-A plan. Done: part 1 (the texts went live on 2026-11-09) and part 5 but for
-its last point (word review, the same day; the pair and list cards are not split
-yet). Parts 2 to 4 are not built. It answers the review of 2026-11-09: listening was
+A plan. Done: part 1 (the texts went live on 2026-11-09) and part 5 (word
+review, the same day, the pair and list cards split into single words
+included). Parts 2 to 4 are not built. It answers the review of 2026-11-09: listening was
 under 1% of the path, the path didn't bring old material back, a word was first
 typed from its meaning about 80 days after it was learned, and A2 and B1 ran
 long blocks of one kind of lesson.
@@ -26,7 +26,7 @@ reading and listening texts counted as live. Measure again before quoting one.
 | 2 | A2 unit 11 (16 exam-prep lessons, all drafts) goes live in the same pass | Not in this pass. It has its own launch steps (spelling plan, 541 characters of audio, the "Units 2–10" wording) and 12 lessons nobody has read. Say the word and it joins part 1. |
 | 3 | When word review first asks for a word typed from its meaning | **Decided and done**, 2026-11-09: once the word's strength reaches 4 days, about day 15, for about 30% more review work. It was 21 days' strength, about day 73 (part 5). |
 | 4 | Two exercises from earlier lessons in every lesson | Yes, two. Lessons grow from about 17 exercises to 19. |
-| 5 | Pair and list cards ("chlieb a maslo", "víno, pivo a džús") become one review word each | **Decided** (yes), 2026-11-09; not built yet. About 330 words join word review; about 175 need a clip, about 1,100 characters. See the end of part 5 for what it takes. |
+| 5 | Pair and list cards ("chlieb a maslo", "víno, pivo a džús") become one review word each | **Decided and done**, 2026-11-09: 130 cards name 278 words; 121 single-word clips made, 1,081 characters. See the end of part 5. |
 | 6 | A picture for each text | No. The texts work without; it's 149 pictures, about $8, if you want them later. |
 
 ## Part 1: the texts go live (done)
@@ -56,9 +56,8 @@ listening lesson and a reading lesson, at phone width).
 
 Left from this part:
 
-- **22 single words** that the texts play on their own have no clip yet, about
-  220 characters across the three courses. Until a plain `generate:audio` run
-  per course makes them, the browser's voice says them.
+- The 22 single words that the texts play on their own had no clip; they were
+  made the same day, with the split cards' words (part 5).
 - **13 words of the texts are missing from the word table**, so their hint
   links lead nowhere (`morph:check` names them). Most are forms of words the
   table has (známok, fotiek, babiek, komisie), so they point at the table's
@@ -148,7 +147,7 @@ in B1. Unit review lessons are 90–100% their own unit.
   asked with a different one each time, so the rule is tested and not the
   sentence: 58 cards in A1, 106 in A2, 133 in B1.
 
-## Part 5: word review (done, but for splitting the cards)
+## Part 5: word review (done)
 
 Built on 2026-11-09 (the rules are in `src/lib/review/session.ts`):
 
@@ -191,19 +190,33 @@ at phone width, a session with each drill, the hint, a learner still in units
 1–2, and the day's limit. Not checked: a signed-in account, and the three new
 strings as they read in Ukrainian, Russian, Uzbek and Georgian.
 
-**Still to do: split the pair and list cards** (decision 5). It is content work,
-not a rule:
+**The pair and list cards are split** (2026-11-09, decision 5). A card that
+teaches several words names them in a new field, `words`, each with its own
+meaning (AUTHORING.md, the `intro` row); word review and writing practice take
+them one by one, and the card itself shows as before.
 
-- Each of the 113 pair cards and 43 list cards needs its parts named with a
-  meaning each: "chlieb a maslo" is two words, but "na recept, bez receptu" is
-  two phrases and "Na jednej strane…, na druhej strane…" is one expression that
-  shouldn't split. So it is a field on the card, written by hand, not a rule
-  that cuts at "a" and commas. The count of about 330 words is an estimate
-  until that is done.
-- Each part's meaning goes into four more languages, and each new review word
-  needs its tags in `lexicon.ts`.
-- Then a plain `generate:audio` run per course voices the ones never said on
-  their own: about 175, about 1,100 characters.
+- **130 cards name 278 words**: 39 in A1, 53 in A2 (5 of them in unit 11, still
+  a draft), 38 in B1. Decided card by card: 58 other pair or list cards stay
+  whole, because they are sentences ("Áno, prosím."), set expressions ("Dámy a
+  páni!", "Na jednej strane…, na druhej strane…", "pre a proti") or, once, a
+  homonym: východ is "exit" in A1, so A2's "východ a západ" stays a pair or
+  "east" would be lost.
+- **Word review grew from about 1,490 words to 1,655**: 270 new words came in
+  and 112 pairs went out. A1's numbers, colours and countries, which were lists
+  and so in no review at all, are in it now.
+- **Meanings in the four other languages** were cut from each card's own
+  translation, so they are the words already approved there ("хліб і масло"
+  gives "хліб", "масло"). 52 of 520 were set by hand, where the cut didn't
+  work: a bracket or a verb shared by both words, a sentence's capital, and
+  "dnes", which the pair rendered as "now".
+- **Tags** for the 270 new words: part of speech and topic from the pair's own
+  entry, each noun's gender from the word table.
+- **Audio.** 121 single-word clips were made, 1,081 characters. Still wanted:
+  the phrases step of a plain `generate:audio` run, 74 texts and 472
+  characters. Four of them matter ("na recept", "bez receptu", "po prvé", "po
+  druhé": the browser's voice says them until then); the other 70 are single
+  words' stand-in clips, which never play now that their own clips exist, but
+  a dry run will keep listing them.
 
 ## The tally
 
@@ -216,14 +229,14 @@ nothing was generated.
 | Exercises played by ear, speaking moved | none | none |
 | Earlier exercises brought back, recap lessons, grammar in review | none | none |
 | Lessons reordered | none | none |
-| Pair and list cards split | 175 single words, about 1,100 characters | none |
-| **The plan in all** | **about 1,100 characters** | **none** |
+| Pair and list cards split | done: 121 single words, 1,081 characters; 472 characters of phrases still wanted (4 real, 70 stand-ins) | none |
+| **The plan in all** | **1,081 characters spent, 472 still wanted** | **none** |
 
 Not caused by the plan, found on the way:
 
-- 22 single words that the texts play on their own are owed since the texts
-  went live, about 220 characters (part 1), and 12 word tiles wait to be cut
-  from takes already paid for (free).
+- The 22 single words the texts play on their own were made in the same run
+  as the split's (part 5). 12 word tiles still wait to be cut from takes
+  already paid for (free).
 - A2 unit 11, if it launches: 541 characters, plus its spelling cards and single
   words once `plan:spelling` has run.
 - The mock exams' 402 recorded lines are all voiced.
@@ -232,16 +245,16 @@ Not caused by the plan, found on the way:
 
 For scale, B1's audio was about 193,000 characters.
 
-Text to translate into four languages, no audio: 332 word meanings, about 50
-recap lesson titles, and a dozen interface strings.
+Text to translate into four languages, no audio: about 50 recap lesson titles
+and a dozen interface strings (the split's word meanings are done).
 
 ## Order of work
 
 Each step ships by itself and can be undone by itself.
 
 1. Texts live (part 1). **Done**, 2026-11-09.
-2. Word review (part 5). **Done**, 2026-11-09, but for splitting the pair and
-   list cards, which is next.
+2. Word review (part 5). **Done**, 2026-11-09, the pair and list cards split
+   included.
 3. Exercises by ear, and speaking moved (part 3).
 4. Earlier exercises in lessons and review lessons; misses remembered (4a, b, d).
 5. Grammar lessons moved, recap lessons added (parts 2 and 4c).

@@ -596,6 +596,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "jar a jeseň",
           en: "spring and autumn",
+          words: [
+            { sk: "jar", en: "spring" },
+            { sk: "jeseň", en: "autumn" },
+          ],
           note: "With these two, “in” is **na**: na jar, na jeseň. Summer and winter take v: v lete, v zime.",
         },
         {
@@ -613,6 +617,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "týždeň a mesiac",
           en: "a week and a month",
+          words: [
+            { sk: "týždeň", en: "a week" },
+            { sk: "mesiac", en: "a month" },
+          ],
           note: "Týždeň má sedem **dní** (days, from deň). Rok má dvanásť **mesiacov**. From 5 up, nouns take a counting form, like päť rokov.",
         },
         {
@@ -620,6 +628,10 @@ export const unit8: Unit = {
           type: "intro",
           sk: "minúta a sekunda",
           en: "a minute and a second",
+          words: [
+            { sk: "minúta", en: "a minute" },
+            { sk: "sekunda", en: "a second" },
+          ],
           note: "Hodina má šesťdesiat **minút**. = An hour has sixty minutes.",
         },
         {

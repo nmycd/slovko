@@ -649,6 +649,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "ležadlo a slnečník",
           en: "sunbed and parasol",
+          words: [
+            { sk: "ležadlo", en: "sunbed" },
+            { sk: "slnečník", en: "parasol" },
+          ],
           note: "**ležadlo** comes from ležať (to lie), **slnečník** from slnko (the sun). On many beaches you hire them **za poplatok**.",
         },
         {

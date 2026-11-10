@@ -310,7 +310,16 @@ export const unit3: Unit = {
           en: "What's Tomáš like?",
           note: "**Aký?** asks about people too: what they're like as a person. The adjective matches the person: Tomáš je mil**ý**, Lucia je mil**á**.",
         },
-        { id: "vesely-a-smutny", type: "intro", sk: "veselý a smutný", en: "cheerful and sad" },
+        {
+          id: "vesely-a-smutny",
+          type: "intro",
+          sk: "veselý a smutný",
+          en: "cheerful and sad",
+          words: [
+            { sk: "veselý", en: "cheerful" },
+            { sk: "smutný", en: "sad" },
+          ],
+        },
         {
           id: "choice-smutny",
           type: "choice",
@@ -324,6 +333,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "milý a sympatický",
           en: "kind and likeable",
+          words: [
+            { sk: "milý", en: "kind" },
+            { sk: "sympatický", en: "likeable" },
+          ],
           note: "**milý** = kind, sweet; **sympatický** = likeable, someone you warm to.",
         },
         {
@@ -342,6 +355,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "múdry a hlúpy",
           en: "clever and stupid",
+          words: [
+            { sk: "múdry", en: "clever" },
+            { sk: "hlúpy", en: "stupid" },
+          ],
           note: "After a long syllable (mú-, hlú-) the ending is short: múdr**y**, and for a woman múdr**a**, hlúp**a**.",
         },
         {
@@ -349,6 +366,10 @@ export const unit3: Unit = {
           type: "intro",
           sk: "silný a slabý",
           en: "strong and weak",
+          words: [
+            { sk: "silný", en: "strong" },
+            { sk: "slabý", en: "weak" },
+          ],
           note: "Two more opposites: **rýchly – pomalý** (fast – slow). Rýchly has a short ending too: rýchl**a**.",
         },
         {

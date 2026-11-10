@@ -45,9 +45,20 @@ export function isReviewable(sk: string): boolean {
   return text.split(/\s+/).filter((w) => /\p{L}/u.test(w)).length <= 3 && !/[,;–—]/.test(text);
 }
 
-/** The items a lesson card puts in the review deck: an intro card's word or phrase. */
+/**
+ * The words a teaching card puts in the review deck (and in writing practice's pools), each
+ * with its meaning: an intro card's `words` when it teaches more than one, else the card's
+ * own word or set phrase. None for a sentence or a list that names no words.
+ */
+export function reviewWords(ex: Exercise): { sk: string; en: string }[] {
+  if (ex.type !== "intro") return [];
+  if (ex.words?.length) return ex.words;
+  return isReviewable(ex.sk) ? [{ sk: ex.sk, en: ex.en }] : [];
+}
+
+/** The items a lesson card puts in the review deck (see `reviewWords`). */
 export function taughtItemIds(ex: Exercise): string[] {
-  return ex.type === "intro" && isReviewable(ex.sk) ? [reviewItemId(ex.sk)] : [];
+  return reviewWords(ex).map((word) => reviewItemId(word.sk));
 }
 
 /** A card is one item in one direction. */

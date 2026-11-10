@@ -289,6 +289,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "vchod a východ",
           en: "entrance and exit",
+          words: [
+            { sk: "vchod", en: "entrance" },
+            { sk: "východ", en: "exit" },
+          ],
           note: "On signs over doors: **vchod** is the way in and **východ**, with vý- in front, the way out.",
         },
         {
@@ -296,6 +300,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "otvorené a zatvorené",
           en: "open and closed",
+          words: [
+            { sk: "otvorené", en: "open" },
+            { sk: "zatvorené", en: "closed" },
+          ],
           note: "On shop doors. They work like nový: kino je otvoren**é**, pošta je zatvoren**á**.",
         },
         {
@@ -323,6 +331,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "ťahať a tlačiť",
           en: "to pull and to push",
+          words: [
+            { sk: "ťahať", en: "to pull" },
+            { sk: "tlačiť", en: "to push" },
+          ],
           note: "On doors. Signs and instructions often use the infinitive, the -ť form: **ťahať**, pull the door towards you; **tlačiť**, push it.",
         },
         {
@@ -393,6 +405,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "muži a ženy",
           en: "men and women",
+          words: [
+            { sk: "muži", en: "men" },
+            { sk: "ženy", en: "women" },
+          ],
           note: "On toilet doors, often under WC (say “vé-cé”): **muži** for men, **ženy** for women. They're the plurals of muž and žena.",
         },
         {
@@ -868,6 +884,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "mama a otec",
           en: "mum and dad",
+          words: [
+            { sk: "mama", en: "mum" },
+            { sk: "otec", en: "dad" },
+          ],
           note: "Together they're your **rodičia** (parents), a plural word: To sú moji rodičia.",
         },
         {
@@ -875,6 +895,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "brat a sestra",
           en: "brother and sister",
+          words: [
+            { sk: "brat", en: "brother" },
+            { sk: "sestra", en: "sister" },
+          ],
           note: "Brothers and sisters together are **súrodenci** (siblings).",
         },
         {
@@ -904,6 +928,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "syn a dcéra",
           en: "son and daughter",
+          words: [
+            { sk: "syn", en: "son" },
+            { sk: "dcéra", en: "daughter" },
+          ],
           note: "A child is **dieťa**, children are **deti**.",
         },
         {
@@ -945,6 +973,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "manžel a manželka",
           en: "husband and wife",
+          words: [
+            { sk: "manžel", en: "husband" },
+            { sk: "manželka", en: "wife" },
+          ],
           note: "Women's surnames add **-ová**: pán Horváth, pani Horváth**ová**. Pani Horváthová's husband is pán Horváth.",
         },
         {

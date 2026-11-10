@@ -33,7 +33,12 @@ export function translatableFields(unit: Unit): Record<string, Field> {
 function exerciseFields(ex: Exercise): Record<string, Field> {
   switch (ex.type) {
     case "intro":
-      return { en: ex.en, ...(ex.note ? { note: ex.note } : {}) };
+      return {
+        en: ex.en,
+        ...(ex.note ? { note: ex.note } : {}),
+        // A card of several words: each word's own meaning (word review asks them one by one).
+        ...(ex.words?.length ? { words: ex.words.map((w) => w.en) } : {}),
+      };
     case "listen":
     case "speak":
       return { en: ex.en };
@@ -120,8 +125,15 @@ export function localizeUnit(unit: Unit, catalog: Catalog): Unit {
 
 function localizeExercise(ex: Exercise, tr: <T extends Field>(field: string, fallback: T) => T): Exercise {
   switch (ex.type) {
-    case "intro":
-      return { ...ex, en: tr("en", ex.en), ...(ex.note ? { note: tr("note", ex.note) } : {}) };
+    case "intro": {
+      const meanings = ex.words?.length ? tr("words", ex.words.map((w) => w.en)) : [];
+      return {
+        ...ex,
+        en: tr("en", ex.en),
+        ...(ex.note ? { note: tr("note", ex.note) } : {}),
+        ...(ex.words?.length ? { words: ex.words.map((w, i) => ({ ...w, en: meanings[i] ?? w.en })) } : {}),
+      };
+    }
     case "listen":
     case "speak":
       return { ...ex, en: tr("en", ex.en) };

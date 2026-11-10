@@ -89,6 +89,16 @@
     "en": "**Prať** goes periem, perieš, perie… perú; past pral. **Žehliť** goes like robiť: žehlím, žehlíš.",
     "t": "**Prať** shunday tuslanadi: periem, perieš, perie… perú; oʻtgan zamonda pral. **Žehliť** robiť kabi tuslanadi: žehlím, žehlíš."
   },
+  "b1-u3-l1.prat-a-zehlit.words": {
+    "en": [
+      "to do the washing",
+      "to do the ironing"
+    ],
+    "t": [
+      "kir yuvmoq",
+      "dazmollamoq"
+    ]
+  },
   "b1-u3-l1.fill-v-sobotu-lucia-perie.en": {
     "en": "On Saturday Lucia does the washing and I do the ironing.",
     "t": "Shanba kuni Lusiya kir yuvadi, men esa dazmollayman."
@@ -630,6 +640,16 @@
     "en": "**hosť** has the plural **hostia**, and **hostí** as the object: Čakáme hostí. A woman who invites is a **hostiteľka**.",
     "t": "**hosť** ning koʻplik shakli — **hostia**, toʻldiruvchi shakli — **hostí**: Čakáme hostí. (Mehmon kutyapmiz.) Mehmon chaqirgan ayol — **hostiteľka**."
   },
+  "b1-u3-pozvanka.host-a-hostitel.words": {
+    "en": [
+      "guest",
+      "host"
+    ],
+    "t": [
+      "mehmon",
+      "mezbon"
+    ]
+  },
   "b1-u3-pozvanka.fill-cakame-desat-hosti.en": {
     "en": "We're expecting ten guests.",
     "t": "Oʻn nafar mehmon kutyapmiz."
@@ -1017,6 +1037,16 @@
   "b1-u3-nic-sa-nestalo.sused-a-susedka.note": {
     "en": "The plural is **susedia**, and **susedov** as the object: Nechceme zobudiť susedov.",
     "t": "Koʻplik shakli — **susedia**, toʻldiruvchi shakli — **susedov**: Nechceme zobudiť susedov. (Qoʻshnilarni uygʻotib yuborishni istamaymiz.)"
+  },
+  "b1-u3-nic-sa-nestalo.sused-a-susedka.words": {
+    "en": [
+      "neighbour (a man)",
+      "neighbour (a woman)"
+    ],
+    "t": [
+      "qoʻshni (erkak)",
+      "qoʻshni (ayol)"
+    ]
   },
   "b1-u3-nic-sa-nestalo.prisny.en": {
     "en": "strict",
@@ -1940,6 +1970,16 @@
   "b1-u3-generacie.kedysi-a-dnes.note": {
     "en": "**kedysi** = once, in the past; **inak** = differently. More formal: **v minulosti**, **v súčasnosti** (at present), **v budúcnosti** (in the future).",
     "t": "**kedysi** = bir paytlar, ilgari; **inak** = boshqacha. Rasmiyroq: **v minulosti** (oʻtmishda), **v súčasnosti** (hozirgi kunda), **v budúcnosti** (kelajakda)."
+  },
+  "b1-u3-generacie.kedysi-a-dnes.words": {
+    "en": [
+      "in the old days",
+      "today"
+    ],
+    "t": [
+      "ilgari",
+      "bugun"
+    ]
   },
   "b1-u3-generacie.fill-v-nasej-generacii.en": {
     "en": "In our generation the woman ran the home and the man went out to work.",
@@ -4422,6 +4462,16 @@
     "en": "**zlatá medaila** = a gold medal. Other big competitions: the **majstrovstvá sveta** (world championship), and at the end, the **finále**.",
     "t": "**zlatá medaila** = oltin medal. Boshqa katta musobaqalar: **majstrovstvá sveta** (jahon chempionati), oxirida esa **finále** (final)."
   },
+  "b1-u3-sport.olympiada-a-medaila.words": {
+    "en": [
+      "the Olympics",
+      "a medal"
+    ],
+    "t": [
+      "Olimpiada",
+      "medal"
+    ]
+  },
   "b1-u3-sport.build-vyhrat-medailu-na-olympiade.prompt": {
     "en": "Samko wants to win a medal at the Olympics.",
     "t": "Samko Olimpiadada medal yutmoqchi."
@@ -4975,6 +5025,16 @@
     "en": "**slušný** also means decent: slušný človek. The opposites: **neslušný**, **nezdvorilý**. How you behave: slušne.",
     "t": "**slušný** «tuzuk, odobli» degani ham: slušný človek (tuzuk odam). Qarama-qarshilari: **neslušný**, **nezdvorilý**. Oʻzini qanday tutish: slušne (odob bilan)."
   },
+  "b1-u3-sa-patri.slusny-a-zdvorily.words": {
+    "en": [
+      "polite",
+      "courteous"
+    ],
+    "t": [
+      "odobli",
+      "xushmuomala"
+    ]
+  },
   "b1-u3-sa-patri.pravidla-slusneho-spravania.en": {
     "en": "good manners, etiquette",
     "t": "odob qoidalari, etiket"
@@ -5208,6 +5268,16 @@
   "b1-u3-firemny-vecierok.tykat-a-vykat.note": {
     "en": "Who offers **tykanie** (saying ty)? The older to the younger, a woman to a man, the boss to the staff. **Môžeme si tykať?**",
     "t": "**tykanie** (sensirash) ni kim taklif qiladi? Kattasi kichigiga, ayol erkakka, boshliq xodimlarga. **Môžeme si tykať?** = Sen deb gaplashsak boʻladimi?"
+  },
+  "b1-u3-firemny-vecierok.tykat-a-vykat.words": {
+    "en": [
+      "to say ty",
+      "to say vy"
+    ],
+    "t": [
+      "sensiramoq",
+      "sizlamoq"
+    ]
   },
   "b1-u3-firemny-vecierok.choice-navrhujem-aby-sme-si-tykali.question": {
     "en": "At the party Mr Hudák says this to Emma. What does he suggest?",

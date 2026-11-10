@@ -479,6 +479,16 @@
     "en": "Patients call a doctor **pán doktor** or **pani doktorka**.",
     "t": "პაციენტები ექიმს **pán doktor** ან **pani doktorka** მიმართავენ (ბატონო ექიმო, ქალბატონო ექიმო)."
   },
+  "a2-u5-l3.lekar-a-pacient.words": {
+    "en": [
+      "doctor",
+      "patient"
+    ],
+    "t": [
+      "ექიმი",
+      "პაციენტი"
+    ]
+  },
   "a2-u5-l3.co-vam-je.en": {
     "en": "What's the matter?",
     "t": "რა გაწუხებთ?"
@@ -751,6 +761,16 @@
   "a2-u5-l5.na-recept-bez-receptu.note": {
     "en": "**bez** = without. Medicines you can buy without a prescription are sold at the **voľný predaj** window.",
     "t": "**bez** = გარეშე. წამლებს, რომლებიც რეცეპტის გარეშე იყიდება, **voľný predaj**-ის (თავისუფალი გაყიდვის) სარკმელთან ყიდიან."
+  },
+  "a2-u5-l5.na-recept-bez-receptu.words": {
+    "en": [
+      "on prescription",
+      "over the counter"
+    ],
+    "t": [
+      "რეცეპტით",
+      "ურეცეპტოდ"
+    ]
   },
   "a2-u5-l5.choice-antibiotika-su-na.question": {
     "en": "What does the pharmacist say?",
@@ -1572,6 +1592,16 @@
     "en": "**krk** = neck. Slovaks also say Bolí ma krk for a sore throat.",
     "t": "**krk** = კისერი. სლოვაკები ყელის ტკივილზეც ამბობენ: Bolí ma krk."
   },
+  "a2-u5-l9.hlava-a-krk.words": {
+    "en": [
+      "head",
+      "neck"
+    ],
+    "t": [
+      "თავი",
+      "კისერი"
+    ]
+  },
   "a2-u5-l9.rameno-a-ruka.en": {
     "en": "shoulder and arm",
     "t": "მხარი და ხელი"
@@ -1579,6 +1609,16 @@
   "a2-u5-l9.rameno-a-ruka.note": {
     "en": "**rameno** = shoulder (also **plece**). On the hand: **prsty** (fingers; one is a prst) and the **palec** (thumb).",
     "t": "**rameno** = მხარი (ასევე **plece**). ხელზე: **prsty** (თითები; ერთი — prst) და **palec** (ცერი)."
+  },
+  "a2-u5-l9.rameno-a-ruka.words": {
+    "en": [
+      "shoulder",
+      "arm"
+    ],
+    "t": [
+      "მხარი",
+      "ხელი"
+    ]
   },
   "a2-u5-l9.match-krk.pairs": {
     "en": [
@@ -1604,6 +1644,16 @@
     "en": "Bolí ma chrbát. = My back hurts. Bolí ma brucho. = I've got a stomach ache.",
     "t": "Bolí ma chrbát. = ზურგი მტკივა. Bolí ma brucho. = მუცელი მტკივა."
   },
+  "a2-u5-l9.chrbat-a-brucho.words": {
+    "en": [
+      "back",
+      "stomach"
+    ],
+    "t": [
+      "ზურგი",
+      "მუცელი"
+    ]
+  },
   "a2-u5-l9.noha-a-koleno.en": {
     "en": "leg and knee",
     "t": "ფეხი და მუხლი"
@@ -1611,6 +1661,16 @@
   "a2-u5-l9.noha-a-koleno.note": {
     "en": "Plurals: **nohy, kolená**. Noha is the leg and the foot.",
     "t": "მრავლობითი: **nohy, kolená**. Noha, როგორც ქართული „ფეხი“, მთელი ფეხიცაა და ტერფიც."
+  },
+  "a2-u5-l9.noha-a-koleno.words": {
+    "en": [
+      "leg",
+      "knee"
+    ],
+    "t": [
+      "ფეხი",
+      "მუხლი"
+    ]
   },
   "a2-u5-l9.choice-boli-ma-chrbat.question": {
     "en": "Where does it hurt?",
@@ -1744,6 +1804,16 @@
     "en": "On the arm: **lakeť** (elbow), **zápästie** (wrist), **dlaň** (palm).",
     "t": "ხელზე: **lakeť** (იდაყვი), **zápästie** (მაჯა), **dlaň** (ხელისგული)."
   },
+  "a2-u5-l9.laket-a-zapastie.words": {
+    "en": [
+      "elbow",
+      "wrist"
+    ],
+    "t": [
+      "იდაყვი",
+      "მაჯა"
+    ]
+  },
   "a2-u5-l9.clenok-a-pata.en": {
     "en": "ankle and heel",
     "t": "კოჭი და ქუსლი"
@@ -1751,6 +1821,16 @@
   "a2-u5-l9.clenok-a-pata.note": {
     "en": "A skier's injury: **Vyvrtol som si členok.** = I've sprained my ankle.",
     "t": "მოთხილამურის ტრავმა: **Vyvrtol som si členok.** = კოჭი ვიღრძე."
+  },
+  "a2-u5-l9.clenok-a-pata.words": {
+    "en": [
+      "ankle",
+      "heel"
+    ],
+    "t": [
+      "კოჭი",
+      "ქუსლი"
+    ]
   },
   "a2-u5-l9.match-lakete.pairs": {
     "en": [
@@ -1851,6 +1931,16 @@
     "en": "One eye is **oko** and one ear **ucho**, but two are **oči** and **uši**, plurals of their own: Mám modré oči.",
     "t": "ერთი თვალი **oko**-ა, ერთი ყური — **ucho**, ორი კი **oči** და **uši**, საკუთარი მრავლობითით: Mám modré oči. (ცისფერი თვალები მაქვს.)"
   },
+  "a2-u5-l10.oci-a-usi.words": {
+    "en": [
+      "eyes",
+      "ears"
+    ],
+    "t": [
+      "თვალები",
+      "ყურები"
+    ]
+  },
   "a2-u5-l10.nos-a-usta.en": {
     "en": "nose and mouth",
     "t": "ცხვირი და პირი"
@@ -1858,6 +1948,16 @@
   "a2-u5-l10.nos-a-usta.note": {
     "en": "**ústa** exists only in the plural: Ústa **sú**… In the mouth are **zuby** (teeth) and the **jazyk** (tongue); around it, the **pery** (lips).",
     "t": "**ústa** მხოლოდ მრავლობითში არსებობს: Ústa **sú**… პირში არის **zuby** (კბილები) და **jazyk** (ენა), ირგვლივ კი — **pery** (ტუჩები)."
+  },
+  "a2-u5-l10.nos-a-usta.words": {
+    "en": [
+      "nose",
+      "mouth"
+    ],
+    "t": [
+      "ცხვირი",
+      "პირი"
+    ]
   },
   "a2-u5-l10.match-tvar.pairs": {
     "en": [

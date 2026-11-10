@@ -820,6 +820,10 @@ export const unit10: Unit = {
           type: "intro",
           sk: "zámok a kaštieľ",
           en: "chateau and manor house",
+          words: [
+            { sk: "zámok", en: "chateau" },
+            { sk: "kaštieľ", en: "manor house" },
+          ],
           note: "A **hrad** was built to defend, usually on a hill. A **zámok** is a grand house to live in, like Bojnice; a **kaštieľ** is a smaller one in the country.",
         },
         {
@@ -3252,6 +3256,10 @@ export const unit10: Unit = {
           type: "intro",
           sk: "cestoviny a šťava",
           en: "pasta and juice",
+          words: [
+            { sk: "cestoviny", en: "pasta" },
+            { sk: "šťava", en: "juice" },
+          ],
           note: "For children Marek has **cestoviny** so syrom (pasta is always plural, like halušky) and pomarančová **šťava** (orange juice). Šťava is also the gravy on meat: mäso so šťavou.",
         },
         {

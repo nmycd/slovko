@@ -55,6 +55,16 @@
     "en": "bread and butter",
     "t": "хліб і масло"
   },
+  "u5-l1.chlieb-a-maslo.words": {
+    "en": [
+      "bread",
+      "butter"
+    ],
+    "t": [
+      "хліб",
+      "масло"
+    ]
+  },
   "u5-l1.choice-maslo.question": {
     "en": "How do you say “butter”?",
     "t": "Як сказати «масло»?"
@@ -62,6 +72,16 @@
   "u5-l1.syr-a-sunka.en": {
     "en": "cheese and ham",
     "t": "сир і шинка"
+  },
+  "u5-l1.syr-a-sunka.words": {
+    "en": [
+      "cheese",
+      "ham"
+    ],
+    "t": [
+      "сир",
+      "шинка"
+    ]
   },
   "u5-l1.build-potrebujeme-chlieb-a.prompt": {
     "en": "We need bread and cheese.",
@@ -79,6 +99,18 @@
     "en": "wine, beer and juice",
     "t": "вино, пиво й сік"
   },
+  "u5-l1.vino-pivo-a.words": {
+    "en": [
+      "wine",
+      "beer",
+      "juice"
+    ],
+    "t": [
+      "вино",
+      "пиво",
+      "сік"
+    ]
+  },
   "u5-l1.kava-a-mineralka.en": {
     "en": "coffee and mineral water",
     "t": "кава й мінеральна вода"
@@ -86,6 +118,16 @@
   "u5-l1.kava-a-mineralka.note": {
     "en": "minerálka is short for minerálna voda.",
     "t": "minerálka = minerálna voda, як наше «мінералка»."
+  },
+  "u5-l1.kava-a-mineralka.words": {
+    "en": [
+      "coffee",
+      "mineral water"
+    ],
+    "t": [
+      "кава",
+      "мінеральна вода"
+    ]
   },
   "u5-l1.match-maslo.pairs": {
     "en": [
@@ -551,6 +593,16 @@
     "en": "Each is one word for many things: **ovocie** (neuter) is all fruit, **zelenina** (feminine) all vegetables.",
     "t": "Кожне з них — одне слово на багато речей, як наші «садовина» й «городина»: **ovocie** (середній рід) — усі фрукти, **zelenina** (жіночий рід) — усі овочі."
   },
+  "u5-obchod.ovocie-a-zelenina.words": {
+    "en": [
+      "fruit",
+      "vegetables"
+    ],
+    "t": [
+      "фрукти",
+      "овочі"
+    ]
+  },
   "u5-obchod.jablko-a-banan.en": {
     "en": "an apple and a banana",
     "t": "яблуко й банан"
@@ -558,6 +610,16 @@
   "u5-obchod.jablko-a-banan.note": {
     "en": "Also **pomaranč** (orange) and **hruška** (pear). In the plural: jablk**á**, banán**y**, pomaranč**e**, hrušk**y**.",
     "t": "А ще **pomaranč** (апельсин, пор. «помаранча») і **hruška** (груша). У множині: jablk**á**, banán**y**, pomaranč**e**, hrušk**y**."
+  },
+  "u5-obchod.jablko-a-banan.words": {
+    "en": [
+      "an apple",
+      "a banana"
+    ],
+    "t": [
+      "яблуко",
+      "банан"
+    ]
   },
   "u5-obchod.choice-lekaren.question": {
     "en": "Which shop sells medicine?",
@@ -570,6 +632,16 @@
   "u5-obchod.zemiaky-a-cibula.note": {
     "en": "One potato is **zemiak**. Also **paradajka** (tomato) and **paprika** (pepper).",
     "t": "Картоплю словаки рахують поштучно: одна картоплина — **zemiak** (від zem, земля), а zemiaky — множина. А ще **paradajka** (помідор) і **paprika** (перець)."
+  },
+  "u5-obchod.zemiaky-a-cibula.words": {
+    "en": [
+      "potatoes",
+      "an onion"
+    ],
+    "t": [
+      "картопля",
+      "цибуля"
+    ]
   },
   "u5-obchod.match-jablko.pairs": {
     "en": [
@@ -732,6 +804,18 @@
     "en": "Colours are adjectives, like nový: červen**é** víno = red wine.",
     "t": "Кольори — це прикметники, як nový: červen**é** víno = червоне вино."
   },
+  "u5-l3.cerveny-modry-zeleny.words": {
+    "en": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "t": [
+      "червоний",
+      "синій",
+      "зелений"
+    ]
+  },
   "u5-l3.biely-cierny-zlty.en": {
     "en": "white, black, yellow",
     "t": "білий, чорний, жовтий"
@@ -739,6 +823,18 @@
   "u5-l3.biely-cierny-zlty.note": {
     "en": "biely and čierny have short endings: biel**a**, čiern**a**, and biel**u**, čiern**u** as objects (not -á, -ú). biele víno = white wine.",
     "t": "biely та čierny мають короткі закінчення: biel**a**, čiern**a**, а в знахідному — biel**u**, čiern**u** (не -á, -ú). biele víno = біле вино."
+  },
+  "u5-l3.biely-cierny-zlty.words": {
+    "en": [
+      "white",
+      "black",
+      "yellow"
+    ],
+    "t": [
+      "білий",
+      "чорний",
+      "жовтий"
+    ]
   },
   "u5-l3.match-cerveny.pairs": {
     "en": [
@@ -760,9 +856,29 @@
     "en": "T-shirt and sweater",
     "t": "футболка й светр"
   },
+  "u5-l3.tricko-a-sveter.words": {
+    "en": [
+      "T-shirt",
+      "sweater"
+    ],
+    "t": [
+      "футболка",
+      "светр"
+    ]
+  },
   "u5-l3.sukna-a-kosela.en": {
     "en": "skirt and shirt",
     "t": "спідниця й сорочка (sukňa — не «сукня»!)"
+  },
+  "u5-l3.sukna-a-kosela.words": {
+    "en": [
+      "skirt",
+      "shirt"
+    ],
+    "t": [
+      "спідниця (не «сукня»!)",
+      "сорочка"
+    ]
   },
   "u5-l3.fill-sukna-je-cervena.en": {
     "en": "The skirt is red.",
@@ -1516,6 +1632,16 @@
     "en": "music and film",
     "t": "музика й фільм"
   },
+  "u5-mam-rad.hudba-a-film.words": {
+    "en": [
+      "music",
+      "film"
+    ],
+    "t": [
+      "музика",
+      "фільм"
+    ]
+  },
   "u5-mam-rad.futbal-a-tenis.en": {
     "en": "football and tennis",
     "t": "футбол і теніс"
@@ -1523,6 +1649,16 @@
   "u5-mam-rad.futbal-a-tenis.note": {
     "en": "**hrať** = to play: hrám, hráš, hrá… Hráme futbal. = We play football.",
     "t": "**hrať** = грати: hrám, hráš, hrá… Hráme futbal. = Ми граємо у футбол (без прийменника, на відміну від нашого «у»)."
+  },
+  "u5-mam-rad.futbal-a-tenis.words": {
+    "en": [
+      "football",
+      "tennis"
+    ],
+    "t": [
+      "футбол",
+      "теніс"
+    ]
   },
   "u5-mam-rad.choice-hudba.question": {
     "en": "What does “hudba” mean?",
@@ -1555,6 +1691,16 @@
   "u5-mam-rad.tancovat-a-spievat.note": {
     "en": "Tancovať goes like študovať: tancuj**em**. Spievať: spievam. And **plávať** = to swim: plávam.",
     "t": "Tancovať змінюється, як študovať: tancuj**em**, як «танцюю». Spievať: spievam. А **plávať** = плавати: plávam."
+  },
+  "u5-mam-rad.tancovat-a-spievat.words": {
+    "en": [
+      "to dance",
+      "to sing"
+    ],
+    "t": [
+      "танцювати",
+      "співати"
+    ]
   },
   "u5-mam-rad.grammar-mat-rad-like.title": {
     "en": "mať rád: to like",
@@ -2262,6 +2408,16 @@
   "u5-l6.torta-a-sviecky.note": {
     "en": "One candle is sviečka. Plural things don't change as objects: Kúpime sviečky.",
     "t": "Одна свічка — sviečka. Неістоти в множині в знахідному не змінюються, як і в нас: Kúpime sviečky. Увага: torta — жіночого роду."
+  },
+  "u5-l6.torta-a-sviecky.words": {
+    "en": [
+      "cake",
+      "candles"
+    ],
+    "t": [
+      "торт",
+      "свічки"
+    ]
   },
   "u5-l6.kytica.en": {
     "en": "bouquet (of flowers)",

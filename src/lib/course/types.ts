@@ -22,6 +22,14 @@ export type IntroExercise = {
    * "For a woman: …" or "For a man: …".
    */
   otherGender?: { sk: string; gender: "m" | "f" };
+  /**
+   * A card that teaches two or more words at once ("chlieb a maslo", "víno, pivo a džús"):
+   * each of them as the card has it, with its own meaning. Word review and writing
+   * practice then take them one by one, not the card's text as one item; the card itself
+   * shows as before. Not for a sentence or a set expression, which stays whole
+   * ("Dámy a páni!", "Na jednej strane…, na druhej strane…"). See AUTHORING.md.
+   */
+  words?: { sk: string; en: string }[];
   /** Single nouns, added as the course loads from the word's tags: its gender, or plural only. */
   gender?: "m" | "f" | "n" | "plural";
 };

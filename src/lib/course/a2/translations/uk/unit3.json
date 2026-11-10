@@ -189,6 +189,16 @@
     "en": "Lucia is showing Emma photos of her family. Formally they're **stará mama** and **starý otec**, together the **starí rodičia** (grandparents). Babka Helena, Lucia's dad's mum, lives with the family.",
     "t": "Луція показує Еммі родинні фотографії. Офіційно бабуся й дідусь — це **stará mama** і **starý otec**, а разом — **starí rodičia**. Бабуся Гелена, татова мама, живе разом із родиною."
   },
+  "a2-u3-rodina.babka-a-dedko.words": {
+    "en": [
+      "grandma",
+      "grandpa"
+    ],
+    "t": [
+      "бабуся",
+      "дідусь"
+    ]
+  },
   "a2-u3-rodina.ujo-a-teta.en": {
     "en": "uncle and aunt",
     "t": "дядько і тітка"
@@ -196,6 +206,16 @@
   "a2-u3-rodina.ujo-a-teta.note": {
     "en": "Ujo Pavol is Lucia's mum's brother, and teta Mirka is his wife. A dad's brother is properly **strýko**, but many Slovaks say ujo for both.",
     "t": "Дядько Павол — брат Луціїної мами, а тітка Мірка — його дружина. Татів брат, власне, — **strýko**, але багато словаків кажуть ujo про обох."
+  },
+  "a2-u3-rodina.ujo-a-teta.words": {
+    "en": [
+      "uncle",
+      "aunt"
+    ],
+    "t": [
+      "дядько",
+      "тітка"
+    ]
   },
   "a2-u3-rodina.match-babka.pairs": {
     "en": [
@@ -229,6 +249,16 @@
     "en": "Samko, the son of ujo Pavol and teta Mirka, is Lucia's **bratranec**. He's eight.",
     "t": "Самко, син дядька Павола й тітки Мірки, — **bratranec** Луції. Йому вісім років."
   },
+  "a2-u3-rodina.bratranec-a-sesternica.words": {
+    "en": [
+      "cousin (a boy)",
+      "cousin (a girl)"
+    ],
+    "t": [
+      "двоюрідний брат",
+      "двоюрідна сестра"
+    ]
+  },
   "a2-u3-rodina.fill-samko-je-luciin.en": {
     "en": "Samko is Lucia's cousin.",
     "t": "Самко — двоюрідний брат Луції."
@@ -245,6 +275,16 @@
     "en": "Lucia is babka Helena's **vnučka**, and Marek is her **vnuk**. Grandchildren together: **vnúčatá**.",
     "t": "Луція — **vnučka** бабусі Гелени, а Марек — її **vnuk**. Онуки разом — **vnúčatá**."
   },
+  "a2-u3-rodina.vnuk-a-vnucka.words": {
+    "en": [
+      "grandson",
+      "granddaughter"
+    ],
+    "t": [
+      "онук",
+      "онука"
+    ]
+  },
   "a2-u3-rodina.synovec-a-neter.en": {
     "en": "nephew and niece",
     "t": "племінник і племінниця"
@@ -252,6 +292,16 @@
   "a2-u3-rodina.synovec-a-neter.note": {
     "en": "To ujo Pavol, Lucia is a **neter**. To Lucia's mum, Samko is a **synovec**.",
     "t": "Для дядька Павола Луція — **neter**. Для Луціїної мами Самко — **synovec**."
+  },
+  "a2-u3-rodina.synovec-a-neter.words": {
+    "en": [
+      "nephew",
+      "niece"
+    ],
+    "t": [
+      "племінник",
+      "племінниця"
+    ]
   },
   "a2-u3-rodina.choice-kto-je-samko-mame.question": {
     "en": "Samko is the son of Lucia's mum's brother. What is he to Lucia's mum?",
@@ -309,6 +359,18 @@
   "a2-u3-rodina.matka-mama-mamka.note": {
     "en": "**Matka** is formal, for forms and the news; at home it's **mama** or **mamka**. Dad is **otec**, and daddy **ocko**.",
     "t": "**Matka** — офіційне слово, для анкет і новин; удома кажуть **mama** або **mamka**. Батько — **otec**, а татко — **ocko**."
+  },
+  "a2-u3-rodina.matka-mama-mamka.words": {
+    "en": [
+      "mother",
+      "mum",
+      "mummy"
+    ],
+    "t": [
+      "мати",
+      "мама",
+      "матуся"
+    ]
   },
   "a2-u3-rodina.choice-formal-matka.question": {
     "en": "Lucia is filling in a form. Which word for “mother” does the form use?",
@@ -521,6 +583,16 @@
   "a2-u3-povaha.vazny-a-vtipny.note": {
     "en": "Ujo Pavol is never **vážny**: he's vtipný and tells jokes all evening. **Taký, taká, také** = so, such: Prečo si dnes taký vážny?",
     "t": "Дядько Павол ніколи не буває **vážny**: він vtipný і цілий вечір розповідає анекдоти. **Taký, taká, také** = такий, така, таке: Prečo si dnes taký vážny?"
+  },
+  "a2-u3-povaha.vazny-a-vtipny.words": {
+    "en": [
+      "serious",
+      "funny"
+    ],
+    "t": [
+      "серйозний",
+      "дотепний"
+    ]
   },
   "a2-u3-povaha.smiat-sa.en": {
     "en": "to laugh",
@@ -933,6 +1005,16 @@
     "en": "Emma and Lucia are buying presents. Lucia's mum loves **detektívky**, babka likes **romány**, and Dad likes **ľudová hudba**, folk music.",
     "t": "Емма й Луція купують подарунки. Луціїна мама обожнює **detektívky**, бабуся любить **romány**, а тато — **ľudová hudba**, тобто народна музика."
   },
+  "a2-u3-darceky.roman-a-detektivka.words": {
+    "en": [
+      "a novel",
+      "a detective story"
+    ],
+    "t": [
+      "роман",
+      "детектив"
+    ]
+  },
   "a2-u3-darceky.fill-ten-roman-je-pre.en": {
     "en": "That novel is for Grandma.",
     "t": "Цей роман — для бабусі."
@@ -948,6 +1030,16 @@
   "a2-u3-darceky.sal-a-rukavice.note": {
     "en": "Shopping is a **nákup**. Gloves come in pairs, so you mostly say **rukavice** (one glove is a rukavica). Warm slippers are **teplé papuče**.",
     "t": "Покупки — **nákup**. Рукавички бувають парою, тож здебільшого кажуть **rukavice** (одна рукавичка — rukavica). Теплі капці — **teplé papuče**."
+  },
+  "a2-u3-darceky.sal-a-rukavice.words": {
+    "en": [
+      "a scarf",
+      "gloves"
+    ],
+    "t": [
+      "шарф",
+      "рукавички"
+    ]
   },
   "a2-u3-darceky.fill-emma-a-lucia-idu-na.en": {
     "en": "Emma and Lucia are going shopping.",
@@ -3490,6 +3582,16 @@
   "a2-u3-pocity.stastny-a-nestastny.note": {
     "en": "Emma is **šťastná**: there was a present for her under the Šimkos' tree too.",
     "t": "Емма **šťastná**: під ялинкою в Шимків знайшовся подарунок і для неї."
+  },
+  "a2-u3-pocity.stastny-a-nestastny.words": {
+    "en": [
+      "happy",
+      "unhappy"
+    ],
+    "t": [
+      "щасливий",
+      "нещасний"
+    ]
   },
   "a2-u3-pocity.fill-emma-je-stastna.en": {
     "en": "Emma is very happy.",

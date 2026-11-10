@@ -385,6 +385,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "spoľahlivý a nespoľahlivý",
           en: "reliable and unreliable",
+          words: [
+            { sk: "spoľahlivý", en: "reliable" },
+            { sk: "nespoľahlivý", en: "unreliable" },
+          ],
           note: "From **spoľahnúť sa na** (to rely on): Na Tomáša sa môžeš spoľahnúť. Since November he has been team leader, **vedúci tímu**.",
         },
         {
@@ -403,6 +407,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "úprimný a čestný",
           en: "sincere and honest",
+          words: [
+            { sk: "úprimný", en: "sincere" },
+            { sk: "čestný", en: "honest" },
+          ],
           note: "An úprimný person says what they think; a čestný one doesn't lie (**klamať**) or cheat.",
         },
         {
@@ -418,6 +426,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "trpezlivý a netrpezlivý",
           en: "patient and impatient",
+          words: [
+            { sk: "trpezlivý", en: "patient" },
+            { sk: "netrpezlivý", en: "impatient" },
+          ],
           note: "**trpezlivosť** = patience. Many character words take **ne-** for the opposite, like šťastný – nešťastný. Accepting people as they are is being **tolerantný**.",
         },
         {
@@ -463,6 +475,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "naivný a empatický",
           en: "naive and empathetic",
+          words: [
+            { sk: "naivný", en: "naive" },
+            { sk: "empatický", en: "empathetic" },
+          ],
           note: "A naivný person believes whatever they're told; an empatický one understands how others feel. Also **optimistický** and its opposite **pesimistický** (an optimista, a pesimista).",
         },
         {
@@ -552,6 +568,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "introvert a extrovert",
           en: "an introvert and an extrovert",
+          words: [
+            { sk: "introvert", en: "an introvert" },
+            { sk: "extrovert", en: "an extrovert" },
+          ],
           note: "**Som skôr introvert.** = I'm more of an introvert. The adjectives are **introvertný** and **extrovertný**.",
         },
         {
@@ -640,6 +660,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "sebecký a žiarlivý",
           en: "selfish and jealous",
+          words: [
+            { sk: "sebecký", en: "selfish" },
+            { sk: "žiarlivý", en: "jealous" },
+          ],
           note: "A sebecký person thinks only of himself. A žiarlivý partner doesn't like you meeting other people.",
         },
         {
@@ -1038,6 +1062,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "kosť a sval",
           en: "bone and muscle",
+          words: [
+            { sk: "kosť", en: "bone" },
+            { sk: "sval", en: "muscle" },
+          ],
           note: "Also **kĺb**, a joint like the knee, and **chrbtica**, the spine. You know zlomenina: a broken bone.",
         },
         {
@@ -1055,6 +1083,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "rana a krv",
           en: "a wound and blood",
+          words: [
+            { sk: "rana", en: "a wound" },
+            { sk: "krv", en: "blood" },
+          ],
           note: "Rana krváca. = The wound is bleeding (**krvácať**).",
         },
         {
@@ -1209,6 +1241,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "pečeň a obličky",
           en: "the liver and the kidneys",
+          words: [
+            { sk: "pečeň", en: "the liver" },
+            { sk: "obličky", en: "the kidneys" },
+          ],
           note: "You know srdce, žalúdok and pľúca. The brain is **mozog**: v mozgu.",
         },
         {
@@ -3873,6 +3909,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "výkon a zisk",
           en: "performance and profit",
+          words: [
+            { sk: "výkon", en: "performance" },
+            { sk: "zisk", en: "profit" },
+          ],
           note: "What Hudák hopes for from the weekend: lepšie vzťahy, lepší výkon a väčší zisk. After it: **Vzťahy sa vyjasnili.** = Relations have cleared up.",
         },
         {

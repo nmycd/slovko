@@ -1261,6 +1261,16 @@
     "en": "You buy them in a **drogéria** (A1, unit 5), with **zubná pasta** (toothpaste) and a **zubná kefka** (toothbrush).",
     "t": "Ularni **zubná pasta** (tish pastasi) va **zubná kefka** (tish choʻtkasi) bilan birga **drogéria** dan sotib olasiz (A1, 5-boʻlim)."
   },
+  "a2-u11-obchody.mydlo-a-sampon.words": {
+    "en": [
+      "soap",
+      "shampoo"
+    ],
+    "t": [
+      "sovun",
+      "shampun"
+    ]
+  },
   "a2-u11-obchody.choice-nepatri-syr.question": {
     "en": "Which word doesn't belong?",
     "t": "Qaysi soʻz ortiqcha?"
@@ -1299,6 +1309,16 @@
     "en": "**práčka** comes from prať (to do the washing), **chladnička** from chladno (cool). A shop that sells them often just says **ELEKTRO**.",
     "t": "**práčka** prať (kir yuvmoq) dan, **chladnička** chladno (salqin) dan. Ularni sotadigan doʻkon yozuvida koʻpincha shunchaki **ELEKTRO** deyiladi."
   },
+  "a2-u11-obchody.pracka-a-chladnicka.words": {
+    "en": [
+      "washing machine",
+      "fridge"
+    ],
+    "t": [
+      "kir yuvish mashinasi",
+      "muzlatgich"
+    ]
+  },
   "a2-u11-obchody.mikrovlnka-a-vysavac.en": {
     "en": "microwave and vacuum cleaner",
     "t": "mikrotoʻlqinli pech va changyutgich"
@@ -1306,6 +1326,16 @@
   "a2-u11-obchody.mikrovlnka-a-vysavac.note": {
     "en": "**mikrovlnka** is short for mikrovlnná rúra (rúra = oven). Emma and Lucia need both for their new flat. An iron is a **žehlička**.",
     "t": "**mikrovlnka** — mikrovlnná rúra (rúra = pech, duxovka) ning qisqartmasi. Emma va Lusiyaga yangi kvartiralari uchun ikkalasi ham kerak. Dazmol — **žehlička**."
+  },
+  "a2-u11-obchody.mikrovlnka-a-vysavac.words": {
+    "en": [
+      "microwave",
+      "vacuum cleaner"
+    ],
+    "t": [
+      "mikrotoʻlqinli pech",
+      "changyutgich"
+    ]
   },
   "a2-u11-obchody.build-potrebujeme-mikrovlnku.prompt": {
     "en": "Lucia: We need a microwave and a vacuum cleaner.",
@@ -1850,6 +1880,16 @@
   "a2-u11-online.sledovat-a-zdielat.note": {
     "en": "**sledovať** goes like študovať (sledujem), **zdieľať** like volať (zdieľam). Marek zdieľa **video**, and Lucia writes a **komentár** under it. Sledovať is also to watch: sledovať správy.",
     "t": "**sledovať** študovať kabi tuslanadi (sledujem), **zdieľať** esa volať kabi (zdieľam). Marek **video** ulashadi, Lusiya esa uning ostiga **komentár** (izoh) yozadi. Sledovať «tomosha qilmoq» degani ham: sledovať správy (yangiliklarni koʻrmoq)."
+  },
+  "a2-u11-online.sledovat-a-zdielat.words": {
+    "en": [
+      "to follow (online)",
+      "to share (online)"
+    ],
+    "t": [
+      "kuzatmoq (internetda)",
+      "ulashmoq (internetda)"
+    ]
   },
   "a2-u11-online.fill-lucia-sleduje-mareka.en": {
     "en": "Lucia follows Marek on social media.",
@@ -3262,6 +3302,16 @@
   "a2-u11-obrazok.chlapec-a-dievca.note": {
     "en": "**Dievča** is neuter: to malé dievča. More than one: chlapci, dievčatá; together they're **deti**. Grown-ups: muž, žena, starý pán.",
     "t": "**Dievča** oʻrta jinsda: to malé dievča (oʻsha kichkina qizcha). Bittadan koʻp: chlapci, dievčatá; birgalikda ular — **deti** (bolalar). Kattalar: muž (erkak), žena (ayol), starý pán (keksa kishi)."
+  },
+  "a2-u11-obrazok.chlapec-a-dievca.words": {
+    "en": [
+      "a boy",
+      "a girl"
+    ],
+    "t": [
+      "oʻgʻil bola",
+      "qiz bola"
+    ]
   },
   "a2-u11-obrazok.fill-na-obrazku-su.en": {
     "en": "There are two children in the picture.",

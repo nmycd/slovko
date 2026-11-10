@@ -91,6 +91,18 @@
     "en": "Many country names end in -sko or -cko. From Germany: z Nemecka.",
     "t": "ბევრი ქვეყნის სახელი ბოლოვდება -sko ან -cko დაბოლოებით. გერმანიიდან: z Nemecka."
   },
+  "u2-l1.nemecko-taliansko-polsko.words": {
+    "en": [
+      "Germany",
+      "Italy",
+      "Poland"
+    ],
+    "t": [
+      "გერმანია",
+      "იტალია",
+      "პოლონეთი"
+    ]
+  },
   "u2-l1.match-slovensko.pairs": {
     "en": [
       "Slovakia",
@@ -164,6 +176,16 @@
   "u2-l1.slovak-slovenka.note": {
     "en": "Women's forms end in **-ka**: Sloven**ka**, Nem**ka** (German), Talian**ka** (Italian). Men's: Slovák, Nemec, Talian.",
     "t": "ქალის ფორმებს აქვს დაბოლოება **-ka**: Sloven**ka**, Nem**ka** (გერმანელი), Talian**ka** (იტალიელი). კაცის ფორმები: Slovák, Nemec, Talian."
+  },
+  "u2-l1.slovak-slovenka.words": {
+    "en": [
+      "a Slovak man",
+      "a Slovak woman"
+    ],
+    "t": [
+      "სლოვაკი კაცი",
+      "სლოვაკი ქალი"
+    ]
   },
   "u2-l1.match-slovak.pairs": {
     "en": [
@@ -1686,9 +1708,41 @@
     "en": "Zero is **nula**. “One” matches the noun's gender: jeden mobil, jedn**a** izba, jedn**o** auto.",
     "t": "ნული არის **nula**. „ერთი“ იცვლება სიტყვის სქესის მიხედვით: jeden mobil (ერთი ტელეფონი), jedn**a** izba (ერთი ოთახი), jedn**o** auto (ერთი მანქანა)."
   },
+  "u2-l6.jeden-dva-tri.words": {
+    "en": [
+      "one",
+      "two",
+      "three",
+      "four",
+      "five"
+    ],
+    "t": [
+      "ერთი",
+      "ორი",
+      "სამი",
+      "ოთხი",
+      "ხუთი"
+    ]
+  },
   "u2-l6.sest-sedem-osem.en": {
     "en": "six, seven, eight, nine, ten",
     "t": "ექვსი, შვიდი, რვა, ცხრა, ათი"
+  },
+  "u2-l6.sest-sedem-osem.words": {
+    "en": [
+      "six",
+      "seven",
+      "eight",
+      "nine",
+      "ten"
+    ],
+    "t": [
+      "ექვსი",
+      "შვიდი",
+      "რვა",
+      "ცხრა",
+      "ათი"
+    ]
   },
   "u2-l6.match-dva.pairs": {
     "en": [
@@ -1730,6 +1784,18 @@
     "en": "11–19 end in **-násť**: **štr**násť (14, a short form of štyri), pätnásť, šestnásť, sedemnásť, osemnásť, devätnásť.",
     "t": "11–19 რიცხვებს აქვს დაბოლოება **-násť**: **štr**násť (14; štr- არის შემოკლებული štyri), pätnásť, šestnásť, sedemnásť, osemnásť, devätnásť."
   },
+  "u2-l6.jedenast-dvanast-trinast.words": {
+    "en": [
+      "eleven",
+      "twelve",
+      "thirteen"
+    ],
+    "t": [
+      "თერთმეტი",
+      "თორმეტი",
+      "ცამეტი"
+    ]
+  },
   "u2-l6.dvadsat-tridsat-styridsat.en": {
     "en": "twenty, thirty, forty",
     "t": "ოცი, ოცდაათი, ორმოცი"
@@ -1737,6 +1803,18 @@
   "u2-l6.dvadsat-tridsat-styridsat.note": {
     "en": "From 50 on, tens end in **-desiat**: päťdesiat, šesťdesiat, sedemdesiat… And 100 is **sto**.",
     "t": "სლოვაკური ათეულებით ითვლის და არა ოცეულებით, როგორც ქართული. 50-დან ათეულებს აქვს დაბოლოება **-desiat**: päťdesiat (5 × 10), šesťdesiat, sedemdesiat… 100 კი არის **sto**."
+  },
+  "u2-l6.dvadsat-tridsat-styridsat.words": {
+    "en": [
+      "twenty",
+      "thirty",
+      "forty"
+    ],
+    "t": [
+      "ოცი",
+      "ოცდაათი",
+      "ორმოცი"
+    ]
   },
   "u2-l6.match-jedenast.pairs": {
     "en": [
@@ -1807,6 +1885,18 @@
   "u2-l6.prvy-druhy-treti.note": {
     "en": "Words for order end in **-ý** or **-í**: prvý, druhý, tretí, štvrtý, piaty.",
     "t": "რიგობით რიცხვით სახელებს აქვს დაბოლოება **-ý** ან **-í**: prvý, druhý, tretí, štvrtý, piaty."
+  },
+  "u2-l6.prvy-druhy-treti.words": {
+    "en": [
+      "first",
+      "second",
+      "third"
+    ],
+    "t": [
+      "პირველი",
+      "მეორე",
+      "მესამე"
+    ]
   },
   "u2-l6.choice-second.question": {
     "en": "What does “druhý” mean?",

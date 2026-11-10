@@ -803,6 +803,10 @@ export const unit11: Unit = {
           type: "intro",
           sk: "mydlo a šampón",
           en: "soap and shampoo",
+          words: [
+            { sk: "mydlo", en: "soap" },
+            { sk: "šampón", en: "shampoo" },
+          ],
           note: "You buy them in a **drogéria** (A1, unit 5), with **zubná pasta** (toothpaste) and a **zubná kefka** (toothbrush).",
         },
         {
@@ -848,6 +852,10 @@ export const unit11: Unit = {
           type: "intro",
           sk: "práčka a chladnička",
           en: "washing machine and fridge",
+          words: [
+            { sk: "práčka", en: "washing machine" },
+            { sk: "chladnička", en: "fridge" },
+          ],
           note: "**práčka** comes from prať (to do the washing), **chladnička** from chladno (cool). A shop that sells them often just says **ELEKTRO**.",
         },
         {
@@ -855,6 +863,10 @@ export const unit11: Unit = {
           type: "intro",
           sk: "mikrovlnka a vysávač",
           en: "microwave and vacuum cleaner",
+          words: [
+            { sk: "mikrovlnka", en: "microwave" },
+            { sk: "vysávač", en: "vacuum cleaner" },
+          ],
           note: "**mikrovlnka** is short for mikrovlnná rúra (rúra = oven). Emma and Lucia need both for their new flat. An iron is a **žehlička**.",
         },
         {
@@ -1484,6 +1496,10 @@ export const unit11: Unit = {
           type: "intro",
           sk: "sledovať a zdieľať",
           en: "to follow and to share (online)",
+          words: [
+            { sk: "sledovať", en: "to follow (online)" },
+            { sk: "zdieľať", en: "to share (online)" },
+          ],
           note: "**sledovať** goes like študovať (sledujem), **zdieľať** like volať (zdieľam). Marek zdieľa **video**, and Lucia writes a **komentár** under it. Sledovať is also to watch: sledovať správy.",
         },
         {
@@ -2508,6 +2524,10 @@ export const unit11: Unit = {
           type: "intro",
           sk: "chlapec a dievča",
           en: "a boy and a girl",
+          words: [
+            { sk: "chlapec", en: "a boy" },
+            { sk: "dievča", en: "a girl" },
+          ],
           note: "**Dievča** is neuter: to malé dievča. More than one: chlapci, dievčatá; together they're **deti**. Grown-ups: muž, žena, starý pán.",
         },
         {

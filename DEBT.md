@@ -349,9 +349,15 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   Done (2026-11-09): the reading and listening texts are live as ordinary
   lessons, and word review asks for a word typed from its meaning at 4 days'
   strength instead of 21, counts a hinted answer as hard, stops at 40 reviews a
-  day and shows one stop on the path while words wait. Next: splitting the pair
-  and list cards into single review words (about 1,100 characters of audio).
-  Planned, not built: exercises already written played by ear, older exercises
+  day and shows one stop on the path while words wait; and 130 cards that taught
+  two or more words at once ("chlieb a maslo") now name each word (`words`), so
+  word review asks them singly: 278 words, 121 new clips. Owed from that: the
+  phrases step of a plain `generate:audio` run per course, 74 texts and 472
+  characters, of which four matter ("na recept", "bez receptu", "po prvé", "po
+  druhé": the browser's voice says them until then) and 70 are single words'
+  stand-in clips that never play. The new words' meanings in Uzbek and Georgian
+  were cut from each card's own translation and want the same native read as
+  the rest. Planned, not built: exercises already written played by ear, older exercises
   and grammar coming back inside the path, and A2's and B1's long runs of one
   kind of lesson broken up. Three of the owner's decisions are still open at the
   top of that file. The state before any of it is the tag `pre-course-rework`.
@@ -469,10 +475,9 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   voice. The owner approved every text on 2026-11-09 ("mark draft lessons as
   good"): the 149 reading and listening lessons of A1, A2 units 1–10 and B1 are
   ordinary required lessons now, 55 of them heard first. A2 unit 11's four wait
-  with their unit. Owed since: 22 single words the texts play on their own, about
-  220 characters (`generate:audio`, a plain run per course; the browser's voice
-  says them until then), and 13 of the texts' words missing from the word table
-  (`morph:check` names them; their hint links lead nowhere).
+  with their unit. Owed since: 13 of the texts' words missing from the word table
+  (`morph:check` names them; their hint links lead nowhere). The 22 single words
+  the texts play on their own got their clips the same day.
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by
   AI, plus editorial passes. As of October 2026: English read and fine,

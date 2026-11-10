@@ -165,6 +165,16 @@
     "en": "In the app: **odchod** 15.10 (leaving), **príchod** 18.05 (arriving). Rýchlik má príchod o šiestej. = The fast train gets in at six.",
     "t": "აპლიკაციაში: **odchod** 15.10 (გასვლა), **príchod** 18.05 (ჩამოსვლა). Rýchlik má príchod o šiestej. = ჩქარი მატარებელი ექვს საათზე ჩამოდის."
   },
+  "a2-u4-l1.odchod-a-prichod.words": {
+    "en": [
+      "departure",
+      "arrival"
+    ],
+    "t": [
+      "გასვლა",
+      "ჩამოსვლა"
+    ]
+  },
   "a2-u4-l1.choice-v-aplikacii-rychlik.question": {
     "en": "This is the line in Lucia's app. When does the train get to Bratislava?",
     "t": "ეს ლუციას აპლიკაციის სტრიქონია. როდის ჩადის მატარებელი ბრატისლავაში?"
@@ -1144,6 +1154,16 @@
   "a2-u4-l6.odlet-a-prilet.note": {
     "en": "For trains it's odchod and príchod. For planes: **odlet** and **prílet**, from letieť.",
     "t": "მატარებლისთვის არის odchod და príchod (გასვლა და ჩამოსვლა). თვითმფრინავისთვის: **odlet** და **prílet**, letieť-დან (ფრენა)."
+  },
+  "a2-u4-l6.odlet-a-prilet.words": {
+    "en": [
+      "departure (of a plane)",
+      "arrival (of a plane)"
+    ],
+    "t": [
+      "გაფრენა (თვითმფრინავის)",
+      "ჩამოფრენა (თვითმფრინავის)"
+    ]
   },
   "a2-u4-l6.fill-odlet-je-o.en": {
     "en": "Departure is at seven in the morning and arrival in Dublin at nine.",
@@ -2252,6 +2272,16 @@
   "a2-u4-l10.skoro-a-neskoro.note": {
     "en": "**Zajtra musím vstávať skoro.** = I have to get up early tomorrow. **Je neskoro.** = It's late.",
     "t": "**Zajtra musím vstávať skoro.** = ხვალ ადრე უნდა ავდგე. **Je neskoro.** = გვიანია."
+  },
+  "a2-u4-l10.skoro-a-neskoro.words": {
+    "en": [
+      "early",
+      "late"
+    ],
+    "t": [
+      "ადრე",
+      "გვიან"
+    ]
   },
   "a2-u4-l10.nacas.en": {
     "en": "on time",

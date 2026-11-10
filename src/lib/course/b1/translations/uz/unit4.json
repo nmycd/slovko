@@ -443,6 +443,16 @@
     "en": "From **spoľahnúť sa na** (to rely on): Na Tomáša sa môžeš spoľahnúť. Since November he has been team leader, **vedúci tímu**.",
     "t": "**spoľahnúť sa na** (…ga tayanmoq, ishonmoq) dan: Na Tomáša sa môžeš spoľahnúť. = Tomashga ishonsang boʻladi. Noyabrdan beri u jamoa rahbari — **vedúci tímu**."
   },
+  "b1-u4-l3.spolahlivy-a-nespolahlivy.words": {
+    "en": [
+      "reliable",
+      "unreliable"
+    ],
+    "t": [
+      "ishonchli",
+      "ishonchsiz"
+    ]
+  },
   "b1-u4-l3.fill-na-tomasa-sa.en": {
     "en": "You can rely on Tomáš, he's very reliable.",
     "t": "Tomashga ishonsang boʻladi, u juda ishonchli."
@@ -459,6 +469,16 @@
     "en": "An úprimný person says what they think; a čestný one doesn't lie (**klamať**) or cheat.",
     "t": "úprimný odam oʻylaganini aytadi; čestný odam yolgʻon gapirmaydi (**klamať**) va aldamaydi."
   },
+  "b1-u4-l3.uprimny-a-cestny.words": {
+    "en": [
+      "sincere",
+      "honest"
+    ],
+    "t": [
+      "samimiy",
+      "halol"
+    ]
+  },
   "b1-u4-l3.choice-lucia-vzdy-povie.question": {
     "en": "Lucia always says what she thinks, even when it isn't pleasant. What is she?",
     "t": "Lusiya yoqimsiz boʻlsa ham, doim oʻylaganini aytadi. U qanday odam?"
@@ -470,6 +490,16 @@
   "b1-u4-l3.trpezlivy-a-netrpezlivy.note": {
     "en": "**trpezlivosť** = patience. Many character words take **ne-** for the opposite, like šťastný – nešťastný. Accepting people as they are is being **tolerantný**.",
     "t": "**trpezlivosť** = sabr. Feʼl-atvorni bildiruvchi koʻp soʻzlar zid maʼnosini **ne-** bilan yasaydi, xuddi šťastný – nešťastný (baxtli – baxtsiz) kabi; oʻzbekchada bu ishni koʻpincha -siz bajaradi. Odamlarni borligicha qabul qiladigan kishi — **tolerantný** (bagʻrikeng)."
+  },
+  "b1-u4-l3.trpezlivy-a-netrpezlivy.words": {
+    "en": [
+      "patient",
+      "impatient"
+    ],
+    "t": [
+      "sabrli",
+      "sabrsiz"
+    ]
   },
   "b1-u4-l3.fill-marek-je-pracovity.en": {
     "en": "Marek is hard-working, but in the kitchen he's impatient: he doesn't like waiting.",
@@ -518,6 +548,16 @@
   "b1-u4-l3.naivny-a-empaticky.note": {
     "en": "A naivný person believes whatever they're told; an empatický one understands how others feel. Also **optimistický** and its opposite **pesimistický** (an optimista, a pesimista).",
     "t": "naivný odam nima deyishsa, ishonaveradi; empatický odam boshqalar nimani his qilayotganini tushunadi. Yana: **optimistický** va uning teskarisi **pesimistický** (optimista — optimist, pesimista — pessimist)."
+  },
+  "b1-u4-l3.naivny-a-empaticky.words": {
+    "en": [
+      "naive",
+      "empathetic"
+    ],
+    "t": [
+      "soddadil",
+      "hamdard"
+    ]
   },
   "b1-u4-l3.choice-marek-nikdy-neklame.question": {
     "en": "What is Marek like?",
@@ -624,6 +664,16 @@
   "b1-u4-l4.introvert-a-extrovert.note": {
     "en": "**Som skôr introvert.** = I'm more of an introvert. The adjectives are **introvertný** and **extrovertný**.",
     "t": "**Som skôr introvert.** = Men koʻproq introvertman. Sifatlari — **introvertný** va **extrovertný**."
+  },
+  "b1-u4-l4.introvert-a-extrovert.words": {
+    "en": [
+      "an introvert",
+      "an extrovert"
+    ],
+    "t": [
+      "introvert",
+      "ekstravert"
+    ]
   },
   "b1-u4-l4.build-som-skor-introvert.prompt": {
     "en": "I'm more of an introvert.",
@@ -772,6 +822,16 @@
   "b1-u4-l4.sebecky-a-ziarlivy.note": {
     "en": "A sebecký person thinks only of himself. A žiarlivý partner doesn't like you meeting other people.",
     "t": "sebecký odam faqat oʻzini oʻylaydi. žiarlivý sherik boshqa odamlar bilan uchrashishingizni yoqtirmaydi."
+  },
+  "b1-u4-l4.sebecky-a-ziarlivy.words": {
+    "en": [
+      "selfish",
+      "jealous"
+    ],
+    "t": [
+      "xudbin",
+      "rashkchi"
+    ]
   },
   "b1-u4-l4.zvedavy.en": {
     "en": "curious; nosy",
@@ -1217,6 +1277,16 @@
     "en": "Also **kĺb**, a joint like the knee, and **chrbtica**, the spine. You know zlomenina: a broken bone.",
     "t": "Yana: **kĺb** — tizza kabi boʻgʻim, va **chrbtica** — umurtqa pogʻonasi. zlomenina sizga tanish: singan suyak."
   },
+  "b1-u4-l7.kost-a-sval.words": {
+    "en": [
+      "bone",
+      "muscle"
+    ],
+    "t": [
+      "suyak",
+      "mushak"
+    ]
+  },
   "b1-u4-l7.match-kost.pairs": {
     "en": [
       "bone",
@@ -1238,6 +1308,16 @@
   "b1-u4-l7.rana-a-krv.note": {
     "en": "Rana krváca. = The wound is bleeding (**krvácať**).",
     "t": "Rana krváca. = Yaradan qon ketyapti (**krvácať**)."
+  },
+  "b1-u4-l7.rana-a-krv.words": {
+    "en": [
+      "a wound",
+      "blood"
+    ],
+    "t": [
+      "yara",
+      "qon"
+    ]
   },
   "b1-u4-l7.osetrit.en": {
     "en": "to treat, to dress (a wound)",
@@ -1392,6 +1472,16 @@
   "b1-u4-l8.pecen-a-oblicky.note": {
     "en": "You know srdce, žalúdok and pľúca. The brain is **mozog**: v mozgu.",
     "t": "srdce, žalúdok va pľúca sizga tanish. Miya — **mozog**: v mozgu (miyada)."
+  },
+  "b1-u4-l8.pecen-a-oblicky.words": {
+    "en": [
+      "the liver",
+      "the kidneys"
+    ],
+    "t": [
+      "jigar",
+      "buyraklar"
+    ]
   },
   "b1-u4-l8.match-organy.pairs": {
     "en": [
@@ -4780,6 +4870,16 @@
   "b1-u4-l22.vykon-a-zisk.note": {
     "en": "What Hudák hopes for from the weekend: lepšie vzťahy, lepší výkon a väčší zisk. After it: **Vzťahy sa vyjasnili.** = Relations have cleared up.",
     "t": "Hudak bu dam olish kunlaridan nima kutadi: lepšie vzťahy, lepší výkon a väčší zisk. Undan keyin: **Vzťahy sa vyjasnili.** = Munosabatlar oydinlashdi."
+  },
+  "b1-u4-l22.vykon-a-zisk.words": {
+    "en": [
+      "performance",
+      "profit"
+    ],
+    "t": [
+      "samaradorlik",
+      "foyda"
+    ]
   },
   "b1-u4-l22.build-lepsie-vztahy-znamenaju.prompt": {
     "en": "Better relationships mean better performance.",

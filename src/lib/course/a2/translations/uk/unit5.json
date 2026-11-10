@@ -482,6 +482,16 @@
     "en": "Patients call a doctor **pán doktor** or **pani doktorka**.",
     "t": "До лікаря звертаються **pán doktor** чи **pani doktorka**, як наше «пане лікарю», «пані лікарко»."
   },
+  "a2-u5-l3.lekar-a-pacient.words": {
+    "en": [
+      "doctor",
+      "patient"
+    ],
+    "t": [
+      "лікар",
+      "пацієнт"
+    ]
+  },
   "a2-u5-l3.co-vam-je.en": {
     "en": "What's the matter?",
     "t": "Що з вами?"
@@ -758,6 +768,16 @@
   "a2-u5-l5.na-recept-bez-receptu.note": {
     "en": "**bez** = without. Medicines you can buy without a prescription are sold at the **voľný predaj** window.",
     "t": "**bez** = без. Ліки, які можна купити без рецепта, продають у віконці **voľný predaj**, «вільний продаж»."
+  },
+  "a2-u5-l5.na-recept-bez-receptu.words": {
+    "en": [
+      "on prescription",
+      "over the counter"
+    ],
+    "t": [
+      "за рецептом",
+      "без рецепта"
+    ]
   },
   "a2-u5-l5.choice-antibiotika-su-na.question": {
     "en": "What does the pharmacist say?",
@@ -1586,6 +1606,16 @@
     "en": "**krk** = neck. Slovaks also say Bolí ma krk for a sore throat.",
     "t": "**krk** = шия. Словаки кажуть Bolí ma krk і тоді, коли болить горло."
   },
+  "a2-u5-l9.hlava-a-krk.words": {
+    "en": [
+      "head",
+      "neck"
+    ],
+    "t": [
+      "голова",
+      "шия"
+    ]
+  },
   "a2-u5-l9.rameno-a-ruka.en": {
     "en": "shoulder and arm",
     "t": "плече й рука"
@@ -1593,6 +1623,16 @@
   "a2-u5-l9.rameno-a-ruka.note": {
     "en": "**rameno** = shoulder (also **plece**). On the hand: **prsty** (fingers; one is a prst) and the **palec** (thumb).",
     "t": "**rameno** = плече (а ще **plece**, як наше «плече»). На руці — **prsty** (пальці; один — prst, пор. «перстень») і **palec** (великий палець)."
+  },
+  "a2-u5-l9.rameno-a-ruka.words": {
+    "en": [
+      "shoulder",
+      "arm"
+    ],
+    "t": [
+      "плече",
+      "рука"
+    ]
   },
   "a2-u5-l9.match-krk.pairs": {
     "en": [
@@ -1618,6 +1658,16 @@
     "en": "Bolí ma chrbát. = My back hurts. Bolí ma brucho. = I've got a stomach ache.",
     "t": "Bolí ma chrbát. = У мене болить спина. Bolí ma brucho. = У мене болить живіт."
   },
+  "a2-u5-l9.chrbat-a-brucho.words": {
+    "en": [
+      "back",
+      "stomach"
+    ],
+    "t": [
+      "спина",
+      "живіт"
+    ]
+  },
   "a2-u5-l9.noha-a-koleno.en": {
     "en": "leg and knee",
     "t": "нога й коліно"
@@ -1625,6 +1675,16 @@
   "a2-u5-l9.noha-a-koleno.note": {
     "en": "Plurals: **nohy, kolená**. Noha is the leg and the foot.",
     "t": "Множина: **nohy, kolená**. Noha, як і наше «нога», — це і нога, і стопа."
+  },
+  "a2-u5-l9.noha-a-koleno.words": {
+    "en": [
+      "leg",
+      "knee"
+    ],
+    "t": [
+      "нога",
+      "коліно"
+    ]
   },
   "a2-u5-l9.choice-boli-ma-chrbat.question": {
     "en": "Where does it hurt?",
@@ -1758,6 +1818,16 @@
     "en": "On the arm: **lakeť** (elbow), **zápästie** (wrist), **dlaň** (palm).",
     "t": "На руці: **lakeť** (лікоть), **zápästie** (зап'ясток), **dlaň** (долоня)."
   },
+  "a2-u5-l9.laket-a-zapastie.words": {
+    "en": [
+      "elbow",
+      "wrist"
+    ],
+    "t": [
+      "лікоть",
+      "зап'ясток"
+    ]
+  },
   "a2-u5-l9.clenok-a-pata.en": {
     "en": "ankle and heel",
     "t": "щиколотка й п'ята"
@@ -1765,6 +1835,16 @@
   "a2-u5-l9.clenok-a-pata.note": {
     "en": "A skier's injury: **Vyvrtol som si členok.** = I've sprained my ankle.",
     "t": "Типова травма лижника: **Vyvrtol som si členok.** = Я підвернув щиколотку."
+  },
+  "a2-u5-l9.clenok-a-pata.words": {
+    "en": [
+      "ankle",
+      "heel"
+    ],
+    "t": [
+      "щиколотка",
+      "п'ята"
+    ]
   },
   "a2-u5-l9.match-lakete.pairs": {
     "en": [
@@ -1866,6 +1946,16 @@
     "en": "One eye is **oko** and one ear **ucho**, but two are **oči** and **uši**, plurals of their own: Mám modré oči.",
     "t": "Одне око — **oko**, одне вухо — **ucho**, а двоє — **oči** і **uši**, особлива множина, як наше «очі»: Mám modré oči. = У мене блакитні очі."
   },
+  "a2-u5-l10.oci-a-usi.words": {
+    "en": [
+      "eyes",
+      "ears"
+    ],
+    "t": [
+      "очі",
+      "вуха"
+    ]
+  },
   "a2-u5-l10.nos-a-usta.en": {
     "en": "nose and mouth",
     "t": "ніс і рот"
@@ -1873,6 +1963,16 @@
   "a2-u5-l10.nos-a-usta.note": {
     "en": "**ústa** exists only in the plural: Ústa **sú**… In the mouth are **zuby** (teeth) and the **jazyk** (tongue); around it, the **pery** (lips).",
     "t": "**ústa** вживається лише в множині, як наше «уста»: Ústa **sú**… У роті — **zuby** (зуби) і **jazyk** (язик), а навколо — **pery** (губи)."
+  },
+  "a2-u5-l10.nos-a-usta.words": {
+    "en": [
+      "nose",
+      "mouth"
+    ],
+    "t": [
+      "ніс",
+      "рот"
+    ]
   },
   "a2-u5-l10.match-tvar.pairs": {
     "en": [

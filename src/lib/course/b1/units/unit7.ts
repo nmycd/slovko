@@ -387,6 +387,10 @@ export const unit7: Unit = {
           type: "intro",
           sk: "kostýmy a kulisy",
           en: "costumes and scenery",
+          words: [
+            { sk: "kostýmy", en: "costumes" },
+            { sk: "kulisy", en: "scenery" },
+          ],
           note: "**Kulisy** are the painted walls and things on the stage; one piece is a kulisa.",
         },
         {
@@ -522,6 +526,10 @@ export const unit7: Unit = {
           type: "intro",
           sk: "pískať a kričať",
           en: "to whistle and to shout",
+          words: [
+            { sk: "pískať", en: "to whistle" },
+            { sk: "kričať", en: "to shout" },
+          ],
           note: "In Slovakia an audience **píska** (whistles) when it doesn't like a show. **Kričať** goes kričím, kričíš… kričia: Diváci kričali: Bravo!",
         },
         {
@@ -706,6 +714,10 @@ export const unit7: Unit = {
           type: "intro",
           sk: "komédia a tragédia",
           en: "comedy and tragedy",
+          words: [
+            { sk: "komédia", en: "comedy" },
+            { sk: "tragédia", en: "tragedy" },
+          ],
           note: "A **komédia** is funny (veselá); a **tragédia** is sad (smutná) and ends badly.",
         },
         {
@@ -1077,6 +1089,10 @@ export const unit7: Unit = {
           type: "intro",
           sk: "horor a triler",
           en: "horror film and thriller",
+          words: [
+            { sk: "horor", en: "horror film" },
+            { sk: "triler", en: "thriller" },
+          ],
           note: "Lucia **horory** nepozerá, ale Tomáš má rád **trilery**.",
         },
         {
@@ -1242,6 +1258,10 @@ export const unit7: Unit = {
           type: "intro",
           sk: "kamera a strih",
           en: "camera work and editing",
+          words: [
+            { sk: "kamera", en: "camera work" },
+            { sk: "strih", en: "editing" },
+          ],
           note: "**kamera** = the film camera and how it's used; **strih** = the editing, cutting the film together.",
         },
         {
@@ -1821,6 +1841,10 @@ export const unit7: Unit = {
           type: "intro",
           sk: "maliar a sochár",
           en: "painter and sculptor",
+          words: [
+            { sk: "maliar", en: "painter" },
+            { sk: "sochár", en: "sculptor" },
+          ],
           otherGender: { sk: "maliarka a sochárka", gender: "f" },
           note: "A maliar **maľuje** obrazy (paints pictures); a sochár makes **sochy** (sculptures, statues). An **ilustrátor** draws the pictures in books.",
         },
@@ -2425,6 +2449,10 @@ export const unit7: Unit = {
           type: "intro",
           sk: "látka a vzor",
           en: "fabric and pattern",
+          words: [
+            { sk: "látka", en: "fabric" },
+            { sk: "vzor", en: "pattern" },
+          ],
           note: "Pani Bednárová: **Látku** sme kupovali v obchode a **vzory** sme si kreslili samy. = We bought the fabric and drew our own patterns.",
         },
         {
@@ -2652,6 +2680,10 @@ export const unit7: Unit = {
           type: "intro",
           sk: "náušnice a náhrdelník",
           en: "earrings and a necklace",
+          words: [
+            { sk: "náušnice", en: "earrings" },
+            { sk: "náhrdelník", en: "a necklace" },
+          ],
           note: "Usually plural: **náušnice** (a pair); one is a náušnica.",
         },
         {

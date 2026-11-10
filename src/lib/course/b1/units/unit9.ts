@@ -451,6 +451,10 @@ export const unit9: Unit = {
           type: "intro",
           sk: "koalícia a opozícia",
           en: "coalition and opposition",
+          words: [
+            { sk: "koalícia", en: "coalition" },
+            { sk: "opozícia", en: "opposition" },
+          ],
           note: "The parties in the government make up the **koalícia**, which has **viac ako polovicu** (more than half) of the MPs. The other parties are the **opozícia**.",
         },
         {

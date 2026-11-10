@@ -63,6 +63,11 @@ export const unit2: Unit = {
           type: "intro",
           sk: "Nemecko, Taliansko, Poľsko",
           en: "Germany, Italy, Poland",
+          words: [
+            { sk: "Nemecko", en: "Germany" },
+            { sk: "Taliansko", en: "Italy" },
+            { sk: "Poľsko", en: "Poland" },
+          ],
           note: "Many country names end in -sko or -cko. From Germany: z Nemecka.",
         },
         {
@@ -134,6 +139,10 @@ export const unit2: Unit = {
           type: "intro",
           sk: "Slovák, Slovenka",
           en: "a Slovak man, a Slovak woman",
+          words: [
+            { sk: "Slovák", en: "a Slovak man" },
+            { sk: "Slovenka", en: "a Slovak woman" },
+          ],
           note: "Women's forms end in **-ka**: Sloven**ka**, Nem**ka** (German), Talian**ka** (Italian). Men's: Slovák, Nemec, Talian.",
         },
         {
@@ -1122,9 +1131,28 @@ export const unit2: Unit = {
           type: "intro",
           sk: "jeden, dva, tri, štyri, päť",
           en: "one, two, three, four, five",
+          words: [
+            { sk: "jeden", en: "one" },
+            { sk: "dva", en: "two" },
+            { sk: "tri", en: "three" },
+            { sk: "štyri", en: "four" },
+            { sk: "päť", en: "five" },
+          ],
           note: "Zero is **nula**. “One” matches the noun's gender: jeden mobil, jedn**a** izba, jedn**o** auto.",
         },
-        { id: "sest-sedem-osem", type: "intro", sk: "šesť, sedem, osem, deväť, desať", en: "six, seven, eight, nine, ten" },
+        {
+          id: "sest-sedem-osem",
+          type: "intro",
+          sk: "šesť, sedem, osem, deväť, desať",
+          en: "six, seven, eight, nine, ten",
+          words: [
+            { sk: "šesť", en: "six" },
+            { sk: "sedem", en: "seven" },
+            { sk: "osem", en: "eight" },
+            { sk: "deväť", en: "nine" },
+            { sk: "desať", en: "ten" },
+          ],
+        },
         {
           id: "match-dva",
           type: "match",
@@ -1150,6 +1178,11 @@ export const unit2: Unit = {
           type: "intro",
           sk: "jedenásť, dvanásť, trinásť",
           en: "eleven, twelve, thirteen",
+          words: [
+            { sk: "jedenásť", en: "eleven" },
+            { sk: "dvanásť", en: "twelve" },
+            { sk: "trinásť", en: "thirteen" },
+          ],
           note: "11–19 end in **-násť**: **štr**násť (14, a short form of štyri), pätnásť, šestnásť, sedemnásť, osemnásť, devätnásť.",
         },
         {
@@ -1157,6 +1190,11 @@ export const unit2: Unit = {
           type: "intro",
           sk: "dvadsať, tridsať, štyridsať",
           en: "twenty, thirty, forty",
+          words: [
+            { sk: "dvadsať", en: "twenty" },
+            { sk: "tridsať", en: "thirty" },
+            { sk: "štyridsať", en: "forty" },
+          ],
           note: "From 50 on, tens end in **-desiat**: päťdesiat, šesťdesiat, sedemdesiat… And 100 is **sto**.",
         },
         {
@@ -1221,6 +1259,11 @@ export const unit2: Unit = {
           type: "intro",
           sk: "prvý, druhý, tretí",
           en: "first, second, third",
+          words: [
+            { sk: "prvý", en: "first" },
+            { sk: "druhý", en: "second" },
+            { sk: "tretí", en: "third" },
+          ],
           note: "Words for order end in **-ý** or **-í**: prvý, druhý, tretí, štvrtý, piaty.",
         },
         {

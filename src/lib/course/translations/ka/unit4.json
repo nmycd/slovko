@@ -372,6 +372,16 @@
     "en": "On signs over doors: **vchod** is the way in and **východ**, with vý- in front, the way out.",
     "t": "კარების თავზე წარწერებში: **vchod** შესასვლელია, **východ** კი (თავში vý- დგას) — გასასვლელი. როგორც ქართულში შე- და გა-, აქაც სიტყვის დასაწყისი ცვლის მიმართულებას."
   },
+  "u4-napisy.vchod-a-vychod.words": {
+    "en": [
+      "entrance",
+      "exit"
+    ],
+    "t": [
+      "შესასვლელი",
+      "გასასვლელი"
+    ]
+  },
   "u4-napisy.otvorene-a-zatvorene.en": {
     "en": "open and closed",
     "t": "ღია და დახურული"
@@ -379,6 +389,16 @@
   "u4-napisy.otvorene-a-zatvorene.note": {
     "en": "On shop doors. They work like nový: kino je otvoren**é**, pošta je zatvoren**á**.",
     "t": "მაღაზიების კარებზე. ისინი nový-ს მსგავსად იცვლება: kino je otvoren**é** (კინოთეატრი ღიაა), pošta je zatvoren**á** (ფოსტა დახურულია)."
+  },
+  "u4-napisy.otvorene-a-zatvorene.words": {
+    "en": [
+      "open",
+      "closed"
+    ],
+    "t": [
+      "ღია",
+      "დახურული"
+    ]
   },
   "u4-napisy.choice-vychod.question": {
     "en": "Emma and Lucia want to leave the museum. Which door do they take?",
@@ -403,6 +423,16 @@
   "u4-napisy.tahat-a-tlacit.note": {
     "en": "On doors. Signs and instructions often use the infinitive, the -ť form: **ťahať**, pull the door towards you; **tlačiť**, push it.",
     "t": "კარებზე. წარწერებსა და ინსტრუქციებში ხშირად გამოიყენება ზმნის საწყისი ფორმა (ინფინიტივი), რომელიც -ť-ზე მთავრდება: **ťahať** — კარი თქვენკენ მოქაჩეთ, **tlačiť** — თქვენგან მიაწექით."
+  },
+  "u4-napisy.tahat-a-tlacit.words": {
+    "en": [
+      "to pull",
+      "to push"
+    ],
+    "t": [
+      "მოქაჩვა",
+      "მიწოლა"
+    ]
   },
   "u4-napisy.choice-tahat.question": {
     "en": "Tomáš pushes the café door, but it doesn't open. Which sign didn't he notice?",
@@ -489,6 +519,16 @@
   "u4-napisy.muzi-a-zeny.note": {
     "en": "On toilet doors, often under WC (say “vé-cé”): **muži** for men, **ženy** for women. They're the plurals of muž and žena.",
     "t": "ტუალეტის კარებზე, ხშირად WC-ის ქვეშ (წარმოითქმის „ვე-ცე“): **muži** — კაცებისთვის, **ženy** — ქალებისთვის. ეს muž-ისა და žena-ს მრავლობითი ფორმებია."
+  },
+  "u4-napisy.muzi-a-zeny.words": {
+    "en": [
+      "men",
+      "women"
+    ],
+    "t": [
+      "კაცები",
+      "ქალები"
+    ]
   },
   "u4-napisy.choice-muzi.question": {
     "en": "Pán Kováč is in a café, looking for the toilet. Which door is his?",
@@ -1195,6 +1235,16 @@
     "en": "Together they're your **rodičia** (parents), a plural word: To sú moji rodičia.",
     "t": "ერთად ისინი თქვენი **rodičia** (მშობლები) არიან. ეს მრავლობითი სიტყვაა: To sú moji rodičia. (ესენი ჩემი მშობლები არიან.)"
   },
+  "u4-rodina.mama-a-otec.words": {
+    "en": [
+      "mum",
+      "dad"
+    ],
+    "t": [
+      "დედა",
+      "მამა"
+    ]
+  },
   "u4-rodina.brat-a-sestra.en": {
     "en": "brother and sister",
     "t": "ძმა და და"
@@ -1202,6 +1252,16 @@
   "u4-rodina.brat-a-sestra.note": {
     "en": "Brothers and sisters together are **súrodenci** (siblings).",
     "t": "ძმები და დები ერთად არიან **súrodenci** (და-ძმა)."
+  },
+  "u4-rodina.brat-a-sestra.words": {
+    "en": [
+      "brother",
+      "sister"
+    ],
+    "t": [
+      "ძმა",
+      "და"
+    ]
   },
   "u4-rodina.match-mama.pairs": {
     "en": [
@@ -1234,6 +1294,16 @@
   "u4-rodina.syn-a-dcera.note": {
     "en": "A child is **dieťa**, children are **deti**.",
     "t": "ბავშვი (შვილი) არის **dieťa**, ბავშვები — **deti**."
+  },
+  "u4-rodina.syn-a-dcera.words": {
+    "en": [
+      "son",
+      "daughter"
+    ],
+    "t": [
+      "ვაჟი",
+      "ქალიშვილი"
+    ]
   },
   "u4-rodina.grammar-my-parents-moji.title": {
     "en": "My parents: moji, moje",
@@ -1330,6 +1400,16 @@
   "u4-rodina.manzel-a-manzelka.note": {
     "en": "Women's surnames add **-ová**: pán Horváth, pani Horváth**ová**. Pani Horváthová's husband is pán Horváth.",
     "t": "ქალის გვარს ემატება **-ová**: pán Horváth, pani Horváth**ová**. ქალბატონ ჰორვატოვას ქმარი ბატონი ჰორვატია."
+  },
+  "u4-rodina.manzel-a-manzelka.words": {
+    "en": [
+      "husband",
+      "wife"
+    ],
+    "t": [
+      "ქმარი",
+      "ცოლი"
+    ]
   },
   "u4-rodina.zenaty-vydata.en": {
     "en": "married (of a man / of a woman)",

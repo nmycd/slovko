@@ -148,6 +148,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "odchod a príchod",
           en: "departure and arrival",
+          words: [
+            { sk: "odchod", en: "departure" },
+            { sk: "príchod", en: "arrival" },
+          ],
           note: "In the app: **odchod** 15.10 (leaving), **príchod** 18.05 (arriving). Rýchlik má príchod o šiestej. = The fast train gets in at six.",
         },
         {
@@ -997,6 +1001,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "odlet a prílet",
           en: "departure and arrival (of a plane)",
+          words: [
+            { sk: "odlet", en: "departure (of a plane)" },
+            { sk: "prílet", en: "arrival (of a plane)" },
+          ],
           note: "For trains it's odchod and príchod. For planes: **odlet** and **prílet**, from letieť.",
         },
         {
@@ -1683,6 +1691,10 @@ export const unit4: Unit = {
           type: "intro",
           sk: "skoro a neskoro",
           en: "early and late",
+          words: [
+            { sk: "skoro", en: "early" },
+            { sk: "neskoro", en: "late" },
+          ],
           note: "**Zajtra musím vstávať skoro.** = I have to get up early tomorrow. **Je neskoro.** = It's late.",
         },
         {

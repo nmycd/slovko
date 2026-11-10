@@ -89,6 +89,16 @@
     "en": "**Prať** goes periem, perieš, perie… perú; past pral. **Žehliť** goes like robiť: žehlím, žehlíš.",
     "t": "**Prať** змінюється майже як наше «прати — перу, переш»: periem, perieš, perie… perú; минулий час pral. **Žehliť** змінюється, як robiť: žehlím, žehlíš."
   },
+  "b1-u3-l1.prat-a-zehlit.words": {
+    "en": [
+      "to do the washing",
+      "to do the ironing"
+    ],
+    "t": [
+      "прати",
+      "прасувати"
+    ]
+  },
   "b1-u3-l1.fill-v-sobotu-lucia-perie.en": {
     "en": "On Saturday Lucia does the washing and I do the ironing.",
     "t": "У суботу Луція пере, а я прасую."
@@ -633,6 +643,16 @@
     "en": "**hosť** has the plural **hostia**, and **hostí** as the object: Čakáme hostí. A woman who invites is a **hostiteľka**.",
     "t": "**hosť** у множині — **hostia**, а як додаток — **hostí**: Čakáme hostí. Жінка, яка запрошує гостей, — **hostiteľka** (господиня)."
   },
+  "b1-u3-pozvanka.host-a-hostitel.words": {
+    "en": [
+      "guest",
+      "host"
+    ],
+    "t": [
+      "гість",
+      "господар"
+    ]
+  },
   "b1-u3-pozvanka.fill-cakame-desat-hosti.en": {
     "en": "We're expecting ten guests.",
     "t": "Ми чекаємо десятьох гостей."
@@ -1019,6 +1039,16 @@
   "b1-u3-nic-sa-nestalo.sused-a-susedka.note": {
     "en": "The plural is **susedia**, and **susedov** as the object: Nechceme zobudiť susedov.",
     "t": "Множина — **susedia**, а як додаток — **susedov**: Nechceme zobudiť susedov. (Не хочемо розбудити сусідів.)"
+  },
+  "b1-u3-nic-sa-nestalo.sused-a-susedka.words": {
+    "en": [
+      "neighbour (a man)",
+      "neighbour (a woman)"
+    ],
+    "t": [
+      "сусід",
+      "сусідка"
+    ]
   },
   "b1-u3-nic-sa-nestalo.prisny.en": {
     "en": "strict",
@@ -1944,6 +1974,16 @@
   "b1-u3-generacie.kedysi-a-dnes.note": {
     "en": "**kedysi** = once, in the past; **inak** = differently. More formal: **v minulosti**, **v súčasnosti** (at present), **v budúcnosti** (in the future).",
     "t": "**kedysi** = колись, у минулому; **inak** = інакше. Офіційніше: **v minulosti** (у минулому), **v súčasnosti** (нині), **v budúcnosti** (у майбутньому)."
+  },
+  "b1-u3-generacie.kedysi-a-dnes.words": {
+    "en": [
+      "in the old days",
+      "today"
+    ],
+    "t": [
+      "колись",
+      "сьогодні"
+    ]
   },
   "b1-u3-generacie.fill-v-nasej-generacii.en": {
     "en": "In our generation the woman ran the home and the man went out to work.",
@@ -4434,6 +4474,16 @@
     "en": "**zlatá medaila** = a gold medal. Other big competitions: the **majstrovstvá sveta** (world championship), and at the end, the **finále**.",
     "t": "**zlatá medaila** = золота медаль. Інші великі змагання: **majstrovstvá sveta** (чемпіонат світу), а наприкінці — **finále** (фінал)."
   },
+  "b1-u3-sport.olympiada-a-medaila.words": {
+    "en": [
+      "the Olympics",
+      "a medal"
+    ],
+    "t": [
+      "Олімпіада",
+      "медаль"
+    ]
+  },
   "b1-u3-sport.build-vyhrat-medailu-na-olympiade.prompt": {
     "en": "Samko wants to win a medal at the Olympics.",
     "t": "Самко хоче виграти медаль на Олімпіаді."
@@ -4989,6 +5039,16 @@
     "en": "**slušný** also means decent: slušný človek. The opposites: **neslušný**, **nezdvorilý**. How you behave: slušne.",
     "t": "**slušný** означає ще й «порядний»: slušný človek. Протилежні: **neslušný**, **nezdvorilý**. Як ви поводитеся: slušne (чемно)."
   },
+  "b1-u3-sa-patri.slusny-a-zdvorily.words": {
+    "en": [
+      "polite",
+      "courteous"
+    ],
+    "t": [
+      "чемний",
+      "ввічливий"
+    ]
+  },
   "b1-u3-sa-patri.pravidla-slusneho-spravania.en": {
     "en": "good manners, etiquette",
     "t": "правила доброго тону, етикет"
@@ -5222,6 +5282,16 @@
   "b1-u3-firemny-vecierok.tykat-a-vykat.note": {
     "en": "Who offers **tykanie** (saying ty)? The older to the younger, a woman to a man, the boss to the staff. **Môžeme si tykať?**",
     "t": "Хто пропонує **tykanie** (перейти на «ти»)? Старший — молодшому, жінка — чоловікові, начальник — працівникам. **Môžeme si tykať?** = Може, перейдемо на «ти»?"
+  },
+  "b1-u3-firemny-vecierok.tykat-a-vykat.words": {
+    "en": [
+      "to say ty",
+      "to say vy"
+    ],
+    "t": [
+      "звертатися на «ти»",
+      "звертатися на «ви»"
+    ]
   },
   "b1-u3-firemny-vecierok.choice-navrhujem-aby-sme-si-tykali.question": {
     "en": "At the party Mr Hudák says this to Emma. What does he suggest?",

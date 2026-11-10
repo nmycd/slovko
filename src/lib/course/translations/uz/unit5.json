@@ -55,6 +55,16 @@
     "en": "bread and butter",
     "t": "non va sariyogʻ"
   },
+  "u5-l1.chlieb-a-maslo.words": {
+    "en": [
+      "bread",
+      "butter"
+    ],
+    "t": [
+      "non",
+      "sariyogʻ"
+    ]
+  },
   "u5-l1.choice-maslo.question": {
     "en": "How do you say “butter”?",
     "t": "«Sariyogʻ» qanday aytiladi?"
@@ -62,6 +72,16 @@
   "u5-l1.syr-a-sunka.en": {
     "en": "cheese and ham",
     "t": "pishloq va vetchina"
+  },
+  "u5-l1.syr-a-sunka.words": {
+    "en": [
+      "cheese",
+      "ham"
+    ],
+    "t": [
+      "pishloq",
+      "vetchina"
+    ]
   },
   "u5-l1.build-potrebujeme-chlieb-a.prompt": {
     "en": "We need bread and cheese.",
@@ -79,6 +99,18 @@
     "en": "wine, beer and juice",
     "t": "vino, pivo va sharbat"
   },
+  "u5-l1.vino-pivo-a.words": {
+    "en": [
+      "wine",
+      "beer",
+      "juice"
+    ],
+    "t": [
+      "vino",
+      "pivo",
+      "sharbat"
+    ]
+  },
   "u5-l1.kava-a-mineralka.en": {
     "en": "coffee and mineral water",
     "t": "qahva va mineral suv"
@@ -86,6 +118,16 @@
   "u5-l1.kava-a-mineralka.note": {
     "en": "minerálka is short for minerálna voda.",
     "t": "minerálka — minerálna voda (mineral suv) soʻzining qisqa shakli."
+  },
+  "u5-l1.kava-a-mineralka.words": {
+    "en": [
+      "coffee",
+      "mineral water"
+    ],
+    "t": [
+      "qahva",
+      "mineral suv"
+    ]
   },
   "u5-l1.match-maslo.pairs": {
     "en": [
@@ -549,6 +591,16 @@
     "en": "Each is one word for many things: **ovocie** (neuter) is all fruit, **zelenina** (feminine) all vegetables.",
     "t": "Har biri koʻp narsani bildiradigan bitta soʻz: **ovocie** (oʻrta jins) — barcha mevalar, **zelenina** (ayol jinsi) — barcha sabzavotlar."
   },
+  "u5-obchod.ovocie-a-zelenina.words": {
+    "en": [
+      "fruit",
+      "vegetables"
+    ],
+    "t": [
+      "meva",
+      "sabzavot"
+    ]
+  },
   "u5-obchod.jablko-a-banan.en": {
     "en": "an apple and a banana",
     "t": "olma va banan"
@@ -556,6 +608,16 @@
   "u5-obchod.jablko-a-banan.note": {
     "en": "Also **pomaranč** (orange) and **hruška** (pear). In the plural: jablk**á**, banán**y**, pomaranč**e**, hrušk**y**.",
     "t": "Yana: **pomaranč** (apelsin) va **hruška** (nok). Koʻplikda: jablk**á**, banán**y**, pomaranč**e**, hrušk**y**."
+  },
+  "u5-obchod.jablko-a-banan.words": {
+    "en": [
+      "an apple",
+      "a banana"
+    ],
+    "t": [
+      "olma",
+      "banan"
+    ]
   },
   "u5-obchod.choice-lekaren.question": {
     "en": "Which shop sells medicine?",
@@ -568,6 +630,16 @@
   "u5-obchod.zemiaky-a-cibula.note": {
     "en": "One potato is **zemiak**. Also **paradajka** (tomato) and **paprika** (pepper).",
     "t": "Bitta kartoshka — **zemiak**, zemiaky esa koʻplik. Yana: **paradajka** (pomidor) va **paprika** (bulgʻor qalampiri)."
+  },
+  "u5-obchod.zemiaky-a-cibula.words": {
+    "en": [
+      "potatoes",
+      "an onion"
+    ],
+    "t": [
+      "kartoshka",
+      "piyoz"
+    ]
   },
   "u5-obchod.match-jablko.pairs": {
     "en": [
@@ -731,6 +803,18 @@
     "en": "Colours are adjectives, like nový: červen**é** víno = red wine.",
     "t": "Ranglar sifatdir, xuddi nový kabi: červen**é** víno = qizil vino."
   },
+  "u5-l3.cerveny-modry-zeleny.words": {
+    "en": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "t": [
+      "qizil",
+      "koʻk",
+      "yashil"
+    ]
+  },
   "u5-l3.biely-cierny-zlty.en": {
     "en": "white, black, yellow",
     "t": "oq, qora, sariq"
@@ -738,6 +822,18 @@
   "u5-l3.biely-cierny-zlty.note": {
     "en": "biely and čierny have short endings: biel**a**, čiern**a**, and biel**u**, čiern**u** as objects (not -á, -ú). biele víno = white wine.",
     "t": "biely va čierny qisqa qoʻshimchalar oladi: biel**a**, čiern**a**, akuzatívda (tushum kelishigida) esa biel**u**, čiern**u** (-á, -ú emas). biele víno = oq vino."
+  },
+  "u5-l3.biely-cierny-zlty.words": {
+    "en": [
+      "white",
+      "black",
+      "yellow"
+    ],
+    "t": [
+      "oq",
+      "qora",
+      "sariq"
+    ]
   },
   "u5-l3.match-cerveny.pairs": {
     "en": [
@@ -759,9 +855,29 @@
     "en": "T-shirt and sweater",
     "t": "futbolka va sviter"
   },
+  "u5-l3.tricko-a-sveter.words": {
+    "en": [
+      "T-shirt",
+      "sweater"
+    ],
+    "t": [
+      "futbolka",
+      "sviter"
+    ]
+  },
   "u5-l3.sukna-a-kosela.en": {
     "en": "skirt and shirt",
     "t": "yubka va koʻylak"
+  },
+  "u5-l3.sukna-a-kosela.words": {
+    "en": [
+      "skirt",
+      "shirt"
+    ],
+    "t": [
+      "yubka",
+      "koʻylak"
+    ]
   },
   "u5-l3.fill-sukna-je-cervena.en": {
     "en": "The skirt is red.",
@@ -1511,6 +1627,16 @@
     "en": "music and film",
     "t": "musiqa va film"
   },
+  "u5-mam-rad.hudba-a-film.words": {
+    "en": [
+      "music",
+      "film"
+    ],
+    "t": [
+      "musiqa",
+      "film"
+    ]
+  },
   "u5-mam-rad.futbal-a-tenis.en": {
     "en": "football and tennis",
     "t": "futbol va tennis"
@@ -1518,6 +1644,16 @@
   "u5-mam-rad.futbal-a-tenis.note": {
     "en": "**hrať** = to play: hrám, hráš, hrá… Hráme futbal. = We play football.",
     "t": "**hrať** = oʻynamoq: hrám, hráš, hrá… Hráme futbal. = Biz futbol oʻynaymiz."
+  },
+  "u5-mam-rad.futbal-a-tenis.words": {
+    "en": [
+      "football",
+      "tennis"
+    ],
+    "t": [
+      "futbol",
+      "tennis"
+    ]
   },
   "u5-mam-rad.choice-hudba.question": {
     "en": "What does “hudba” mean?",
@@ -1550,6 +1686,16 @@
   "u5-mam-rad.tancovat-a-spievat.note": {
     "en": "Tancovať goes like študovať: tancuj**em**. Spievať: spievam. And **plávať** = to swim: plávam.",
     "t": "Tancovať študovať kabi tuslanadi: tancuj**em**. Spievať: spievam. Yana **plávať** = suzmoq: plávam."
+  },
+  "u5-mam-rad.tancovat-a-spievat.words": {
+    "en": [
+      "to dance",
+      "to sing"
+    ],
+    "t": [
+      "raqsga tushmoq",
+      "qoʻshiq aytmoq"
+    ]
   },
   "u5-mam-rad.grammar-mat-rad-like.title": {
     "en": "mať rád: to like",
@@ -2258,6 +2404,16 @@
   "u5-l6.torta-a-sviecky.note": {
     "en": "One candle is sviečka. Plural things don't change as objects: Kúpime sviečky.",
     "t": "Bitta sham — sviečka. Koʻplikdagi narsalar akuzatívda (tushum kelishigida) oʻzgarmaydi: Kúpime sviečky."
+  },
+  "u5-l6.torta-a-sviecky.words": {
+    "en": [
+      "cake",
+      "candles"
+    ],
+    "t": [
+      "tort",
+      "shamlar"
+    ]
   },
   "u5-l6.kytica.en": {
     "en": "bouquet (of flowers)",

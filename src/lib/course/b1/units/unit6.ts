@@ -253,6 +253,10 @@ export const unit6: Unit = {
           type: "intro",
           sk: "Po prvé…, po druhé…",
           en: "Firstly…, secondly…",
+          words: [
+            { sk: "po prvé", en: "firstly" },
+            { sk: "po druhé", en: "secondly" },
+          ],
           note: "To list your arguments: **po prvé, po druhé, po tretie**. To finish: **na záver** (in conclusion).",
         },
         {

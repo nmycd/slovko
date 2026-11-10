@@ -1261,6 +1261,16 @@
     "en": "You buy them in a **drogéria** (A1, unit 5), with **zubná pasta** (toothpaste) and a **zubná kefka** (toothbrush).",
     "t": "Їх купують у **drogéria**, магазині побутової хімії та косметики (A1, розділ 5), разом із **zubná pasta** (зубна паста) і **zubná kefka** (зубна щітка)."
   },
+  "a2-u11-obchody.mydlo-a-sampon.words": {
+    "en": [
+      "soap",
+      "shampoo"
+    ],
+    "t": [
+      "мило",
+      "шампунь"
+    ]
+  },
   "a2-u11-obchody.choice-nepatri-syr.question": {
     "en": "Which word doesn't belong?",
     "t": "Яке слово тут зайве?"
@@ -1299,6 +1309,16 @@
     "en": "**práčka** comes from prať (to do the washing), **chladnička** from chladno (cool). A shop that sells them often just says **ELEKTRO**.",
     "t": "**práčka** — від prať (прати), **chladnička** — від chladno (прохолодно), як наш «холодильник» від «холоду». Магазин, що їх продає, часто має просто вивіску **ELEKTRO**."
   },
+  "a2-u11-obchody.pracka-a-chladnicka.words": {
+    "en": [
+      "washing machine",
+      "fridge"
+    ],
+    "t": [
+      "пральна машина",
+      "холодильник"
+    ]
+  },
   "a2-u11-obchody.mikrovlnka-a-vysavac.en": {
     "en": "microwave and vacuum cleaner",
     "t": "мікрохвильовка й пилосос"
@@ -1306,6 +1326,16 @@
   "a2-u11-obchody.mikrovlnka-a-vysavac.note": {
     "en": "**mikrovlnka** is short for mikrovlnná rúra (rúra = oven). Emma and Lucia need both for their new flat. An iron is a **žehlička**.",
     "t": "**mikrovlnka** — коротко від mikrovlnná rúra (rúra = духовка), як наша «мікрохвильовка». Емма й Луція потребують обох для нової квартири. Праска — **žehlička**."
+  },
+  "a2-u11-obchody.mikrovlnka-a-vysavac.words": {
+    "en": [
+      "microwave",
+      "vacuum cleaner"
+    ],
+    "t": [
+      "мікрохвильовка",
+      "пилосос"
+    ]
   },
   "a2-u11-obchody.build-potrebujeme-mikrovlnku.prompt": {
     "en": "Lucia: We need a microwave and a vacuum cleaner.",
@@ -1850,6 +1880,16 @@
   "a2-u11-online.sledovat-a-zdielat.note": {
     "en": "**sledovať** goes like študovať (sledujem), **zdieľať** like volať (zdieľam). Marek zdieľa **video**, and Lucia writes a **komentár** under it. Sledovať is also to watch: sledovať správy.",
     "t": "**sledovať** відмінюється як študovať (sledujem), **zdieľať** — як volať (zdieľam). Marek zdieľa **video** (Марек ділиться відео), а Луція пише під ним **komentár** (коментар). Sledovať — це ще й дивитися: sledovať správy (дивитися новини)."
+  },
+  "a2-u11-online.sledovat-a-zdielat.words": {
+    "en": [
+      "to follow (online)",
+      "to share (online)"
+    ],
+    "t": [
+      "стежити (в інтернеті)",
+      "ділитися (в інтернеті)"
+    ]
   },
   "a2-u11-online.fill-lucia-sleduje-mareka.en": {
     "en": "Lucia follows Marek on social media.",
@@ -3262,6 +3302,16 @@
   "a2-u11-obrazok.chlapec-a-dievca.note": {
     "en": "**Dievča** is neuter: to malé dievča. More than one: chlapci, dievčatá; together they're **deti**. Grown-ups: muž, žena, starý pán.",
     "t": "**Dievča** — середнього роду, як наше «дівча»: to malé dievča. Кілька: chlapci, dievčatá; разом вони — **deti** (діти). Дорослі: muž, žena, starý pán."
+  },
+  "a2-u11-obrazok.chlapec-a-dievca.words": {
+    "en": [
+      "a boy",
+      "a girl"
+    ],
+    "t": [
+      "хлопчик",
+      "дівчинка"
+    ]
   },
   "a2-u11-obrazok.fill-na-obrazku-su.en": {
     "en": "There are two children in the picture.",

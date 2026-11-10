@@ -132,6 +132,8 @@ export function speakableTexts(ex: Exercise): string[] {
   const texts = ((): (string | undefined)[] => {
     switch (ex.type) {
       case "intro":
+        // A card of several words: each is said on its own in word review.
+        return [ex.sk, ...(ex.words ?? []).map((w) => w.sk)];
       case "listen":
       case "spell":
       case "speak":

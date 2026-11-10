@@ -1745,6 +1745,12 @@ export const unit8: Unit = {
           type: "intro",
           sk: "krádež – zlodej, lúpež – lupič",
           en: "theft – thief, robbery – robber",
+          words: [
+            { sk: "krádež", en: "theft" },
+            { sk: "zlodej", en: "thief" },
+            { sk: "lúpež", en: "robbery" },
+            { sk: "lupič", en: "robber" },
+          ],
           note: "The crime and the person who commits it. A **lupič** takes by force or threat; a **zlodej** just takes.",
         },
         {

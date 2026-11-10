@@ -373,6 +373,16 @@
     "en": "On signs over doors: **vchod** is the way in and **východ**, with vý- in front, the way out.",
     "t": "На табличках над дверями: **vchod** — вход, а **východ**, с vý- впереди, — выход. Почти как по-русски."
   },
+  "u4-napisy.vchod-a-vychod.words": {
+    "en": [
+      "entrance",
+      "exit"
+    ],
+    "t": [
+      "вход",
+      "выход"
+    ]
+  },
   "u4-napisy.otvorene-a-zatvorene.en": {
     "en": "open and closed",
     "t": "открыто и закрыто"
@@ -380,6 +390,16 @@
   "u4-napisy.otvorene-a-zatvorene.note": {
     "en": "On shop doors. They work like nový: kino je otvoren**é**, pošta je zatvoren**á**.",
     "t": "На дверях магазинов. Это прилагательные, как nový: kino je otvoren**é**, pošta je zatvoren**á**. Ср. русские «отворить» и «затворить»."
+  },
+  "u4-napisy.otvorene-a-zatvorene.words": {
+    "en": [
+      "open",
+      "closed"
+    ],
+    "t": [
+      "открыто",
+      "закрыто"
+    ]
   },
   "u4-napisy.choice-vychod.question": {
     "en": "Emma and Lucia want to leave the museum. Which door do they take?",
@@ -404,6 +424,16 @@
   "u4-napisy.tahat-a-tlacit.note": {
     "en": "On doors. Signs and instructions often use the infinitive, the -ť form: **ťahať**, pull the door towards you; **tlačiť**, push it.",
     "t": "На дверях. На табличках и в инструкциях часто пишут инфинитив, форму на -ť (как русское -ть): **ťahať** — тянуть дверь на себя, **tlačiť** — толкать от себя. На русских дверях в таких случаях пишут «На себя» и «От себя»."
+  },
+  "u4-napisy.tahat-a-tlacit.words": {
+    "en": [
+      "to pull",
+      "to push"
+    ],
+    "t": [
+      "тянуть",
+      "толкать"
+    ]
   },
   "u4-napisy.choice-tahat.question": {
     "en": "Tomáš pushes the café door, but it doesn't open. Which sign didn't he notice?",
@@ -493,6 +523,16 @@
   "u4-napisy.muzi-a-zeny.note": {
     "en": "On toilet doors, often under WC (say “vé-cé”): **muži** for men, **ženy** for women. They're the plurals of muž and žena.",
     "t": "На дверях туалетов, часто под WC (читается «вэ-цэ»): **muži** — мужчины, **ženy** — женщины, как наши «М» и «Ж». Это множественное число от muž и žena."
+  },
+  "u4-napisy.muzi-a-zeny.words": {
+    "en": [
+      "men",
+      "women"
+    ],
+    "t": [
+      "мужчины",
+      "женщины"
+    ]
   },
   "u4-napisy.choice-muzi.question": {
     "en": "Pán Kováč is in a café, looking for the toilet. Which door is his?",
@@ -1200,6 +1240,16 @@
     "en": "Together they're your **rodičia** (parents), a plural word: To sú moji rodičia.",
     "t": "Вместе это **rodičia** (родители), слово во множественном числе: To sú moji rodičia."
   },
+  "u4-rodina.mama-a-otec.words": {
+    "en": [
+      "mum",
+      "dad"
+    ],
+    "t": [
+      "мама",
+      "папа"
+    ]
+  },
   "u4-rodina.brat-a-sestra.en": {
     "en": "brother and sister",
     "t": "брат и сестра"
@@ -1207,6 +1257,16 @@
   "u4-rodina.brat-a-sestra.note": {
     "en": "Brothers and sisters together are **súrodenci** (siblings).",
     "t": "Братья и сёстры вместе называются одним словом — **súrodenci**."
+  },
+  "u4-rodina.brat-a-sestra.words": {
+    "en": [
+      "brother",
+      "sister"
+    ],
+    "t": [
+      "брат",
+      "сестра"
+    ]
   },
   "u4-rodina.match-mama.pairs": {
     "en": [
@@ -1239,6 +1299,16 @@
   "u4-rodina.syn-a-dcera.note": {
     "en": "A child is **dieťa**, children are **deti**.",
     "t": "Ребёнок — **dieťa** (ср. «дитя»), дети — **deti**."
+  },
+  "u4-rodina.syn-a-dcera.words": {
+    "en": [
+      "son",
+      "daughter"
+    ],
+    "t": [
+      "сын",
+      "дочь"
+    ]
   },
   "u4-rodina.grammar-my-parents-moji.title": {
     "en": "My parents: moji, moje",
@@ -1335,6 +1405,16 @@
   "u4-rodina.manzel-a-manzelka.note": {
     "en": "Women's surnames add **-ová**: pán Horváth, pani Horváth**ová**. Pani Horváthová's husband is pán Horváth.",
     "t": "К фамилии женщины добавляется **-ová**: pán Horváth, pani Horváth**ová** (как у нас: Горват — Горватова). Муж госпожи Горватовой — пан Горват."
+  },
+  "u4-rodina.manzel-a-manzelka.words": {
+    "en": [
+      "husband",
+      "wife"
+    ],
+    "t": [
+      "муж",
+      "жена"
+    ]
   },
   "u4-rodina.zenaty-vydata.en": {
     "en": "married (of a man / of a woman)",

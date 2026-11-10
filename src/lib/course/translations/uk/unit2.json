@@ -91,6 +91,18 @@
     "en": "Many country names end in -sko or -cko. From Germany: z Nemecka.",
     "t": "Багато назв країн закінчуються на -sko або -cko. З Німеччини: z Nemecka."
   },
+  "u2-l1.nemecko-taliansko-polsko.words": {
+    "en": [
+      "Germany",
+      "Italy",
+      "Poland"
+    ],
+    "t": [
+      "Німеччина",
+      "Італія",
+      "Польща"
+    ]
+  },
   "u2-l1.match-slovensko.pairs": {
     "en": [
       "Slovakia",
@@ -164,6 +176,16 @@
   "u2-l1.slovak-slovenka.note": {
     "en": "Women's forms end in **-ka**: Sloven**ka**, Nem**ka** (German), Talian**ka** (Italian). Men's: Slovák, Nemec, Talian.",
     "t": "Жіночі форми закінчуються на **-ka**: Sloven**ka**, Nem**ka** (німкеня), Talian**ka** (італійка). Чоловічі: Slovák, Nemec, Talian."
+  },
+  "u2-l1.slovak-slovenka.words": {
+    "en": [
+      "a Slovak man",
+      "a Slovak woman"
+    ],
+    "t": [
+      "словак",
+      "словачка"
+    ]
   },
   "u2-l1.match-slovak.pairs": {
     "en": [
@@ -1683,9 +1705,41 @@
     "en": "Zero is **nula**. “One” matches the noun's gender: jeden mobil, jedn**a** izba, jedn**o** auto.",
     "t": "Нуль — **nula**. «Один» змінюється за родами, як в українській: jeden mobil (один), jedn**a** izba (одна), jedn**o** auto (одне)."
   },
+  "u2-l6.jeden-dva-tri.words": {
+    "en": [
+      "one",
+      "two",
+      "three",
+      "four",
+      "five"
+    ],
+    "t": [
+      "один",
+      "два",
+      "три",
+      "чотири",
+      "п'ять"
+    ]
+  },
   "u2-l6.sest-sedem-osem.en": {
     "en": "six, seven, eight, nine, ten",
     "t": "шість, сім, вісім, дев'ять, десять"
+  },
+  "u2-l6.sest-sedem-osem.words": {
+    "en": [
+      "six",
+      "seven",
+      "eight",
+      "nine",
+      "ten"
+    ],
+    "t": [
+      "шість",
+      "сім",
+      "вісім",
+      "дев'ять",
+      "десять"
+    ]
   },
   "u2-l6.match-dva.pairs": {
     "en": [
@@ -1727,6 +1781,18 @@
     "en": "11–19 end in **-násť**: **štr**násť (14, a short form of štyri), pätnásť, šestnásť, sedemnásť, osemnásť, devätnásť.",
     "t": "11–19 закінчуються на **-násť** (як наше -надцять): **štr**násť (14: štr- — це скорочене štyri), pätnásť, šestnásť, sedemnásť, osemnásť, devätnásť."
   },
+  "u2-l6.jedenast-dvanast-trinast.words": {
+    "en": [
+      "eleven",
+      "twelve",
+      "thirteen"
+    ],
+    "t": [
+      "одинадцять",
+      "дванадцять",
+      "тринадцять"
+    ]
+  },
   "u2-l6.dvadsat-tridsat-styridsat.en": {
     "en": "twenty, thirty, forty",
     "t": "двадцять, тридцять, сорок"
@@ -1734,6 +1800,18 @@
   "u2-l6.dvadsat-tridsat-styridsat.note": {
     "en": "From 50 on, tens end in **-desiat**: päťdesiat, šesťdesiat, sedemdesiat… And 100 is **sto**.",
     "t": "Починаючи з 50, десятки закінчуються на **-desiat** (як наше -десят): päťdesiat, šesťdesiat, sedemdesiat… А 100 — **sto**, як у нас. Зверніть увагу: 40 — це štyridsať, нічого схожого на «сорок»."
+  },
+  "u2-l6.dvadsat-tridsat-styridsat.words": {
+    "en": [
+      "twenty",
+      "thirty",
+      "forty"
+    ],
+    "t": [
+      "двадцять",
+      "тридцять",
+      "сорок"
+    ]
   },
   "u2-l6.match-jedenast.pairs": {
     "en": [
@@ -1804,6 +1882,18 @@
   "u2-l6.prvy-druhy-treti.note": {
     "en": "Words for order end in **-ý** or **-í**: prvý, druhý, tretí, štvrtý, piaty.",
     "t": "Порядкові числівники закінчуються на **-ý** або **-í**: prvý, druhý, tretí, štvrtý, piaty. Druhý — як наше «другий»."
+  },
+  "u2-l6.prvy-druhy-treti.words": {
+    "en": [
+      "first",
+      "second",
+      "third"
+    ],
+    "t": [
+      "перший",
+      "другий",
+      "третій"
+    ]
   },
   "u2-l6.choice-second.question": {
     "en": "What does “druhý” mean?",

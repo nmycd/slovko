@@ -452,6 +452,16 @@
     "en": "**Kulisy** are the painted walls and things on the stage; one piece is a kulisa.",
     "t": "**Kulisy** — это все декорации: расписные стены и предметы на сцене, а не только наши «кулисы» по бокам; одна часть — kulisa."
   },
+  "b1-u7-l3.kostymy-a-kulisy.words": {
+    "en": [
+      "costumes",
+      "scenery"
+    ],
+    "t": [
+      "костюмы",
+      "декорации"
+    ]
+  },
   "b1-u7-l3.build-ako-sa-ti-paci.prompt": {
     "en": "How do you like the show? (to a friend)",
     "t": "Как тебе спектакль?"
@@ -604,6 +614,16 @@
   "b1-u7-l4.piskat-a-kricat.note": {
     "en": "In Slovakia an audience **píska** (whistles) when it doesn't like a show. **Kričať** goes kričím, kričíš… kričia: Diváci kričali: Bravo!",
     "t": "В Словакии публика **píska** (свистит), когда спектакль ей не нравится. **Kričať** спрягается kričím, kričíš… kričia: Diváci kričali: Bravo!"
+  },
+  "b1-u7-l4.piskat-a-kricat.words": {
+    "en": [
+      "to whistle",
+      "to shout"
+    ],
+    "t": [
+      "свистеть",
+      "кричать"
+    ]
   },
   "b1-u7-l4.fill-ked-sa-divakom.en": {
     "en": "When the audience doesn't like a show, they whistle.",
@@ -794,6 +814,16 @@
   "b1-u7-l5.komedia-a-tragedia.note": {
     "en": "A **komédia** is funny (veselá); a **tragédia** is sad (smutná) and ends badly.",
     "t": "**komédia** смешная (veselá); **tragédia** грустная (smutná) и плохо кончается."
+  },
+  "b1-u7-l5.komedia-a-tragedia.words": {
+    "en": [
+      "comedy",
+      "tragedy"
+    ],
+    "t": [
+      "комедия",
+      "трагедия"
+    ]
   },
   "b1-u7-l5.choice-chces-vesely-vecer.question": {
     "en": "You want a funny evening. Where do you go?",
@@ -1265,6 +1295,16 @@
     "en": "Lucia **horory** nepozerá, ale Tomáš má rád **trilery**.",
     "t": "Lucia **horory** nepozerá, ale Tomáš má rád **trilery**. = Луция не смотрит фильмы ужасов, а Томаш любит триллеры."
   },
+  "b1-u7-l7.horor-a-triler.words": {
+    "en": [
+      "horror film",
+      "thriller"
+    ],
+    "t": [
+      "фильм ужасов",
+      "триллер"
+    ]
+  },
   "b1-u7-l7.dokumentarny-film.en": {
     "en": "documentary",
     "t": "документальный фильм"
@@ -1439,6 +1479,16 @@
   "b1-u7-l8.kamera-a-strih.note": {
     "en": "**kamera** = the film camera and how it's used; **strih** = the editing, cutting the film together.",
     "t": "**kamera** = кинокамера и то, как с ней работают; **strih** = монтаж, когда фильм складывают из кусков (от strihať, резать ножницами)."
+  },
+  "b1-u7-l8.kamera-a-strih.words": {
+    "en": [
+      "camera work",
+      "editing"
+    ],
+    "t": [
+      "операторская работа",
+      "монтаж"
+    ]
   },
   "b1-u7-l8.grammar-film-jobs.title": {
     "en": "Who makes a film: réžia → režisér",
@@ -2143,6 +2193,16 @@
   "b1-u7-l11.maliar-a-sochar.note": {
     "en": "A maliar **maľuje** obrazy (paints pictures); a sochár makes **sochy** (sculptures, statues). An **ilustrátor** draws the pictures in books.",
     "t": "Maliar — не маляр, а художник-живописец: он **maľuje** obrazy (пишет картины); sochár делает **sochy** (скульптуры, статуи). **ilustrátor** рисует картинки к книгам."
+  },
+  "b1-u7-l11.maliar-a-sochar.words": {
+    "en": [
+      "painter",
+      "sculptor"
+    ],
+    "t": [
+      "художник",
+      "скульптор"
+    ]
   },
   "b1-u7-l11.choice-vedla-luciinej-vystavy.question": {
     "en": "What else is there in the gallery?",
@@ -2933,6 +2993,16 @@
     "en": "Pani Bednárová: **Látku** sme kupovali v obchode a **vzory** sme si kreslili samy. = We bought the fabric and drew our own patterns.",
     "t": "Госпожа Беднарова: **Látku** sme kupovali v obchode a **vzory** sme si kreslili samy. = Ткань мы покупали в магазине, а узоры и модели рисовали себе сами."
   },
+  "b1-u7-l14.latka-a-vzor.words": {
+    "en": [
+      "fabric",
+      "pattern"
+    ],
+    "t": [
+      "ткань",
+      "узор (рисунок, модель)"
+    ]
+  },
   "b1-u7-l14.choice-v-sedemdesiatych-rokoch.question": {
     "en": "What was in fashion in the seventies?",
     "t": "Что было в моде в семидесятые?"
@@ -3233,6 +3303,16 @@
   "b1-u7-l16.nausnice-a-nahrdelnik.note": {
     "en": "Usually plural: **náušnice** (a pair); one is a náušnica.",
     "t": "Обычно во множественном числе, как наши «серьги»: **náušnice** (пара; от ucho, ухо); одна — náušnica."
+  },
+  "b1-u7-l16.nausnice-a-nahrdelnik.words": {
+    "en": [
+      "earrings",
+      "a necklace"
+    ],
+    "t": [
+      "серьги",
+      "ожерелье"
+    ]
   },
   "b1-u7-l16.naramok.en": {
     "en": "bracelet",

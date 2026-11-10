@@ -810,6 +810,16 @@
     "en": "Prvá **otázka**: Ktorá rieka tečie cez Bratislavu? (**tiecť** = to flow; Slovak rivers: Dunaj, the Danube, Váh, Hron…) Aká je **odpoveď**?",
     "t": "Prvá **otázka**: Ktorá rieka tečie cez Bratislavu? = პირველი კითხვა: რომელი მდინარე მიედინება ბრატისლავაში? (**tiecť** = დინება; სლოვაკეთის მდინარეები: Dunaj — დუნაი, Váh, Hron…) Aká je **odpoveď**? = რა არის პასუხი?"
   },
+  "a2-u1-l4.otazka-a-odpoved.words": {
+    "en": [
+      "question",
+      "answer"
+    ],
+    "t": [
+      "კითხვა",
+      "პასუხი"
+    ]
+  },
   "a2-u1-l4.choice-ktora-rieka-tecie.question": {
     "en": "Mrs Horváthová reads the first question. What's the answer?",
     "t": "ქალბატონი ჰორვატოვა პირველ კითხვას კითხულობს. რა არის პასუხი?"
@@ -1161,9 +1171,29 @@
     "en": "Daniel je vtipný: rád rozpráva **vtipy** (jokes; one is a **vtip**; rozprávať = to tell, to talk).",
     "t": "Daniel je vtipný: rád rozpráva **vtipy**. = დანიელი იუმორიანია: ანეკდოტების მოყოლა უყვარს. (ერთი ხუმრობა, ანეკდოტი — **vtip**; rozprávať = მოყოლა, ლაპარაკი)"
   },
+  "a2-u1-l6.vtipny-a-priatelsky.words": {
+    "en": [
+      "funny",
+      "friendly"
+    ],
+    "t": [
+      "იუმორიანი",
+      "მეგობრული"
+    ]
+  },
   "a2-u1-l6.hanblivy-a-tichy.en": {
     "en": "shy and quiet",
     "t": "მორცხვი და წყნარი"
+  },
+  "a2-u1-l6.hanblivy-a-tichy.words": {
+    "en": [
+      "shy",
+      "quiet"
+    ],
+    "t": [
+      "მორცხვი",
+      "წყნარი"
+    ]
   },
   "a2-u1-l6.fill-kristina-je-trochu.en": {
     "en": "Kristína is a bit shy and quiet, but very clever.",
@@ -1197,6 +1227,16 @@
     "en": "hard-working and lazy",
     "t": "შრომისმოყვარე და ზარმაცი"
   },
+  "a2-u1-l6.pracovity-a-lenivy.words": {
+    "en": [
+      "hard-working",
+      "lazy"
+    ],
+    "t": [
+      "შრომისმოყვარე",
+      "ზარმაცი"
+    ]
+  },
   "a2-u1-l6.build-lucia-je-pracovita.prompt": {
     "en": "Lucia is hard-working, but Daniel is a bit lazy.",
     "t": "ლუცია შრომისმოყვარეა, მაგრამ დანიელი ცოტა ზარმაცია."
@@ -1218,6 +1258,16 @@
   "a2-u1-l6.vlasy-a-oci.note": {
     "en": "Both are plural: Kristína má **krátke** (short) **kučeravé** (curly) vlasy a zelené oči. Also: **dlhé** (long), **svetlé** (fair), **tmavé** (dark) vlasy.",
     "t": "სლოვაკურში ორივე მრავლობითშია (ქართულში „თმა“ მხოლობითია): Kristína má **krátke** (მოკლე) **kučeravé** (ხვეული) vlasy a zelené oči. = კრისტინას მოკლე ხვეული თმა და მწვანე თვალები აქვს. ასევე: **dlhé** (გრძელი), **svetlé** (ქერა), **tmavé** (მუქი) vlasy."
+  },
+  "a2-u1-l6.vlasy-a-oci.words": {
+    "en": [
+      "hair",
+      "eyes"
+    ],
+    "t": [
+      "თმა",
+      "თვალები"
+    ]
   },
   "a2-u1-l6.fill-kristina-ma-kratke.en": {
     "en": "Kristína has short curly hair and green eyes.",

@@ -653,7 +653,16 @@ export const unit9: Unit = {
           why: "You click **on** something: **kliknúť na** + the object form, na ikonu, na súbor.",
           ref: "u5-l4#grammar-na-accusative",
         },
-        { id: "kopirovat-a-vlozit", type: "intro", sk: "kopírovať a vložiť", en: "to copy and paste" },
+        {
+          id: "kopirovat-a-vlozit",
+          type: "intro",
+          sk: "kopírovať a vložiť",
+          en: "to copy and paste",
+          words: [
+            { sk: "kopírovať", en: "to copy" },
+            { sk: "vložiť", en: "to paste" },
+          ],
+        },
         {
           id: "choice-vlozit",
           type: "choice",

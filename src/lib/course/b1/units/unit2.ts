@@ -212,6 +212,10 @@ export const unit2: Unit = {
           type: "intro",
           sk: "výhoda a nevýhoda",
           en: "advantage and disadvantage",
+          words: [
+            { sk: "výhoda", en: "advantage" },
+            { sk: "nevýhoda", en: "disadvantage" },
+          ],
           note: "**Výhodou je, že…** = The advantage is that… After je, these words often take the with form: **výhodou**, **nevýhodou**. More on it later in this unit.",
         },
         {
@@ -276,6 +280,10 @@ export const unit2: Unit = {
           type: "intro",
           sk: "pokoj a súkromie",
           en: "peace and privacy",
+          words: [
+            { sk: "pokoj", en: "peace" },
+            { sk: "súkromie", en: "privacy" },
+          ],
           note: "What a house in a village offers: ticho, **pokoj** and **súkromie**. In a block of flats you hear the neighbours.",
         },
         {
@@ -1537,6 +1545,10 @@ export const unit2: Unit = {
           type: "intro",
           sk: "korytnačka a had",
           en: "tortoise and snake",
+          words: [
+            { sk: "korytnačka", en: "tortoise" },
+            { sk: "had", en: "snake" },
+          ],
           note: "Some people keep a **had** (snake) in a glass box. A parrot (papagáj) lives in a **klietka**, a cage.",
         },
         {
@@ -1644,6 +1656,11 @@ export const unit2: Unit = {
           type: "intro",
           sk: "krava, ovca, prasa",
           en: "cow, sheep, pig",
+          words: [
+            { sk: "krava", en: "cow" },
+            { sk: "ovca", en: "sheep" },
+            { sk: "prasa", en: "pig" },
+          ],
           note: "On a **farma**: kravy, ovce and **prasatá** (one prasa, like dievča). Kôň (horse) you know: kone.",
         },
         {
@@ -2074,6 +2091,10 @@ export const unit2: Unit = {
           type: "intro",
           sk: "elektrina a plyn",
           en: "electricity and gas",
+          words: [
+            { sk: "elektrina", en: "electricity" },
+            { sk: "plyn", en: "gas" },
+          ],
           note: "With heating and water, these are A2's **energie**. The girls pay 700 euros rent and 150 euros for energie a month, and each pays **polovicu** (half).",
         },
         {

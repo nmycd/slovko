@@ -81,6 +81,16 @@
     "en": "kreslím, kreslíš… like robiť; fotografujem, like študovať. A photo is a **fotografia**, or a **fotka** for short.",
     "t": "kreslím, kreslíš… როგორც robiť; fotografujem — როგორც študovať. ფოტო არის **fotografia**, მოკლედ კი **fotka**."
   },
+  "a2-u2-l1.kreslit-a-fotografovat.words": {
+    "en": [
+      "to draw",
+      "to take photos"
+    ],
+    "t": [
+      "ხატვა",
+      "ფოტოების გადაღება"
+    ]
+  },
   "a2-u2-l1.build-lucia-rada-fotografuje.prompt": {
     "en": "Lucia likes taking photos.",
     "t": "ლუციას ფოტოების გადაღება უყვარს."
@@ -246,6 +256,16 @@
   "a2-u2-l2.plavaren-a-sauna.note": {
     "en": "An indoor pool is a **plaváreň**: ideme na plaváreň, sme na plavárni. A place with a pool, a sauna and massages is a **relaxačné centrum**.",
     "t": "დახურული აუზი არის **plaváreň**: ideme na plaváreň (აუზზე მივდივართ), sme na plavárni (აუზზე ვართ). ადგილი, სადაც აუზიც არის, საუნაც და მასაჟიც, არის **relaxačné centrum** (სპა-ცენტრი)."
+  },
+  "a2-u2-l2.plavaren-a-sauna.words": {
+    "en": [
+      "swimming pool",
+      "sauna"
+    ],
+    "t": [
+      "საცურაო აუზი",
+      "საუნა"
+    ]
   },
   "a2-u2-l2.build-mas-chut-ist.prompt": {
     "en": "Do you fancy going to the swimming pool on Saturday? (to a friend)",
@@ -948,6 +968,16 @@
   "a2-u2-l5.plavec-plavkyna.note": {
     "en": "From plávať. Also **športovec, športovkyňa** (sportsman, sportswoman), **lyžiar, lyžiarka** (skier) and **tenista, tenistka** (tennis player). **výborný** = excellent.",
     "t": "plávať-ისგან (ცურვა). ასევე **športovec, športovkyňa** (სპორტსმენი, სპორტსმენი ქალი), **lyžiar, lyžiarka** (მოთხილამურე) და **tenista, tenistka** (ჩოგბურთელი): ქართულში ერთი სიტყვაა, სლოვაკურში კი კაცსა და ქალს თავისი სიტყვა აქვს. **výborný** = შესანიშნავი."
+  },
+  "a2-u2-l5.plavec-plavkyna.words": {
+    "en": [
+      "swimmer (a man)",
+      "swimmer (a woman)"
+    ],
+    "t": [
+      "მოცურავე (კაცი)",
+      "მოცურავე (ქალი)"
+    ]
   },
   "a2-u2-l5.choice-si-vyborna-plavkyna.question": {
     "en": "Emma swims really well. What does Tomáš tell her?",
@@ -2383,6 +2413,16 @@
   "a2-u2-l10.sach-a-karty.note": {
     "en": "hrať šach, hrať karty: no na, like futbal. Šach som nehral **už dávno**. = I haven't played chess for ages.",
     "t": "hrať šach, hrať karty: na-ს გარეშე, როგორც futbal. Šach som nehral **už dávno**. = დიდი ხანია ჭადრაკი არ მითამაშია. (ამბობს კაცი)"
+  },
+  "a2-u2-l10.sach-a-karty.words": {
+    "en": [
+      "chess",
+      "cards"
+    ],
+    "t": [
+      "ჭადრაკი",
+      "ბანქო"
+    ]
   },
   "a2-u2-l10.build-hras-sach-tomas.prompt": {
     "en": "Do you play chess, Tomáš?",

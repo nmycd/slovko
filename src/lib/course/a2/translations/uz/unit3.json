@@ -189,6 +189,16 @@
     "en": "Lucia is showing Emma photos of her family. Formally they're **stará mama** and **starý otec**, together the **starí rodičia** (grandparents). Babka Helena, Lucia's dad's mum, lives with the family.",
     "t": "Lusiya Emmaga oilasining suratlarini koʻrsatyapti. Rasmiy tilda ular **stará mama** va **starý otec**, ikkalasi birga — **starí rodičia** (bobo-buvi). Helena buvi — Lusiyaning dadasining onasi, oila bilan birga yashaydi."
   },
+  "a2-u3-rodina.babka-a-dedko.words": {
+    "en": [
+      "grandma",
+      "grandpa"
+    ],
+    "t": [
+      "buvi",
+      "bobo"
+    ]
+  },
   "a2-u3-rodina.ujo-a-teta.en": {
     "en": "uncle and aunt",
     "t": "togʻa, amaki va xola, amma"
@@ -196,6 +206,16 @@
   "a2-u3-rodina.ujo-a-teta.note": {
     "en": "Ujo Pavol is Lucia's mum's brother, and teta Mirka is his wife. A dad's brother is properly **strýko**, but many Slovaks say ujo for both.",
     "t": "Pavol togʻa — Lusiyaning oyisining ukasi, Mirka yanga — uning xotini. Dadaning ukasi (amaki) aslida **strýko**, lekin koʻp slovaklar ikkalasini ham ujo deyishadi. Teta esa xola ham, amma ham, yanga ham boʻla oladi."
+  },
+  "a2-u3-rodina.ujo-a-teta.words": {
+    "en": [
+      "uncle",
+      "aunt"
+    ],
+    "t": [
+      "togʻa, amaki",
+      "xola, amma"
+    ]
   },
   "a2-u3-rodina.match-babka.pairs": {
     "en": [
@@ -229,6 +249,16 @@
     "en": "Samko, the son of ujo Pavol and teta Mirka, is Lucia's **bratranec**. He's eight.",
     "t": "Samko — Pavol togʻa va Mirka yanganing oʻgʻli, Lusiyaning togʻavachchasi: **bratranec**. U sakkiz yoshda. Slovak tilida qaysi tomondan ekani farq qilmaydi: amakivachcha, togʻavachcha, xolavachcha, ammavachcha — oʻgʻil boʻlsa bratranec, qiz boʻlsa sesternica."
   },
+  "a2-u3-rodina.bratranec-a-sesternica.words": {
+    "en": [
+      "cousin (a boy)",
+      "cousin (a girl)"
+    ],
+    "t": [
+      "amakivachcha, togʻavachcha (oʻgʻil)",
+      "amakivachcha, togʻavachcha (qiz)"
+    ]
+  },
   "a2-u3-rodina.fill-samko-je-luciin.en": {
     "en": "Samko is Lucia's cousin.",
     "t": "Samko — Lusiyaning togʻavachchasi."
@@ -245,6 +275,16 @@
     "en": "Lucia is babka Helena's **vnučka**, and Marek is her **vnuk**. Grandchildren together: **vnúčatá**.",
     "t": "Lusiya — Helena buvining nevara qizi, **vnučka**, Marek esa nevara oʻgʻli, **vnuk**. Oʻzbekchada bitta soʻz, slovakchada ikkita. Nevaralar birgalikda: **vnúčatá**."
   },
+  "a2-u3-rodina.vnuk-a-vnucka.words": {
+    "en": [
+      "grandson",
+      "granddaughter"
+    ],
+    "t": [
+      "nevara (oʻgʻil)",
+      "nevara (qiz)"
+    ]
+  },
   "a2-u3-rodina.synovec-a-neter.en": {
     "en": "nephew and niece",
     "t": "jiyan (oʻgʻil va qiz)"
@@ -252,6 +292,16 @@
   "a2-u3-rodina.synovec-a-neter.note": {
     "en": "To ujo Pavol, Lucia is a **neter**. To Lucia's mum, Samko is a **synovec**.",
     "t": "Pavol togʻa uchun Lusiya — jiyan qiz, **neter**. Lusiyaning oyisi uchun Samko — jiyan oʻgʻil, **synovec**."
+  },
+  "a2-u3-rodina.synovec-a-neter.words": {
+    "en": [
+      "nephew",
+      "niece"
+    ],
+    "t": [
+      "jiyan (oʻgʻil)",
+      "jiyan (qiz)"
+    ]
   },
   "a2-u3-rodina.choice-kto-je-samko-mame.question": {
     "en": "Samko is the son of Lucia's mum's brother. What is he to Lucia's mum?",
@@ -310,6 +360,18 @@
   "a2-u3-rodina.matka-mama-mamka.note": {
     "en": "**Matka** is formal, for forms and the news; at home it's **mama** or **mamka**. Dad is **otec**, and daddy **ocko**.",
     "t": "**Matka** — rasmiy soʻz, anketalar va yangiliklar uchun; uyda esa **mama** yoki **mamka**. Ota — **otec**, dadajon esa — **ocko**."
+  },
+  "a2-u3-rodina.matka-mama-mamka.words": {
+    "en": [
+      "mother",
+      "mum",
+      "mummy"
+    ],
+    "t": [
+      "ona",
+      "oyi",
+      "oyijon"
+    ]
   },
   "a2-u3-rodina.choice-formal-matka.question": {
     "en": "Lucia is filling in a form. Which word for “mother” does the form use?",
@@ -524,6 +586,16 @@
   "a2-u3-povaha.vazny-a-vtipny.note": {
     "en": "Ujo Pavol is never **vážny**: he's vtipný and tells jokes all evening. **Taký, taká, také** = so, such: Prečo si dnes taký vážny?",
     "t": "Pavol togʻa hech qachon **vážny** emas: u vtipný, kech boʻyi latifa aytib beradi. **Taký, taká, také** = shunchalik, buncha: Prečo si dnes taký vážny? = Bugun nega buncha jiddiysan?"
+  },
+  "a2-u3-povaha.vazny-a-vtipny.words": {
+    "en": [
+      "serious",
+      "funny"
+    ],
+    "t": [
+      "jiddiy",
+      "hazilkash"
+    ]
   },
   "a2-u3-povaha.smiat-sa.en": {
     "en": "to laugh",
@@ -937,6 +1009,16 @@
     "en": "Emma and Lucia are buying presents. Lucia's mum loves **detektívky**, babka likes **romány**, and Dad likes **ľudová hudba**, folk music.",
     "t": "Emma va Lusiya sovgʻa xarid qilyapti. Lusiyaning oyisi detektivlarni (**detektívky**) yaxshi koʻradi, buvisi romanlarni (**romány**), dadasi esa xalq musiqasini (**ľudová hudba**)."
   },
+  "a2-u3-darceky.roman-a-detektivka.words": {
+    "en": [
+      "a novel",
+      "a detective story"
+    ],
+    "t": [
+      "roman",
+      "detektiv"
+    ]
+  },
   "a2-u3-darceky.fill-ten-roman-je-pre.en": {
     "en": "That novel is for Grandma.",
     "t": "Bu roman buvi uchun."
@@ -952,6 +1034,16 @@
   "a2-u3-darceky.sal-a-rukavice.note": {
     "en": "Shopping is a **nákup**. Gloves come in pairs, so you mostly say **rukavice** (one glove is a rukavica). Warm slippers are **teplé papuče**.",
     "t": "Xarid — **nákup**. Qoʻlqoplar juft boʻladi, shuning uchun koʻpincha **rukavice** deyiladi (bitta qoʻlqop — rukavica). Issiq shippak — **teplé papuče**."
+  },
+  "a2-u3-darceky.sal-a-rukavice.words": {
+    "en": [
+      "a scarf",
+      "gloves"
+    ],
+    "t": [
+      "sharf",
+      "qoʻlqop"
+    ]
   },
   "a2-u3-darceky.fill-emma-a-lucia-idu-na.en": {
     "en": "Emma and Lucia are going shopping.",
@@ -3500,6 +3592,16 @@
   "a2-u3-pocity.stastny-a-nestastny.note": {
     "en": "Emma is **šťastná**: there was a present for her under the Šimkos' tree too.",
     "t": "Emma **šťastná**: Shimkolarning archasi tagida unga ham sovgʻa bor edi."
+  },
+  "a2-u3-pocity.stastny-a-nestastny.words": {
+    "en": [
+      "happy",
+      "unhappy"
+    ],
+    "t": [
+      "baxtli",
+      "baxtsiz"
+    ]
   },
   "a2-u3-pocity.fill-emma-je-stastna.en": {
     "en": "Emma is very happy.",

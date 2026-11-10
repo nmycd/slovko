@@ -55,6 +55,16 @@
     "en": "bread and butter",
     "t": "პური და კარაქი"
   },
+  "u5-l1.chlieb-a-maslo.words": {
+    "en": [
+      "bread",
+      "butter"
+    ],
+    "t": [
+      "პური",
+      "კარაქი"
+    ]
+  },
   "u5-l1.choice-maslo.question": {
     "en": "How do you say “butter”?",
     "t": "როგორ ვთქვათ „კარაქი“?"
@@ -62,6 +72,16 @@
   "u5-l1.syr-a-sunka.en": {
     "en": "cheese and ham",
     "t": "ყველი და ლორი"
+  },
+  "u5-l1.syr-a-sunka.words": {
+    "en": [
+      "cheese",
+      "ham"
+    ],
+    "t": [
+      "ყველი",
+      "ლორი"
+    ]
   },
   "u5-l1.build-potrebujeme-chlieb-a.prompt": {
     "en": "We need bread and cheese.",
@@ -79,6 +99,18 @@
     "en": "wine, beer and juice",
     "t": "ღვინო, ლუდი და წვენი"
   },
+  "u5-l1.vino-pivo-a.words": {
+    "en": [
+      "wine",
+      "beer",
+      "juice"
+    ],
+    "t": [
+      "ღვინო",
+      "ლუდი",
+      "წვენი"
+    ]
+  },
   "u5-l1.kava-a-mineralka.en": {
     "en": "coffee and mineral water",
     "t": "ყავა და მინერალური წყალი"
@@ -86,6 +118,16 @@
   "u5-l1.kava-a-mineralka.note": {
     "en": "minerálka is short for minerálna voda.",
     "t": "minerálka მოკლე ფორმაა, სრულად: minerálna voda."
+  },
+  "u5-l1.kava-a-mineralka.words": {
+    "en": [
+      "coffee",
+      "mineral water"
+    ],
+    "t": [
+      "ყავა",
+      "მინერალური წყალი"
+    ]
   },
   "u5-l1.match-maslo.pairs": {
     "en": [
@@ -552,6 +594,16 @@
     "en": "Each is one word for many things: **ovocie** (neuter) is all fruit, **zelenina** (feminine) all vegetables.",
     "t": "როგორც ქართულში, ორივე ერთი სიტყვაა ბევრი რამისთვის: **ovocie** (საშუალო სქესი) ნებისმიერი ხილია, **zelenina** (მდედრობითი) — ნებისმიერი ბოსტნეული."
   },
+  "u5-obchod.ovocie-a-zelenina.words": {
+    "en": [
+      "fruit",
+      "vegetables"
+    ],
+    "t": [
+      "ხილი",
+      "ბოსტნეული"
+    ]
+  },
   "u5-obchod.jablko-a-banan.en": {
     "en": "an apple and a banana",
     "t": "ვაშლი და ბანანი"
@@ -559,6 +611,16 @@
   "u5-obchod.jablko-a-banan.note": {
     "en": "Also **pomaranč** (orange) and **hruška** (pear). In the plural: jablk**á**, banán**y**, pomaranč**e**, hrušk**y**.",
     "t": "ასევე **pomaranč** (ფორთოხალი) და **hruška** (მსხალი). მრავლობითში: jablk**á**, banán**y**, pomaranč**e**, hrušk**y**."
+  },
+  "u5-obchod.jablko-a-banan.words": {
+    "en": [
+      "an apple",
+      "a banana"
+    ],
+    "t": [
+      "ვაშლი",
+      "ბანანი"
+    ]
   },
   "u5-obchod.choice-lekaren.question": {
     "en": "Which shop sells medicine?",
@@ -571,6 +633,16 @@
   "u5-obchod.zemiaky-a-cibula.note": {
     "en": "One potato is **zemiak**. Also **paradajka** (tomato) and **paprika** (pepper).",
     "t": "ერთი კარტოფილი არის **zemiak**. ასევე **paradajka** (პომიდორი) და **paprika** (წიწაკა)."
+  },
+  "u5-obchod.zemiaky-a-cibula.words": {
+    "en": [
+      "potatoes",
+      "an onion"
+    ],
+    "t": [
+      "კარტოფილი",
+      "ხახვი"
+    ]
   },
   "u5-obchod.match-jablko.pairs": {
     "en": [
@@ -735,6 +807,18 @@
     "en": "Colours are adjectives, like nový: červen**é** víno = red wine.",
     "t": "ფერები ზედსართავი სახელებია, როგორც nový: červen**é** víno = წითელი ღვინო."
   },
+  "u5-l3.cerveny-modry-zeleny.words": {
+    "en": [
+      "red",
+      "blue",
+      "green"
+    ],
+    "t": [
+      "წითელი",
+      "ლურჯი",
+      "მწვანე"
+    ]
+  },
   "u5-l3.biely-cierny-zlty.en": {
     "en": "white, black, yellow",
     "t": "თეთრი, შავი, ყვითელი"
@@ -742,6 +826,18 @@
   "u5-l3.biely-cierny-zlty.note": {
     "en": "biely and čierny have short endings: biel**a**, čiern**a**, and biel**u**, čiern**u** as objects (not -á, -ú). biele víno = white wine.",
     "t": "biely-სა და čierny-ს მოკლე დაბოლოებები აქვს: biel**a**, čiern**a**, ობიექტად კი biel**u**, čiern**u** (არა -á, -ú). biele víno = თეთრი ღვინო."
+  },
+  "u5-l3.biely-cierny-zlty.words": {
+    "en": [
+      "white",
+      "black",
+      "yellow"
+    ],
+    "t": [
+      "თეთრი",
+      "შავი",
+      "ყვითელი"
+    ]
   },
   "u5-l3.match-cerveny.pairs": {
     "en": [
@@ -763,9 +859,29 @@
     "en": "T-shirt and sweater",
     "t": "მაისური და სვიტერი"
   },
+  "u5-l3.tricko-a-sveter.words": {
+    "en": [
+      "T-shirt",
+      "sweater"
+    ],
+    "t": [
+      "მაისური",
+      "სვიტერი"
+    ]
+  },
   "u5-l3.sukna-a-kosela.en": {
     "en": "skirt and shirt",
     "t": "ქვედაბოლო და პერანგი"
+  },
+  "u5-l3.sukna-a-kosela.words": {
+    "en": [
+      "skirt",
+      "shirt"
+    ],
+    "t": [
+      "ქვედაბოლო",
+      "პერანგი"
+    ]
   },
   "u5-l3.fill-sukna-je-cervena.en": {
     "en": "The skirt is red.",
@@ -1519,6 +1635,16 @@
     "en": "music and film",
     "t": "მუსიკა და ფილმი"
   },
+  "u5-mam-rad.hudba-a-film.words": {
+    "en": [
+      "music",
+      "film"
+    ],
+    "t": [
+      "მუსიკა",
+      "ფილმი"
+    ]
+  },
   "u5-mam-rad.futbal-a-tenis.en": {
     "en": "football and tennis",
     "t": "ფეხბურთი და ჩოგბურთი"
@@ -1526,6 +1652,16 @@
   "u5-mam-rad.futbal-a-tenis.note": {
     "en": "**hrať** = to play: hrám, hráš, hrá… Hráme futbal. = We play football.",
     "t": "**hrať** = თამაში: hrám, hráš, hrá… Hráme futbal. = ფეხბურთს ვთამაშობთ."
+  },
+  "u5-mam-rad.futbal-a-tenis.words": {
+    "en": [
+      "football",
+      "tennis"
+    ],
+    "t": [
+      "ფეხბურთი",
+      "ჩოგბურთი"
+    ]
   },
   "u5-mam-rad.choice-hudba.question": {
     "en": "What does “hudba” mean?",
@@ -1558,6 +1694,16 @@
   "u5-mam-rad.tancovat-a-spievat.note": {
     "en": "Tancovať goes like študovať: tancuj**em**. Spievať: spievam. And **plávať** = to swim: plávam.",
     "t": "Tancovať ისე იცვლება, როგორც študovať: tancuj**em**. Spievať: spievam. და **plávať** = ცურვა: plávam."
+  },
+  "u5-mam-rad.tancovat-a-spievat.words": {
+    "en": [
+      "to dance",
+      "to sing"
+    ],
+    "t": [
+      "ცეკვა",
+      "სიმღერა"
+    ]
   },
   "u5-mam-rad.grammar-mat-rad-like.title": {
     "en": "mať rád: to like",
@@ -2270,6 +2416,16 @@
   "u5-l6.torta-a-sviecky.note": {
     "en": "One candle is sviečka. Plural things don't change as objects: Kúpime sviečky.",
     "t": "ერთი სანთელი — sviečka. ნივთების მრავლობითი ობიექტად არ იცვლება: Kúpime sviečky."
+  },
+  "u5-l6.torta-a-sviecky.words": {
+    "en": [
+      "cake",
+      "candles"
+    ],
+    "t": [
+      "ტორტი",
+      "სანთლები"
+    ]
   },
   "u5-l6.kytica.en": {
     "en": "bouquet (of flowers)",

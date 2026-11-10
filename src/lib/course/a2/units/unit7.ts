@@ -1386,6 +1386,10 @@ export const unit7: Unit = {
           type: "intro",
           sk: "otvorené a zatvorené",
           en: "open and closed",
+          words: [
+            { sk: "otvorené", en: "open" },
+            { sk: "zatvorené", en: "closed" },
+          ],
           note: "Kedy je múzeum **otvorené**? – Od deviatej do piatej. = When is the museum open? – From nine to five.",
         },
         {
@@ -2261,6 +2265,10 @@ export const unit7: Unit = {
           type: "intro",
           sk: "sever a juh",
           en: "north and south",
+          words: [
+            { sk: "sever", en: "north" },
+            { sk: "juh", en: "south" },
+          ],
           note: "**Na severe** = in the north, **na juhu** = in the south. Tatry sú na severe Slovenska.",
         },
         {

@@ -373,6 +373,16 @@
     "en": "On signs over doors: **vchod** is the way in and **východ**, with vý- in front, the way out.",
     "t": "Eshiklar ustidagi yozuvlarda: **vchod** — kirish, oldida vý- boʻlgan **východ** esa chiqish."
   },
+  "u4-napisy.vchod-a-vychod.words": {
+    "en": [
+      "entrance",
+      "exit"
+    ],
+    "t": [
+      "kirish",
+      "chiqish"
+    ]
+  },
   "u4-napisy.otvorene-a-zatvorene.en": {
     "en": "open and closed",
     "t": "ochiq va yopiq"
@@ -380,6 +390,16 @@
   "u4-napisy.otvorene-a-zatvorene.note": {
     "en": "On shop doors. They work like nový: kino je otvoren**é**, pošta je zatvoren**á**.",
     "t": "Doʻkon eshiklarida boʻladi. Xuddi nový kabi otning jinsiga moslashadi: kino je otvoren**é**, pošta je zatvoren**á**."
+  },
+  "u4-napisy.otvorene-a-zatvorene.words": {
+    "en": [
+      "open",
+      "closed"
+    ],
+    "t": [
+      "ochiq",
+      "yopiq"
+    ]
   },
   "u4-napisy.choice-vychod.question": {
     "en": "Emma and Lucia want to leave the museum. Which door do they take?",
@@ -404,6 +424,16 @@
   "u4-napisy.tahat-a-tlacit.note": {
     "en": "On doors. Signs and instructions often use the infinitive, the -ť form: **ťahať**, pull the door towards you; **tlačiť**, push it.",
     "t": "Eshiklarda boʻladi. Yozuv va koʻrsatmalarda koʻpincha infinitív, yaʼni -ť shakli ishlatiladi: **ťahať** — eshikni oʻzingizga torting; **tlačiť** — eshikni itaring."
+  },
+  "u4-napisy.tahat-a-tlacit.words": {
+    "en": [
+      "to pull",
+      "to push"
+    ],
+    "t": [
+      "tortmoq",
+      "itarmoq"
+    ]
   },
   "u4-napisy.choice-tahat.question": {
     "en": "Tomáš pushes the café door, but it doesn't open. Which sign didn't he notice?",
@@ -490,6 +520,16 @@
   "u4-napisy.muzi-a-zeny.note": {
     "en": "On toilet doors, often under WC (say “vé-cé”): **muži** for men, **ženy** for women. They're the plurals of muž and žena.",
     "t": "Hojatxona eshiklarida, koʻpincha WC yozuvi ostida («vé-cé», yaʼni «ve-tse» deb oʻqiladi): **muži** — erkaklar, **ženy** — ayollar. Bular muž va žena soʻzlarining koʻplik shakli."
+  },
+  "u4-napisy.muzi-a-zeny.words": {
+    "en": [
+      "men",
+      "women"
+    ],
+    "t": [
+      "erkaklar",
+      "ayollar"
+    ]
   },
   "u4-napisy.choice-muzi.question": {
     "en": "Pán Kováč is in a café, looking for the toilet. Which door is his?",
@@ -1196,6 +1236,16 @@
     "en": "Together they're your **rodičia** (parents), a plural word: To sú moji rodičia.",
     "t": "Ikkalasi birga — **rodičia** (ota-ona), koʻplikdagi soʻz: To sú moji rodičia. = Bular mening ota-onam."
   },
+  "u4-rodina.mama-a-otec.words": {
+    "en": [
+      "mum",
+      "dad"
+    ],
+    "t": [
+      "ona",
+      "ota"
+    ]
+  },
   "u4-rodina.brat-a-sestra.en": {
     "en": "brother and sister",
     "t": "aka yoki uka; opa yoki singil"
@@ -1203,6 +1253,16 @@
   "u4-rodina.brat-a-sestra.note": {
     "en": "Brothers and sisters together are **súrodenci** (siblings).",
     "t": "Slovakchada yosh farqi aytilmaydi: brat — aka ham, uka ham; sestra — opa ham, singil ham. Ular birgalikda **súrodenci** (aka-uka va opa-singillar)."
+  },
+  "u4-rodina.brat-a-sestra.words": {
+    "en": [
+      "brother",
+      "sister"
+    ],
+    "t": [
+      "aka yoki uka",
+      "opa yoki singil"
+    ]
   },
   "u4-rodina.match-mama.pairs": {
     "en": [
@@ -1235,6 +1295,16 @@
   "u4-rodina.syn-a-dcera.note": {
     "en": "A child is **dieťa**, children are **deti**.",
     "t": "Bola — **dieťa**, bolalar — **deti**."
+  },
+  "u4-rodina.syn-a-dcera.words": {
+    "en": [
+      "son",
+      "daughter"
+    ],
+    "t": [
+      "oʻgʻil",
+      "qiz"
+    ]
   },
   "u4-rodina.grammar-my-parents-moji.title": {
     "en": "My parents: moji, moje",
@@ -1331,6 +1401,16 @@
   "u4-rodina.manzel-a-manzelka.note": {
     "en": "Women's surnames add **-ová**: pán Horváth, pani Horváth**ová**. Pani Horváthová's husband is pán Horváth.",
     "t": "Ayollar familiyasiga **-ová** qoʻshiladi, oʻzbekchadagi Karimov — Karimova kabi: pán Horváth, pani Horváth**ová**. Horvatova xonimning eri — janob Horvat."
+  },
+  "u4-rodina.manzel-a-manzelka.words": {
+    "en": [
+      "husband",
+      "wife"
+    ],
+    "t": [
+      "er",
+      "xotin"
+    ]
   },
   "u4-rodina.zenaty-vydata.en": {
     "en": "married (of a man / of a woman)",

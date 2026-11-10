@@ -2555,6 +2555,10 @@ export const unit9: Unit = {
           type: "intro",
           sk: "oholený a učesaný",
           en: "shaved, with your hair done",
+          words: [
+            { sk: "oholený", en: "shaved" },
+            { sk: "učesaný", en: "with your hair done" },
+          ],
           note: "From **oholiť sa** (to shave) and **učesať sa** (to comb your hair). Like zaľúbený, they lose sa.",
         },
         {

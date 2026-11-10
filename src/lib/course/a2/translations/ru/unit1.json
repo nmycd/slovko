@@ -809,6 +809,16 @@
     "en": "Prvá **otázka**: Ktorá rieka tečie cez Bratislavu? (**tiecť** = to flow; Slovak rivers: Dunaj, the Danube, Váh, Hron…) Aká je **odpoveď**?",
     "t": "Prvá **otázka**: Ktorá rieka tečie cez Bratislavu? (Какая река течёт через Братиславу? **tiecť** = течь; словацкие реки: Dunaj — Дунай, Váh — Ваг, Hron — Грон…) Aká je **odpoveď**?"
   },
+  "a2-u1-l4.otazka-a-odpoved.words": {
+    "en": [
+      "question",
+      "answer"
+    ],
+    "t": [
+      "вопрос",
+      "ответ"
+    ]
+  },
   "a2-u1-l4.choice-ktora-rieka-tecie.question": {
     "en": "Mrs Horváthová reads the first question. What's the answer?",
     "t": "Госпожа Горватова читает первый вопрос. Какой ответ?"
@@ -1160,9 +1170,29 @@
     "en": "Daniel je vtipný: rád rozpráva **vtipy** (jokes; one is a **vtip**; rozprávať = to tell, to talk).",
     "t": "Daniel je vtipný: rád rozpráva **vtipy** (анекдоты; один анекдот — **vtip**; rozprávať = рассказывать, разговаривать)."
   },
+  "a2-u1-l6.vtipny-a-priatelsky.words": {
+    "en": [
+      "funny",
+      "friendly"
+    ],
+    "t": [
+      "остроумный",
+      "дружелюбный"
+    ]
+  },
   "a2-u1-l6.hanblivy-a-tichy.en": {
     "en": "shy and quiet",
     "t": "стеснительный и тихий"
+  },
+  "a2-u1-l6.hanblivy-a-tichy.words": {
+    "en": [
+      "shy",
+      "quiet"
+    ],
+    "t": [
+      "стеснительный",
+      "тихий"
+    ]
   },
   "a2-u1-l6.fill-kristina-je-trochu.en": {
     "en": "Kristína is a bit shy and quiet, but very clever.",
@@ -1196,6 +1226,16 @@
     "en": "hard-working and lazy",
     "t": "трудолюбивый и ленивый"
   },
+  "a2-u1-l6.pracovity-a-lenivy.words": {
+    "en": [
+      "hard-working",
+      "lazy"
+    ],
+    "t": [
+      "трудолюбивый",
+      "ленивый"
+    ]
+  },
   "a2-u1-l6.build-lucia-je-pracovita.prompt": {
     "en": "Lucia is hard-working, but Daniel is a bit lazy.",
     "t": "Луция трудолюбивая, а Даниэль немного ленивый."
@@ -1217,6 +1257,16 @@
   "a2-u1-l6.vlasy-a-oci.note": {
     "en": "Both are plural: Kristína má **krátke** (short) **kučeravé** (curly) vlasy a zelené oči. Also: **dlhé** (long), **svetlé** (fair), **tmavé** (dark) vlasy.",
     "t": "Оба слова — во множественном числе: Kristína má **krátke** (короткие) **kučeravé** (кудрявые) vlasy a zelené oči. Ещё: **dlhé** (длинные), **svetlé** (светлые), **tmavé** (тёмные) vlasy."
+  },
+  "a2-u1-l6.vlasy-a-oci.words": {
+    "en": [
+      "hair",
+      "eyes"
+    ],
+    "t": [
+      "волосы",
+      "глаза"
+    ]
   },
   "a2-u1-l6.fill-kristina-ma-kratke.en": {
     "en": "Kristína has short curly hair and green eyes.",

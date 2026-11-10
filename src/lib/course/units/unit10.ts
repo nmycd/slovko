@@ -82,6 +82,10 @@ export const unit10: Unit = {
           type: "intro",
           sk: "šport a kultúra",
           en: "sport and culture",
+          words: [
+            { sk: "šport", en: "sport" },
+            { sk: "kultúra", en: "culture" },
+          ],
           note: "Two sections of every newspaper. An article about sport: článok o **športe**; about culture: o **kultúre**.",
         },
         {

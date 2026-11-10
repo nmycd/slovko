@@ -1261,6 +1261,16 @@
     "en": "You buy them in a **drogéria** (A1, unit 5), with **zubná pasta** (toothpaste) and a **zubná kefka** (toothbrush).",
     "t": "მათ **drogéria**-ში (ჰიგიენის საშუალებების მაღაზიაში; A1, მე-5 თავი) ყიდულობთ, **zubná pasta**-სთან (კბილის პასტა) და **zubná kefka**-სთან (კბილის ჯაგრისი) ერთად."
   },
+  "a2-u11-obchody.mydlo-a-sampon.words": {
+    "en": [
+      "soap",
+      "shampoo"
+    ],
+    "t": [
+      "საპონი",
+      "შამპუნი"
+    ]
+  },
   "a2-u11-obchody.choice-nepatri-syr.question": {
     "en": "Which word doesn't belong?",
     "t": "რომელი სიტყვაა ზედმეტი?"
@@ -1299,6 +1309,16 @@
     "en": "**práčka** comes from prať (to do the washing), **chladnička** from chladno (cool). A shop that sells them often just says **ELEKTRO**.",
     "t": "**práčka** prať-ისგან (რეცხვა) მოდის, როგორც „სარეცხი“ „რეცხვისგან“, **chladnička** კი chladno-სგან (გრილა), როგორც „მაცივარი“ „ცივისგან“. მაღაზიას, სადაც მათ ყიდიან, ხშირად უბრალოდ **ELEKTRO** აწერია."
   },
+  "a2-u11-obchody.pracka-a-chladnicka.words": {
+    "en": [
+      "washing machine",
+      "fridge"
+    ],
+    "t": [
+      "სარეცხი მანქანა",
+      "მაცივარი"
+    ]
+  },
   "a2-u11-obchody.mikrovlnka-a-vysavac.en": {
     "en": "microwave and vacuum cleaner",
     "t": "მიკროტალღური ღუმელი და მტვერსასრუტი"
@@ -1306,6 +1326,16 @@
   "a2-u11-obchody.mikrovlnka-a-vysavac.note": {
     "en": "**mikrovlnka** is short for mikrovlnná rúra (rúra = oven). Emma and Lucia need both for their new flat. An iron is a **žehlička**.",
     "t": "**mikrovlnka** არის mikrovlnná rúra-ს (rúra = ღუმელი) მოკლე ფორმა, როგორც ქართულში „მიკროტალღური“. ემასა და ლუციას ორივე სჭირდებათ ახალი ბინისთვის. უთო არის **žehlička**."
+  },
+  "a2-u11-obchody.mikrovlnka-a-vysavac.words": {
+    "en": [
+      "microwave",
+      "vacuum cleaner"
+    ],
+    "t": [
+      "მიკროტალღური ღუმელი",
+      "მტვერსასრუტი"
+    ]
   },
   "a2-u11-obchody.build-potrebujeme-mikrovlnku.prompt": {
     "en": "Lucia: We need a microwave and a vacuum cleaner.",
@@ -1850,6 +1880,16 @@
   "a2-u11-online.sledovat-a-zdielat.note": {
     "en": "**sledovať** goes like študovať (sledujem), **zdieľať** like volať (zdieľam). Marek zdieľa **video**, and Lucia writes a **komentár** under it. Sledovať is also to watch: sledovať správy.",
     "t": "**sledovať** študovať-ივით იცვლება (sledujem), **zdieľať** — volať-ივით (zdieľam). მარეკი **video**-ს აზიარებს, ლუცია კი მის ქვეშ **komentár**-ს (კომენტარს) წერს. Sledovať ასევე ყურებაა: sledovať správy (ახალი ამბების ყურება)."
+  },
+  "a2-u11-online.sledovat-a-zdielat.words": {
+    "en": [
+      "to follow (online)",
+      "to share (online)"
+    ],
+    "t": [
+      "თვალის დევნება (ინტერნეტში)",
+      "გაზიარება (ინტერნეტში)"
+    ]
   },
   "a2-u11-online.fill-lucia-sleduje-mareka.en": {
     "en": "Lucia follows Marek on social media.",
@@ -3262,6 +3302,16 @@
   "a2-u11-obrazok.chlapec-a-dievca.note": {
     "en": "**Dievča** is neuter: to malé dievča. More than one: chlapci, dievčatá; together they're **deti**. Grown-ups: muž, žena, starý pán.",
     "t": "**Dievča** საშუალო სქესისაა: to malé dievča (ის პატარა გოგო). მრავლობითში: chlapci, dievčatá; ერთად კი ისინი **deti**-ა (ბავშვები). უფროსები: muž, žena, starý pán (კაცი, ქალი, მოხუცი ბატონი)."
+  },
+  "a2-u11-obrazok.chlapec-a-dievca.words": {
+    "en": [
+      "a boy",
+      "a girl"
+    ],
+    "t": [
+      "ბიჭი",
+      "გოგო"
+    ]
   },
   "a2-u11-obrazok.fill-na-obrazku-su.en": {
     "en": "There are two children in the picture.",

@@ -30,7 +30,16 @@ export const unit5: Unit = {
           en: "What do we need for the party?",
           note: "Emma and Lucia are planning a party (oslava). potrebovať = to need: potrebuj**em**, potrebuj**eš**, potrebuj**e**…",
         },
-        { id: "chlieb-a-maslo", type: "intro", sk: "chlieb a maslo", en: "bread and butter" },
+        {
+          id: "chlieb-a-maslo",
+          type: "intro",
+          sk: "chlieb a maslo",
+          en: "bread and butter",
+          words: [
+            { sk: "chlieb", en: "bread" },
+            { sk: "maslo", en: "butter" },
+          ],
+        },
         {
           id: "choice-maslo",
           type: "choice",
@@ -39,7 +48,16 @@ export const unit5: Unit = {
           optionsLang: "sk",
           answer: 1,
         },
-        { id: "syr-a-sunka", type: "intro", sk: "syr a šunka", en: "cheese and ham" },
+        {
+          id: "syr-a-sunka",
+          type: "intro",
+          sk: "syr a šunka",
+          en: "cheese and ham",
+          words: [
+            { sk: "syr", en: "cheese" },
+            { sk: "šunka", en: "ham" },
+          ],
+        },
         {
           id: "build-potrebujeme-chlieb-a",
           type: "build",
@@ -51,12 +69,26 @@ export const unit5: Unit = {
             { wrong: "Potrebujem", right: "Potrebujeme", why: "“We” is **my**, so potrebovať takes the my ending **-me**: **potrebujeme**. Potrebujem is the ja form, I need." },
           ],
         },
-        { id: "vino-pivo-a", type: "intro", sk: "víno, pivo a džús", en: "wine, beer and juice" },
+        {
+          id: "vino-pivo-a",
+          type: "intro",
+          sk: "víno, pivo a džús",
+          en: "wine, beer and juice",
+          words: [
+            { sk: "víno", en: "wine" },
+            { sk: "pivo", en: "beer" },
+            { sk: "džús", en: "juice" },
+          ],
+        },
         {
           id: "kava-a-mineralka",
           type: "intro",
           sk: "káva a minerálka",
           en: "coffee and mineral water",
+          words: [
+            { sk: "káva", en: "coffee" },
+            { sk: "minerálka", en: "mineral water" },
+          ],
           note: "minerálka is short for minerálna voda.",
         },
         {
@@ -340,6 +372,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "ovocie a zelenina",
           en: "fruit and vegetables",
+          words: [
+            { sk: "ovocie", en: "fruit" },
+            { sk: "zelenina", en: "vegetables" },
+          ],
           note: "Each is one word for many things: **ovocie** (neuter) is all fruit, **zelenina** (feminine) all vegetables.",
         },
         {
@@ -347,6 +383,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "jablko a banán",
           en: "an apple and a banana",
+          words: [
+            { sk: "jablko", en: "an apple" },
+            { sk: "banán", en: "a banana" },
+          ],
           note: "Also **pomaranč** (orange) and **hruška** (pear). In the plural: jablk**á**, banán**y**, pomaranč**e**, hrušk**y**.",
         },
         {
@@ -362,6 +402,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "zemiaky a cibuľa",
           en: "potatoes and an onion",
+          words: [
+            { sk: "zemiaky", en: "potatoes" },
+            { sk: "cibuľa", en: "an onion" },
+          ],
           note: "One potato is **zemiak**. Also **paradajka** (tomato) and **paprika** (pepper).",
         },
         {
@@ -496,6 +540,11 @@ export const unit5: Unit = {
           type: "intro",
           sk: "červený, modrý, zelený",
           en: "red, blue, green",
+          words: [
+            { sk: "červený", en: "red" },
+            { sk: "modrý", en: "blue" },
+            { sk: "zelený", en: "green" },
+          ],
           note: "Colours are adjectives, like nový: červen**é** víno = red wine.",
         },
         {
@@ -503,6 +552,11 @@ export const unit5: Unit = {
           type: "intro",
           sk: "biely, čierny, žltý",
           en: "white, black, yellow",
+          words: [
+            { sk: "biely", en: "white" },
+            { sk: "čierny", en: "black" },
+            { sk: "žltý", en: "yellow" },
+          ],
           note: "biely and čierny have short endings: biel**a**, čiern**a**, and biel**u**, čiern**u** as objects (not -á, -ú). biele víno = white wine.",
         },
         {
@@ -516,8 +570,26 @@ export const unit5: Unit = {
             { sk: "čierny", en: "black" },
           ],
         },
-        { id: "tricko-a-sveter", type: "intro", sk: "tričko a sveter", en: "T-shirt and sweater" },
-        { id: "sukna-a-kosela", type: "intro", sk: "sukňa a košeľa", en: "skirt and shirt" },
+        {
+          id: "tricko-a-sveter",
+          type: "intro",
+          sk: "tričko a sveter",
+          en: "T-shirt and sweater",
+          words: [
+            { sk: "tričko", en: "T-shirt" },
+            { sk: "sveter", en: "sweater" },
+          ],
+        },
+        {
+          id: "sukna-a-kosela",
+          type: "intro",
+          sk: "sukňa a košeľa",
+          en: "skirt and shirt",
+          words: [
+            { sk: "sukňa", en: "skirt" },
+            { sk: "košeľa", en: "shirt" },
+          ],
+        },
         {
           id: "fill-sukna-je-cervena",
           type: "fill",
@@ -974,12 +1046,25 @@ export const unit5: Unit = {
       title: "Mám rád hudbu",
       titleEn: "Likes and free time",
       exercises: [
-        { id: "hudba-a-film", type: "intro", sk: "hudba a film", en: "music and film" },
+        {
+          id: "hudba-a-film",
+          type: "intro",
+          sk: "hudba a film",
+          en: "music and film",
+          words: [
+            { sk: "hudba", en: "music" },
+            { sk: "film", en: "film" },
+          ],
+        },
         {
           id: "futbal-a-tenis",
           type: "intro",
           sk: "futbal a tenis",
           en: "football and tennis",
+          words: [
+            { sk: "futbal", en: "football" },
+            { sk: "tenis", en: "tennis" },
+          ],
           note: "**hrať** = to play: hrám, hráš, hrá… Hráme futbal. = We play football.",
         },
         {
@@ -1002,6 +1087,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "tancovať a spievať",
           en: "to dance and to sing",
+          words: [
+            { sk: "tancovať", en: "to dance" },
+            { sk: "spievať", en: "to sing" },
+          ],
           note: "Tancovať goes like študovať: tancuj**em**. Spievať: spievam. And **plávať** = to swim: plávam.",
         },
         {
@@ -1390,6 +1479,10 @@ export const unit5: Unit = {
           type: "intro",
           sk: "torta a sviečky",
           en: "cake and candles",
+          words: [
+            { sk: "torta", en: "cake" },
+            { sk: "sviečky", en: "candles" },
+          ],
           note: "One candle is sviečka. Plural things don't change as objects: Kúpime sviečky.",
         },
         {

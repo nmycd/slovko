@@ -2622,6 +2622,10 @@ export const unit6: Unit = {
           type: "intro",
           sk: "adresát a odosielateľ",
           en: "addressee and sender",
+          words: [
+            { sk: "adresát", en: "addressee" },
+            { sk: "odosielateľ", en: "sender" },
+          ],
           note: "On an envelope or a parcel: the **adresát** gets it, the **odosielateľ** sends it.",
         },
         {

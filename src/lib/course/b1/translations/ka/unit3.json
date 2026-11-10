@@ -89,6 +89,16 @@
     "en": "**Prať** goes periem, perieš, perie… perú; past pral. **Žehliť** goes like robiť: žehlím, žehlíš.",
     "t": "**Prať** ასე იუღლება: periem, perieš, perie… perú; წარსულში pral. **Žehliť** robiť-ივით იუღლება: žehlím, žehlíš."
   },
+  "b1-u3-l1.prat-a-zehlit.words": {
+    "en": [
+      "to do the washing",
+      "to do the ironing"
+    ],
+    "t": [
+      "რეცხვა",
+      "დაუთოება"
+    ]
+  },
   "b1-u3-l1.fill-v-sobotu-lucia-perie.en": {
     "en": "On Saturday Lucia does the washing and I do the ironing.",
     "t": "შაბათს ლუცია რეცხავს, მე კი ვაუთოებ."
@@ -631,6 +641,16 @@
     "en": "**hosť** has the plural **hostia**, and **hostí** as the object: Čakáme hostí. A woman who invites is a **hostiteľka**.",
     "t": "**hosť**-ის მრავლობითია **hostia**, ობიექტად კი **hostí**: Čakáme hostí. (სტუმრებს ველოდებით.) ქალი მასპინძელი არის **hostiteľka**."
   },
+  "b1-u3-pozvanka.host-a-hostitel.words": {
+    "en": [
+      "guest",
+      "host"
+    ],
+    "t": [
+      "სტუმარი",
+      "მასპინძელი"
+    ]
+  },
   "b1-u3-pozvanka.fill-cakame-desat-hosti.en": {
     "en": "We're expecting ten guests.",
     "t": "ათ სტუმარს ველოდებით."
@@ -1018,6 +1038,16 @@
   "b1-u3-nic-sa-nestalo.sused-a-susedka.note": {
     "en": "The plural is **susedia**, and **susedov** as the object: Nechceme zobudiť susedov.",
     "t": "მრავლობითია **susedia**, ობიექტად კი **susedov**: Nechceme zobudiť susedov. (მეზობლების გაღვიძება არ გვინდა.)"
+  },
+  "b1-u3-nic-sa-nestalo.sused-a-susedka.words": {
+    "en": [
+      "neighbour (a man)",
+      "neighbour (a woman)"
+    ],
+    "t": [
+      "მეზობელი (კაცი)",
+      "მეზობელი (ქალი)"
+    ]
   },
   "b1-u3-nic-sa-nestalo.prisny.en": {
     "en": "strict",
@@ -1942,6 +1972,16 @@
   "b1-u3-generacie.kedysi-a-dnes.note": {
     "en": "**kedysi** = once, in the past; **inak** = differently. More formal: **v minulosti**, **v súčasnosti** (at present), **v budúcnosti** (in the future).",
     "t": "**kedysi** = ოდესღაც, წარსულში; **inak** = სხვანაირად. უფრო ოფიციალურად: **v minulosti** (წარსულში), **v súčasnosti** (ამჟამად), **v budúcnosti** (მომავალში)."
+  },
+  "b1-u3-generacie.kedysi-a-dnes.words": {
+    "en": [
+      "in the old days",
+      "today"
+    ],
+    "t": [
+      "ძველად",
+      "დღეს"
+    ]
   },
   "b1-u3-generacie.fill-v-nasej-generacii.en": {
     "en": "In our generation the woman ran the home and the man went out to work.",
@@ -4427,6 +4467,16 @@
     "en": "**zlatá medaila** = a gold medal. Other big competitions: the **majstrovstvá sveta** (world championship), and at the end, the **finále**.",
     "t": "**zlatá medaila** = ოქროს მედალი. სხვა დიდი შეჯიბრებები: **majstrovstvá sveta** (მსოფლიო ჩემპიონატი), ბოლოს კი **finále** (ფინალი)."
   },
+  "b1-u3-sport.olympiada-a-medaila.words": {
+    "en": [
+      "the Olympics",
+      "a medal"
+    ],
+    "t": [
+      "ოლიმპიადა",
+      "მედალი"
+    ]
+  },
   "b1-u3-sport.build-vyhrat-medailu-na-olympiade.prompt": {
     "en": "Samko wants to win a medal at the Olympics.",
     "t": "სამკოს ოლიმპიადაზე მედლის მოგება უნდა."
@@ -4980,6 +5030,16 @@
     "en": "**slušný** also means decent: slušný človek. The opposites: **neslušný**, **nezdvorilý**. How you behave: slušne.",
     "t": "**slušný** წესიერსაც ნიშნავს: slušný človek (წესიერი ადამიანი). საპირისპიროები: **neslušný**, **nezdvorilý**. როგორ იქცევით: slušne (ზრდილობიანად)."
   },
+  "b1-u3-sa-patri.slusny-a-zdvorily.words": {
+    "en": [
+      "polite",
+      "courteous"
+    ],
+    "t": [
+      "ზრდილობიანი",
+      "თავაზიანი"
+    ]
+  },
   "b1-u3-sa-patri.pravidla-slusneho-spravania.en": {
     "en": "good manners, etiquette",
     "t": "ქცევის წესები, ეტიკეტი"
@@ -5213,6 +5273,16 @@
   "b1-u3-firemny-vecierok.tykat-a-vykat.note": {
     "en": "Who offers **tykanie** (saying ty)? The older to the younger, a woman to a man, the boss to the staff. **Môžeme si tykať?**",
     "t": "ვინ სთავაზობს **tykanie**-ს (შენობით მიმართვას)? ასაკით უფროსი უმცროსს, ქალი კაცს, ხელმძღვანელი თანამშრომლებს. **Môžeme si tykať?** (შენობით გადავიდეთ?)"
+  },
+  "b1-u3-firemny-vecierok.tykat-a-vykat.words": {
+    "en": [
+      "to say ty",
+      "to say vy"
+    ],
+    "t": [
+      "შენობით მიმართვა",
+      "თქვენობით მიმართვა"
+    ]
   },
   "b1-u3-firemny-vecierok.choice-navrhujem-aby-sme-si-tykali.question": {
     "en": "At the party Mr Hudák says this to Emma. What does he suggest?",

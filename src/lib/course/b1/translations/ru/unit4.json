@@ -446,6 +446,16 @@
     "en": "From **spoľahnúť sa na** (to rely on): Na Tomáša sa môžeš spoľahnúť. Since November he has been team leader, **vedúci tímu**.",
     "t": "От **spoľahnúť sa na** (положиться на): Na Tomáša sa môžeš spoľahnúť. С ноября он руководитель команды — **vedúci tímu**."
   },
+  "b1-u4-l3.spolahlivy-a-nespolahlivy.words": {
+    "en": [
+      "reliable",
+      "unreliable"
+    ],
+    "t": [
+      "надёжный",
+      "ненадёжный"
+    ]
+  },
   "b1-u4-l3.fill-na-tomasa-sa.en": {
     "en": "You can rely on Tomáš, he's very reliable.",
     "t": "На Томаша можно положиться, он очень надёжный."
@@ -462,6 +472,16 @@
     "en": "An úprimný person says what they think; a čestný one doesn't lie (**klamať**) or cheat.",
     "t": "Úprimný человек говорит то, что думает; čestný не лжёт (**klamať**) и не обманывает."
   },
+  "b1-u4-l3.uprimny-a-cestny.words": {
+    "en": [
+      "sincere",
+      "honest"
+    ],
+    "t": [
+      "искренний",
+      "честный"
+    ]
+  },
   "b1-u4-l3.choice-lucia-vzdy-povie.question": {
     "en": "Lucia always says what she thinks, even when it isn't pleasant. What is she?",
     "t": "Луция всегда говорит то, что думает, даже если это неприятно. Какая она?"
@@ -473,6 +493,16 @@
   "b1-u4-l3.trpezlivy-a-netrpezlivy.note": {
     "en": "**trpezlivosť** = patience. Many character words take **ne-** for the opposite, like šťastný – nešťastný. Accepting people as they are is being **tolerantný**.",
     "t": "**trpezlivosť** = терпение. Многие слова о характере получают **ne-** для противоположного значения, как šťastný – nešťastný (и как у нас «не-»). Принимать людей такими, какие они есть, — быть **tolerantný**."
+  },
+  "b1-u4-l3.trpezlivy-a-netrpezlivy.words": {
+    "en": [
+      "patient",
+      "impatient"
+    ],
+    "t": [
+      "терпеливый",
+      "нетерпеливый"
+    ]
   },
   "b1-u4-l3.fill-marek-je-pracovity.en": {
     "en": "Marek is hard-working, but in the kitchen he's impatient: he doesn't like waiting.",
@@ -521,6 +551,16 @@
   "b1-u4-l3.naivny-a-empaticky.note": {
     "en": "A naivný person believes whatever they're told; an empatický one understands how others feel. Also **optimistický** and its opposite **pesimistický** (an optimista, a pesimista).",
     "t": "Naivný человек верит всему, что ему говорят; empatický понимает, что чувствуют другие. А ещё **optimistický** и противоположное **pesimistický** (optimista — оптимист, pesimista — пессимист)."
+  },
+  "b1-u4-l3.naivny-a-empaticky.words": {
+    "en": [
+      "naive",
+      "empathetic"
+    ],
+    "t": [
+      "наивный",
+      "чуткий (эмпатичный)"
+    ]
   },
   "b1-u4-l3.choice-marek-nikdy-neklame.question": {
     "en": "What is Marek like?",
@@ -626,6 +666,16 @@
   "b1-u4-l4.introvert-a-extrovert.note": {
     "en": "**Som skôr introvert.** = I'm more of an introvert. The adjectives are **introvertný** and **extrovertný**.",
     "t": "**Som skôr introvert.** = Я скорее интроверт. Прилагательные: **introvertný** и **extrovertný**."
+  },
+  "b1-u4-l4.introvert-a-extrovert.words": {
+    "en": [
+      "an introvert",
+      "an extrovert"
+    ],
+    "t": [
+      "интроверт",
+      "экстраверт"
+    ]
   },
   "b1-u4-l4.build-som-skor-introvert.prompt": {
     "en": "I'm more of an introvert.",
@@ -774,6 +824,16 @@
   "b1-u4-l4.sebecky-a-ziarlivy.note": {
     "en": "A sebecký person thinks only of himself. A žiarlivý partner doesn't like you meeting other people.",
     "t": "Sebecký человек думает только о себе. Žiarlivý партнёр не любит, когда вы встречаетесь с другими людьми."
+  },
+  "b1-u4-l4.sebecky-a-ziarlivy.words": {
+    "en": [
+      "selfish",
+      "jealous"
+    ],
+    "t": [
+      "эгоистичный",
+      "ревнивый"
+    ]
   },
   "b1-u4-l4.zvedavy.en": {
     "en": "curious; nosy",
@@ -1218,6 +1278,16 @@
     "en": "Also **kĺb**, a joint like the knee, and **chrbtica**, the spine. You know zlomenina: a broken bone.",
     "t": "А ещё **kĺb** — сустав, например колено, и **chrbtica** — позвоночник. Zlomenina вы уже знаете: перелом."
   },
+  "b1-u4-l7.kost-a-sval.words": {
+    "en": [
+      "bone",
+      "muscle"
+    ],
+    "t": [
+      "кость",
+      "мышца"
+    ]
+  },
   "b1-u4-l7.match-kost.pairs": {
     "en": [
       "bone",
@@ -1239,6 +1309,16 @@
   "b1-u4-l7.rana-a-krv.note": {
     "en": "Rana krváca. = The wound is bleeding (**krvácať**).",
     "t": "Rana krváca. = Рана кровоточит (**krvácať**)."
+  },
+  "b1-u4-l7.rana-a-krv.words": {
+    "en": [
+      "a wound",
+      "blood"
+    ],
+    "t": [
+      "рана",
+      "кровь"
+    ]
   },
   "b1-u4-l7.osetrit.en": {
     "en": "to treat, to dress (a wound)",
@@ -1393,6 +1473,16 @@
   "b1-u4-l8.pecen-a-oblicky.note": {
     "en": "You know srdce, žalúdok and pľúca. The brain is **mozog**: v mozgu.",
     "t": "Srdce, žalúdok и pľúca вы знаете. Мозг — **mozog**: v mozgu."
+  },
+  "b1-u4-l8.pecen-a-oblicky.words": {
+    "en": [
+      "the liver",
+      "the kidneys"
+    ],
+    "t": [
+      "печень",
+      "почки"
+    ]
   },
   "b1-u4-l8.match-organy.pairs": {
     "en": [
@@ -4779,6 +4869,16 @@
   "b1-u4-l22.vykon-a-zisk.note": {
     "en": "What Hudák hopes for from the weekend: lepšie vzťahy, lepší výkon a väčší zisk. After it: **Vzťahy sa vyjasnili.** = Relations have cleared up.",
     "t": "Чего Гудак ждёт от выходных: lepšie vzťahy, lepší výkon a väčší zisk. А после них: **Vzťahy sa vyjasnili.** = Отношения прояснились."
+  },
+  "b1-u4-l22.vykon-a-zisk.words": {
+    "en": [
+      "performance",
+      "profit"
+    ],
+    "t": [
+      "производительность",
+      "прибыль"
+    ]
   },
   "b1-u4-l22.build-lepsie-vztahy-znamenaju.prompt": {
     "en": "Better relationships mean better performance.",
