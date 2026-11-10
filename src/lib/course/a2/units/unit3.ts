@@ -1101,7 +1101,6 @@ export const unit3: Unit = {
       title: "Na nákupe",
       titleEn: "Out shopping",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-na-nakupe",
@@ -1693,7 +1692,6 @@ export const unit3: Unit = {
       title: "Prvý večer v Žiline",
       titleEn: "The first evening in Žilina",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-prvy-vecer-v-ziline",
@@ -2219,7 +2217,6 @@ export const unit3: Unit = {
       title: "List Ježiškovi",
       titleEn: "A letter to baby Jesus",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-list-jeziskovi",
@@ -2786,7 +2783,6 @@ export const unit3: Unit = {
       title: "Veselé Vianoce, mama!",
       titleEn: "Merry Christmas, Mum!",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vesele-vianoce-mama",
@@ -3391,7 +3387,6 @@ export const unit3: Unit = {
       title: "E-mail Tomášovi",
       titleEn: "An e-mail to Tomáš",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-email-tomasovi",

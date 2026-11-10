@@ -528,7 +528,6 @@ export const unit2: Unit = {
       title: "Máš v sobotu čas?",
       titleEn: "Are you free on Saturday?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-telefonat",
@@ -1094,7 +1093,6 @@ export const unit2: Unit = {
       title: "Na zimnom štadióne",
       titleEn: "At the ice rink",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-na-zimnom-stadione",
@@ -1496,7 +1494,6 @@ export const unit2: Unit = {
       title: "Víkend v meste",
       titleEn: "A weekend in town",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vikend-v-meste",
@@ -2044,7 +2041,6 @@ export const unit2: Unit = {
       title: "Večer na vrátnici",
       titleEn: "An evening at the porter's desk",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vecer-na-vratnici",
@@ -2640,7 +2636,6 @@ export const unit2: Unit = {
       title: "Prázdna krabica",
       titleEn: "The empty box",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-prazdna-krabica",

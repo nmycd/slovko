@@ -504,7 +504,6 @@ export const unit1: Unit = {
       title: "Nová spolužiačka",
       titleEn: "A new classmate",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-nova-spoluziacka",
@@ -1228,7 +1227,6 @@ export const unit1: Unit = {
       title: "Na prestávke",
       titleEn: "In the break",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-na-prestavke",
@@ -1879,7 +1877,6 @@ export const unit1: Unit = {
       title: "Druhé kolo",
       titleEn: "The second round",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-druhe-kolo",
@@ -2458,7 +2455,6 @@ export const unit1: Unit = {
       title: "Pozeráte kvízové relácie?",
       titleEn: "Do you watch quiz shows?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-anketa",
@@ -2882,7 +2878,6 @@ export const unit1: Unit = {
       title: "Kvíz o Slovensku",
       titleEn: "The quiz about Slovakia",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-kviz-o-slovensku",

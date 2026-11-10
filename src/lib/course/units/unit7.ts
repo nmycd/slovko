@@ -549,7 +549,6 @@ export const unit7: Unit = {
       title: "Prepáčte!",
       titleEn: "Sorry!",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-meskam",
@@ -734,7 +733,6 @@ export const unit7: Unit = {
       title: "Pre študentov",
       titleEn: "For students",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pre-studentov",
@@ -1160,7 +1158,6 @@ export const unit7: Unit = {
       title: "Dobré ráno, pán Kováč!",
       titleEn: "Good morning, Mr Kováč!",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-narodeniny",

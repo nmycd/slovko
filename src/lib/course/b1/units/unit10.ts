@@ -382,7 +382,6 @@ export const unit10: Unit = {
       title: "Cesta do Žiliny",
       titleEn: "The drive to Žilina",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-cesta-do-ziliny",
@@ -1607,7 +1606,6 @@ export const unit10: Unit = {
       title: "Kam na výlet?",
       titleEn: "Where to go for a day?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-kam-na-vylet",
@@ -2510,7 +2508,6 @@ export const unit10: Unit = {
       title: "Walshovci na Slovensku",
       titleEn: "The Walshes in Slovakia",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-walshovci-na-slovensku",
@@ -2922,7 +2919,6 @@ export const unit10: Unit = {
       title: "List od babky",
       titleEn: "A letter from Grandma",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-list-od-babky",
@@ -3840,7 +3836,6 @@ export const unit10: Unit = {
       title: "Aký je typický Slovák?",
       titleEn: "What is a typical Slovak like?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-aky-je-typicky-slovak",
@@ -4551,7 +4546,6 @@ export const unit10: Unit = {
       title: "Môj slovenský rok",
       titleEn: "My Slovak year",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-moj-slovensky-rok",

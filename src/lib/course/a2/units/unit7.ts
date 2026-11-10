@@ -715,7 +715,6 @@ export const unit7: Unit = {
       title: "Večer v Žiline",
       titleEn: "An evening in Žilina",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vecer-v-ziline",
@@ -1617,7 +1616,6 @@ export const unit7: Unit = {
       title: "Sobota v Tatrách",
       titleEn: "Saturday in the Tatras",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-sobota-v-tatrach",
@@ -2026,7 +2024,6 @@ export const unit7: Unit = {
       title: "Sobota pani Sokolovej",
       titleEn: "Mrs Sokolová's Saturday",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-sobota-v-penzione",
@@ -2711,7 +2708,6 @@ export const unit7: Unit = {
       title: "Pohľadnica pre Samka",
       titleEn: "A postcard for Samko",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pohladnica-pre-samka",
@@ -3002,7 +2998,6 @@ export const unit7: Unit = {
       title: "Ako bolo na výlete?",
       titleEn: "How was the trip?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-ako-bolo-na-vylete",

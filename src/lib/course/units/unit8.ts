@@ -354,7 +354,6 @@ export const unit8: Unit = {
       title: "Ideme na tenis?",
       titleEn: "Shall we play tennis?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-tenis",
@@ -716,7 +715,6 @@ export const unit8: Unit = {
       title: "Stáž",
       titleEn: "An internship",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-staz",
@@ -1269,7 +1267,6 @@ export const unit8: Unit = {
       title: "Na technickom oddelení",
       titleEn: "In the technical department",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-piatok",
@@ -1444,7 +1441,6 @@ export const unit8: Unit = {
       title: "Emma má pohovor",
       titleEn: "Emma's job interview",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-emma-ma-pohovor",

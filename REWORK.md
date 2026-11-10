@@ -1,9 +1,14 @@
 # Course rework (plan, November 2026)
 
-A plan, not yet built. It answers the review of 2026-11-09: listening was under
-1% of the path, the path didn't bring old material back, a word was first typed
-from its meaning about 80 days after it was learned, and A2 and B1 ran long
-blocks of one kind of lesson.
+A plan. Part 1 is done (the texts went live on 2026-11-09); parts 2 to 5 are not
+built and wait for the owner. It answers the review of 2026-11-09: listening was
+under 1% of the path, the path didn't bring old material back, a word was first
+typed from its meaning about 80 days after it was learned, and A2 and B1 ran
+long blocks of one kind of lesson.
+
+There are no real users yet (the owner, 2026-11-09), so nothing in this plan
+has to protect anyone's progress: no catch-up rules, no migrations of review
+cards.
 
 Nothing here changes a Slovak sentence, and almost nothing needs new audio or
 pictures (see [The tally](#the-tally)). To undo all of it: the tag
@@ -16,48 +21,54 @@ reading and listening texts counted as live. Measure again before quoting one.
 
 | # | Question | My pick |
 | --- | --- | --- |
-| 1 | The 149 reading and listening texts become ordinary required lessons | Yes. CONTENT-PIPELINE.md already says they are. Learners who are past a text get it as catch-up, not as their next lesson (part 1). |
+| 1 | The 149 reading and listening texts become ordinary required lessons | **Decided and done**, 2026-11-09 ("mark draft lessons as good"). |
 | 2 | A2 unit 11 (16 exam-prep lessons, all drafts) goes live in the same pass | Not in this pass. It has its own launch steps (spelling plan, 541 characters of audio, the "Units 2–10" wording) and 12 lessons nobody has read. Say the word and it joins part 1. |
 | 3 | When word review first asks for a word typed from its meaning | Once the word's strength reaches 4 days: about day 17, for about 30% more review work. Today it's 21 days' strength, about day 73 (part 5). |
 | 4 | Two exercises from earlier lessons in every lesson | Yes, two. Lessons grow from about 17 exercises to 19. |
 | 5 | Pair and list cards ("chlieb a maslo", "víno, pivo a džús") become one review word each | Yes: 332 words join word review; 175 need a clip, about 1,100 characters. |
 | 6 | A picture for each text | No. The texts work without; it's 149 pictures, about $8, if you want them later. |
 
-## Part 1: the texts go live
+## Part 1: the texts go live (done)
 
-Remove `draft` from 149 lessons: A1 39 (12 heard first), A2 50 (20 heard first),
-B1 60 (23 heard first). Unit 11's four wait with unit 11.
+`draft` came off 149 lessons on 2026-11-09: A1 39 (12 heard first), A2 50 (20
+heard first), B1 60 (23 heard first). They are ordinary required lessons, as
+CONTENT-PIPELINE.md always said they would be. Unit 11's four wait with unit 11.
 
-What that alone does to the order of lessons, as the longest run of
+What that alone did to the order of lessons, as the longest run of
 vocabulary-only or grammar-only lessons in a unit:
 
-| | Today | With the texts |
+| | Before | With the texts |
 | --- | --- | --- |
 | A1 | up to 4 | up to 3 |
 | A2 | up to 11 (unit 5) | up to 6 |
 | B1 | up to 12 (unit 7) | up to 9 (unit 6) |
 
-Removing the flag by itself would break the path for everyone already
-learning: the path makes the first unfinished required lesson "current" and
-greys or locks all after it, so each learner's next lesson would become unit 1's
-first text. So in the same change:
+The path makes the first unfinished required lesson "current", so anyone
+already part-way through a course now has unit 1's first text as their next
+lesson, and their finished units show as unfinished. The first draft of this
+plan added a catch-up rule for that; the owner dropped it, since no real users
+exist yet.
 
-- **Catch-up.** A required lesson the learner hasn't played, with a finished
-  lesson after it, is open and marked new. It is never "current" and locks
-  nothing. The current lesson stays where the learner is.
-- **Counting.** Unit and course percentages count the texts, so a finished unit
-  drops to between two thirds (A1) and four fifths (B1) and says how many texts
-  are new. That is true, and it invites reading them.
-- **Folding.** The unit holding the current lesson opens, instead of the first
-  two unfinished units.
-- **Lesson numbers.** The lesson header counts the lessons a learner sees. Today
-  it counts hidden drafts too ("Lesson 6" for the fourth lesson).
-- **A second reader.** The pipeline asks for one before texts ship, and A1's
-  first sixteen had it. The rest get theirs in this step: the Slovak, each form
-  against the lesson that teaches it, one right answer per question. Your
-  approval stands; this fixes what it finds.
-- **The word table.** 13 words of the texts are missing from it, so their hint
-  links lead nowhere. Add them.
+Checked: every course check passes for all three courses, and a visitor who
+isn't in dev mode now finds the texts on the path and can play them (a
+listening lesson and a reading lesson, at phone width).
+
+Left from this part:
+
+- **22 single words** that the texts play on their own have no clip yet, about
+  220 characters across the three courses. Until a plain `generate:audio` run
+  per course makes them, the browser's voice says them.
+- **13 words of the texts are missing from the word table**, so their hint
+  links lead nowhere (`morph:check` names them). Most are forms of words the
+  table has (známok, fotiek, babiek, komisie), so they point at the table's
+  rules, not at thirteen missing lines.
+- **Lesson numbers.** The lesson header counts hidden drafts too. With the
+  texts live it is right everywhere but in unit 11, and will be wrong again
+  for the next draft.
+
+Every batch of texts has had its second reader (A1's first sixteen, the 93 of
+October, and the 40 older A2 and B1 texts whose questions were reworked), so
+none is owed.
 
 ## Part 2: lesson order
 
@@ -181,12 +192,12 @@ nothing was generated.
 
 Not caused by the plan, found on the way:
 
-- Three single-word takes are still owed, about 356 characters, and 12 word
-  tiles wait to be cut from takes already paid for (free).
+- 22 single words that the texts play on their own are owed since the texts
+  went live, about 220 characters (part 1), and 12 word tiles wait to be cut
+  from takes already paid for (free).
 - A2 unit 11, if it launches: 541 characters, plus its spelling cards and single
   words once `plan:spelling` has run.
-- The mock exams' 402 recorded lines are all voiced. DEBT.md still says they
-  wait.
+- The mock exams' 402 recorded lines are all voiced.
 - A picture per text, if wanted: 149 pictures, about $8 at the last batch's
   price.
 
@@ -199,8 +210,7 @@ recap lesson titles, and a dozen interface strings.
 
 Each step ships by itself and can be undone by itself.
 
-1. Texts live, with catch-up, counting, folding, lesson numbers, the second
-   reader and the word table (part 1).
+1. Texts live (part 1). **Done**, 2026-11-09.
 2. Word review (part 5). The cards split last, once their clips are made.
 3. Exercises by ear, and speaking moved (part 3).
 4. Earlier exercises in lessons and review lessons; misses remembered (4a, b, d).

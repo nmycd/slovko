@@ -347,7 +347,6 @@ export const unit1: Unit = {
       title: "Fotky z promócie",
       titleEn: "Photos from the graduation",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-fotky-z-promocie",
@@ -1304,7 +1303,6 @@ export const unit1: Unit = {
       title: "Tri slová",
       titleEn: "Three words",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-tri-slova",
@@ -2234,7 +2232,6 @@ export const unit1: Unit = {
       title: "Čo po promócii?",
       titleEn: "What comes after graduation?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-co-po-promocii",
@@ -3171,7 +3168,6 @@ export const unit1: Unit = {
       title: "List do rádia",
       titleEn: "A letter to the radio station",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-list-do-radia",
@@ -3546,7 +3542,6 @@ export const unit1: Unit = {
       title: "Prečo práve Emma?",
       titleEn: "Why Emma?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-preco-prave-emma",
@@ -4017,7 +4012,6 @@ export const unit1: Unit = {
       title: "E-mail Martine",
       titleEn: "An e-mail to Martina",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-email-martine",

@@ -368,7 +368,6 @@ export const unit9: Unit = {
       title: "Pozvánka",
       titleEn: "An invitation",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pozvanka",
@@ -523,7 +522,6 @@ export const unit9: Unit = {
       title: "Čo vás bolí?",
       titleEn: "What's the matter?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-lekarka",
@@ -717,7 +715,6 @@ export const unit9: Unit = {
       title: "E-mail pre Tomáša",
       titleEn: "An e-mail for Tomáš",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-subor",
@@ -1131,7 +1128,6 @@ export const unit9: Unit = {
       title: "Emma na konferencii",
       titleEn: "Emma at the conference",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-emma-na-konferencii",

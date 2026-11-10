@@ -337,14 +337,14 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 
 ## Content debt
 
-- **The course rework is planned, not built** (November 2026):
-  [REWORK.md](REWORK.md). The reading and listening texts go live as ordinary
-  lessons, exercises already written are played by ear, older exercises and
-  grammar come back inside the path, word review asks for a word typed from its
-  meaning much sooner, and A2's and B1's long runs of one kind of lesson are
-  broken up. It needs about 1,100 characters of new audio and no pictures.
-  Waiting for the owner's six decisions at the top of that file. The state
-  before it is the tag `pre-course-rework`.
+- **The course rework is under way** (November 2026): [REWORK.md](REWORK.md).
+  Done: the reading and listening texts are live as ordinary lessons
+  (2026-11-09). Planned, not built: exercises already written played by ear,
+  older exercises and grammar coming back inside the path, word review asking
+  for a word typed from its meaning much sooner, and A2's and B1's long runs of
+  one kind of lesson broken up. The rest needs about 1,100 characters of new
+  audio and no pictures, and waits for the owner's five open decisions at the
+  top of that file. The state before any of it is the tag `pre-course-rework`.
 - **Writing lessons are an experiment** (October 2026). Each unit has a writing
   lesson (`uN-pisanie`, before the review lesson) with memorize rounds and most of
   the unit's dictations; standard lessons keep 11 dictations and 24 spelling cards
@@ -357,8 +357,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   opens the door to Veronika: "Vyzeráš krásne! Máš nové šaty?"), played with the
   lesson's own `Step`: not a lesson-1 hello, so the page doesn't promise an easy
   game. Under it, a "What's inside" band shows three live lesson pages, scaled down
-  and cut off: the A2 dialogue "Nedeľa v stane" (a **draft** reading, not yet
-  approved) checked with two questions missed, the "-úci, -iaci" grammar card with
+  and cut off: the A2 dialogue "Nedeľa v stane" (a listening lesson, live with
+  the other texts since 2026-11-09) checked with two questions missed, the "-úci, -iaci" grammar card with
   its sleeping lion, and a word review card ("vianočný stromček") half typed with
   the hint on. That hint is the card's own (`HintScope` in `src/lib/hint-pref.ts`),
   so the visitor's remembered setting never changes, and the card doesn't take the
@@ -456,8 +456,13 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   `hint` true when shown early). Written exchanges (`written: true`: A2's group chat,
   B1's message and note, postcard and reviews) stay read. Open: two men share the
   course voice (2 A1 dialogues stay read), and three women in one dialogue share a
-  voice; every reading text is still a draft, so only testers hear them until the
-  owner approves them.
+  voice. The owner approved every text on 2026-11-09 ("mark draft lessons as
+  good"): the 149 reading and listening lessons of A1, A2 units 1–10 and B1 are
+  ordinary required lessons now, 55 of them heard first. A2 unit 11's four wait
+  with their unit. Owed since: 22 single words the texts play on their own, about
+  220 characters (`generate:audio`, a plain run per course; the browser's voice
+  says them until then), and 13 of the texts' words missing from the word table
+  (`morph:check` names them; their hint links lead nowhere).
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by
   AI, plus editorial passes. As of October 2026: English read and fine,
@@ -479,8 +484,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   testers from 2026-10-27 and to everyone from 2026-10-29 (`launched: true` in
   `src/lib/course/courses.ts`): unit 1 free, units 2–10 with Premium or the B1
   course. What's open:
-  - **The 20 reading texts are drafts,** two a unit, waiting for the owner's
-    approval.
+  - **Its 60 reading and listening texts are live** since 2026-11-09 (the
+    owner's approval; they were drafts until then).
   - **Pictures and audio are made** (2026-10-27): 340 new pictures (about $17.46)
     and every phrase, word tile, single word and reading text voiced (about
     193,000 characters). Nobody has listened through the new tiles yet.

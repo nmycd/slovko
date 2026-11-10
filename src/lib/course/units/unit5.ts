@@ -452,7 +452,6 @@ export const unit5: Unit = {
       title: "Čo potrebujeme?",
       titleEn: "What we need",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-nakup",
@@ -623,7 +622,6 @@ export const unit5: Unit = {
       title: "Všetko je lacné!",
       titleEn: "Everything's cheap!",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vsetko-je-lacne",
@@ -1124,7 +1122,6 @@ export const unit5: Unit = {
       title: "Darček",
       titleEn: "The present",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-darcek",
@@ -1543,7 +1540,6 @@ export const unit5: Unit = {
       title: "Oslava",
       titleEn: "The party",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-oslava",

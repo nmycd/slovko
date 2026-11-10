@@ -440,7 +440,6 @@ export const unit4: Unit = {
       title: "Kaviareň",
       titleEn: "The café",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-kaviaren",
@@ -826,7 +825,6 @@ export const unit4: Unit = {
       title: "Naše mesto",
       titleEn: "Our town",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-nase-mesto",
@@ -1154,7 +1152,6 @@ export const unit4: Unit = {
       title: "Som kuchár",
       titleEn: "I'm a cook",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-som-kuchar",
@@ -1436,7 +1433,6 @@ export const unit4: Unit = {
       title: "Emmina rodina",
       titleEn: "Emma's family",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-emmina-rodina",

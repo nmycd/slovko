@@ -847,7 +847,6 @@ export const unit4: Unit = {
       title: "Sme späť",
       titleEn: "We're back",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-sme-spat",
@@ -1757,7 +1756,6 @@ export const unit4: Unit = {
       title: "Zajtra letím domov",
       titleEn: "Tomorrow I'm flying home",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-zajtra-letim-domov",
@@ -2213,7 +2211,6 @@ export const unit4: Unit = {
       title: "Tomášov týždeň",
       titleEn: "Tomáš's week",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-tomasov-tyzden",
@@ -2928,7 +2925,6 @@ export const unit4: Unit = {
       title: "Ahoj z Dublinu!",
       titleEn: "Hello from Dublin!",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-ahoj-z-dublinu",
@@ -3190,7 +3186,6 @@ export const unit4: Unit = {
       title: "Dlhá cesta domov",
       titleEn: "A long way home",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-dlha-cesta-domov",

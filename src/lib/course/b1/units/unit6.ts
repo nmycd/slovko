@@ -534,7 +534,6 @@ export const unit6: Unit = {
       title: "Recenzie",
       titleEn: "Reviews",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-recenzie",
@@ -1172,7 +1171,6 @@ export const unit6: Unit = {
       title: "Môj prvý e-mail",
       titleEn: "My first e-mail",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-prvy-email",
@@ -1573,7 +1571,6 @@ export const unit6: Unit = {
       title: "Inštruktor píše",
       titleEn: "The instructor writes",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-blog-instruktora",
@@ -1927,7 +1924,6 @@ export const unit6: Unit = {
       title: "Časy sa menia",
       titleEn: "Times are changing",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-casy-sa-menia",
@@ -3802,7 +3798,6 @@ export const unit6: Unit = {
       title: "Podnikateľský plán",
       titleEn: "The business plan",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-podnikatelsky-plan",
@@ -4385,7 +4380,6 @@ export const unit6: Unit = {
       title: "Čo ďalej?",
       titleEn: "What next?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-co-dalej",

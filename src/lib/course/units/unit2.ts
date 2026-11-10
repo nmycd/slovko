@@ -533,7 +533,6 @@ export const unit2: Unit = {
       title: "Kto je to?",
       titleEn: "Who's that?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-kto-je-to",
@@ -1251,7 +1250,6 @@ export const unit2: Unit = {
       title: "To je Marek",
       titleEn: "This is Marek",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-to-je-marek",
@@ -1428,7 +1426,6 @@ export const unit2: Unit = {
       title: "Telefónne číslo",
       titleEn: "The phone number",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-telefonne-cislo",
@@ -1492,7 +1489,6 @@ export const unit2: Unit = {
       title: "Ja som Lucia",
       titleEn: "I'm Lucia",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-ja-som-lucia",

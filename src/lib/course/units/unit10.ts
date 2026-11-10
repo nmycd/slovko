@@ -133,7 +133,6 @@ export const unit10: Unit = {
       title: "Koncert na námestí",
       titleEn: "A concert on the square",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-koncert",
@@ -293,7 +292,6 @@ export const unit10: Unit = {
       title: "Inzeráty",
       titleEn: "Small ads",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-inzeraty",
@@ -803,7 +801,6 @@ export const unit10: Unit = {
       title: "Milí študenti",
       titleEn: "Dear students",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-mili-studenti",
@@ -1016,7 +1013,6 @@ export const unit10: Unit = {
       title: "Cez víkend",
       titleEn: "At the weekend",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-cez-vikend",

@@ -497,7 +497,6 @@ export const unit9: Unit = {
       title: "Pohľadnica z Bratislavy",
       titleEn: "A postcard from Bratislava",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pohladnica-z-bratislavy",
@@ -1029,7 +1028,6 @@ export const unit9: Unit = {
       title: "V zoo a v cirkuse",
       titleEn: "At the zoo and the circus",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-v-zoo-a-v-cirkuse",
@@ -1863,7 +1861,6 @@ export const unit9: Unit = {
       title: "Recept od babky",
       titleEn: "A recipe from Grandma",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-recept-od-babky",
@@ -2475,7 +2472,6 @@ export const unit9: Unit = {
       title: "Je všetko pripravené?",
       titleEn: "Is everything ready?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-je-vsetko-pripravene",
@@ -3190,7 +3186,6 @@ export const unit9: Unit = {
       title: "Večera u Mareka",
       titleEn: "Dinner at Marek's",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vecera-u-mareka",

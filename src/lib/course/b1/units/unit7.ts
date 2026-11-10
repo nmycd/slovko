@@ -971,7 +971,6 @@ export const unit7: Unit = {
       title: "Večer v piatom rade",
       titleEn: "An evening in the fifth row",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vecer-v-piatom-rade",
@@ -1560,7 +1559,6 @@ export const unit7: Unit = {
       title: "Cudzinka doma",
       titleEn: "A stranger at home",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-cudzinka-doma",
@@ -1962,7 +1960,6 @@ export const unit7: Unit = {
       title: "Ľudia, ktorých poznáme",
       titleEn: "People we know",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-ludia-ktorych-pozname",
@@ -3117,7 +3114,6 @@ export const unit7: Unit = {
       title: "List do redakcie",
       titleEn: "A letter to the editor",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-list-do-redakcie",
@@ -3833,7 +3829,6 @@ export const unit7: Unit = {
       title: "Staré fotky",
       titleEn: "Old photos",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-stare-fotky",
@@ -4414,7 +4409,6 @@ export const unit7: Unit = {
       title: "Pred javiskom",
       titleEn: "In front of the stage",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pred-javiskom",

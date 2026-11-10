@@ -369,7 +369,6 @@ export const unit5: Unit = {
       title: "Niečo netypické",
       titleEn: "Something unusual",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-nieco-netypicke",
@@ -1128,7 +1127,6 @@ export const unit5: Unit = {
       title: "Čo môžem urobiť ja?",
       titleEn: "What can I do?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-co-mozem-urobit-ja",
@@ -1972,7 +1970,6 @@ export const unit5: Unit = {
       title: "Sobota na Chlebe",
       titleEn: "Saturday on Chleb",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-sobota-na-chlebe",
@@ -2447,7 +2444,6 @@ export const unit5: Unit = {
       title: "Leto v Chorvátsku",
       titleEn: "Summer in Croatia",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-leto-v-chorvatsku",
@@ -3231,7 +3227,6 @@ export const unit5: Unit = {
       title: "Pohľadnica z hôr",
       titleEn: "A postcard from the mountains",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pohladnica-z-hor",
@@ -4415,7 +4410,6 @@ export const unit5: Unit = {
       title: "Ako to dopadlo",
       titleEn: "How it turned out",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-ako-to-dopadlo",

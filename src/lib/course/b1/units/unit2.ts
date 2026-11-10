@@ -642,7 +642,6 @@ export const unit2: Unit = {
       title: "Obhliadka v Rači",
       titleEn: "The viewing in Rača",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-obhliadka-v-raci",
@@ -1390,7 +1389,6 @@ export const unit2: Unit = {
       title: "Bývanie pre študentov",
       titleEn: "Housing for students",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-byvanie-pre-studentov",
@@ -1764,7 +1762,6 @@ export const unit2: Unit = {
       title: "Víkend na dedine",
       titleEn: "A weekend in the village",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vikend-na-dedine",
@@ -2360,7 +2357,6 @@ export const unit2: Unit = {
       title: "Správa a lístok",
       titleEn: "A message and a note",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-sprava-a-listok",
@@ -3107,7 +3103,6 @@ export const unit2: Unit = {
       title: "Odpoveď z Košíc",
       titleEn: "A reply from Košice",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-odpoved-z-kosic",
@@ -4178,7 +4173,6 @@ export const unit2: Unit = {
       title: "Kúpiť, či prenajať?",
       titleEn: "Buy or rent?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-kupit-ci-prenajat",

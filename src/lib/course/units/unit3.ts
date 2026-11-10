@@ -427,7 +427,6 @@ export const unit3: Unit = {
       title: "Pán Kováč",
       titleEn: "Mr Kováč",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pan-kovac",
@@ -583,7 +582,6 @@ export const unit3: Unit = {
       title: "Vitajte na internáte!",
       titleEn: "Welcome to the dorm!",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vitajte-na-internate",
@@ -1081,7 +1079,6 @@ export const unit3: Unit = {
       title: "Nová lampa",
       titleEn: "The new lamp",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-nova-lampa",
@@ -1150,7 +1147,6 @@ export const unit3: Unit = {
       title: "Marekov byt",
       titleEn: "Marek's flat",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-marekov-byt",

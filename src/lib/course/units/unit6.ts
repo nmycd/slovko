@@ -317,7 +317,6 @@ export const unit6: Unit = {
       title: "Pán Kováč a čašník",
       titleEn: "Pán Kováč and the waiter",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pan-kovac",
@@ -557,7 +556,6 @@ export const unit6: Unit = {
       title: "Dnes varíme",
       titleEn: "On the menu today",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-dnes-varime",
@@ -1068,7 +1066,6 @@ export const unit6: Unit = {
       title: "Reštaurácia Pod hradom",
       titleEn: "The Pod hradom restaurant",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pod-hradom",
@@ -1345,7 +1342,6 @@ export const unit6: Unit = {
       title: "Ideme na večeru",
       titleEn: "Out to dinner",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-ideme-na-veceru",

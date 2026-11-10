@@ -934,7 +934,6 @@ export const unit5: Unit = {
       title: "Čaj s medom",
       titleEn: "Tea with honey",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-caj-s-medom",
@@ -1271,7 +1270,6 @@ export const unit5: Unit = {
       title: "Volá Tomáš",
       titleEn: "Tomáš calling",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vola-tomas",
@@ -2186,7 +2184,6 @@ export const unit5: Unit = {
       title: "List od babky",
       titleEn: "A letter from Grandma",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-list-od-babky",
@@ -3084,7 +3081,6 @@ export const unit5: Unit = {
       title: "Pre pacientov",
       titleEn: "For patients",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pre-pacientov",
@@ -3462,7 +3458,6 @@ export const unit5: Unit = {
       title: "Návšteva u Mareka",
       titleEn: "A visit to Marek",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-navsteva-u-mareka",

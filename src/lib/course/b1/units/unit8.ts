@@ -326,7 +326,6 @@ export const unit8: Unit = {
       title: "Telefonát do Žiliny",
       titleEn: "A call to Žilina",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-telefonat-do-ziliny",
@@ -883,7 +882,6 @@ export const unit8: Unit = {
       title: "Výpoveď svedkyne",
       titleEn: "The witness's statement",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vypoved-svedkyne",
@@ -1477,7 +1475,6 @@ export const unit8: Unit = {
       title: "Za polovicu ceny",
       titleEn: "At half price",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-za-polovicu-ceny",
@@ -2074,7 +2071,6 @@ export const unit8: Unit = {
       title: "Jeden súd, dva články",
       titleEn: "One trial, two articles",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-jeden-sud-dva-clanky",
@@ -3198,7 +3194,6 @@ export const unit8: Unit = {
       title: "Starý film, nový divák",
       titleEn: "An old film, a new viewer",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-stary-film-novy-divak",
@@ -3648,7 +3643,6 @@ export const unit8: Unit = {
       title: "Bicykle sa vracajú majiteľom",
       titleEn: "The bikes are going back to their owners",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-bicykle-sa-vracaju",

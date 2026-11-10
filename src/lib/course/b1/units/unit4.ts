@@ -1302,7 +1302,6 @@ export const unit4: Unit = {
       title: "Po nočnej",
       titleEn: "After the night shift",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-po-nocnej",
@@ -2356,7 +2355,6 @@ export const unit4: Unit = {
       title: "Nedeľa v Rači",
       titleEn: "Sunday in Rača",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-nedela-v-raci",
@@ -2705,7 +2703,6 @@ export const unit4: Unit = {
       title: "Drez, horoskop a šišky",
       titleEn: "The sink, the horoscope and the doughnuts",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-drez-horoskop-a-sisky",
@@ -3085,7 +3082,6 @@ export const unit4: Unit = {
       title: "Som proti",
       titleEn: "I'm against",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-som-proti",
@@ -3941,7 +3937,6 @@ export const unit4: Unit = {
       title: "Víkend v horách",
       titleEn: "A weekend in the mountains",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vikend-v-horach",
@@ -4646,7 +4641,6 @@ export const unit4: Unit = {
       title: "Konečne naživo",
       titleEn: "In person at last",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-konecne-nazivo",

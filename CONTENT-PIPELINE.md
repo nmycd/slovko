@@ -202,7 +202,7 @@ from the lessons that present and drill words and grammar:
 Stage 3 enforces the shape: a writing lesson holds memorize rounds (at least one)
 and dictations only, and memorize rounds appear nowhere else.
 
-### Graded reading (tentative)
+### Graded reading
 
 > **Tentative.** A design from October 2026. A1 unit 7's end text is open to every
 > learner; A1's other texts (thirty-nine, four a unit), A2's (fifty, five a unit)
@@ -687,7 +687,7 @@ and a fifth checks the unit's reading texts:
 4. **Checklist.** Each outside-standard item is placed (`in`), the lessons named
    exist, and its probe matches in them, so the record can't go stale; `open`
    items stay flagged.
-5. **Reading texts** (tentative). Every word of each text was taught before it,
+5. **Reading texts**. Every word of each text was taught before it,
    or is a book glossary word and glossed (stage 2, "Graded reading").
 
 It exits with code 1 when anything is flagged. Without the local inventory

@@ -240,7 +240,7 @@ export type ReadQuestion = {
 export type ReadGloss = { sk: string; en: string };
 
 /**
- * Read a short Slovak text and answer questions about it (tentative: see
+ * Read a short Slovak text and answer questions about it (see
  * CONTENT-PIPELINE.md, "Graded reading"). Its words are taught before it, or come from
  * the book's glossary and are glossed (`npm run course:coverage` checks).
  */

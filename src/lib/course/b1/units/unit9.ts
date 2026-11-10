@@ -1179,7 +1179,6 @@ export const unit9: Unit = {
       title: "Dve republiky",
       titleEn: "Two republics",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-dve-republiky",
@@ -1755,7 +1754,6 @@ export const unit9: Unit = {
       title: "Chodíte voliť?",
       titleEn: "Do you vote?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-chodite-volit",
@@ -2368,7 +2366,6 @@ export const unit9: Unit = {
       title: "Vážení voliči",
       titleEn: "Dear voters",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-vazeni-volici",
@@ -3007,7 +3004,6 @@ export const unit9: Unit = {
       title: "Pri mikrofóne",
       titleEn: "At the microphone",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-pri-mikrofone",
@@ -3446,7 +3442,6 @@ export const unit9: Unit = {
       title: "Oznam o voľbách",
       titleEn: "Election notice",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-oznam-o-volbach",
@@ -3709,7 +3704,6 @@ export const unit9: Unit = {
       title: "Sedem hlasov",
       titleEn: "Seven votes",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-sedem-hlasov",

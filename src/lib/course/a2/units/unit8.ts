@@ -721,7 +721,6 @@ export const unit8: Unit = {
       title: "Mail od Lucie",
       titleEn: "An e-mail from Lucia",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-mail-od-lucie",
@@ -1323,7 +1322,6 @@ export const unit8: Unit = {
       title: "Piatok a sobota pri jazere",
       titleEn: "Friday and Saturday by the lake",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-piatok-a-sobota",
@@ -1679,7 +1677,6 @@ export const unit8: Unit = {
       title: "Gumené čižmy",
       titleEn: "Rubber boots",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-gumene-cizmy",
@@ -2236,7 +2233,6 @@ export const unit8: Unit = {
       title: "Rozhovor so speváčkou",
       titleEn: "An interview with the singer",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-rozhovor-so-spevackou",
@@ -2499,7 +2495,6 @@ export const unit8: Unit = {
       title: "Nedeľa v stane",
       titleEn: "Sunday in the tent",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-nedela-v-stane",

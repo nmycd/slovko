@@ -1009,7 +1009,6 @@ export const unit3: Unit = {
       title: "Ďakujem za sobotu",
       titleEn: "Thanks for Saturday",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-dakujem-za-sobotu",
@@ -1656,7 +1655,6 @@ export const unit3: Unit = {
       title: "Kto u vás robí domáce práce?",
       titleEn: "Who does the housework at your place?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-anketa",
@@ -2082,7 +2080,6 @@ export const unit3: Unit = {
       title: "Náš prvý večierok",
       titleEn: "Our first party",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-nas-prvy-vecierok",
@@ -3215,7 +3212,6 @@ export const unit3: Unit = {
       title: "Na zápase",
       titleEn: "At the match",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-na-zapase",
@@ -3925,7 +3921,6 @@ export const unit3: Unit = {
       title: "Najlepší večierok?",
       titleEn: "The best party?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-najlepsi-vecierok",
@@ -4337,7 +4332,6 @@ export const unit3: Unit = {
       title: "List z Dublinu",
       titleEn: "A letter from Dublin",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-list-z-dublinu",

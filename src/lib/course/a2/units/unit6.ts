@@ -500,7 +500,6 @@ export const unit6: Unit = {
       title: "Telefonát z vlaku",
       titleEn: "A call from the train",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-telefonat-z-vlaku",
@@ -1268,7 +1267,6 @@ export const unit6: Unit = {
       title: "Môj prvý deň",
       titleEn: "My first day",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-moj-prvy-den",
@@ -2178,7 +2176,6 @@ export const unit6: Unit = {
       title: "Mail od Petry",
       titleEn: "An e-mail from Petra",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-mail-od-petry",
@@ -2755,7 +2752,6 @@ export const unit6: Unit = {
       title: "List do Dublinu",
       titleEn: "A letter to Dublin",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-list-do-dublinu",
@@ -3019,7 +3015,6 @@ export const unit6: Unit = {
       title: "Stretneme sa?",
       titleEn: "Shall we meet?",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-stretneme-sa",

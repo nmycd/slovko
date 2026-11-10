@@ -295,7 +295,6 @@ export const unit1: Unit = {
       title: "Ráno a večer",
       titleEn: "Morning and evening",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-rano-a-vecer",
@@ -482,7 +481,6 @@ export const unit1: Unit = {
       title: "Teší ma!",
       titleEn: "Nice to meet you!",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-ako-sa-mas",
@@ -679,7 +677,6 @@ export const unit1: Unit = {
       title: "Ahojte!",
       titleEn: "Hi, everyone!",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-ahojte",
@@ -928,7 +925,6 @@ export const unit1: Unit = {
       title: "Ďakujem pekne!",
       titleEn: "Thank you very much!",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-dakujem",

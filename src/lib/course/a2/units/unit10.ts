@@ -835,7 +835,6 @@ export const unit10: Unit = {
       title: "Bývanie pre študentov",
       titleEn: "Housing for students",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-byvanie-pre-studentov",
@@ -1586,7 +1585,6 @@ export const unit10: Unit = {
       title: "Horoskop na budúci týždeň",
       titleEn: "Next week's horoscope",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-horoskop-na-buduci-tyzden",
@@ -1979,7 +1977,6 @@ export const unit10: Unit = {
       title: "Dve ženy, dva názory",
       titleEn: "Two women, two opinions",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-dve-zeny-dva-nazory",
@@ -2405,7 +2402,6 @@ export const unit10: Unit = {
       title: "Írka v Bratislave",
       titleEn: "An Irishwoman in Bratislava",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-irka-v-bratislave",
@@ -2622,7 +2618,6 @@ export const unit10: Unit = {
       title: "Staré fotky",
       titleEn: "Old photos",
       kind: "reading",
-      draft: true,
       exercises: [
         {
           id: "read-stare-fotky",
