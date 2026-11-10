@@ -40,6 +40,7 @@ import { playSlovak, preloadLesson, stopSlovak, type Clip } from "@/lib/audio";
 import { playedByEar, type EarKind } from "@/lib/course/by-ear";
 import { readingLines } from "@/lib/course/cast";
 import { courseById, courseOpen, type Course, type CourseId } from "@/lib/course/courses";
+import { comesBack, earlierKey, pickEarlier, placeEarlier, takes, withEarlier, type Earlier } from "@/lib/course/earlier";
 import {
   buildableAnswers,
   fillSentence,
@@ -60,6 +61,7 @@ import { taughtItemIds } from "@/lib/review/items";
 import { markSeen } from "@/lib/review/store";
 import { unlockAllLessons } from "@/lib/env";
 import { dealWords, roundLetters, weightedOrder } from "@/lib/memorize-deal";
+import { getMisses, noteFirstTry } from "@/lib/misses";
 import { forSale } from "@/lib/plans";
 import { swipeTipDone, useSwipeTip } from "@/lib/swipe-tip";
 import type { Locale, MessageKey } from "@/lib/i18n";
@@ -148,13 +150,16 @@ function typesForm(lesson: Lesson, index: number, retry: boolean, coin: number):
   return forms.indexOf(index) >= forms.length / 2;
 }
 
-/** Every clip a lesson may play, in order: word tiles as cut from their own sentence, when they play those. */
-function lessonClips(lesson: Lesson): Clip[] {
-  return lesson.exercises.flatMap((ex): Clip[] => {
+/**
+ * Every clip a lesson may play, in order: word tiles as cut from their own sentence, when
+ * they play those (an exercise brought back from an earlier lesson: that lesson's, `origins`).
+ */
+function lessonClips(lesson: Lesson, origins: (Earlier | undefined)[]): Clip[] {
+  return lesson.exercises.flatMap((ex, i): Clip[] => {
     // A reading text's lines, each in its speaker's voice.
     if (ex.type === "read") return readingLines(ex);
     const tiles = LESSON_TILE_STYLE ? tileWords(ex) : [];
-    const key = `${lesson.id}#${ex.id}`;
+    const key = earlierKey(origins[i]?.lessonId ?? lesson.id, ex.id);
     return [
       ...speakableTexts(ex).filter((text) => !tiles.includes(text)),
       ...tiles.map((text) => ({ text, in: key })),
@@ -197,6 +202,8 @@ type PlayerProps = {
   nextId: string | null;
   /** The lesson's pictures by exercise id. */
   pictures: Record<ExerciseId, Illustration>;
+  /** Exercises of earlier lessons it may bring back (course/earlier), in each native language. */
+  earlier?: Record<Locale, Earlier[]>;
   /** Unit number and the lesson's number within it, for the header. */
   place: { unit: number; lesson: number };
   /** Every lesson in the course, for the course progress in the header. */
@@ -260,12 +267,12 @@ export function LessonPlayer(props: PlayerProps) {
 
 /**
  * Testing only (unlock-all switch, or dev mode): `?step=N` opens the lesson at exercise
- * N as played (counting from 0, spelling cards included), `?step=<exercise id>` at that
- * exercise.
+ * N as played (counting from 0, spelling cards and brought-back exercises included),
+ * `?step=<exercise id>` at the lesson's own exercise of that name.
  */
-function startStep(exercises: Exercise[], param: string | null, dev: boolean): number {
+function startStep(exercises: Exercise[], origins: unknown[], param: string | null, dev: boolean): number {
   if (!(unlockAllLessons || dev) || param === null) return 0;
-  const step = /^\d+$/.test(param) ? Number(param) : exercises.findIndex((ex) => ex.id === param);
+  const step = /^\d+$/.test(param) ? Number(param) : exercises.findIndex((ex, i) => !origins[i] && ex.id === param);
   return step > 0 && step < exercises.length ? step : 0;
 }
 
@@ -289,12 +296,38 @@ function lookUpCard(exercises: Exercise[], param: string | null): number | null 
   return ex?.type === "intro" || ex?.type === "grammar" ? card : null;
 }
 
+/** An exercise a run brought back: where it's from, and whether it's back because the learner missed it. */
+type Origin = Earlier & { missed: boolean };
+
+/**
+ * The earlier exercises a run brings back (course/earlier): which of the lesson page's
+ * candidates, and where they go, settled once as the lesson starts. Only from lessons the
+ * learner has finished (with the unlock-all switch, any), the ones they missed first.
+ */
+function bringBack(lesson: Lesson, candidates: Earlier[], completed: Record<string, unknown>) {
+  const misses = getMisses();
+  const picks = pickEarlier(
+    candidates,
+    takes(lesson),
+    (key) => misses[key],
+    (id) => unlockAllLessons || id in completed,
+  );
+  const places = placeEarlier(lesson.exercises, picks.length);
+  const kept = picks.slice(0, places.length);
+  return {
+    picks: kept,
+    places,
+    missed: kept.map((i) => earlierKey(candidates[i].lessonId, candidates[i].exercise.id) in misses),
+  };
+}
+
 function Player({
   course: courseId,
   lessons,
   premiumUnit,
   nextId,
   pictures,
+  earlier,
   place,
   courseLessonIds,
   pointers,
@@ -315,25 +348,30 @@ function Player({
   // Writing practice: the memorize rounds' words are dealt afresh each time the lesson
   // starts, by weight (the same pool in every language, so a language switch keeps the deal).
   const [deal] = useState(() => weightedOrder((lessons.en.wordPool ?? []).map((w) => w.weight ?? 1)));
-  const lesson = useMemo(
-    () => dealWords(lessons[locale], deal, roundLetters(courseId)),
-    [lessons, locale, deal, courseId],
-  );
+  // Earlier exercises brought back among the lesson's own (course/earlier): chosen once a
+  // run (a looked-up card has none), the same ones in every language.
+  const [back] = useState(() => bringBack(lessons.en, card === null ? (earlier?.en ?? []) : [], progress.completed));
+  const { lesson, origins } = useMemo(() => {
+    const brought: Origin[] = back.picks.map((i, k) => ({ ...earlier![locale][i], missed: back.missed[k] }));
+    return withEarlier(dealWords(lessons[locale], deal, roundLetters(courseId)), brought, back.places);
+  }, [lessons, earlier, locale, deal, courseId, back]);
   const lessonId = lesson.id;
 
   // Each exercise's coin for `typesForm`, flipped once a run: a retry keeps its coin.
-  const [coins] = useState(() => lessons.en.exercises.map(() => Math.random()));
+  const [coins] = useState(() => lesson.exercises.map(() => Math.random()));
   const typed = (q: Item) => typesForm(lesson, q.index, q.retry, coins[q.index]);
   // And its coin for being played by ear (course/by-ear), a second one, so the two don't
   // go together. "Can't listen now" turns by ear off for the rest of the lesson.
-  const [earCoins] = useState(() => lessons.en.exercises.map(() => Math.random()));
+  const [earCoins] = useState(() => lesson.exercises.map(() => Math.random()));
   const [audioOff, setAudioOff] = useState(false);
   const byEar = (q: Item): EarKind | null =>
-    audioOff || typed(q) ? null : playedByEar(lesson, q.index, q.retry, earTest(ear) ? 0 : earCoins[q.index]);
+    audioOff || typed(q)
+      ? null
+      : playedByEar(lesson, q.index, q.retry, earTest(ear) ? 0 : earCoins[q.index], Boolean(origins[q.index]));
   const [queue, setQueue] = useState<Item[]>(() =>
     lesson.exercises.map((_, index) => ({ index, key: String(index), retry: false })),
   );
-  const [pos, setPos] = useState(() => startStep(lesson.exercises, step, dev));
+  const [pos, setPos] = useState(() => startStep(lesson.exercises, origins, step, dev));
   // Looking a word up: one card, open in any unit (its word and meaning already show in the search).
   const lookUp = lookUpCard(lesson.exercises, card);
   // Where the lesson's exits lead: a looked-up card goes back to the dictionary's page (only
@@ -350,17 +388,18 @@ function Player({
   // Fetch and decode the lesson's pictures up front, so each one is ready when its
   // exercise appears instead of loading in after it.
   useEffect(() => {
-    for (const src of new Set(Object.values(pictures).map((p) => p.src))) {
+    const shown = [...Object.values(pictures), ...origins.flatMap((o) => (o?.picture ? [o.picture] : []))];
+    for (const src of new Set(shown.map((p) => p.src))) {
       const img = new window.Image();
       img.src = src;
       img.decode().catch(() => {});
     }
-  }, [pictures]);
+  }, [pictures, origins]);
 
   // Same for its audio: every clip, fetched in the background from the start.
   useEffect(() => {
-    if (phase !== "paywall" && lookUp === null) preloadLesson(lessonClips(lesson));
-  }, [lesson, phase, lookUp]);
+    if (phase !== "paywall" && lookUp === null) preloadLesson(lessonClips(lesson, origins));
+  }, [lesson, origins, phase, lookUp]);
   const [summary, setSummary] = useState<Summary | null>(null);
 
   useEffect(() => {
@@ -369,6 +408,8 @@ function Player({
 
   const item = queue[pos];
   const exercise = lesson.exercises[item.index];
+  // Where it's from, if it's one brought back from an earlier lesson.
+  const origin = origins[item.index];
 
   // Tester analytics: the run through the lesson, and each answer with its time.
   const run = useRun(
@@ -398,6 +439,9 @@ function Player({
       typed: typed(item),
       heard: exercise.type === "read" && exercise.heard ? { shown: textShownEarly(exercise.id) } : undefined,
       byEar: byEar(item) ?? undefined,
+      // Brought back from an earlier lesson: logged under that lesson, and marked.
+      lessonId: origin?.lessonId,
+      drill: origin ? (origin.missed ? "back-missed" : "back") : undefined,
     });
 
   function onGraded(r: Resolution, answer: Answer, tiles: string[], order: number[]) {
@@ -406,6 +450,11 @@ function Player({
     setHistory((h) => ({ ...h, [item.key]: { answer, tiles, order, result: r } }));
     if (first) logAnswer(r, answer, tiles);
     if (r.skipped) return;
+    // A first try at an exercise that can come back is remembered if it's wrong, and
+    // cleared if it's right (lib/misses), under its own lesson's name.
+    if (first && !item.retry && comesBack(exercise)) {
+      noteFirstTry(earlierKey(origin?.lessonId ?? lessonId, exercise.id), r.correct);
+    }
     if (!item.retry && first) {
       // A reading text counts each of its questions, not all-or-nothing.
       stats.current.graded += r.tally?.total ?? 1;
@@ -459,7 +508,7 @@ function Player({
   // Lessons with pictures get a wider frame: on wide screens a step with a
   // picture shows the exercise on the left and the picture on the right; steps
   // without one stay centred.
-  const book = Object.keys(pictures).length > 0;
+  const book = Object.keys(pictures).length > 0 || origins.some((o) => o?.picture);
   const frame = book ? PICTURE_FRAME : "max-w-3xl px-4";
 
   const done = courseLessonIds.filter((id) => progress.completed[id]).length;
@@ -469,6 +518,7 @@ function Player({
   // exercise that was already answered comes back with its answer and result.
   const reviewing = viewing !== null;
   const shown = reviewing ? queue[viewing] : item;
+  const shownOrigin = origins[shown.index];
 
   return (
     <WordPointersContext.Provider value={wordPointers}>
@@ -540,15 +590,18 @@ function Player({
         <Step
           key={`${shown.key}-${locale}${reviewing ? "-review" : ""}`}
           exercise={lesson.exercises[shown.index]}
-          lessonId={lesson.id}
-          illustration={pictures[lesson.exercises[shown.index].id]}
+          // One brought back from an earlier lesson keeps that lesson's name (its word tiles'
+          // clips, a problem reported on it) and its picture there, and says where it's from.
+          lessonId={shownOrigin?.lessonId ?? lesson.id}
+          illustration={shownOrigin ? shownOrigin.picture : pictures[lesson.exercises[shown.index].id]}
+          from={shownOrigin && t("lesson.earlier", { place: t("lesson.place", { unit: shownOrigin.unit, lesson: shownOrigin.lesson }) })}
           frame={frame}
           initial={history[shown.key]}
           review={reviewing}
           dev={dev}
           typedForm={typed(shown)}
           byEar={byEar(shown)}
-          report={{ source: "lesson", lessonId: lesson.id }}
+          report={{ source: "lesson", lessonId: shownOrigin?.lessonId ?? lesson.id }}
           // Back one exercise, or on to the next: from a look back, the one after it (the current
           // one last); from the current one, once answered, its Continue.
           turn={{
@@ -673,6 +726,7 @@ export function Step({
   lessonId,
   illustration,
   pictureAfterAnswer = false,
+  from,
   frame,
   initial,
   review = false,
@@ -693,6 +747,8 @@ export function Step({
   illustration?: Illustration;
   /** Keep the picture back until the exercise is answered (where it would give the answer away); phones skip it. */
   pictureAfterAnswer?: boolean;
+  /** An exercise brought back from an earlier lesson: a small label above it saying where it's from. */
+  from?: string;
   /** Width classes shared with the top bar and footer. */
   frame: string;
   /** An earlier answer to restore (a finished exercise, or the current one after a look back). */
@@ -906,6 +962,9 @@ export function Step({
             </div>
           )}
           <div className="min-w-0">
+            {from && (
+              <p className="mb-3 w-fit rounded-full bg-locked px-2.5 py-0.5 text-xs font-semibold text-muted">{from}</p>
+            )}
             {ex.type === "intro" && <IntroView exercise={ex} />}
             {ex.type === "grammar" && <GrammarView exercise={ex} />}
             {ex.type === "choice" && (

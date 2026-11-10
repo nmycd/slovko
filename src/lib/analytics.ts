@@ -182,9 +182,16 @@ export type AnswerLog = {
   retry: boolean;
   /** Since the exercise appeared. */
   ms: number;
-  /** Review and practice: the lesson the word or sentence comes from. */
+  /**
+   * Review and practice: the lesson the word or sentence comes from. In a lesson: the
+   * earlier lesson an exercise was brought back from (course/earlier).
+   */
   lessonId?: string;
-  /** Word review: the drill asked, and the FSRS rating the answer gave the card. */
+  /**
+   * Word review: the drill asked, and the FSRS rating the answer gave the card. In a
+   * lesson, the drill marks an exercise brought back from an earlier lesson: "back", or
+   * "back-missed" when it came back because the learner had missed it.
+   */
   drill?: string;
   rating?: number;
   /** A fill played typed (lesson-player's `typesForm`): logged as the type "fill-typed". */

@@ -10,6 +10,7 @@ import {
   lessonVariants,
   nextLessonId,
 } from "@/lib/course";
+import { earlierCandidates } from "@/lib/course/candidates";
 import { lessonIllustrations } from "@/lib/course/illustrations";
 import { textPointers } from "@/lib/model-test/resolve";
 
@@ -51,7 +52,8 @@ async function Lesson({ params }: { params: Promise<{ lessonId: string }> }) {
         names: reads.flatMap((r) => (r.speakers ?? []).flatMap((n) => (n ? [n.toLocaleLowerCase("sk")] : []))),
       })
     : undefined;
-  // Only this lesson is sent to the browser, in each native language.
+  // Only this lesson is sent to the browser, in each native language, with the dozen or
+  // so exercises of earlier lessons it may bring back.
   return (
     <LessonPlayer
       course={found.course.id}
@@ -59,6 +61,8 @@ async function Lesson({ params }: { params: Promise<{ lessonId: string }> }) {
       premiumUnit={found.unit.premium}
       nextId={nextLessonId(lessonId)}
       pictures={lessonIllustrations(lessonId)}
+      // The device picks among them as the lesson starts (course/earlier).
+      earlier={earlierCandidates(lessonId)}
       place={{
         unit: found.unit.number,
         lesson: found.unit.lessons.findIndex((l) => l.id === lessonId) + 1,

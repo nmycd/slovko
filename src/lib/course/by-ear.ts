@@ -69,13 +69,14 @@ export function earKind(ex: Exercise): EarKind | null {
  * Whether the exercise at `index` of a lesson is played by ear in this run, and as which
  * kind. `coin`: the exercise's own, 0–1, flipped once as the lesson starts (a second try
  * keeps it). By ear only once the learner has seen the words written: in a review lesson,
- * in the later half of any other, or on a second try. In A1's first units, where the
- * course goes easy (./typing), only sentences built from tiles, as their dictations are.
+ * in the later half of any other, on a second try, or an exercise brought back from an
+ * earlier lesson (`met`; ./earlier). In A1's first units, where the course goes easy
+ * (./typing), only sentences built from tiles, as their dictations are.
  */
-export function playedByEar(lesson: Lesson, index: number, retry: boolean, coin: number): EarKind | null {
+export function playedByEar(lesson: Lesson, index: number, retry: boolean, coin: number, met = false): EarKind | null {
   const ex = lesson.exercises[index];
   const kind = ex ? earKind(ex) : null;
   if (!kind || coin >= (lesson.earChance ?? 0)) return null;
   if (!typingStartedById(lesson.id) && kind !== "build-sk") return null;
-  return retry || lesson.kind === "review" || index >= lesson.exercises.length / 2 ? kind : null;
+  return retry || met || lesson.kind === "review" || index >= lesson.exercises.length / 2 ? kind : null;
 }

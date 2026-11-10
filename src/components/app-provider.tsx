@@ -8,6 +8,7 @@ import { isCourseId, type CourseId } from "@/lib/course/courses";
 import { everyoneTests } from "@/lib/env";
 import { defaultLocale, isLocale, translator, type Locale, type Translate } from "@/lib/i18n";
 import { localeStore, savedLocale } from "@/lib/i18n/locale-store";
+import { forgetMisses } from "@/lib/misses";
 import {
   EMPTY_PROGRESS,
   clockStore,
@@ -179,11 +180,12 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   return <AppContext.Provider value={value}>{children}</AppContext.Provider>;
 }
 
-/** The device forgets an account: its profile, progress, review cards and unsent answers. */
+/** The device forgets an account: its profile, progress, review cards, remembered misses and unsent answers. */
 function forgetAccount(setProfile: (profile: Profile | null) => void) {
   setProfile(null);
   progressStore.set(EMPTY_PROGRESS);
   disconnectReviewAccount();
+  forgetMisses();
   disconnectAnalytics();
 }
 

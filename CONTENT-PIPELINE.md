@@ -1262,6 +1262,16 @@ These follow from the content; there's nothing to run.
   phrase unpunctuated ("byt", "jedálny lístok").
 - **Spelling cards in lessons** and **picture positions**: inserted and shifted
   as the course loads, from each course's `spelling.json` and `illustrations.json`.
+- **Earlier exercises in lessons**: a vocabulary or grammar lesson plays two
+  exercises of earlier lessons among its own (one from two to five lessons back,
+  one from an earlier unit), a unit's review lesson four or five from earlier
+  units, each with a label saying where it's from. The lesson page carries about
+  a dozen candidates, chosen from the course as it's built
+  ([candidates.ts](src/lib/course/candidates.ts)); the device picks among them as
+  the lesson starts, the ones the learner got wrong first
+  ([earlier.ts](src/lib/course/earlier.ts), [misses.ts](src/lib/misses.ts)).
+  Nothing to write or run; `validate:course` checks the candidates. AUTHORING.md,
+  "Exercises come back", says what it asks of an exercise.
 - **Exercises played by ear**: as a lesson starts, some of its choices and built
   sentences are set to play from their clip alone, the Slovak heard and not shown
   ([by-ear.ts](src/lib/course/by-ear.ts); AUTHORING.md, "Played by ear"). None in

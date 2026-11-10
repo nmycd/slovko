@@ -363,9 +363,15 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   learned. Owed for those: a listen on a phone (the sound was checked on the live
   site's clip route, not in a browser), the new title "Write what you hear in …"
   read in the four other languages, and a play-through of some moved lessons,
-  which were placed by rule. Planned, not built: older exercises
-  and grammar coming back inside the path, and A2's and B1's long runs of one
-  kind of lesson broken up. Three of the owner's decisions are still open at the
+  which were placed by rule. Done on 2026-11-10: every vocabulary and grammar
+  lesson plays two exercises of earlier lessons among its own, a unit's review
+  lesson five, the ones the learner got wrong first. Owed for that: misses are
+  kept on the device only (syncing them with the account needs a table, and the
+  owner's yes); a lesson page is about twice as heavy as it was (the candidates
+  travel in five languages); the label "From earlier · …" wants a native read in
+  the four other languages; the two new queries in ANALYTICS.md haven't been run.
+  Planned, not built: grammar coming back in review, recap lessons, and A2's and
+  B1's long runs of one kind of lesson broken up. Three of the owner's decisions are still open at the
   top of that file. The state before any of it is the tag `pre-course-rework`;
   before exercises by ear and the speaking move, the tag `pre-by-ear`.
 - **Writing lessons are an experiment** (October 2026). Each unit has a writing

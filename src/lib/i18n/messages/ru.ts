@@ -178,6 +178,7 @@ export const ru: Messages = {
   "lesson.closeRule": "Закрыть",
   "lesson.quitConfirm": "Выйти? Прогресс этого урока будет потерян.",
   "lesson.place": "Раздел {unit} · Урок {lesson}",
+  "lesson.earlier": "Повторение · {place}",
   "lesson.course": "Словацкий {level}",
   "lesson.coursePct": "Пройдено {pct}%",
   "lesson.nav": "Упражнения этого урока",

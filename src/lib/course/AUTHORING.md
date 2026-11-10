@@ -292,6 +292,29 @@ in [typing.ts](typing.ts)):
 
 `validate:course` fails a dictation without distractors in A1's units 1–2.
 
+## Exercises come back
+
+A lesson plays a few exercises of earlier lessons among its own (two; a review
+lesson four or five), each under a label saying where it's from, so that old
+words and a learner's own mistakes return ([earlier.ts](earlier.ts); REWORK.md,
+part 4). Any `choice`, `fill`, `build` or `match` of a vocabulary, grammar or
+review lesson may be the one. Nothing to write for it, but it asks this of every
+such exercise:
+
+- **It stands on its own.** No "as above", "the same as before" or "in this
+  lesson"; nothing that needs the exercise before it or the card it follows. A
+  scene set in its own question ("Tomáš sneezes. What do you say?") is fine. Its
+  picture travels with it.
+- **Its id stays** (see "Exercise ids"): a learner's missed exercises are kept by
+  lesson and exercise id, and a renamed one is forgotten.
+- Lesson length (10–18) counts the exercises you write: the two that come back
+  are on top.
+
+Not from texts or writing practice, never into A1's unit 1, and only from the
+same course. A word form brought back is typed as often as the lesson it's
+played in types one (see "How much typing"), and a choice or a built sentence may
+be played by ear (below).
+
 ## Played by ear
 
 The exams give listening 25 points of 70, and until November 2026 a learner heard
@@ -307,7 +330,8 @@ so the player plays some exercises from the clip alone, with nothing new to writ
 
 Nothing is typed. Which exercise goes by ear is decided as a lesson starts, by
 chance, and only for what the learner has already seen written: in a review
-lesson, in the later half of any other, or on a second try. The chance is none in
+lesson, in the later half of any other, on a second try, or an exercise brought
+back from an earlier lesson. The chance is none in
 A1's unit 1, rises lesson by lesson through A1 to three in four at its end, and
 stays there (hearing without seeing is harder than reading, and the course goes
 easy on a beginner; the owner, 2026-11-09). In A1's units 1–2 only the third kind

@@ -8,6 +8,7 @@ import { BoltIcon, CheckIcon, FlameIcon, MortarboardIcon } from "@/components/ic
 import { LanguageSelect } from "@/components/language-picker";
 import { useInApp, useStripeShown } from "@/lib/app-screens";
 import { courseById } from "@/lib/course/courses";
+import { forgetMisses } from "@/lib/misses";
 import { resetProgress } from "@/lib/progress-store";
 import { resetReviewCards } from "@/lib/review/store";
 
@@ -163,6 +164,7 @@ function DeleteAccount() {
     }
     resetProgress();
     resetReviewCards();
+    forgetMisses();
     await signOut();
     router.push(inApp ? "/login" : "/");
   }
@@ -214,6 +216,7 @@ function DevTools() {
     if (action === "wipe") {
       resetProgress();
       resetReviewCards();
+      forgetMisses();
     }
     // A reload syncs the account afresh (finished lessons also add their review cards).
     window.location.reload();

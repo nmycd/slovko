@@ -1,9 +1,11 @@
 # Course rework (plan, November 2026)
 
-A plan. Done, all on 2026-11-09: part 1 (the texts went live), part 3
-(exercises played by ear, speaking moved off the end of lessons) and part 5
-(word review, the pair and list cards split into single words included). Parts
-2 and 4 are not built. It answers the review of 2026-11-09: listening was
+A plan. Done on 2026-11-09: part 1 (the texts went live), part 3 (exercises
+played by ear, speaking moved off the end of lessons) and part 5 (word review,
+the pair and list cards split into single words included). Done on 2026-11-10:
+the first step of part 4 (earlier exercises come back into lessons and review
+lessons, and misses are remembered). Not built: part 2, and of part 4 the recap
+lessons and grammar in review. It answers the review of 2026-11-09: listening was
 under 1% of the path, the path didn't bring old material back, a word was first
 typed from its meaning about 80 days after it was learned, and A2 and B1 ran
 long blocks of one kind of lesson.
@@ -27,7 +29,7 @@ reading and listening texts counted as live. Measure again before quoting one.
 | 1 | The 149 reading and listening texts become ordinary required lessons | **Decided and done**, 2026-11-09 ("mark draft lessons as good"). |
 | 2 | A2 unit 11 (16 exam-prep lessons, all drafts) goes live in the same pass | Not in this pass. It has its own launch steps (spelling plan, 541 characters of audio, the "Units 2–10" wording) and 12 lessons nobody has read. Say the word and it joins part 1. |
 | 3 | When word review first asks for a word typed from its meaning | **Decided and done**, 2026-11-09: once the word's strength reaches 4 days, about day 15, for about 30% more review work. It was 21 days' strength, about day 73 (part 5). |
-| 4 | Two exercises from earlier lessons in every lesson | Yes, two. Lessons grow from about 17 exercises to 19. |
+| 4 | Two exercises from earlier lessons in every lesson | **Decided and done**, 2026-11-10 ("then part4"): two, and four or five in a unit's review lesson (part 4). |
 | 5 | Pair and list cards ("chlieb a maslo", "víno, pivo a džús") become one review word each | **Decided and done**, 2026-11-09: 130 cards name 278 words; 121 single-word clips made, 1,081 characters. See the end of part 5. |
 | 6 | A picture for each text | No. The texts work without; it's 149 pictures, about $8, if you want them later. |
 
@@ -189,25 +191,104 @@ nobody has played the 478 lessons through.
 **Words from memory.** Lessons can't do much here: only 53–59 exercises per
 course ask for a word by its meaning. Word review carries this (part 5).
 
-## Part 4: older material comes back
+## Part 4: older material comes back (a, b and d done)
 
-Single-word cards never used again in a later lesson: 21% in A1, 36% in A2, 51%
-in B1. Unit review lessons are 90–100% their own unit.
+The path left old material behind: a single word taught on a card and never used
+in a later lesson was 19% of A1's such words, 23% of A2's and 38% of B1's
+(counted by the word table's reading of each word; the plan's first count, made
+before the pair and list cards were split, was 21%, 36% and 51%), and unit
+review lessons were 90–100% their own unit. Built on 2026-11-10 (`src/lib/course/earlier.ts`,
+`candidates.ts`, `src/lib/misses.ts`):
 
-- **a. Two earlier exercises in every lesson**, from A1 unit 2 on: one from two
-  to five lessons back, one from an earlier unit, with a small label saying
-  where it's from. The lesson page carries about a dozen candidates, picked at
-  build time at growing distances; the device chooses two, missed ones first.
-  They come by ear or typed where part 3 allows.
-- **b. Unit review lessons** take four or five exercises from earlier units the
-  same way, about 30% of the lesson.
+- **a. Two earlier exercises in every vocabulary and grammar lesson**, from A1's
+  unit 2 on: one from two to five lessons back, one from an earlier unit, each
+  under a small label ("From earlier · Unit 2 · Lesson 3"), with its picture.
+  They go in about halfway and four fifths of the way through, after a practice
+  exercise, never first or last.
+- **b. A unit's review lesson takes five** (four if it's short) from earlier
+  units, spread evenly: about a quarter of the lesson as played.
+- **d. Misses are remembered.** A first try that goes wrong is noted on the
+  device; a later lesson offered that exercise brings it back before any other,
+  and a first try that gets it right clears the note. The second try at the end
+  of the lesson stays as it was.
+
+How it works:
+
+- **The lesson page carries the candidates**, about 14 (up to 19; a review
+  lesson 12), chosen from the course when it's built. Every exercise that can
+  come back (a choice, a gap, a built sentence, matching) is offered once to one
+  of the second to fifth lessons after its own, so a miss has a place kept for
+  it two to five lessons on: 91% of A1's such exercises, 97% of A2's, 98% of
+  B1's (the rest are a course's last lessons, or would land in A1's unit 1). Four
+  more come from units one, two, four and eight back, half of them exercises with
+  a word the course is about to drop.
+- **The device picks** as the lesson starts: the learner's misses first (the most
+  often missed, then the latest), then by lot, an exercise with a fading word
+  counting triple; only from lessons the learner has finished.
+- **A brought-back exercise is met material**: a word form in it is typed as
+  often as the lesson it's played in types one, and it may be played by ear
+  (part 3) wherever it lands.
+- **Within one course.** A2 takes nothing from A1: a learner may have started at
+  A2, or own only A2. So a course's first two lessons, and its first unit's
+  review lesson, are offered nothing.
+- **Nothing in A1's unit 1**, and none in texts or writing practice.
+- **Logged** under the lesson the exercise comes from, as "back" or
+  "back-missed" (ANALYTICS.md has the queries).
+
+What it does for the words, by the same count. The last column is a learner who
+misses nothing, so every pick is by lot, over 40 simulated runs of each course:
+
+| | Single words on cards | Never used in a later lesson | Of those, now offered to a later lesson | Come back at least once |
+| --- | --- | --- | --- | --- |
+| A1 | 179 | 34 (19%) | 23 | 17 |
+| A2 | 361 | 83 (23%) | 62 | 40 |
+| B1 | 456 | 172 (38%) | 147 | 99 |
+
+So about half the words the path used to drop now return at least once, and an
+exercise with a fading word is played again about once over the rest of its
+course (1.2 times in A1, 1.1 in A2, 1.0 in B1; any other, 0.1 times). A learner
+with misses sees fewer of these: their own mistakes come first. The words still
+not offered (11, 21 and 25) are nearly all taught on a card and used in no
+exercise at all; word review has every one of them.
+
+What it costs, and what it doesn't do yet:
+
+- **Lessons are two exercises longer** (review lessons four or five). I read no
+  timing data on whether that feels long.
+- **A lesson page is about twice as heavy**: its HTML goes from 70–115 KB to
+  140–180 KB (11–19 KB to 20–28 KB compressed), since the candidates travel in
+  all five languages with their grammar cards. Small beside a lesson's audio;
+  the built lesson pages take about 450 MB, twice what they did.
+- **Misses stay on the device.** They aren't synced with the account: that needs
+  a table, and waits for the owner's yes. Signing out, or another account signing
+  in, clears them, as it does progress.
+- **A miss has one place kept for it.** If a lesson has more than two missed
+  exercises waiting, or the learner misses it again, it returns only when a later
+  lesson happens to be offered it. A second place (six to nine lessons on) would
+  fix that for about a third more page weight; worth it if tester answers show
+  many misses not coming back (ANALYTICS.md, "Earlier exercises brought back").
+- **A review lesson's five are from earlier units**, as planned, so the learner's
+  misses from the unit being reviewed don't feed it: the page can't carry a
+  whole unit's exercises.
+
+Checked: 73,453 cases over every lesson of every course (each candidate from an
+earlier lesson that isn't a draft, the same in five languages, none the lesson's
+own sentence; every pick and place), the by-ear rule again with brought-back
+exercises (1,434,729 cases), and all three courses' checks, which now include
+the candidates. In a guest copy at phone width: the label and the picture, a miss
+noted under its own lesson and cleared by a right answer, missed ones coming
+first, a review lesson's five, a brought-back word form typed, and A1's unit 1
+left alone. Not checked: a signed-in account, a language switch in mid-lesson, a
+brought-back exercise by ear in the browser, the two new queries in ANALYTICS.md
+(no database here to run them on), and the label as it reads in Ukrainian,
+Russian, Uzbek and Georgian.
+
+Still planned:
+
 - **c. Recap lessons** in the long A2 and B1 units: a lesson made of pointers to
   exercises already in the unit, no new sentences. About two per A2 unit and
   three per B1 unit, placed to break the runs part 2 can't. Each needs a title
-  in five languages.
-- **d. Misses are remembered.** The device keeps which exercises were missed
-  and when, synced with the account. They feed a and b. Today a miss returns
-  once, seconds later, and is forgotten.
+  in five languages. They go with part 2.
 - **e. Grammar in review.** 351, 882 and 1,204 exercises already point at the
   grammar card they rest on. A card with three or more becomes a review item,
   asked with a different one each time, so the rule is tested and not the
@@ -331,6 +412,7 @@ Each step ships by itself and can be undone by itself.
    included.
 3. Exercises by ear, and speaking moved (part 3). **Done**, 2026-11-09.
 4. Earlier exercises in lessons and review lessons; misses remembered (4a, b, d).
+   **Done**, 2026-11-10, misses on the device only.
 5. Grammar lessons moved, recap lessons added (parts 2 and 4c).
 6. Grammar in review (4e).
 7. Measure again, with the script kept in the repo (`course:mix`), and read
@@ -344,5 +426,7 @@ Each step ships by itself and can be undone by itself.
   against the same exercises as written will say (ANALYTICS.md), and how often
   "Can't listen now" is pressed.
 - Whether two more exercises make a lesson feel long. I read no timing data.
+- How many misses come back. Each has one place kept for it; the query is in
+  ANALYTICS.md.
 - Forms used before they're taught when a grammar lesson moves. Only a reader
   catches those.

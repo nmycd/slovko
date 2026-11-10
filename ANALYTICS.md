@@ -34,7 +34,12 @@ account is logged, dev-mode accounts too (the queries below leave those out).
   whether the text was shown before checking), and skips ("Can't speak now", "Can't listen
   now": `skipped`, no grade; in a lesson, "Can't listen now" is logged under the by-ear
   name, and the exercise is then answered as written, a second row under its plain name). Memorize rounds and reading texts have a `score`
-  (share of words or questions right). Word review adds the `drill` asked and
+  (share of words or questions right). An exercise a lesson brought back from an
+  earlier one (AUTHORING.md, "Exercises come back") is logged under the lesson it
+  comes from (`lesson_id`, `unit`), with `drill` "back", or "back-missed" when it
+  came back because the learner had missed it; `position` is its place in the
+  lesson being played, which `session_id` leads to. A lesson's own exercises have
+  no `drill`. Word review adds the `drill` asked and
   the FSRS `rating` the answer gave the card (1 again, 2 hard, 3 good); its
   `lesson_id` and `unit` are the lesson the word comes from, as for practice.
   The drills since 2026-11-09 (lib/review/session): "read" and "listen" (pick the
@@ -130,7 +135,9 @@ union all select 'reports', count(*), max(created_at) from problem_reports;
 ### Accuracy and time by exercise type
 
 First-try accuracy (`retry` and skips left out), how many passed only thanks to
-a forgiven accent or slip, and the median time to answer.
+a forgiven accent or slip, and the median time to answer. `drill is null` keeps
+these three queries to a lesson's own exercises: the ones brought back from
+earlier lessons have a query of their own below.
 
 ```sql
 with testers as (
@@ -143,7 +150,7 @@ select exercise_type,
        round(100.0 * avg((mark in ('accents', 'typo'))::int), 1) as forgiven_pct,
        round((percentile_cont(0.5) within group (order by ms) / 1000)::numeric, 1) as median_s
 from answer_events join testers using (user_id)
-where source = 'lesson' and not retry and not skipped
+where source = 'lesson' and drill is null and not retry and not skipped
 group by exercise_type
 order by first_try_pct;
 ```
@@ -160,7 +167,7 @@ select course, unit, exercise_type,
        round(100.0 * avg(correct::int)) as first_try_pct,
        round((percentile_cont(0.5) within group (order by ms) / 1000)::numeric, 1) as median_s
 from answer_events join testers using (user_id)
-where source = 'lesson' and not retry and not skipped
+where source = 'lesson' and drill is null and not retry and not skipped
 group by rollup (course, unit, exercise_type)
 order by course, unit, exercise_type;
 ```
@@ -179,11 +186,54 @@ select lesson_id, exercise_id, exercise_type,
        round(100.0 * avg(correct::int)) as first_try_pct,
        round((percentile_cont(0.5) within group (order by ms) / 1000)::numeric, 1) as median_s
 from answer_events join testers using (user_id)
-where source = 'lesson' and not retry and not skipped
+where source = 'lesson' and drill is null and not retry and not skipped
 group by lesson_id, exercise_id, exercise_type
 having count(distinct user_id) >= 3
 order by first_try_pct, median_s desc
 limit 30;
+```
+
+### Earlier exercises brought back
+
+How an exercise goes when a later lesson brings it back, against the first time
+it was met: by lot ("back"), or because the learner had missed it ("back-missed").
+How many misses come back at all is the second query: each miss has one place
+kept for it two to five lessons on, and loses it when a lesson has more than two
+waiting.
+
+```sql
+with testers as (
+  select id as user_id from auth.users where coalesce(raw_app_meta_data ->> 'dev', '') <> 'true'
+)
+select coalesce(drill, 'first time') as met,
+       count(*) as answers,
+       count(distinct user_id) as testers,
+       round(100.0 * avg(correct::int), 1) as first_try_pct,
+       round((percentile_cont(0.5) within group (order by ms) / 1000)::numeric, 1) as median_s
+from answer_events join testers using (user_id)
+where source = 'lesson' and not retry and not skipped
+  and exercise_type like any (array['choice%', 'fill%', 'build%', 'match'])
+group by 1
+order by 1;
+```
+
+```sql
+-- Misses in lessons, and how many came back later (a learner's miss of an exercise, once).
+with testers as (
+  select id as user_id from auth.users where coalesce(raw_app_meta_data ->> 'dev', '') <> 'true'
+), missed as (
+  select user_id, lesson_id, exercise_id, min(answered_at) as missed_at
+  from answer_events join testers using (user_id)
+  where source = 'lesson' and drill is null and not retry and not skipped and not correct
+    and exercise_type like any (array['choice%', 'fill%', 'build%'])
+  group by 1, 2, 3
+)
+select count(*) as misses,
+       count(*) filter (where exists (
+         select 1 from answer_events a
+         where a.user_id = m.user_id and a.lesson_id = m.lesson_id and a.exercise_id = m.exercise_id
+           and a.drill = 'back-missed' and a.answered_at > m.missed_at)) as came_back
+from missed m;
 ```
 
 ```sql

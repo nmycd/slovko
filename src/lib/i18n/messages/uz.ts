@@ -185,6 +185,7 @@ export const uz: Messages = {
   "lesson.closeRule": "Yopish",
   "lesson.quitConfirm": "Chiqasizmi? Bu darsdagi natijalaringiz saqlanmaydi.",
   "lesson.place": "{unit}-boʻlim · {lesson}-dars",
+  "lesson.earlier": "Takrorlash · {place}",
   "lesson.course": "Slovak tili {level}",
   "lesson.coursePct": "{pct}% bajarildi",
   "lesson.nav": "Bu darsdagi mashqlar",

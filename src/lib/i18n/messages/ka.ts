@@ -185,6 +185,7 @@ export const ka: Messages = {
   "lesson.closeRule": "დახურვა",
   "lesson.quitConfirm": "გსურთ გასვლა? ამ გაკვეთილის პროგრესი დაიკარგება.",
   "lesson.place": "თავი {unit} · გაკვეთილი {lesson}",
+  "lesson.earlier": "გამეორება · {place}",
   "lesson.course": "სლოვაკური {level}",
   "lesson.coursePct": "{pct}% გავლილია",
   "lesson.nav": "ამ გაკვეთილის სავარჯიშოები",

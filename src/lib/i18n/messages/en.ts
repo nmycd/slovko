@@ -190,6 +190,7 @@ export const en = {
   "lesson.closeRule": "Close",
   "lesson.quitConfirm": "Quit? Your progress in this lesson will be lost.",
   "lesson.place": "Unit {unit} · Lesson {lesson}",
+  "lesson.earlier": "From earlier · {place}",
   "lesson.course": "Slovak {level}",
   "lesson.coursePct": "{pct}% complete",
   "lesson.nav": "Exercises in this lesson",

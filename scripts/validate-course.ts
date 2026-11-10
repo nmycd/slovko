@@ -844,6 +844,39 @@ async function checkAudio() {
   }
 }
 
+// The earlier exercises a lesson may bring back (src/lib/course/earlier.ts, ./candidates):
+// each from a lesson before it in the course that isn't a draft, of a kind that comes
+// back, and the same ones in every language. A lesson that takes none is offered none.
+async function checkEarlier() {
+  const { localizedCourse } = await import("../src/lib/course");
+  const { earlierCandidates } = await import("../src/lib/course/candidates");
+  const { comesBack, earlierKey, takes } = await import("../src/lib/course/earlier");
+  const lessons = localizedCourse(course.id, "en").flatMap((u) => u.lessons);
+  const place = new Map(lessons.map((l, i) => [l.id, i]));
+  for (const lesson of lessons) {
+    const offered = earlierCandidates(lesson.id);
+    const names = (list: typeof offered.en) => list.map((c) => earlierKey(c.lessonId, c.exercise.id)).join(" ");
+    check(
+      lesson.id,
+      Object.values(offered).every((list) => names(list) === names(offered.en)),
+      "the earlier exercises it may bring back differ from one language to another",
+    );
+    check(
+      lesson.id,
+      offered.en.length === 0 || (!lesson.draft && takes(lesson) > 0),
+      "is offered earlier exercises but takes none (a text, writing practice or a draft)",
+    );
+    for (const c of offered.en) {
+      const from = lessons[place.get(c.lessonId) ?? -1];
+      check(
+        lesson.id,
+        from && !from.draft && place.get(c.lessonId)! < place.get(lesson.id)! && comesBack(c.exercise),
+        `may bring back ${earlierKey(c.lessonId, c.exercise.id)}, which isn't an exercise of an earlier lesson that can come back`,
+      );
+    }
+  }
+}
+
 async function main() {
   const seenIds = new Set<string>();
   const { units, all } = await loadUnits();
@@ -874,6 +907,7 @@ async function main() {
   if (!onlyUnit) checkRefs(units, earlier);
   checkPictures(units);
   if (!onlyUnit) await checkAudio();
+  if (!onlyUnit) await checkEarlier();
 
   if (warnings.length) {
     console.log(`\n${warnings.length} warning(s):`);
