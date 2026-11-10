@@ -211,12 +211,12 @@ them one by one, and the card itself shows as before.
   "dnes", which the pair rendered as "now".
 - **Tags** for the 270 new words: part of speech and topic from the pair's own
   entry, each noun's gender from the word table.
-- **Audio.** 121 single-word clips were made, 1,081 characters. Still wanted:
-  the phrases step of a plain `generate:audio` run, 74 texts and 472
-  characters. Four of them matter ("na recept", "bez receptu", "po prvé", "po
-  druhé": the browser's voice says them until then); the other 70 are single
-  words' stand-in clips, which never play now that their own clips exist, but
-  a dry run will keep listing them.
+- **Audio, all made.** 121 single-word clips (1,081 characters), then, on the
+  owner's yes, the phrases step: 74 texts, 472 characters. Four of those are
+  real phrases ("na recept", "bez receptu", "po prvé", "po druhé"); the other
+  70 are single words' stand-in clips, which never play now that the words'
+  own clips exist, but a dry run lists them as missing until they're made. A
+  dry run of each course now shows nothing left to voice.
 
 ## The tally
 
@@ -229,8 +229,8 @@ nothing was generated.
 | Exercises played by ear, speaking moved | none | none |
 | Earlier exercises brought back, recap lessons, grammar in review | none | none |
 | Lessons reordered | none | none |
-| Pair and list cards split | done: 121 single words, 1,081 characters; 472 characters of phrases still wanted (4 real, 70 stand-ins) | none |
-| **The plan in all** | **1,081 characters spent, 472 still wanted** | **none** |
+| Pair and list cards split | done: 121 single words (1,081 characters) and 74 phrase clips (472 characters; 4 real phrases, 70 stand-ins) | none |
+| **The plan in all** | **1,553 characters spent so far, none owed** | **none** |
 
 Not caused by the plan, found on the way:
 

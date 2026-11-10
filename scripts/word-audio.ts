@@ -23,9 +23,12 @@ const STYLE = "e2";
 /**
  * Takes of the given words: long and short dealt out together, each said with "…".
  * Too few to fill a take, they're joined by `carriers` (other words, said but not
- * kept), so no word is ever voiced nearly alone.
+ * kept), so no word is ever voiced nearly alone. No words, no take: until November 2026
+ * a run with nothing to make still voiced one take of carriers and kept none of it
+ * (about 110 characters a course, every plain run).
  */
 export function wordTakes(words: string[], carriers: string[] = []): string[] {
+  if (!words.length) return [];
   const filler = carriers.filter((w) => !words.includes(w)).slice(0, Math.max(0, BATCH - words.length));
   const byLength = [...words, ...filler].sort((a, b) => b.length - a.length || a.localeCompare(b));
   const count = Math.ceil(byLength.length / BATCH);
