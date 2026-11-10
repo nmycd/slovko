@@ -330,6 +330,14 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 
 ## Content debt
 
+- **The course rework is planned, not built** (November 2026):
+  [REWORK.md](REWORK.md). The reading and listening texts go live as ordinary
+  lessons, exercises already written are played by ear, older exercises and
+  grammar come back inside the path, word review asks for a word typed from its
+  meaning much sooner, and A2's and B1's long runs of one kind of lesson are
+  broken up. It needs about 1,100 characters of new audio and no pictures.
+  Waiting for the owner's six decisions at the top of that file. The state
+  before it is the tag `pre-course-rework`.
 - **Writing lessons are an experiment** (October 2026). Each unit has a writing
   lesson (`uN-pisanie`, before the review lesson) with memorize rounds and most of
   the unit's dictations; standard lessons keep 11 dictations and 24 spelling cards
@@ -389,8 +397,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   opened), its UI is in every language, and it also serves the **mock exams** in the
   official format (CONTENT-PIPELINE.md, "Mock exams"): A2 mocks 1–2 and B1 mock 1
   (`/test/a2-mock-1`…, drafts) in three timed parts with practice and exam modes,
-  listening (lines in the course's voices, read by the browser's voice until
-  `generate:audio -- --tests` voices them, on the owner's yes) and writing marked by
+  listening (lines in the course's voices; all 402 are voiced, by a
+  `generate:audio -- --tests --dry-run` of 2026-11-09) and writing marked by
   the learner; and A1 mock 1 (`/test/a1-mock-1`), a level check in the A2 exam's
   shape (`levelCheck`: there's no official A1 exam, and its page says so), launched
   and free for everyone (`free`, 2026-11-04), with a closeable pointer to it at the
