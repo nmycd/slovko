@@ -469,6 +469,7 @@ export const uz: Messages = {
   "review.back": "Oʻqishga qaytish",
   "path.review": "Soʻzlarni takrorlash",
   "path.reviewDue": "Takrorlash: {n}",
+  "path.reviewClear": "Hammasi takrorlandi",
 
   // Model tests and mock exams (src/components/model-test)
   "test.close": "Yopish",

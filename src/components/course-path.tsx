@@ -25,7 +25,7 @@ import { useStripeShown } from "@/lib/app-screens";
 import { unlockAllLessons } from "@/lib/env";
 import { clockStore } from "@/lib/progress-store";
 import { isNew } from "@/lib/review/schedule";
-import { reviewWaiting } from "@/lib/review/session";
+import { reviewCounts, reviewWaiting } from "@/lib/review/session";
 import { useReviewCards } from "@/lib/review/store";
 import { setUnitFold, useUnitFolds } from "@/lib/unit-folds";
 import type { Locale, MessageKey, Translate } from "@/lib/i18n";
@@ -184,15 +184,19 @@ export function CoursePath({
     };
   });
 
-  // The word review stop: one, right before the current lesson, while words are waiting
-  // (lib/review/session: the due ones and the new ones, within the day's limit). None
-  // when nothing is waiting, and none before the course's `reviewFromUnit`: A1's unit 1
-  // words are all minutes old, with nothing to forget yet. When the current lesson can't
-  // be played (its unit is behind Premium, or the course is finished) the stop follows
-  // the last lesson that can. It starts a session, except for a learner who has never
-  // reviewed, whom it takes to the review page, which says what word review is. Until
-  // November 2026 a stop followed every third lesson, due words or not.
+  // Word review stops. One follows every third lesson (`hasReviewStop`): locked until the
+  // learner gets to it, then the words waiting (lib/review/session: the due ones and the
+  // new ones, within the day's limit), or a tick when none are. And while words are
+  // waiting, one stands right before the current lesson where no regular stop already
+  // does, so review is in the learner's way whichever lesson they're on. When the current
+  // lesson can't be played (its unit is behind Premium, or the course is finished) that
+  // one follows the last lesson that can. None before the course's `reviewFromUnit`: A1's
+  // unit 1 words are all minutes old, with nothing to forget yet. A stop starts a session,
+  // except for a learner who has never reviewed, whom it takes to the review page, which
+  // says what word review is. (For a day in November 2026 the one before the current
+  // lesson was the only stop, and the path looked as if word review had gone.)
   const waiting = reviewWaiting(reviewCards, now);
+  const { due, fresh } = reviewCounts(reviewCards, now);
   const current = allLessons[firstOpen];
   const currentIn = current && units.find(({ unit }) => unit.lessons.includes(current));
   const lastOpen = units.filter((u) => !u.premiumLocked && u.unit.lessons.length > 0).at(-1)?.unit;
@@ -209,6 +213,12 @@ export function CoursePath({
   const reviewPath = Object.values(reviewCards).some((c) => !isNew(c)) ? "/review" : "/learn/review";
   const review = {
     waiting,
+    // Nothing due and nothing new, not only the day's reviews done.
+    clear: due + fresh === 0,
+    // A stop is open once the learner has got to it: the lesson before it is done, or is
+    // behind the current one (an optional lesson passed by).
+    reached: (lessonId: string) =>
+      Boolean(progress.completed[lessonId]) || firstOpen < 0 || allLessons.findIndex((l) => l.id === lessonId) < firstOpen,
     at: stopAt,
     href: signedOut ? `/login?next=${encodeURIComponent(reviewPath)}` : reviewPath,
   };
@@ -448,9 +458,19 @@ function UnitSection({
   hrefFor: (lessonId: string) => string;
   /** A lesson further on was picked: ask about the order first. */
   onAhead: (href: string) => void;
-  /** Cards waiting for word review, the lesson the stop goes before or after (if any), and where it leads. */
-  review: { waiting: number; at: { id: string; where: "before" | "after" } | null; href: string };
-  /** The unit's course. */
+  /**
+   * Word review on the path: the cards waiting (`clear`: none due or new at all), whether
+   * the learner has got to the stop after a lesson, the lesson the extra stop goes before or
+   * after (if there is one), and where a stop leads.
+   */
+  review: {
+    waiting: number;
+    clear: boolean;
+    reached: (lessonId: string) => boolean;
+    at: { id: string; where: "before" | "after" } | null;
+    href: string;
+  };
+  /** The unit's course, which says where its review stops start. */
   reviewStops: Course;
   t: Translate;
 }) {
@@ -585,17 +605,25 @@ function UnitSection({
                   />
                 </li>
               );
-              if (review.at?.id !== lesson.id) return [node];
-              // Halfway between the lesson and its neighbour on the stop's side (the unit's
-              // first lesson has none before it).
-              const before = review.at.where === "before";
-              const neighbour = before ? (i > 0 ? zigzag[(i - 1) % zigzag.length] : shift) : zigzag[(i + 1) % zigzag.length];
-              const stop = (
-                <li key="review-stop" style={{ transform: `translateX(${(shift + neighbour) / 2}px)` }}>
-                  <ReviewStop href={review.href} waiting={review.waiting} t={t} />
+              // A stop sits halfway between the lessons on either side of it (the unit's first
+              // lesson has none before it).
+              const stop = (key: string, towards: number, locked: boolean) => (
+                <li key={key} style={{ transform: `translateX(${(shift + towards) / 2}px)` }}>
+                  <ReviewStop href={review.href} waiting={review.waiting} clear={review.clear} locked={locked} t={t} />
                 </li>
               );
-              return before ? [stop, node] : [node, stop];
+              const next = zigzag[(i + 1) % zigzag.length];
+              const extra = review.at?.id === lesson.id ? review.at.where : null;
+              return [
+                // The extra stop, unless the regular one after the lesson before stands here already.
+                extra === "before" &&
+                  !(i > 0 && hasReviewStop(reviewStops, unit, i - 1)) &&
+                  stop("review-stop", i > 0 ? zigzag[(i - 1) % zigzag.length] : shift, false),
+                node,
+                hasReviewStop(reviewStops, unit, i)
+                  ? stop(`${lesson.id}-review`, next, !review.reached(lesson.id))
+                  : extra === "after" && stop("review-stop", next, false),
+              ];
             })}
           </ol>
         </div>
@@ -622,23 +650,60 @@ const kindLabel: Record<LessonKind, MessageKey | null> = {
 };
 
 /**
- * The word review stop on the path: the cards waiting, and the way into a session. Shown
- * only while some are (see `CoursePath`); optional, it never locks what follows.
+ * Whether a word review stop follows a unit's lesson `i`: after every third lesson,
+ * unless the unit's own review lesson is next anyway. Optional: a stop never locks what
+ * follows. None before the course's `reviewFromUnit`: A1's unit 1 words are all minutes
+ * old, with nothing to forget yet.
  */
-function ReviewStop({ href, waiting, t }: { href: string; waiting: number; t: Translate }) {
+function hasReviewStop(course: Course, unit: UnitOutline, i: number): boolean {
+  return unit.number >= course.reviewFromUnit && i % 3 === 2 && i < unit.lessons.length - 2;
+}
+
+/**
+ * A word review stop on the path: a lock until the learner gets to it, then the cards
+ * waiting and the way into a session, or a tick when none are waiting (`clear`: nothing
+ * due or new at all; otherwise the day's reviews are done, and the tick says no more).
+ */
+function ReviewStop({
+  href,
+  waiting,
+  clear,
+  locked,
+  t,
+}: {
+  href: string;
+  waiting: number;
+  clear: boolean;
+  locked: boolean;
+  t: Translate;
+}) {
+  const node = (
+    <span
+      className="grid size-[4.5rem] place-items-center rounded-full"
+      style={
+        locked
+          ? { background: "var(--locked)", color: "var(--locked-dark)" }
+          : waiting
+            ? { background: "var(--lichen-soft)", color: "var(--brand)", boxShadow: "inset 0 0 0 2px var(--lichen)" }
+            : { background: "var(--ok-soft)", color: "var(--ok)" }
+      }
+    >
+      {locked ? <LockIcon size={28} /> : waiting ? <RewindIcon size={34} /> : <CheckIcon size={34} />}
+    </span>
+  );
+  const status = locked ? null : waiting ? t("path.reviewDue", { n: waiting }) : clear ? t("path.reviewClear") : null;
   return (
     <div className="flex flex-col items-center gap-1.5 text-center">
-      <Link href={href} aria-label={`${t("path.review")}: ${t("path.reviewDue", { n: waiting })}`}>
-        <span
-          className="grid size-[4.5rem] place-items-center rounded-full"
-          style={{ background: "var(--lichen-soft)", color: "var(--brand)", boxShadow: "inset 0 0 0 2px var(--lichen)" }}
-        >
-          <RewindIcon size={34} />
-        </span>
-      </Link>
+      {locked ? (
+        <span aria-label={t("path.review")}>{node}</span>
+      ) : (
+        <Link href={href} aria-label={status ? `${t("path.review")}: ${status}` : t("path.review")}>
+          {node}
+        </Link>
+      )}
       <span className="leading-tight">
         <span className="block text-sm font-semibold">{t("path.review")}</span>
-        <span className="block text-xs text-muted">{t("path.reviewDue", { n: waiting })}</span>
+        {status && <span className="block text-xs text-muted">{status}</span>}
       </span>
     </div>
   );

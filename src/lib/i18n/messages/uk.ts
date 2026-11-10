@@ -459,6 +459,7 @@ export const uk: Messages = {
   "review.back": "Назад до навчання",
   "path.review": "Повторення слів",
   "path.reviewDue": "Повторити: {n}",
+  "path.reviewClear": "Усе повторено",
 
   // Model tests and mock exams (src/components/model-test)
   "test.close": "Закрити",

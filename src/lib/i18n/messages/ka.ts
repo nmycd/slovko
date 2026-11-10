@@ -469,6 +469,7 @@ export const ka: Messages = {
   "review.back": "სწავლაზე დაბრუნება",
   "path.review": "სიტყვების გამეორება",
   "path.reviewDue": "გასამეორებელი: {n}",
+  "path.reviewClear": "ყველაფერი გამეორებულია",
 
   // Model tests and mock exams (src/components/model-test)
   "test.close": "დახურვა",

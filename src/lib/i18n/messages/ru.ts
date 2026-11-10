@@ -459,6 +459,7 @@ export const ru: Messages = {
   "review.back": "Назад к учёбе",
   "path.review": "Повторение слов",
   "path.reviewDue": "Повторить: {n}",
+  "path.reviewClear": "Всё повторено",
 
   // Model tests and mock exams (src/components/model-test)
   "test.close": "Закрыть",

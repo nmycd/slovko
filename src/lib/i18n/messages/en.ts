@@ -474,6 +474,7 @@ export const en = {
   "review.back": "Back to learning",
   "path.review": "Word review",
   "path.reviewDue": "{n} to review",
+  "path.reviewClear": "All caught up",
 
   // Model tests and mock exams (src/components/model-test)
   "test.close": "Close",
