@@ -148,26 +148,33 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     slovko.eu.
 
   Still open:
-  - **Google's sign-in screen still names Supabase:** "Choose an account to
-    continue to vjcabyqwiylgclxyjxkj.supabase.co" (seen 2026-11-06 and again
-    2026-11-09), although Branding (home page `https://slovko.eu`, privacy
+  - **Google's sign-in screen named Supabase** (fixed 2026-11-09): "Choose an
+    account to continue to vjcabyqwiylgclxyjxkj.supabase.co" (seen 2026-11-06
+    and again 2026-11-09), although Branding (home page `https://slovko.eu`, privacy
     policy, authorized domain `slovko.eu`) was verified and published. Google
     names the address it sends people back to, which was Supabase's, so
     Branding alone can't change it. Since 2026-11-09 the site's Google button
     goes through slovko.eu's own redirect (`/auth/google` →
     `/auth/google/callback`, `src/lib/google-web-sign-in.ts`): Google's code
     is traded for an ID token on our server and handed to
-    `supabase.auth.signInWithIdToken`, as the app does. It stays on Supabase's
-    redirect until the owner:
-    - adds `https://slovko.eu/auth/google/callback` to the web OAuth client's
-      Authorized redirect URIs (Google Cloud → Credentials, the client whose
-      ID is first in Supabase → Providers → Google);
-    - puts that client's ID and secret on Vercel as `GOOGLE_WEB_CLIENT_ID` and
-      `GOOGLE_WEB_CLIENT_SECRET` (a new secret can be added to the client
-      beside Supabase's), and a deploy follows.
-    Then a sign-in in a private window should say "continue to Slovko" or
-    slovko.eu. A Supabase custom domain (`auth.slovko.eu`, a paid add-on) would
-    also have fixed it, Apple's web redirect included.
+    `supabase.auth.signInWithIdToken`, as the app does. Live since
+    2026-11-09: Google's page says "Sign in to continue to Slovko", with
+    Slovko's privacy policy and terms. The client is a new web client
+    ("slovko web") in the Google Cloud project "slovko" (974006441459), beside
+    the iOS client; its ID and secret are `GOOGLE_WEB_CLIENT_ID` and
+    `GOOGLE_WEB_CLIENT_SECRET` on Vercel, and its only redirect URI is
+    `https://slovko.eu/auth/google/callback`. Supabase's Google provider lists
+    three Client IDs: the old web client first (project 668612214320, still
+    used by Supabase's own redirect: local and preview sign-ins), then the iOS
+    one, then the new web one.
+    - [ ] The owner's own Google sign-in on slovko.eu, start to finish (the
+      callback and Supabase's acceptance haven't been seen with a real account).
+    - [ ] Retire the old project: let local sign-ins use the new client too
+      (`http://localhost:3000/auth/google/callback` as a second redirect URI,
+      and `googleWebClient` accepting localhost), make the new client first in
+      Supabase with its secret, then remove the old one. Don't give the new
+      client Supabase's callback: supabase.co would join this project's
+      authorized domains, which branding wants verified as ours.
   - Google Search Console: `slovko.eu` is verified there (for Branding);
     submit `https://slovko.eu/sitemap.xml` if not done yet. The site has a
     robots.txt, a sitemap and canonical links to slovko.eu since November
