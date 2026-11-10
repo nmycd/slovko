@@ -4,6 +4,7 @@
 //
 //   npm run -s model-test:check                  # the A2 test
 //   npm run -s model-test:check -- a2-mock-1     # another test, by id (src/lib/model-test/tests.ts)
+//   npm run -s model-test:check -- --all         # every test, one after another (what CI runs)
 //   npm run -s model-test:check -- --links       # also every link: phrase or word → card
 //
 // Answer options aren't checked: the page links and glosses nothing in them. Whether every
@@ -12,6 +13,7 @@
 // own voices (src/lib/course/cast.ts), and no word linked to a card above the test's level.
 // Exits with code 1 when a shown word is neither linked nor glossed, an instruction isn't
 // translated, a word links above the level, or a line is in the wrong voice.
+import { spawnSync } from "node:child_process";
 import { stripDiacritics } from "../src/lib/answers";
 import { ANCHORED } from "../src/lib/course/cast";
 import { courses } from "../src/lib/course/courses";
@@ -25,6 +27,20 @@ import { modelTests } from "../src/lib/model-test/tests";
 import type { ModelTest, Ref } from "../src/lib/model-test/types";
 
 const args = process.argv.slice(2);
+
+// --all: every test in the registry, each in a run of its own (the checks below read one
+// test), so a new test is checked without being named anywhere. Fails if any of them does.
+if (args.includes("--all")) {
+  const rest = args.filter((a) => a !== "--all" && !(a in modelTests));
+  const failed = Object.keys(modelTests).filter((id) => {
+    console.log(`\n== ${id}`);
+    const run = spawnSync(process.execPath, [...process.execArgv, __filename, id, ...rest], { stdio: "inherit" });
+    return run.status !== 0;
+  });
+  if (failed.length) console.error(`\nFailed: ${failed.join(", ")}`);
+  process.exit(failed.length ? 1 : 0);
+}
+
 const test = modelTests[args.find((a) => a in modelTests) ?? "a2"];
 const data = testCourseData(test);
 

@@ -32,14 +32,27 @@ jobs:
         run: npx tsc --noEmit
       - name: Lint
         run: npx eslint src
+      # Every course: the course scripts check A1 alone unless told otherwise, so each
+      # course is named here. A new course joins both lists.
       - name: Course
-        run: npm run -s validate:course
+        run: |
+          for course in a1 a2 b1; do
+            echo "::group::$course"
+            npm run -s validate:course -- --course "$course"
+            echo "::endgroup::"
+          done
       - name: Translations
-        run: npm run -s i18n:sync -- --check
+        run: |
+          for course in a1 a2 b1; do
+            echo "::group::$course"
+            npm run -s i18n:sync -- --check --course "$course"
+            echo "::endgroup::"
+          done
       - name: App shell
         run: npm run -s app:check
+      # Every test in the registry (src/lib/model-test/tests.ts), not only the first A2 one.
       - name: Model tests
-        run: npm run -s model-test:check
+        run: npm run -s model-test:check -- --all
       # Shown, not yet required: new reading words still wait for the word table
       # (13 on 2026-11-06; AUTHORING.md, "Word forms").
       - name: Word forms

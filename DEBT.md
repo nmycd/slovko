@@ -263,9 +263,11 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   dev-mode comparison rows are gone) and can be deleted from Storage; `--prune`
   deletes tiles/.
 - **No automated tests; checks run in CI** (`.github/workflows/checks.yml`,
-  since November 2026): types (after `next typegen`), lint, the course, the
-  translations, the app shell and the model tests, on every push to main
-  that isn't only docs. A red run doesn't stop Vercel's deploy. The word-forms
+  since November 2026): types (after `next typegen`), lint, every course and
+  its translations (A1, A2 and B1, each named in the workflow), the app shell
+  and every model test (`model-test:check -- --all`), on every push to main
+  that isn't only docs. Until 2026-11-09 the course and translation steps
+  checked A1 alone and the model-test step only the first A2 test. A red run doesn't stop Vercel's deploy. The word-forms
   check runs too but doesn't fail the run yet: 13 reading words were missing
   from the table on 2026-11-06. The repo is private, so runs use GitHub's free
   Actions minutes (2,000 a month); a run takes about two minutes.
