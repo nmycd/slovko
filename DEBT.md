@@ -346,12 +346,14 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 ## Content debt
 
 - **The course rework is under way** (November 2026): [REWORK.md](REWORK.md).
-  Done: the reading and listening texts are live as ordinary lessons
-  (2026-11-09). Planned, not built: exercises already written played by ear,
-  older exercises and grammar coming back inside the path, word review asking
-  for a word typed from its meaning much sooner, and A2's and B1's long runs of
-  one kind of lesson broken up. The rest needs about 1,100 characters of new
-  audio and no pictures, and waits for the owner's five open decisions at the
+  Done (2026-11-09): the reading and listening texts are live as ordinary
+  lessons, and word review asks for a word typed from its meaning at 4 days'
+  strength instead of 21, counts a hinted answer as hard, stops at 40 reviews a
+  day and shows one stop on the path while words wait. Next: splitting the pair
+  and list cards into single review words (about 1,100 characters of audio).
+  Planned, not built: exercises already written played by ear, older exercises
+  and grammar coming back inside the path, and A2's and B1's long runs of one
+  kind of lesson broken up. Three of the owner's decisions are still open at the
   top of that file. The state before any of it is the tag `pre-course-rework`.
 - **Writing lessons are an experiment** (October 2026). Each unit has a writing
   lesson (`uN-pisanie`, before the review lesson) with memorize rounds and most of

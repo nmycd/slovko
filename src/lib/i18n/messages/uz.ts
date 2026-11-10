@@ -460,12 +460,13 @@ export const uz: Messages = {
   "review.progress": "{n} / {total}",
   "review.done.title": "Takrorlash tugadi",
   "review.done.body": "Birinchi urinishda toʻgʻri: {right} / {total}. Har bir soʻz vaqti kelganda yana qaytadi.",
-  "review.noXp.score": "Bu safar XP yoʻq: kamida yarmiga toʻgʻri javob berish kerak.",
   "review.noXp.known": "Bu safar XP yoʻq: bu soʻzlarni allaqachon yaxshi bilasiz.",
+  "review.enough.title": "Bugunga yetarli.",
+  "review.enough.body": "Bugun takrorlangan soʻzlar: {n}. Qolganlari ertagacha kutadi.",
+  "review.enough.more": "Yana takrorlash",
   "review.back": "Oʻqishga qaytish",
   "path.review": "Soʻzlarni takrorlash",
   "path.reviewDue": "Takrorlash: {n}",
-  "path.reviewClear": "Hammasi takrorlandi",
 
   // Model tests and mock exams (src/components/model-test)
   "test.close": "Yopish",

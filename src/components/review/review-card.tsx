@@ -12,7 +12,7 @@ import { LockIcon } from "@/components/icons";
 import { courses } from "@/lib/course/courses";
 import { formatWhen } from "@/components/review/when";
 import { clockStore } from "@/lib/progress-store";
-import { nextDue, reviewCounts } from "@/lib/review/session";
+import { nextDue, reviewCounts, reviewWaiting } from "@/lib/review/session";
 import { loadReviewDeck, useReviewCards } from "@/lib/review/store";
 
 /** `opensAfter`: sets of lessons, one per course; the card opens once one of them is done (see learn/layout). */
@@ -27,16 +27,19 @@ export function ReviewCard({ opensAfter, className = "" }: { opensAfter: string[
 
   const { due, fresh } = reviewCounts(cards, now);
   const next = nextDue(cards, now);
-  const waiting = !signedOut && due + fresh > 0;
+  // What a session would ask now: none once the day's reviews are done (session.ts).
+  const waiting = !signedOut && reviewWaiting(cards, now) > 0;
   // "Label: n" rather than a sentence, so no language needs plural forms.
   const status =
     signedOut || !Object.keys(cards).length
       ? t("review.emptyDeck")
       : waiting
         ? [due && `${t("review.dueNow")}: ${due}`, fresh && `${t("review.new")}: ${fresh}`].filter(Boolean).join(" · ")
-        : [t("review.caughtUp"), next && t("review.nextAt", { when: formatWhen(next, now, locale) })]
-            .filter(Boolean)
-            .join(" ");
+        : due + fresh > 0
+          ? t("review.enough.title")
+          : [t("review.caughtUp"), next && t("review.nextAt", { when: formatWhen(next, now, locale) })]
+              .filter(Boolean)
+              .join(" ");
 
   if (!opensAfter.some((lessons) => lessons.every((id) => progress.completed[id]))) {
     return (

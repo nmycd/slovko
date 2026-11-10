@@ -18,10 +18,11 @@ export type Course = {
   /** Units 1 to `freeUnits` are free; the rest need Premium. */
   freeUnits: number;
   /**
-   * The path's word review stops start with this unit. The review card on /learn opens
-   * once the lessons before it are done in some course (its first lesson, for a course
-   * whose stops start with unit 1): A1's unit 1 words are all minutes old, with
-   * nothing to forget yet, but a learner reaching A2 has A1's to review.
+   * The path's word review stop shows from this unit on (before the current lesson,
+   * while words are waiting: course-path). The review card on /learn opens once the
+   * lessons before it are done in some course (its first lesson, for a course whose
+   * stop starts with unit 1): A1's unit 1 words are all minutes old, with nothing to
+   * forget yet, but a learner reaching A2 has A1's to review.
    */
   reviewFromUnit: number;
   /**
@@ -81,6 +82,20 @@ export function courseById(id: CourseId): Course {
 /** The course a unit or lesson id belongs to. */
 export function courseOf(id: string): Course {
   return courses.find((c) => c.prefix && id.startsWith(c.prefix)) ?? courses[0];
+}
+
+/** The first A1 unit whose lessons ask the learner to type (./typing has the whole rule). */
+export const FIRST_TYPED_UNIT = 3;
+
+/**
+ * Whether a lesson is one that may ask for typing, by its id alone: every lesson but
+ * those of A1's units before `FIRST_TYPED_UNIT`, whose ids start with their unit ("u2-l3";
+ * A1's ids are bare). What ./typing's `typingStarted` works out from the course itself,
+ * for the browser, which has no course: `validate:course` checks the two agree.
+ */
+export function typingStartedById(lessonId: string): boolean {
+  const unit = /^u(\d+)-/.exec(lessonId);
+  return !unit || Number(unit[1]) >= FIRST_TYPED_UNIT;
 }
 
 /** Who's looking, as far as courses go (the flags of the same names in app-provider). */

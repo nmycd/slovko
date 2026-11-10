@@ -24,7 +24,7 @@ import {
 } from "../src/lib/course/translatable";
 import type { Exercise, Lesson, Unit } from "../src/lib/course/types";
 import { isReviewable, reviewItemId } from "../src/lib/review/items";
-import { courses } from "../src/lib/course/courses";
+import { courses, typingStartedById } from "../src/lib/course/courses";
 import { FIRST_TYPED_UNIT, typingStarted } from "../src/lib/course/typing";
 import { courseArg, earlierCourses, loadUnitFile, unitNumber, type CourseFiles } from "./course-files";
 
@@ -379,6 +379,16 @@ function checkLesson(unit: Unit, lesson: Lesson, index: number) {
     lesson.kind === "writing"
       ? "a writing lesson holds memorize rounds and dictations only"
       : "memorize rounds belong in writing lessons",
+  );
+
+  // The browser tells a lesson that types from one that doesn't by its id alone (word
+  // review asks nothing typed of a learner who has finished none): the id must say what
+  // the course says.
+  check(
+    lesson.id,
+    typingStartedById(lesson.id) === typingStarted(lesson.id),
+    `its id reads as a lesson that ${typingStartedById(lesson.id) ? "types" : "doesn't type"}, but typing.ts says the opposite: ` +
+      `only lessons of A1's units before ${FIRST_TYPED_UNIT} may have ids starting "u1-" … "u${FIRST_TYPED_UNIT - 1}-" (typingStartedById in courses.ts)`,
   );
 
   // Nothing is typed before typing starts (src/lib/course/typing.ts), writing lessons aside.

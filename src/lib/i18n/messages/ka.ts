@@ -460,12 +460,13 @@ export const ka: Messages = {
   "review.progress": "{n} / {total}",
   "review.done.title": "გამეორება დასრულდა",
   "review.done.body": "პირველივე ცდაზე სწორი: {right} / {total}. ყოველი სიტყვა თავის დროზე დაბრუნდება.",
-  "review.noXp.score": "ამჯერად XP არ არის: საჭიროა სულ მცირე ნახევარზე სწორი პასუხი.",
   "review.noXp.known": "ამჯერად XP არ არის: ეს სიტყვები უკვე კარგად იცით.",
+  "review.enough.title": "დღეისთვის საკმარისია.",
+  "review.enough.body": "დღეს გამეორებული სიტყვები: {n}. დანარჩენი ხვალამდე მოიცდის.",
+  "review.enough.more": "კიდევ გამეორება",
   "review.back": "სწავლაზე დაბრუნება",
   "path.review": "სიტყვების გამეორება",
   "path.reviewDue": "გასამეორებელი: {n}",
-  "path.reviewClear": "ყველაფერი გამეორებულია",
 
   // Model tests and mock exams (src/components/model-test)
   "test.close": "დახურვა",

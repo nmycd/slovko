@@ -14,15 +14,18 @@ import { VolumeSlider } from "@/components/lesson/volume-slider";
 import { formatWhen } from "@/components/review/when";
 import { useRun, useShownClock } from "@/lib/analytics";
 import { playSlovak, preloadLesson } from "@/lib/audio";
-import { courseOf, courseOpen } from "@/lib/course/courses";
+import { courseOf, courseOpen, typingStartedById } from "@/lib/course/courses";
 import type { Exercise } from "@/lib/course/types";
+import { hintOn } from "@/lib/hint-pref";
 import type { Locale, Translate } from "@/lib/i18n";
 import type { ReviewItem } from "@/lib/review/items";
 import {
   buildSession,
+  DAILY_LIMIT,
   nextDue,
   ratingFor,
   reviewCounts,
+  reviewWaiting,
   withoutAudio,
   type Drill,
   type SessionCard,
@@ -31,16 +34,21 @@ import { addRecallCards, getReviewCards, loadReviewDeck, recordAnswer, useReview
 import { useCoursePath } from "@/lib/last-path";
 
 /**
- * XP for finishing a session, earned only when it was worth something: at least half
- * the cards right the first time, and at least one card's schedule really moved (see
- * `moved` in lib/review/schedule).
+ * XP for finishing a session, whatever the score (a learner who misses most of it is the
+ * one doing useful work), as long as at least one card's schedule really moved (see
+ * `moved` in lib/review/schedule): not for going over words already known again.
  */
 const XP = 10;
-const PASS = 0.5;
 
 export function ReviewPlayer() {
   const router = useRouter();
   const { ready, authEnabled, authKnown, user, dev, staff } = useApp();
+  // Past the day's limit the learner may ask for more (here, or with the review page's
+  // link, /review?more=1): sessions then ignore it. Read from the address itself: this
+  // renders in the browser only, once `ready`.
+  const [more, setMore] = useState(
+    () => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("more") === "1",
+  );
   const all = useReviewDeck();
   // The deck is every course's; a session draws on the courses the learner can see (its
   // wrong options too).
@@ -57,18 +65,25 @@ export function ReviewPlayer() {
 
   if (!ready || !authKnown || signedOut || !deck) return <div className="min-h-dvh" />;
   // A fresh session on every visit (Next keeps visited pages alive; see the lesson player).
-  return <Session key={router.bfcacheId} deck={deck} />;
+  return <Session key={`${router.bfcacheId}:${more}`} deck={deck} more={more} onMore={() => setMore(true)} />;
 }
 
 type Item = { index: number; key: string; retry: boolean };
 
-function Session({ deck }: { deck: ReviewItem[] }) {
-  const { t, locale, earnXp } = useApp();
+function Session({ deck, more, onMore }: { deck: ReviewItem[]; more: boolean; onMore: () => void }) {
+  const { t, locale, earnXp, progress } = useApp();
   // Back to the course they were last on, where they left it (lib/last-path).
   const back = useCoursePath();
   const items = useMemo(() => new Map(deck.map((item) => [item.id, item])), [deck]);
   const [startedAt] = useState(() => Date.now());
-  const [cards] = useState(() => buildSession(deck, getReviewCards(), startedAt));
+  // Typed drills only for a learner who has finished a lesson that types (course/typing):
+  // in A1's first units nothing is typed, here as there.
+  const [cards] = useState(() =>
+    buildSession(deck, getReviewCards(), startedAt, {
+      typing: Object.keys(progress.completed).some(typingStartedById),
+      more,
+    }),
+  );
   const [queue, setQueue] = useState<Item[]>(() =>
     cards.map((_, index) => ({ index, key: String(index), retry: false })),
   );
@@ -116,7 +131,7 @@ function Session({ deck }: { deck: ReviewItem[] }) {
     return exerciseFor(c, audioOff ? (withoutAudio[c.drill] ?? c.drill) : c.drill, items, locale, t);
   }
 
-  if (!cards.length) return <NothingDue t={t} locale={locale} />;
+  if (!cards.length) return <NothingDue t={t} locale={locale} onMore={onMore} />;
   if (done) return <Done right={right} total={cards.length} xp={earned} saturated={!movedAny} t={t} />;
 
   const item = queue[pos];
@@ -139,7 +154,9 @@ function Session({ deck }: { deck: ReviewItem[] }) {
 
   function onGraded(r: Resolution, answer: Answer) {
     // Second tries are practice only: graded already, and not rated.
-    const rating = item.retry ? undefined : ratingFor(card.direction, card.drill, asked, r);
+    // A typed answer with the hint on (the answer's outline in the box) counts as a slip.
+    const hinted = (asked === "type" || asked === "dictation") && hintOn();
+    const rating = item.retry ? undefined : ratingFor(card.direction, card.drill, asked, r, hinted);
     log(r, answer, rating);
     if (rating !== undefined) {
       if (recordAnswer(card.cardId, rating)) setMovedAny(true);
@@ -153,7 +170,7 @@ function Session({ deck }: { deck: ReviewItem[] }) {
 
   function next() {
     if (pos + 1 < queue.length) return setPos(pos + 1);
-    const xp = right / cards.length >= PASS && movedAny ? XP : 0;
+    const xp = movedAny ? XP : 0;
     if (xp) earnXp(xp);
     setEarned(xp);
     run?.finish(Math.round((right / cards.length) * 100));
@@ -250,22 +267,40 @@ function exerciseFor(
   }
 }
 
-function NothingDue({ t, locale }: { t: Translate; locale: Locale }) {
+/**
+ * No session to play: nothing is due, or the day's reviews are done (`DAILY_LIMIT`) with
+ * cards still due, which keep until tomorrow unless the learner asks for more.
+ */
+function NothingDue({ t, locale, onMore }: { t: Translate; locale: Locale; onMore: () => void }) {
   const back = useCoursePath();
   const [now] = useState(() => Date.now());
-  const next = nextDue(getReviewCards(), now);
+  const cards = getReviewCards();
+  const next = nextDue(cards, now);
+  const { due, fresh, today } = reviewCounts(cards, now);
+  const enough = today >= DAILY_LIMIT && due + fresh > 0 && reviewWaiting(cards, now) === 0;
   return (
     <Screen>
       <CheckIcon size={72} className="text-ok" />
       <div>
-        <h1 className="text-3xl">{t("review.caughtUp")}</h1>
+        <h1 className="text-3xl">{t(enough ? "review.enough.title" : "review.caughtUp")}</h1>
         <p className="mt-2 text-muted">
-          {next ? t("review.nextAt", { when: formatWhen(next, now, locale) }) : t("review.emptyDeck")}
+          {enough
+            ? t("review.enough.body", { n: today })
+            : next
+              ? t("review.nextAt", { when: formatWhen(next, now, locale) })
+              : t("review.emptyDeck")}
         </p>
       </div>
-      <Link href={back} scroll={false} className="btn w-full">
-        {t("review.back")}
-      </Link>
+      <div className="flex w-full flex-col gap-3">
+        <Link href={back} scroll={false} className="btn w-full">
+          {t("review.back")}
+        </Link>
+        {enough && (
+          <button type="button" onClick={onMore} className="btn btn-ghost w-full">
+            {t("review.enough.more")}
+          </button>
+        )}
+      </div>
     </Screen>
   );
 }
@@ -301,11 +336,7 @@ function Done({
           icon={<CheckIcon size={20} />}
         />
       </div>
-      {!xp && (
-        <p className="text-sm text-muted">
-          {t(saturated && right / total >= PASS ? "review.noXp.known" : "review.noXp.score")}
-        </p>
-      )}
+      {!xp && saturated && <p className="text-sm text-muted">{t("review.noXp.known")}</p>}
       <Link href={back} scroll={false} className="btn w-full">
         {t("review.back")}
       </Link>

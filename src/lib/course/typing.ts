@@ -13,10 +13,13 @@
 // - Writing lessons (`kind: "writing"`, optional) are all typing, in every unit.
 //
 // The validator holds content to it: a dictation in an untyped lesson needs its tiles.
+// Word review follows it too: a learner who hasn't finished a lesson that types is asked
+// nothing typed there (lib/review/session), told apart by lesson ids alone
+// (`typingStartedById` in ./courses, which the validator checks against `typingStarted`).
+import { FIRST_TYPED_UNIT } from "./courses";
 import { courseLessons, courseUnits } from "./written";
 
-/** The first A1 unit whose lessons ask the learner to type. */
-export const FIRST_TYPED_UNIT = 3;
+export { FIRST_TYPED_UNIT };
 
 /** A1's lessons before typing starts, writing lessons included (those are typed anyway). */
 const untyped = new Set(

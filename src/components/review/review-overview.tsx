@@ -8,7 +8,7 @@ import { useApp } from "@/components/app-provider";
 import { RewindIcon } from "@/components/icons";
 import { formatWhen } from "@/components/review/when";
 import { clockStore } from "@/lib/progress-store";
-import { nextDue, reviewCounts } from "@/lib/review/session";
+import { nextDue, reviewCounts, reviewWaiting } from "@/lib/review/session";
 import { loadReviewDeck, useReviewCards } from "@/lib/review/store";
 
 export function ReviewOverview() {
@@ -50,10 +50,18 @@ export function ReviewOverview() {
               </div>
             ))}
           </dl>
-          {due + fresh > 0 ? (
+          {reviewWaiting(cards, now) > 0 ? (
             <Link href="/review" className="btn btn-ok mt-8 w-full sm:w-auto sm:min-w-56">
               {t("review.start")}
             </Link>
+          ) : due + fresh > 0 ? (
+            // The day's reviews are done; more only for whoever asks.
+            <>
+              <p className="mt-8 text-muted">{t("review.enough.title")}</p>
+              <Link href="/review?more=1" className="btn btn-ghost mt-4 w-full sm:w-auto sm:min-w-56">
+                {t("review.enough.more")}
+              </Link>
+            </>
           ) : (
             <p className="mt-8 text-muted">
               {words === 0

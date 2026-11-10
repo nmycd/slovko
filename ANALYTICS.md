@@ -33,6 +33,12 @@ account is logged, dev-mode accounts too (the queries below leave those out).
   (share of words or questions right). Word review adds the `drill` asked and
   the FSRS `rating` the answer gave the card (1 again, 2 hard, 3 good); its
   `lesson_id` and `unit` are the lesson the word comes from, as for practice.
+  The drills since 2026-11-09 (lib/review/session): "read" and "listen" (pick the
+  meaning, seen or heard), "dictation" (heard and typed: a recognition card of 21
+  days' strength, every other review; before that date a recall card of 7 to 21
+  days), "pick" (the Slovak picked for a meaning) and "type" (typed from the
+  meaning: a recall card from 4 days' strength, before that date from 21). A typed
+  answer with the hint on (`hint`) is rated hard at best since then.
 - **`lesson_events`**: lessons and sessions started, finished or left (`event`
   start / finish / quit, `kind` lesson / review / writing / pronunciation /
   grammar). Lessons carry their `lesson_kind`, so the optional reading and
@@ -42,7 +48,9 @@ account is logged, dev-mode accounts too (the queries below leave those out).
   lesson's score and duration. Opening a grammar lesson in the grammar
   reference is a start with nothing after it. Once a day per account, a
   `backlog` row records the word-review deck: cards due, new, and in all
-  (`detail`). A review session's start has the same counts.
+  (`detail`). A review session's start has the same counts, and since 2026-11-09
+  both also say how many cards were already reviewed that day (`today`), which a
+  day's sessions stop at 40 of unless the learner asks for more.
 - **`problem_reports`**: "Report a problem" (the flag in an exercise's footer):
   the exercise, a `reason` (wrong_answer, bad_audio, confusing, other), an
   optional `note`, and the learner's answer and grade if they had answered.

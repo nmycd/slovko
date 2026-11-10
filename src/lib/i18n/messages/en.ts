@@ -465,12 +465,13 @@ export const en = {
   "review.progress": "{n} of {total}",
   "review.done.title": "Review done",
   "review.done.body": "{right} of {total} right the first time. Each word comes back when it's due.",
-  "review.noXp.score": "No XP this time: it takes at least half right.",
   "review.noXp.known": "No XP this time: you already know these words well.",
+  "review.enough.title": "That's enough for today.",
+  "review.enough.body": "Words reviewed today: {n}. The rest will keep until tomorrow.",
+  "review.enough.more": "Review more anyway",
   "review.back": "Back to learning",
   "path.review": "Word review",
   "path.reviewDue": "{n} to review",
-  "path.reviewClear": "All caught up",
 
   // Model tests and mock exams (src/components/model-test)
   "test.close": "Close",

@@ -1,7 +1,8 @@
 # Course rework (plan, November 2026)
 
-A plan. Part 1 is done (the texts went live on 2026-11-09); parts 2 to 5 are not
-built and wait for the owner. It answers the review of 2026-11-09: listening was
+A plan. Done: part 1 (the texts went live on 2026-11-09) and part 5 but for
+its last point (word review, the same day; the pair and list cards are not split
+yet). Parts 2 to 4 are not built. It answers the review of 2026-11-09: listening was
 under 1% of the path, the path didn't bring old material back, a word was first
 typed from its meaning about 80 days after it was learned, and A2 and B1 ran
 long blocks of one kind of lesson.
@@ -23,9 +24,9 @@ reading and listening texts counted as live. Measure again before quoting one.
 | --- | --- | --- |
 | 1 | The 149 reading and listening texts become ordinary required lessons | **Decided and done**, 2026-11-09 ("mark draft lessons as good"). |
 | 2 | A2 unit 11 (16 exam-prep lessons, all drafts) goes live in the same pass | Not in this pass. It has its own launch steps (spelling plan, 541 characters of audio, the "Units 2–10" wording) and 12 lessons nobody has read. Say the word and it joins part 1. |
-| 3 | When word review first asks for a word typed from its meaning | Once the word's strength reaches 4 days: about day 17, for about 30% more review work. Today it's 21 days' strength, about day 73 (part 5). |
+| 3 | When word review first asks for a word typed from its meaning | **Decided and done**, 2026-11-09: once the word's strength reaches 4 days, about day 15, for about 30% more review work. It was 21 days' strength, about day 73 (part 5). |
 | 4 | Two exercises from earlier lessons in every lesson | Yes, two. Lessons grow from about 17 exercises to 19. |
-| 5 | Pair and list cards ("chlieb a maslo", "víno, pivo a džús") become one review word each | Yes: 332 words join word review; 175 need a clip, about 1,100 characters. |
+| 5 | Pair and list cards ("chlieb a maslo", "víno, pivo a džús") become one review word each | **Decided** (yes), 2026-11-09; not built yet. About 330 words join word review; about 175 need a clip, about 1,100 characters. See the end of part 5 for what it takes. |
 | 6 | A picture for each text | No. The texts work without; it's 149 pictures, about $8, if you want them later. |
 
 ## Part 1: the texts go live (done)
@@ -147,34 +148,62 @@ in B1. Unit review lessons are 90–100% their own unit.
   asked with a different one each time, so the rule is tested and not the
   sentence: 58 cards in A1, 106 in A2, 133 in B1.
 
-## Part 5: word review
+## Part 5: word review (done, but for splitting the cards)
 
-Simulated with the app's own scheduler. How often typing fails is my
-assumption (about one answer in four), so check the result against tester
-answers two weeks after it ships.
+Built on 2026-11-09 (the rules are in `src/lib/review/session.ts`):
+
+- **Recall is typed from the meaning at 4 days' strength**, not 21. A word
+  never missed is picked on days 0 and 3, typed on day 15 and again on day 72.
+- **Typing from audio moved to the word's other card**, the recognition one, at
+  21 days' strength, every other review; the reviews between are still "hear it,
+  pick the meaning".
+- **A typed answer with the hint on counts as "Hard"**, as a slip does. Checked
+  in the app: the same card ended at 13.4 days' strength with the hint on, where
+  a clean answer gives 19.0.
+- **No typing for a learner who has finished no lesson that types** (A1's units
+  1–2): choices only, whatever the word's strength.
+- **A ceiling.** No new words join a session while more than 30 are due, and a
+  day offers 40 reviews. Past that the path, the review card and the review page
+  say "That's enough for today"; "Review more anyway" starts another session.
+- **XP for finishing any session** whose answers moved a word's schedule,
+  whatever the score.
+- **One review stop on the path**, right before the current lesson, and only
+  while words are waiting. It replaces the stop after every third lesson.
+- **The recall card joins after the first right recognition.** It did already;
+  the code now says so (`RECALL_AFTER`).
+- **The scheduler's own settings stay** (90% recall, a year at most). Refit
+  them to tester answers after about three months of data.
+
+What the plan promised against what was built, by the app's own scheduler:
 
 | Typed from its meaning | First time | Reviews per word in 90 days | Due per day in week 12, at 8 new words a day |
 | --- | --- | --- | --- |
-| At 21 days' strength (today) | day 73 | 6.1 | 43 |
-| At 4 days' strength (my pick) | day 17 | 8.0 | 56 |
-| From the second review | day 3 | 13–16 | 94–113 |
+| At 21 days' strength (before) | day 73 | 6.1 | 43 |
+| At 4 days' strength (built) | day 15 | 7.8 | 56 |
+| From the second review (rejected) | day 3 | 13–16 | 94–113 |
 
-- **Recall is typed at 4 days' strength.** Asking from the second review
-  doubles the work whatever the hint costs: the cost is the misses.
-- **Typing from audio** moves to the other card of the word, at 21 days.
-- **Opening the hint counts as "Hard".** Today a hinted answer scores as a clean
-  one.
-- **No typing before A1 unit 3** for a learner who hasn't reached it, as in
-  lessons.
-- **Pair and list cards split** into one word each (decision 5).
-- **A ceiling.** No new words while more than 30 are due; at most 40 reviews
-  offered in a day.
-- **XP for finishing any session.** Today a learner who misses more than half
-  gets none, and they are the one doing useful work.
-- **Review stops on the path** show when words are due, not after every third
-  lesson.
-- **The scheduler's own settings stay** (90% recall, a year at most). Refit
-  them to tester answers after about three months of data.
+How often typing fails is my assumption (about one answer in four), so check
+these against tester answers two weeks after it ships: `drill = 'type'` in
+`answer_events` (ANALYTICS.md, "Word review: backlog and pace").
+
+Checked: 42 cases against the rules themselves, and in a guest copy of the site
+at phone width, a session with each drill, the hint, a learner still in units
+1–2, and the day's limit. Not checked: a signed-in account, and the three new
+strings as they read in Ukrainian, Russian, Uzbek and Georgian.
+
+**Still to do: split the pair and list cards** (decision 5). It is content work,
+not a rule:
+
+- Each of the 113 pair cards and 43 list cards needs its parts named with a
+  meaning each: "chlieb a maslo" is two words, but "na recept, bez receptu" is
+  two phrases and "Na jednej strane…, na druhej strane…" is one expression that
+  shouldn't split. So it is a field on the card, written by hand, not a rule
+  that cuts at "a" and commas. The count of about 330 words is an estimate
+  until that is done.
+- Each part's meaning goes into four more languages, and each new review word
+  needs its tags in `lexicon.ts`.
+- Then a plain `generate:audio` run per course voices the ones never said on
+  their own: about 175, about 1,100 characters.
 
 ## The tally
 
@@ -211,7 +240,8 @@ recap lesson titles, and a dozen interface strings.
 Each step ships by itself and can be undone by itself.
 
 1. Texts live (part 1). **Done**, 2026-11-09.
-2. Word review (part 5). The cards split last, once their clips are made.
+2. Word review (part 5). **Done**, 2026-11-09, but for splitting the pair and
+   list cards, which is next.
 3. Exercises by ear, and speaking moved (part 3).
 4. Earlier exercises in lessons and review lessons; misses remembered (4a, b, d).
 5. Grammar lessons moved, recap lessons added (parts 2 and 4c).
