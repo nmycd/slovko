@@ -1371,6 +1371,7 @@ export const unit7: Unit = {
         {
           id: "choice-na-slovensku-si",
           type: "choice",
+          seen: true,
           question: "The brochure says this about Slovakia. What does it mean?",
           sk: "Na Slovensku si každý príde na svoje.",
           options: [
@@ -1406,6 +1407,7 @@ export const unit7: Unit = {
         {
           id: "choice-muzeum-otvorene-od",
           type: "choice",
+          seen: true,
           question: "A sign on the door. Can you visit the museum on Monday?",
           sk: "Múzeum: otvorené od 9.00 do 17.00, v pondelok zatvorené.",
           options: ["No, it's closed on Mondays.", "Yes, from nine to five.", "Only in the morning."],
@@ -1823,6 +1825,7 @@ export const unit7: Unit = {
         {
           id: "choice-stary-smokovec-strbske",
           type: "choice",
+          seen: true,
           question: "The timetable for the Tatra train. When does it get to Štrbské Pleso?",
           sk: "Starý Smokovec – Štrbské Pleso. Odchod 8.15, príchod 8.55.",
           options: ["At 8.55.", "At 8.15.", "At 9.15."],
@@ -2292,6 +2295,7 @@ export const unit7: Unit = {
         {
           id: "choice-vysoke-tatry-su",
           type: "choice",
+          seen: true,
           question: "Emma reads a brochure at the guesthouse. Where are the High Tatras?",
           sk: "Vysoké Tatry sú na severe Slovenska, pri hranici s Poľskom.",
           options: [
@@ -2377,6 +2381,7 @@ export const unit7: Unit = {
         {
           id: "choice-slovensky-raj-je",
           type: "choice",
+          seen: true,
           question: "In the brochure: “raj” means paradise. What is Slovenský raj?",
           sk: "Slovenský raj je národný park s vodopádmi.",
           options: ["A big lake in the Tatras.", "A castle in the east.", "A national park with waterfalls."],
@@ -2635,6 +2640,7 @@ export const unit7: Unit = {
         {
           id: "choice-ahojte-pozdravujem-vas",
           type: "choice",
+          seen: true,
           question: "Emma's postcard. How is the trip going?",
           sk: "Ahojte! Pozdravujem vás z Tatier. Je tu prekrásne a výlet je nezabudnuteľný.",
           options: ["It's raining all the time.", "She wants to come home.", "She's loving it."],

@@ -583,6 +583,7 @@ export const unit10: Unit = {
         {
           id: "choice-prenajmem-izbu",
           type: "choice",
+          seen: true,
           question: "What does the ad say about the bills?",
           sk: "Prenajmem izbu, 350 eur mesačne, energie v cene.",
           options: ["They're paid on top of the rent.", "They're included in the rent.", "The ad doesn't say."],

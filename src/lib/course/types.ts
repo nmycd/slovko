@@ -41,8 +41,14 @@ export type ChoiceExercise = {
   question: string;
   /** Slovak phrase shown (and spoken) above the options. */
   sk?: string;
-  /** Review only: play `sk` without showing it (a listening drill). */
+  /** Play `sk` without showing it until the answer is checked (a listening item). */
   audioOnly?: boolean;
+  /**
+   * The Slovak has to be seen: something read, not heard (a sign, a headline, an ad, an
+   * e-mail, a text message, a form), or a question about how it's written or about a word
+   * in it. Such a choice is never played by ear (./by-ear). See AUTHORING.md.
+   */
+  seen?: true;
   options: string[];
   optionsLang: "sk" | "en";
   answer: number;
@@ -315,6 +321,11 @@ export type Lesson = {
    * memorize rounds are dealt from.
    */
   wordPool?: MemoWord[];
+  /**
+   * Added as the course loads: how likely one of its exercises that may be played by ear
+   * is (./by-ear): 0 in A1's first unit, rising through A1, three in four after.
+   */
+  earChance?: number;
   /**
    * Not approved yet (a reading text the owner hasn't read): only dev-mode accounts see it
    * on the path and play it, it counts towards no one's progress, and it isn't voiced (the

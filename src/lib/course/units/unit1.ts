@@ -794,6 +794,7 @@ export const unit1: Unit = {
         {
           id: "choice-dovidenia",
           type: "choice",
+          seen: true,
           question: "Which syllable is stressed?",
           sk: "Dovidenia.",
           options: ["do-", "-vi-", "-de-"],
@@ -852,6 +853,7 @@ export const unit1: Unit = {
         {
           id: "choice-nie",
           type: "choice",
+          seen: true,
           question: "How many syllables does “Nie” have?",
           sk: "Nie.",
           options: ["One", "Two", "Three"],

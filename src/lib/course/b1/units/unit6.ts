@@ -2298,6 +2298,7 @@ export const unit6: Unit = {
         {
           id: "choice-parkovanie-zakazane",
           type: "choice",
+          seen: true,
           question: "What does the sign say?",
           sk: "Parkovanie zakázané.",
           options: ["No parking.", "Parking here.", "Paid parking."],

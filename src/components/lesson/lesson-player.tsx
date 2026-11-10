@@ -37,6 +37,7 @@ import { VolumeSlider } from "@/components/lesson/volume-slider";
 import { reportProblem, useRun, useShownClock, type ReportFrom } from "@/lib/analytics";
 import { checkBuiltAnswer, checkForm, checkMemorized, checkSpelled, checkTyped, shuffle, toTiles } from "@/lib/answers";
 import { playSlovak, preloadLesson, stopSlovak, type Clip } from "@/lib/audio";
+import { playedByEar, type EarKind } from "@/lib/course/by-ear";
 import { readingLines } from "@/lib/course/cast";
 import { courseById, courseOpen, type Course, type CourseId } from "@/lib/course/courses";
 import {
@@ -71,7 +72,7 @@ type Summary = { xp: number; score: number; seconds: number };
 const praise = ["Výborne!", "Super!", "Skvelé!", "Presne tak!", "Správne!"];
 
 /** Grades exercises that use the Check button. `tiles` is the build exercise's word bank; `typed`, a fill played typed. */
-function grade(ex: Exercise, answer: Answer, tiles: string[], typed = false): Resolution {
+function grade(ex: Exercise, answer: Answer, tiles: string[], typed = false, byEar: EarKind | null = null): Resolution {
   switch (ex.type) {
     case "choice":
       return { correct: answer === ex.answer, solution: ex.options[ex.answer], why: ex.why, rule: ex.rule };
@@ -96,7 +97,8 @@ function grade(ex: Exercise, answer: Answer, tiles: string[], typed = false): Re
     case "build": {
       const words = Array.isArray(answer) ? (answer as number[]).map((i) => tiles[i]) : [];
       // Only answers the tiles can build: a wrong one is shown the nearest of those, and said.
-      const accepted = ex.promptLang === "en" ? buildableAnswers(ex) : ex.answers;
+      // Built as it's heard (course/by-ear): only the sentence that was said.
+      const accepted = byEar === "build-sk" ? [ex.answers[0]] : ex.promptLang === "en" ? buildableAnswers(ex) : ex.answers;
       const { whys, ...result } = checkBuiltAnswer(words, accepted, ex.traps);
       return { ...result, why: whys.length ? whys.join(" ") : undefined };
     }
@@ -251,6 +253,7 @@ export function LessonPlayer(props: PlayerProps) {
       card={card}
       from={search.get("from")}
       step={search.get("step")}
+      ear={search.get("ear")}
     />
   );
 }
@@ -264,6 +267,15 @@ function startStep(exercises: Exercise[], param: string | null, dev: boolean): n
   if (!(unlockAllLessons || dev) || param === null) return 0;
   const step = /^\d+$/.test(param) ? Number(param) : exercises.findIndex((ex) => ex.id === param);
   return step > 0 && step < exercises.length ? step : 0;
+}
+
+/**
+ * Testing only (the unlock-all switch): `?ear=1` plays by ear every exercise that may be,
+ * wherever the lesson's place allows, whatever its coin (in a lesson with no chance at
+ * all, A1's unit 1, still none).
+ */
+function earTest(ear: string | null): boolean {
+  return unlockAllLessons && ear === "1";
 }
 
 /**
@@ -289,7 +301,8 @@ function Player({
   card,
   from,
   step,
-}: PlayerProps & { card: string | null; from: string | null; step: string | null }) {
+  ear,
+}: PlayerProps & { card: string | null; from: string | null; step: string | null; ear: string | null }) {
   // A card a reading text's word points at, open over the lesson.
   const [openCard, setOpenCard] = useState<Ref | null>(null);
   const wordPointers = useMemo(() => (pointers ? { data: pointers, openCard: setOpenCard } : null), [pointers]);
@@ -311,6 +324,12 @@ function Player({
   // Each exercise's coin for `typesForm`, flipped once a run: a retry keeps its coin.
   const [coins] = useState(() => lessons.en.exercises.map(() => Math.random()));
   const typed = (q: Item) => typesForm(lesson, q.index, q.retry, coins[q.index]);
+  // And its coin for being played by ear (course/by-ear), a second one, so the two don't
+  // go together. "Can't listen now" turns by ear off for the rest of the lesson.
+  const [earCoins] = useState(() => lessons.en.exercises.map(() => Math.random()));
+  const [audioOff, setAudioOff] = useState(false);
+  const byEar = (q: Item): EarKind | null =>
+    audioOff || typed(q) ? null : playedByEar(lesson, q.index, q.retry, earTest(ear) ? 0 : earCoins[q.index]);
   const [queue, setQueue] = useState<Item[]>(() =>
     lesson.exercises.map((_, index) => ({ index, key: String(index), retry: false })),
   );
@@ -378,6 +397,7 @@ function Player({
       ms: shownFor(),
       typed: typed(item),
       heard: exercise.type === "read" && exercise.heard ? { shown: textShownEarly(exercise.id) } : undefined,
+      byEar: byEar(item) ?? undefined,
     });
 
   function onGraded(r: Resolution, answer: Answer, tiles: string[], order: number[]) {
@@ -527,6 +547,7 @@ function Player({
           review={reviewing}
           dev={dev}
           typedForm={typed(shown)}
+          byEar={byEar(shown)}
           report={{ source: "lesson", lessonId: lesson.id }}
           // Back one exercise, or on to the next: from a look back, the one after it (the current
           // one last); from the current one, once answered, its Continue.
@@ -536,15 +557,26 @@ function Player({
           }}
           nextLabel={reviewing ? t("lesson.backTo", { n: item.index + 1 }) : undefined}
           skip={
-            !reviewing && exercise.type === "speak"
-              ? {
-                  label: t("lesson.cantSpeak"),
-                  onSkip: () => {
-                    logAnswer(null);
-                    next();
-                  },
-                }
-              : undefined
+            reviewing
+              ? undefined
+              : exercise.type === "speak"
+                ? {
+                    label: t("lesson.cantSpeak"),
+                    onSkip: () => {
+                      logAnswer(null);
+                      next();
+                    },
+                  }
+                : byEar(item) && !history[item.key]?.result
+                  ? {
+                      // The exercise comes back as it's written, and so does the rest of the lesson.
+                      label: t("review.cantListen"),
+                      onSkip: () => {
+                        logAnswer(null);
+                        setAudioOff(true);
+                      },
+                    }
+                  : undefined
           }
           nav={
             <StepNav
@@ -646,6 +678,7 @@ export function Step({
   review = false,
   dev = false,
   typedForm = false,
+  byEar = null,
   nextLabel,
   nav,
   skip,
@@ -670,6 +703,8 @@ export function Step({
   dev?: boolean;
   /** A fill played typed (`typesForm`): the word's form typed from its base, not picked. */
   typedForm?: boolean;
+  /** Played by ear (course/by-ear): its Slovak heard, not shown, until it's answered. */
+  byEar?: EarKind | null;
   /** Label for the Continue button (e.g. "Back to exercise 5" when reviewing). */
   nextLabel?: string;
   /** The lesson's exercise navigation, shown in the footer (null when looking a word up). */
@@ -755,7 +790,7 @@ export function Step({
     onGraded(r, answer, tiles, order);
   };
   const check = () => {
-    if (!result && ready) resolve(grade(ex, answer, tiles, typedForm));
+    if (!result && ready) resolve(grade(ex, answer, tiles, typedForm, byEar));
   };
   // Dev mode: answer again. The answer stays, to be changed; matching and speaking
   // keep their own state, so they start over.
@@ -874,7 +909,13 @@ export function Step({
             {ex.type === "intro" && <IntroView exercise={ex} />}
             {ex.type === "grammar" && <GrammarView exercise={ex} />}
             {ex.type === "choice" && (
-              <ChoiceView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
+              <ChoiceView
+                exercise={byEar === "choice" ? { ...ex, audioOnly: true } : ex}
+                order={order}
+                answer={answer}
+                setAnswer={setAnswer}
+                locked={locked}
+              />
             )}
             {ex.type === "fill" &&
               (typedForm && ex.form ? (
@@ -882,16 +923,29 @@ export function Step({
               ) : (
                 <FillView exercise={ex} order={order} answer={answer} setAnswer={setAnswer} locked={locked} />
               ))}
-            {ex.type === "build" && (
-              <BuildView
-                exercise={ex}
-                tiles={tiles}
-                clipsIn={lessonId && `${lessonId}#${ex.id}`}
-                answer={answer}
-                setAnswer={setAnswer}
-                locked={locked}
-              />
-            )}
+            {ex.type === "build" &&
+              (byEar === "build-sk" ? (
+                // The sentence heard and built from its own tiles, as a dictation from tiles is;
+                // what it means (its prompt) once it's answered.
+                <ListenView
+                  exercise={{ id: ex.id, type: "listen", sk: ex.answers[0], en: ex.prompt, distractors: ex.distractors, keepCase: ex.keepCase }}
+                  tiles={tiles}
+                  answer={answer}
+                  setAnswer={setAnswer}
+                  locked={locked}
+                  meaning
+                />
+              ) : (
+                <BuildView
+                  exercise={ex}
+                  tiles={tiles}
+                  clipsIn={lessonId && `${lessonId}#${ex.id}`}
+                  heard={byEar === "build-en"}
+                  answer={answer}
+                  setAnswer={setAnswer}
+                  locked={locked}
+                />
+              ))}
             {ex.type === "listen" && (
               <ListenView exercise={ex} tiles={tiles} answer={answer} setAnswer={setAnswer} locked={locked} />
             )}

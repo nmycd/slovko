@@ -555,6 +555,7 @@ export const unit10: Unit = {
         {
           id: "choice-tomas-najdes-jaskyne",
           type: "choice",
+          seen: true,
           question: "Emma writes in the group chat. What does she want?",
           sk: "Tomáš, nájdeš jaskyne? Lucia, ty festivaly? Večer to dáme dokopy. Vopred dík!",
           options: [
@@ -1690,6 +1691,7 @@ export const unit10: Unit = {
         {
           id: "choice-bojnicky-zamok-patri",
           type: "choice",
+          seen: true,
           question: "What does Emma read about Bojnice Chateau?",
           sk: "Bojnický zámok patrí k najnavštevovanejším pamiatkam na Slovensku.",
           options: ["It's one of the most visited sights in Slovakia.", "It's the oldest chateau in Slovakia.", "It's closed to visitors."],
@@ -3623,6 +3625,7 @@ export const unit10: Unit = {
         {
           id: "choice-hladame-studentov-hovoriacich",
           type: "choice",
+          seen: true,
           question: "Who are they looking for?",
           sk: "Hľadáme študentov hovoriacich po anglicky.",
           options: ["Students who speak English.", "English teachers.", "Students who want to learn English."],
@@ -4308,6 +4311,7 @@ export const unit10: Unit = {
         {
           id: "choice-valentina-oslavuju-na",
           type: "choice",
+          seen: true,
           question: "What does Emma write about Valentine's Day?",
           sk: "Valentína oslavujú na Slovensku až od deväťdesiatych rokov.",
           options: ["It has only been celebrated in Slovakia since the 1990s.", "It's the oldest Slovak holiday.", "Nobody celebrates it."],
@@ -4344,6 +4348,7 @@ export const unit10: Unit = {
         {
           id: "choice-prijemne-prezitie-vianocnych",
           type: "choice",
+          seen: true,
           question: "Who is the card from, and what does it wish?",
           sk: "Príjemné prežitie vianočných sviatkov a všetko dobré v novom roku želajú Šimkovci.",
           options: ["From the Šimkos: a lovely Christmas and all the best in the new year.", "To the Šimkos: a happy birthday.", "From the Šimkos: a happy Easter."],
@@ -4415,6 +4420,7 @@ export const unit10: Unit = {
         {
           id: "choice-vesele-vianoce-a",
           type: "choice",
+          seen: true,
           question: "Why is nový rok written with a small n in this wish?",
           sk: "Veselé Vianoce a všetko dobré v novom roku!",
           options: [

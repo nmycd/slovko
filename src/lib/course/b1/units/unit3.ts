@@ -396,6 +396,7 @@ export const unit3: Unit = {
         {
           id: "choice-pozvanka-prineste-si",
           type: "choice",
+          seen: true,
           question: "Lucia's invitation. What should the guests bring?",
           sk: "Pozvánka: v sobotu o siedmej, Lipová 8, štvrté poschodie. Prineste si dobrú náladu!",
           options: ["A good mood.", "Food for everyone.", "Their own glasses."],
@@ -1103,6 +1104,7 @@ export const unit3: Unit = {
         {
           id: "choice-preco-emma-pise",
           type: "choice",
+          seen: true,
           question: "Why is Emma writing?",
           sk: "Vážená pani Bednárová, chcela by som sa Vám ospravedlniť za včerajší večer.",
           options: ["To apologise for last night.", "To invite her to a party.", "To ask about the rent."],
@@ -1217,6 +1219,7 @@ export const unit3: Unit = {
         {
           id: "choice-mila-emma",
           type: "choice",
+          seen: true,
           question: "Pani Bednárová answers with a note and a plate of Christmas biscuits. How does she feel?",
           sk: "Milá Emma, ďakujem za milý list. Nemusíte sa ospravedlňovať. Najprv som bola trochu sklamaná, ale teraz sa už nehnevám. Aj ja som bola mladá.",
           options: [
@@ -1230,6 +1233,7 @@ export const unit3: Unit = {
         {
           id: "choice-coskoro-opat-uvidime",
           type: "choice",
+          seen: true,
           question: "What does pani Bednárová suggest at the end of her note?",
           sk: "Dúfam, že sa čoskoro opäť uvidíme. Príďte ku mne na kávu!",
           options: ["Emma should come round for coffee.", "They should meet in a café.", "Emma should phone her."],
@@ -3670,6 +3674,7 @@ export const unit3: Unit = {
         {
           id: "choice-potvrdte-ucast",
           type: "choice",
+          seen: true,
           question: "Mr Hudák's e-mail. What should the staff do by Wednesday?",
           sk: "Milí kolegovia, rád by som vás pozval na vianočný firemný večierok v piatok o šiestej. Prosím, potvrďte účasť do stredy.",
           options: ["Say whether they're coming.", "Bring a present.", "Pay for the dinner."],
@@ -4180,6 +4185,7 @@ export const unit3: Unit = {
         {
           id: "choice-mila-lucia",
           type: "choice",
+          seen: true,
           question: "Emma's e-mail. What has happened at home?",
           sk: "Milá Lucia, Sarah dostala na Vianoce psa. Je úplne nadšená!",
           options: ["Sarah got a dog for Christmas and is thrilled.", "Sarah wanted a dog but didn't get one.", "The dog has run away."],
@@ -4200,6 +4206,7 @@ export const unit3: Unit = {
         {
           id: "choice-necudujem-sa-sarah",
           type: "choice",
+          seen: true,
           question: "What does Lucia write back?",
           sk: "Nečudujem sa, že je Sarah šťastná. Chcela psa už dlho.",
           options: ["She's not surprised Sarah is happy.", "She's surprised Sarah got a dog.", "She thinks Sarah didn't want a dog."],
@@ -4300,6 +4307,7 @@ export const unit3: Unit = {
         {
           id: "choice-cely-email-emmy",
           type: "choice",
+          seen: true,
           question: "Emma's whole e-mail to Lucia. Which sums it up best?",
           sk: "Milá Lucia, Sarah dostala psa. Mama mala obavy a po prvej noci bola zúfalá. Teraz ho má rada celá rodina. Dúfam, že sa čoskoro uvidíme! Emma",
           options: [

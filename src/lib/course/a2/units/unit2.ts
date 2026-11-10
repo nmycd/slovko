@@ -1444,6 +1444,7 @@ export const unit2: Unit = {
         {
           id: "choice-studenti-maju-zlavu",
           type: "choice",
+          seen: true,
           question: "What does the poster say?",
           sk: "Študenti majú zľavu.",
           options: ["Students get a discount.", "Students get in free.", "Students can't come in."],

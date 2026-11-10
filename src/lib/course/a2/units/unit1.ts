@@ -1377,6 +1377,7 @@ export const unit1: Unit = {
         {
           id: "choice-hrad",
           type: "choice",
+          seen: true,
           question: "Listen. How does the d at the end of hrad sound?",
           sk: "hrad",
           options: ["like d", "you don't hear it", "like t"],
@@ -1408,6 +1409,7 @@ export const unit1: Unit = {
         {
           id: "choice-pat-bodov",
           type: "choice",
+          seen: true,
           question: "How does the v at the end of päť bodov sound?",
           sk: "päť bodov",
           options: ["like the u in “how”", "like f", "like v"],
@@ -1477,6 +1479,7 @@ export const unit1: Unit = {
         {
           id: "choice-podpis",
           type: "choice",
+          seen: true,
           question: "In podpis, how does the d sound?",
           sk: "podpis",
           options: ["like d", "like t"],
@@ -1568,6 +1571,7 @@ export const unit1: Unit = {
         {
           id: "choice-v-piatok",
           type: "choice",
+          seen: true,
           question: "How does the v in v piatok sound?",
           sk: "v piatok",
           options: ["like v", "like f", "like u"],
@@ -1579,6 +1583,7 @@ export const unit1: Unit = {
         {
           id: "choice-s-bratom",
           type: "choice",
+          seen: true,
           question: "How does the s in s bratom sound?",
           sk: "s bratom",
           options: ["like z", "like s"],
@@ -1660,6 +1665,7 @@ export const unit1: Unit = {
         {
           id: "choice-vlak-ide",
           type: "choice",
+          seen: true,
           question: "How does the k in vlak ide sound?",
           sk: "Vlak ide.",
           options: ["like g", "like k"],
@@ -1758,6 +1764,7 @@ export const unit1: Unit = {
         {
           id: "choice-rodinny",
           type: "choice",
+          seen: true,
           question: "How many n sounds do you hear in rodinný?",
           sk: "rodinný",
           options: ["one long n", "two separate n sounds", "one short n"],
@@ -1780,6 +1787,7 @@ export const unit1: Unit = {
         {
           id: "choice-predstavit",
           type: "choice",
+          seen: true,
           question: "How does dst sound in predstaviť?",
           sk: "predstaviť",
           options: ["like dst", "like st", "like ct"],
@@ -2424,6 +2432,7 @@ export const unit1: Unit = {
         {
           id: "choice-co-znamena-zavinac",
           type: "choice",
+          seen: true,
           question: "Emma asks Daniel about a word. What's the answer?",
           sk: "Čo znamená zavináč?",
           options: ["a famous presenter", "a quiz question", "the @ sign in an e-mail address"],
@@ -2973,6 +2982,7 @@ export const unit1: Unit = {
         {
           id: "choice-obraz",
           type: "choice",
+          seen: true,
           question: "How does the z at the end of obraz sound?",
           sk: "obraz",
           options: ["like z", "like s"],
@@ -3063,6 +3073,7 @@ export const unit1: Unit = {
         {
           id: "choice-v-piatok-mam",
           type: "choice",
+          seen: true,
           question: "How does the v in v piatok sound?",
           sk: "V piatok mám skúšku.",
           options: ["like f", "like v"],

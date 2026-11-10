@@ -855,6 +855,7 @@ export const unit10: Unit = {
         {
           id: "choice-nova-kaviaren-na",
           type: "choice",
+          seen: true,
           question: "What does this headline mean?",
           sk: "Nová kaviareň na Hlavnej ulici",
           options: [

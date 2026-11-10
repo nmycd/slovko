@@ -3043,6 +3043,7 @@ export const unit7: Unit = {
         {
           id: "choice-na-visacke-je",
           type: "choice",
+          seen: true,
           question: "What's on the designer's labels?",
           sk: "Na každej visačke je cena a krátka správa: Nosíš recyklovanú košeľu!",
           options: ["The price and a short message.", "Only the price.", "The designer's phone number."],

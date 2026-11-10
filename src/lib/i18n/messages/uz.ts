@@ -246,6 +246,7 @@ export const uz: Messages = {
   "ex.fill": "Boʻsh joyni toʻldiring",
   "ex.writeSlovak": "Slovak tilida yozing",
   "ex.writeNative": "Oʻzbek tilida yozing",
+  "ex.writeNativeHeard": "Eshitganingizni oʻzbek tilida yozing",
   "ex.listen": "Eshitganingizni yozing",
   "ex.listenTiles": "Eshitganingizni tuzing",
   "ex.spell": "Eshitgan soʻzingizni yozing",

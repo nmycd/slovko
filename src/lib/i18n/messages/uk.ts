@@ -238,6 +238,7 @@ export const uk: Messages = {
   "ex.fill": "Заповніть пропуск",
   "ex.writeSlovak": "Напишіть словацькою",
   "ex.writeNative": "Напишіть українською",
+  "ex.writeNativeHeard": "Напишіть українською, що чуєте",
   "ex.listen": "Напишіть, що чуєте",
   "ex.listenTiles": "Складіть, що чуєте",
   "ex.spell": "Напишіть слово, яке чуєте",

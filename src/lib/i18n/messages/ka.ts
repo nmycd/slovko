@@ -246,6 +246,7 @@ export const ka: Messages = {
   "ex.fill": "შეავსეთ გამოტოვებული ადგილი",
   "ex.writeSlovak": "დაწერეთ სლოვაკურად",
   "ex.writeNative": "დაწერეთ ქართულად",
+  "ex.writeNativeHeard": "დაწერეთ ქართულად, რაც გესმით",
   "ex.listen": "დაწერეთ, რაც გესმით",
   "ex.listenTiles": "ააწყვეთ, რაც გესმით",
   "ex.spell": "დაწერეთ სიტყვა, რომელიც გესმით",

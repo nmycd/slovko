@@ -61,6 +61,7 @@ export const unit1: Unit = {
         {
           id: "choice-vo-stvrtok-ma-martina",
           type: "choice",
+          seen: true,
           question: "Lucia texts Emma. What's happening on Thursday?",
           sk: "Vo štvrtok má Martina promóciu v aule. Pôjdeš so mnou?",
           options: ["Martina's graduation ceremony.", "Martina's last exam.", "A lecture in the great hall."],
@@ -490,6 +491,7 @@ export const unit1: Unit = {
         {
           id: "choice-vacsina-studovala-v-dennom",
           type: "choice",
+          seen: true,
           question: "What does Lucia write?",
           sk: "Väčšina absolventov študovala denne, tridsať externe.",
           options: ["Most studied full-time, thirty part-time.", "Most studied part-time, thirty full-time.", "Thirty graduates studied abroad."],
@@ -1879,6 +1881,7 @@ export const unit1: Unit = {
         {
           id: "choice-mimochodom-martina-ma",
           type: "choice",
+          seen: true,
           question: "What does mimochodom add here?",
           sk: "Mimochodom, Martina má zajtra pohovor.",
           options: ["A side remark: by the way.", "Certainty: for sure.", "A limit: only."],
@@ -2110,6 +2113,7 @@ export const unit1: Unit = {
         {
           id: "choice-pokyny-vezmite-si",
           type: "choice",
+          seen: true,
           question: "Martina reads the instructions by the door. What must she do first?",
           sk: "Pokyny: Vezmite si poradové číslo a čakajte, kým vás zavolajú.",
           options: ["Take a queue number.", "Fill in a form.", "Phone the office."],
@@ -3060,6 +3064,7 @@ export const unit1: Unit = {
         {
           id: "choice-radio-hlada-redaktora",
           type: "choice",
+          seen: true,
           question: "Martina reads a radio station's ad. Is experience a must?",
           sk: "Hľadáme redaktora alebo redaktorku. Požiadavky: vysokoškolské vzdelanie, prax v odbore vítaná. Ponúkame dobrý plat. Životopis pošlite e-mailom.",
           options: ["No: it's welcome, but not required.", "Yes: at least two years.", "The ad doesn't mention it."],
@@ -3248,6 +3253,7 @@ export const unit1: Unit = {
         {
           id: "choice-hladame-asistenta",
           type: "choice",
+          seen: true,
           question: "Read the ad. What kind of job is it?",
           sk: "Medzinárodná firma hľadá asistenta alebo asistentku na obchodné oddelenie, dvadsať hodín týždenne.",
           options: ["Part-time: twenty hours a week.", "Full-time.", "Two days a month."],
@@ -3522,6 +3528,7 @@ export const unit1: Unit = {
         {
           id: "choice-oznam-v-piatok",
           type: "choice",
+          seen: true,
           question: "Read the notice on the office door. What does it say?",
           sk: "Oznam: V piatok je úrad zatvorený.",
           options: ["The office is closed on Friday.", "The office opens on Friday.", "The office moves on Friday."],
@@ -3716,6 +3723,7 @@ export const unit1: Unit = {
         {
           id: "choice-pokyny-pre-ziadatelov",
           type: "choice",
+          seen: true,
           question: "Read the instructions. What must applicants bring?",
           sk: "Pokyny pre žiadateľov: Prineste pas alebo občiansky preukaz a vyplnené tlačivo. Vodičský preukaz nestačí.",
           options: ["A passport or ID card, and a completed form.", "A driving licence and a photo.", "Nothing: it's all online."],

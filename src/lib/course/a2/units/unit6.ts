@@ -1477,6 +1477,7 @@ export const unit6: Unit = {
         {
           id: "choice-luciina-odpoved",
           type: "choice",
+          seen: true,
           question: "Lucia's answer. Why didn't she write sooner?",
           sk: "Milá Emma, ďakujem Ti za návrh, výlet je dobrý nápad! Idem rada. Prepáč, že som Ti nenapísala skôr, mala som skúšku. Pozdravujem, Lucia",
           options: ["She had an exam.", "She was ill.", "She was away on a trip."],
@@ -1619,6 +1620,7 @@ export const unit6: Unit = {
         {
           id: "choice-izbu-vam-rezervujem",
           type: "choice",
+          seen: true,
           question: "Pani Sokolová's reply. How much is a room?",
           sk: "Dobrý deň, dve dvojposteľové izby Vám rezervujem na meno Šimková. Izba stojí tridsať eur na noc, aj s raňajkami. V. Sokolová",
           options: ["Thirty euros a night, with breakfast.", "Thirty euros a night, without breakfast.", "Thirteen euros a night, with breakfast."],
@@ -1652,6 +1654,7 @@ export const unit6: Unit = {
         {
           id: "choice-emma-pise-kamaratom",
           type: "choice",
+          seen: true,
           question: "Emma's e-mail to her friends. What's true?",
           sk: "Milí kamaráti, výlet je od piatku do pondelka. Ideme autom. Ubytovanie: penzión, tri noci s raňajkami. Trasa je v prílohe. Emma",
           options: [
@@ -1716,6 +1719,7 @@ export const unit6: Unit = {
         {
           id: "choice-emmin-formular",
           type: "choice",
+          seen: true,
           question: "Emma's form. Where was she born?",
           sk: "Meno: Emma. Miesto narodenia: Dublin. Povolanie: študentka. Adresa: Javorová 12, Bratislava.",
           options: ["In Bratislava.", "In Dublin.", "On Javorová Street."],
@@ -1770,6 +1774,7 @@ export const unit6: Unit = {
         {
           id: "choice-emma-sa-prihlasuje",
           type: "choice",
+          seen: true,
           question: "Emma's e-mail. Why is she writing?",
           sk: "Vážená pani Kollárová, chcela by som sa prihlásiť na seminár v piatok. Som z Írska a pracujem ako stážistka. S pozdravom Emma",
           options: ["To book a room.", "To cancel a meeting.", "To sign up for the seminar."],
@@ -1926,6 +1931,7 @@ export const unit6: Unit = {
         {
           id: "choice-ahoj-dnes-nestiham",
           type: "choice",
+          seen: true,
           question: "A text from Tomáš. What does he want?",
           sk: "Ahoj, dnes nestíham, mám poradu. Hneváš sa? Môžeme sa stretnúť zajtra. Pekný deň! T.",
           options: ["To cancel the trip.", "To meet at his meeting.", "To meet tomorrow instead."],
@@ -1958,6 +1964,7 @@ export const unit6: Unit = {
         {
           id: "choice-stihas-to-o-piatej",
           type: "choice",
+          seen: true,
           question: "A text from Lucia. What is she asking?",
           sk: "Stíhaš to o piatej?",
           options: ["Can you make it at five?", "Are you going to be late?", "Did you cancel at five?"],
@@ -3184,6 +3191,7 @@ export const unit6: Unit = {
         {
           id: "choice-mila-emma-dakujem",
           type: "choice",
+          seen: true,
           question: "An e-mail from Marek. What does he write?",
           sk: "Milá Emma, ďakujem za mail. Výlet je super nápad, idem rád! Pozdravuj Luciu. Tvoj Marek",
           options: ["He can't come on the trip.", "He's glad to come on the trip.", "He wants Lucia's address."],

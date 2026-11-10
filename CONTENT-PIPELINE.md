@@ -1262,6 +1262,11 @@ These follow from the content; there's nothing to run.
   phrase unpunctuated ("byt", "jedálny lístok").
 - **Spelling cards in lessons** and **picture positions**: inserted and shifted
   as the course loads, from each course's `spelling.json` and `illustrations.json`.
+- **Exercises played by ear**: as a lesson starts, some of its choices and built
+  sentences are set to play from their clip alone, the Slovak heard and not shown
+  ([by-ear.ts](src/lib/course/by-ear.ts); AUTHORING.md, "Played by ear"). None in
+  A1's unit 1, then more with each lesson of A1, three in four of those that may
+  after it. A choice that has to be seen says so (`seen: true`).
 - **Noun gender on cards**: a single noun's intro card shows its gender (or plural
   only), added as the course loads from its tags in `lexicon.ts`.
 - **Memorize words** (writing lessons, tentative): each lesson's pool is the intro cards of up

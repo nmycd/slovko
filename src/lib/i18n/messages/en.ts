@@ -251,6 +251,7 @@ export const en = {
   "ex.fill": "Fill in the blank",
   "ex.writeSlovak": "Write this in Slovak",
   "ex.writeNative": "Write this in English",
+  "ex.writeNativeHeard": "Write what you hear in English",
   "ex.listen": "Type what you hear",
   "ex.listenTiles": "Tap what you hear",
   "ex.spell": "Type the word you hear",

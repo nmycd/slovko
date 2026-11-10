@@ -191,6 +191,11 @@ export type AnswerLog = {
   typed?: boolean;
   /** A reading heard first (`ReadExercise.heard`): logged as "read-heard", `hint` saying the text was shown before checking. */
   heard?: { shown: boolean };
+  /**
+   * Played by ear (course/by-ear): logged as "choice-heard", "build-heard" (the meaning
+   * built from the Slovak heard) or "build-dictated" (the Slovak built as it's heard).
+   */
+  byEar?: "choice" | "build-en" | "build-sk";
 };
 
 export type Run = ReturnType<typeof createRun>;
@@ -256,11 +261,15 @@ function createRun(info: RunInfo) {
         exercise_id: a.exercise.id,
         exercise_type: a.typed
           ? `${a.exercise.type}-typed`
-          : a.heard
-            ? `${a.exercise.type}-heard`
-            : tiledListen(a.exercise)
-              ? "listen-tiles"
-              : a.exercise.type,
+          : a.byEar
+            ? a.byEar === "build-sk"
+              ? "build-dictated"
+              : `${a.exercise.type}-heard`
+            : a.heard
+              ? `${a.exercise.type}-heard`
+              : tiledListen(a.exercise)
+                ? "listen-tiles"
+                : a.exercise.type,
         position: a.position,
         retry: a.retry,
         skipped: !r,

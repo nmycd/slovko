@@ -135,7 +135,7 @@ nickname, but not the book's Zuzana Šoltýsová).
 | --- | --- | --- |
 | `intro` | A new word or phrase | `sk`, `en`, optional short `note` (1–2 sentences; may use `**highlight**`). One of up to three words is a review word: tag it in `lexicon.ts` (see CONTENT-PIPELINE.md, stage 2); a single noun's card then shows its gender from those tags. A card of two or more words ("chlieb a maslo", "víno, pivo a džús") names them in `words: [{ sk: "chlieb", en: "bread" }, { sk: "maslo", en: "butter" }]`, each as the card has it and with its own meaning: word review and writing practice then take them one by one, and each needs its tags. Not for a sentence or a set expression, which stays whole ("Dámy a páni!", "Na jednej strane…, na druhej strane…"), nor for a pair one of whose words an earlier card already teaches with another meaning (východ is "exit" in A1, so A2's "východ a západ" stays a pair). A card about a person whose form differs by gender gets `otherGender: { sk, gender }`, the other form, shown as "For a woman: čašníčka" or "For a man: Som chorý." (jobs like `čašník`, phrases said by or to a woman like `Som chorá.`). Cards that already give both forms ("Slovák, Slovenka") don't need it; and the `note` needn't repeat it. |
 | `grammar` | Explaining a rule | `title`; `body` 1–3 short paragraphs of plain English; optional `table` (≤8 rows, 2–4 columns, `head` optional); 2–4 `examples` (each is voiced). Wrap endings in `**…**`: `študent**ka**`. Markup only here and in intro notes. |
-| `choice` | Recognition | English `question`; 3 options (2–4 allowed); `optionsLang` says which language the options are in; optional `sk` shows and plays a Slovak phrase (it may mark in `**bold**` the part a question asks about: "Which question asks about the part in bold?"); `audioOnly: true` plays it without showing it until the answer is checked (a listening item); optional `why` (see "Explanations after a wrong answer"). |
+| `choice` | Recognition | English `question`; 3 options (2–4 allowed); `optionsLang` says which language the options are in; optional `sk` shows and plays a Slovak phrase (it may mark in `**bold**` the part a question asks about: "Which question asks about the part in bold?"); `audioOnly: true` plays it without showing it until the answer is checked (a listening item); `seen: true` when the Slovak has to be seen, so the player never plays it by ear (see "Played by ear"); optional `why` (see "Explanations after a wrong answer"). |
 | `fill` | Endings, forms, small words | `before` + gap + `after`; 2–4 options that are real forms (e.g. `študent` / `študentka` / `študenti`); `en` is the translation of the full sentence; optional `why` (see "Explanations after a wrong answer"). When the options are forms of one word, the player sometimes asks for the form typed from that word in brackets, with no options (`typesForm` in lesson-player.tsx): so `en` must settle which form is meant ("We'll be in the mountains", not a sentence where *sme* would do as well as *budeme*). |
 | `build` | Producing sentences | `answers[0]` is split into word tiles (punctuation dropped), so it must be buildable from its own words. Add alternative correct answers (e.g. with/without the pronoun). `distractors`: 1–3 single words that are **not** in `answers[0]`, plausibly wrong (wrong ending, gender, case). For `promptLang: "sk"`, answers are English. With a Slovak answer, add `traps` for the distractors that compete with one tile (see "Explanations after a wrong answer"). |
 | `listen` | Hearing | A short sentence (≤8 words) typed back; checking forgives missing accents. Mostly in the unit's writing lesson. With `distractors` (one word each; words that sound close make good ones: *dobrý* for *dobré*, *máš* for *mám*) it's built from tiles as it's heard ("Tap what you hear") instead: required outside writing lessons in A1's units 1–2, where nothing is typed (see "How much typing"). |
@@ -281,6 +281,40 @@ in [typing.ts](typing.ts)):
 - **Writing lessons**, optional, are all typing, in every unit from the first.
 
 `validate:course` fails a dictation without distractors in A1's units 1–2.
+
+## Played by ear
+
+The exams give listening 25 points of 70, and until November 2026 a learner heard
+Slovak without seeing it in under 2 % of exercises. Every sentence has its clip,
+so the player plays some exercises from the clip alone, with nothing new to write
+(the rule is in [by-ear.ts](by-ear.ts)):
+
+| As written | Played by ear |
+| --- | --- |
+| `choice` with `sk` and English options | The Slovak is heard, not shown, until the answer is checked. |
+| `build` from Slovak (`promptLang: "sk"`) | The Slovak is heard, and its meaning built from the same tiles. |
+| `build` into Slovak | The Slovak (`answers[0]`) is heard and built from the same tiles, like a dictation from tiles; only that sentence counts, and its meaning shows once it's answered. |
+
+Nothing is typed. Which exercise goes by ear is decided as a lesson starts, by
+chance, and only for what the learner has already seen written: in a review
+lesson, in the later half of any other, or on a second try. The chance is none in
+A1's unit 1, rises lesson by lesson through A1 to three in four at its end, and
+stays there (hearing without seeing is harder than reading, and the course goes
+easy on a beginner; the owner, 2026-11-09). In A1's units 1–2 only the third kind
+is played. That makes about 8 % of A1's exercises heard, texts included, and 13 %
+of A2's and B1's. "Can't listen now" turns them back for the rest of the lesson.
+
+What it asks of a writer:
+
+- A `choice` whose Slovak has to be seen gets `seen: true`: something read, not
+  heard (a sign, a headline, a poster, an ad, a form, an e-mail, a text message, a
+  postcard), a question about how it's written or sounds, or one that points at a
+  word in it ("What does *zavináč* mean here?"). A part marked in `**bold**`
+  keeps it visible without the flag. Read the question as if you only heard the
+  Slovak: "What does the notice say?" doesn't survive that.
+- A `build` needs nothing: its first answer is what's said.
+- A word's form picked for a gap (`fill`) is never by ear: that would turn a
+  grammar decision into a matter of hearing.
 
 ## Spelling cards
 

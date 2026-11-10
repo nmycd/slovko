@@ -1263,6 +1263,7 @@ export const unit8: Unit = {
         {
           id: "choice-pracujem-vo-firme",
           type: "choice",
+          seen: true,
           question: "What does “nej” refer to here?",
           sk: "Pracujem vo firme. Mám v nej kanceláriu.",
           options: ["the company", "the office", "me"],

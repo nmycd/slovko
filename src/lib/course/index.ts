@@ -12,6 +12,7 @@ import { catalogs as b1Catalogs } from "./b1/catalogs";
 import { courseOf, courses, type Course, type CourseId } from "./courses";
 import { stripMarkup } from "./helpers";
 import { lessonIllustrations } from "./illustrations";
+import { earChance, EAR_FROM_UNIT } from "./by-ear";
 import { twoVoiced } from "./cast";
 import { lexicon } from "./lexicon";
 import { analyze, lemmasOf, lexemesOf } from "./morphology";
@@ -172,6 +173,9 @@ function buildCourses(locale: Locale): Record<CourseId, Unit[]> {
     // exchange of written messages.
     const withHearing = (ex: Exercise): Exercise =>
       ex.type === "read" && !ex.written && twoVoiced(ex) ? { ...ex, heard: true } : ex;
+    // How much of a lesson may be played by ear (./by-ear): none in A1's first unit, then
+    // more with each of A1's lessons, and its full share in every course after.
+    const fadeIn = units.filter((u) => u.number >= EAR_FROM_UNIT).flatMap((u) => u.lessons.map((l) => l.id));
     const played = (unit: number) => (lesson: Lesson, i: number): Lesson => {
       const withSpelling = addSpelling(lesson, meaning);
       const exercises = withSpelling.exercises.map((ex) =>
@@ -179,7 +183,12 @@ function buildCourses(locale: Locale): Record<CourseId, Unit[]> {
       );
       // A reading lesson whose dialogue is heard first is a listening lesson (the owner, 2026-11-03).
       const heard = lesson.kind === "reading" && exercises.some((ex) => ex.type === "read" && ex.heard);
-      return { ...withSpelling, ...(heard && { kind: "listening" as const }), exercises };
+      return {
+        ...withSpelling,
+        ...(heard && { kind: "listening" as const }),
+        earChance: earChance(course.id, unit, fadeIn.indexOf(lesson.id), fadeIn.length),
+        exercises,
+      };
     };
     out[course.id] = pools(units.map((unit) => ({ ...unit, lessons: unit.lessons.map(played(unit.number)) })));
   }

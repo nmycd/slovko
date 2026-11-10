@@ -238,6 +238,7 @@ export const unit5: Unit = {
         {
           id: "choice-strava-doprava-poistenie",
           type: "choice",
+          seen: true,
           question: "Marek reads the offer. What will they have to sort out themselves?",
           sk: "Strava: polpenzia. Doprava: vlastná. Cestovné poistenie nie je v cene.",
           options: ["the journey and the travel insurance", "breakfast and dinner", "the room and the meals"],
@@ -308,6 +309,7 @@ export const unit5: Unit = {
         {
           id: "choice-hotel-je-vo-vyske",
           type: "choice",
+          seen: true,
           question: "What does “1000 m n. m.” mean in the catalogue?",
           sk: "Nadmorská výška hotela: 1000 m n. m.",
           options: ["1,000 metres above sea level", "1,000 metres from the town", "1,000 metres from the ski lift"],
@@ -318,6 +320,7 @@ export const unit5: Unit = {
         {
           id: "choice-katalog-co-zaplatia",
           type: "choice",
+          seen: true,
           question: "Marek reads the catalogue. What will they have to pay for on top?",
           sk: "Wellness balíček: 560 eur na osobu. V cene: ubytovanie, polpenzia, bazén, sauna a dve masáže. Za poplatok: obedy.",
           options: ["lunches", "the pool", "the two massages"],
@@ -545,6 +548,7 @@ export const unit5: Unit = {
         {
           id: "choice-vylet-do-ciernej-hory",
           type: "choice",
+          seen: true,
           question: "What does the brochure say about the trip to Montenegro?",
           sk: "Výlety predáva naša delegátka. Do Čiernej Hory potrebujete pas: na hranici je colnica. Ak tam kúpite drahé veci, zaplatíte clo.",
           options: ["You need a passport: there's a customs check at the border.", "You don't need a passport on the boat.", "Everything is cheaper there."],
@@ -975,6 +979,7 @@ export const unit5: Unit = {
         {
           id: "choice-ako-zit-ekologicky",
           type: "choice",
+          seen: true,
           question: "What is Lucia's article about?",
           sk: "Ako žiť ekologicky v internáte aj v podnájme",
           options: ["How students can live greener", "How to find a cheap flat", "How to cook on a small budget"],
@@ -1543,6 +1548,7 @@ export const unit5: Unit = {
         {
           id: "choice-cesta-je-zatvorena",
           type: "choice",
+          seen: true,
           question: "What does the sign say?",
           sk: "Cesta je zatvorená. Obchádzka cez Karlovu Ves.",
           options: ["The road is closed: there's a detour through Karlova Ves.", "There's a new crossing in Karlova Ves.", "The road to Karlova Ves is open again."],
@@ -2694,6 +2700,7 @@ export const unit5: Unit = {
         {
           id: "choice-spokojnost-hosti-je",
           type: "choice",
+          seen: true,
           question: "What does the sign at the hotel reception say?",
           sk: "Spokojnosť hostí je pre nás na prvom mieste.",
           options: ["Our guests' satisfaction comes first.", "All our guests are satisfied.", "First come, first served."],
@@ -3137,6 +3144,7 @@ export const unit5: Unit = {
         {
           id: "choice-ahojte-dievcata",
           type: "choice",
+          seen: true,
           question: "Marek and Veronika's postcard: what's wrong at the hotel?",
           sk: "Ahojte, dievčatá! Posielame vám srdečný pozdrav z Nízkych Tatier. Hotel je neďaleko lanovky, ale bazén je zatvorený.",
           options: ["The pool is closed.", "The cable car isn't running.", "The hotel is far from the cable car."],

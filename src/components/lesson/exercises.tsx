@@ -681,6 +681,7 @@ export function BuildView({
   exercise,
   tiles,
   clipsIn,
+  heard = false,
   answer,
   setAnswer,
   locked,
@@ -688,19 +689,32 @@ export function BuildView({
   tiles: string[];
   /** The exercise as "lesson#id", whose tiles have clips cut from its sentence. */
   clipsIn?: string;
+  /**
+   * Played by ear (course/by-ear): a Slovak sentence to build in the learner's language is
+   * heard, not shown, until the answer is checked.
+   */
+  heard?: boolean;
 }) {
   const { t } = useApp();
   const toSk = exercise.promptLang === "en";
+  const byEar = heard && !toSk && !locked;
 
   return (
     <div className="space-y-8">
-      <Title>{t(toSk ? "ex.writeSlovak" : "ex.writeNative")}</Title>
-      <div className="flex items-center gap-4">
-        {!toSk && <AudioButton text={exercise.prompt} autoPlay />}
-        <span className="rounded-xl border-[1.5px] border-border-strong px-4 py-3 font-serif text-xl font-medium">
-          {exercise.prompt}
-        </span>
-      </div>
+      <Title>{t(toSk ? "ex.writeSlovak" : heard ? "ex.writeNativeHeard" : "ex.writeNative")}</Title>
+      {byEar ? (
+        <div className="flex justify-center">
+          <AudioButton text={exercise.prompt} autoPlay size="lg" withSlow />
+        </div>
+      ) : (
+        <div className="flex items-center gap-4">
+          {/* Just heard, when it was by ear: not said again as its text appears. */}
+          {!toSk && <AudioButton text={exercise.prompt} autoPlay={!heard} />}
+          <span className="rounded-xl border-[1.5px] border-border-strong px-4 py-3 font-serif text-xl font-medium">
+            {exercise.prompt}
+          </span>
+        </div>
+      )}
       <TileBoard
         tiles={tiles}
         keepCase={exercise.keepCase}
@@ -774,16 +788,28 @@ function TileBoard({
 /**
  * A dictation: the sentence heard, then typed, or, with distractors (A1's first units,
  * where nothing is typed: course/typing), built from tiles. Its tiles are silent: the
- * sentence is what's listened to.
+ * sentence is what's listened to. `meaning`: what it means is shown once it's answered
+ * (a sentence built by ear that the lesson wrote to be built from its meaning,
+ * course/by-ear); its room is kept from the start, so nothing moves.
  */
-export function ListenView({ exercise, tiles, answer, setAnswer, locked }: Props<ListenExercise> & { tiles: string[] }) {
+export function ListenView({
+  exercise,
+  tiles,
+  answer,
+  setAnswer,
+  locked,
+  meaning = false,
+}: Props<ListenExercise> & { tiles: string[]; meaning?: boolean }) {
   const { t } = useApp();
   const tiled = !!exercise.distractors;
   return (
     <div className={tiled ? "space-y-8" : "space-y-4 sm:space-y-8"}>
       <Title>{t(tiled ? "ex.listenTiles" : "ex.listen")}</Title>
-      <div className="flex justify-center">
-        <AudioButton text={exercise.sk} autoPlay size="lg" withSlow />
+      <div className="space-y-3">
+        <div className="flex justify-center">
+          <AudioButton text={exercise.sk} autoPlay size="lg" withSlow />
+        </div>
+        {meaning && <p className={`text-center text-muted sm:text-lg ${locked ? "" : "invisible"}`}>{exercise.en}</p>}
       </div>
       {tiled ? (
         <TileBoard tiles={tiles} keepCase={exercise.keepCase} answer={answer} setAnswer={setAnswer} locked={locked} />

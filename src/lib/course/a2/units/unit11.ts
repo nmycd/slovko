@@ -260,6 +260,7 @@ export const unit11: Unit = {
         {
           id: "choice-zakaz-kupania-kde",
           type: "choice",
+          seen: true,
           question: "Where would you see this sign?",
           sk: "Zákaz kúpania",
           options: ["by a lake", "in a museum", "in a car park"],
@@ -376,6 +377,7 @@ export const unit11: Unit = {
         {
           id: "choice-cerstvo-natrete-lavicka",
           type: "choice",
+          seen: true,
           question: "This sign is on a bench in the park. What should you do?",
           sk: "Čerstvo natreté",
           options: ["Don't sit on it.", "Don't feed the birds.", "Pay before you sit down."],
@@ -394,6 +396,7 @@ export const unit11: Unit = {
         {
           id: "choice-rezervovane-kde",
           type: "choice",
+          seen: true,
           question: "Where would you see this sign?",
           sk: "Rezervované",
           options: ["on a table in a café", "on a door at the station", "by a lake"],
@@ -2258,6 +2261,7 @@ export const unit11: Unit = {
         {
           id: "choice-mail-od-daniela",
           type: "choice",
+          seen: true,
           question: "Daniel's e-mail, the one Emma answered. What three things does he ask her?",
           sk: "Ahoj, Emma! Počul som, že už nebývaš na internáte. Aký je nový byt? Je ďaleko od univerzity? Mám veľa práce, ale v sobotu mám čas. Môžem prísť? Daniel",
           options: [
@@ -2439,6 +2443,7 @@ export const unit11: Unit = {
         {
           id: "choice-co-chyba-v-maile",
           type: "choice",
+          seen: true,
           question: "Daniel asked what the flat is like, whether it's far from the university, and whether he can come on Saturday. These are the answers in Emma's first draft. Check them against the list: what's missing?",
           sk: "Nový byt je malý, ale pekný a svetlý. Bývam tam s Luciou. V sobotu ráno nie som doma, preto príď poobede, o štvrtej.",
           options: ["Whether the flat is far from the university.", "What the flat is like.", "When Daniel can come."],
@@ -2513,6 +2518,7 @@ export const unit11: Unit = {
         {
           id: "choice-opis-kuchyne-2",
           type: "choice",
+          seen: true,
           question: "The second half of the description. Why does the writer think the two people were studying before?",
           sk: "Vľavo je okno a pod oknom spí mačka. Myslím si, že je večer. Na stole sú aj knihy, preto si myslím, že sa predtým učili. Potom asi pôjdu spať.",
           options: ["There are books on the table.", "They're students.", "It's evening."],
@@ -2683,6 +2689,7 @@ export const unit11: Unit = {
         {
           id: "choice-co-chyba-stanica",
           type: "choice",
+          seen: true,
           question: "A description of the station picture. Check it against the list: what's missing?",
           sk: "Na obrázku je stanica. Vľavo stojí mladý muž s ruksakom. Vpravo stojí žena a kupuje lístok. Vzadu je vlak. Myslím si, že je ráno.",
           options: [

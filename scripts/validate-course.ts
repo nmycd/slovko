@@ -108,6 +108,12 @@ function checkExercise(where: string, ex: Exercise) {
       );
       // A choice's line may mark the part a question asks about in bold (A2 unit 11).
       if (ex.sk) slovak(where, ex.sk, true);
+      // Only the kind the player may play by ear can be kept from it (src/lib/course/by-ear.ts).
+      check(
+        where,
+        !ex.seen || (!!ex.sk && ex.optionsLang === "en" && !ex.audioOnly),
+        "`seen` is for a choice that shows Slovak above English options",
+      );
       if (ex.optionsLang === "sk") ex.options.forEach((o) => slovak(where, o));
       break;
     }

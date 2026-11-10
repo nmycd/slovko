@@ -2613,6 +2613,7 @@ export const unit9: Unit = {
         {
           id: "choice-prepac-pridem-neskor",
           type: "choice",
+          seen: true,
           question: "Veronika texts Marek. What's the problem?",
           sk: "Prepáč, prídem neskôr. Som ešte v práci.",
           options: ["She can't come at all.", "She's ill.", "She'll be late: she's still at work."],

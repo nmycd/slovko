@@ -2243,6 +2243,7 @@ export const unit4: Unit = {
         {
           id: "choice-prva-nedela-v",
           type: "choice",
+          seen: true,
           question: "Tomáš posts this on Sunday evening. How does he feel?",
           sk: "Prvá nedeľa v novom byte. Ticho, nikto nevolá. Som tu sám.",
           options: ["A bit lonely.", "Very busy.", "Angry with his friends."],
@@ -2704,6 +2705,7 @@ export const unit4: Unit = {
         {
           id: "choice-v-noci-je",
           type: "choice",
+          seen: true,
           question: "A notice in the corridor. What does it say?",
           sk: "V noci je nutné zatvoriť okno na chodbe.",
           options: [
@@ -3847,6 +3849,7 @@ export const unit4: Unit = {
         {
           id: "choice-chcete-odmenit",
           type: "choice",
+          seen: true,
           question: "Who is this advert for?",
           sk: "Chcete odmeniť šikovných zamestnancov? Pripravíme vám nezabudnuteľný víkend!",
           options: ["Bosses who want to reward their staff.", "Students looking for work.", "Tourists in the mountains."],
@@ -4383,6 +4386,7 @@ export const unit4: Unit = {
         {
           id: "choice-rada-by-som",
           type: "choice",
+          seen: true,
           question: "What does Bara write?",
           sk: "Rada by som ťa spoznala naživo.",
           options: ["She'd like to meet him in person.", "She doesn't want to meet him.", "She has seen him before."],

@@ -915,6 +915,7 @@ export const unit4: Unit = {
         {
           id: "choice-emma-cita-inzerat",
           type: "choice",
+          seen: true,
           question: "What is Emma reading?",
           sk: "Emma číta inzerát: Lacné letenky do Dublinu!",
           options: [
@@ -3019,6 +3020,7 @@ export const unit4: Unit = {
         {
           id: "choice-let-do-londyna",
           type: "choice",
+          seen: true,
           question: "What does the board say?",
           sk: "Let do Londýna je zrušený.",
           options: ["The flight to London is cancelled.", "The flight to London is delayed.", "The flight to London is full."],

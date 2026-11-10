@@ -19,7 +19,10 @@ account is logged, dev-mode accounts too (the queries below leave those out).
   review or a writing or pronunciation practice session. Which exercise
   (`exercise_id`, `exercise_type` ("fill-typed" for a fill whose form was typed
   instead of picked, "read-heard" for a dialogue heard before it's read,
-  "listen-tiles" for a dictation built from tiles, not typed),
+  "listen-tiles" for a dictation built from tiles, not typed; for an exercise the
+  lesson played by ear, AUTHORING.md, "Played by ear": "choice-heard", its Slovak
+  heard and the meaning picked, "build-heard", heard and the meaning built,
+  "build-dictated", heard and built in Slovak from the tiles),
   `lesson_id`, `unit`, `course`, `position` in
   the lesson), whether it was right the first time (`correct`; `retry` marks the
   second try at the end of a lesson), how the grader took it (`mark`: right,
@@ -29,7 +32,8 @@ account is logged, dev-mode accounts too (the queries below leave those out).
   exercise appearing to the answer (`ms`), whether the typing hint was on
   (`hint`, typed answers only: writing exercises and typed fills; for "read-heard",
   whether the text was shown before checking), and skips ("Can't speak now", "Can't listen
-  now": `skipped`, no grade). Memorize rounds and reading texts have a `score`
+  now": `skipped`, no grade; in a lesson, "Can't listen now" is logged under the by-ear
+  name, and the exercise is then answered as written, a second row under its plain name). Memorize rounds and reading texts have a `score`
   (share of words or questions right). Word review adds the `drill` asked and
   the FSRS `rating` the answer gave the card (1 again, 2 hard, 3 good); its
   `lesson_id` and `unit` are the lesson the word comes from, as for practice.

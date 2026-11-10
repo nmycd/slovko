@@ -356,6 +356,7 @@ export const unit2: Unit = {
         {
           id: "choice-predam-trojizbovy-byt",
           type: "choice",
+          seen: true,
           question: "What does the ad offer?",
           sk: "Predám trojizbový byt, 72 štvorcových metrov, tretie poschodie, výťah.",
           options: [
@@ -3873,6 +3874,7 @@ export const unit2: Unit = {
         {
           id: "choice-modry-kostolik-je",
           type: "choice",
+          seen: true,
           question: "What does Lucia write about the Blue Church?",
           sk: "Modrý kostolík je postavený v secesnom štýle.",
           options: ["It's built in the Art Nouveau style.", "It's the oldest church in Bratislava.", "It's built of blue glass."],
@@ -4131,6 +4133,7 @@ export const unit2: Unit = {
         {
           id: "choice-babka-sa-na-stare-kolena",
           type: "choice",
+          seen: true,
           question: "What does it mean? (Na staré kolená is literally “on old knees”.)",
           sk: "Babka sa na staré kolená naučila písať správy na mobile.",
           options: ["Grandma learned to text in her old age.", "Grandma hurt her knees.", "Grandma learned to text when she was young."],

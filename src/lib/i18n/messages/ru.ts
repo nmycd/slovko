@@ -238,6 +238,7 @@ export const ru: Messages = {
   "ex.fill": "Заполните пропуск",
   "ex.writeSlovak": "Напишите по-словацки",
   "ex.writeNative": "Напишите по-русски",
+  "ex.writeNativeHeard": "Напишите по-русски, что слышите",
   "ex.listen": "Напишите, что слышите",
   "ex.listenTiles": "Соберите, что слышите",
   "ex.spell": "Напишите слово, которое слышите",
