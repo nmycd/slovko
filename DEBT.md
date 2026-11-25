@@ -87,6 +87,11 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   when an Apple account is deleted in the app (guideline 5.1.1(v)), and iPhone
   only (no iPad screenshots needed; iPad can come in a later version, never be
   dropped once in). Left for the owner:
+  - Accept Apple's updated Program License Agreement (developer.apple.com →
+    Account, as the account holder). Until then uploads fail ("PLA Update
+    available", then "No signing certificate iOS Distribution found"); the
+    iPhone-only build archived on 2026-11-25 but couldn't be uploaded. After
+    accepting, `npm run app:upload` sends a build that has every change above.
   - Set `APPLE_KEY_ID` (YSPZ43Z6HW, from the key's file name) and
     `APPLE_PRIVATE_KEY` (the `.p8` file's contents) on Vercel, production, so
     deleting an Apple account revokes it (README, "Sign in with Apple").
