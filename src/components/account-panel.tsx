@@ -6,9 +6,10 @@ import { useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, CheckIcon, FlameIcon, MortarboardIcon } from "@/components/icons";
 import { LanguageSelect } from "@/components/language-picker";
-import { useInApp, useStripeShown } from "@/lib/app-screens";
+import { useFreeInApp, useInApp, useStripeShown } from "@/lib/app-screens";
 import { courseById } from "@/lib/course/courses";
 import { forgetMisses } from "@/lib/misses";
+import { appleCodeNatively, nativeProviders } from "@/lib/native-sign-in";
 import { resetProgress } from "@/lib/progress-store";
 import { resetReviewCards } from "@/lib/review/store";
 
@@ -17,6 +18,7 @@ export function AccountPanel() {
   const { ready, user, isPremium, premiumKnown, purchases, progress, streak, signOut, authEnabled, dev, t } = useApp();
   const inApp = useInApp();
   const stripe = useStripeShown();
+  const freeInApp = useFreeInApp();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -70,30 +72,33 @@ export function AccountPanel() {
         <LanguageSelect id="native-language" className="mt-4 w-full" />
       </div>
 
-      <div className="card p-5">
-        <h2 className="flex items-center gap-2 text-lg">
-          <MortarboardIcon className="text-gold" />{" "}
-          {t(isPremium ? "account.premium" : owned ? "account.courses" : "account.free")}
-        </h2>
-        <p className="mt-1 text-muted">
-          {isPremium
-            ? t(stripe ? "account.premiumBody" : "account.premiumThanks")
-            : owned
-              ? t("account.coursesBody", { courses: owned })
-              : t(stripe ? "account.freeBody" : "app.purchase.soon")}
-        </p>
-        {isPremium && owned && <p className="mt-2 text-sm font-bold text-muted">{t("account.alsoOwned", { courses: owned })}</p>}
-        {!stripe ? null : isPremium ? (
-          <button type="button" onClick={manageBilling} disabled={busy} className="btn btn-ghost mt-4 w-full">
-            {t("account.manageBilling")}
-          </button>
-        ) : (
-          <Link href="/pricing" className="btn btn-gold mt-4 w-full">
-            {t("account.goPremium")}
-          </Link>
-        )}
-        {error && <p className="mt-3 text-sm font-bold text-bad">{error}</p>}
-      </div>
+      {/* The plan: none while the app is free, where everything is open (APP_IS_FREE). */}
+      {!freeInApp && (
+        <div className="card p-5">
+          <h2 className="flex items-center gap-2 text-lg">
+            <MortarboardIcon className="text-gold" />{" "}
+            {t(isPremium ? "account.premium" : owned ? "account.courses" : "account.free")}
+          </h2>
+          <p className="mt-1 text-muted">
+            {isPremium
+              ? t(stripe ? "account.premiumBody" : "account.premiumThanks")
+              : owned
+                ? t("account.coursesBody", { courses: owned })
+                : t(stripe ? "account.freeBody" : "app.purchase.soon")}
+          </p>
+          {isPremium && owned && <p className="mt-2 text-sm font-bold text-muted">{t("account.alsoOwned", { courses: owned })}</p>}
+          {!stripe ? null : isPremium ? (
+            <button type="button" onClick={manageBilling} disabled={busy} className="btn btn-ghost mt-4 w-full">
+              {t("account.manageBilling")}
+            </button>
+          ) : (
+            <Link href="/pricing" className="btn btn-gold mt-4 w-full">
+              {t("account.goPremium")}
+            </Link>
+          )}
+          {error && <p className="mt-3 text-sm font-bold text-bad">{error}</p>}
+        </div>
+      )}
 
       {dev && <DevTools />}
 
@@ -127,14 +132,19 @@ export function AccountPanel() {
 /**
  * Deleting the account for good (/api/account/delete): asked once more, then this device's
  * copy of the progress and review cards goes too, so it can't sync into another account.
+ * In the app, an account that signs in with Apple confirms on Apple's sheet too, whose code
+ * lets the server revoke Sign in with Apple (lib/apple-revoke); closing the sheet deletes
+ * nothing, and a sheet that fails doesn't keep the account from going.
  */
 function DeleteAccount() {
-  const { signOut, t } = useApp();
+  const { user, signOut, t } = useApp();
   const router = useRouter();
   const inApp = useInApp();
   const [open, setOpen] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const providers = user?.app_metadata?.providers as string[] | undefined;
+  const apple = inApp && !!providers?.includes("apple") && nativeProviders().includes("apple");
 
   if (!open) {
     return (
@@ -151,10 +161,22 @@ function DeleteAccount() {
   async function remove() {
     setBusy(true);
     setError(null);
+    let appleCode: string | null = null;
+    if (apple) {
+      try {
+        appleCode = await appleCodeNatively();
+        if (appleCode === null) {
+          setBusy(false);
+          return;
+        }
+      } catch (err) {
+        console.error("Apple's sheet failed; deleting without revoking:", err);
+      }
+    }
     const res = await fetch("/api/account/delete", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ confirm: "delete" }),
+      body: JSON.stringify({ confirm: "delete", ...(appleCode ? { appleCode } : {}) }),
     });
     const body = (await res.json().catch(() => ({}))) as { error?: string };
     if (!res.ok) {
@@ -173,6 +195,7 @@ function DeleteAccount() {
     <div className="card p-5">
       <h2 className="text-lg">{t("account.delete.title")}</h2>
       <p className="mt-1 text-muted">{t("account.delete.body")}</p>
+      {apple && <p className="mt-2 text-muted">{t("account.delete.apple")}</p>}
       <div className="mt-4 grid gap-2 sm:grid-cols-2">
         <button type="button" disabled={busy} onClick={() => setOpen(false)} className="btn btn-ghost">
           {t("account.delete.cancel")}

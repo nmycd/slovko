@@ -295,6 +295,10 @@ export const uz: Messages = {
   "ex.mic.signIn": "Gapirish mashqlari uchun tizimga kiring.",
   "ex.mic.tooLong": "Yozuv juda uzun boʻldi. 10 soniyadan oshirmang.",
   "ex.mic.quota": "Bugun gapirish mashqlari dam olmoqda. Ertaga qayta urinib koʻring yoki bu mashqni oʻtkazib yuboring.",
+  "ex.mic.consent": "Yozuvingiz ElevenLabsga yuboriladi",
+  "ex.mic.consentBody": "Nima deganingizni tekshirish uchun Slovko har bir yozuvni ElevenLabsga yuboradi: bu nutqni matnga aylantiradigan xizmat. Slovko yozuvlarni saqlamaydi.",
+  "ex.mic.consentOk": "Ruxsat berish",
+  "ex.mic.consentLater": "Hozir emas",
   "audio.play": "Tinglash: «{text}»",
   "audio.slow": "Sekin tinglash",
 
@@ -435,6 +439,7 @@ export const uz: Messages = {
   "account.delete.open": "Hisobni oʻchirish",
   "account.delete.title": "Hisobingiz oʻchirilsinmi?",
   "account.delete.body": "Hisobingiz va undagi hamma narsa oʻchiriladi: natijalaringiz, takrorlash kartalari va sotib olingan kurslar. Premium obunasi bekor qilinadi. Buni qaytarib boʻlmaydi.",
+  "account.delete.apple": "Apple buni Apple ID bilan tasdiqlashingizni soʻraydi, shunda Slovko Apple orqali kirishingizdan ham foydalanmay qoʻyadi.",
   "account.delete.cancel": "Hisobni saqlab qolish",
   "account.delete.confirm": "Hisobimni oʻchirish",
   "account.language": "Ona tili",

@@ -4,6 +4,7 @@ import type { AuthChangeEvent, SupabaseClient, User } from "@supabase/supabase-j
 import { createContext, useContext, useEffect, useState, useSyncExternalStore } from "react";
 import { enterAccount, inAccount, leaveAccount } from "@/lib/account";
 import { connectAnalytics, disconnectAnalytics, logBacklog } from "@/lib/analytics";
+import { useFreeInApp, useInApp } from "@/lib/app-screens";
 import { isCourseId, type CourseId } from "@/lib/course/courses";
 import { everyoneTests } from "@/lib/env";
 import { defaultLocale, isLocale, translator, type Locale, type Translate } from "@/lib/i18n";
@@ -55,7 +56,7 @@ type AppState = {
   /**
    * Dev mode for lessons: every exercise can be opened and answered again. Set per
    * account as app_metadata.dev in Supabase (only the service role can write it), or for
-   * every signed-in account during the tester phase (`everyoneTests`).
+   * every signed-in account during the tester phase (`everyoneTests`), except in the app.
    */
   dev: boolean;
   /**
@@ -117,10 +118,14 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     document.documentElement.lang = locale;
   }, [locale]);
 
-  // The tester phase gives every signed-in account Premium and dev mode (lib/env).
+  // The tester phase gives every signed-in account Premium, and dev mode outside the app
+  // (lib/env): in the app, App Review is among them and should meet the app as it ships.
+  // While the app is free (APP_IS_FREE), every signed-in account has everything there.
+  const inApp = useInApp();
+  const freeInApp = useFreeInApp() && user !== null;
   const tester = everyoneTests && user !== null;
   const staff = user?.app_metadata?.dev === true;
-  const isPremium = tester || (profile?.is_premium ?? false);
+  const isPremium = tester || freeInApp || (profile?.is_premium ?? false);
   const purchases = { premium: profile?.is_premium ?? false, courses: profile?.courses ?? [] };
 
   const value: AppState = {
@@ -128,10 +133,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     user,
     profile,
     isPremium,
-    premiumKnown: (!supabase || sessionChecked) && (!user || profile !== null),
+    premiumKnown: (!supabase || sessionChecked) && (!user || profile !== null || freeInApp),
     hasCourse: (course) => isPremium || purchases.courses.includes(course),
     purchases,
-    dev: tester || staff,
+    dev: (tester && !inApp) || staff,
     staff,
     authEnabled: Boolean(supabase),
     authKnown: !supabase || sessionChecked,

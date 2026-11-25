@@ -159,6 +159,18 @@ straight to the sender. Until you verify a domain in Resend, mail comes from
 `onboarding@resend.dev` and can only go to the address your Resend account was
 created with. After verifying one, set `CONTACT_FROM_EMAIL`.
 
+### Sign in with Apple (revoking on deletion)
+
+Apple requires an app with Sign in with Apple to revoke it when the account is
+deleted. In the app, deleting an Apple account asks Apple's sheet for a one-time
+code, and `/api/account/delete` trades it for the learner's token and revokes it
+(`src/lib/apple-revoke.ts`). That needs the Sign in with Apple key: set
+`APPLE_KEY_ID` (the key's ID, as in its file name `AuthKey_<key id>.p8`) and
+`APPLE_PRIVATE_KEY` (the file's contents, the `-----BEGIN PRIVATE KEY-----`
+lines included) on the host. Without them the account is still deleted, with a
+log line saying nothing was revoked. The same key makes the site's client secret
+in Supabase (DEBT.md, "Renew Apple's client secret").
+
 ## Known limitations (MVP)
 
 - XP and streak are written by the client, so a determined user can

@@ -26,7 +26,11 @@ type SocialLogin = {
   login(options: {
     provider: NativeProvider;
     options: { scopes: string[]; nonce: string };
-  }): Promise<{ result: { idToken?: string | null } }>;
+  }): Promise<{
+    // Apple's one-time authorization code comes as `accessToken.token` (the plugin's
+    // default, legacy mode, which `initialize` keeps).
+    result: { idToken?: string | null; accessToken?: { token?: string } | null };
+  }>;
 };
 
 const socialLogin = () => nativePlugin<SocialLogin>("SocialLogin");
@@ -42,11 +46,8 @@ export function nativeProviders(): NativeProvider[] {
 
 let ready: Promise<void> | null = null;
 
-/**
- * Signs in through the phone's own sheet. Resolves false when the learner closes it,
- * throws when sign-in fails.
- */
-export async function signInNatively(supabase: SupabaseClient, provider: NativeProvider): Promise<boolean> {
+/** The plugin, set up once per page. */
+async function readyPlugin(): Promise<SocialLogin> {
   const plugin = socialLogin();
   if (!plugin) throw new Error("Native sign-in isn't available");
   ready ??= plugin
@@ -59,6 +60,17 @@ export async function signInNatively(supabase: SupabaseClient, provider: NativeP
       throw error;
     });
   await ready;
+  return plugin;
+}
+
+const cancelled = (error: unknown) => (error as { code?: string }).code === "USER_CANCELLED";
+
+/**
+ * Signs in through the phone's own sheet. Resolves false when the learner closes it,
+ * throws when sign-in fails.
+ */
+export async function signInNatively(supabase: SupabaseClient, provider: NativeProvider): Promise<boolean> {
+  const plugin = await readyPlugin();
 
   // The provider signs the nonce's hash into the token; Supabase hashes the nonce it's
   // given and compares, so a token can't be replayed.
@@ -71,13 +83,34 @@ export async function signInNatively(supabase: SupabaseClient, provider: NativeP
     });
     idToken = result.idToken;
   } catch (error) {
-    if ((error as { code?: string }).code === "USER_CANCELLED") return false;
+    if (cancelled(error)) return false;
     throw error;
   }
   if (!idToken) throw new Error(`No ID token from ${provider}`);
   const { error } = await supabase.auth.signInWithIdToken({ provider, token: idToken, nonce });
   if (error) throw error;
   return true;
+}
+
+/**
+ * Apple's one-time code for this app, from its sheet (the learner confirms with their Apple
+ * ID), for revoking Sign in with Apple when the account is deleted (lib/apple-revoke).
+ * Null when the learner closes the sheet; throws when it fails.
+ */
+export async function appleCodeNatively(): Promise<string | null> {
+  const plugin = await readyPlugin();
+  try {
+    const { result } = await plugin.login({
+      provider: "apple",
+      options: { scopes: [], nonce: await sha256(randomNonce()) },
+    });
+    const code = result.accessToken?.token;
+    if (!code) throw new Error("No authorization code from Apple");
+    return code;
+  } catch (error) {
+    if (cancelled(error)) return null;
+    throw error;
+  }
 }
 
 const hex = (bytes: Uint8Array) => Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");

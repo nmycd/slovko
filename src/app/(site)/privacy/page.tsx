@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = { title: "Privacy policy", alternates: { canonical: "/privacy" } };
 
-const UPDATED = "3 November 2026";
+const UPDATED = "25 November 2026";
 
 // What Slovko keeps and who handles it, from the code (supabase/migrations, ANALYTICS.md,
 // src/app/api). Change it with them: a new table, a new service or a new retention period
@@ -53,8 +53,9 @@ export default function PrivacyPage() {
 
         <h3>Speaking exercises</h3>
         <p>
-          When you record an answer, the recording is sent to ElevenLabs, which turns it into text. We don&apos;t
-          keep the audio. We keep the sentence you were asked to say, the text that was heard, how it was graded,
+          When you record an answer, the recording is sent to ElevenLabs, which turns it into text. Slovko asks
+          you once on each device before the first recording goes; if you don&apos;t allow it, you can skip
+          speaking exercises. We don&apos;t keep the audio. We keep the sentence you were asked to say, the text that was heard, how it was graded,
           the recording&apos;s format, size and loudness, and your browser&apos;s or app&apos;s version string,
           to find where speaking practice goes wrong; and a daily count of your recordings, for the usage limit.
           These stay with your account.

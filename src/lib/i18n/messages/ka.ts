@@ -295,6 +295,10 @@ export const ka: Messages = {
   "ex.mic.signIn": "შედით, რომ ლაპარაკის სავარჯიშოები შეასრულოთ.",
   "ex.mic.tooLong": "ჩანაწერი ძალიან გრძელია. ილაპარაკეთ 10 წამზე ნაკლები.",
   "ex.mic.quota": "ლაპარაკის ვარჯიში დღეისთვის ისვენებს. სცადეთ ხვალ ან გამოტოვეთ ეს სავარჯიშო.",
+  "ex.mic.consent": "თქვენი ჩანაწერი იგზავნება ElevenLabs-ში",
+  "ex.mic.consentBody": "იმის შესამოწმებლად, რა თქვით, Slovko თითოეულ ჩანაწერს უგზავნის ElevenLabs-ს, მეტყველების სერვისს, რომელიც მას ტექსტად აქცევს. Slovko ჩანაწერებს არ ინახავს.",
+  "ex.mic.consentOk": "დაშვება",
+  "ex.mic.consentLater": "ახლა არა",
   "audio.play": "მოსმენა: „{text}“",
   "audio.slow": "ნელა მოსმენა",
 
@@ -435,6 +439,7 @@ export const ka: Messages = {
   "account.delete.open": "ანგარიშის წაშლა",
   "account.delete.title": "წავშალოთ ანგარიში?",
   "account.delete.body": "წაიშლება თქვენი ანგარიში და ყველაფერი, რაც მასშია: პროგრესი, გასამეორებელი ბარათები და ნაყიდი კურსები. Premium გამოწერა გაუქმდება. ამის დაბრუნება შეუძლებელია.",
+  "account.delete.apple": "Apple გთხოვთ, დაადასტუროთ თქვენი Apple ID-ით, რომ Slovko-მ აღარ გამოიყენოს თქვენი Apple-ით შესვლა.",
   "account.delete.cancel": "ანგარიშის შენარჩუნება",
   "account.delete.confirm": "ჩემი ანგარიშის წაშლა",
   "account.language": "მშობლიური ენა",

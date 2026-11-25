@@ -12,8 +12,8 @@ export const isSupabaseConfigured = Boolean(supabaseUrl && supabasePublishableKe
 export const unlockAllLessons = process.env.NEXT_PUBLIC_UNLOCK_ALL_LESSONS === "true";
 
 /**
- * The tester phase (from October 2026): every signed-in account gets dev mode and Premium
- * in the app, without touching its record, so app_metadata.dev keeps marking the real
+ * The tester phase (from October 2026): every signed-in account gets dev mode and Premium,
+ * without touching its record (in the phone app, Premium only: App Review signs in there), so app_metadata.dev keeps marking the real
  * developers (the analytics leave those out, ANALYTICS.md) and is_premium the paying
  * learners. Set to false to end it (DEBT.md, "Before taking real money").
  */

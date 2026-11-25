@@ -287,6 +287,10 @@ export const uk: Messages = {
   "ex.mic.signIn": "Увійдіть, щоб виконувати вправи на вимову.",
   "ex.mic.tooLong": "Запис задовгий. Говоріть не довше 10 секунд.",
   "ex.mic.quota": "На сьогодні вправи на вимову відпочивають. Спробуйте завтра або пропустіть цю.",
+  "ex.mic.consent": "Ваш запис надсилається в ElevenLabs",
+  "ex.mic.consentBody": "Щоб перевірити, що ви сказали, Slovko надсилає кожен запис у ElevenLabs — сервіс розпізнавання мовлення, який перетворює його на текст. Slovko записів не зберігає.",
+  "ex.mic.consentOk": "Дозволити",
+  "ex.mic.consentLater": "Не зараз",
   "audio.play": "Відтворити «{text}»",
   "audio.slow": "Відтворити повільно",
 
@@ -424,6 +428,7 @@ export const uk: Messages = {
   "account.delete.open": "Видалити акаунт",
   "account.delete.title": "Видалити акаунт?",
   "account.delete.body": "Буде видалено ваш акаунт і все, що в ньому: прогрес, картки для повторення та придбані курси. Підписку Premium буде скасовано. Цю дію не можна скасувати.",
+  "account.delete.apple": "Apple попросить підтвердити це вашим Apple ID, щоб Slovko також перестав використовувати ваш вхід через Apple.",
   "account.delete.cancel": "Залишити акаунт",
   "account.delete.confirm": "Видалити мій акаунт",
   "account.language": "Рідна мова",

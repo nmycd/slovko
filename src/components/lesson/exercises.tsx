@@ -12,6 +12,7 @@ import { playSlovak, playTile, stopSlovak, useSlovakPlaying } from "@/lib/audio"
 import { readingLines } from "@/lib/course/cast";
 import { LESSON_TILE_STYLE, readAnswer, readOptionCount, stripMarkup } from "@/lib/course/helpers";
 import { properNames } from "@/lib/course/names";
+import { allowSpeech, speechAllowed, useSpeechConsent } from "@/lib/speech-consent";
 import type { MessageKey } from "@/lib/i18n";
 import type {
   RuleCard,
@@ -1393,9 +1394,15 @@ export function SpeakView({
   locked: boolean;
 }) {
   const { t } = useApp();
+  // Recordings go to ElevenLabs only once the learner has allowed it on this device
+  // (lib/speech-consent): the first press asks.
+  const consented = useSpeechConsent();
+  const [asking, setAsking] = useState(false);
   // The mic stays open while the card waits for an answer, except while Slovak audio plays.
   const playing = useSlovakPlaying();
-  const { recording, finishing, error: micError, level, deviceLabel, start, stop } = useRecorder(!locked && !playing);
+  const { recording, finishing, error: micError, level, deviceLabel, start, stop } = useRecorder(
+    !locked && !playing && consented,
+  );
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<MessageKey | null>(null);
@@ -1404,6 +1411,10 @@ export function SpeakView({
 
   async function record() {
     if (recording) return stop();
+    if (!speechAllowed()) {
+      setAsking(true);
+      return;
+    }
     setError(null);
     setNotice(null);
     stopSlovak();
@@ -1470,15 +1481,40 @@ export function SpeakView({
           <p className="text-muted">{exercise.en}</p>
         </div>
       </div>
-      <button
-        type="button"
-        onClick={record}
-        disabled={locked || busy || finishing}
-        className={`btn btn-ghost h-20 w-full text-lg ${recording ? "!border-bad !text-bad" : ""}`}
-      >
-        <MicIcon size={30} className={recording ? "animate-pulse" : ""} />
-        {t(busy || finishing ? "ex.mic.checking" : recording ? "ex.mic.stop" : "ex.mic.speak")}
-      </button>
+      {asking && !consented && !locked ? (
+        // Before the first recording leaves the device: where it goes, and a yes or a not now
+        // ("Can't speak now" in the footer skips the exercise either way).
+        <div className="rounded-2xl border-[1.5px] border-border-strong p-4">
+          <p className="font-semibold">{t("ex.mic.consent")}</p>
+          <p className="mt-1 text-muted">{t("ex.mic.consentBody")}</p>
+          <div className="mt-4 grid grid-cols-2 gap-2">
+            <button type="button" onClick={() => setAsking(false)} className="btn btn-ghost">
+              {t("ex.mic.consentLater")}
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                allowSpeech();
+                setAsking(false);
+                void record();
+              }}
+              className="btn btn-ok"
+            >
+              {t("ex.mic.consentOk")}
+            </button>
+          </div>
+        </div>
+      ) : (
+        <button
+          type="button"
+          onClick={record}
+          disabled={locked || busy || finishing}
+          className={`btn btn-ghost h-20 w-full text-lg ${recording ? "!border-bad !text-bad" : ""}`}
+        >
+          <MicIcon size={30} className={recording ? "animate-pulse" : ""} />
+          {t(busy || finishing ? "ex.mic.checking" : recording ? "ex.mic.stop" : "ex.mic.speak")}
+        </button>
+      )}
       {recording && (
         <div className="space-y-2">
           <div className="h-3 overflow-hidden rounded-full bg-surface-2" aria-hidden>

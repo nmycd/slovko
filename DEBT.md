@@ -77,15 +77,36 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   fails (the app's doesn't use it). MOBILE.md, "Setting up sign-in", step 4.
 - [ ] **Put the app in the App Store.** It's on TestFlight only (internal
   testers), so the site's "Slovko is better in the app" card says "Coming soon
-  to the App Store". Before submitting, code owes: revoking a Sign in with
-  Apple account's token when it's deleted (guideline 5.1.1(v); deleting the
-  account itself is in Profile since November 2026, see *Tech debt*). The
-  shell opens slovko.eu since 2026-11-05. In App Store Connect → the Slovko app: description,
-  keywords, iPhone screenshots, the support URL (`/contact`) and privacy
-  policy URL (`/privacy`), the age rating questions, the App Privacy answers
-  (email, progress, tester analytics, speaking answers sent to ElevenLabs for
-  text), review notes with a demo account's email and password (everything in
-  the app needs an account), then a TestFlight build → Submit for Review. Once
+  to the App Store". The first version is free (the owner, 2026-11-25): every
+  signed-in account has everything in the app, which sells nothing yet. Done
+  in code on 2026-11-25 for the review: no dev mode in the app except for
+  developer accounts (so a demo account meets the app as it ships, but the
+  owner's own account still shows the Dev badge: don't take screenshots with
+  it), no "coming soon" tab (the driving exam), a yes asked before the first
+  recording goes to ElevenLabs (guideline 5.1.2(i)), Sign in with Apple revoked
+  when an Apple account is deleted in the app (guideline 5.1.1(v)), and iPhone
+  only (no iPad screenshots needed; iPad can come in a later version, never be
+  dropped once in). Left for the owner:
+  - Set `APPLE_KEY_ID` (YSPZ43Z6HW, from the key's file name) and
+    `APPLE_PRIVATE_KEY` (the `.p8` file's contents) on Vercel, production, so
+    deleting an Apple account revokes it (README, "Sign in with Apple").
+  - A demo account for App Review: email and password, confirmed, not a
+    developer account, ideally with a few lessons done.
+  - On a real iPhone, with the build to submit: Sign in with Apple in the app
+    (not tried yet), an email sign-up and its email, a lesson with speaking
+    (the new yes, then the microphone prompt), a start offline, the reminders
+    prompt, and deleting an Apple account (Apple's sheet should come up).
+  - In App Store Connect → the Slovko app: description, keywords, iPhone
+    screenshots (6.9"), the support URL (`/contact`) and privacy policy URL
+    (`/privacy`), category Education, the age rating questions, the App Privacy
+    answers (email and name, user ID, usage data from the answer logs, audio
+    sent to ElevenLabs, purchase history from the web; all linked to the
+    account, none used for tracking), and review notes: the demo account,
+    that everything needs an account, and what's native (Apple and Google
+    sign-in, haptics, reminders, offline lessons, speaking, swipe gestures).
+    Keep exam wording careful: nothing official (test prep notes). Then pick
+    the TestFlight build → Submit for Review.
+  - The shell opens slovko.eu since 2026-11-05. Once
   it's listed, put its link in `STORE_URLS.ios` in `src/lib/platform.ts`. That
   one change makes everything that points at the app lead to it: the phone
   card's "Get the app" button, the App Store badges (under the landing page's
@@ -306,10 +327,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   the owner tried it on a spare account) cancels a Stripe subscription, then
   deletes the user; every table goes with
   it (`on delete cascade`), contact messages keep their text without the
-  account. Not done yet: revoking a Sign in with Apple account's token through
-  Apple's REST API, which guideline 5.1.1(v) also asks for. That needs the
-  authorization code from sign-in kept on the server (Supabase doesn't keep
-  Apple's refresh token) and the Apple client secret. Once the app sells
+  account. In the app, an Apple account's Sign in with Apple is revoked too
+  (since 2026-11-25: Apple's sheet gives a fresh code, src/lib/apple-revoke.ts).
+  On the site it isn't: there's no sheet to ask, and Supabase keeps no Apple
+  token. Doing it there would mean Apple's JS sign-in with a return URL on
+  slovko.eu added to the Services ID, or keeping each sign-in's refresh token
+  on the server (a new table). Once the app sells
   through In-App Purchase, the dialog must also say that Apple subscriptions
   are cancelled in the phone's Settings, not by deleting the account.
 - **Light only.** Dark mode was dropped in the Ivory & Sage redesign, because

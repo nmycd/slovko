@@ -6,11 +6,14 @@ import { useCallback, useEffect, useRef } from "react";
 import { useApp } from "@/components/app-provider";
 import { switchCourse } from "@/components/course-stack";
 import { useInApp } from "@/lib/app-screens";
-import { courses } from "@/lib/course/courses";
+import { courseOpen, courses } from "@/lib/course/courses";
 import type { MessageKey } from "@/lib/i18n";
 
-/** `level`: a CEFR code shown before the label (the label is then its standard name). */
-type Tab = { href: string; label: MessageKey; level?: string; soon?: boolean };
+/**
+ * `level`: a CEFR code shown before the label (the label is then its standard name).
+ * `open`: a course this viewer plays already, launched or not (early access).
+ */
+type Tab = { href: string; label: MessageKey; level?: string; soon?: boolean; open?: boolean };
 
 const others: Tab[] = [
   { href: "/learn/driving", label: "courses.driving", soon: true },
@@ -23,15 +26,23 @@ const others: Tab[] = [
  */
 export function CourseTabs() {
   const pathname = usePathname();
-  const { t } = useApp();
+  const { dev, staff, t } = useApp();
   const inApp = useInApp();
   const list = useRef<HTMLUListElement>(null);
   const tabs: Tab[] = [
     // The courses (lib/course/courses): "soon" until launched, though early access
     // (`Course.earlyAccess`) already plays them.
-    ...courses.map((c) => ({ href: c.path, level: c.level, label: `courses.${c.id}` as const, soon: !c.launched })),
+    ...courses.map((c) => ({
+      href: c.path,
+      level: c.level,
+      label: `courses.${c.id}` as const,
+      soon: !c.launched,
+      open: courseOpen(c, { dev, staff }),
+    })),
     ...others,
-  ];
+    // The app leaves out what isn't there yet (a "coming soon" page is unfinished to App
+    // Review, guideline 2.1), unless this viewer plays it already.
+  ].filter((tab) => !(inApp && tab.soon && !tab.open));
 
   // On a phone the current tab can sit past the right edge: bring it into view.
   useEffect(() => {

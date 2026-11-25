@@ -300,6 +300,10 @@ export const en = {
   "ex.mic.signIn": "Sign in to use speaking exercises.",
   "ex.mic.tooLong": "That recording was too long. Keep it under 10 seconds.",
   "ex.mic.quota": "Speaking practice is resting for today. Try again tomorrow, or skip this one.",
+  "ex.mic.consent": "Your recording goes to ElevenLabs",
+  "ex.mic.consentBody": "To check what you said, Slovko sends each recording to ElevenLabs, a speech service that turns it into text. Slovko doesn't keep the recordings.",
+  "ex.mic.consentOk": "Allow",
+  "ex.mic.consentLater": "Not now",
   "audio.play": "Play “{text}”",
   "audio.slow": "Play slowly",
 
@@ -440,6 +444,7 @@ export const en = {
   "account.delete.open": "Delete account",
   "account.delete.title": "Delete your account?",
   "account.delete.body": "This deletes your account and everything in it: your progress, review cards and any courses you bought. A Premium subscription is cancelled. It can't be undone.",
+  "account.delete.apple": "Apple will ask you to confirm with your Apple ID, so that Slovko also stops using your Sign in with Apple.",
   "account.delete.cancel": "Keep my account",
   "account.delete.confirm": "Delete my account",
   "account.language": "Native language",
