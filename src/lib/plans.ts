@@ -12,6 +12,15 @@ export const plans = {
 export type PlanId = keyof typeof plans;
 
 /**
+ * Whether the website sells (Stripe). Off since 2026-11-30, the owner's choice "App Store
+ * first": Apple is the seller in the app and handles VAT, while selling on the web would make
+ * Slovko the seller, owing EU VAT from the first sale (DEBT.md, "Web sales"). Until then the
+ * website shows the plans and points buyers to the iPhone app, and /api/stripe/checkout
+ * refuses; Stripe's portal and webhook still serve subscriptions made before.
+ */
+export const WEB_SALES = false;
+
+/**
  * One course bought on its own instead of Premium: paid once, kept for good, and it opens
  * everything Premium opens in that course. Stripe finds each course's Price by its lookup
  * key, `course_<id>` (lib/stripe), in test and live mode alike; the App Store will sell

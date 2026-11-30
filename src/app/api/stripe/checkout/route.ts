@@ -1,6 +1,6 @@
 import { courseById, isCourseId, type CourseId } from "@/lib/course/courses";
 import { everyoneTests, siteUrl } from "@/lib/env";
-import { bundleById, forSale, type PlanId } from "@/lib/plans";
+import { bundleById, forSale, WEB_SALES, type PlanId } from "@/lib/plans";
 import { getStripe, oneTimePriceId, priceIdFor } from "@/lib/stripe";
 import { getCurrentUser, getSupabaseAdmin } from "@/lib/supabase/server";
 
@@ -8,7 +8,12 @@ import { getCurrentUser, getSupabaseAdmin } from "@/lib/supabase/server";
 // POST /api/stripe/checkout { course: "a1" | "a2" | "b1" } → { url }: one course, paid once
 // (lib/plans); the webhook grants it.
 // POST /api/stripe/checkout { bundle: "a1-a2" } → { url }: its courses in one payment.
+// While the website doesn't sell (WEB_SALES in lib/plans, "App Store first"), every request
+// is refused: a page left open from before can't start a Stripe payment either.
 export async function POST(request: Request) {
+  if (!WEB_SALES) {
+    return Response.json({ error: "Buying on the website isn't open yet: buy in the Slovko app for iPhone." }, { status: 403 });
+  }
   const stripe = getStripe();
   const admin = getSupabaseAdmin();
   if (!stripe || !admin) {

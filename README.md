@@ -162,8 +162,7 @@ created with. After verifying one, set `CONTACT_FROM_EMAIL`.
 ### RevenueCat (In-App Purchase in the app)
 
 The phone app sells Premium and the courses through Apple's In-App Purchase, by way of
-RevenueCat (MOBILE.md, "Payments"; the setup steps are in DEBT.md, "In-App Purchase
-setup"). `NEXT_PUBLIC_REVENUECAT_IOS_KEY` is RevenueCat's public iOS SDK key (`appl_…`),
+RevenueCat (MOBILE.md, "Payments"; the setup steps are in APP-STORE.md). `NEXT_PUBLIC_REVENUECAT_IOS_KEY` is RevenueCat's public iOS SDK key (`appl_…`),
 read at build time: without it the app sells nothing and says buying is coming soon.
 `REVENUECAT_SECRET_KEY` (a secret API key, `sk_…`) lets the server read an account's
 purchases from RevenueCat after a purchase or restore (`/api/purchases/sync`) and on

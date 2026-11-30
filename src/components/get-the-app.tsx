@@ -5,6 +5,7 @@ import { renderSVG } from "uqr";
 import { useApp } from "@/components/app-provider";
 import { AppleIcon, CloseIcon } from "@/components/icons";
 import { useInApp } from "@/lib/app-screens";
+import type { MessageKey } from "@/lib/i18n";
 import { listedStores, mobileOs, type AppPlatform } from "@/lib/platform";
 import { createStore } from "@/lib/store";
 
@@ -111,14 +112,38 @@ export function GetTheAppSection() {
   );
 }
 
-function GetTheAppBody({ stores }: { stores: Store[] }) {
+/**
+ * Where a website paywall or the pricing page sends a buyer while the website doesn't sell
+ * (WEB_SALES in lib/plans): Premium and the courses are bought in the iPhone app, and open
+ * here too. The App Store's badge, and away from a phone a code to scan.
+ */
+export function BuyInTheApp({ className = "" }: { className?: string }) {
+  const stores = useStores();
+  const hydrated = useSyncExternalStore(noopSubscribe, () => true, () => false);
+  if (!hydrated || !stores.length) return null;
+  return (
+    <div className={`w-full rounded-2xl border border-border p-5 text-left ${className}`}>
+      <GetTheAppBody stores={stores} title="store.appOnly.title" body="store.appOnly.body" />
+    </div>
+  );
+}
+
+function GetTheAppBody({
+  stores,
+  title = "getApp.title",
+  body = "getApp.body",
+}: {
+  stores: Store[];
+  title?: MessageKey;
+  body?: MessageKey;
+}) {
   const { t } = useApp();
   // A code to scan only away from a phone: on one, the store buttons do it.
   const origin = useSyncExternalStore(noopSubscribe, () => (mobileOs() ? null : location.origin), () => null);
   return (
     <>
-      <h2 className="pr-6 text-lg">{t("getApp.title")}</h2>
-      <p className="mt-1 text-muted">{t("getApp.body")}</p>
+      <h2 className="pr-6 text-lg">{t(title)}</h2>
+      <p className="mt-1 text-muted">{t(body)}</p>
       {origin && (
         <div className="mt-4 flex items-center gap-4">
           {/* Our own /get-app, which sends each phone to its store (to the site until then). */}

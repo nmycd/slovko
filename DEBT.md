@@ -72,86 +72,23 @@ changing a Vercel environment variable, redeploy.
 The plan, the decisions (2026-10-27) and what the app does differently:
 [MOBILE.md](MOBILE.md).
 
-- [ ] **Put the app in the App Store.** It's on TestFlight only (internal
-  testers), so the site's "Slovko is better in the app" card says "Coming soon
-  to the App Store". The app sells through In-App Purchase (2026-11-30; the
-  free first version of 2026-11-25 was undone the same week: see *In-App
-  Purchase setup* below, which comes first). Done in code for the review: no
-  dev mode or tester Premium in the app except for developer accounts (so a
-  demo account meets the app and its store as they ship, but the owner's own
-  account still shows the Dev badge: don't take screenshots with it), no "coming soon" tab (the driving exam), a yes asked before the first
-  recording goes to ElevenLabs (guideline 5.1.2(i)), Sign in with Apple revoked
-  when an Apple account is deleted in the app (guideline 5.1.1(v)), and iPhone
-  only (no iPad screenshots needed; iPad can come in a later version, never be
-  dropped once in). Left for the owner:
-  - Shell 7 (In-App Purchase, iPhone only) is uploaded to App Store Connect
-    (2026-11-30, after the owner accepted Apple's updated license agreement):
-    pick it in TestFlight for testing and for the review. A later shell goes
-    up with `npm run app:upload`.
-  - Set `APPLE_KEY_ID` (YSPZ43Z6HW, from the key's file name) and
-    `APPLE_PRIVATE_KEY` (the `.p8` file's contents) on Vercel, production, so
-    deleting an Apple account revokes it (README, "Sign in with Apple").
-  - A demo account for App Review: email and password, confirmed, not a
-    developer account, ideally with a few lessons done. It must not own
-    anything, so the reviewer can buy (Apple's sandbox, free) and restore.
-  - On a real iPhone, with the build to submit: Sign in with Apple in the app
-    (not tried yet), an email sign-up and its email, a lesson with speaking
-    (the new yes, then the microphone prompt), a start offline, the reminders
-    prompt, and deleting an Apple account (Apple's sheet should come up).
-  - In App Store Connect → the Slovko app: description, keywords, iPhone
-    screenshots (6.9"), the support URL (`/contact`) and privacy policy URL
-    (`/privacy`), category Education, the age rating questions, the App Privacy
-    answers (email and name, user ID, usage data from the answer logs, audio
-    sent to ElevenLabs, purchase history; all linked to the account, none
-    used for tracking), and review notes: the demo account, that everything
-    needs an account, where the purchases are (a locked unit's lesson, the
-    pricing page from Profile → Go Premium, "Restore purchases" there and in
-    Profile), and what's native (Apple and Google sign-in, In-App Purchase,
-    haptics, reminders, offline lessons, speaking, swipe gestures).
-    Keep exam wording careful: nothing official (test prep notes). Then pick
-    the TestFlight build → Submit for Review.
-  - The shell opens slovko.eu since 2026-11-05. Once
-  it's listed, put its link in `STORE_URLS.ios` in `src/lib/platform.ts`. That
-  one change makes everything that points at the app lead to it: the phone
-  card's "Get the app" button, the App Store badges (under the landing page's
-  sign-in buttons, and in "Slovko on your phone" in the course path's side
-  column and in Profile, all shown already as "coming soon"), Safari's own
-  banner, `/get-app`, and the "please update" link (MOBILE.md, "Getting the
-  app").
-- [ ] **In-App Purchase setup** (the code is in since 2026-11-30, shell 7: MOBILE.md,
-  "Payments"; nothing sells in the app until these are done):
-  1. App Store Connect → Business (Agreements, Tax, and Banking): the Paid
-     Applications Agreement active, with a bank account and tax forms. Sandbox
-     purchases need it too. Optional: the Small Business Program (Apple keeps
-     15% instead of 30%).
-  2. App Store Connect → Slovko → Monetization → Subscriptions: a group
-     "Slovko Premium" with `com.slovko.app.premium.monthly` (1 month, €9.99)
-     and `com.slovko.app.premium.yearly` (1 year, €99.99; the pricing page
-     says "2 months free", which holds at those prices).
-  3. … → In-App Purchases, type Non-Consumable: `com.slovko.app.course.a1`
-     (€19.99), `com.slovko.app.course.a2` (€39.99), `com.slovko.app.course.b1`
-     (€59.99), `com.slovko.app.bundle.a1a2` (€49.99). Each product, the
-     subscriptions too, needs a display name, a description and a review
-     screenshot (the app's pricing page). The first ones go to review with the
-     app version: add them in the version's "In-App Purchases and
-     Subscriptions" section before submitting.
-  4. RevenueCat: an account and a project "Slovko" with an App Store app
-     (bundle id `com.slovko.app`), its In-App Purchase key (App Store Connect →
-     Users and Access → Integrations → In-App Purchase, a `.p8`, with the
-     issuer id), the products imported. Entitlements are optional (the server
-     goes by product ids). Keep the restore behaviour at "Transfer to new App
-     User ID" (the server follows transfers).
-  5. Vercel, production: `NEXT_PUBLIC_REVENUECAT_IOS_KEY` (RevenueCat →
-     API keys, the public iOS key, `appl_…`; a public key, read at build time,
-     so redeploy after), `REVENUECAT_SECRET_KEY` (a secret API key, `sk_…`),
-     `REVENUECAT_WEBHOOK_AUTH` (a long random value of your own).
-  6. RevenueCat → Integrations → Webhooks: URL
-     `https://slovko.eu/api/revenuecat/webhook`, Authorization header the
-     same value as `REVENUECAT_WEBHOOK_AUTH`; send its test event (answers 200).
-  7. In TestFlight (shell 7, uploaded 2026-11-30), with a Sandbox account (App Store Connect → Users and Access →
-     Sandbox; on the phone, Settings → App Store → Sandbox Account): buy A1,
-     "Restore purchases", subscribe, cancel in Settings, and see each come
-     through (the lesson opens; Profile shows the plan).
+- [ ] **Sell in the app and put it in the App Store** (the owner's "App Store first",
+  2026-11-30). Every step, the six products and the listing's words are in
+  [APP-STORE.md](APP-STORE.md); steps 1–8 are the owner's (Vercel Pro, Apple's
+  Paid Apps agreement, the products, RevenueCat, five settings on Vercel, the
+  webhook, TestFlight, the listing and review notes, submitting), step 9 is
+  code on launch day. Done in code: In-App Purchase through RevenueCat (shell 7,
+  uploaded 2026-11-30; MOBILE.md, "Payments"), the website pointing buyers to
+  the app (`WEB_SALES` off), no dev mode or tester Premium in the app except
+  for developer accounts (the owner's own account still shows the Dev badge:
+  not for screenshots), no "coming soon" tab, a yes before the first recording
+  goes to ElevenLabs (guideline 5.1.2(i)), Sign in with Apple revoked when an
+  Apple account is deleted in the app (5.1.1(v); needs the Apple key on Vercel),
+  and iPhone only (iPad can come later, never be dropped once in). Once it's
+  listed, its link goes in `STORE_URLS.ios` in `src/lib/platform.ts`, which
+  turns on everything that points at the app: the "Get the app" card and
+  badges, the pricing page's "Buy in the Slovko app", Safari's banner,
+  `/get-app` and the "please update" link (MOBILE.md, "Getting the app").
 
 ### Domain and name
 
@@ -261,20 +198,23 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 
 ### Before taking real money
 
-- [ ] **End the tester phase.** Every signed-in account gets dev mode and Premium in
-  the app (`everyoneTests` in `src/lib/env.ts`). Set it to `false` before launch, so
-  Premium again means a subscription and dev mode only the accounts flagged for it.
+- [ ] **End the tester phase** (on launch day, APP-STORE.md step 9). Every account
+  signed in on the website gets dev mode and Premium (`everyoneTests` in
+  `src/lib/env.ts`; not in the app since 2026-11-30). Left on, the website would
+  give away what the app sells. Set it to `false`, so Premium again means a
+  subscription and dev mode only the accounts flagged for it.
   Testers keep what they bought in test mode (the owner, 2026-10-29): their
   `course_entitlements` rows (`livemode = false`) stay valid, nothing to wipe.
-  Still open: a test-mode Premium *subscription*. Once Stripe goes live, the
-  test-mode webhook goes quiet, so its `profiles.is_premium = true` would never
-  end. Decide whether that is a test buy to keep (Premium for good) or to
-  reset at the switch (`subscriptions` rows hold the test ids).
+  Still open: a test-mode Premium *subscription*. Stripe stays in test mode
+  while the website doesn't sell, so it renews there and keeps its Premium; once
+  Stripe goes live, the test-mode webhook goes quiet and its
+  `profiles.is_premium = true` would never end. Decide whether that is a test buy
+  to keep (Premium for good) or to reset (`subscriptions` rows hold the test ids).
 
-- [ ] **Leave Vercel Hobby.** Its terms forbid commercial use, so Stripe stays
-  in test mode there. Move to Vercel Pro (about $20 a month) or a small droplet
-  (about $6 a month, `next start` behind Caddy) before switching on live
-  payments.
+- [ ] **Leave Vercel Hobby.** Its terms forbid commercial use, and selling in the
+  app makes the site commercial too. Move to Vercel Pro (about $20 a month;
+  APP-STORE.md step 1) before the app sells; a small Frankfurt droplet (about $6
+  a month, `next start` behind Caddy) is the cheaper, more work alternative.
 - [x] **Move Supabase and the functions to Frankfurt** (switched 2026-11-30,
   20:22 UTC). The database, sign-in and audio are now in the Supabase project
   `lmscciqhxwtfdyvymios` (eu-central-1), and the functions in `fra1`
@@ -294,6 +234,18 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     (slovko web, then iOS), and slovko web's secret (`GOOGLE_WEB_CLIENT_SECRET`
     in .env.local). Nothing changes in Google Cloud: Google sends learners
     back to slovko.eu, not to Supabase.
+- [ ] **Web sales** (off since 2026-11-30: `WEB_SALES` in `src/lib/plans.ts`; the
+  website shows the plans and points to the app, and `/api/stripe/checkout`
+  refuses). Selling on the web makes Slovko the seller, owing EU VAT from the
+  first sale. Before turning it on, one of: register for EU VAT through the
+  non-Union OSS scheme (as a seller outside the EU: online, in one EU country,
+  no fee as far as checked; quarterly returns, even empty ones, due a month after
+  each quarter; records kept 10 years) and turn on Stripe Tax (0.5% a sale) with
+  prices that include VAT; or move web checkout to a merchant of record (Paddle,
+  Lemon Squeezy, or Stripe's own if offered), which is the seller and handles VAT
+  for roughly 5% a sale. A seller in Slovakia (a person or company there) would
+  fall under other, often lighter, rules for small sellers. Ask an accountant.
+  Then the two items below, and `WEB_SALES = true`.
 - [ ] **Stripe live mode:** live keys and prices, plus a live webhook endpoint
   and its secret, all set on the production host. The single courses need live
   one-time prices with the same lookup keys as in test mode (`course_a1`,

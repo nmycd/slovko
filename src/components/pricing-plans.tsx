@@ -3,6 +3,7 @@
 import { useApp } from "@/components/app-provider";
 import Link from "next/link";
 import { RestorePurchases, useCheckout } from "@/components/checkout";
+import { BuyInTheApp } from "@/components/get-the-app";
 import { CheckIcon, ClipboardIcon, MortarboardIcon } from "@/components/icons";
 import { courseById, courses, type Course, type CourseId } from "@/lib/course/courses";
 import { everyoneTests } from "@/lib/env";
@@ -24,6 +25,8 @@ export function PricingPlans({
   const { user, isPremium, premiumKnown, purchases, dev, staff, authEnabled, t } = useApp();
   // Stripe in a browser, the App Store in the app (its prices in the learner's currency).
   const { store, busy, busyLabel, error, notice, price, bundleInstead, start } = useCheckout();
+  // The website shows the plans but sells nothing while WEB_SALES is off: buyers go to the app.
+  const appOnly = store === "app-only";
   // Staff see the store as a paying learner would, leaving out the tester phase's
   // Premium, so purchases can be tried on the live site (Stripe test mode).
   const premium = staff ? purchases.premium : isPremium;
@@ -65,6 +68,8 @@ export function PricingPlans({
             <p className="btn btn-ghost pointer-events-none w-full gap-2 px-3 text-center text-ok">
               <CheckIcon size={20} className="shrink-0" /> {t(owned ? "pricing.owned" : "pricing.included")}
             </p>
+          ) : appOnly ? (
+            <p className="btn btn-ghost pointer-events-none w-full px-3 text-center text-muted">{t("store.appOnly.short")}</p>
           ) : (
             <button
               type="button"
@@ -122,6 +127,8 @@ export function PricingPlans({
         ))}
       </ul>
 
+      {appOnly && premiumKnown && !premium && <BuyInTheApp className="mt-10" />}
+
       {!premiumKnown ? null : premium ? (
         <p className="mt-10 rounded-2xl bg-ok-soft p-5 text-center font-semibold text-ok-dark">
           {t("pricing.youArePremium")}
@@ -148,14 +155,16 @@ export function PricingPlans({
                   <span className="text-muted"> / {t(plan.per)}</span>
                 </p>
                 <p className="mt-1 text-sm font-bold text-muted">{t(plan.note)}</p>
-                <button
-                  type="button"
-                  disabled={busy !== null || !authEnabled || cost === "…"}
-                  onClick={() => start({ plan: id })}
-                  className={`btn mt-6 ${featured ? "btn-gold" : ""}`}
-                >
-                  {busy === id ? busyLabel : t(user ? "pricing.subscribe" : "pricing.signInToSubscribe")}
-                </button>
+                {!appOnly && (
+                  <button
+                    type="button"
+                    disabled={busy !== null || !authEnabled || cost === "…"}
+                    onClick={() => start({ plan: id })}
+                    className={`btn mt-6 ${featured ? "btn-gold" : ""}`}
+                  >
+                    {busy === id ? busyLabel : t(user ? "pricing.subscribe" : "pricing.signInToSubscribe")}
+                  </button>
+                )}
               </div>
             );
           })}
@@ -200,18 +209,20 @@ export function PricingPlans({
                       <span className="text-muted">{t("pricing.bundle.instead", { price: bundleInstead(bundle)! })}</span>
                     )}
                   </p>
-                  <button
-                    type="button"
-                    disabled={busy !== null || !authEnabled || bundlePrice === "…"}
-                    onClick={() => start({ bundle: bundle.id })}
-                    className="btn btn-gold mt-3 w-full sm:w-auto sm:px-10"
-                  >
-                    {busy === bundle.id
-                      ? busyLabel
-                      : user
-                        ? t("pricing.bundle.buy")
-                        : t("pricing.signInToBuy")}
-                  </button>
+                  {!appOnly && (
+                    <button
+                      type="button"
+                      disabled={busy !== null || !authEnabled || bundlePrice === "…"}
+                      onClick={() => start({ bundle: bundle.id })}
+                      className="btn btn-gold mt-3 w-full sm:w-auto sm:px-10"
+                    >
+                      {busy === bundle.id
+                        ? busyLabel
+                        : user
+                          ? t("pricing.bundle.buy")
+                          : t("pricing.signInToBuy")}
+                    </button>
+                  )}
                 </div>
               )}
             </div>
@@ -222,13 +233,13 @@ export function PricingPlans({
       {notice && <p className="mt-4 text-center font-bold text-muted">{notice}</p>}
       {error && <p className="mt-4 text-center font-bold text-bad">{error}</p>}
       {store === "app-store" && <RestorePurchases className="mt-8" />}
-      {!authEnabled && (
+      {!authEnabled && store === "stripe" && (
         <p className="mt-4 text-center text-sm text-muted">
           {t("pricing.notConfigured")}
         </p>
       )}
       {/* Not translated, like the dev tools on /account. */}
-      {staff && everyoneTests && (
+      {staff && everyoneTests && store === "stripe" && (
         <p className="mt-8 text-center text-sm text-muted">
           Staff view: the store as a paying learner sees it, in Stripe&apos;s test mode (card 4242 4242 4242
           4242). Testers see &ldquo;You&apos;re Premium&rdquo; instead.

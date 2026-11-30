@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState, useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
+import { BuyInTheApp } from "@/components/get-the-app";
 import { useInApp } from "@/lib/app-screens";
 import {
   appStoreAvailable,
@@ -22,6 +23,7 @@ import {
   type Bundle,
   type BundleId,
   type PlanId,
+  WEB_SALES,
 } from "@/lib/plans";
 
 /** What can be bought: Premium on a plan, one course, or a bundle of courses. */
@@ -29,18 +31,19 @@ export type Purchase = { plan: PlanId } | { course: CourseId } | { bundle: Bundl
 
 /**
  * How this page sells: Stripe in a browser, the App Store in an app that can (lib/app-store),
- * or nothing (an app older than shell 7, or the App Store not set up yet), when paywalls
- * say buying in the app is coming soon. Apple wants an app's digital purchases made through
- * its own store, so the app never shows Stripe (MOBILE.md, "Payments").
+ * "app-only" in a browser while the website doesn't sell (WEB_SALES: the plans show, and
+ * point to the iPhone app), or nothing (an app older than shell 7, or the App Store not set
+ * up yet), when paywalls say buying in the app is coming soon. Apple wants an app's digital
+ * purchases made through its own store, so the app never shows Stripe (MOBILE.md, "Payments").
  */
-export type Store = "stripe" | "app-store" | null;
+export type Store = "stripe" | "app-store" | "app-only" | null;
 
 const noopSubscribe = () => () => {};
 
 export function useStore(): Store {
   const inApp = useInApp();
   const appStore = useSyncExternalStore(noopSubscribe, appStoreAvailable, () => false);
-  return !inApp ? "stripe" : appStore ? "app-store" : null;
+  return !inApp ? (WEB_SALES ? "stripe" : "app-only") : appStore ? "app-store" : null;
 }
 
 const keyOf = (what: Purchase) => ("plan" in what ? what.plan : "course" in what ? what.course : what.bundle);
@@ -96,6 +99,7 @@ export function useCheckout() {
       router.push(`/login?next=${encodeURIComponent(window.location.pathname)}`);
       return;
     }
+    if (store === "app-only") return;
     setBusy(keyOf(what));
     setError(null);
     setNotice(null);
@@ -141,6 +145,8 @@ export function UnlockButtons({ course }: { course: CourseId }) {
   const { store, busy, busyLabel, error, notice, price, start } = useCheckout();
   const info = courseById(course);
   if (!store) return <p className="text-center font-semibold text-muted">{t("app.purchase.soon")}</p>;
+  // The website points to the app while it doesn't sell (WEB_SALES).
+  if (store === "app-only") return <BuyInTheApp />;
   const cost = price({ course });
   if (!forSale(info, { dev, staff }) || cost === null) {
     return (
