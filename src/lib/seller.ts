@@ -20,7 +20,7 @@ export type Seller = {
   dic?: string;
   /** IČ DPH, only once registered for VAT. */
   icDph?: string;
-  /** Where the trade is registered, with the entry's number once known. */
+  /** Where the trade is registered, with the entry's number. */
   register: string;
   /** The address learners write to; hello@slovko.eu forwards to the owner. */
   email: string;
@@ -38,8 +38,7 @@ export const SELLER: Seller = {
   name: "Dmytro Drulov",
   address: "Kadnárova 2540/106, 831 06 Bratislava-Rača, Slovakia",
   ico: "55441645",
-  // The entry's number (č. …) is still to add: DEBT.md, "Legal pages".
-  register: "Živnostenský register Okresného úradu Bratislava",
+  register: "Živnostenský register Okresného úradu Bratislava, č. 110-327595",
   email: "hello@slovko.eu",
   phone: "+421 951 928 113",
   supervisor:

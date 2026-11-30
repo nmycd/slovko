@@ -371,13 +371,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     digital *service*, where withdrawing mid-period earns a proportional refund rather than
     the right ending at once; whether the EU's "withdraw here" button (Directive (EU)
     2023/2673, from 19 June 2026) applies once the waiver is ticked; whether the purchase
-    email's link to the terms is enough or they should be attached; the trade register's
-    entry number (§4 of the e-commerce act, 22/2004); and that under Managed Payments the
-    buyer's contract of sale is with Link while Dima provides the course.
-  - The trade register entry's number (`register` in `src/lib/seller.ts`: from Dima's
-    živnostenský list). The supervisory authority's address (SOI's office for the Bratislava
-    region, Bajkalská 21/A) matches SOI's 2019 contract in the government contracts register
-    (crz.gov.sk), checked 2026-11-30.
+    email's link to the terms is enough or they should be attached; and that under Managed
+    Payments the buyer's contract of sale is with Link while Dima provides the course.
+  - Done 2026-11-30: the trade register entry (Okresný úrad Bratislava, č. 110-327595, from
+    Dima) is in `register` in `src/lib/seller.ts`. The supervisory authority's address (SOI's
+    office for the Bratislava region, Bajkalská 21/A) matches SOI's 2019 contract in the
+    government contracts register (crz.gov.sk).
   - The owner's yes to what the terms promise: 30 days' notice and a refund of unused web
     Premium if Slovko closes; Premium withdrawn within 14 days refunded for the unused part;
     30 days' notice before a renewal price changes; the unused part back if a change takes
