@@ -28,8 +28,10 @@ RevenueCat's dashboards. Steps marked **Claude** are code.
    Nothing sells without it, not even in TestFlight. On the way it asks about the EU's
    **Digital Services Act**: Slovko sells in the EU, so pick **"I'm a trader"**. Apple
    then checks and shows an address, a phone number and an email on the EU product page,
-   publicly; they needn't be your private ones (hello@slovko.eu forwards, a separate phone
-   number works if it can take Apple's code, a business address if you have one). "Not a
+   publicly; they needn't be your private ones (hello@slovko.eu once Porkbun forwards it:
+   it has no mail records yet, so set up Porkbun → slovko.eu → Email Forwarding first; a
+   separate phone number works if it can take Apple's code; a business address if you
+   have one). "Not a
    trader" is for apps that earn nothing; a seller who picks it risks the app being taken
    off the EU's App Store.
 3. **Small Business Program** (optional, recommended): developer.apple.com → Programs →
