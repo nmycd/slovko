@@ -226,10 +226,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   `profiles.is_premium = true` would never end. Decide whether that is a test buy
   to keep (Premium for good) or to reset (`subscriptions` rows hold the test ids).
 
-- [ ] **Leave Vercel Hobby.** Its terms forbid commercial use, and selling in the
-  app makes the site commercial too. Move to Vercel Pro (about $20 a month;
-  APP-STORE.md step 1) before the app sells; a small Frankfurt droplet (about $6
-  a month, `next start` behind Caddy) is the cheaper, more work alternative.
+- [x] **Leave Vercel Hobby.** Slovko is on Vercel Pro (the owner, 2026-11-30), whose
+  terms allow commercial use.
 - [x] **Move Supabase and the functions to Frankfurt** (switched 2026-11-30,
   20:22 UTC). The database, sign-in and audio are now in the Supabase project
   `lmscciqhxwtfdyvymios` (eu-central-1), and the functions in `fra1`

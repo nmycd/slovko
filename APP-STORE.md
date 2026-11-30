@@ -22,10 +22,7 @@ RevenueCat's dashboards. Steps marked **Claude** are code.
 
 ## 1. Accounts and agreements (you, once)
 
-1. **Off Vercel Hobby,** whose terms forbid commercial use, before the app sells. Either
-   upgrade to Vercel Pro (Vercel → the team → Settings → Billing, about $20 a month;
-   nothing moves) or move to a small server of your own (about $6 a month, more upkeep).
-   You said in October you'd leave Vercel once Slovko is commercial: your call.
+1. **Vercel Pro** (done: the site is on Pro, which allows commercial use).
 2. **App Store Connect → Business** (Agreements, Tax, and Banking): the Paid Apps
    agreement, a bank account and the tax forms it asks for, until it shows **Active**.
    Nothing sells without it, not even in TestFlight. On the way it asks about the EU's
