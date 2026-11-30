@@ -91,19 +91,19 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   badges, the pricing page's "Buy in the Slovko app", Safari's banner,
   `/get-app` and the "please update" link (MOBILE.md, "Getting the app").
 
-- [ ] **Move the app to Dima's developer account** (later, if sales should be his:
-  the owner's plan of 2026-11-30, once there are customers). Until then the owner is
-  the App Store's seller (APP-STORE.md, "Who sells"). Apple can move only an app that
-  has been released: the owner's account starts the transfer, Dima's accepts within
-  60 days; the app keeps its name, bundle id, reviews and subscribers. Before it:
-  in-app purchase ids must not clash with any in Dima's account; Dima's account needs
-  its own certificates and profiles, its own Sign in with Apple key (then
-  `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY`, Supabase's Apple client secret, and `TEAM_ID`
-  in `src/lib/apple-revoke.ts` change) and the Services ID for the web moved or made
-  again; Sign in with Apple gives each team its own user ids, so Apple sign-ins
-  migrate with Apple's transfer identifiers (by then real users have them).
-  RevenueCat and App Store Connect's keys move to the new team too. Check Apple's
-  "App transfer criteria" page then.
+- [ ] **Set the app up under Dima's developer account** (before launch; the owner's
+  decision of 2026-11-30: APP-STORE.md, "Who sells"). Nothing has been released, so
+  there's no transfer: a new app record under Dima's team, with a new bundle id (for
+  example `eu.slovko.app`; `com.slovko.app` stays with the owner's team), his Team ID in
+  `TEAM_ID` (`src/lib/apple-revoke.ts`) and the Xcode project, a Sign in with Apple
+  capability and key under his team (then `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY`, the Apple
+  client id in `src/lib/native-sign-in.ts`, a new Services ID for the web and Supabase's
+  Apple provider: client ids and secret), a new Google iOS client and URL scheme, new
+  product ids (`appStoreProducts` in `src/lib/plans.ts`), RevenueCat on the new app, and
+  uploads signed for his team (Admin access for the owner, or an App Store Connect key
+  from him). Testers who signed in with Apple get new accounts (Apple's user ids differ
+  per team). Then the owner removes the unreleased "Slovko" from his own App Store
+  Connect, so Dima's record can take the name.
 
 ### Domain and name
 

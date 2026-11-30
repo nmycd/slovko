@@ -6,12 +6,15 @@ first**: at launch only the iPhone app sells (Apple is the seller there and hand
 invoices and refunds), and the website shows the plans but points buyers to the app
 (`WEB_SALES` in `src/lib/plans.ts`). How the code sells: MOBILE.md, "Payments".
 
-**Who sells:** the Apple developer account's holder: the owner, as an individual, at launch
-(the owner's call of 2026-11-30, rather than paying for a second account before there are
-customers). Apple sells to the buyer and handles VAT, invoices and refunds, but the
-account holder is the one Apple pays (their income, for tax), the seller named on the
-store, and the trader whose contact details the EU product page shows. Moving the app to
-Dima's account later: DEBT.md, "Move the app to Dima's developer account".
+**Who sells:** Dima, from his own Apple developer account (the owner's decision later on
+2026-11-30, replacing "the owner at launch"). The account holder is the one Apple pays,
+the seller named on the store and the trader on the EU product page; Apple sells to the
+buyer and handles VAT, invoices and refunds. Dima enrolls, declares himself a trader,
+signs the Paid Apps agreement, gives his bank and tax details and invites the owner as
+Admin (steps sent to him in Russian); the owner and Claude then set the app up again under
+his team: a new app ID, Sign in with Apple, the products, the shell build. The app record
+"Slovko" on the owner's account is removed to free the name. Until then, testers use
+TestFlight from the owner's account, which sells nothing.
 
 Status: the code is in (shell 7, uploaded to App Store Connect on 2026-11-30). Every
 step marked **you** is the owner's: accounts, agreements, money and Apple's and
