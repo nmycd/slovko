@@ -277,26 +277,21 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   starts at once and they lose that right: Stripe Checkout can ask for that
   (`consent_collection` or `custom_text`) once the terms exist. Link them in the footer. Decide on a cookie notice: the
   app only uses its own functional storage today.
-- [ ] **Sign-in limits for launch day.** Two limits are sized for testers
-  (decided 2026-11-30, MIGRATION.md, *Rate limits*):
-  - **Emails.** Resend's free plan sends 100 emails a day (3,000 a month).
-    Past that, sign-up and password-reset emails fail with "The email couldn't
-    be sent". Supabase's email limit is 30 an hour, so one bad hour can't use
-    up the day. Before announcing anything: Resend Pro (no daily cap), then
-    raise Supabase's limit to about 200 an hour.
-  - **Per-IP limits seeing Vercel's address.** Supabase limits sign-ins,
-    email-link checks and token refreshes per IP address. Four of our calls
-    reach it from Vercel, not from the learner's browser, so learners share
-    Vercel's addresses there:
-    - Google sign-in on the site (`/auth/google/callback`);
-    - the email link's button (`/auth/confirm/verify`);
-    - `/auth/callback`;
-    - the proxy's session refresh.
-
-    That's 30 sign-ins and 30 link checks per 5 minutes, and 300 refreshes.
-    Either raise those limits, or send the learner's IP in `Sb-Forwarded-For`.
-    Supabase reads that header only when it's turned on in the project's Auth
-    settings and the call uses the secret key, which these calls don't today.
+- [ ] **Sign-in limits for launch** (decided 2026-11-30; MIGRATION.md, *Rate
+  limits*, has the table).
+  - Done in code: the server's sign-in calls pass on the learner's address
+    (`Sb-Forwarded-For`, with the secret key; `src/lib/supabase/sign-in-key.ts`).
+    Those are Google on the site, `/auth/callback`, email links and the
+    proxy's refresh. A sign-in email Resend refuses as too fast (more than
+    10 a second) is retried once.
+  - Owner:
+    - Resend → Settings → Billing → **Pro** ($20 a month, 50,000 emails, no
+      daily cap; overage billing off unless turned on). The free plan's 100 a
+      day would stop sign-up and reset emails on a busy day.
+    - Then, in **both** Supabase projects (Authentication → Rate Limits):
+      emails **500** an hour, and **IP Address Forwarding** on. Until
+      forwarding is on, every learner shares Vercel's buckets: 30 email links
+      and 150 token calls per 5 minutes.
 
 ### Housekeeping
 

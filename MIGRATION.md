@@ -65,15 +65,23 @@ from DEBT.md.
   and its schema still current (no migration after 0010). In three weeks,
   735 new audio files (26 MB) were added to the old bucket; the next copy
   takes them.
-  - The owner set the Apple provider and the Services ID's new domain and
-    return URL.
-  - Google is on, but with the old project's three Client IDs; the old web
-    client `668612214320-…` still has to go.
-  - Redirect URLs, rate limits (*Rate limits* below) and the Send Email hook
-    are being set.
-- **Next:** finish 1.5. Code checks the settings and adds the hook's secret
-  on Vercel. Then the rehearsal (1.7). Run the copy again just before 2.1; it
-  takes only what's new or changed.
+  - The owner set Apple (the provider, and the Services ID's new domain and
+    return URL), Google (slovko web and iOS), the redirect URLs and the Send
+    Email hook. Its secret is in `.env.migration.local`.
+  - Code checked: Apple, Google and email sign-in are on in the new project.
+  - Launch limits were decided the same day (*Rate limits* below), with Resend
+    Pro. The server's own sign-in calls now pass on the learner's address
+    (`src/lib/supabase/sign-in-key.ts`). Tested against the new project: email
+    links, the proxy's refresh and the redirects all work. Without "IP Address
+    Forwarding", 35 taps from 35 claimed addresses still shared one bucket of
+    30, as on Vercel today.
+- **Next:**
+  - The owner: Resend Pro, then the rate limits and IP Address Forwarding in
+    both projects.
+  - Code: run the 35-address test again with forwarding on (no refusals
+    expected), and, on the owner's word, add the hook's secret on Vercel.
+  - Then the rehearsal (1.7). Run the copy again just before 2.1; it takes
+    only what's new or changed.
 - Where things are:
   - Both projects' values are in `.env.migration.local`, in the worktree of
     the session doing the move (`.claude/worktrees/dreamy-leakey-f79141`).
@@ -217,17 +225,19 @@ Open the old and new dashboards side by side and copy each page:
   `SEND_EMAIL_HOOK_SECRET` to the old secret and the new one, separated by a
   space (step 1.3). The next deploy picks it up. Until then the new project
   can't send email, which is fine while it has no learners.
-- **Rate Limits** (decided 2026-11-30, for testers; DEBT.md, *Sign-in limits
-  for launch day*, says what changes before launch):
+- **Rate Limits** (launch values, decided 2026-11-30; set them on **both**
+  projects, since the old one is live until the switch). Supabase's *Rate
+  limits* page says what each covers:
 
-  | Limit | Old project | New project | Why |
-  | --- | --- | --- | --- |
-  | Sending emails, per hour, the whole project | 20 | 30 | Resend's free plan sends 100 a day, so a higher number lets no more email through. This stops one bad hour of fake sign-ups from using up the day. Applies with the hook too. |
-  | Token refreshes, per IP, 5 min | 150 (default) | 300 | The proxy refreshes sessions from Vercel's addresses, shared by every learner. A refresh needs a valid refresh token, so a higher limit risks little. |
-  | Token verifications, per IP, 5 min | 30 (default) | 30 | Email links are checked from Vercel (`/auth/confirm/verify`), but Resend's 100 a day keeps them well under this. It also guards the 6-digit codes against guessing. |
-  | Sign-ups and sign-ins, per IP, 5 min | 30 (default) | 30 | Password sign-in comes from the learner's own address. Google's comes from Vercel, and 30 is plenty for testers. |
-  | SMS, anonymous, Web3 | defaults | defaults | Unused. |
-  | Minimum interval per user | 60 s | 60 s | Only applies with custom SMTP, which the hook replaces. |
+  | Limit | Set to | Why |
+  | --- | --- | --- |
+  | Sending emails, per hour, the whole project | **500** (was 20) | Raise it only once Resend is on Pro: 50,000 a month, no daily cap, 10 a second. 500 blocks no real launch spike. Fake sign-ups at full speed would need four days to use up the month's emails, time enough to notice. Applies with the hook too. |
+  | IP Address Forwarding (a section on the same page) | **on** | Since 2026-11-30, the server's sign-in calls send the learner's address in `Sb-Forwarded-For`, with the secret key (`src/lib/supabase/sign-in-key.ts`). That covers Google on the site, `/auth/callback`, email links and the proxy's refresh. Without forwarding, Supabase counts them all against Vercel's address, one bucket for everyone. |
+  | Token refreshes (the whole token endpoint: password, refresh, ID-token and PKCE sign-ins), per IP, 5 min | 150 (default) | Counted per learner once forwarding is on. It also bounds password guessing from one address. |
+  | Token verifications (email links), per IP, 5 min | 30 (default) | Per learner too. It also guards the 6-digit codes against guessing. |
+  | Sign-ups and sign-ins (sign-up, reset, resend, OTP), per IP, 5 min | 30 (default) | Made from the learner's own browser. |
+  | SMS, anonymous, Web3 | defaults | Unused. |
+  | Minimum interval per user | 60 s (unchanged) | The dashboard says it applies only with custom SMTP, which the hook replaces. |
 
 - Sessions and JWT expiry, password rules, attack protection: the old
   project's numbers.

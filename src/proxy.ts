@@ -1,7 +1,8 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
-import { canonicalOrigin, isSupabaseConfigured, supabasePublishableKey, supabaseUrl } from "@/lib/env";
+import { canonicalOrigin, isSupabaseConfigured, supabaseUrl } from "@/lib/env";
 import { wholeSiteInShell } from "@/lib/platform";
+import { signInClientOptions } from "@/lib/supabase/sign-in-key";
 
 // Sends page loads on the old vercel.app address to the same page on slovko.eu.
 // Keeps the Supabase auth session fresh: refreshes an expired access token
@@ -15,7 +16,11 @@ export async function proxy(request: NextRequest) {
   if (!isSupabaseConfigured) return NextResponse.next();
 
   let response = NextResponse.next({ request });
-  const supabase = createServerClient(supabaseUrl, supabasePublishableKey, {
+  // Its refreshes count against the learner's address, not Vercel's (sign-in-key.ts). The
+  // client is only used for the session, never for tables.
+  const { key, headers } = signInClientOptions(request.headers);
+  const supabase = createServerClient(supabaseUrl, key, {
+    global: { headers },
     cookies: {
       getAll: () => request.cookies.getAll(),
       setAll: (cookiesToSet) => {

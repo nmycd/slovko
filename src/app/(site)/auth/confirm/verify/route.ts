@@ -1,7 +1,7 @@
 import type { EmailOtpType } from "@supabase/supabase-js";
 import { NextResponse } from "next/server";
 import { safeNext } from "@/lib/redirect";
-import { getSupabaseServer } from "@/lib/supabase/server";
+import { getSupabaseSignIn } from "@/lib/supabase/server";
 
 // POST /auth/confirm/verify, from the button on /auth/confirm: verifies the email's
 // one-time token and signs the learner in, then continues. Unlike /auth/callback's code,
@@ -17,7 +17,7 @@ export async function POST(request: Request) {
   const type = String(form.get("type") ?? "");
   const next = safeNext(String(form.get("next") ?? "") || null);
 
-  const supabase = await getSupabaseServer();
+  const supabase = await getSupabaseSignIn(request);
   if (tokenHash && TYPES.includes(type) && supabase) {
     const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type: type as EmailOtpType });
     // 303: the browser follows with a GET.

@@ -8,7 +8,7 @@ import {
   readGoogleSignIn,
 } from "@/lib/google-web-sign-in";
 import { safeNext } from "@/lib/redirect";
-import { getSupabaseServer } from "@/lib/supabase/server";
+import { getSupabaseSignIn } from "@/lib/supabase/server";
 
 // GET /auth/google/callback?code&state: where Google sends the learner back after
 // "Continue with Google" (auth/google). Checks the state against the
@@ -31,7 +31,7 @@ export async function GET(request: Request) {
 
   const code = url.searchParams.get("code");
   const client = googleWebClient(url.origin);
-  const supabase = await getSupabaseServer();
+  const supabase = await getSupabaseSignIn(request);
   if (!code || !saved || url.searchParams.get("state") !== saved.state || !client || !supabase) {
     console.error(
       `Google sign-in refused: ${url.searchParams.get("error") ?? (!saved ? "no cookie" : !code ? "no code" : "state or setup")}`,

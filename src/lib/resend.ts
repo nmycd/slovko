@@ -44,15 +44,28 @@ export async function sendEmail(email: {
   html?: string;
   reply_to?: string;
 }): Promise<void> {
-  const res = await fetch(API, {
-    method: "POST",
-    headers: {
-      authorization: `Bearer ${process.env.RESEND_API_KEY}`,
-      "content-type": "application/json",
-    },
-    body: JSON.stringify({ ...email, to: [email.to] }),
-    // Supabase gives its hook five seconds.
-    signal: AbortSignal.timeout(4000),
-  });
-  if (!res.ok) throw new Error(`Resend ${res.status}: ${await res.text()}`);
+  // Supabase gives its hook five seconds: Resend gets four of them, retries included.
+  const deadline = Date.now() + 4000;
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(API, {
+      method: "POST",
+      headers: {
+        authorization: `Bearer ${process.env.RESEND_API_KEY}`,
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({ ...email, to: [email.to] }),
+      signal: AbortSignal.timeout(Math.max(deadline - Date.now(), 1)),
+    });
+    if (res.ok) return;
+    const body = await res.text();
+    // More than 10 sends in one second across the team (Resend's rate limit): wait for the
+    // next second and try once more. The quota errors are 429s too (daily_quota_exceeded,
+    // monthly_quota_exceeded), but waiting doesn't help those.
+    const wait = 1000 * Math.min(Number(res.headers.get("retry-after")) || 1, 2);
+    if (attempt === 1 && res.status === 429 && body.includes("rate_limit_exceeded") && deadline - Date.now() > wait + 1000) {
+      await new Promise((resolve) => setTimeout(resolve, wait));
+      continue;
+    }
+    throw new Error(`Resend ${res.status}: ${body}`);
+  }
 }
