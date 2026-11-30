@@ -84,12 +84,10 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   when an Apple account is deleted in the app (guideline 5.1.1(v)), and iPhone
   only (no iPad screenshots needed; iPad can come in a later version, never be
   dropped once in). Left for the owner:
-  - Accept Apple's updated Program License Agreement (developer.apple.com →
-    Account, as the account holder). Until then uploads fail ("PLA Update
-    available", then "No signing certificate iOS Distribution found"); the
-    iPhone-only build archived on 2026-11-25 but couldn't be uploaded. After
-    accepting, `npm run app:upload` sends a build that has every change above
-    (shell 7, with In-App Purchase, since 2026-11-30).
+  - Shell 7 (In-App Purchase, iPhone only) is uploaded to App Store Connect
+    (2026-11-30, after the owner accepted Apple's updated license agreement):
+    pick it in TestFlight for testing and for the review. A later shell goes
+    up with `npm run app:upload`.
   - Set `APPLE_KEY_ID` (YSPZ43Z6HW, from the key's file name) and
     `APPLE_PRIVATE_KEY` (the `.p8` file's contents) on Vercel, production, so
     deleting an Apple account revokes it (README, "Sign in with Apple").
@@ -150,8 +148,7 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   6. RevenueCat → Integrations → Webhooks: URL
      `https://slovko.eu/api/revenuecat/webhook`, Authorization header the
      same value as `REVENUECAT_WEBHOOK_AUTH`; send its test event (answers 200).
-  7. After the license agreement, `npm run app:upload` (shell 7), then in
-     TestFlight with a Sandbox account (App Store Connect → Users and Access →
+  7. In TestFlight (shell 7, uploaded 2026-11-30), with a Sandbox account (App Store Connect → Users and Access →
      Sandbox; on the phone, Settings → App Store → Sandbox Account): buy A1,
      "Restore purchases", subscribe, cancel in Settings, and see each come
      through (the lesson opens; Profile shows the plan).
