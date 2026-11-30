@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { SELLER, sellerLine } from "@/lib/seller";
 
 export const metadata: Metadata = { title: "Privacy policy", alternates: { canonical: "/privacy" } };
 
@@ -20,10 +21,18 @@ export default function PrivacyPage() {
       </p>
 
       <Section title="Who runs Slovko">
-        <p>
-          Slovko is responsible for your data and decides how it&apos;s used. Questions, requests and complaints go
-          through the <Link href="/contact">contact form</Link>; we answer within 30 days.
-        </p>
+        {SELLER ? (
+          <p>
+            {sellerLine(SELLER)} runs Slovko, is responsible for your data and decides how it&apos;s used. Questions,
+            requests and complaints go to <a href={`mailto:${SELLER.email}`}>{SELLER.email}</a> or through the{" "}
+            <Link href="/contact">contact form</Link>; we answer within 30 days.
+          </p>
+        ) : (
+          <p>
+            Slovko is responsible for your data and decides how it&apos;s used. Questions, requests and complaints go
+            through the <Link href="/contact">contact form</Link>; we answer within 30 days.
+          </p>
+        )}
       </Section>
 
       <Section title="What we keep">
@@ -109,6 +118,10 @@ export default function PrivacyPage() {
             <strong>Apple</strong> takes payments in the iPhone app, and <strong>RevenueCat</strong> checks those
             purchases for us: it knows your account&apos;s random ID and what you bought in the app, never your
             name, email or card.
+          </li>
+          <li>
+            <strong>Resend</strong> sends Slovko&apos;s emails: sign-up and password links, and each message from
+            the contact form, to our own inbox.
           </li>
           <li>
             <strong>ElevenLabs</strong> turns speaking answers into text. It also voices the course&apos;s audio,

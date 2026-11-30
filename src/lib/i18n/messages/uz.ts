@@ -11,6 +11,7 @@ export const uz: Messages = {
   "footer.language": "Tilingiz",
   "footer.contact": "Biz bilan bogʻlanish",
   "footer.privacy": "Maxfiylik siyosati",
+  "footer.terms": "Foydalanish shartlari",
   "tabs.learn": "Oʻrganish",
   "tabs.review": "Takrorlash",
   "tabs.practice": "Mashqlar",

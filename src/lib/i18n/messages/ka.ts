@@ -11,6 +11,7 @@ export const ka: Messages = {
   "footer.language": "თქვენი ენა",
   "footer.contact": "დაგვიკავშირდით",
   "footer.privacy": "კონფიდენციალურობის პოლიტიკა",
+  "footer.terms": "გამოყენების პირობები",
   "tabs.learn": "სწავლა",
   "tabs.review": "გამეორება",
   "tabs.practice": "პრაქტიკა",

@@ -9,6 +9,7 @@ export const ru: Messages = {
   "footer.language": "Ваш язык",
   "footer.contact": "Связаться с нами",
   "footer.privacy": "Политика конфиденциальности",
+  "footer.terms": "Условия использования",
   "tabs.learn": "Обучение",
   "tabs.review": "Повторение",
   "tabs.practice": "Практика",

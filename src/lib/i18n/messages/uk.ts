@@ -9,6 +9,7 @@ export const uk: Messages = {
   "footer.language": "Ваша мова",
   "footer.contact": "Зв'язатися з нами",
   "footer.privacy": "Політика конфіденційності",
+  "footer.terms": "Умови використання",
   "tabs.learn": "Навчання",
   "tabs.review": "Повторення",
   "tabs.practice": "Практика",

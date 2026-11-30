@@ -11,6 +11,7 @@ export const en = {
   "footer.language": "Your language",
   "footer.contact": "Contact us",
   "footer.privacy": "Privacy policy",
+  "footer.terms": "Terms of use",
 
   // The app's bottom tabs (MOBILE.md)
   "tabs.learn": "Learn",

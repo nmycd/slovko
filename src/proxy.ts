@@ -84,7 +84,7 @@ function movedAddress(request: NextRequest): URL | null {
 }
 
 /** What a signed-out learner may open in the app: sign-in and its return, and the pages that help. */
-const OPEN_IN_APP = ["/login", "/auth", "/privacy", "/contact"];
+const OPEN_IN_APP = ["/login", "/auth", "/privacy", "/terms", "/contact"];
 
 export const config = {
   matcher: [
