@@ -158,8 +158,13 @@ from DEBT.md.
     - The final dump was deleted (3.5).
     - Latency was measured again (3.1, *Measurements*).
 - **Next:**
-  - 3.2, code, around 2026-12-02: copy the old project's rows from after T0
-    (2026-11-30 20:20:57 UTC) with `on conflict do nothing`.
+  - 3.2, code, around 2026-12-02: `scripts/migrate/copy-late-rows.sh`, first
+    with `--dry-run`. It copies the old project's rows from after T0
+    (2026-11-30 20:20:57 UTC, its default), and running it twice adds
+    nothing. Tested the same evening: there were no late rows yet. A run from
+    2026-11-01 found 726 rows already in the new project and added none. A
+    scheduled task (Claude app → Scheduled, *slovko-eu-late-rows*) runs it on
+    2026-12-02.
   - 3.3, from 2026-12-14, with no rollback by then:
     - The owner deletes the old project and removes its domain and return
       URL from Apple's Services ID.
@@ -168,6 +173,9 @@ from DEBT.md.
       worktree's `.env.migration.local`.
     - After that, the Apple client secret (MAINTENANCE.md) only goes into the
       new project.
+    - A scheduled task (*slovko-eu-old-project*) starts this on 2026-12-14.
+  - The migration's credentials (`.env.migration.local`) are also in the main
+    checkout since 2026-11-30, so the scripts run from there.
 - Where things are:
   - Both projects' values are in `.env.migration.local`, in the worktree of
     the session doing the move (`.claude/worktrees/dreamy-leakey-f79141`).
@@ -468,10 +476,12 @@ the account at the next sign-in.
   file.
 - 3.2 **Code**, after a day or two: tabs left open and apps left in the
   background keep the old page's code, and with it the old project, until
-  they reload. Copy the old project's rows from after T0 into the new one,
-  with `on conflict do nothing`: `answer_events`, `lesson_events`,
-  `problem_reports`, `stt_attempts`, `contact_messages`. Progress and review
-  cards merge from devices.
+  they reload. Copy the old project's rows from after T0 into the new one
+  (`scripts/migrate/copy-late-rows.sh`): `answer_events`, `lesson_events`,
+  `problem_reports`, `stt_attempts`, `contact_messages`. Rows with random ids
+  are skipped when already there; `stt_attempts` gets new ids, matched on
+  user, time and sentence, since both projects number from the same value.
+  Progress and review cards merge from devices.
 - 3.3 **Owner**, after two weeks with no rollback (a Free project with no
   traffic pauses after a week; a paused project can be restored for 90 days):
   - Delete the old project.
