@@ -12,11 +12,19 @@ RevenueCat's dashboards. Steps marked **Claude** are code.
 
 ## 1. Accounts and agreements (you, once)
 
-1. **Vercel Pro.** Vercel → the team → Settings → Billing → upgrade from Hobby, whose
-   terms forbid commercial use (about $20 a month). Nothing moves.
+1. **Off Vercel Hobby,** whose terms forbid commercial use, before the app sells. Either
+   upgrade to Vercel Pro (Vercel → the team → Settings → Billing, about $20 a month;
+   nothing moves) or move to a small server of your own (about $6 a month, more upkeep).
+   You said in October you'd leave Vercel once Slovko is commercial: your call.
 2. **App Store Connect → Business** (Agreements, Tax, and Banking): the Paid Apps
    agreement, a bank account and the tax forms it asks for, until it shows **Active**.
-   Nothing sells without it, not even in TestFlight.
+   Nothing sells without it, not even in TestFlight. On the way it asks about the EU's
+   **Digital Services Act**: Slovko sells in the EU, so pick **"I'm a trader"**. Apple
+   then checks and shows an address, a phone number and an email on the EU product page,
+   publicly; they needn't be your private ones (hello@slovko.eu forwards, a separate phone
+   number works if it can take Apple's code, a business address if you have one). "Not a
+   trader" is for apps that earn nothing; a seller who picks it risks the app being taken
+   off the EU's App Store.
 3. **Small Business Program** (optional, recommended): developer.apple.com → Programs →
    App Store Small Business Program. Apple then keeps 15% instead of 30%.
 4. **RevenueCat:** sign up at revenuecat.com, make a project "Slovko" and add an App
@@ -70,11 +78,19 @@ Vercel → slovko → Settings → Environment Variables, **Production**:
 The first is read when the site is built: redeploy after adding it (or push anything).
 The Apple pair revokes Sign in with Apple when such an account is deleted in the app.
 
+Done 2026-11-30 (Claude, on the owner's word): `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` and
+`REVENUECAT_WEBHOOK_AUTH` (a new random value, also in the main checkout's `.env.local`,
+for step 4). Left: the two RevenueCat keys. Put them in `.env.local` as
+`NEXT_PUBLIC_REVENUECAT_IOS_KEY=` and `REVENUECAT_SECRET_KEY=` and tell Claude, who adds
+them to Vercel and redeploys (secret keys stay out of chats).
+
 ## 4. RevenueCat's webhook (you)
 
 RevenueCat → Integrations → Webhooks → add: URL
 `https://slovko.eu/api/revenuecat/webhook`, Authorization header value exactly the
-`REVENUECAT_WEBHOOK_AUTH` value. Send the test event: it should answer 200.
+`REVENUECAT_WEBHOOK_AUTH` value: copy it from the `REVENUECAT_WEBHOOK_AUTH=` line in
+`~/Developer/slovko/.env.local` (everything after the `=`, starting `Bearer`). Send the
+test event: it should answer 200.
 
 ## 5. Try it in TestFlight (you)
 
