@@ -31,8 +31,9 @@ changing a Vercel environment variable, redeploy.
     the email never reached the inbox or Junk (quarantined or dropped): a new
     domain has no reputation yet. Check again with a Microsoft address in a
     few weeks.
-  - Optional: Porkbun's email forwarding for `hello@slovko.eu`, so replies
-    reach a real inbox (they bounce today).
+  - Done 2026-11-30: Porkbun forwards `hello@slovko.eu` to the owner's inbox
+    (MX `fwd1`/`fwd2.porkbun.com` on slovko.eu; Resend's sending records stay on
+    `send.slovko.eu`). Replies to sign-up emails and Apple's checks reach it.
 - [x] **Sign-up presses and dead links** (2026-11-08). A tester pressed
   "Create account" again and met Supabase's one-email-a-minute limit, in
   English; a later press sent a second email, and Supabase keeps only the
