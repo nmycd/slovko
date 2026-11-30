@@ -283,8 +283,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     with tax included) and VAT as his accountant says: Slovakia's rules for small businesses,
     EU OSS once sales to consumers in other EU countries pass €10,000 a year, the UK from the
     first sale. Not checked with an accountant either way.
-  - **Stripe account:** the existing one (Slovak, never activated, all the test setup) goes
-    to Dima: he joins, becomes its owner and activates it.
+  - **Stripe account:** the existing one goes to Dima: he joins, becomes its owner and
+    activates it. It's the owner's Stripe login (melnyk.eugene.o@gmail.com). The keys in
+    `.env.local`, the test prices and the test webhook are in its sandbox, "slovko sandbox"
+    (`acct_1UQXmnBFKEU0K2zy`, Slovakia, made 2026-10-14), which only ever runs in test mode;
+    live mode is the main account's ("Exit sandbox" in the Dashboard leads there). The sandbox
+    stays for testing, and `npm run stripe:live` copies its prices to the main account.
   - **Withdrawal:** a tick box before Stripe (below). Refunds on request, the owner's call
     each time (2026-10-29). Premium withdrawn within 14 days gets its unused part back (from
     the first terms draft, 06c546a), since a subscription may count as a digital service.
@@ -320,8 +324,9 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     `STRIPE_PRICE_YEARLY`. It reads the test key and writes with `STRIPE_LIVE_SECRET_KEY`.
 
   Steps, in order:
-  1. **Owner:** Stripe → Settings → Team and security → Team: invite Dima as Administrator;
-     once he has joined, make him the account's owner.
+  1. **Owner:** in the main account, not the sandbox ("Exit sandbox" first): Settings →
+     Team and security → Team: invite Dima as Administrator; once he has joined, make him the
+     account's owner.
   2. **Dima:** activate the account: individual / sole proprietor in Slovakia, his IČO,
      address and phone, a bank account, his ID. Public details: business name Slovko, website
      https://slovko.eu, support email hello@slovko.eu, statement descriptor SLOVKO, terms of
