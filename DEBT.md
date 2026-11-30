@@ -241,17 +241,19 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   in test mode there. Move to Vercel Pro (about $20 a month) or a small droplet
   (about $6 a month, `next start` behind Caddy) before switching on live
   payments.
-- [ ] **Move Supabase and the functions to Frankfurt.** The database, sign-in
-  and audio are in Oregon (us-west-2) and the functions in Virginia (`iad1`),
-  while learners are in Slovakia: a browser's request to Supabase takes about
-  210 ms from Bratislava, and would take 30–50 ms from Frankfurt. EU personal
-  data also sits in the US. Supabase can't change a project's region, so it's
-  a new project in eu-central-1 and a migration, with `fra1` for Vercel in the
-  same switch. Everyone is signed out once, and sign-ups pause for about 20
-  minutes. The plan, what moves, the owner's checkpoints, rollback and the
-  measurements: [MIGRATION.md](MIGRATION.md) (2026-11-06; nothing moved yet,
-  waiting for the owner's decision). Leaving Hobby for a droplet instead
-  would mean picking a Frankfurt one.
+- [x] **Move Supabase and the functions to Frankfurt** (switched 2026-11-30,
+  20:22 UTC). The database, sign-in and audio are now in the Supabase project
+  `lmscciqhxwtfdyvymios` (eu-central-1), and the functions in `fra1`
+  (`vercel.json`); before, they were in Oregon and Virginia (`iad1`). From
+  Bratislava, a browser's request to Supabase went from about 210 ms (often
+  570–670) to 36–91 ms, and an audio clip not yet in the CDN from about 410 ms
+  to about 160 ms. Everyone was signed out once, and sign-ups paused for
+  3½ minutes. The plan, the timeline and the measurements are in
+  [MIGRATION.md](MIGRATION.md).
+  - [ ] Still open there: around 2026-12-02, copy the rows the old project
+    took after the switch (3.2). From 2026-12-14, the owner deletes the old
+    project `vjcabyqwiylgclxyjxkj` and its Apple domain and return URL, and
+    code drops its hook secret (3.3).
   - Google sign-in on the new project (Authentication → Sign In / Providers →
     Google): enabled, "Skip nonce checks" off, Client IDs
     `974006441459-attgo9hutkgekuv70mps0pskhghk81kj.apps.googleusercontent.com,974006441459-986e1qk6hmd3pfkm168c9iohl2ecm45b.apps.googleusercontent.com`

@@ -10,8 +10,10 @@ from DEBT.md.
 - **2026-11-06, preparation started.** The owner said go (checkpoint A) and
   made the new project, `lmscciqhxwtfdyvymios`. Its database address is in
   AWS's eu-central-1 range. It runs Postgres 17.11, like the old one.
-- Done: 1.1 to 1.7 (1.5 and 1.7 on 2026-11-30). Checkpoint B was given on
-  2026-11-06.
+- **Switched on 2026-11-30.** slovko.eu runs on `lmscciqhxwtfdyvymios`
+  (eu-central-1), with its functions in `fra1`. Done: 1.1 to 2.7, 3.1, 3.4
+  and 3.5. Open: 3.2 and 3.3 (*Next*, at the end of this section).
+  Checkpoint B was given on 2026-11-06.
 - **What the live project holds** (read-only, 2026-11-06):
   - *Schema:* `public` matches what migrations 0001–0010 build, exactly. A
     `pg_dump --schema-only` of each was compared: 401 lines, 92 tables,
@@ -123,9 +125,49 @@ from DEBT.md.
     `last_sign_in_at` and `updated_at`.
   - The new project now holds the rehearsal's rows on top of the copy. Step
     2.2 clears them. The dump was deleted.
-- **Next:** ✋ C: the owner picks the night and tells testers. Code prepares
-  the switch commit (1.8). Run the copy again just before 2.1; it takes only
-  what's new or changed.
+- **The switch, 2026-11-30.** At ✋ C the owner said go the same evening: the
+  testers are few and know about it. The switch commit (1.8) was 1db6437.
+
+  | UTC | Step |
+  | --- | --- |
+  | 20:18 | Push hold for the other sessions (shared notes, and a message to the one working). Audio top-up: nothing new. |
+  | 20:20:57 | **T0:** the owner turned off sign-ups in the old project (2.1). |
+  | +2 s | Rehearsal rows cleared from the new project (2.2). |
+  | +17 s | Final dump (10 s, 1.0 MB) and restore (7 s). `compare.sh`: all match (2.3, ✋ D). |
+  | 20:22:02 | Vercel: `NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY` (2.4). `SEND_EMAIL_HOOK_SECRET` already held both secrets. |
+  | 20:22:09 | 1db6437 pushed (2.5). Ready about 2 minutes later as `dpl_8x62MvT5XWjwT52gsoKHu8dfeFx2`. |
+
+  - Sign-ups were paused for about 3½ minutes, not the 15–20 planned.
+  - The rollback target was `dpl_C5sG7tRNqK8s3NaHNztAb9EwufJ8` (cd4e800), the
+    last deployment from before.
+  - Checked after 2.5:
+    - slovko.eu serves the new deployment, and `/get-app` and `/api/tts`
+      answer from `::fra1::`.
+    - The page's scripts name only the new project.
+    - Audio plays, and the hook accepts both secrets.
+    - Stripe had no events since T0, so nothing was resent.
+  - The owner's smoke test (2.6) passed: password, Google and Apple sign-in
+    on slovko.eu, and native Apple sign-in in the TestFlight app.
+  - Sign-ups are on in the new project and off in the old one (2.7).
+  - Afterwards:
+    - The push hold was lifted.
+    - This Mac's `.env.local` (main checkout) now points at the new project:
+      the URL, both keys, `SUPABASE_DB_PASSWORD`, and both hook secrets as on
+      Vercel. The old file is `.env.local.before-eu-move`, next to it;
+      delete it at 3.3.
+    - The final dump was deleted (3.5).
+    - Latency was measured again (3.1, *Measurements*).
+- **Next:**
+  - 3.2, code, around 2026-12-02: copy the old project's rows from after T0
+    (2026-11-30 20:20:57 UTC) with `on conflict do nothing`.
+  - 3.3, from 2026-12-14, with no rollback by then:
+    - The owner deletes the old project and removes its domain and return
+      URL from Apple's Services ID.
+    - Code drops the old secret from `SEND_EMAIL_HOOK_SECRET` (Vercel and
+      `.env.local`), and deletes `.env.local.before-eu-move` and this
+      worktree's `.env.migration.local`.
+    - After that, the Apple client secret (MAINTENANCE.md) only goes into the
+      new project.
 - Where things are:
   - Both projects' values are in `.env.migration.local`, in the worktree of
     the session doing the move (`.claude/worktrees/dreamy-leakey-f79141`).
@@ -486,6 +528,19 @@ over two to three passes.
 
 The "after" column in *Why* is today's time minus the round trips the move
 removes, estimated, not measured. Step 3.1 measures it.
+
+**After the switch** (3.1, 2026-11-30, about 21:00 UTC; four Bratislava probes
+on four networks, the second of two passes):
+
+| Path | Before | After |
+| --- | --- | --- |
+| Slovakia → `<ref>.supabase.co/storage/v1/version`, time to first byte | 192–232 ms; 566–669 ms in 8 of 19 | **36–91 ms**. The old project at the same moment: 202–556 ms. |
+| Slovakia → `slovko.eu/get-app` (a function, now `fra1`) | 158–243 ms | **69–131 ms** |
+| Slovakia → `slovko.eu/api/tts`, a CDN miss | 345–817 ms | **142–173 ms** |
+| Slovakia → `slovko.eu/api/tts`, a CDN hit | 47–72 ms | 24–83 ms (the CDN, unchanged) |
+
+The first pass, minutes after the deployment, took 0.4–1.6 s for the function
+routes: cold starts, which every deploy brings (memory note *vercel-deploy*).
 
 Seen in passing: the first round of `/api/tts` from four Slovak probes at once
 took **7.0–8.5 s**, when the function hadn't run for a while. The region
