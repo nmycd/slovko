@@ -43,6 +43,42 @@ export function bundleById(id: string): Bundle | undefined {
   return bundles.find((b) => b.id === id);
 }
 
+/**
+ * What the App Store sells (MOBILE.md, "Payments"): Premium as an auto-renewing
+ * subscription (one subscription group, monthly and yearly), each course and the bundle as a
+ * non-consumable product. The ids are App Store Connect's, which RevenueCat reads too; the
+ * prices are set there (Apple's price points nearest the web's), and the app shows them as
+ * the App Store gives them, in the learner's own currency.
+ */
+export const appStoreProducts = {
+  plans: { monthly: "com.slovko.app.premium.monthly", yearly: "com.slovko.app.premium.yearly" },
+  courses: { a1: "com.slovko.app.course.a1", a2: "com.slovko.app.course.a2", b1: "com.slovko.app.course.b1" },
+  bundles: { "a1-a2": "com.slovko.app.bundle.a1a2" },
+} as const satisfies {
+  plans: Record<PlanId, string>;
+  courses: Record<CourseId, string>;
+  bundles: Record<BundleId, string>;
+};
+
+/** Every App Store product id, for loading their prices. */
+export const appStoreProductIds: string[] = [
+  ...Object.values(appStoreProducts.plans),
+  ...Object.values(appStoreProducts.courses),
+  ...Object.values(appStoreProducts.bundles),
+];
+
+/** The courses an App Store product opens for good (none for Premium's subscriptions). */
+export function coursesOfProduct(productId: string): CourseId[] {
+  const single = (Object.entries(appStoreProducts.courses) as [CourseId, string][]).find(([, id]) => id === productId);
+  if (single) return [single[0]];
+  const bundle = (Object.entries(appStoreProducts.bundles) as [BundleId, string][]).find(([, id]) => id === productId);
+  return bundle ? [...bundleById(bundle[0])!.courses] : [];
+}
+
+/** Whether an App Store product is one of Premium's subscriptions. */
+export const isPremiumProduct = (productId: string) =>
+  (Object.values(appStoreProducts.plans) as string[]).includes(productId);
+
 /** What Premium gives a viewer: A1's later units, every later course they can open, and the rest. */
 export function premiumPerks(viewer: Viewer, exams = false): { key: MessageKey; vars?: Record<string, string> }[] {
   return [

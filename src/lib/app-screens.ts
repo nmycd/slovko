@@ -18,23 +18,10 @@ export function useInApp(): boolean {
 }
 
 /**
- * The app's first version is free (the owner, 2026-11-25; MOBILE.md, "Payments"): until it
- * sells through In-App Purchase, every signed-in account there has everything Premium
- * opens (app-provider), and the app shows no plan, price or paywall. Set it to false when
- * In-App Purchase comes in.
- */
-export const APP_IS_FREE = true;
-
-/** Whether this page is in the app while the app is free (APP_IS_FREE): false while server-rendering and hydrating. */
-export function useFreeInApp(): boolean {
-  return useInApp() && APP_IS_FREE;
-}
-
-/**
  * Whether this page may sell through Stripe: never in the app, where Apple (and later
  * Google Play) want digital purchases made through their own stores (MOBILE.md,
- * "Payments"). Until the app sells through In-App Purchase, its paywalls only say that
- * buying in the app is coming soon: no price, button or link.
+ * "Payments"); there it sells through In-App Purchase instead (lib/app-store, useStore in
+ * components/checkout).
  */
 export function useStripeShown(): boolean {
   return !useInApp();

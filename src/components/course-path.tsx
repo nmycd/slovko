@@ -21,7 +21,7 @@ import {
 import { courseById, type Course, type CourseId } from "@/lib/course/courses";
 import { isRequiredLesson } from "@/lib/course/helpers";
 import type { LessonKind, UnitOutline } from "@/lib/course/types";
-import { useStripeShown } from "@/lib/app-screens";
+import { useStore } from "@/components/checkout";
 import { unlockAllLessons } from "@/lib/env";
 import { clockStore } from "@/lib/progress-store";
 import { isNew } from "@/lib/review/schedule";
@@ -293,7 +293,8 @@ function ExamsSection({
   dev: boolean;
   t: Translate;
 }) {
-  const stripe = useStripeShown();
+  // Whether this page sells: Stripe, or the App Store in the app (components/checkout).
+  const selling = useStore() !== null;
   const shown = exams.filter((e) => dev || (!e.draft && !e.experiment));
   if (!shown.length) return null;
   const closed = !dev && !unlocked;
@@ -323,7 +324,7 @@ function ExamsSection({
                   {e.title}
                 </span>
                 <span className="block text-sm text-muted">
-                  {locked && !stripe
+                  {locked && !selling
                     ? t("app.purchase.soon")
                     : e.parts
                       ? t("path.exams.meta", { parts: e.parts, minutes: e.minutes, points: e.points })
@@ -344,7 +345,7 @@ function ExamsSection({
           );
           return (
             <li key={e.id}>
-              {locked && !stripe ? (
+              {locked && !selling ? (
                 <div className="card flex items-center gap-4 p-4">{row}</div>
               ) : (
                 <Link href={`/test/${e.id}`} className="card flex items-center gap-4 p-4 transition-colors hover:bg-surface">
@@ -477,7 +478,8 @@ function UnitSection({
   const folded = !open;
   const listId = `${unit.id}-lessons`;
   const section = useRef<HTMLElement>(null);
-  const stripe = useStripeShown();
+  // Whether this page sells: Stripe, or the App Store in the app (components/checkout).
+  const selling = useStore() !== null;
   // A unit opened in full can run long: the rail along its left edge goes back to its banner.
   const toTop = () => {
     const el = section.current;
@@ -539,8 +541,8 @@ function UnitSection({
             <p className="text-sm">{t("path.topics", { topics: unit.topics.join(", ") })}</p>
           </div>
         </div>
-      ) : premiumLocked && !stripe ? (
-        // The app sells nothing yet (lib/app-screens): the unit is only marked locked.
+      ) : premiumLocked && !selling ? (
+        // An app that can't sell yet (an older shell, or the App Store not set up): only marked locked.
         <div className="mt-6 flex items-center gap-3 rounded-2xl border border-border p-5">
           <MortarboardIcon className="shrink-0 text-gold" />
           <div>

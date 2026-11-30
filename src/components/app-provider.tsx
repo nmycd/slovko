@@ -4,7 +4,8 @@ import type { AuthChangeEvent, SupabaseClient, User } from "@supabase/supabase-j
 import { createContext, useContext, useEffect, useState, useSyncExternalStore } from "react";
 import { enterAccount, inAccount, leaveAccount } from "@/lib/account";
 import { connectAnalytics, disconnectAnalytics, logBacklog } from "@/lib/analytics";
-import { useFreeInApp, useInApp } from "@/lib/app-screens";
+import { useInApp } from "@/lib/app-screens";
+import { connectAppStore } from "@/lib/app-store";
 import { isCourseId, type CourseId } from "@/lib/course/courses";
 import { everyoneTests } from "@/lib/env";
 import { defaultLocale, isLocale, translator, type Locale, type Translate } from "@/lib/i18n";
@@ -27,8 +28,11 @@ import { getSupabaseBrowser } from "@/lib/supabase/client";
 // the device so guests can play right away. When signed in, it is merged with
 // the account on login, and every change is written to Supabase.
 
-/** `courses`: the courses the account bought on their own and still has (not refunded). */
-type Profile = { is_premium: boolean; display_name: string | null; courses: CourseId[] };
+/**
+ * `courses`: the courses the account bought on their own and still has (not refunded).
+ * `appStore`: its Premium is an App Store subscription (managed there, not in Stripe's portal).
+ */
+type Profile = { is_premium: boolean; display_name: string | null; courses: CourseId[]; appStore: boolean };
 
 type AppState = {
   /** False during prerender and hydration; true once device state is available. */
@@ -118,14 +122,20 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     document.documentElement.lang = locale;
   }, [locale]);
 
-  // The tester phase gives every signed-in account Premium, and dev mode outside the app
-  // (lib/env): in the app, App Review is among them and should meet the app as it ships.
-  // While the app is free (APP_IS_FREE), every signed-in account has everything there.
+  // The tester phase gives every signed-in account Premium and dev mode outside the app
+  // (lib/env). In the app App Review signs in too, and should meet the app as it ships:
+  // the store and its In-App Purchases (TestFlight testers buy there for free, in Apple's
+  // sandbox).
   const inApp = useInApp();
-  const freeInApp = useFreeInApp() && user !== null;
-  const tester = everyoneTests && user !== null;
+  const tester = everyoneTests && user !== null && !inApp;
   const staff = user?.app_metadata?.dev === true;
-  const isPremium = tester || freeInApp || (profile?.is_premium ?? false);
+  const isPremium = tester || (profile?.is_premium ?? false);
+
+  // The App Store's purchases belong to the account signed in (lib/app-store; the app only).
+  const userId = user?.id ?? null;
+  useEffect(() => {
+    if (inApp) void connectAppStore(userId);
+  }, [inApp, userId]);
   const purchases = { premium: profile?.is_premium ?? false, courses: profile?.courses ?? [] };
 
   const value: AppState = {
@@ -133,10 +143,10 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     user,
     profile,
     isPremium,
-    premiumKnown: (!supabase || sessionChecked) && (!user || profile !== null || freeInApp),
+    premiumKnown: (!supabase || sessionChecked) && (!user || profile !== null),
     hasCourse: (course) => isPremium || purchases.courses.includes(course),
     purchases,
-    dev: (tester && !inApp) || staff,
+    dev: tester || staff,
     staff,
     authEnabled: Boolean(supabase),
     authKnown: !supabase || sessionChecked,
@@ -168,12 +178,13 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     async refreshProfile() {
       if (!supabase || !user) return;
       const userId = user.id;
-      const [{ data }, courses] = await Promise.all([
+      const [{ data }, courses, appStore] = await Promise.all([
         supabase.from("profiles").select("is_premium, display_name").eq("id", userId).single(),
         ownedCourses(supabase),
+        appStoreSubscribed(supabase),
       ]);
       // Not once that account has signed out: it would show as the next one's.
-      if (data && inAccount(userId)) setProfile({ ...data, courses });
+      if (data && inAccount(userId)) setProfile({ ...data, courses, appStore });
     },
     async signOut() {
       // This device only: Supabase's default signs the account out everywhere, so signing
@@ -229,10 +240,14 @@ function followSession(
 async function loadAccount(supabase: SupabaseClient, userId: string, setProfile: (profile: Profile) => void) {
   if (!inAccount(userId)) return;
   connectAnalytics(supabase, userId);
-  const [profile, courses] = await Promise.all([mergeAccountProgress(supabase, userId), ownedCourses(supabase)]);
+  const [profile, courses, appStore] = await Promise.all([
+    mergeAccountProgress(supabase, userId),
+    ownedCourses(supabase),
+    appStoreSubscribed(supabase),
+  ]);
   if (!inAccount(userId)) return;
   // Fall back to a free profile so nothing waits forever if the row is missing.
-  setProfile({ is_premium: false, display_name: null, ...profile, courses });
+  setProfile({ is_premium: false, display_name: null, ...profile, courses, appStore });
   await syncLocale(supabase, userId, profile?.native_language);
   if (!inAccount(userId)) return;
   // The day's backlog is counted once the account's cards are in: not by a run that a
@@ -261,11 +276,21 @@ async function ownedCourses(supabase: SupabaseClient): Promise<CourseId[]> {
   return [...new Set((data ?? []).map((r) => r.course as string))].filter(isCourseId);
 }
 
+/**
+ * Whether the account has a running App Store subscription: its rows in `subscriptions`
+ * (its own only, by RLS) that the App Store sync wrote, `apple:` ids (lib/app-store-sync).
+ */
+async function appStoreSubscribed(supabase: SupabaseClient): Promise<boolean> {
+  const { data, error } = await supabase.from("subscriptions").select("id, status").like("id", "apple:%");
+  if (error) console.error("Loading subscriptions failed:", error.message);
+  return (data ?? []).some((r) => r.status === "active" || r.status === "trialing");
+}
+
 /** Loads the account's progress, merges it into the device's, and writes the result back. */
 async function mergeAccountProgress(
   supabase: SupabaseClient,
   userId: string,
-): Promise<(Omit<Profile, "courses"> & { native_language: string | null }) | null> {
+): Promise<(Omit<Profile, "courses" | "appStore"> & { native_language: string | null }) | null> {
   const [{ data: remote }, { data: rows }] = await Promise.all([
     supabase
       .from("profiles")

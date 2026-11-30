@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import type Stripe from "stripe";
+import { isAppleSubscription } from "@/lib/app-store-sync";
 import { revokeAppleSignIn } from "@/lib/apple-revoke";
 import { getStripe } from "@/lib/stripe";
 import { getCurrentUser, getSupabaseAdmin } from "@/lib/supabase/server";
@@ -25,7 +26,9 @@ export async function POST(request: Request) {
 
   const { data: subs, error } = await admin.from("subscriptions").select("id, status").eq("user_id", user.id);
   if (error) return NextResponse.json({ error: error.message }, { status: 500 });
-  const running = (subs ?? []).filter((s) => !ENDED.includes(s.status as string));
+  // Stripe's, which we can cancel; an App Store subscription only its owner can, in the App
+  // Store (Profile's delete card says so).
+  const running = (subs ?? []).filter((s) => !ENDED.includes(s.status as string) && !isAppleSubscription(s.id as string));
   if (running.length > 0) {
     const stripe = getStripe();
     if (!stripe) return NextResponse.json({ error: "Payments aren't configured" }, { status: 500 });

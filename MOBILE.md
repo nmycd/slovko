@@ -36,7 +36,7 @@ Google and Apple, and audio and the microphone without the browser's limits.
 
 | File | What |
 | --- | --- |
-| [capacitor.config.ts](capacitor.config.ts) | The app id (`com.slovko.app`), the site (`server.url`, its origin only) and the page the app opens on (`appStartPath`, `/learn`), the shell's version in the user agent (`SlovkoApp/6`), the error page, the sign-in plugin's providers, no insets of iOS's own (`contentInset: "never"`, see Safe areas) |
+| [capacitor.config.ts](capacitor.config.ts) | The app id (`com.slovko.app`), the site (`server.url`, its origin only) and the page the app opens on (`appStartPath`, `/learn`), the shell's version in the user agent (`SlovkoApp/7`), the error page, the sign-in plugin's providers, no insets of iOS's own (`contentInset: "never"`, see Safe areas) |
 | `ios/` | The Xcode project (Capacitor 8, Swift Package Manager, iOS 15 and up, iPhone only since 2026-11-25, signed by team `R4SQ9339PH`; iPads run it as an iPhone app, and iPad support can be added in a later version but not taken back once released). `ios/App/App/Info.plist` holds the app's name, the microphone prompt, App-Bound Domains, light mode, portrait on iPhone and Google's URL scheme; `App.entitlements` Sign in with Apple; `AppViewController.swift` is Capacitor's web view plus the catch for taps while the page glides (see Differences), which `SceneDelegate.swift` puts on screen. It needs Xcode 26 or later: Capacitor 8's core is built by Swift 6.2, which older Xcodes can't read |
 | `mobile/www/` | The shell's own files, made by `npm run app:sync` (git-ignored): `offline.html`, pointed back at the site, and a copy at the start path (`learn/index.html`), which Capacitor checks for before opening the site there |
 | [scripts/app-sync.ts](scripts/app-sync.ts) | Writes `mobile/www`, then `cap sync ios` copies the config into the Xcode project |
@@ -104,7 +104,7 @@ Review. Xcode numbers each upload's build itself; for a new version, raise
 3. **Old shells keep working.** A web deploy reaches shells built months ago.
    Before any native call, the web code checks `hasPlugin("…")` and falls
    back to the web's way without it. The shell adds its version to the user
-   agent (`SlovkoApp/6` now; raise the number with every shell release that
+   agent (`SlovkoApp/7` now; raise the number with every shell release that
    adds a plugin or a permission, or changes how pages are laid out or loaded). A
    shell older than `MIN_SHELL` in `platform.ts` shows "please update" in the
    learner's language instead of the app
@@ -128,7 +128,7 @@ simulator (October 2026), not yet checked on a phone; "planned" isn't built.
 | **Installing** | Add to Home Screen: the manifest ([manifest.ts](src/app/manifest.ts)), icons and Safari launch screens (`npm run app:assets`) | From the App Store; the same icon and launch screen, drawn by the same script | Site live; in the shell |
 | **Getting the app** | On a phone or tablet whose system has the app (iOS now; Android once it has a store page), once per device, on the first page that isn't the landing page: "Slovko is better in the app", with "Coming soon to the App Store" until the app is listed and a button to it after ([app-nudge.tsx](src/components/app-nudge.tsx), `mobileOs` in [platform.ts](src/lib/platform.ts)). Under the landing page's sign-in buttons, "Also on [ App Store]"; "Slovko on your phone" at the end of the course path's side column (closed once, gone on that device) and in Profile (always), with a QR code away from phones and a button per store ([get-the-app.tsx](src/components/get-the-app.tsx)). All three show already, as they will once the app is listed, with an App Store badge that leads nowhere (a "not allowed" cursor, "Coming soon" on hover). The QR leads to `/get-app`, which sends each phone to its store and anything else, or any phone until then, to the site ([route.ts](src/app/get-app/route.ts)). Once it's listed, also Safari's own banner on iPhones and iPads (`itunes` in the root layout's metadata). The link in `STORE_URLS` in platform.ts turns the badges into links and the banner on, and "please update" uses it too | None | Live, the store badges without a link until the app is listed (checked with a stand-in link) |
 | **Offline** | Pages, pictures and audio a learner has opened are kept ([sw.js](public/sw.js), see [Offline](#offline)) | The same service worker, which WKWebView runs only for App-Bound Domains (`WKAppBoundDomains` in Info.plist); when the site can't load at all, the shell shows its own copy of `offline.html` | Site live; in the shell (a lesson reopens with the server down; a fresh install offline gets the shell's page) |
-| **Payments** | Stripe Checkout: Premium (a subscription) on /pricing, and single courses paid once (A1 €19.99, A2 €39.99, B1 €59.99, or A1 and A2 together for €49.99) on /pricing, a locked lesson's paywall, locked grammar and the path's side card ([checkout.tsx](src/components/checkout.tsx)), and a locked model test's link to /pricing; the customer portal on /account | In-App Purchase through RevenueCat: Premium as an auto-renewing subscription, each course as a non-consumable product (see [Single courses in the App Store](#single-courses-in-the-app-store)). RevenueCat's webhook calls our server, which sets `profiles.is_premium` or writes the course's row in `course_entitlements` as the Stripe webhook does. Premium and courses bought on the web work in the app (guideline 3.1.3(b)). Until then the app sells nothing: no Stripe button, price, pricing link or billing portal, and no "buy it once" wording (`useStripeShown` in [app-screens.ts](src/lib/app-screens.ts)). And it's free (the owner, 2026-11-25, for the first App Store version): every signed-in account has everything Premium opens there, so no paywall, lock or "Buying in the app is coming soon" comes up, and Profile has no plan card (`APP_IS_FREE` in app-screens.ts, read by app-provider.tsx). The "coming soon" wording stays for a shell with `APP_IS_FREE` off and In-App Purchase not in yet | Web live (single courses since October 2026); in the app, Stripe hidden (November 2026), In-App Purchase planned (RevenueCat, see Decisions) |
+| **Payments** | Stripe Checkout: Premium (a subscription) on /pricing, and single courses paid once (A1 €19.99, A2 €39.99, B1 €59.99, or A1 and A2 together for €49.99) on /pricing, a locked lesson's paywall, locked grammar and the path's side card ([checkout.tsx](src/components/checkout.tsx)), and a locked model test's link to /pricing; the customer portal on /account | In-App Purchase through RevenueCat (shell 7 and up, [app-store.ts](src/lib/app-store.ts)): Premium as an auto-renewing subscription (monthly, yearly), each course and the A1 + A2 bundle as a non-consumable product (ids in `appStoreProducts`, [plans.ts](src/lib/plans.ts); see [Single courses in the App Store](#single-courses-in-the-app-store)). The same paywalls, pricing page and Profile, with the App Store's own prices in the learner's currency, Apple's purchase sheet, "Restore purchases" (pricing page, Profile), the subscription terms with Terms of Use (Apple's standard licence) and privacy links next to the plans, and "Manage subscription" (the App Store's page) in Profile. After a purchase or restore the server asks RevenueCat what the account owns and writes it where Stripe's purchases go (`/api/purchases/sync`, [app-store-sync.ts](src/lib/app-store-sync.ts)): `subscriptions` rows with `apple:` ids for Premium, which `profiles.is_premium` counts with Stripe's, and `course_entitlements` rows with source `apple`; RevenueCat's webhook (`/api/revenuecat/webhook`) does the same on renewals, expiry, refunds and transfers. Sandbox purchases (TestFlight, App Review) count, as Stripe's test mode does. The tester phase's Premium and dev mode don't apply in the app, so App Review meets the store. Premium and courses bought on the web work in the app (guideline 3.1.3(b)); the app never shows Stripe (`useStripeShown` in [app-screens.ts](src/lib/app-screens.ts)). An older shell, or the app without RevenueCat's key, or App Store Connect without the products, sells nothing and says "Buying in the app is coming soon" (`useStore` in [checkout.tsx](src/components/checkout.tsx)) | Web live (single courses since October 2026). In the app: written 2026-11-30 (shell 7); the plugin checked in the simulator against a stand-in key (it sets up, reaches RevenueCat and StoreKit; no products yet), the server's sync against stand-ins for RevenueCat and the database. No real purchase yet: waits for the owner's RevenueCat and App Store Connect setup (DEBT.md) |
 | **Sign-in** | Email and password; Apple through Supabase's redirect; Google through the site's own redirect (`/auth/google`, so Google's screen names Slovko) | Google refuses its sign-in page inside web views, so the app asks the phone: Sign in with Apple (required beside Google, guideline 4.8), and Google once its iOS client exists ([native-sign-in.ts](src/lib/native-sign-in.ts), the shell's SocialLogin plugin). The ID token goes to `supabase.auth.signInWithIdToken` with a hashed nonce. The web's Google button is hidden in the app; a shell without the plugin offers email only. Email and password work as on the site | In the shell: in the simulator, Apple's sheet opens (asking for an Apple ID, which the simulator lacks) and Google's sign-in page opens for "slovko"; nobody has signed in through it yet |
 | **Email links** (confirm, reset) | Open the site: `/auth/confirm` asks for one tap, then checks the email's one-time token and signs the learner in, in whichever browser opens it (the tap keeps mail filters, which open links to check them, from spending the token) | Open in Safari, not the app, until Universal Links are set up (an `apple-app-site-association` file on the domain). An account made in the app is still confirmed there, since the token needs nothing from the app, and a forgotten password is replaced there (sign-in's "Forgot password?", then `/account/password`); back in the app, the learner signs in with the password | Planned |
 | **Reminders** | None | A daily reminder at the learner's time, switched on in Profile (iOS asks for permission then): a notification scheduled on the phone (LocalNotifications plugin; no server, no push keys) for each of the coming 7 days not yet practised, the first mentioning the streak; topped up whenever the app opens or the learner practises, in their language ([reminders.ts](src/lib/reminders.ts), [reminders.tsx](src/components/reminders.tsx)). The setting stays on the device | In the shell (`SlovkoApp/3`; a reminder arrived on time in the simulator) |
@@ -171,21 +171,25 @@ What the Apple side needs:
    (`launched` in `src/lib/course/courses.ts`). The A1 + A2 bundle is one
    more, `com.slovko.app.bundle.a1a2` at €49.99, shown only while neither
    course is owned (as on the web).
-2. **RevenueCat:** one entitlement per course (`course_a1`, `course_a2`,
-   `course_b1`) and one for Premium, the bundle product attached to both
-   `course_a1` and `course_a2`; the app user id is the Supabase user id, so a
-   purchase is tied to the account.
-3. **A RevenueCat webhook route** (`/api/revenuecat/webhook`, checking its
-   authorization header): `NON_RENEWING_PURCHASE` for a course product writes
-   the row (for the bundle, a row for each course) with `source = 'apple'`, `external_id` = the original transaction
-   id, `livemode` = not the sandbox; `CANCELLATION` (sent when Apple refunds a
-   one-time purchase) sets `revoked_at` and `revoke_reason = 'refund'`. Delivered twice, it grants
-   once (the unique source and external id).
-4. **Restore Purchases** in the app (Apple requires it for non-consumables).
-5. **The Stripe buttons are hidden in the app** (done 2026-11-03,
-   `useStripeShown` in [app-screens.ts](src/lib/app-screens.ts)). The
-   purchase buttons come back there as In-App Purchase, in the places that now
-   say "Buying in the app is coming soon".
+2. **RevenueCat:** the app's products imported, and (optional, for its dashboard)
+   one entitlement per course (`course_a1`, `course_a2`, `course_b1`) and one for
+   Premium, the bundle attached to both A1's and A2's. The server goes by the product
+   ids, not the entitlements. The app user id is the Supabase user id (the app logs in
+   to RevenueCat on every sign-in), so a purchase is tied to the account.
+3. **The server** (done 2026-11-30): `/api/purchases/sync`, which the app calls after a
+   purchase or restore, and `/api/revenuecat/webhook` (its Authorization header checked)
+   both ask RevenueCat's REST API for the account's purchases and make the database
+   agree ([app-store-sync.ts](src/lib/app-store-sync.ts)): a course purchase is a row
+   per course with `source = 'apple'`, `external_id` = Apple's transaction id,
+   `livemode` = not the sandbox; one RevenueCat no longer lists is revoked (`refund`
+   when the webhook says so, else `other`, and an `other` comes back if the purchase
+   does). Premium is a `subscriptions` row per product (`apple:<user>:<product>`,
+   active through the grace period). Delivered twice, it changes nothing.
+4. **Restore Purchases** in the app (done: the pricing page and Profile).
+5. **The Stripe buttons are hidden in the app** (since 2026-11-03,
+   `useStripeShown` in [app-screens.ts](src/lib/app-screens.ts)); its paywalls,
+   pricing page and Profile sell through the App Store instead (`useStore` and
+   `useCheckout` in [checkout.tsx](src/components/checkout.tsx)).
 
 ## Offline
 

@@ -159,6 +159,19 @@ straight to the sender. Until you verify a domain in Resend, mail comes from
 `onboarding@resend.dev` and can only go to the address your Resend account was
 created with. After verifying one, set `CONTACT_FROM_EMAIL`.
 
+### RevenueCat (In-App Purchase in the app)
+
+The phone app sells Premium and the courses through Apple's In-App Purchase, by way of
+RevenueCat (MOBILE.md, "Payments"; the setup steps are in DEBT.md, "In-App Purchase
+setup"). `NEXT_PUBLIC_REVENUECAT_IOS_KEY` is RevenueCat's public iOS SDK key (`appl_…`),
+read at build time: without it the app sells nothing and says buying is coming soon.
+`REVENUECAT_SECRET_KEY` (a secret API key, `sk_…`) lets the server read an account's
+purchases from RevenueCat after a purchase or restore (`/api/purchases/sync`) and on
+every webhook. `REVENUECAT_WEBHOOK_AUTH` is the Authorization header value set on
+RevenueCat's webhook (`https://slovko.eu/api/revenuecat/webhook`). What the App Store
+sold lands in the same tables as Stripe's sales (`subscriptions` rows with `apple:` ids,
+`course_entitlements` rows with source `apple`; `src/lib/app-store-sync.ts`).
+
 ### Sign in with Apple (revoking on deletion)
 
 Apple requires an app with Sign in with Apple to revoke it when the account is

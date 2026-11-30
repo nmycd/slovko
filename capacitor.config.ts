@@ -16,7 +16,7 @@ const config: CapacitorConfig = {
   // The shell's version, which src/lib/platform.ts reads. Raise it with every shell
   // release that adds a plugin or a permission, or changes how pages are laid out or
   // loaded (MOBILE.md, "Keeping the two in step").
-  appendUserAgent: "SlovkoApp/6",
+  appendUserAgent: "SlovkoApp/7",
   backgroundColor: "#fbf8f1",
   server: {
     // The site itself, not its start page: the shell keeps a full page load in the app

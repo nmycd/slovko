@@ -5,7 +5,7 @@ import { createContext, Fragment, useContext, useEffect, useLayoutEffect, useMem
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
 import { BookIcon, CheckIcon, ChevronDownIcon, CloseIcon, EyeIcon, EyeOffIcon } from "@/components/icons";
-import { useStripeShown } from "@/lib/app-screens";
+import { useStore } from "@/components/checkout";
 import { byIdOnScreen, firstOnScreen, onScreen } from "@/lib/on-screen";
 import { Ghost, GlossWord, glossRuns } from "@/components/lesson/exercises";
 import { PICTURE_FRAME, Step } from "@/components/lesson/lesson-player";
@@ -137,7 +137,8 @@ function answeredCount(section: Section, answers: Answers): number {
  */
 export function ModelTestPage({ test, course }: { test: ModelTest; course: TestPageData }) {
   const { ready, authKnown, dev, hasCourse, t } = useApp();
-  const stripe = useStripeShown();
+  // Whether this page sells: Stripe, or the App Store in the app (components/checkout).
+  const selling = useStore() !== null;
   if (!ready || !authKnown) return <div className="min-h-dvh" />;
   const level = test.level.toLowerCase();
   const open = dev || (!test.draft && (!!test.free || (isCourseId(level) && hasCourse(level))));
@@ -146,11 +147,11 @@ export function ModelTestPage({ test, course }: { test: ModelTest; course: TestP
       <div className="mx-auto max-w-xl px-4 py-24 text-center">
         <h1 className="text-2xl">{t(test.draft ? "test.closed.title" : "test.locked.title")}</h1>
         <p className="mt-2 text-muted">
-          {test.draft || stripe
+          {test.draft || selling
             ? t(test.draft ? "test.closed.body" : "test.locked.body", { level: test.level })
             : t("app.purchase.soon")}
         </p>
-        {test.draft || !stripe ? (
+        {test.draft || !selling ? (
           <Link href={pathOf(test)} scroll={false} className="btn btn-ok mt-6">
             {t("test.closed.back")}
           </Link>

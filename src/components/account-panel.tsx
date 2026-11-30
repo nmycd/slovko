@@ -6,7 +6,9 @@ import { useState } from "react";
 import { useApp } from "@/components/app-provider";
 import { BoltIcon, CheckIcon, FlameIcon, MortarboardIcon } from "@/components/icons";
 import { LanguageSelect } from "@/components/language-picker";
-import { useFreeInApp, useInApp, useStripeShown } from "@/lib/app-screens";
+import { RestorePurchases, useStore } from "@/components/checkout";
+import { useInApp, useStripeShown } from "@/lib/app-screens";
+import { APP_STORE_SUBSCRIPTIONS_URL } from "@/lib/app-store";
 import { courseById } from "@/lib/course/courses";
 import { forgetMisses } from "@/lib/misses";
 import { appleCodeNatively, nativeProviders } from "@/lib/native-sign-in";
@@ -15,10 +17,14 @@ import { resetReviewCards } from "@/lib/review/store";
 
 export function AccountPanel() {
   const router = useRouter();
-  const { ready, user, isPremium, premiumKnown, purchases, progress, streak, signOut, authEnabled, dev, t } = useApp();
+  const { ready, user, profile, isPremium, premiumKnown, purchases, progress, streak, signOut, authEnabled, dev, t } =
+    useApp();
   const inApp = useInApp();
   const stripe = useStripeShown();
-  const freeInApp = useFreeInApp();
+  // Where this page sells (Stripe, the App Store, or nowhere: an app that can't yet).
+  const store = useStore();
+  // Premium as an App Store subscription: changed or cancelled there, not in Stripe's portal.
+  const appStorePremium = isPremium && !!profile?.appStore;
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -72,33 +78,42 @@ export function AccountPanel() {
         <LanguageSelect id="native-language" className="mt-4 w-full" />
       </div>
 
-      {/* The plan: none while the app is free, where everything is open (APP_IS_FREE). */}
-      {!freeInApp && (
-        <div className="card p-5">
-          <h2 className="flex items-center gap-2 text-lg">
-            <MortarboardIcon className="text-gold" />{" "}
-            {t(isPremium ? "account.premium" : owned ? "account.courses" : "account.free")}
-          </h2>
-          <p className="mt-1 text-muted">
-            {isPremium
+      <div className="card p-5">
+        <h2 className="flex items-center gap-2 text-lg">
+          <MortarboardIcon className="text-gold" />{" "}
+          {t(isPremium ? "account.premium" : owned ? "account.courses" : "account.free")}
+        </h2>
+        <p className="mt-1 text-muted">
+          {appStorePremium
+            ? t("account.premiumApple")
+            : isPremium
               ? t(stripe ? "account.premiumBody" : "account.premiumThanks")
               : owned
                 ? t("account.coursesBody", { courses: owned })
-                : t(stripe ? "account.freeBody" : "app.purchase.soon")}
-          </p>
-          {isPremium && owned && <p className="mt-2 text-sm font-bold text-muted">{t("account.alsoOwned", { courses: owned })}</p>}
-          {!stripe ? null : isPremium ? (
+                : t(store ? "account.freeBody" : "app.purchase.soon")}
+        </p>
+        {isPremium && owned && <p className="mt-2 text-sm font-bold text-muted">{t("account.alsoOwned", { courses: owned })}</p>}
+        {appStorePremium ? (
+          <a href={APP_STORE_SUBSCRIPTIONS_URL} className="btn btn-ghost mt-4 w-full">
+            {t("account.manageApple")}
+          </a>
+        ) : isPremium ? (
+          stripe && (
             <button type="button" onClick={manageBilling} disabled={busy} className="btn btn-ghost mt-4 w-full">
               {t("account.manageBilling")}
             </button>
-          ) : (
+          )
+        ) : (
+          store && (
             <Link href="/pricing" className="btn btn-gold mt-4 w-full">
               {t("account.goPremium")}
             </Link>
-          )}
-          {error && <p className="mt-3 text-sm font-bold text-bad">{error}</p>}
-        </div>
-      )}
+          )
+        )}
+        {/* Apple wants a way to restore purchases wherever the app sells. */}
+        {store === "app-store" && <RestorePurchases className="mt-4" />}
+        {error && <p className="mt-3 text-sm font-bold text-bad">{error}</p>}
+      </div>
 
       {dev && <DevTools />}
 
@@ -137,7 +152,7 @@ export function AccountPanel() {
  * nothing, and a sheet that fails doesn't keep the account from going.
  */
 function DeleteAccount() {
-  const { user, signOut, t } = useApp();
+  const { user, profile, signOut, t } = useApp();
   const router = useRouter();
   const inApp = useInApp();
   const [open, setOpen] = useState(false);
@@ -196,6 +211,8 @@ function DeleteAccount() {
       <h2 className="text-lg">{t("account.delete.title")}</h2>
       <p className="mt-1 text-muted">{t("account.delete.body")}</p>
       {apple && <p className="mt-2 text-muted">{t("account.delete.apple")}</p>}
+      {/* Deleting the account can't stop Apple billing: only the App Store can (Apple asks apps to say so). */}
+      {profile?.appStore && <p className="mt-2 font-semibold text-bad">{t("account.delete.appleSub")}</p>}
       <div className="mt-4 grid gap-2 sm:grid-cols-2">
         <button type="button" disabled={busy} onClick={() => setOpen(false)} className="btn btn-ghost">
           {t("account.delete.cancel")}

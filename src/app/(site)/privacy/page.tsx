@@ -63,8 +63,9 @@ export default function PrivacyPage() {
 
         <h3>Purchases</h3>
         <p>
-          Payments go through Stripe; we never see your card. We keep your Stripe customer ID, your
-          subscription&apos;s status and renewal date, and which courses you&apos;ve bought.
+          On the website, payments go through Stripe; in the iPhone app, through Apple&apos;s App Store. We never
+          see your card. We keep your Stripe customer ID, each subscription&apos;s status and renewal date, which
+          courses you&apos;ve bought, and for App Store purchases Apple&apos;s transaction IDs.
         </p>
 
         <h3>Messages to us</h3>
@@ -105,6 +106,11 @@ export default function PrivacyPage() {
             <strong>Stripe</strong> takes payments on the website and keeps the records the law requires.
           </li>
           <li>
+            <strong>Apple</strong> takes payments in the iPhone app, and <strong>RevenueCat</strong> checks those
+            purchases for us: it knows your account&apos;s random ID and what you bought in the app, never your
+            name, email or card.
+          </li>
+          <li>
             <strong>ElevenLabs</strong> turns speaking answers into text. It also voices the course&apos;s audio,
             from the course&apos;s own sentences only.
           </li>
@@ -132,7 +138,7 @@ export default function PrivacyPage() {
         <p>
           Your account and learning data: until you delete your account. Lesson records: 180 days, problem reports
           a year. Messages to us: as long as we need them to answer you, and deleted sooner if you ask. Payment
-          records: as long as Stripe and tax law require.
+          records: as long as Stripe, Apple and tax law require.
         </p>
       </Section>
 
@@ -141,7 +147,8 @@ export default function PrivacyPage() {
           You can ask to see the data we hold about you, get a copy of it, correct it, have it deleted, or object
           to how we use it. Write to us through the <Link href="/contact">contact form</Link>. Deleting your
           account deletes your progress, review deck, lesson records and speaking records; payment records stay
-          with Stripe as the law requires. If you&apos;re in the European Union or the United Kingdom, you can
+          with Stripe and Apple as the law requires. An App Store subscription isn&apos;t cancelled by deleting
+          your account: cancel it in the App Store. If you&apos;re in the European Union or the United Kingdom, you can
           also complain to your data protection authority.
         </p>
       </Section>

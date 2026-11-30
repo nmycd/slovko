@@ -8,10 +8,9 @@ import { useFitPicture } from "@/components/lesson/fit-picture";
 import { noteTyping, TurnArrows, turnOnTap, type Turn } from "@/components/lesson/turn-halves";
 import { createPortal } from "react-dom";
 import { useApp } from "@/components/app-provider";
-import { UnlockButtons } from "@/components/checkout";
+import { UnlockButtons, useStore } from "@/components/checkout";
 import { CourseComingSoon } from "@/components/course-coming-soon";
 import { BoltIcon, CheckIcon, ChevronDownIcon, CloseIcon, MortarboardIcon, StarIcon } from "@/components/icons";
-import { useStripeShown } from "@/lib/app-screens";
 import { answerHaptic } from "@/lib/haptics";
 import {
   BuildView,
@@ -1443,13 +1442,14 @@ export function Stat({
 /** `course`: the lesson's, which the course bought on its own or Premium unlocks. */
 function PaywallScreen({ course }: { course: Course }) {
   const { dev, staff, t } = useApp();
-  const stripe = useStripeShown();
+  // Whether this page sells: Stripe, or the App Store in the app (components/checkout).
+  const selling = useStore() !== null;
   return (
     <Screen>
       <MortarboardIcon size={96} className="text-gold" />
       <div>
         <h1 className="text-3xl">{t("lesson.paywall.title")}</h1>
-        {stripe && (
+        {selling && (
           <p className="mt-2 text-muted">
             {t(forSale(course, { dev, staff }) ? "unlock.paywall" : "lesson.paywall.body", { level: course.level })}
           </p>

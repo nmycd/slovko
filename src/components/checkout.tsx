@@ -2,30 +2,115 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
-import { useStripeShown } from "@/lib/app-screens";
+import { useInApp } from "@/lib/app-screens";
+import {
+  appStoreAvailable,
+  buyFromAppStore,
+  restoreFromAppStore,
+  useStoreProducts,
+  type StoreProduct,
+} from "@/lib/app-store";
 import { courseById, type CourseId } from "@/lib/course/courses";
-import { coursePrices, forSale, type BundleId, type PlanId } from "@/lib/plans";
+import {
+  appStoreProducts,
+  bundleById,
+  coursePrices,
+  forSale,
+  plans,
+  type Bundle,
+  type BundleId,
+  type PlanId,
+} from "@/lib/plans";
+
+/** What can be bought: Premium on a plan, one course, or a bundle of courses. */
+export type Purchase = { plan: PlanId } | { course: CourseId } | { bundle: BundleId };
 
 /**
- * Starts a Stripe Checkout for Premium (`{ plan }`), one course (`{ course }`) or a bundle
- * (`{ bundle }`), and sends the browser there. Signed-out visitors go to sign-in first and
- * come back. `busy`: the plan, course or bundle on its way to Stripe.
+ * How this page sells: Stripe in a browser, the App Store in an app that can (lib/app-store),
+ * or nothing (an app older than shell 7, or the App Store not set up yet), when paywalls
+ * say buying in the app is coming soon. Apple wants an app's digital purchases made through
+ * its own store, so the app never shows Stripe (MOBILE.md, "Payments").
+ */
+export type Store = "stripe" | "app-store" | null;
+
+const noopSubscribe = () => () => {};
+
+export function useStore(): Store {
+  const inApp = useInApp();
+  const appStore = useSyncExternalStore(noopSubscribe, appStoreAvailable, () => false);
+  return !inApp ? "stripe" : appStore ? "app-store" : null;
+}
+
+const keyOf = (what: Purchase) => ("plan" in what ? what.plan : "course" in what ? what.course : what.bundle);
+
+/** The App Store product a purchase is (lib/plans). */
+function productOf(what: Purchase): string {
+  return "plan" in what
+    ? appStoreProducts.plans[what.plan]
+    : "course" in what
+      ? appStoreProducts.courses[what.course]
+      : appStoreProducts.bundles[what.bundle];
+}
+
+/** The web's prices (lib/plans), which Stripe charges. */
+function webPrice(what: Purchase): string {
+  return "plan" in what ? plans[what.plan].price : "course" in what ? coursePrices[what.course] : bundleById(what.bundle)!.price;
+}
+
+/**
+ * Buying, wherever the page runs. In a browser `start` opens a Stripe Checkout and sends the
+ * browser there (signed-out visitors go to sign-in first and come back); in the app it opens
+ * Apple's purchase sheet, has the server record what was bought and reloads the profile.
+ * `price`: what it costs here, as the store shows it (the App Store's in the learner's own
+ * currency): "…" while the App Store's prices load, null when the App Store doesn't list it.
+ * `busy`: the plan, course or bundle being bought.
  */
 export function useCheckout() {
   const router = useRouter();
-  const { user, t } = useApp();
+  const { user, refreshProfile, t } = useApp();
+  const store = useStore();
+  const products = useStoreProducts();
   const [busy, setBusy] = useState<PlanId | CourseId | BundleId | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [notice, setNotice] = useState<string | null>(null);
 
-  async function start(what: { plan: PlanId } | { course: CourseId } | { bundle: BundleId }) {
+  function price(what: Purchase): string | null {
+    if (store !== "app-store") return webPrice(what);
+    if (products === null) return "…";
+    return products[productOf(what)]?.priceString ?? null;
+  }
+
+  /** What a bundle's courses cost one by one, in the same store and currency. */
+  function bundleInstead(bundle: Bundle): string | null {
+    if (store !== "app-store") return bundle.instead;
+    const parts = bundle.courses.map((course) => products?.[appStoreProducts.courses[course]]);
+    if (!parts.every((p): p is StoreProduct => !!p)) return null;
+    const sum = parts.reduce((total, p) => total + p.price, 0);
+    return new Intl.NumberFormat(undefined, { style: "currency", currency: parts[0].currencyCode }).format(sum);
+  }
+
+  async function start(what: Purchase) {
     if (!user) {
       router.push(`/login?next=${encodeURIComponent(window.location.pathname)}`);
       return;
     }
-    setBusy("plan" in what ? what.plan : "course" in what ? what.course : what.bundle);
+    setBusy(keyOf(what));
     setError(null);
+    setNotice(null);
+    if (store === "app-store") {
+      try {
+        const outcome = await buyFromAppStore(productOf(what));
+        if (outcome === "bought") await refreshProfile();
+        if (outcome === "pending") setNotice(t("store.pending"));
+      } catch (err) {
+        console.error("App Store purchase failed:", err);
+        setError(t("store.failed"));
+      }
+      setBusy(null);
+      return;
+    }
     const data = await fetch("/api/stripe/checkout", {
       method: "POST",
       headers: { "content-type": "application/json" },
@@ -41,7 +126,10 @@ export function useCheckout() {
     }
   }
 
-  return { busy, error, start };
+  /** The label of a button that's buying: Stripe's page loads, or Apple's sheet is up. */
+  const busyLabel = t(store === "app-store" ? "store.buying" : "pricing.redirecting");
+
+  return { store, busy, busyLabel, error, notice, price, bundleInstead, start };
 }
 
 /**
@@ -50,11 +138,11 @@ export function useCheckout() {
  */
 export function UnlockButtons({ course }: { course: CourseId }) {
   const { authEnabled, dev, staff, t } = useApp();
-  const { busy, error, start } = useCheckout();
-  const stripe = useStripeShown();
+  const { store, busy, busyLabel, error, notice, price, start } = useCheckout();
   const info = courseById(course);
-  if (!stripe) return <p className="text-center font-semibold text-muted">{t("app.purchase.soon")}</p>;
-  if (!forSale(info, { dev, staff })) {
+  if (!store) return <p className="text-center font-semibold text-muted">{t("app.purchase.soon")}</p>;
+  const cost = price({ course });
+  if (!forSale(info, { dev, staff }) || cost === null) {
     return (
       <Link href="/pricing" className="btn btn-gold w-full">
         {t("lesson.paywall.button")}
@@ -65,16 +153,54 @@ export function UnlockButtons({ course }: { course: CourseId }) {
     <div className="flex w-full flex-col gap-3">
       <button
         type="button"
-        disabled={busy !== null || !authEnabled}
+        disabled={busy !== null || !authEnabled || cost === "…"}
         onClick={() => start({ course })}
         className="btn btn-gold w-full"
       >
-        {busy ? t("pricing.redirecting") : t("unlock.buy", { level: info.level, price: coursePrices[course] })}
+        {busy ? busyLabel : t("unlock.buy", { level: info.level, price: cost })}
       </button>
       <Link href="/pricing" className="btn btn-ghost w-full">
         {t("unlock.premium")}
       </Link>
+      {notice && <p className="text-center text-sm font-bold text-muted">{notice}</p>}
       {error && <p className="text-center text-sm font-bold text-bad">{error}</p>}
+    </div>
+  );
+}
+
+/**
+ * "Restore purchases", which Apple requires wherever an app sells (the app's pricing page
+ * and Profile): what this Apple ID bought comes back to the account signed in.
+ */
+export function RestorePurchases({ className = "" }: { className?: string }) {
+  const { refreshProfile, t } = useApp();
+  const [state, setState] = useState<"idle" | "busy" | "done" | "nothing" | "failed">("idle");
+
+  async function restore() {
+    setState("busy");
+    try {
+      const owned = await restoreFromAppStore();
+      await refreshProfile();
+      setState(owned.premium || owned.courses.length > 0 ? "done" : "nothing");
+    } catch (err) {
+      console.error("Restoring purchases failed:", err);
+      setState("failed");
+    }
+  }
+
+  return (
+    <div className={`text-center ${className}`}>
+      <button
+        type="button"
+        onClick={restore}
+        disabled={state === "busy"}
+        className="text-sm font-semibold text-brand underline-offset-2 hover:underline disabled:opacity-60"
+      >
+        {state === "busy" ? "…" : t("store.restore")}
+      </button>
+      {state === "done" && <p className="mt-1 text-sm font-bold text-ok">{t("store.restored")}</p>}
+      {state === "nothing" && <p className="mt-1 text-sm font-bold text-muted">{t("store.nothingToRestore")}</p>}
+      {state === "failed" && <p className="mt-1 text-sm font-bold text-bad">{t("store.failed")}</p>}
     </div>
   );
 }

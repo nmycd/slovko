@@ -1,13 +1,14 @@
 "use client";
 
 import { useApp } from "@/components/app-provider";
-import { useCheckout } from "@/components/checkout";
+import Link from "next/link";
+import { RestorePurchases, useCheckout } from "@/components/checkout";
 import { CheckIcon, ClipboardIcon, MortarboardIcon } from "@/components/icons";
 import { courseById, courses, type Course, type CourseId } from "@/lib/course/courses";
-import { useStripeShown } from "@/lib/app-screens";
 import { everyoneTests } from "@/lib/env";
 import type { ExamSummary } from "@/lib/model-test/types";
-import { bundles, coursePrices, forSale, FREE_UNIT_COUNT, plans, premiumPerks, type PlanId } from "@/lib/plans";
+import { APPLE_EULA_URL } from "@/lib/app-store";
+import { bundles, forSale, FREE_UNIT_COUNT, plans, premiumPerks, type PlanId } from "@/lib/plans";
 
 /**
  * Premium's plans, then every course on its own. `lockedLessons`: each course's lessons
@@ -21,20 +22,22 @@ export function PricingPlans({
   exams: Record<CourseId, ExamSummary[]>;
 }) {
   const { user, isPremium, premiumKnown, purchases, dev, staff, authEnabled, t } = useApp();
-  const { busy, error, start } = useCheckout();
-  const stripe = useStripeShown();
+  // Stripe in a browser, the App Store in the app (its prices in the learner's currency).
+  const { store, busy, busyLabel, error, notice, price, bundleInstead, start } = useCheckout();
   // Staff see the store as a paying learner would, leaving out the tester phase's
   // Premium, so purchases can be tried on the live site (Stripe test mode).
   const premium = staff ? purchases.premium : isPremium;
   // A course is on sale, and in Premium's list, to whoever can open it: B1 before its
   // launch to its early access only (lib/plans).
   const viewer = { dev, staff };
-  const onSale = courses.filter((c) => forSale(c, viewer));
+  // In the app, also one the App Store lists (`price` null: not there).
+  const onSale = courses.filter((c) => forSale(c, viewer) && price({ course: c.id }) !== null);
   // A1 and A2 together for less, while both are on sale and neither is owned.
   const bundle = bundles[0];
   const bundled = courses.filter((c) => (bundle.courses as readonly CourseId[]).includes(c.id));
+  const bundlePrice = price({ bundle: bundle.id });
   const bundleOffered =
-    !premium && bundled.every((c) => onSale.includes(c) && !purchases.courses.includes(c.id));
+    !premium && bundlePrice !== null && bundled.every((c) => onSale.includes(c) && !purchases.courses.includes(c.id));
   // A course's mock exams that come with it, as its path lists them: drafts in dev mode only,
   // and a free one (A1's) left out, being everyone's.
   const examsOf = (id: CourseId) => exams[id].filter((e) => (dev || !e.draft) && !e.free);
@@ -48,7 +51,7 @@ export function PricingPlans({
         <h3 className="text-xl">{t("pricing.course", { level: course.level })}</h3>
         <p className="text-sm font-bold text-muted">{t(`courses.${course.id}`)}</p>
         <p className="mt-3">
-          <span className="text-3xl font-semibold">{coursePrices[course.id]}</span>
+          <span className="text-3xl font-semibold">{price({ course: course.id }) ?? "–"}</span>
           <span className="text-muted"> {t("pricing.once")}</span>
         </p>
         <p className="mt-1 text-sm font-bold text-muted">
@@ -65,12 +68,12 @@ export function PricingPlans({
           ) : (
             <button
               type="button"
-              disabled={busy !== null || !authEnabled}
+              disabled={busy !== null || !authEnabled || price({ course: course.id }) === "…"}
               onClick={() => start({ course: course.id })}
               className="btn btn-ghost w-full px-3 text-center"
             >
               {busy === course.id
-                ? t("pricing.redirecting")
+                ? busyLabel
                 : user
                   ? t("pricing.buy", { level: course.level })
                   : t("pricing.signInToBuy")}
@@ -81,8 +84,11 @@ export function PricingPlans({
     );
   }
 
-  // The app sells nothing yet (lib/app-screens).
-  if (!stripe) {
+  // In the app, Premium's plans the App Store lists (null: not there).
+  const listedPlans = (Object.keys(plans) as PlanId[]).filter((id) => price({ plan: id }) !== null);
+  // An app that can't sell yet (an older shell, the App Store not set up, or none of the
+  // products in App Store Connect yet).
+  if (!store || (listedPlans.length === 0 && onSale.length === 0)) {
     return (
       <div className="mx-auto max-w-xl px-4 py-12 text-center">
         <MortarboardIcon size={56} className="mx-auto text-gold" />
@@ -103,7 +109,7 @@ export function PricingPlans({
         {/* The courses' prices go up with the level, so the first is the lowest. */}
         {premiumKnown && !premium && onSale.length > 0 && (
           <a href="#courses" className="mt-3 inline-block font-semibold text-brand hover:underline">
-            {t("pricing.coursesLink", { price: coursePrices[onSale[0].id] })} ↓
+            {t("pricing.coursesLink", { price: price({ course: onSale[0].id }) ?? "" })} ↓
           </a>
         )}
       </div>
@@ -122,9 +128,10 @@ export function PricingPlans({
         </p>
       ) : (
         <div className="mt-10 grid gap-4 sm:grid-cols-2">
-          {(Object.keys(plans) as PlanId[]).map((id) => {
+          {listedPlans.map((id) => {
             const plan = plans[id];
             const featured = id === "yearly";
+            const cost = price({ plan: id })!;
             return (
               <div
                 key={id}
@@ -137,22 +144,37 @@ export function PricingPlans({
                 )}
                 <h2 className="text-xl">{t(plan.label)}</h2>
                 <p className="mt-2">
-                  <span className="text-4xl font-semibold">{plan.price}</span>
+                  <span className="text-4xl font-semibold">{cost}</span>
                   <span className="text-muted"> / {t(plan.per)}</span>
                 </p>
                 <p className="mt-1 text-sm font-bold text-muted">{t(plan.note)}</p>
                 <button
                   type="button"
-                  disabled={busy !== null || !authEnabled}
+                  disabled={busy !== null || !authEnabled || cost === "…"}
                   onClick={() => start({ plan: id })}
                   className={`btn mt-6 ${featured ? "btn-gold" : ""}`}
                 >
-                  {t(busy === id ? "pricing.redirecting" : user ? "pricing.subscribe" : "pricing.signInToSubscribe")}
+                  {busy === id ? busyLabel : t(user ? "pricing.subscribe" : "pricing.signInToSubscribe")}
                 </button>
               </div>
             );
           })}
         </div>
+      )}
+      {/* Apple's terms for a subscription, next to its buttons (guideline 3.1.2): how it bills and
+          renews, where to cancel, and links to the Terms of Use (Apple's standard licence) and
+          the privacy policy. */}
+      {store === "app-store" && premiumKnown && !premium && listedPlans.length > 0 && (
+        <p className="mt-4 text-center text-xs text-muted">
+          {t("store.disclosure")}{" "}
+          <a href={APPLE_EULA_URL} className="font-semibold underline">
+            {t("store.terms")}
+          </a>
+          {" · "}
+          <Link href="/privacy" className="font-semibold underline">
+            {t("footer.privacy")}
+          </Link>
+        </p>
       )}
 
       {/* Every course on its own, paid once (lib/plans); with Premium, each is included. */}
@@ -173,17 +195,19 @@ export function PricingPlans({
                     {t("pricing.bundle.title", { levels: bundle.courses.map((id) => courseById(id).level).join(" + ") })}
                   </p>
                   <p>
-                    <span className="text-3xl font-semibold">{bundle.price}</span>{" "}
-                    <span className="text-muted">{t("pricing.bundle.instead", { price: bundle.instead })}</span>
+                    <span className="text-3xl font-semibold">{bundlePrice}</span>{" "}
+                    {bundleInstead(bundle) && (
+                      <span className="text-muted">{t("pricing.bundle.instead", { price: bundleInstead(bundle)! })}</span>
+                    )}
                   </p>
                   <button
                     type="button"
-                    disabled={busy !== null || !authEnabled}
+                    disabled={busy !== null || !authEnabled || bundlePrice === "…"}
                     onClick={() => start({ bundle: bundle.id })}
                     className="btn btn-gold mt-3 w-full sm:w-auto sm:px-10"
                   >
                     {busy === bundle.id
-                      ? t("pricing.redirecting")
+                      ? busyLabel
                       : user
                         ? t("pricing.bundle.buy")
                         : t("pricing.signInToBuy")}
@@ -195,7 +219,9 @@ export function PricingPlans({
           </div>
         </section>
       )}
+      {notice && <p className="mt-4 text-center font-bold text-muted">{notice}</p>}
       {error && <p className="mt-4 text-center font-bold text-bad">{error}</p>}
+      {store === "app-store" && <RestorePurchases className="mt-8" />}
       {!authEnabled && (
         <p className="mt-4 text-center text-sm text-muted">
           {t("pricing.notConfigured")}

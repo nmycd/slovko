@@ -74,12 +74,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 
 - [ ] **Put the app in the App Store.** It's on TestFlight only (internal
   testers), so the site's "Slovko is better in the app" card says "Coming soon
-  to the App Store". The first version is free (the owner, 2026-11-25): every
-  signed-in account has everything in the app, which sells nothing yet. Done
-  in code on 2026-11-25 for the review: no dev mode in the app except for
-  developer accounts (so a demo account meets the app as it ships, but the
-  owner's own account still shows the Dev badge: don't take screenshots with
-  it), no "coming soon" tab (the driving exam), a yes asked before the first
+  to the App Store". The app sells through In-App Purchase (2026-11-30; the
+  free first version of 2026-11-25 was undone the same week: see *In-App
+  Purchase setup* below, which comes first). Done in code for the review: no
+  dev mode or tester Premium in the app except for developer accounts (so a
+  demo account meets the app and its store as they ship, but the owner's own
+  account still shows the Dev badge: don't take screenshots with it), no "coming soon" tab (the driving exam), a yes asked before the first
   recording goes to ElevenLabs (guideline 5.1.2(i)), Sign in with Apple revoked
   when an Apple account is deleted in the app (guideline 5.1.1(v)), and iPhone
   only (no iPad screenshots needed; iPad can come in a later version, never be
@@ -88,12 +88,14 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     Account, as the account holder). Until then uploads fail ("PLA Update
     available", then "No signing certificate iOS Distribution found"); the
     iPhone-only build archived on 2026-11-25 but couldn't be uploaded. After
-    accepting, `npm run app:upload` sends a build that has every change above.
+    accepting, `npm run app:upload` sends a build that has every change above
+    (shell 7, with In-App Purchase, since 2026-11-30).
   - Set `APPLE_KEY_ID` (YSPZ43Z6HW, from the key's file name) and
     `APPLE_PRIVATE_KEY` (the `.p8` file's contents) on Vercel, production, so
     deleting an Apple account revokes it (README, "Sign in with Apple").
   - A demo account for App Review: email and password, confirmed, not a
-    developer account, ideally with a few lessons done.
+    developer account, ideally with a few lessons done. It must not own
+    anything, so the reviewer can buy (Apple's sandbox, free) and restore.
   - On a real iPhone, with the build to submit: Sign in with Apple in the app
     (not tried yet), an email sign-up and its email, a lesson with speaking
     (the new yes, then the microphone prompt), a start offline, the reminders
@@ -102,10 +104,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     screenshots (6.9"), the support URL (`/contact`) and privacy policy URL
     (`/privacy`), category Education, the age rating questions, the App Privacy
     answers (email and name, user ID, usage data from the answer logs, audio
-    sent to ElevenLabs, purchase history from the web; all linked to the
-    account, none used for tracking), and review notes: the demo account,
-    that everything needs an account, and what's native (Apple and Google
-    sign-in, haptics, reminders, offline lessons, speaking, swipe gestures).
+    sent to ElevenLabs, purchase history; all linked to the account, none
+    used for tracking), and review notes: the demo account, that everything
+    needs an account, where the purchases are (a locked unit's lesson, the
+    pricing page from Profile → Go Premium, "Restore purchases" there and in
+    Profile), and what's native (Apple and Google sign-in, In-App Purchase,
+    haptics, reminders, offline lessons, speaking, swipe gestures).
     Keep exam wording careful: nothing official (test prep notes). Then pick
     the TestFlight build → Submit for Review.
   - The shell opens slovko.eu since 2026-11-05. Once
@@ -116,8 +120,41 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   column and in Profile, all shown already as "coming soon"), Safari's own
   banner, `/get-app`, and the "please update" link (MOBILE.md, "Getting the
   app").
-- [ ] **RevenueCat account** and the Premium products in App Store Connect, when
-  payments in the app are next.
+- [ ] **In-App Purchase setup** (the code is in since 2026-11-30, shell 7: MOBILE.md,
+  "Payments"; nothing sells in the app until these are done):
+  1. App Store Connect → Business (Agreements, Tax, and Banking): the Paid
+     Applications Agreement active, with a bank account and tax forms. Sandbox
+     purchases need it too. Optional: the Small Business Program (Apple keeps
+     15% instead of 30%).
+  2. App Store Connect → Slovko → Monetization → Subscriptions: a group
+     "Slovko Premium" with `com.slovko.app.premium.monthly` (1 month, €9.99)
+     and `com.slovko.app.premium.yearly` (1 year, €99.99; the pricing page
+     says "2 months free", which holds at those prices).
+  3. … → In-App Purchases, type Non-Consumable: `com.slovko.app.course.a1`
+     (€19.99), `com.slovko.app.course.a2` (€39.99), `com.slovko.app.course.b1`
+     (€59.99), `com.slovko.app.bundle.a1a2` (€49.99). Each product, the
+     subscriptions too, needs a display name, a description and a review
+     screenshot (the app's pricing page). The first ones go to review with the
+     app version: add them in the version's "In-App Purchases and
+     Subscriptions" section before submitting.
+  4. RevenueCat: an account and a project "Slovko" with an App Store app
+     (bundle id `com.slovko.app`), its In-App Purchase key (App Store Connect →
+     Users and Access → Integrations → In-App Purchase, a `.p8`, with the
+     issuer id), the products imported. Entitlements are optional (the server
+     goes by product ids). Keep the restore behaviour at "Transfer to new App
+     User ID" (the server follows transfers).
+  5. Vercel, production: `NEXT_PUBLIC_REVENUECAT_IOS_KEY` (RevenueCat →
+     API keys, the public iOS key, `appl_…`; a public key, read at build time,
+     so redeploy after), `REVENUECAT_SECRET_KEY` (a secret API key, `sk_…`),
+     `REVENUECAT_WEBHOOK_AUTH` (a long random value of your own).
+  6. RevenueCat → Integrations → Webhooks: URL
+     `https://slovko.eu/api/revenuecat/webhook`, Authorization header the
+     same value as `REVENUECAT_WEBHOOK_AUTH`; send its test event (answers 200).
+  7. After the license agreement, `npm run app:upload` (shell 7), then in
+     TestFlight with a Sandbox account (App Store Connect → Users and Access →
+     Sandbox; on the phone, Settings → App Store → Sandbox Account): buy A1,
+     "Restore purchases", subscribe, cancel in Settings, and see each come
+     through (the lesson opens; Profile shows the plan).
 
 ### Domain and name
 
@@ -388,9 +425,10 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   On the site it isn't: there's no sheet to ask, and Supabase keeps no Apple
   token. Doing it there would mean Apple's JS sign-in with a return URL on
   slovko.eu added to the Services ID, or keeping each sign-in's refresh token
-  on the server (a new table). Once the app sells
-  through In-App Purchase, the dialog must also say that Apple subscriptions
-  are cancelled in the phone's Settings, not by deleting the account.
+  on the server (a new table). An App Store
+  subscription can't be cancelled by us: the dialog says to cancel it in the
+  App Store first (since 2026-11-30), and deletion leaves its `apple:` row out
+  of Stripe's cancelling.
 - **Light only.** Dark mode was dropped in the Ivory & Sage redesign, because
   the illustrations blend into a light page. Supporting dark mode would need a
   design for the pictures (a paper card behind them, say). The previous design
