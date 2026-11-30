@@ -75,7 +75,7 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 
 - [ ] **Sell in the app and put it in the App Store** (the owner's "App Store first",
   2026-11-30). Every step, the six products and the listing's words are in
-  [APP-STORE.md](APP-STORE.md); steps 1–8 are the owner's (Vercel Pro, Apple's
+  [APP-STORE.md](APP-STORE.md); steps 1–8 are the owner's (Apple's
   Paid Apps agreement, the products, RevenueCat, five settings on Vercel, the
   webhook, TestFlight, the listing and review notes, submitting), step 9 is
   code on launch day. Done in code: In-App Purchase through RevenueCat (shell 7,
