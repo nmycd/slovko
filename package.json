@@ -17,6 +17,7 @@
     "model-test:check": "tsx scripts/model-test-check.ts",
     "app:assets": "tsx scripts/app-assets.ts",
     "app:check": "tsx scripts/app-check.ts",
+    "stripe:managed": "tsx scripts/stripe-managed.ts",
     "app:sync": "tsx scripts/app-sync.ts && cap sync ios",
     "app:upload": "npm run app:sync && xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination generic/platform=iOS -archivePath ios/App/build/Slovko.xcarchive -allowProvisioningUpdates archive && xcodebuild -exportArchive -archivePath ios/App/build/Slovko.xcarchive -exportOptionsPlist ios/ExportOptions.plist -exportPath ios/App/build/export -allowProvisioningUpdates"
   },

@@ -114,6 +114,10 @@ update auth.users set raw_app_meta_data = raw_app_meta_data || '{"dev": true}' w
    endpoint for `checkout.session.completed`,
    `checkout.session.async_payment_succeeded`, `customer.subscription.*`,
    `charge.refunded` and `charge.dispute.closed`.
+5. Managed Payments (Stripe as the seller, handling VAT; DEBT.md): every price
+   includes tax and every product has the tax code `txcd_20060058`.
+   `npm run stripe:managed` checks that, and `-- --apply` sets it, in the mode
+   of `STRIPE_SECRET_KEY`. Checkout uses it when `STRIPE_MANAGED_PAYMENTS=true`.
 
 ### ElevenLabs (voice)
 

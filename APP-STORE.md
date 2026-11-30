@@ -179,5 +179,6 @@ The version page → Build → the newest shell 7 build; "In-App Purchases and S
 
 Off until one of these is done (DEBT.md, "Web sales"): register for EU VAT (the non-Union
 OSS scheme: no fee, quarterly returns from the first euro, Stripe Tax at 0.5% a sale), or
-move web checkout to a merchant of record. Then Stripe's live mode, terms of service and a
+sell through a merchant of record (Stripe Managed Payments is ready in code: DEBT.md,
+"Stripe Managed Payments"). Then Stripe's live mode, terms of service and a
 refund and withdrawal policy, and `WEB_SALES = true`.

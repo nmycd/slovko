@@ -241,11 +241,42 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   non-Union OSS scheme (as a seller outside the EU: online, in one EU country,
   no fee as far as checked; quarterly returns, even empty ones, due a month after
   each quarter; records kept 10 years) and turn on Stripe Tax (0.5% a sale) with
-  prices that include VAT; or move web checkout to a merchant of record (Paddle,
-  Lemon Squeezy, or Stripe's own if offered), which is the seller and handles VAT
-  for roughly 5% a sale. A seller in Slovakia (a person or company there) would
-  fall under other, often lighter, rules for small sellers. Ask an accountant.
-  Then the two items below, and `WEB_SALES = true`.
+  prices that include VAT; or sell through a merchant of record, which is the
+  seller and handles VAT: Stripe's own, Managed Payments, is ready in code (the
+  next item; 3.5% on top of the card fee, same checkout), while Paddle or Lemon
+  Squeezy (about 5% + 50¢ a sale) would need a new checkout. A seller in
+  Slovakia (a person or company there) would fall under other, often lighter,
+  rules for small sellers. Ask an accountant.
+  Then Stripe live mode and the legal pages (below), and `WEB_SALES = true`.
+- [ ] **Stripe Managed Payments** (prepared 2026-11-30; one way to open web
+  sales). Stripe, through Link, becomes the seller. It charges, files and pays
+  each buyer's VAT in more than 80 countries, and sends the receipts and
+  invoices. It also handles fraud and disputes. It costs 3.5 % a sale on top of
+  the card fee.
+  - Done: checkout passes `managed_payments` when `STRIPE_MANAGED_PAYMENTS=true`
+    (`src/lib/stripe.ts`). `npm run stripe:managed` reports, and `-- --apply`
+    sets, tax code `txcd_20060058` ("Training Services - Self-study Web-based")
+    on every product, and tax included in every price. Test mode is done. On
+    2026-11-30, Stripe created test-mode checkouts with it on, at the same
+    totals (€19.99, €9.99). Nobody paid through one.
+  - Owner: in the live Stripe account, Dashboard → Settings → Managed Payments.
+    Stripe reviews the account first. It takes sellers in Slovakia and the US,
+    and lists online courses as eligible. Whether a sole trader passes, only that
+    review says.
+  - Then: live prices (Stripe live mode, below) made with tax included and
+    that tax code (or `npm run stripe:managed -- --apply` with the live key),
+    then `STRIPE_MANAGED_PAYMENTS=true` on Vercel and `WEB_SALES = true`, then
+    one real purchase.
+  - What learners see: checkout and receipts say "Sold through Link", and bank
+    statements show `LINK.COM* …`. Prices show in their own currency, which
+    can't be turned off. Receipts and refund emails come from Stripe.
+  - Stripe can refund on its own within 60 days if it asks about a purchase and
+    hears nothing for 48 hours. So the support email in Stripe must be one
+    someone reads. The webhook takes the course back as for any full refund.
+  - Subscriptions started before the switch stay outside it.
+  - Still Slovko's: income tax (the accountant), help with the course itself,
+    and the terms and refund policy (below). Check that the 14-day withdrawal
+    consent works with it.
 - [ ] **Stripe live mode:** live keys and prices, plus a live webhook endpoint
   and its secret, all set on the production host. The single courses need live
   one-time prices with the same lookup keys as in test mode (`course_a1`,

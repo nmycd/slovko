@@ -11,6 +11,17 @@ export function getStripe(): Stripe | null {
   return stripe;
 }
 
+/**
+ * Stripe Managed Payments: Stripe (through Link) becomes the seller, so it charges, files and
+ * pays each buyer's VAT and sends the receipts, for 3.5 % a sale on top of the card fee. On
+ * only with `STRIPE_MANAGED_PAYMENTS=true`, once Stripe has accepted the account (Dashboard →
+ * Settings → Managed Payments) and `npm run stripe:managed -- --apply` has given the products
+ * their tax code and made the prices include tax. Spread into every Checkout Session.
+ */
+export function managedPayments(): { managed_payments?: { enabled: true } } {
+  return process.env.STRIPE_MANAGED_PAYMENTS === "true" ? { managed_payments: { enabled: true } } : {};
+}
+
 export function priceIdFor(plan: PlanId): string | undefined {
   return plan === "yearly" ? process.env.STRIPE_PRICE_YEARLY : process.env.STRIPE_PRICE_MONTHLY;
 }

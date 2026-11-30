@@ -1,7 +1,7 @@
 import { courseById, isCourseId, type CourseId } from "@/lib/course/courses";
 import { everyoneTests, siteUrl } from "@/lib/env";
 import { bundleById, forSale, WEB_SALES, type PlanId } from "@/lib/plans";
-import { getStripe, oneTimePriceId, priceIdFor } from "@/lib/stripe";
+import { getStripe, managedPayments, oneTimePriceId, priceIdFor } from "@/lib/stripe";
 import { getCurrentUser, getSupabaseAdmin } from "@/lib/supabase/server";
 
 // POST /api/stripe/checkout { plan: "monthly" | "yearly" } → { url }: Premium, a subscription.
@@ -89,6 +89,7 @@ export async function POST(request: Request) {
       metadata,
       payment_intent_data: { metadata },
       allow_promotion_codes: true,
+      ...managedPayments(),
       success_url: `${base}${courseById(buying[0]).path}?checkout=success&${back}`,
       cancel_url: `${base}/pricing`,
     });
@@ -101,6 +102,7 @@ export async function POST(request: Request) {
     line_items: [{ price, quantity: 1 }],
     subscription_data: { metadata: { supabase_user_id: user.id } },
     allow_promotion_codes: true,
+    ...managedPayments(),
     success_url: `${base}/learn?checkout=success`,
     cancel_url: `${base}/pricing`,
   });
