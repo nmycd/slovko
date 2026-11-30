@@ -225,9 +225,31 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   Stripe goes live, the test-mode webhook goes quiet and its
   `profiles.is_premium = true` would never end. Decide whether that is a test buy
   to keep (Premium for good) or to reset (`subscriptions` rows hold the test ids).
+  What switching it off takes from every account on the website (counted
+  2026-11-30; the app already works this way):
+  - **Premium:** only the free units stay open: A1 units 1–2 (25 lessons), A2
+    unit 1 (22) and B1 unit 1 (29). Everything else locks: A1's other 106
+    lessons, A2's 209 and B1's 281, unless the account bought them in Stripe's
+    test mode. And while `WEB_SALES` is off, the website can't sell them, so
+    a tester without an iPhone can't go on past the free units at all.
+  - **A2 unit 11** (16 lessons, drafts) leaves the A2 path.
+  - **The mock exams:** A2 mocks 1–3 and B1 mocks 1–3 are drafts, so they leave
+    the path, their pages say they aren't open yet, and the pricing page stops
+    listing them with their courses. The A2 model test (`/test/a2`) leaves the
+    path too (an experiment), though its link still opens for A2's owners. The
+    A1 level check stays, free. **Owner:** launch the six mocks (drop `draft`),
+    or keep them hidden for now.
+  - **Dev tools:** the "Dev" badge in lessons, opening any exercise, answering
+    again, `?step=` links, and the progress tools on Account.
 
 - [x] **Leave Vercel Hobby.** Slovko is on Vercel Pro (the owner, 2026-11-30), whose
   terms allow commercial use.
+- [x] **Supabase Pro** (the owner, 2026-11-30). On the Free plan, course audio
+  (about 836 MB) filled most of its 1 GB of storage, the audio Vercel's cache
+  refetches after every deploy counted against 5 GB of traffic a month, and
+  there were no backups. Over a quota for long, Supabase can make the database
+  read-only or refuse requests. Pro's quotas are far larger, and it keeps daily
+  backups. Its usage is in Supabase → Usage (and the dashboard item, below).
 - [x] **Move Supabase and the functions to Frankfurt** (switched 2026-11-30,
   20:22 UTC). The database, sign-in and audio are now in the Supabase project
   `lmscciqhxwtfdyvymios` (eu-central-1), and the functions in `fra1`
@@ -357,8 +379,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   and every model test (`model-test:check -- --all`), on every push to main
   that isn't only docs. Until 2026-11-09 the course and translation steps
   checked A1 alone and the model-test step only the first A2 test. A red run doesn't stop Vercel's deploy. The word-forms
-  check runs too but doesn't fail the run yet: 13 reading words were missing
-  from the table on 2026-11-06. The repo is private, so runs use GitHub's free
+  check fails the run too since 2026-11-30, when the last 13 reading words
+  joined the table. The repo is private, so runs use GitHub's free
   Actions minutes (2,000 a month); a run takes about two minutes.
 - **Offline copies are new** (October 2026). A service worker (`public/sw.js`)
   keeps pages, pictures and audio a learner has opened, for offline use. If it
@@ -612,8 +634,8 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   voice. The owner approved every text on 2026-11-09 ("mark draft lessons as
   good"): the 149 reading and listening lessons of A1, A2 units 1–10 and B1 are
   ordinary required lessons now, 55 of them heard first. A2 unit 11's four wait
-  with their unit. Owed since: 13 of the texts' words missing from the word table
-  (`morph:check` names them; their hint links lead nowhere). The 22 single words
+  with their unit. The 13 of the texts' words missing from the word table joined it on
+  2026-11-30, so their hint links work. The 22 single words
   the texts play on their own got their clips the same day.
 - **Native-speaker review in progress.** The A1 course (Slovak, plus the
   Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by

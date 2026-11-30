@@ -53,8 +53,6 @@ jobs:
       # Every test in the registry (src/lib/model-test/tests.ts), not only the first A2 one.
       - name: Model tests
         run: npm run -s model-test:check -- --all
-      # Shown, not yet required: new reading words still wait for the word table
-      # (13 on 2026-11-06; AUTHORING.md, "Word forms").
+      # Every word the course uses is in the word table (AUTHORING.md, "Word forms").
       - name: Word forms
         run: npm run -s morph:check
-        continue-on-error: true

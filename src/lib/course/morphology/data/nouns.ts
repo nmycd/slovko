@@ -83,7 +83,7 @@ automat      dub          automatu
 autor        chlap
 autorita     žena
 autoškola    žena
-babka        žena         ·          ·          p
+babka        žena         ·          ·          Gpl=babiek p
 bakalár      chlap
 balet        dub          baletu
 balík        dub          balíka
@@ -224,6 +224,7 @@ doktor       chlap
 doktorka     žena         ·          ·          p
 domácnosť    kosť
 domček       dub          domčeka
+domov        dub          domova
 doplnok      dub          doplnku
 dopoludnie   vysvedčenie
 doprava      žena
@@ -297,10 +298,11 @@ film         dub          filmu
 financie     ulica        ·          ·          pl Gpl=financií Dpl=financiám Lpl=financiách
 firma        žena
 flegmatik    chlap
+flegmatička  žena         ·          ·          Gpl=flegmatičiek p
 folk         dub          folku
 folklór      dub          folklóru
 formulár     stroj        formulára
-fotka        žena
+fotka        žena         ·          ·          Gpl=fotiek
 fotoaparát   dub          fotoaparátu
 fotografia   ulica
 fotografka   žena         ·          ·          p
@@ -329,6 +331,7 @@ hala         žena
 halušky      žena         ·          ·          pl Gpl=halušiek
 havária      ulica
 herec        chlap        herca
+herečka      žena         ·          ·          Gpl=herečiek p
 heslo        mesto        ·          ·          Gpl=hesiel
 história     ulica
 hlas         dub          hlasu
@@ -463,6 +466,7 @@ kolo         mesto
 koláč        stroj        koláča
 komentár     stroj        komentára
 kominár      chlap
+komisia      ulica
 kompromis    dub          kompromisu
 komunikácia  ulica
 komédia      ulica
@@ -1502,7 +1506,7 @@ zmysel       dub          zmyslu
 znak         dub          znaku
 znamenie     vysvedčenie
 znamienko    mesto
-známka       žena
+známka       žena         ·          ·          Gpl=známok
 zodpovednosť kosť
 zostatok     dub          zostatku
 zošit        dub          zošita

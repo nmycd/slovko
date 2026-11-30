@@ -904,6 +904,7 @@ zrýchliť     zrýchlim     zrýchlia
 zúčastniť    zúčastním    zúčastnia    sa
 zúčastňovať  zúčastňujem  zúčastňujú   sa
 zverejniť    zverejním    zverejnia
+zvykať       zvykám       zvykajú      si
 zvyknúť      zvyknem      zvyknú
 zvýšiť       zvýšim       zvýšia
 zvyšovať     zvyšujem     zvyšujú

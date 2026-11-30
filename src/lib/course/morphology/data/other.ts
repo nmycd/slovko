@@ -46,6 +46,7 @@ bezo preposition
 blízko adverb <blízky
 bližšie adverb <blízky
 bohužiaľ particle
+našťastie particle
 bezpečne adverb <bezpečný
 chladne adverb <chladný
 chladno adverb <chladný
@@ -255,6 +256,10 @@ rande noun
 rovno adverb
 ráno adverb
 rýchlo adverb <rýchly
+hlavne adverb <hlavný
+jednoducho adverb <jednoduchý
+krátko adverb <krátky
+tmavo adverb <tmavý
 samozrejme particle
 sem adverb
 skoro adverb
