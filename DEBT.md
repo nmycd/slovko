@@ -61,12 +61,12 @@ changing a Vercel environment variable, redeploy.
   (see *Legal pages*). Retention: 180 days, reports a year (a daily `pg_cron`
   job); a tester who asks to be deleted is deleted with their account in
   Supabase → Authentication.
-- [ ] **Contact form emails (Resend).** Messages are stored in Supabase
+- [x] **Contact form emails (Resend).** Messages are stored in Supabase
   (`contact_messages`). Until 2026-11-30 nothing emailed them, as
   `CONTACT_TO_EMAIL` was never set on Vercel. Since then each one also goes to
-  `hello@slovko.eu`, which Porkbun forwards to the owner (`src/lib/resend.ts`).
-  Owner: send one message through `/contact` and check it arrives and a reply
-  reaches the sender. Messages sent before then are only in the table.
+  `hello@slovko.eu`, which Porkbun forwards to the owner (`src/lib/resend.ts`);
+  the owner's test message arrived the same day. Messages sent before then are
+  only in the table.
 
 ### The phone app
 
@@ -648,11 +648,14 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   with their unit. The 13 of the texts' words missing from the word table joined it on
   2026-11-30, so their hint links work. The 22 single words
   the texts play on their own got their clips the same day.
-- **Native-speaker review in progress.** The A1 course (Slovak, plus the
-  Ukrainian, Russian, Uzbek and Georgian versions) was written and proofread by
-  AI, plus editorial passes. As of October 2026: English read and fine,
-  Ukrainian and Russian under review, Uzbek and Georgian planned. A Slovak
-  teacher should still review the Slovak before launch.
+- **Native-speaker review.** The courses were written and proofread by AI,
+  plus editorial passes. The Slovak: native speakers (a tutor Dima found) looked
+  at it and found it fine (the owner, 2026-11-30; which courses and how much,
+  the owner doesn't know). The translations: as of October 2026, English read
+  and fine, Ukrainian and Russian under review; Georgian and Uzbek testers are
+  waiting to try the beta (2026-11-30), and their notes are the native read
+  those two languages still want (the A2 and B1 items below, and the uz and ka
+  notes elsewhere in this file).
 - **A1 coverage gaps.** The coverage review of the live A1 course (October
   2026) left 43 medium and 100 low gaps, 34 points the gate matched but the
   course doesn't really teach, 5 everyday word fields under 70 % and 7 open
