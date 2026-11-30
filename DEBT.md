@@ -375,8 +375,9 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     entry number (§4 of the e-commerce act, 22/2004); and that under Managed Payments the
     buyer's contract of sale is with Link while Dima provides the course.
   - The trade register entry's number (`register` in `src/lib/seller.ts`: from Dima's
-    živnostenský list), and a check of the supervisory authority's address (SOI's office for
-    the Bratislava region).
+    živnostenský list). The supervisory authority's address (SOI's office for the Bratislava
+    region, Bajkalská 21/A) matches SOI's 2019 contract in the government contracts register
+    (crz.gov.sk), checked 2026-11-30.
   - The owner's yes to what the terms promise: 30 days' notice and a refund of unused web
     Premium if Slovko closes; Premium withdrawn within 14 days refunded for the unused part;
     30 days' notice before a renewal price changes; the unused part back if a change takes
