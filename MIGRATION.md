@@ -75,11 +75,18 @@ from DEBT.md.
     links, the proxy's refresh and the redirects all work. Without "IP Address
     Forwarding", 35 taps from 35 claimed addresses still shared one bucket of
     30, as on Vercel today.
+  - The owner then moved Resend to Pro and set 500 emails an hour and IP
+    Address Forwarding on both projects. On the live project, forwarding
+    works: a made-up address was refused after 30 email-link checks while
+    this Mac's own went through.
+  - On the new project the first save didn't take, so forwarded calls still
+    counted against this Mac. After the owner saved again, the same check
+    passed: 31 bad email-link tokens from one made-up address, the 31st
+    refused, then one from this Mac without the header, which went through.
+    Through the site (`next dev` on the new project), 35 taps from 35
+    addresses were none of them refused.
 - **Next:**
-  - The owner: Resend Pro, then the rate limits and IP Address Forwarding in
-    both projects.
-  - Code: run the 35-address test again with forwarding on (no refusals
-    expected), and, on the owner's word, add the hook's secret on Vercel.
+  - Code, on the owner's word: add the hook's secret on Vercel.
   - Then the rehearsal (1.7). Run the copy again just before 2.1; it takes
     only what's new or changed.
 - Where things are:
@@ -232,7 +239,7 @@ Open the old and new dashboards side by side and copy each page:
   | Limit | Set to | Why |
   | --- | --- | --- |
   | Sending emails, per hour, the whole project | **500** (was 20) | Raise it only once Resend is on Pro: 50,000 a month, no daily cap, 10 a second. 500 blocks no real launch spike. Fake sign-ups at full speed would need four days to use up the month's emails, time enough to notice. Applies with the hook too. |
-  | IP Address Forwarding (a section on the same page) | **on** | Since 2026-11-30, the server's sign-in calls send the learner's address in `Sb-Forwarded-For`, with the secret key (`src/lib/supabase/sign-in-key.ts`). That covers Google on the site, `/auth/callback`, email links and the proxy's refresh. Without forwarding, Supabase counts them all against Vercel's address, one bucket for everyone. |
+  | IP Address Forwarding (a section on the same page) | **on**, then check it took (the test in *Progress*) | Since 2026-11-30, the server's sign-in calls send the learner's address in `Sb-Forwarded-For`, with the secret key (`src/lib/supabase/sign-in-key.ts`). That covers Google on the site, `/auth/callback`, email links and the proxy's refresh. Without forwarding, Supabase counts them all against Vercel's address, one bucket for everyone. |
   | Token refreshes (the whole token endpoint: password, refresh, ID-token and PKCE sign-ins), per IP, 5 min | 150 (default) | Counted per learner once forwarding is on. It also bounds password guessing from one address. |
   | Token verifications (email links), per IP, 5 min | 30 (default) | Per learner too. It also guards the 6-digit codes against guessing. |
   | Sign-ups and sign-ins (sign-up, reset, resend, OTP), per IP, 5 min | 30 (default) | Made from the learner's own browser. |

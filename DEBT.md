@@ -277,21 +277,21 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   starts at once and they lose that right: Stripe Checkout can ask for that
   (`consent_collection` or `custom_text`) once the terms exist. Link them in the footer. Decide on a cookie notice: the
   app only uses its own functional storage today.
-- [ ] **Sign-in limits for launch** (decided 2026-11-30; MIGRATION.md, *Rate
-  limits*, has the table).
-  - Done in code: the server's sign-in calls pass on the learner's address
+- [x] **Sign-in limits for launch** (2026-11-30; MIGRATION.md, *Rate limits*,
+  has the table).
+  - Resend is on **Pro**: $20 a month, 50,000 emails, no daily cap. Overage
+    billing stays off unless turned on, so sending stops at 50,000.
+  - Both Supabase projects send at most **500** emails an hour and have **IP
+    Address Forwarding** on. The other limits are Supabase's defaults.
+  - The server's sign-in calls pass on the learner's address
     (`Sb-Forwarded-For`, with the secret key; `src/lib/supabase/sign-in-key.ts`).
     Those are Google on the site, `/auth/callback`, email links and the
     proxy's refresh. A sign-in email Resend refuses as too fast (more than
     10 a second) is retried once.
-  - Owner:
-    - Resend → Settings → Billing → **Pro** ($20 a month, 50,000 emails, no
-      daily cap; overage billing off unless turned on). The free plan's 100 a
-      day would stop sign-up and reset emails on a busy day.
-    - Then, in **both** Supabase projects (Authentication → Rate Limits):
-      emails **500** an hour, and **IP Address Forwarding** on. Until
-      forwarding is on, every learner shares Vercel's buckets: 30 email links
-      and 150 token calls per 5 minutes.
+  - Checked on the live project the same day: one made-up address was refused
+    after 30 email-link checks while this Mac's own went through, so each
+    learner has their own bucket. The owner's Google sign-in on slovko.eu
+    worked in a private window after the change.
 
 ### Housekeeping
 
