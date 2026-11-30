@@ -10,7 +10,8 @@ from DEBT.md.
 - **2026-11-06, preparation started.** The owner said go (checkpoint A) and
   made the new project, `lmscciqhxwtfdyvymios`. Its database address is in
   AWS's eu-central-1 range. It runs Postgres 17.11, like the old one.
-- Done: 1.1 to 1.6 (1.5 on 2026-11-30). Checkpoint B was given on 2026-11-06.
+- Done: 1.1 to 1.7 (1.5 and 1.7 on 2026-11-30). Checkpoint B was given on
+  2026-11-06.
 - **What the live project holds** (read-only, 2026-11-06):
   - *Schema:* `public` matches what migrations 0001–0010 build, exactly. A
     `pg_dump --schema-only` of each was compared: 401 lines, 92 tables,
@@ -90,8 +91,41 @@ from DEBT.md.
     redeployed (the same commit, 6b236c7). Checked with a signed hook call
     for an email type Slovko never sends, so nothing went out: both secrets
     are accepted (422) and a wrong one is refused (401).
-- **Next:** the rehearsal (1.7). Run the copy again just before 2.1; it takes
-  only what's new or changed.
+- **The rehearsal (1.7) passed on 2026-11-30**, 19:57–20:15 UTC:
+
+  | Step | Took |
+  | --- | --- |
+  | Audio top-up, `copy-storage.ts` (735 files new since 2026-11-06, 26 MB, none failed) | 4 min 6 s |
+  | Data dump from the live project (13 tables, 1.1 MB) | 11 s |
+  | Restore into the new project (one transaction, triggers paused) | 7 s |
+  | `compare.sh` | 2 s |
+
+  - Every count matched: 9 users, 10 identities, 792 `lesson_progress`, 2,051
+    `review_cards`, 27,732 audio files and the rest.
+  - The site ran locally against the new project on port 3000. That's the
+    port Google's and Supabase's local return addresses allow. The launcher
+    linked the main checkout's `.env.local` into the worktree and set only the
+    Supabase values, plus `TTS_LIVE_GENERATION=false`.
+  - The owner checked: password, Google and Apple sign-in (the first use of
+    the Apple return URL on the new project), progress and courses, the
+    review deck, audio, speaking, the contact form, a sign-up email, and a
+    password reset. All of them worked.
+  - The emails went through slovko.eu's hook with the new secret and Resend.
+    The address used had waited unconfirmed since 2026-11-06, so signing up
+    again resent its confirmation.
+  - A real checkout couldn't be tried: every account gets Premium in the
+    tester phase. Instead, a made-up `checkout.session.completed` for one
+    course, signed with the local webhook secret, granted the course in the
+    new project (row deleted afterwards). That's the path a real purchase
+    takes after Stripe.
+  - Supabase clears `confirmation_sent_at` and `recovery_sent_at` once a link
+    is used. To see whether an email worked, look at `email_confirmed_at`,
+    `last_sign_in_at` and `updated_at`.
+  - The new project now holds the rehearsal's rows on top of the copy. Step
+    2.2 clears them. The dump was deleted.
+- **Next:** ✋ C: the owner picks the night and tells testers. Code prepares
+  the switch commit (1.8). Run the copy again just before 2.1; it takes only
+  what's new or changed.
 - Where things are:
   - Both projects' values are in `.env.migration.local`, in the worktree of
     the session doing the move (`.claude/worktrees/dreamy-leakey-f79141`).
