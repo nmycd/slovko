@@ -157,11 +157,10 @@ sends the same kind of email, whose link goes on to `/account/password`. It need
 The words are in `src/lib/email/auth-email-copy.ts`.
 
 Messages from `/contact` are stored in the `contact_messages` table (read them
-in the Supabase Table Editor). To also get each one by email, create an API key
-at resend.com and set `RESEND_API_KEY` and `CONTACT_TO_EMAIL`; replies go
-straight to the sender. Until you verify a domain in Resend, mail comes from
-`onboarding@resend.dev` and can only go to the address your Resend account was
-created with. After verifying one, set `CONTACT_FROM_EMAIL`.
+in the Supabase Table Editor), and with `RESEND_API_KEY` set each one is also
+emailed to `hello@slovko.eu` (which Porkbun forwards to the owner), from
+`hello@slovko.eu`; replying answers the sender. `CONTACT_TO_EMAIL` and
+`CONTACT_FROM_EMAIL` change those addresses.
 
 ### RevenueCat (In-App Purchase in the app)
 

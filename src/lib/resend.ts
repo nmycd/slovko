@@ -1,25 +1,28 @@
 // Email through Resend's REST API, server only: the sign-in emails Supabase asks
-// for (api/auth/send-email), and an optional note for each contact message.
-// Without RESEND_API_KEY and CONTACT_TO_EMAIL, contact messages are only stored in
-// Supabase (contact_messages).
+// for (api/auth/send-email), and a note for each contact message. Without
+// RESEND_API_KEY, contact messages are only stored in Supabase (contact_messages).
 
 const API = "https://api.resend.com/emails";
 
-// onboarding@resend.dev works without a verified domain, but Resend then only
-// delivers to the address the Resend account was created with.
-const DEFAULT_FROM = "Slovko <onboarding@resend.dev>";
+// Contact messages go to Slovko's own address, which Porkbun forwards to the owner's
+// inbox (DEBT.md, "Sign-up emails"), from an address on the domain verified in Resend.
+const CONTACT_TO = "hello@slovko.eu";
+const CONTACT_FROM = "Slovko contact form <hello@slovko.eu>";
 
 export function isContactEmailConfigured(): boolean {
-  return Boolean(process.env.RESEND_API_KEY && process.env.CONTACT_TO_EMAIL);
+  return Boolean(process.env.RESEND_API_KEY);
 }
 
 type ContactMessage = { name: string; email: string; message: string; locale: string | null; userId: string | null };
 
-/** Emails a contact message to CONTACT_TO_EMAIL, with reply-to set to the sender. */
+/**
+ * Emails a contact message to CONTACT_TO_EMAIL (default hello@slovko.eu), with reply-to set
+ * to the sender, so answering it in the inbox answers them.
+ */
 export async function sendContactEmail(msg: ContactMessage): Promise<void> {
   await sendEmail({
-    from: process.env.CONTACT_FROM_EMAIL || DEFAULT_FROM,
-    to: process.env.CONTACT_TO_EMAIL!,
+    from: process.env.CONTACT_FROM_EMAIL || CONTACT_FROM,
+    to: process.env.CONTACT_TO_EMAIL || CONTACT_TO,
     reply_to: msg.email,
     subject: `Slovko contact: ${msg.name}`,
     text: [

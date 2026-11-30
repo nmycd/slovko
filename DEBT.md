@@ -62,11 +62,11 @@ changing a Vercel environment variable, redeploy.
   job); a tester who asks to be deleted is deleted with their account in
   Supabase → Authentication.
 - [ ] **Contact form emails (Resend).** Messages are stored in Supabase
-  (`contact_messages`); read them in the Supabase table editor. To also get
-  each one by email: create a Resend API key, and on Vercel set
-  `RESEND_API_KEY` and `CONTACT_TO_EMAIL` (your inbox). Without a verified
-  domain, Resend only delivers to your Resend account's own address. Once the
-  domain is verified, set `CONTACT_FROM_EMAIL` too.
+  (`contact_messages`). Until 2026-11-30 nothing emailed them, as
+  `CONTACT_TO_EMAIL` was never set on Vercel. Since then each one also goes to
+  `hello@slovko.eu`, which Porkbun forwards to the owner (`src/lib/resend.ts`).
+  Owner: send one message through `/contact` and check it arrives and a reply
+  reaches the sender. Messages sent before then are only in the table.
 
 ### The phone app
 
@@ -323,8 +323,19 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 - [ ] **Legal pages:** the privacy policy is live at `/privacy` since
   2026-11-03 (English only; operator "Slovko", contact form, answers within 30
   days). Keep it in step: a new table, service or retention period changes it.
-  Still owed: terms of service, and a refund and cancellation policy
-  (Stripe expects one). For single courses (the owner, 2026-10-29): refunds by
+  Drafted 2026-11-30, off until filled in: the seller's details in
+  `src/lib/seller.ts` (`SELLER`: name, address, IČO, the trade register entry,
+  email, the supervisory authority), and terms of use at `/terms`, which
+  answers 404 until then. Filling `SELLER` in turns on `/terms`, its footer
+  link and sitemap entry, and names the seller in the privacy policy's "Who
+  runs Slovko" (EU privacy law wants the controller named, and Slovak law, as
+  far as checked, a business site's name, address and IČO). Before that:
+  Dima's details, an accountant's or lawyer's read of the terms, and the
+  owner's yes to what they promise: 30 days' notice and a refund of unused
+  web Premium if Slovko closes, refunds for withdrawing from Premium, and the
+  wording about AI-made lessons. The footer's "Terms of use" in Uzbek and
+  Georgian wants a native read. Still owed after that: a refund and
+  cancellation policy (Stripe expects one; the terms cover the basics). For single courses (the owner, 2026-10-29): refunds by
   hand from the Stripe dashboard on request; a full refund or a lost chargeback
   takes the course back by itself, a partial refund doesn't. EU buyers have 14
   days to withdraw from a digital purchase unless they agree at checkout that it
