@@ -61,8 +61,19 @@ from DEBT.md.
     already lack 12 tile clips (A1 2, A2 10) and 3 single-word takes
     (about 360 characters). That's a gap from before the move, for the
     next audio batch.
-- **Next:** the owner's settings (1.5), then the rehearsal (1.7). Run the copy
-  again just before 2.1; it takes only what's new or changed.
+- **2026-11-30, step 1.5 under way.** The Frankfurt project was still up,
+  and its schema still current (no migration after 0010). In three weeks,
+  735 new audio files (26 MB) were added to the old bucket; the next copy
+  takes them.
+  - The owner set the Apple provider and the Services ID's new domain and
+    return URL.
+  - Google is on, but with the old project's three Client IDs; the old web
+    client `668612214320-…` still has to go.
+  - Redirect URLs, rate limits (*Rate limits* below) and the Send Email hook
+    are being set.
+- **Next:** finish 1.5. Code checks the settings and adds the hook's secret
+  on Vercel. Then the rehearsal (1.7). Run the copy again just before 2.1; it
+  takes only what's new or changed.
 - Where things are:
   - Both projects' values are in `.env.migration.local`, in the worktree of
     the session doing the move (`.claude/worktrees/dreamy-leakey-f79141`).
@@ -176,25 +187,50 @@ Also checked after the restore (step 1.4):
 Open the old and new dashboards side by side and copy each page:
 
 - **Authentication → URL Configuration:** Site URL `https://slovko.eu`;
-  redirect URLs `https://slovko.eu/**`, the `slovko-eight.vercel.app` ones,
-  and `http://localhost:3000/auth/callback`. Leave out the old trycloudflare
-  ones (DEBT.md, *Housekeeping*).
+  redirect URLs `https://slovko.eu/**` and `http://localhost:3000/**`. Leave
+  out:
+  - the `slovko-eight.vercel.app` ones: since 2026-11-06 the proxy sends every
+    page there on to slovko.eu, so no sign-in starts on that address;
+  - the old trycloudflare ones (DEBT.md, *Housekeeping*).
+
+  Locally, the address Supabase sends people back to carries `?next=…`
+  (`/auth/callback?next=…`), so the rehearsal needs the `**` rather than the
+  exact callback. Otherwise Supabase falls back to the Site URL, and a local
+  Apple sign-in or email link lands on slovko.eu, which still uses the old
+  project.
 - **Sign In / Providers:**
   - Email: the same switches as the old project (confirm email and the rest).
   - Apple: Client IDs `com.slovko.app.web,com.slovko.app`, with the Services
     ID first. The secret key is the client-secret JWT. It names the Services
     ID, not the Supabase project, so the current one works. Or make a fresh
-    one from the `.p8`, which resets the 2027-04-30 renewal date in DEBT.md.
+    one from the `.p8`, which resets the renewal date in MAINTENANCE.md.
   - Google: Client IDs `<slovko web>,<iOS>` (both `974006441459-…`, the
     Google Cloud project "slovko"), and slovko web's secret
     (`GOOGLE_WEB_CLIENT_SECRET`). "Skip nonce checks" stays off. Supabase only
     checks Google's ID tokens: the site and the app both sign in with
     `signInWithIdToken`, so Google never redirects to Supabase.
-- **Hooks → Send Email:** HTTPS, `https://slovko.eu/api/auth/send-email`,
-  with a new secret (step 1.3).
-- **Rate Limits**, sessions and JWT expiry, password rules, attack
-  protection: the old project's numbers. The email limit applies even with
-  the hook (memory note *auth emails*).
+- **Hooks → Send Email:** Add hook → Send Email. Turn it on, choose hook
+  type **HTTPS** (not Postgres) and the URL
+  `https://slovko.eu/api/auth/send-email`, then **Generate secret** and Create
+  hook. The secret ("v1,whsec_…") goes into `.env.migration.local` as
+  `NEW_SEND_EMAIL_HOOK_SECRET`, never into a chat. Code then sets Vercel's
+  `SEND_EMAIL_HOOK_SECRET` to the old secret and the new one, separated by a
+  space (step 1.3). The next deploy picks it up. Until then the new project
+  can't send email, which is fine while it has no learners.
+- **Rate Limits** (decided 2026-11-30, for testers; DEBT.md, *Sign-in limits
+  for launch day*, says what changes before launch):
+
+  | Limit | Old project | New project | Why |
+  | --- | --- | --- | --- |
+  | Sending emails, per hour, the whole project | 20 | 30 | Resend's free plan sends 100 a day, so a higher number lets no more email through. This stops one bad hour of fake sign-ups from using up the day. Applies with the hook too. |
+  | Token refreshes, per IP, 5 min | 150 (default) | 300 | The proxy refreshes sessions from Vercel's addresses, shared by every learner. A refresh needs a valid refresh token, so a higher limit risks little. |
+  | Token verifications, per IP, 5 min | 30 (default) | 30 | Email links are checked from Vercel (`/auth/confirm/verify`), but Resend's 100 a day keeps them well under this. It also guards the 6-digit codes against guessing. |
+  | Sign-ups and sign-ins, per IP, 5 min | 30 (default) | 30 | Password sign-in comes from the learner's own address. Google's comes from Vercel, and 30 is plenty for testers. |
+  | SMS, anonymous, Web3 | defaults | defaults | Unused. |
+  | Minimum interval per user | 60 s | 60 s | Only applies with custom SMTP, which the hook replaces. |
+
+- Sessions and JWT expiry, password rules, attack protection: the old
+  project's numbers.
 - Email templates and SMTP: unused, since the hook sends the email.
 - **API keys:** the new publishable and secret keys.
 - **Database:** check the old project's Postgres version (Settings →

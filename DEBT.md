@@ -7,6 +7,9 @@ What's unfinished, half-done or waiting on someone. Two kinds:
 - **Tech and content debt:** shortcuts in the code or course, and what fixing
   them involves.
 
+Jobs that come back on a schedule, such as renewing Apple's client secret, are
+in [MAINTENANCE.md](MAINTENANCE.md).
+
 Production is https://slovko.eu (Vercel Hobby, deploys every push to
 `main`); the old https://slovko-eight.vercel.app sends page loads there. After
 changing a Vercel environment variable, redeploy.
@@ -69,12 +72,6 @@ changing a Vercel environment variable, redeploy.
 The plan, the decisions (2026-10-27) and what the app does differently:
 [MOBILE.md](MOBILE.md).
 
-- [ ] **Renew Apple's client secret by 2027-04-30.** Sign in with Apple on the
-  site needs it, and Apple lets it last six months at most; it was made on
-  2026-11-03. Make a new one from the same `AuthKey_….p8` with the generator on
-  Supabase's Apple guide (in Chrome or Firefox) and paste it in Supabase →
-  Authentication → Sign In / Providers → Apple. Missed, web sign-in with Apple
-  fails (the app's doesn't use it). MOBILE.md, "Setting up sign-in", step 4.
 - [ ] **Put the app in the App Store.** It's on TestFlight only (internal
   testers), so the site's "Slovko is better in the app" card says "Coming soon
   to the App Store". The first version is free (the owner, 2026-11-25): every
@@ -280,6 +277,26 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   starts at once and they lose that right: Stripe Checkout can ask for that
   (`consent_collection` or `custom_text`) once the terms exist. Link them in the footer. Decide on a cookie notice: the
   app only uses its own functional storage today.
+- [ ] **Sign-in limits for launch day.** Two limits are sized for testers
+  (decided 2026-11-30, MIGRATION.md, *Rate limits*):
+  - **Emails.** Resend's free plan sends 100 emails a day (3,000 a month).
+    Past that, sign-up and password-reset emails fail with "The email couldn't
+    be sent". Supabase's email limit is 30 an hour, so one bad hour can't use
+    up the day. Before announcing anything: Resend Pro (no daily cap), then
+    raise Supabase's limit to about 200 an hour.
+  - **Per-IP limits seeing Vercel's address.** Supabase limits sign-ins,
+    email-link checks and token refreshes per IP address. Four of our calls
+    reach it from Vercel, not from the learner's browser, so learners share
+    Vercel's addresses there:
+    - Google sign-in on the site (`/auth/google/callback`);
+    - the email link's button (`/auth/confirm/verify`);
+    - `/auth/callback`;
+    - the proxy's session refresh.
+
+    That's 30 sign-ins and 30 link checks per 5 minutes, and 300 refreshes.
+    Either raise those limits, or send the learner's IP in `Sb-Forwarded-For`.
+    Supabase reads that header only when it's turned on in the project's Auth
+    settings and the call uses the secret key, which these calls don't today.
 
 ### Housekeeping
 

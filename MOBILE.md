@@ -311,7 +311,7 @@ project signs with the owner's team, `R4SQ9339PH`.
    (supabase.com/docs/guides/auth/social-login/auth-apple), its generator (in
    Chrome or Firefox, not Safari) turns the `.p8`, Key ID, Team ID and the
    Services ID into a secret, in the browser. **It lasts six months** (the
-   first was made on 2026-11-03; DEBT.md holds the renewal date): make a new
+   first was made on 2026-11-03; [MAINTENANCE.md](MAINTENANCE.md) holds the renewal date): make a new
    one from the same `.p8` before then, or web sign-in with Apple stops
    working. The app's sign-in doesn't use it.
 5. **Supabase** (Authentication → Sign In / Providers → Apple): enable it.
