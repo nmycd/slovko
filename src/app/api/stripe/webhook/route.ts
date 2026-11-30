@@ -1,5 +1,10 @@
 import type Stripe from "stripe";
-import { isCourseId } from "@/lib/course/courses";
+import { courseById, isCourseId } from "@/lib/course/courses";
+import { emailLocale } from "@/lib/email/auth-email";
+import { renderPurchaseEmail, type Bought } from "@/lib/email/purchase-email";
+import { siteUrl } from "@/lib/env";
+import { authEmailFrom, sendEmail } from "@/lib/resend";
+import { SELLER } from "@/lib/seller";
 import { ACTIVE_STATUSES, getStripe } from "@/lib/stripe";
 import { getSupabaseAdmin } from "@/lib/supabase/server";
 
@@ -8,7 +13,8 @@ import { getSupabaseAdmin } from "@/lib/supabase/server";
 // mirrored into `subscriptions`, and `profiles.is_premium` is recomputed.
 // A single course or a bundle bought once (lib/plans) gets a row in
 // `course_entitlements` for each of its courses when paid; a full refund or a lost
-// dispute revokes them.
+// dispute revokes them. Each website purchase gets an email that confirms it, with the
+// buyer's consent to access starting at once (lib/email/purchase-email).
 export async function POST(request: Request) {
   const stripe = getStripe();
   const admin = getSupabaseAdmin();
@@ -30,13 +36,16 @@ export async function POST(request: Request) {
     case "checkout.session.completed":
     case "checkout.session.async_payment_succeeded": {
       const session = event.data.object;
+      let plan: "monthly" | "yearly" | null = null;
       if (session.mode === "subscription" && typeof session.subscription === "string") {
         const sub = await stripe.subscriptions.retrieve(session.subscription);
         await syncSubscription(sub, session.client_reference_id);
+        plan = sub.items.data[0]?.price.recurring?.interval === "year" ? "yearly" : "monthly";
       }
       // A bank payment can still be on its way when checkout completes: its course is
-      // granted when it arrives (async_payment_succeeded).
+      // granted, and the email sent, when it arrives (async_payment_succeeded).
       if (session.mode === "payment" && session.payment_status !== "unpaid") await grantCourse(session);
+      if (session.payment_status !== "unpaid") await confirmPurchase(session, plan);
       break;
     }
     case "charge.refunded": {
@@ -123,6 +132,37 @@ export async function POST(request: Request) {
       { onConflict: "source,external_id,course", ignoreDuplicates: true },
     );
     if (error) throw new Error(`course_entitlements upsert failed: ${error.message}`);
+  }
+
+  /**
+   * The email that confirms a purchase and the consent given before it. Not for checkouts made
+   * before the tick box (no `withdrawal_waiver`), nor without Resend. A failure is logged and
+   * the purchase stands: Stripe isn't asked to deliver the event again for it.
+   */
+  async function confirmPurchase(session: Stripe.Checkout.Session, plan: "monthly" | "yearly" | null) {
+    if (!process.env.RESEND_API_KEY || !session.metadata?.withdrawal_waiver) return;
+    const userId = session.metadata.supabase_user_id || session.client_reference_id;
+    const courses = (session.metadata.courses ?? "").split(",").filter(isCourseId);
+    const bought: Bought | null = plan ? { plan } : courses.length ? { courses } : null;
+    if (!userId || !bought) return;
+    try {
+      const { data } = await admin!.auth.admin.getUserById(userId);
+      const to = session.customer_details?.email ?? data.user?.email;
+      if (!to) return;
+      const base = siteUrl(request);
+      const email = renderPurchaseEmail({
+        locale: emailLocale(data.user?.user_metadata),
+        bought,
+        amount: session.amount_total ?? 0,
+        currency: session.currency ?? "eur",
+        paidAt: new Date(event.created * 1000),
+        link: courses.length ? `${base}${courseById(courses[0]).path}` : `${base}/learn`,
+        managed: process.env.STRIPE_MANAGED_PAYMENTS === "true",
+      });
+      await sendEmail({ from: authEmailFrom(), to, reply_to: SELLER.email, ...email, idempotencyKey: `purchase-${session.id}` });
+    } catch (err) {
+      console.error(`Stripe webhook: purchase email for checkout ${session.id} failed:`, err);
+    }
   }
 
   /** Takes back the courses a payment bought, if it bought any (Premium's payments didn't). */

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { SELLER, sellerLine } from "@/lib/seller";
+import { LegalPage, LegalSection as Section } from "@/components/legal-page";
+import { SELLER } from "@/lib/seller";
 
 export const metadata: Metadata = { title: "Privacy policy", alternates: { canonical: "/privacy" } };
 
@@ -11,9 +12,7 @@ const UPDATED = "30 November 2026";
 // belongs here too. English only for now.
 export default function PrivacyPage() {
   return (
-    <article className="mx-auto max-w-2xl px-4 py-10 sm:py-14">
-      <h1 className="text-4xl">Privacy policy</h1>
-      <p className="mt-2 text-sm font-semibold text-muted">Updated {UPDATED}</p>
+    <LegalPage title="Privacy policy" updated={UPDATED}>
 
       <p className="mt-6 text-lg">
         Slovko is a course for learning Slovak, on this website and in the Slovko app for iPhone. This page says
@@ -21,18 +20,12 @@ export default function PrivacyPage() {
       </p>
 
       <Section title="Who runs Slovko">
-        {SELLER ? (
-          <p>
-            {sellerLine(SELLER)} runs Slovko, is responsible for your data and decides how it&apos;s used. Questions,
-            requests and complaints go to <a href={`mailto:${SELLER.email}`}>{SELLER.email}</a> or through the{" "}
-            <Link href="/contact">contact form</Link>; we answer within 30 days.
-          </p>
-        ) : (
-          <p>
-            Slovko is responsible for your data and decides how it&apos;s used. Questions, requests and complaints go
-            through the <Link href="/contact">contact form</Link>; we answer within 30 days.
-          </p>
-        )}
+        <p>
+          Slovko is provided by {SELLER.name}, a sole trader registered in Slovakia (IČO {SELLER.ico}), at{" "}
+          {SELLER.address}. He is responsible for your data (the controller) and decides how it&apos;s used.
+          Questions, requests and complaints go through the <Link href="/contact">contact form</Link> or to{" "}
+          <a href={`mailto:${SELLER.email}`}>{SELLER.email}</a>; we answer within 30 days.
+        </p>
       </Section>
 
       <Section title="What we keep">
@@ -74,7 +67,9 @@ export default function PrivacyPage() {
         <p>
           On the website, payments go through Stripe; in the iPhone app, through Apple&apos;s App Store. We never
           see your card. We keep your Stripe customer ID, each subscription&apos;s status and renewal date, which
-          courses you&apos;ve bought, and for App Store purchases Apple&apos;s transaction IDs.
+          courses you&apos;ve bought, for App Store purchases Apple&apos;s transaction IDs, and, for website
+          purchases, that you agreed before paying to the course starting at once (see the{" "}
+          <Link href="/terms#withdrawal">terms</Link>). After a website purchase we email you a confirmation.
         </p>
 
         <h3>Messages to us</h3>
@@ -112,7 +107,9 @@ export default function PrivacyPage() {
             IP address and keep request logs for a short time.
           </li>
           <li>
-            <strong>Stripe</strong> takes payments on the website and keeps the records the law requires.
+            <strong>Stripe</strong> takes payments on the website. Its Link service sells there as the merchant of
+            record: it gets your email address, payment details and billing address, charges any VAT, sends your
+            receipt and keeps the records tax law requires, as a seller under its own privacy policy.
           </li>
           <li>
             <strong>Apple</strong> takes payments in the iPhone app, and <strong>RevenueCat</strong> checks those
@@ -120,8 +117,8 @@ export default function PrivacyPage() {
             name, email or card.
           </li>
           <li>
-            <strong>Resend</strong> sends Slovko&apos;s emails: sign-up and password links, and each message from
-            the contact form, to our own inbox.
+            <strong>Resend</strong> sends Slovko&apos;s emails: sign-up and password links, purchase confirmations,
+            and each message from the contact form, to our own inbox.
           </li>
           <li>
             <strong>ElevenLabs</strong> turns speaking answers into text. It also voices the course&apos;s audio,
@@ -176,15 +173,6 @@ export default function PrivacyPage() {
           used, we&apos;ll tell you in Slovko before it applies.
         </p>
       </Section>
-    </article>
-  );
-}
-
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <section className="mt-10 space-y-3 text-text [&_a]:font-semibold [&_a]:text-brand [&_a]:underline [&_a]:underline-offset-2 [&_h3]:mt-5 [&_h3]:text-lg [&_h3]:font-bold [&_li]:ml-5 [&_li]:list-disc [&_ul]:space-y-2">
-      <h2 className="text-2xl">{title}</h2>
-      {children}
-    </section>
+    </LegalPage>
   );
 }

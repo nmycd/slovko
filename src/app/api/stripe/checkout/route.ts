@@ -1,13 +1,17 @@
 import { courseById, isCourseId, type CourseId } from "@/lib/course/courses";
 import { everyoneTests, siteUrl } from "@/lib/env";
 import { bundleById, forSale, WEB_SALES, type PlanId } from "@/lib/plans";
-import { getStripe, managedPayments, oneTimePriceId, priceIdFor } from "@/lib/stripe";
+import { TERMS_UPDATED } from "@/lib/seller";
+import { customerExists, getStripe, managedPayments, oneTimePriceId, priceIdFor } from "@/lib/stripe";
 import { getCurrentUser, getSupabaseAdmin } from "@/lib/supabase/server";
 
 // POST /api/stripe/checkout { plan: "monthly" | "yearly" } → { url }: Premium, a subscription.
 // POST /api/stripe/checkout { course: "a1" | "a2" | "b1" } → { url }: one course, paid once
 // (lib/plans); the webhook grants it.
 // POST /api/stripe/checkout { bundle: "a1-a2" } → { url }: its courses in one payment.
+// Each needs `consent: true`: the buyer ticked that access starts at once, which ends the
+// 14-day right to withdraw from a course (Premium keeps it, for the unused part; the terms). It's kept on the payment's metadata, with
+// the terms' version, and the webhook's purchase email confirms it.
 // While the website doesn't sell (WEB_SALES in lib/plans, "App Store first"), every request
 // is refused: a page left open from before can't start a Stripe payment either.
 export async function POST(request: Request) {
@@ -22,7 +26,16 @@ export async function POST(request: Request) {
   const user = await getCurrentUser();
   if (!user) return Response.json({ error: "Sign in first" }, { status: 401 });
 
-  const body = (await request.json().catch(() => ({}))) as { plan?: PlanId; course?: string; bundle?: string };
+  const body = (await request.json().catch(() => ({}))) as {
+    plan?: PlanId;
+    course?: string;
+    bundle?: string;
+    consent?: boolean;
+  };
+  if (body.consent !== true) {
+    return Response.json({ error: "Tick the box about the right to withdraw first" }, { status: 400 });
+  }
+  const consent = { withdrawal_waiver: new Date().toISOString(), terms: TERMS_UPDATED };
   const bundle = body.bundle !== undefined ? bundleById(body.bundle) : undefined;
   // What a one-time payment buys: one course, or a bundle's courses.
   const buying: CourseId[] | null =
@@ -65,6 +78,8 @@ export async function POST(request: Request) {
     if (owned.length) return Response.json({ error: "You already own this course" }, { status: 409 });
   }
   let customer = profile?.stripe_customer_id as string | null | undefined;
+  // One made in test mode isn't there once the keys are live (lib/stripe): a new one replaces it.
+  if (customer && !(await customerExists(stripe, customer))) customer = null;
   if (!customer) {
     const created = await stripe.customers.create({
       email: user.email,
@@ -78,7 +93,12 @@ export async function POST(request: Request) {
   if (buying) {
     // On the session for the grant, on the payment for refunds and disputes. `courses`:
     // every course it buys; `course` stays for a single course's sessions made before bundles.
-    const metadata = { supabase_user_id: user.id, courses: buying.join(","), ...(bundle && { bundle: bundle.id }) };
+    const metadata = {
+      supabase_user_id: user.id,
+      courses: buying.join(","),
+      ...(bundle && { bundle: bundle.id }),
+      ...consent,
+    };
     // Back to the first course's path, whose banner waits for the purchase.
     const back = bundle ? `bundle=${bundle.id}` : `course=${buying[0]}`;
     const session = await stripe.checkout.sessions.create({
@@ -100,7 +120,8 @@ export async function POST(request: Request) {
     customer,
     client_reference_id: user.id,
     line_items: [{ price, quantity: 1 }],
-    subscription_data: { metadata: { supabase_user_id: user.id } },
+    metadata: { supabase_user_id: user.id, ...consent },
+    subscription_data: { metadata: { supabase_user_id: user.id, ...consent } },
     allow_promotion_codes: true,
     ...managedPayments(),
     success_url: `${base}/learn?checkout=success`,

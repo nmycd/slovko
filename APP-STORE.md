@@ -14,7 +14,8 @@ signs the Paid Apps agreement, gives his bank and tax details and invites the ow
 Admin (steps sent to him in Russian); the owner and Claude then set the app up again under
 his team: a new app ID, Sign in with Apple, the products, the shell build. The app record
 "Slovko" on the owner's account is removed to free the name. Until then, testers use
-TestFlight from the owner's account, which sells nothing.
+TestFlight from the owner's account, which sells nothing. Dima sells on the website too,
+through Stripe (below, and DEBT.md, "Web sales").
 
 Status: the code is in (shell 7, uploaded to App Store Connect on 2026-11-30). Every
 step marked **you** is the owner's: accounts, agreements, money and Apple's and
@@ -199,10 +200,12 @@ The version page → Build → the newest shell 7 build; "In-App Purchases and S
   "Get the app" badges, the pricing page's "Buy in the Slovko app", Safari's banner and
   `/get-app` then lead to it.
 
-## Later: selling on the website
+## Selling on the website
 
-Off until one of these is done (DEBT.md, "Web sales"): register for EU VAT (the non-Union
-OSS scheme: no fee, quarterly returns from the first euro, Stripe Tax at 0.5% a sale), or
-sell through a merchant of record (Stripe Managed Payments is ready in code: DEBT.md,
-"Stripe Managed Payments"). Then Stripe's live mode, terms of service and a
-refund and withdrawal policy, and `WEB_SALES = true`.
+Decided on 2026-11-30 (DEBT.md, "Web sales"): Dima, as a sole trader in Slovakia, sells on
+the website too, through Stripe Managed Payments, where Stripe's Link is the merchant of
+record and handles VAT. The terms (`/terms`), the refund and withdrawal policy (`/refunds`),
+the tick box before Stripe and the purchase email are in code. Left: Dima takes over and
+activates the Stripe account, Stripe accepts it for Managed Payments, live prices and
+webhook, then `WEB_SALES = true` and a real purchase. The App Store side doesn't change:
+what's bought in either place opens in both.

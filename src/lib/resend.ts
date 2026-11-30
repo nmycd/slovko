@@ -1,6 +1,7 @@
 // Email through Resend's REST API, server only: the sign-in emails Supabase asks
-// for (api/auth/send-email), and a note for each contact message. Without
-// RESEND_API_KEY, contact messages are only stored in Supabase (contact_messages).
+// for (api/auth/send-email), the email after a website purchase (api/stripe/webhook),
+// and a note for each contact message. Without RESEND_API_KEY, contact messages are only
+// stored in Supabase (contact_messages).
 
 const API = "https://api.resend.com/emails";
 
@@ -46,7 +47,10 @@ export async function sendEmail(email: {
   text: string;
   html?: string;
   reply_to?: string;
+  /** Resend sends one email per key within a day: a webhook delivered twice emails once. */
+  idempotencyKey?: string;
 }): Promise<void> {
+  const { idempotencyKey, ...fields } = email;
   // Supabase gives its hook five seconds: Resend gets four of them, retries included.
   const deadline = Date.now() + 4000;
   for (let attempt = 1; ; attempt++) {
@@ -55,8 +59,9 @@ export async function sendEmail(email: {
       headers: {
         authorization: `Bearer ${process.env.RESEND_API_KEY}`,
         "content-type": "application/json",
+        ...(idempotencyKey && { "idempotency-key": idempotencyKey }),
       },
-      body: JSON.stringify({ ...email, to: [email.to] }),
+      body: JSON.stringify({ ...fields, to: [fields.to] }),
       signal: AbortSignal.timeout(Math.max(deadline - Date.now(), 1)),
     });
     if (res.ok) return;

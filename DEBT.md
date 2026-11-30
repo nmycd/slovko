@@ -269,79 +269,125 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     (slovko web, then iOS), and slovko web's secret (`GOOGLE_WEB_CLIENT_SECRET`
     in .env.local). Nothing changes in Google Cloud: Google sends learners
     back to slovko.eu, not to Supabase.
-- [ ] **Web sales** (off since 2026-11-30: `WEB_SALES` in `src/lib/plans.ts`; the
-  website shows the plans and points to the app, and `/api/stripe/checkout`
-  refuses). Selling on the web makes Slovko the seller, owing EU VAT from the
-  first sale. Before turning it on, one of: register for EU VAT through the
-  non-Union OSS scheme (as a seller outside the EU: online, in one EU country,
-  no fee as far as checked; quarterly returns, even empty ones, due a month after
-  each quarter; records kept 10 years) and turn on Stripe Tax (0.5% a sale) with
-  prices that include VAT; or sell through a merchant of record, which is the
-  seller and handles VAT: Stripe's own, Managed Payments, is ready in code (the
-  next item; 3.5% on top of the card fee, same checkout), while Paddle or Lemon
-  Squeezy (about 5% + 50¢ a sale) would need a new checkout. A seller in
-  Slovakia (a person or company there) would fall under other, often lighter,
-  rules for small sellers. Ask an accountant.
-  Then Stripe live mode and the legal pages (below), and `WEB_SALES = true`.
-- [ ] **Stripe Managed Payments** (prepared 2026-11-30; one way to open web
-  sales). Stripe, through Link, becomes the seller. It charges, files and pays
-  each buyer's VAT in more than 80 countries, and sends the receipts and
-  invoices. It also handles fraud and disputes. It costs 3.5 % a sale on top of
-  the card fee.
-  - Done: checkout passes `managed_payments` when `STRIPE_MANAGED_PAYMENTS=true`
-    (`src/lib/stripe.ts`). `npm run stripe:managed` reports, and `-- --apply`
-    sets, tax code `txcd_20060058` ("Training Services - Self-study Web-based")
-    on every product, and tax included in every price. Test mode is done. On
-    2026-11-30, Stripe created test-mode checkouts with it on, at the same
-    totals (€19.99, €9.99). Nobody paid through one.
-  - Owner: in the live Stripe account, Dashboard → Settings → Managed Payments.
-    Stripe reviews the account first. It takes sellers in Slovakia and the US,
-    and lists online courses as eligible. Whether a sole trader passes, only that
-    review says.
-  - Then: live prices (Stripe live mode, below) made with tax included and
-    that tax code (or `npm run stripe:managed -- --apply` with the live key),
-    then `STRIPE_MANAGED_PAYMENTS=true` on Vercel and `WEB_SALES = true`, then
-    one real purchase.
-  - What learners see: checkout and receipts say "Sold through Link", and bank
-    statements show `LINK.COM* …`. Prices show in their own currency, which
-    can't be turned off. Receipts and refund emails come from Stripe.
-  - Stripe can refund on its own within 60 days if it asks about a purchase and
-    hears nothing for 48 hours. So the support email in Stripe must be one
-    someone reads. The webhook takes the course back as for any full refund.
-  - Subscriptions started before the switch stay outside it.
-  - Still Slovko's: income tax (the accountant), help with the course itself,
-    and the terms and refund policy (below). Check that the 14-day withdrawal
-    consent works with it.
-- [ ] **Stripe live mode:** live keys and prices, plus a live webhook endpoint
-  and its secret, all set on the production host. The single courses need live
-  one-time prices with the same lookup keys as in test mode (`course_a1`,
-  `course_a2`, `course_b1`, and the A1 + A2 bundle's `bundle_a1_a2`; README,
-  Stripe), and the endpoint the same seven
-  events as the test one (`checkout.session.completed`,
-  `checkout.session.async_payment_succeeded`, `customer.subscription.*`,
-  `charge.refunded`, `charge.dispute.closed`).
-- [ ] **Legal pages:** the privacy policy is live at `/privacy` since
-  2026-11-03 (English only; operator "Slovko", contact form, answers within 30
-  days). Keep it in step: a new table, service or retention period changes it.
-  Drafted 2026-11-30, off until filled in: the seller's details in
-  `src/lib/seller.ts` (`SELLER`: name, address, IČO, the trade register entry,
-  email, the supervisory authority), and terms of use at `/terms`, which
-  answers 404 until then. Filling `SELLER` in turns on `/terms`, its footer
-  link and sitemap entry, and names the seller in the privacy policy's "Who
-  runs Slovko" (EU privacy law wants the controller named, and Slovak law, as
-  far as checked, a business site's name, address and IČO). Before that:
-  Dima's details, an accountant's or lawyer's read of the terms, and the
-  owner's yes to what they promise: 30 days' notice and a refund of unused
-  web Premium if Slovko closes, refunds for withdrawing from Premium, and the
-  wording about AI-made lessons. The footer's "Terms of use" in Uzbek and
-  Georgian wants a native read. Still owed after that: a refund and
-  cancellation policy (Stripe expects one; the terms cover the basics). For single courses (the owner, 2026-10-29): refunds by
-  hand from the Stripe dashboard on request; a full refund or a lost chargeback
-  takes the course back by itself, a partial refund doesn't. EU buyers have 14
-  days to withdraw from a digital purchase unless they agree at checkout that it
-  starts at once and they lose that right: Stripe Checkout can ask for that
-  (`consent_collection` or `custom_text`) once the terms exist. Link them in the footer. Decide on a cookie notice: the
-  app only uses its own functional storage today.
+- [ ] **Web sales** (the owner's decisions of 2026-11-30; `WEB_SALES` in `src/lib/plans.ts`
+  stays off until the steps below are done, and `/api/stripe/checkout` refuses until then).
+  Selling on the web makes someone the seller, owing VAT from the first sale. The owner chose:
+  - **Seller: Dima** (Dmytro Drulov), a sole trader in Slovakia, IČO 55441645, Kadnárova
+    2540/106, 831 06 Bratislava-Rača, +421 951 928 113 (`SELLER` in `src/lib/seller.ts`). He is the
+    App Store seller too (APP-STORE.md, "Who sells"). The terms, the refund policy, the
+    privacy policy (as controller) and the purchase email name him.
+  - **VAT: Stripe Managed Payments.** Stripe's Link is the merchant of record: it charges,
+    files and pays each buyer's VAT or sales tax (more than 80 countries), sends receipts and
+    handles fraud and disputes, for 3.5 % a sale on top of the card fee. If Stripe's review
+    turns Dima down, the fallback is Dima selling directly with Stripe Tax (0.5 %, prices
+    with tax included) and VAT as his accountant says: Slovakia's rules for small businesses,
+    EU OSS once sales to consumers in other EU countries pass €10,000 a year, the UK from the
+    first sale. Not checked with an accountant either way.
+  - **Stripe account:** the existing one (Slovak, never activated, all the test setup) goes
+    to Dima: he joins, becomes its owner and activates it.
+  - **Withdrawal:** a tick box before Stripe (below). Refunds on request, the owner's call
+    each time (2026-10-29). Premium withdrawn within 14 days gets its unused part back (from
+    the first terms draft, 06c546a), since a subscription may count as a digital service.
+
+  Done in code (2026-11-30):
+  - `/terms` and `/refunds`, linked in the footer, from Profile (terms) and from the tick box;
+    the privacy policy now names Dima as controller, Link as the website's seller, and Resend
+    (missing before). See *Legal pages*.
+  - **The tick box.** Buying on the website first opens "Before you pay" (`ConsentDialog` in
+    `src/components/checkout.tsx`): what's bought and its price, and for a course "I want
+    access to start right away. I understand that I then lose my 14-day right to withdraw
+    from this purchase."; for Premium, that if they then withdraw within 14 days they get back
+    only the unused part. "Continue to payment" stays off until it's ticked. Stripe's own checkout can't
+    say this under Managed Payments: in test mode it answered "You cannot use custom_text with
+    Managed Payments", and its plain terms tick box needs the terms URL in the Dashboard.
+    `/api/stripe/checkout` refuses a purchase without `consent: true`, and puts
+    `withdrawal_waiver` (the time) and `terms` (`TERMS_UPDATED`) on the session's, payment's
+    and subscription's metadata. Checked in a local copy with web sales switched on: the box
+    for a course and for Premium, in English and Ukrainian, on a phone.
+  - **The purchase email** (EU law wants the consent confirmed on a durable medium):
+    `src/lib/email/purchase-email.ts`, sent by the webhook through Resend after a paid
+    checkout that carries `withdrawal_waiver`: what was bought, the amount and date, the
+    consent, a button back to the course, the terms and refund links, reply-to
+    hello@slovko.eu, in the learner's language; one per checkout (Resend's idempotency key).
+    The uz and ka wording wants a native speaker's read. Not yet sent for real.
+  - A Stripe customer made in test mode isn't there once the keys are live: checkout makes a
+    new one, and the portal says there's no billing account (`customerExists` in
+    `src/lib/stripe.ts`). Account deletion already skipped such subscriptions.
+  - `npm run stripe:live` copies the six prices to live mode (a report; `-- --apply` creates
+    what's missing): the same amounts and lookup keys (`course_a1`, `course_a2`, `course_b1`,
+    `bundle_a1_a2`, and `premium_monthly`, `premium_yearly` for Premium's two), tax included,
+    tax code `txcd_20060058`. It prints the live ids for `STRIPE_PRICE_MONTHLY` and
+    `STRIPE_PRICE_YEARLY`. It reads the test key and writes with `STRIPE_LIVE_SECRET_KEY`.
+
+  Steps, in order:
+  1. **Owner:** Stripe → Settings → Team and security → Team: invite Dima as Administrator;
+     once he has joined, make him the account's owner.
+  2. **Dima:** activate the account: individual / sole proprietor in Slovakia, his IČO,
+     address and phone, a bank account, his ID. Public details: business name Slovko, website
+     https://slovko.eu, support email hello@slovko.eu, statement descriptor SLOVKO, terms of
+     service https://slovko.eu/terms, privacy policy https://slovko.eu/privacy. Checkout
+     settings: the terms, privacy and refund policy (https://slovko.eu/refunds) links.
+  3. **Dima, or the owner as Administrator:** Settings → Managed Payments → apply. Stripe
+     reviews the account first: it takes businesses in Slovakia and lists online courses as
+     eligible; whether a sole trader passes, only that review says.
+  4. **Owner:** in live mode, Settings → Billing → Customer portal: cancelling (at the end
+     of the period), updating the payment method, invoice history. Check whether Managed
+     Payments subscriptions are managed there or through Link.
+  5. **Owner:** in live mode, Developers → API keys: put the secret key in
+     `~/Developer/slovko/.env.local` as `STRIPE_LIVE_SECRET_KEY=` (local development keeps
+     the test key in `STRIPE_SECRET_KEY`), and tell Claude.
+  6. **Claude:** `npm run stripe:live -- --apply`. The live webhook endpoint
+     `https://slovko.eu/api/stripe/webhook` with the seven events
+     (`checkout.session.completed`, `checkout.session.async_payment_succeeded`,
+     `customer.subscription.created`, `.updated`, `.deleted`, `charge.refunded`,
+     `charge.dispute.closed`): the owner adds it in Developers → Webhooks and puts its secret
+     in `.env.local` as `STRIPE_LIVE_WEBHOOK_SECRET=`, or tells Claude to create it through the
+     API. Then Vercel production, piped from `.env.local` without printing:
+     `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_MONTHLY`,
+     `STRIPE_PRICE_YEARLY` and `STRIPE_MANAGED_PAYMENTS=true`. Then `WEB_SALES = true`, push.
+  7. **Owner, with Claude:** a real purchase with a real card (the A1 course, €19.99): the
+     course opens, the purchase email and Link's receipt arrive. Refund it in the Dashboard:
+     the course goes. Then Premium monthly: subscribe, cancel in Account → Manage billing,
+     refund.
+  8. **Owner:** disable the test webhook endpoint `we_1UYVkiBFKEU0K2zyZRAbYZRx`: once
+     Vercel has the live secret, its events fail, and Stripe would keep retrying them.
+  9. Launch day: *End the tester phase*.
+
+  What learners see under Managed Payments: "Sold through Link" at checkout and on receipts,
+  `LINK.COM* …` on bank statements, prices in their own currency (can't be turned off), and
+  Stripe's receipts and refund emails. Stripe can refund on its own within 60 days if it asks
+  about a purchase and hears nothing for 48 hours, so hello@slovko.eu must be read; the
+  webhook takes the course back as for any full refund. Subscriptions started before the
+  switch stay outside it. Still Dima's: income tax and contributions as a sole trader (his
+  accountant), help with the course, and the terms.
+- [ ] **Legal pages** (2026-11-30): `/privacy` (since 2026-11-03), `/terms` and `/refunds`,
+  English only, written for the choices above. The first draft (06c546a: the `Seller` type
+  with the trade register and supervisory authority, `/terms` off until filled in) and the
+  web-sales one were merged once the owner gave Dima's details; `SELLER` is filled in, so
+  all three pages are live. The date both new pages show is
+  `TERMS_UPDATED` in `src/lib/seller.ts`, which checkout records with each purchase: change
+  it with them. The footer links all three; the app's Profile links privacy and terms. Owed:
+  - A lawyer's read under Slovak consumer law, in particular: whether Premium counts as a
+    digital *service*, where withdrawing mid-period earns a proportional refund rather than
+    the right ending at once; whether the EU's "withdraw here" button (Directive (EU)
+    2023/2673, from 19 June 2026) applies once the waiver is ticked; whether the purchase
+    email's link to the terms is enough or they should be attached; the trade register's
+    entry number (§4 of the e-commerce act, 22/2004); and that under Managed Payments the
+    buyer's contract of sale is with Link while Dima provides the course.
+  - The trade register entry's number (`register` in `src/lib/seller.ts`: from Dima's
+    živnostenský list), and a check of the supervisory authority's address (SOI's office for
+    the Bratislava region).
+  - The owner's yes to what the terms promise: 30 days' notice and a refund of unused web
+    Premium if Slovko closes; Premium withdrawn within 14 days refunded for the unused part;
+    30 days' notice before a renewal price changes; the unused part back if a change takes
+    away a significant part of what was bought; the note that the lessons, pictures and audio
+    were made with the help of AI tools.
+  - The uz and ka wording of the footer links and the tick box wants a native read.
+    The refund page: a full refund for a double charge, a purchase made by mistake and not
+    used, or a fault that can't be fixed; otherwise case by case; a refunded Premium payment
+    also ends the subscription (cancel it in the Dashboard when refunding).
+  - Keep the privacy policy in step: a new table, service or retention period changes it.
+  - Decide on a cookie notice: the app only uses its own functional storage today.
 - [x] **Sign-in limits for launch** (2026-11-30; MIGRATION.md, *Rate limits*,
   has the table).
   - Resend is on **Pro**: $20 a month, 50,000 emails, no daily cap. Overage

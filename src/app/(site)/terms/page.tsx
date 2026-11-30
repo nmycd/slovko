@@ -1,136 +1,238 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
-import { SELLER, sellerLine } from "@/lib/seller";
+import { LegalPage, LegalSection } from "@/components/legal-page";
+import { APPLE_EULA_URL } from "@/lib/app-store";
+import { SELLER, termsUpdatedLabel } from "@/lib/seller";
 
 export const metadata: Metadata = { title: "Terms of use", alternates: { canonical: "/terms" } };
 
-const UPDATED = "30 November 2026";
-
-// The terms for using Slovko and buying it. A draft until SELLER is filled in (lib/seller):
-// until then this page is a 404. Have an accountant or lawyer read it before that, and keep it
-// in step with how Slovko sells (lib/plans: WEB_SALES, the App Store). English only for now,
-// like the privacy policy.
+// The agreement between learners and Slovko's provider (lib/seller), written for the owner's
+// choices of 2026-11-30: Dima sells, Stripe's Link is the website's merchant of record
+// (Managed Payments), and a tick box before paying (components/checkout) ends the 14-day
+// withdrawal right for a course bought for good, while Premium withdrawn within 14 days gets
+// its unused part back. A lawyer's read is still owed (DEBT.md, "Legal pages"). A change here
+// changes TERMS_UPDATED. English only for now, like the privacy policy.
 export default function TermsPage() {
-  const seller = SELLER;
-  if (!seller) notFound();
   return (
-    <article className="mx-auto max-w-2xl px-4 py-10 sm:py-14">
-      <h1 className="text-4xl">Terms of use</h1>
-      <p className="mt-2 text-sm font-semibold text-muted">Updated {UPDATED}</p>
-
+    <LegalPage title="Terms of use" updated={termsUpdatedLabel}>
       <p className="mt-6 text-lg">
-        These terms are the agreement between you and Slovko when you use Slovko, on this website or in the Slovko
-        app for iPhone, and when you buy Premium or a course. Your data is covered by the{" "}
+        These terms are the agreement between you and Slovko&apos;s provider when you use Slovko, on this website or
+        in the Slovko app for iPhone, and when you buy Premium or a course. Please read them with the{" "}
+        <Link href="/refunds" className="font-semibold text-brand underline underline-offset-2">
+          refund and withdrawal policy
+        </Link>{" "}
+        and the{" "}
         <Link href="/privacy" className="font-semibold text-brand underline underline-offset-2">
           privacy policy
         </Link>
         .
       </p>
 
-      <Section title="Who we are">
-        <p>Slovko is run by {sellerLine(seller)}.</p>
-        <p>Registered in: {seller.register}.</p>
+      <LegalSection title="Who provides Slovko">
         <p>
-          Write to us at <a href={`mailto:${seller.email}`}>{seller.email}</a> or through the{" "}
-          <Link href="/contact">contact form</Link>.
+          Slovko is provided by {SELLER.name}, a sole trader registered in Slovakia (IČO {SELLER.ico}), at{" "}
+          {SELLER.address}. You can reach us at <a href={`mailto:${SELLER.email}`}>{SELLER.email}</a>, by phone at{" "}
+          {SELLER.phone}, or through the <Link href="/contact">contact form</Link>. In these terms, &ldquo;we&rdquo;
+          and &ldquo;us&rdquo; mean him.
         </p>
-        <p>Supervisory authority: {seller.supervisor}.</p>
-      </Section>
+        <p>Registered in: {SELLER.register}.</p>
+        <p>Supervisory authority: {SELLER.supervisor}.</p>
+      </LegalSection>
 
-      <Section title="Your account">
-        <p>
-          You need an account for lessons. Keep your sign-in to yourself: an account is for one person. Slovko
-          isn&apos;t meant for children under 13. If you&apos;re under 18, ask a parent or guardian before you buy
-          anything. You can delete your account at any time in your Profile.
-        </p>
-      </Section>
+      <LegalSection title="Your account">
+        <ul>
+          <li>You need an account to take lessons. One account is for one person.</li>
+          <li>
+            Keep your password to yourself. If you think someone else is using your account, change your password
+            and tell us.
+          </li>
+          <li>
+            You must be at least 13. If you&apos;re not yet an adult where you live, a parent or guardian has to agree
+            before you buy anything.
+          </li>
+          <li>
+            You can delete your account at any time, in Account on the website or Profile in the app. Deleting it
+            ends a subscription bought on the website, but not one bought in the App Store: cancel that in the App
+            Store.
+          </li>
+        </ul>
+      </LegalSection>
 
-      <Section title="What's free and what you can buy">
-        <p>
-          The first units of each course are free. <strong>Premium</strong>, a monthly or yearly subscription,
-          opens every course and unit while it lasts. A <strong>course</strong> bought on its own (or two in a
-          bundle) opens that course for good. Prices are on the <Link href="/pricing">pricing page</Link> and at
-          checkout, VAT included.
-        </p>
-      </Section>
+      <LegalSection title="What's free and what you can buy">
+        <ul>
+          <li>The first units of the A1 course are free.</li>
+          <li>
+            <strong>Premium</strong> is a subscription, monthly or yearly. It opens every course and unit, the mock
+            exams and everything else the{" "}
+            <Link href="/pricing">pricing page</Link> lists for it, for as long as it runs.
+          </li>
+          <li>
+            <strong>A single course</strong> (A1, A2 or B1), or A1 and A2 together, is paid once. It opens
+            everything Premium opens in that course. It doesn&apos;t expire and doesn&apos;t renew.
+          </li>
+          <li>
+            If Slovko ever closes, we&apos;ll tell you at least 30 days before, and refund the unused part of a
+            Premium subscription bought on the website.
+          </li>
+          <li>
+            Prices are on the pricing page, in euros, with VAT included. Checkout may show them in your own
+            currency.
+          </li>
+          <li>
+            We keep improving the courses: lessons, exercises and texts may change, move or be added. We won&apos;t
+            take away a course you&apos;ve bought or make it substantially smaller.
+          </li>
+        </ul>
+      </LegalSection>
 
-      <Section title="Buying in the iPhone app">
+      <LegalSection title="Buying on the website">
         <p>
-          Purchases in the app are made through Apple&apos;s App Store, under Apple&apos;s terms, and Apple handles
-          the payment, receipts and refunds (ask for a refund at reportaproblem.apple.com). A subscription renews
-          automatically unless you cancel it at least 24 hours before the period ends, in your iPhone&apos;s
-          Settings → your name → Subscriptions. Deleting your Slovko account doesn&apos;t cancel it.
+          On the website, payments go through Stripe. The sale is made by Link, Stripe&apos;s merchant of record
+          service: Link charges you, adds and pays any VAT or sales tax, and sends your receipt, and its terms for
+          the payment are shown at checkout. Your card statement shows &ldquo;LINK.COM&rdquo;. We provide Slovko and
+          the course you buy, under these terms.
         </p>
-      </Section>
+        <p>
+          Before you pay, we ask you to agree to these terms and to tick that you want access to start right away
+          (see <a href="#withdrawal">your right to withdraw</a>). Access starts as soon as the payment goes
+          through, and we email you a confirmation.
+        </p>
+      </LegalSection>
 
-      <Section title="Buying on the website">
+      <LegalSection title="Buying in the iPhone app">
         <p>
-          When the website sells, payments go through Stripe. A subscription renews automatically at the end of
-          each period until you cancel it in your Profile; it then runs to the end of the period you&apos;ve paid
-          for.
+          In the app, Apple sells Premium and the courses through the App Store, at the App Store&apos;s prices.
+          Apple charges you, handles refunds and sends the receipt, and its{" "}
+          <a href={APPLE_EULA_URL}>Licensed Application End User License Agreement</a> applies to those purchases
+          along with these terms. What you buy in the app opens on the website too, and the other way round, as
+          long as you sign in with the same account.
         </p>
-        <p>
-          You may withdraw from a purchase within 14 days without giving a reason. Slovko gives you access
-          straight away only if you ask for that at checkout and agree that you then lose the right to withdraw
-          from a course bought for good. If you withdraw from Premium within 14 days after asking it to start
-          straight away, we refund the part of the period you haven&apos;t used. To withdraw, write to us.
-        </p>
-      </Section>
+      </LegalSection>
 
-      <Section title="The course">
+      <LegalSection title="Your right to withdraw" id="withdrawal">
+        <p>
+          If you live in the European Union, you normally have 14 days to withdraw from a purchase made online,
+          without giving a reason. Before you pay on the website, we ask you to tick that you want access to start
+          right away, and what that means:
+        </p>
+        <ul>
+          <li>
+            <strong>A course bought for good</strong> (or two together): the right to withdraw ends when access
+            starts, which is as soon as the payment goes through.
+          </li>
+          <li>
+            <strong>Premium:</strong> you can still withdraw within 14 days of subscribing, and we refund the part
+            of the period you haven&apos;t used. To withdraw, write to us (see the{" "}
+            <Link href="/refunds">refund and withdrawal policy</Link>).
+          </li>
+        </ul>
+        <p>
+          We confirm what you agreed to in the email after your purchase. None of this changes our refund policy,
+          or your rights if something you bought doesn&apos;t work.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Premium: renewing and cancelling">
+        <ul>
+          <li>
+            Premium renews by itself at the end of each month or year, at the price shown when you subscribed, until
+            you cancel.
+          </li>
+          <li>
+            Bought on the website: cancel at any time in Account → Manage billing. Premium then stays until the
+            end of the month or year you&apos;ve paid for, and isn&apos;t renewed. A period already started isn&apos;t
+            refunded, except as the <Link href="/refunds">refund policy</Link> or the law says.
+          </li>
+          <li>Bought in the app: manage or cancel it in your App Store account settings.</li>
+          <li>
+            If the price ever changes, we&apos;ll tell you at least 30 days before your next renewal at the new price,
+            and you can cancel before it applies.
+          </li>
+        </ul>
+      </LegalSection>
+
+      <LegalSection title="Refunds">
+        <p>
+          How to ask for a refund, and when you get one, is in the{" "}
+          <Link href="/refunds">refund and withdrawal policy</Link>. Purchases in the app are refunded by Apple.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="Using Slovko fairly">
+        <p>Slovko is for your own learning. Please don&apos;t:</p>
+        <ul>
+          <li>share your account, or sell or give away access to it;</li>
+          <li>copy, download in bulk, publish or resell the course&apos;s lessons, texts, pictures or audio;</li>
+          <li>
+            use robots or scripts on Slovko, try to get around its limits or locks, or do anything that gets in the
+            way of it working for others;
+          </li>
+          <li>send anything unlawful or abusive through the contact form, problem reports or speaking exercises.</li>
+        </ul>
+        <p>
+          If an account breaks these rules seriously or again and again, we may suspend or close it, and we&apos;ll
+          tell you why when we can.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="The course is ours">
+        <p>
+          The course, its lessons, texts, pictures, audio and exercises, and Slovko&apos;s name and logo belong to us
+          or to those who licensed them to us. You may use them for your own learning while you have access to
+          them. What you answer in exercises and send in problem reports helps us improve the course, and you let us
+          use it for that, as the privacy policy describes.
+        </p>
+      </LegalSection>
+
+      <LegalSection title="The lessons, speaking exercises and mock exams">
         <p>
           Slovko&apos;s lessons, pictures and audio were made with the help of AI tools. We work to keep them
-          correct, but mistakes can remain: please report one with the flag button in the lesson. The practice
-          tests are our own, in the format of the official exams; they aren&apos;t official and don&apos;t predict
-          an exam result. We may improve, move or replace lessons; what you&apos;ve paid for stays open.
+          correct, but mistakes can remain: please report one with the flag button in the lesson. Speaking
+          exercises are graded by speech recognition, which can mishear; you can always skip them. The mock exams
+          are our own, in the format of the Slovak language exams. They aren&apos;t official, Slovko isn&apos;t
+          connected with any exam body, and a mock exam&apos;s score doesn&apos;t promise a result in the real one.
         </p>
-      </Section>
+      </LegalSection>
 
-      <Section title="Using Slovko fairly">
+      <LegalSection title="When something goes wrong">
         <p>
-          The lessons, texts, pictures and audio belong to Slovko. Use them for your own learning: don&apos;t copy,
-          share or sell them, collect them automatically, or get round the limits on paid content or speaking
-          practice. We may suspend an account that does, after telling you why where we can.
+          We work to keep Slovko running and correct, but it may sometimes be unavailable or have mistakes. If
+          something you bought doesn&apos;t work as described, tell us: you have the rights the law gives consumers,
+          which in the European Union means having it put right or, if we can&apos;t, a price reduction or your money
+          back.
         </p>
-      </Section>
-
-      <Section title="If Slovko stops or changes">
         <p>
-          We keep Slovko running as well as we can, but it may sometimes be unavailable. If we ever close it, we
-          will tell you at least 30 days before and refund the unused part of a Premium subscription bought on the
-          website. When these terms change, we update this page and its date; a change that matters for what
-          you&apos;ve paid for is announced in Slovko before it applies, and you can cancel before then.
+          We may change or remove features. If a change takes away a significant part of what you&apos;ve paid for,
+          we&apos;ll tell you in advance, and you can cancel and get back the part you haven&apos;t used.
         </p>
-      </Section>
-
-      <Section title="Responsibility">
         <p>
-          We&apos;re responsible for giving you Slovko as described here. We aren&apos;t responsible for losses we
-          couldn&apos;t foresee, or that come from causes outside our control. Nothing in these terms limits your
-          rights as a consumer, or a responsibility the law doesn&apos;t let us limit.
+          Nothing in these terms limits what we owe you where the law doesn&apos;t allow it to be limited, or your
+          rights as a consumer. Otherwise we aren&apos;t responsible for losses we couldn&apos;t have foreseen, or for
+          business losses: Slovko is for personal use.
         </p>
-      </Section>
+      </LegalSection>
 
-      <Section title="Complaints and disputes">
+      <LegalSection title="Changes to these terms">
         <p>
-          Send a complaint through the <Link href="/contact">contact form</Link> or to{" "}
-          <a href={`mailto:${seller.email}`}>{seller.email}</a>; we answer within 30 days. If you&apos;re a consumer
-          and not satisfied with our answer, you can ask for out-of-court dispute resolution, at the supervisory
-          authority named above or another body on the Slovak Ministry of Economy&apos;s list. These terms are under
-          Slovak law; if you live elsewhere in the European Union, you keep the protection your own country&apos;s
-          consumer law gives you, and you can go to court there.
+          When these terms change, we update this page and its date. If a change matters for you, we&apos;ll tell
+          you in Slovko or by email at least 30 days before it applies; if you don&apos;t agree, you can cancel
+          Premium or delete your account before then.
         </p>
-      </Section>
-    </article>
-  );
-}
+      </LegalSection>
 
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <section className="mt-10 space-y-3 text-text [&_a]:font-semibold [&_a]:text-brand [&_a]:underline [&_a]:underline-offset-2">
-      <h2 className="text-2xl">{title}</h2>
-      {children}
-    </section>
+      <LegalSection title="Law and disputes">
+        <p>
+          Slovak law applies to these terms. If you&apos;re a consumer living in another country of the European
+          Union, you also keep the protection of its laws that can&apos;t be set aside, and you can take a claim to
+          the courts where you live.
+        </p>
+        <p>
+          If you have a complaint, please write to us first: we answer within 30 days. If we can&apos;t settle it,
+          consumers can ask for out-of-court dispute resolution at the supervisory authority named above (the
+          Slovak Trade Inspection, <a href="https://www.soi.sk">soi.sk</a>) or another body on the Slovak Ministry
+          of Economy&apos;s list.
+        </p>
+      </LegalSection>
+    </LegalPage>
   );
 }

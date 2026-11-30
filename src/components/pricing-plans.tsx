@@ -24,7 +24,7 @@ export function PricingPlans({
 }) {
   const { user, isPremium, premiumKnown, purchases, dev, staff, authEnabled, t } = useApp();
   // Stripe in a browser, the App Store in the app (its prices in the learner's currency).
-  const { store, busy, busyLabel, error, notice, price, bundleInstead, start } = useCheckout();
+  const { store, busy, busyLabel, error, notice, price, bundleInstead, start, consent } = useCheckout();
   // The website shows the plans but sells nothing while WEB_SALES is off: buyers go to the app.
   const appOnly = store === "app-only";
   // Staff see the store as a paying learner would, leaving out the tester phase's
@@ -232,6 +232,7 @@ export function PricingPlans({
       )}
       {notice && <p className="mt-4 text-center font-bold text-muted">{notice}</p>}
       {error && <p className="mt-4 text-center font-bold text-bad">{error}</p>}
+      {consent}
       {store === "app-store" && <RestorePurchases className="mt-8" />}
       {!authEnabled && store === "stripe" && (
         <p className="mt-4 text-center text-sm text-muted">

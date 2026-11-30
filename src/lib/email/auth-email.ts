@@ -96,7 +96,8 @@ export function renderAuthEmail(opts: {
   return { subject: copy.subject, text, html: html({ ...opts, copy, words, site, siteName }) };
 }
 
-const C = {
+/** Slovko's colours, inline: email clients ignore stylesheets. */
+export const C = {
   page: "#f0eee6",
   card: "#fbf8f1",
   border: "#e3e0d5",
@@ -106,10 +107,10 @@ const C = {
   accent: "#5e7d5b",
   lichen: "#b5bd68",
 };
-const SERIF = "Georgia, 'Times New Roman', serif";
-const SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+export const SERIF = "Georgia, 'Times New Roman', serif";
+export const SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
 
-function esc(value: string): string {
+export function esc(value: string): string {
   return value
     .replace(/&/g, "&amp;")
     .replace(/</g, "&lt;")

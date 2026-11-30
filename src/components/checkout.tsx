@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useApp } from "@/components/app-provider";
 import { BuyInTheApp } from "@/components/get-the-app";
 import { useInApp } from "@/lib/app-screens";
@@ -63,9 +63,10 @@ function webPrice(what: Purchase): string {
 }
 
 /**
- * Buying, wherever the page runs. In a browser `start` opens a Stripe Checkout and sends the
- * browser there (signed-out visitors go to sign-in first and come back); in the app it opens
- * Apple's purchase sheet, has the server record what was bought and reloads the profile.
+ * Buying, wherever the page runs. In a browser `start` asks for the tick box first (`consent`,
+ * which the caller renders), then opens a Stripe Checkout and sends the browser there
+ * (signed-out visitors go to sign-in first and come back); in the app it opens Apple's
+ * purchase sheet, has the server record what was bought and reloads the profile.
  * `price`: what it costs here, as the store shows it (the App Store's in the learner's own
  * currency): "…" while the App Store's prices load, null when the App Store doesn't list it.
  * `busy`: the plan, course or bundle being bought.
@@ -78,6 +79,8 @@ export function useCheckout() {
   const [busy, setBusy] = useState<PlanId | CourseId | BundleId | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
+  // What the tick box before Stripe's checkout is open for.
+  const [asking, setAsking] = useState<Purchase | null>(null);
 
   function price(what: Purchase): string | null {
     if (store !== "app-store") return webPrice(what);
@@ -100,25 +103,37 @@ export function useCheckout() {
       return;
     }
     if (store === "app-only") return;
+    // On the website, the buyer first asks for access to start at once (ConsentDialog).
+    if (store === "stripe") {
+      setError(null);
+      setAsking(what);
+      return;
+    }
+    if (store !== "app-store") return;
     setBusy(keyOf(what));
     setError(null);
     setNotice(null);
-    if (store === "app-store") {
-      try {
-        const outcome = await buyFromAppStore(productOf(what));
-        if (outcome === "bought") await refreshProfile();
-        if (outcome === "pending") setNotice(t("store.pending"));
-      } catch (err) {
-        console.error("App Store purchase failed:", err);
-        setError(t("store.failed"));
-      }
-      setBusy(null);
-      return;
+    try {
+      const outcome = await buyFromAppStore(productOf(what));
+      if (outcome === "bought") await refreshProfile();
+      if (outcome === "pending") setNotice(t("store.pending"));
+    } catch (err) {
+      console.error("App Store purchase failed:", err);
+      setError(t("store.failed"));
     }
+    setBusy(null);
+  }
+
+  /** Stripe's checkout, once the tick box is ticked: the server refuses it otherwise. */
+  async function pay(what: Purchase) {
+    setAsking(null);
+    setBusy(keyOf(what));
+    setError(null);
+    setNotice(null);
     const data = await fetch("/api/stripe/checkout", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify(what),
+      body: JSON.stringify({ ...what, consent: true }),
     })
       .then((res) => res.json() as Promise<{ url?: string; error?: string }>)
       .catch(() => ({ url: undefined, error: undefined }));
@@ -133,7 +148,101 @@ export function useCheckout() {
   /** The label of a button that's buying: Stripe's page loads, or Apple's sheet is up. */
   const busyLabel = t(store === "app-store" ? "store.buying" : "pricing.redirecting");
 
-  return { store, busy, busyLabel, error, notice, price, bundleInstead, start };
+  const consent = asking && (
+    <ConsentDialog what={asking} price={webPrice(asking)} onCancel={() => setAsking(null)} onContinue={() => pay(asking)} />
+  );
+
+  return { store, busy, busyLabel, error, notice, price, bundleInstead, start, consent };
+}
+
+/**
+ * The tick box before Stripe's checkout. In the European Union a buyer has 14 days to withdraw
+ * from an online purchase. For a course bought for good, that right ends when access starts
+ * only if they asked for it to start at once and know they lose the right; Premium, started at
+ * once, can still be withdrawn within 14 days for the unused part (terms, "Your right to
+ * withdraw"). Stripe's own checkout can't word its tick box so under Managed Payments, so it's
+ * asked here; the server records it on the payment (`withdrawal_waiver`) and the purchase
+ * email confirms it.
+ */
+function ConsentDialog({
+  what,
+  price,
+  onCancel,
+  onContinue,
+}: {
+  what: Purchase;
+  price: string;
+  onCancel: () => void;
+  onContinue: () => void;
+}) {
+  const { t } = useApp();
+  const dialog = useRef<HTMLDialogElement>(null);
+  const [ticked, setTicked] = useState(false);
+  // Not closed on cleanup: its close event would count as Cancel (React runs effects twice in
+  // development); the dialog leaves with the component.
+  useEffect(() => {
+    if (dialog.current && !dialog.current.open) dialog.current.showModal();
+  }, []);
+  const item =
+    "plan" in what
+      ? `${t("nav.premium")} · ${t(plans[what.plan].label)}`
+      : "course" in what
+        ? t("pricing.course", { level: courseById(what.course).level })
+        : t("pricing.bundle.title", {
+            levels: bundleById(what.bundle)!.courses.map((id) => courseById(id).level).join(" + "),
+          });
+  const cost = "plan" in what ? `${price} / ${t(plans[what.plan].per)}` : price;
+  return (
+    <dialog
+      ref={dialog}
+      onClose={onCancel}
+      // A click on the backdrop (the dialog itself, outside its card) closes it.
+      onClick={(e) => e.target === dialog.current && onCancel()}
+      aria-labelledby="consent-title"
+      className="m-auto w-[min(28rem,calc(100vw-2rem))] rounded-2xl bg-transparent p-0 backdrop:bg-text/30"
+    >
+      <div className="card space-y-4 p-6">
+        <h2 id="consent-title" className="text-xl">
+          {t("checkout.consent.title")}
+        </h2>
+        <p className="flex justify-between gap-3 font-semibold">
+          <span>{item}</span>
+          <span className="shrink-0">{cost}</span>
+        </p>
+        <label className="flex cursor-pointer items-start gap-3">
+          <input
+            type="checkbox"
+            checked={ticked}
+            onChange={(e) => setTicked(e.target.checked)}
+            className="mt-1 size-4 shrink-0 accent-[var(--brand)]"
+          />
+          {/* Premium can still be withdrawn within 14 days, for the unused part (the terms). */}
+          <span>{t("plan" in what ? "checkout.consent.waiverPremium" : "checkout.consent.waiver")}</span>
+        </label>
+        <div className="text-sm">
+          <p className="text-muted">{t("checkout.consent.agree")}</p>
+          <p className="mt-1">
+            {/* A new tab, so the box stays as it is here. */}
+            <a href="/terms" target="_blank" className="font-semibold text-brand underline underline-offset-2">
+              {t("footer.terms")}
+            </a>
+            {" · "}
+            <a href="/refunds" target="_blank" className="font-semibold text-brand underline underline-offset-2">
+              {t("footer.refunds")}
+            </a>
+          </p>
+        </div>
+        <div className="flex flex-col-reverse gap-2 pt-2 sm:flex-row sm:justify-end">
+          <button type="button" onClick={onCancel} className="btn btn-ghost">
+            {t("checkout.consent.cancel")}
+          </button>
+          <button type="button" onClick={onContinue} disabled={!ticked} className="btn btn-gold">
+            {t("checkout.consent.continue")}
+          </button>
+        </div>
+      </div>
+    </dialog>
+  );
 }
 
 /**
@@ -142,7 +251,7 @@ export function useCheckout() {
  */
 export function UnlockButtons({ course }: { course: CourseId }) {
   const { authEnabled, dev, staff, t } = useApp();
-  const { store, busy, busyLabel, error, notice, price, start } = useCheckout();
+  const { store, busy, busyLabel, error, notice, price, start, consent } = useCheckout();
   const info = courseById(course);
   if (!store) return <p className="text-center font-semibold text-muted">{t("app.purchase.soon")}</p>;
   // The website points to the app while it doesn't sell (WEB_SALES).
@@ -170,6 +279,7 @@ export function UnlockButtons({ course }: { course: CourseId }) {
       </Link>
       {notice && <p className="text-center text-sm font-bold text-muted">{notice}</p>}
       {error && <p className="text-center text-sm font-bold text-bad">{error}</p>}
+      {consent}
     </div>
   );
 }

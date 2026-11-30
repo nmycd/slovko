@@ -12,6 +12,7 @@ export const en = {
   "footer.contact": "Contact us",
   "footer.privacy": "Privacy policy",
   "footer.terms": "Terms of use",
+  "footer.refunds": "Refunds",
 
   // The app's bottom tabs (MOBILE.md)
   "tabs.learn": "Learn",
@@ -400,6 +401,14 @@ export const en = {
   "pricing.subscribe": "Subscribe",
   "pricing.signInToSubscribe": "Sign in to subscribe",
   "pricing.redirecting": "Redirecting…",
+  // The tick box before Stripe's checkout (components/checkout): the EU's 14-day withdrawal
+  // right ends once access starts, if the buyer asked for that and knows it (terms, refunds).
+  "checkout.consent.title": "Before you pay",
+  "checkout.consent.waiver": "I want access to start right away. I understand that I then lose my 14-day right to withdraw from this purchase.",
+  "checkout.consent.waiverPremium": "I want Premium to start right away. I understand that if I then withdraw within 14 days, I get back only the part of the period I haven't used.",
+  "checkout.consent.agree": "By continuing, you agree to Slovko's terms of use.",
+  "checkout.consent.continue": "Continue to payment",
+  "checkout.consent.cancel": "Cancel",
   "pricing.youArePremium": "You're Premium. Ďakujeme!",
   "pricing.notConfigured": "Payments need accounts: add Supabase and Stripe keys to .env.local.",
   "pricing.courses.title": "Or just one course",

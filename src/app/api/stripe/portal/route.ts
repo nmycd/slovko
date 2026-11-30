@@ -1,5 +1,5 @@
 import { siteUrl } from "@/lib/env";
-import { getStripe } from "@/lib/stripe";
+import { customerExists, getStripe } from "@/lib/stripe";
 import { getCurrentUser, getSupabaseAdmin } from "@/lib/supabase/server";
 
 // POST /api/stripe/portal → { url } of the Stripe customer portal
@@ -18,7 +18,8 @@ export async function POST(request: Request) {
     .select("stripe_customer_id")
     .eq("id", user.id)
     .single();
-  if (!profile?.stripe_customer_id) {
+  // A customer from test mode isn't there once the keys are live (lib/stripe).
+  if (!profile?.stripe_customer_id || !(await customerExists(stripe, profile.stripe_customer_id))) {
     return Response.json({ error: "No billing account yet" }, { status: 404 });
   }
 

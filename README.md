@@ -118,6 +118,16 @@ update auth.users set raw_app_meta_data = raw_app_meta_data || '{"dev": true}' w
    includes tax and every product has the tax code `txcd_20060058`.
    `npm run stripe:managed` checks that, and `-- --apply` sets it, in the mode
    of `STRIPE_SECRET_KEY`. Checkout uses it when `STRIPE_MANAGED_PAYMENTS=true`.
+6. Before Stripe, the website asks for a tick box: access starts at once, which ends the
+   EU's 14-day right to withdraw from a course (Premium keeps it, for the unused part)
+   (`ConsentDialog` in `src/components/checkout.tsx`; the terms, "Your right to withdraw"). Checkout refuses
+   without it and records it in the metadata (`withdrawal_waiver`, `terms`); the webhook
+   then sends the purchase email through Resend (`src/lib/email/purchase-email.ts`).
+   Who sells is `SELLER` in `src/lib/seller.ts`, which the legal pages and the email name.
+7. Live mode: `npm run stripe:live` reports, and `-- --apply` creates, the live copies of
+   the test prices (same amounts and lookup keys; Premium's get `premium_monthly` and
+   `premium_yearly`), reading with the test key and writing with `STRIPE_LIVE_SECRET_KEY`.
+   The order of the whole switch is in DEBT.md, "Web sales".
 
 ### ElevenLabs (voice)
 

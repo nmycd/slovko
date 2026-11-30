@@ -37,4 +37,19 @@ export async function oneTimePriceId(stripe: Stripe, what: { course: CourseId } 
   return data[0]?.id as string | undefined;
 }
 
+/**
+ * Whether a saved Stripe customer exists in the mode of STRIPE_SECRET_KEY. Ids don't say their
+ * mode, so after the switch to live keys a customer made in test mode (every tester who bought)
+ * is "No such customer" there: checkout then makes a new one, and the portal has none to open.
+ */
+export async function customerExists(stripe: Stripe, id: string): Promise<boolean> {
+  try {
+    const customer = await stripe.customers.retrieve(id);
+    return !customer.deleted;
+  } catch (err) {
+    if ((err as Stripe.errors.StripeError).code === "resource_missing") return false;
+    throw err;
+  }
+}
+
 export const ACTIVE_STATUSES: Stripe.Subscription.Status[] = ["active", "trialing"];
