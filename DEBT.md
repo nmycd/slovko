@@ -340,6 +340,43 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 - **No error tracking.** Production errors are only visible in Vercel's logs.
   Consider Sentry (or Vercel's own tools). Usage analytics are the tester
   tables (ANALYTICS.md), nothing on pages or traffic.
+- **No dashboard** (asked for 2026-11-30). To see how Slovko is doing today, you
+  run ANALYTICS.md's SQL in Supabase and look at Stripe and ElevenLabs
+  separately. Wanted: one staff-only page (say `/admin`, for `app_metadata.dev`
+  accounts, read on the server with the secret key; the ElevenLabs key stays
+  there too), leaving dev accounts out as the queries do. It would show:
+  - **New users:** sign-ups a day and a week, by sign-in method (email,
+    Google, Apple) and native language (`profiles.native_language`); how many
+    confirm their email, and how many finish a first lesson. Web or app isn't
+    recorded yet.
+  - **Retention:** weekly sign-up cohorts and the share back on days 1, 7 and
+    30; daily and weekly active users; lessons finished a day (from
+    `lesson_events`).
+  - **ElevenLabs:** credits used and left this billing period (their
+    subscription API); speaking attempts a day (`stt_attempts`), which are the
+    only live cost, since course audio is pre-generated; `generate:audio` runs
+    show up as jumps.
+  - **Money:** purchases and revenue by product (Stripe,
+    `course_entitlements`), active Premium subscriptions, refunds.
+  - **Course:** quit points, the hardest exercises, problem reports and contact
+    messages waiting (ANALYTICS.md's queries and `contact_messages`).
+  - **Resend:** emails sent a day and a month, by kind (sign-up, password
+    reset, contact form), and bounces, against the plan's daily and monthly
+    caps.
+  - **Supabase:** traffic (egress, mostly audio: `/api/tts` fetches a clip
+    from Storage whenever Vercel's CDN doesn't have it, and the CDN is emptied
+    on every deploy, so each push to `main` costs a round of refetches), auth's
+    monthly active users, database and storage size, each against the plan's
+    quota.
+  - **Vercel:** every Hobby limit that can stop the site. Over one, Vercel
+    can pause the project rather than bill, and slovko.eu goes down. The ones
+    that grow with learners: data transfer (pages, the pictures in `public/`,
+    audio), edge requests (a lesson loads dozens of clips and pictures),
+    function invocations and CPU (`src/proxy.ts` runs on every page and API
+    call, `/api/tts` on every CDN miss), image optimization (the landing's
+    `next/image` pictures), and deployments a day (every push deploys). The
+    commercial-use ban is "Leave Vercel Hobby" above.
+  - **Errors**, once error tracking (above) is chosen.
 - **Tester analytics are written straight from the browser.** Rows are checked
   (insert only, own account, lengths and values), but nothing limits how many
   an account sends; fine for testers, worth a rate limit or a server route if
