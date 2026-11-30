@@ -287,7 +287,8 @@ Taken by the owner on 2026-10-27:
 The site offers Sign in with Apple beside Google, and the app asks the phone
 (the SocialLogin plugin, `@capgo/capacitor-social-login`, its Sign in with
 Apple entitlement, and `SlovkoApp/2`). What the owner sets up (the Supabase project is
-`vjcabyqwiylgclxyjxkj`). Steps 1 to 7 were done on 2026-11-03: the web's
+`lmscciqhxwtfdyvymios`, in Frankfurt since 2026-11-30; before that it was
+`vjcabyqwiylgclxyjxkj`, in Oregon, MIGRATION.md). Steps 1 to 7 were done on 2026-11-03: the web's
 "Continue with Apple" reaches Apple's sign-in page, and the Google iOS client
 `974006441459-986e1qk6hmd3pfkm168c9iohl2ecm45b` is in Supabase, the code and
 the shell's URL schemes. Step 8 is open (DEBT.md, high priority). The Xcode
@@ -300,9 +301,10 @@ project signs with the owner's team, `R4SQ9339PH`.
 2. **Apple, the Services ID** (Identifiers → + → Services IDs): identifier
    `com.slovko.app.web`, description "Slovko web". Tick Sign In with Apple →
    Configure: primary App ID `com.slovko.app`; domain
-   `vjcabyqwiylgclxyjxkj.supabase.co`; return URL
-   `https://vjcabyqwiylgclxyjxkj.supabase.co/auth/v1/callback`. Apple sends the
-   learner back to Supabase, which sends them on to the site.
+   `lmscciqhxwtfdyvymios.supabase.co`; return URL
+   `https://lmscciqhxwtfdyvymios.supabase.co/auth/v1/callback`. Apple sends the
+   learner back to Supabase, which sends them on to the site. The old project's
+   domain and return URL stay listed until it's deleted (MIGRATION.md, 3.3).
 3. **Apple, the key** (Keys → +): tick Sign In with Apple, configure it with
    `com.slovko.app`, register, and download `AuthKey_….p8`. Apple lets you
    download it once: keep it safe (a password manager, not the repo). Note its

@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = { title: "Privacy policy", alternates: { canonical: "/privacy" } };
 
-const UPDATED = "25 November 2026";
+const UPDATED = "30 November 2026";
 
 // What Slovko keeps and who handles it, from the code (supabase/migrations, ANALYTICS.md,
 // src/app/api). Change it with them: a new table, a new service or a new retention period
@@ -94,12 +94,12 @@ export default function PrivacyPage() {
         <p>These companies process data for Slovko, only to provide their part of it:</p>
         <ul>
           <li>
-            <strong>Supabase</strong> stores the database and runs sign-in. Its sign-in records include IP
-            addresses, kept for security.
+            <strong>Supabase</strong> stores the database and runs sign-in, in Frankfurt, Germany. Its sign-in
+            records include IP addresses, kept for security.
           </li>
           <li>
-            <strong>Vercel</strong> hosts the website. Its servers see your IP address and keep request logs for a
-            short time.
+            <strong>Vercel</strong> hosts the website, and runs its server code in Frankfurt. Its servers see your
+            IP address and keep request logs for a short time.
           </li>
           <li>
             <strong>Stripe</strong> takes payments on the website and keeps the records the law requires.
