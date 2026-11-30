@@ -10,7 +10,7 @@ from DEBT.md.
 - **2026-11-06, preparation started.** The owner said go (checkpoint A) and
   made the new project, `lmscciqhxwtfdyvymios`. Its database address is in
   AWS's eu-central-1 range. It runs Postgres 17.11, like the old one.
-- Done: 1.1, 1.2, 1.3, 1.4 and 1.6. Checkpoint B was given the same day.
+- Done: 1.1 to 1.6 (1.5 on 2026-11-30). Checkpoint B was given on 2026-11-06.
 - **What the live project holds** (read-only, 2026-11-06):
   - *Schema:* `public` matches what migrations 0001–0010 build, exactly. A
     `pg_dump --schema-only` of each was compared: 401 lines, 92 tables,
@@ -85,10 +85,13 @@ from DEBT.md.
     refused, then one from this Mac without the header, which went through.
     Through the site (`next dev` on the new project), 35 taps from 35
     addresses were none of them refused.
-- **Next:**
-  - Code, on the owner's word: add the hook's secret on Vercel.
-  - Then the rehearsal (1.7). Run the copy again just before 2.1; it takes
-    only what's new or changed.
+  - On the owner's word, Vercel's `SEND_EMAIL_HOOK_SECRET` became the old
+    secret and the new one, separated by a space, and production was
+    redeployed (the same commit, 6b236c7). Checked with a signed hook call
+    for an email type Slovko never sends, so nothing went out: both secrets
+    are accepted (422) and a wrong one is refused (401).
+- **Next:** the rehearsal (1.7). Run the copy again just before 2.1; it takes
+  only what's new or changed.
 - Where things are:
   - Both projects' values are in `.env.migration.local`, in the worktree of
     the session doing the move (`.claude/worktrees/dreamy-leakey-f79141`).
