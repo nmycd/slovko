@@ -323,6 +323,27 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     tax code `txcd_20060058`. It prints the live ids for `STRIPE_PRICE_MONTHLY` and
     `STRIPE_PRICE_YEARLY`. It reads the test key and writes with `STRIPE_LIVE_SECRET_KEY`.
 
+  Done in Stripe (2026-12-01):
+  - Steps 1 and 2: Dima owns the main account, his identity check passed, and payments and
+    payouts are active (Cartes Bancaires and Scalapay stay paused; not needed). Left over from
+    activation: the business name reads "slovko" (should be "Slovko") and the statement
+    descriptor "HTTPS://SLOVKO.EU" (should be SLOVKO). Stripe has Galbavého 1860/1, 841 01
+    Bratislava as the address, because Kadnárova gave an error; the site says Kadnárova
+    2540/106. Whichever the trade licence gives as *miesto podnikania* goes in both.
+  - Step 5: `STRIPE_LIVE_SECRET_KEY` is a restricted key (`rk_live_`). It can write products
+    and prices and read customers, subscriptions, checkout sessions, portal settings and
+    webhook endpoints. Its other write rights aren't checked. As production's key it needs
+    Checkout Sessions, Customers, Customer portal and Subscriptions (cancelling on account
+    deletion) to write, and Prices to read.
+  - Step 6, first half: the six products and prices are in live mode. `STRIPE_PRICE_MONTHLY`
+    is `price_1Ui00hB8SvJ7UwMvggUPoDl0` and `STRIPE_PRICE_YEARLY` is
+    `price_1Ui00hB8SvJ7UwMvkjNIj8Ns`. Premium's description, set by hand in the Dashboard and
+    still "Units 3–10 of the Slovak A1 course", now reads "Every unit of every Slovak course,
+    with the mock exams and new lessons as they are released, for as long as you subscribe."
+    in both modes.
+  - Not there yet: no webhook endpoint and no customer portal settings in live mode (step 4).
+    Account → Manage billing fails until the portal settings are saved.
+
   Steps, in order:
   1. **Owner:** in the main account, not the sandbox ("Exit sandbox" first): Settings →
      Team and security → Team: invite Dima as Administrator; once he has joined, make him the
