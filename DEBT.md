@@ -399,6 +399,15 @@ The plan, the decisions (2026-10-27) and what the app does differently:
      course opens, the purchase email and Link's receipt arrive. Refund it in the Dashboard:
      the course goes. Then Premium monthly: subscribe, cancel in Account → Manage billing,
      refund.
+     *A1, 2026-12-01, a new non-staff account, a Slovak Visa debit card:* paid 23:31 UTC.
+     The course was granted at 23:31:59 (`course_entitlements`, `livemode`) and revoked on the
+     refund at 23:35:16 ("refund"). Every webhook event was delivered. The payment's balance
+     record: €19.99, less €3.74 Slovak VAT withheld (23 %, which Link pays) and €0.55
+     processing fee, gives €15.70 net. The owner saw €15.40 somewhere, not explained yet.
+     The 3.5 % Managed Payments fee isn't on the record (billed separately?). The refund
+     returned the VAT but not the fee, so a refunded sale costs €0.55. Whether the purchase
+     email and Link's receipt arrived is the owner's to say: Resend's key here only sends, and
+     `vercel logs` returned nothing. Premium monthly not yet tried.
   8. **Owner:** disable the test webhook endpoint `we_1UYVkiBFKEU0K2zyZRAbYZRx`: once
      Vercel has the live secret, its events fail, and Stripe would keep retrying them.
   9. Launch day: *End the tester phase*.
