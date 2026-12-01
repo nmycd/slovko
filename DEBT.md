@@ -341,8 +341,19 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     still "Units 3–10 of the Slovak A1 course", now reads "Every unit of every Slovak course,
     with the mock exams and new lessons as they are released, for as long as you subscribe."
     in both modes.
-  - Not there yet: no webhook endpoint and no customer portal settings in live mode (step 4).
-    Account → Manage billing fails until the portal settings are saved.
+  - Step 4: the live portal settings are saved (cancel at the end of the period, payment
+    method, invoices, customer details; plan switching off). The business name now reads Slovko
+    and the descriptor SLOVKO. The support address Stripe shows is still Galbavého.
+  - Steps 3 and 6, done the same day. Live mode accepts checkouts with `managed_payments` on;
+    one was made and expired at once. Its tests also confirmed the restricted key may create
+    customers, checkouts and portal sessions and cancel subscriptions. The live webhook
+    `we_1Ui0ItB8SvJ7UwMvdghSULs9` (the seven events, API version 2026-09-30.endive, the SDK's)
+    was made through the API, and its secret is in `.env.local` as
+    `STRIPE_LIVE_WEBHOOK_SECRET`. Vercel production now has the live `STRIPE_SECRET_KEY`,
+    `STRIPE_WEBHOOK_SECRET`, `STRIPE_PRICE_MONTHLY` and `STRIPE_PRICE_YEARLY`, and
+    `STRIPE_MANAGED_PAYMENTS=true`. `WEB_SALES = true`. During the tester phase only staff
+    reach checkout: testers see "You're Premium", and the staff note on /pricing says payments
+    are real. Left: steps 7 and 8, and the VAT ID below.
   - Managed Payments set-up: the checkout step needed nothing. Checkout already sends
     `managed_payments`, and the SDK's API version 2026-09-30 is newer than the 2025-03-31 Stripe
     asks for. A course checkout and a Premium checkout with it on were accepted in the sandbox

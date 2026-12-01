@@ -1,10 +1,11 @@
 # Selling and the App Store
 
 Everything to do, in order, to sell Slovko and put the app in the App Store, and the
-words to paste into App Store Connect. The owner's choice of 2026-11-30 is **App Store
-first**: at launch only the iPhone app sells (Apple is the seller there and handles VAT,
-invoices and refunds), and the website shows the plans but points buyers to the app
-(`WEB_SALES` in `src/lib/plans.ts`). How the code sells: MOBILE.md, "Payments".
+words to paste into App Store Connect. The owner's first choice of 2026-11-30 was **App Store
+first** (Apple is the seller in the app and handles VAT, invoices and refunds). Later that day
+the website was given its own way to sell, *Selling on the website* below, which has been on
+since 2026-12-01 (`WEB_SALES` in `src/lib/plans.ts`). How the code sells: MOBILE.md,
+"Payments".
 
 **Who sells:** Dima, from his own Apple developer account (the owner's decision later on
 2026-11-30, replacing "the owner at launch"). The account holder is the one Apple pays,
@@ -205,7 +206,8 @@ The version page → Build → the newest shell 7 build; "In-App Purchases and S
 Decided on 2026-11-30 (DEBT.md, "Web sales"): Dima, as a sole trader in Slovakia, sells on
 the website too, through Stripe Managed Payments, where Stripe's Link is the merchant of
 record and handles VAT. The terms (`/terms`), the refund and withdrawal policy (`/refunds`),
-the tick box before Stripe and the purchase email are in code. Left: Dima takes over and
-activates the Stripe account, Stripe accepts it for Managed Payments, live prices and
-webhook, then `WEB_SALES = true` and a real purchase. The App Store side doesn't change:
-what's bought in either place opens in both.
+the tick box before Stripe and the purchase email are in code. Since 2026-12-01 the website
+sells in Stripe's live mode (`WEB_SALES = true`), from Dima's activated account with Managed
+Payments on. Left: a real purchase and refund, and the VAT ID Stripe asks Dima for (DEBT.md,
+"Web sales"). The App Store side doesn't change: what's bought in either place opens in
+both.

@@ -28,7 +28,7 @@ export function PricingPlans({
   // The website shows the plans but sells nothing while WEB_SALES is off: buyers go to the app.
   const appOnly = store === "app-only";
   // Staff see the store as a paying learner would, leaving out the tester phase's
-  // Premium, so purchases can be tried on the live site (Stripe test mode).
+  // Premium, so purchases can be tried on the live site (with real money since 2026-12-01).
   const premium = staff ? purchases.premium : isPremium;
   // A course is on sale, and in Premium's list, to whoever can open it: B1 before its
   // launch to its early access only (lib/plans).
@@ -242,8 +242,9 @@ export function PricingPlans({
       {/* Not translated, like the dev tools on /account. */}
       {staff && everyoneTests && store === "stripe" && (
         <p className="mt-8 text-center text-sm text-muted">
-          Staff view: the store as a paying learner sees it, in Stripe&apos;s test mode (card 4242 4242 4242
-          4242). Testers see &ldquo;You&apos;re Premium&rdquo; instead.
+          Staff view: the store as a paying learner sees it. Payments here are real (Stripe&apos;s live
+          mode): refund a trial purchase in Stripe&apos;s Dashboard. Testers see &ldquo;You&apos;re
+          Premium&rdquo; instead.
         </p>
       )}
     </div>

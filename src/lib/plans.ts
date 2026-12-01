@@ -12,13 +12,13 @@ export const plans = {
 export type PlanId = keyof typeof plans;
 
 /**
- * Whether the website sells (Stripe). Off since 2026-11-30, the owner's choice "App Store
- * first": Apple is the seller in the app and handles VAT, while selling on the web would make
- * Slovko the seller, owing EU VAT from the first sale (DEBT.md, "Web sales"). Until then the
- * website shows the plans and points buyers to the iPhone app, and /api/stripe/checkout
- * refuses; Stripe's portal and webhook still serve subscriptions made before.
+ * Whether the website sells (Stripe). On since 2026-12-01, in Stripe's live mode under Managed
+ * Payments: Dima is the seller and Stripe's Link the merchant of record, which handles VAT
+ * (DEBT.md, "Web sales"). It was off from 2026-11-30 while that was set up. Off, the website
+ * shows the plans and points buyers to the iPhone app, /api/stripe/checkout refuses, and
+ * Stripe's portal and webhook still serve subscriptions made before.
  */
-export const WEB_SALES = false;
+export const WEB_SALES = true;
 
 /**
  * One course bought on its own instead of Premium: paid once, kept for good, and it opens
