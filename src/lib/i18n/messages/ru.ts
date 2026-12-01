@@ -223,6 +223,7 @@ export const ru: Messages = {
   "unlock.paywall": "Купите курс {level} один раз, и он ваш навсегда, или откройте все курсы с Premium.",
   "unlock.buy": "Купить {level} · {price}",
   "unlock.premium": "Все курсы с Premium",
+  "unlock.options": "Посмотреть все варианты",
   "report.open": "Сообщить о проблеме",
   "report.title": "Сообщить о проблеме",
   "report.wrongAnswer": "Ответ или проверка неправильные",

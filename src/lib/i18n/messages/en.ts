@@ -235,6 +235,7 @@ export const en = {
   "unlock.paywall": "Buy the {level} course once and keep it, or open every course with Premium.",
   "unlock.buy": "Buy {level} · {price}",
   "unlock.premium": "Every course with Premium",
+  "unlock.options": "See all options",
   "report.open": "Report a problem",
   "report.title": "Report a problem",
   "report.wrongAnswer": "The answer or the grading is wrong",

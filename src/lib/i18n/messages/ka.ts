@@ -230,6 +230,7 @@ export const ka: Messages = {
   "unlock.paywall": "იყიდეთ {level} კურსი ერთხელ და სამუდამოდ თქვენია, ან გახსენით ყველა კურსი Premium-ით.",
   "unlock.buy": "იყიდეთ {level} · {price}",
   "unlock.premium": "ყველა კურსი Premium-ით",
+  "unlock.options": "ყველა ვარიანტის ნახვა",
   "report.open": "პრობლემის შეტყობინება",
   "report.title": "პრობლემის შეტყობინება",
   "report.wrongAnswer": "პასუხი ან შემოწმება არასწორია",

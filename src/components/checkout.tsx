@@ -248,14 +248,24 @@ function ConsentDialog({
 /**
  * The ways into a course's Premium units, for its paywalls and its path's side card: the
  * course on its own (to whoever can open it, lib/plans), or Premium, which opens every course.
+ * `options` (the side card) leads to the pricing page instead, where the other courses, the
+ * bundles and Premium stand next to this one: the owner's call of 2026-12-01, after a buyer
+ * saw only "Buy A1" there.
  */
-export function UnlockButtons({ course }: { course: CourseId }) {
+export function UnlockButtons({ course, options = false }: { course: CourseId; options?: boolean }) {
   const { authEnabled, dev, staff, t } = useApp();
   const { store, busy, busyLabel, error, notice, price, start, consent } = useCheckout();
   const info = courseById(course);
   if (!store) return <p className="text-center font-semibold text-muted">{t("app.purchase.soon")}</p>;
   // The website points to the app while it doesn't sell (WEB_SALES).
   if (store === "app-only") return <BuyInTheApp />;
+  if (options) {
+    return (
+      <Link href="/pricing" className="btn btn-gold w-full">
+        {t("unlock.options")}
+      </Link>
+    );
+  }
   const cost = price({ course });
   if (!forSale(info, { dev, staff }) || cost === null) {
     return (
