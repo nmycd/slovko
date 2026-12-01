@@ -366,8 +366,6 @@ export const uk: Messages = {
   "login.haveAccount": "Уже маєте акаунт?",
   "login.toSignUp": "Створити акаунт",
   "login.toSignIn": "Увійти",
-
-  "pricing.subtitle": "Перші {n} розділи безкоштовні. Premium відкриває решту.",
   "pricing.perk1": "Розділи 3–10 курсу A1",
   "pricing.perkCourse": "Увесь курс {level}",
   "pricing.perkExams": "Пробні іспити кожного курсу, на час і з балами",
@@ -401,7 +399,6 @@ export const uk: Messages = {
   "pricing.buy": "Купити {level}",
   "pricing.signInToBuy": "Увійдіть, щоб купити",
   "pricing.owned": "Ваш",
-  "pricing.coursesLink": "Або купіть один курс — від {price}",
   "pricing.courses.premiumTitle": "Усі курси — у вашому Premium",
   "pricing.included": "Входить у ваш Premium",
   "pricing.bundle.title": "{levels} разом",

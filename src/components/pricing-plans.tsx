@@ -8,11 +8,14 @@ import { CheckIcon, ClipboardIcon, MortarboardIcon } from "@/components/icons";
 import { courseById, courses, type Course, type CourseId } from "@/lib/course/courses";
 import type { ExamSummary } from "@/lib/model-test/types";
 import { APPLE_EULA_URL } from "@/lib/app-store";
-import { bundles, forSale, FREE_UNIT_COUNT, plans, premiumPerks, type PlanId } from "@/lib/plans";
+import { bundles, forSale, plans, premiumPerks, type PlanId } from "@/lib/plans";
 
 /**
- * Premium's plans, then every course on its own. `lockedLessons`: each course's lessons
- * behind Premium; `exams`, its mock exams.
+ * Premium's plans, then every course on its own. On a laptop screen every option, with its
+ * button, shows without scrolling (the owner, 2026-12-01: paywalls lead here to choose):
+ * the title and Premium's perks stand beside its two plans, and the bundle takes one line
+ * under its brace.
+ * `lockedLessons`: each course's lessons behind Premium; `exams`, its mock exams.
  */
 export function PricingPlans({
   lockedLessons,
@@ -49,10 +52,10 @@ export function PricingPlans({
     const owned = purchases.courses.includes(course.id);
     const sold = onSale.includes(course);
     return (
-      <div key={course.id} className={`card flex flex-col p-4 sm:p-6 ${sold ? "" : "opacity-70"}`}>
+      <div key={course.id} className={`card flex flex-col p-4 sm:p-5 ${sold ? "" : "opacity-70"}`}>
         <h3 className="text-xl">{t("pricing.course", { level: course.level })}</h3>
         <p className="text-sm font-bold text-muted">{t(`courses.${course.id}`)}</p>
-        <p className="mt-3">
+        <p className="mt-2">
           <span className="text-3xl font-semibold">{price({ course: course.id }) ?? "–"}</span>
           <span className="text-muted"> {t("pricing.once")}</span>
         </p>
@@ -60,7 +63,7 @@ export function PricingPlans({
           {t("pricing.courseNote", { from: course.freeUnits + 1, n: lockedLessons[course.id] })}
         </p>
         <ExamsLine exams={examsOf(course.id)} />
-        <div className="mt-auto pt-6">
+        <div className="mt-auto pt-4">
           {!sold ? (
             <p className="btn btn-ghost pointer-events-none w-full text-muted">{t("path.comingSoon")}</p>
           ) : owned || premium ? (
@@ -103,48 +106,38 @@ export function PricingPlans({
   }
 
   return (
-    <div className="mx-auto max-w-3xl px-4 py-12">
-      <div className="text-center">
-        <MortarboardIcon size={56} className="mx-auto text-gold" />
-        <h1 className="mt-3 text-4xl">Slovko Premium</h1>
-        <p className="mt-2 text-lg text-muted">
-          {t("pricing.subtitle", { n: FREE_UNIT_COUNT })}
-        </p>
-        {/* The courses' prices go up with the level, so the first is the lowest. */}
-        {premiumKnown && !premium && onSale.length > 0 && (
-          <a href="#courses" className="mt-3 inline-block font-semibold text-brand hover:underline">
-            {t("pricing.coursesLink", { price: price({ course: onSale[0].id }) ?? "" })} ↓
-          </a>
-        )}
-      </div>
+    <div className="mx-auto max-w-3xl px-4 py-10 lg:max-w-5xl lg:pt-5 lg:pb-6">
+      {/* Phones: the title and the perks, then the plans. Wide screens: the title and the perks
+          beside the two plans. */}
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 lg:items-center">
+        <div className="pb-4 sm:col-span-2 lg:col-span-1 lg:pb-0">
+          <h1 className="flex items-center justify-center gap-3 whitespace-nowrap text-4xl lg:justify-start lg:text-3xl">
+            <MortarboardIcon size={40} className="shrink-0 text-gold" /> Slovko Premium
+          </h1>
+          <ul className="mx-auto mt-6 w-full max-w-sm space-y-2 lg:mx-0 lg:mt-4">
+            {premiumPerks(viewer, anyExams).map((perk) => (
+              <li key={perk.key + (perk.vars?.level ?? "")} className="flex items-center gap-3 font-bold">
+                <CheckIcon size={22} className="shrink-0 text-ok" /> {t(perk.key, perk.vars)}
+              </li>
+            ))}
+          </ul>
+        </div>
 
-      <ul className="mx-auto mt-8 max-w-sm space-y-2">
-        {premiumPerks(viewer, anyExams).map((perk) => (
-          <li key={perk.key + (perk.vars?.level ?? "")} className="flex items-center gap-3 font-bold">
-            <CheckIcon size={22} className="shrink-0 text-ok" /> {t(perk.key, perk.vars)}
-          </li>
-        ))}
-      </ul>
+        {appOnly && premiumKnown && !premium && <BuyInTheApp className="sm:col-span-2" />}
 
-      {appOnly && premiumKnown && !premium && <BuyInTheApp className="mt-10" />}
-
-      {!premiumKnown ? null : premium ? (
-        <p className="mt-10 rounded-2xl bg-ok-soft p-5 text-center font-semibold text-ok-dark">
-          {t("pricing.youArePremium")}
-        </p>
-      ) : (
-        <div className="mt-10 grid gap-4 sm:grid-cols-2">
-          {listedPlans.map((id) => {
+        {!premiumKnown ? null : premium ? (
+          <p className="rounded-2xl bg-ok-soft p-5 text-center font-semibold text-ok-dark sm:col-span-2">
+            {t("pricing.youArePremium")}
+          </p>
+        ) : (
+          listedPlans.map((id) => {
             const plan = plans[id];
             const featured = id === "yearly";
             const cost = price({ plan: id })!;
             return (
-              <div
-                key={id}
-                className={`card relative flex flex-col p-6 ${featured ? "!border-gold" : ""}`}
-              >
+              <div key={id} className={`card relative flex flex-col p-5 ${featured ? "!border-gold" : ""}`}>
                 {featured && (
-                  <span className="absolute -top-3 left-6 rounded-full bg-gold px-3 py-0.5 text-xs font-semibold text-[#2a2006]">
+                  <span className="absolute -top-3 left-5 rounded-full bg-gold px-3 py-0.5 text-xs font-semibold text-[#2a2006]">
                     {t("pricing.bestValue")}
                   </span>
                 )}
@@ -159,16 +152,16 @@ export function PricingPlans({
                     type="button"
                     disabled={busy !== null || !authEnabled || cost === "…"}
                     onClick={() => start({ plan: id })}
-                    className={`btn mt-6 ${featured ? "btn-gold" : ""}`}
+                    className={`btn mt-4 ${featured ? "btn-gold" : ""}`}
                   >
                     {busy === id ? busyLabel : t(user ? "pricing.subscribe" : "pricing.signInToSubscribe")}
                   </button>
                 )}
               </div>
             );
-          })}
-        </div>
-      )}
+          })
+        )}
+      </div>
       {/* Apple's terms for a subscription, next to its buttons (guideline 3.1.2): how it bills and
           renews, where to cancel, and links to the Terms of Use (Apple's standard licence) and
           the privacy policy. */}
@@ -187,41 +180,44 @@ export function PricingPlans({
 
       {/* Every course on its own, paid once (lib/plans); with Premium, each is included. */}
       {premiumKnown && (
-        <section id="courses" className="mt-14 scroll-mt-32">
+        <section id="courses" className="mt-12 scroll-mt-32 lg:mt-6">
           <h2 className="text-center text-2xl">
             {t(premium ? "pricing.courses.premiumTitle" : "pricing.courses.title")}
           </h2>
-          {!premium && <p className="mx-auto mt-2 max-w-md text-center text-muted">{t("pricing.courses.body")}</p>}
-          <div className="mt-6 grid items-start gap-4 sm:grid-cols-3">
+          {!premium && <p className="mx-auto mt-1 max-w-md text-center text-muted lg:max-w-3xl">{t("pricing.courses.body")}</p>}
+          <div className="mt-5 grid items-start gap-4 sm:grid-cols-3 lg:mt-3">
             {/* A1 and A2 side by side, phones too, with the bundle under a brace that spans them. */}
             <div className="sm:col-span-2">
               <div className="grid grid-cols-2 gap-3 sm:gap-4">{bundled.map(courseCard)}</div>
               {bundleOffered && (
                 <div className="text-center">
-                  <Underbrace className="mx-4 mt-3 text-gold" />
-                  <p className="mt-2 font-semibold">
-                    {t("pricing.bundle.title", { levels: bundle.courses.map((id) => courseById(id).level).join(" + ") })}
-                  </p>
-                  <p>
-                    <span className="text-3xl font-semibold">{bundlePrice}</span>{" "}
-                    {bundleInstead(bundle) && (
-                      <span className="text-muted">{t("pricing.bundle.instead", { price: bundleInstead(bundle)! })}</span>
+                  <Underbrace className="mx-4 mt-3 text-gold lg:mt-2" />
+                  {/* Stacked on phones; one line on wide screens, so the page needn't scroll. */}
+                  <div className="mt-2 flex flex-col items-center lg:mt-1 lg:flex-row lg:justify-center lg:gap-4">
+                    <p className="font-semibold">
+                      {t("pricing.bundle.title", { levels: bundle.courses.map((id) => courseById(id).level).join(" + ") })}
+                    </p>
+                    <p>
+                      <span className="text-3xl font-semibold">{bundlePrice}</span>{" "}
+                      {bundleInstead(bundle) && (
+                        <span className="text-muted">{t("pricing.bundle.instead", { price: bundleInstead(bundle)! })}</span>
+                      )}
+                    </p>
+                    {!appOnly && (
+                      <button
+                        type="button"
+                        disabled={busy !== null || !authEnabled || bundlePrice === "…"}
+                        onClick={() => start({ bundle: bundle.id })}
+                        className="btn btn-gold mt-3 w-full sm:w-auto sm:px-10 lg:mt-0 lg:px-6"
+                      >
+                        {busy === bundle.id
+                          ? busyLabel
+                          : user
+                            ? t("pricing.bundle.buy")
+                            : t("pricing.signInToBuy")}
+                      </button>
                     )}
-                  </p>
-                  {!appOnly && (
-                    <button
-                      type="button"
-                      disabled={busy !== null || !authEnabled || bundlePrice === "…"}
-                      onClick={() => start({ bundle: bundle.id })}
-                      className="btn btn-gold mt-3 w-full sm:w-auto sm:px-10"
-                    >
-                      {busy === bundle.id
-                        ? busyLabel
-                        : user
-                          ? t("pricing.bundle.buy")
-                          : t("pricing.signInToBuy")}
-                    </button>
-                  )}
+                  </div>
                 </div>
               )}
             </div>

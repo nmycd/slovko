@@ -382,7 +382,6 @@ export const en = {
   "login.toSignIn": "Sign in",
 
   // Pricing
-  "pricing.subtitle": "The first {n} units are free. Premium unlocks the rest.",
   "pricing.perk1": "Units 3–10 of the A1 course",
   "pricing.perkCourse": "The whole {level} course",
   "pricing.perkExams": "Every course's mock exams, timed and scored",
@@ -418,7 +417,6 @@ export const en = {
   "pricing.buy": "Buy {level}",
   "pricing.signInToBuy": "Sign in to buy",
   "pricing.owned": "Yours",
-  "pricing.coursesLink": "Or buy one course, from {price}",
   "pricing.courses.premiumTitle": "Every course is in your Premium",
   "pricing.included": "Included in your Premium",
   "pricing.bundle.title": "{levels} together",

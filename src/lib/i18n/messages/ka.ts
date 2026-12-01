@@ -377,7 +377,6 @@ export const ka: Messages = {
   "login.toSignIn": "შესვლა",
 
   // Pricing
-  "pricing.subtitle": "პირველი {n} თავი უფასოა. დანარჩენს Premium ხსნის.",
   "pricing.perk1": "A1 კურსის თავები 3–10",
   "pricing.perkCourse": "მთელი {level} კურსი",
   "pricing.perkExams": "ყველა კურსის საცდელი გამოცდები, დროით და ქულებით",
@@ -411,7 +410,6 @@ export const ka: Messages = {
   "pricing.buy": "იყიდეთ {level}",
   "pricing.signInToBuy": "შედით, რომ იყიდოთ",
   "pricing.owned": "თქვენია",
-  "pricing.coursesLink": "ან იყიდეთ ერთი კურსი — {price}-დან",
   "pricing.courses.premiumTitle": "ყველა კურსი თქვენს Premium-შია",
   "pricing.included": "შედის თქვენს Premium-ში",
   "pricing.bundle.title": "{levels} ერთად",

@@ -366,8 +366,6 @@ export const ru: Messages = {
   "login.haveAccount": "Уже есть аккаунт?",
   "login.toSignUp": "Создать аккаунт",
   "login.toSignIn": "Войти",
-
-  "pricing.subtitle": "Первые {n} раздела бесплатны. Premium открывает остальные.",
   "pricing.perk1": "Разделы 3–10 курса A1",
   "pricing.perkCourse": "Весь курс {level}",
   "pricing.perkExams": "Пробные экзамены каждого курса, на время и с баллами",
@@ -401,7 +399,6 @@ export const ru: Messages = {
   "pricing.buy": "Купить {level}",
   "pricing.signInToBuy": "Войдите, чтобы купить",
   "pricing.owned": "Ваш",
-  "pricing.coursesLink": "Или купите один курс — от {price}",
   "pricing.courses.premiumTitle": "Все курсы — в вашем Premium",
   "pricing.included": "Входит в ваш Premium",
   "pricing.bundle.title": "{levels} вместе",

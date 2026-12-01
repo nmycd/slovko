@@ -377,7 +377,6 @@ export const uz: Messages = {
   "login.toSignIn": "Kirish",
 
   // Pricing
-  "pricing.subtitle": "Dastlabki {n} ta boʻlim bepul. Premium qolganlarini ochadi.",
   "pricing.perk1": "A1 kursining 3–10-boʻlimlari",
   "pricing.perkCourse": "{level} kursi toʻliq",
   "pricing.perkExams": "Har bir kursning sinov imtihonlari, vaqtli va ballik",
@@ -411,7 +410,6 @@ export const uz: Messages = {
   "pricing.buy": "{level} kursini sotib olish",
   "pricing.signInToBuy": "Sotib olish uchun tizimga kiring",
   "pricing.owned": "Sizniki",
-  "pricing.coursesLink": "Yoki bitta kursni sotib oling — {price} dan",
   "pricing.courses.premiumTitle": "Barcha kurslar Premiumingizda",
   "pricing.included": "Premiumingizga kiritilgan",
   "pricing.bundle.title": "{levels} birga",
