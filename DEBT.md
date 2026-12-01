@@ -343,6 +343,17 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     in both modes.
   - Not there yet: no webhook endpoint and no customer portal settings in live mode (step 4).
     Account → Manage billing fails until the portal settings are saved.
+  - Managed Payments set-up: the checkout step needed nothing. Checkout already sends
+    `managed_payments`, and the SDK's API version 2026-09-30 is newer than the 2025-03-31 Stripe
+    asks for. A course checkout and a Premium checkout with it on were accepted in the sandbox
+    and then expired. Afterwards Stripe asked for a **Business VAT ID** (Account status,
+    "Update your business information", past due), which only Dima can answer. **For his
+    accountant, not settled:** a Slovak sole trader below the VAT threshold usually still
+    needs the special registration under § 7a of the VAT Act (IČ DPH) before selling services
+    to, or buying them from, a business in another EU country. Supplying Link (Ireland) and
+    paying Stripe's fees may both count, and so may his App Store sales through Apple
+    (Ireland). Only a real IČ DPH (SK and ten digits) goes in that field, never the IČO or
+    DIČ.
 
   Steps, in order:
   1. **Owner:** in the main account, not the sandbox ("Exit sandbox" first): Settings →
