@@ -6,7 +6,6 @@ import { RestorePurchases, useCheckout } from "@/components/checkout";
 import { BuyInTheApp } from "@/components/get-the-app";
 import { CheckIcon, ClipboardIcon, MortarboardIcon } from "@/components/icons";
 import { courseById, courses, type Course, type CourseId } from "@/lib/course/courses";
-import { everyoneTests } from "@/lib/env";
 import type { ExamSummary } from "@/lib/model-test/types";
 import { APPLE_EULA_URL } from "@/lib/app-store";
 import { bundles, forSale, FREE_UNIT_COUNT, plans, premiumPerks, type PlanId } from "@/lib/plans";
@@ -240,11 +239,10 @@ export function PricingPlans({
         </p>
       )}
       {/* Not translated, like the dev tools on /account. */}
-      {staff && everyoneTests && store === "stripe" && (
+      {staff && store === "stripe" && (
         <p className="mt-8 text-center text-sm text-muted">
           Staff view: the store as a paying learner sees it. Payments here are real (Stripe&apos;s live
-          mode): refund a trial purchase in Stripe&apos;s Dashboard. Testers see &ldquo;You&apos;re
-          Premium&rdquo; instead.
+          mode): refund a trial purchase in Stripe&apos;s Dashboard.
         </p>
       )}
     </div>

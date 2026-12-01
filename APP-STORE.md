@@ -195,8 +195,8 @@ The version page → Build → the newest shell 7 build; "In-App Purchases and S
 
 ## 9. Launch day (Claude, on your word)
 
-- End the tester phase (`everyoneTests` in `src/lib/env.ts`): otherwise every account
-  signed in on the website still gets Premium free (DEBT.md, "End the tester phase").
+- ~~End the tester phase~~: done 2026-12-01 (`everyoneTests = false` in `src/lib/env.ts`;
+  DEBT.md, "End the tester phase").
 - Put the App Store link in `STORE_URLS.ios` (`src/lib/platform.ts`): the website's
   "Get the app" badges, the pricing page's "Buy in the Slovko app", Safari's banner and
   `/get-app` then lead to it.

@@ -15,9 +15,10 @@ export const unlockAllLessons = process.env.NEXT_PUBLIC_UNLOCK_ALL_LESSONS === "
  * The tester phase (from October 2026): every signed-in account gets dev mode and Premium,
  * without touching its record (not in the phone app, where App Review signs in and buys through the App Store), so app_metadata.dev keeps marking the real
  * developers (the analytics leave those out, ANALYTICS.md) and is_premium the paying
- * learners. Set to false to end it (DEBT.md, "Before taking real money").
+ * learners. Ended 2026-12-01, the owner's call, so a new account meets the store as a buyer
+ * does (DEBT.md, "End the tester phase"); true brings it back.
  */
-export const everyoneTests = true;
+export const everyoneTests = false;
 
 /**
  * The address search engines should know the site by: canonical links, the sitemap and

@@ -213,20 +213,22 @@ The plan, the decisions (2026-10-27) and what the app does differently:
 
 ### Before taking real money
 
-- [ ] **End the tester phase** (on launch day, APP-STORE.md step 9). Every account
-  signed in on the website gets dev mode and Premium (`everyoneTests` in
-  `src/lib/env.ts`; not in the app since 2026-11-30). Left on, the website would
-  give away what the app sells. Set it to `false`, so Premium again means a
-  subscription and dev mode only the accounts flagged for it.
+- [x] **End the tester phase.** Done 2026-12-01, ahead of launch day, the owner's call
+  so a new account could test a real purchase: `everyoneTests = false` in
+  `src/lib/env.ts`. Every account signed in on the website used to get dev mode and
+  Premium (never in the app since 2026-11-30). Now Premium means a purchase again, and dev
+  mode is only for the accounts flagged for it. Staff still see the store (and the note
+  on /pricing that payments are real).
   Testers keep what they bought in test mode (the owner, 2026-10-29): their
   `course_entitlements` rows (`livemode = false`) stay valid, nothing to wipe.
-  Still open: a test-mode Premium *subscription*. Stripe stays in test mode
-  while the website doesn't sell, so it renews there and keeps its Premium; once
-  Stripe goes live, the test-mode webhook goes quiet and its
-  `profiles.is_premium = true` would never end. Decide whether that is a test buy
-  to keep (Premium for good) or to reset (`subscriptions` rows hold the test ids).
-  What switching it off takes from every account on the website (counted
-  2026-11-30; the app already works this way):
+  Still open: a test-mode Premium *subscription*. Since Stripe went live, the
+  test-mode webhook no longer reaches the site, so such an account's
+  `profiles.is_premium = true` never ends. On 2026-12-01 two accounts had one, both
+  staff (`app_metadata.dev`), renewing 2026-12-14. Keep them (Premium for good) or
+  reset them (`subscriptions` rows hold the test ids). Because of it, those accounts
+  can't test buying: checkout answers "Premium already includes every course".
+  What switching it off took from every account on the website (counted
+  2026-11-30; the app already worked this way):
   - **Premium:** only the free units stay open: A1 units 1–2 (25 lessons), A2
     unit 1 (22) and B1 unit 1 (29). Everything else locks: A1's other 106
     lessons, A2's 209 and B1's 281, unless the account bought them in Stripe's
