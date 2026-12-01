@@ -23,7 +23,6 @@ export const a2Mock1: ModelTest = {
   level: "A2",
   title: "Cvičný test A2 · 1",
   minutes: 85,
-  draft: true,
   parts: [
     { id: "R", title: "Čítanie s porozumením a gramatika", titleEn: "Reading and grammar", minutes: 30, sections: ["R1", "R2", "R3", "R4", "R5"] },
     { id: "L", title: "Počúvanie s porozumením", titleEn: "Listening", minutes: 25, sections: ["L1", "L2", "L3", "L4"] },

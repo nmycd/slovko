@@ -1114,10 +1114,12 @@ Then commit and push to `main`: Vercel deploys it. Commits are authored as
 
 ## Model tests (experiment)
 
-> **Experiment.** `/test/a2` (October 2026), a one-page practice test, and the mock
-> exams in the official format (from November 2026: `/test/a2-mock-1`, a draft), for
-> dev-mode accounts only; DEBT.md says how to undo them. If the owner keeps them, this
-> becomes a stage after a level's units. Expect the steps to change.
+> **Experiment.** `/test/a2` (October 2026), a one-page practice test, for dev-mode
+> accounts only; DEBT.md says how to undo it. The mock exams in the official format
+> (from November 2026, `/test/a2-mock-1`…) aren't an experiment any more: A1's level
+> check is free since 2026-11-04, and the three A2 and three B1 mocks opened to each
+> course's owners and Premium on 2026-12-01. A new mock starts as a draft (dev mode
+> only) and launches when its `draft` goes. Expect the steps to change.
 
 A long practice test at the end of a level, shaped like the written part of a real
 exam: the exam's tasks in its order, with the course's hints, every rule one click

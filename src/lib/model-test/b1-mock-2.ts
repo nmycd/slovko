@@ -34,7 +34,6 @@ export const b1Mock2: ModelTest = {
   level: "B1",
   title: "Cvičný test B1 · 2",
   minutes: 150,
-  draft: true,
   parts: [
     {
       id: "R",

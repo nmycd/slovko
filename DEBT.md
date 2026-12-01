@@ -235,12 +235,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
     test mode. And while `WEB_SALES` is off, the website can't sell them, so
     a tester without an iPhone can't go on past the free units at all.
   - **A2 unit 11** (16 lessons, drafts) leaves the A2 path.
-  - **The mock exams:** A2 mocks 1–3 and B1 mocks 1–3 are drafts, so they leave
-    the path, their pages say they aren't open yet, and the pricing page stops
-    listing them with their courses. The A2 model test (`/test/a2`) leaves the
-    path too (an experiment), though its link still opens for A2's owners. The
-    A1 level check stays, free. **Owner:** launch the six mocks (drop `draft`),
-    or keep them hidden for now.
+  - **The mock exams:** A2 mocks 1–3 and B1 mocks 1–3 were drafts, so they left
+    the path while the landing page still promised them. The owner launched all six
+    on 2026-12-01: no longer drafts, they're back at the end of their course's path
+    for its owners and Premium, and the pricing page lists them with their courses.
+    The A2 model test (`/test/a2`) stays off the path (an experiment), though its
+    link still opens for A2's owners. The A1 level check stays, free.
   - **Dev tools:** the "Dev" badge in lessons, opening any exercise, answering
     again, `?step=` links, and the progress tools on Account.
 
@@ -693,10 +693,12 @@ The plan, the decisions (2026-10-27) and what the app does differently:
   the exam's listening and speaking parts aren't here. Since November 2026 the page
   carries only where each card is taught (cards load from `/api/test-card` when
   opened), its UI is in every language, and it also serves the **mock exams** in the
-  official format (CONTENT-PIPELINE.md, "Mock exams"): A2 mocks 1–2 and B1 mock 1
-  (`/test/a2-mock-1`…, drafts) in three timed parts with practice and exam modes,
-  listening (lines in the course's voices; all 402 are voiced, by a
-  `generate:audio -- --tests --dry-run` of 2026-11-09) and writing marked by
+  official format (CONTENT-PIPELINE.md, "Mock exams"): A2 mocks 1–3 and B1 mocks 1–3
+  (`/test/a2-mock-1`…, launched 2026-12-01 for each course's owners and Premium) in
+  three timed parts with practice and exam modes,
+  listening (lines in the course's voices; all 402 were voiced by a
+  `generate:audio -- --tests --dry-run` of 2026-11-09, and on 2026-12-01 each of the
+  A2 and B1 mocks' 360 lines played from slovko.eu) and writing marked by
   the learner; and A1 mock 1 (`/test/a1-mock-1`), a level check in the A2 exam's
   shape (`levelCheck`: there's no official A1 exam, and its page says so), launched
   and free for everyone (`free`, 2026-11-04), with a closeable pointer to it at the
