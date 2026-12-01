@@ -221,8 +221,6 @@ export const uk: Messages = {
   "unlock.title": "Відкрийте {level}",
   "unlock.path": "Розділи {from}–10 курсу {level}: купіть його один раз, і він ваш назавжди, або відкрийте всі курси з Premium.",
   "unlock.paywall": "Купіть курс {level} один раз, і він ваш назавжди, або відкрийте всі курси з Premium.",
-  "unlock.buy": "Купити {level} · {price}",
-  "unlock.premium": "Усі курси з Premium",
   "unlock.options": "Переглянути всі варіанти",
   "report.open": "Повідомити про проблему",
   "report.title": "Повідомити про проблему",

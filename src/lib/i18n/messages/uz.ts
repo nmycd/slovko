@@ -228,8 +228,6 @@ export const uz: Messages = {
   "unlock.title": "{level} kursini oching",
   "unlock.path": "{level} kursining {from}–10-boʻlimlari: bir marta sotib oling va u doim sizniki boʻladi yoki Premium bilan barcha kurslarni oching.",
   "unlock.paywall": "{level} kursini bir marta sotib oling va u doim sizniki boʻladi yoki Premium bilan barcha kurslarni oching.",
-  "unlock.buy": "{level} kursini sotib olish · {price}",
-  "unlock.premium": "Premium bilan barcha kurslar",
   "unlock.options": "Barcha variantlarni koʻrish",
   "report.open": "Muammo haqida xabar berish",
   "report.title": "Muammo haqida xabar berish",

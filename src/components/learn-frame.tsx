@@ -139,7 +139,7 @@ export function LearnFrame({
               {t("unlock.path", { from: course.freeUnits + 1, level: course.level })}
             </p>
             <div className="mt-4">
-              <UnlockButtons course={course.id} options />
+              <UnlockButtons course={course.id} />
             </div>
           </div>
         )}

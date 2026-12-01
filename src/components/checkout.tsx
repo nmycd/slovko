@@ -246,51 +246,24 @@ function ConsentDialog({
 }
 
 /**
- * The ways into a course's Premium units, for its paywalls and its path's side card: the
- * course on its own (to whoever can open it, lib/plans), or Premium, which opens every course.
- * `options` (the side card) leads to the pricing page instead, where the other courses, the
- * bundles and Premium stand next to this one: the owner's call of 2026-12-01, after a buyer
- * saw only "Buy A1" there.
+ * The way into a course's Premium units, for its paywalls and its path's side card: the
+ * pricing page, where the course on its own (to whoever can open it, lib/plans) stands next to
+ * the other courses, the bundles and Premium. The owner's call of 2026-12-01, after a buyer saw
+ * only "Buy A1" on the side card and didn't know about the rest; before, these bought the
+ * course straight away.
  */
-export function UnlockButtons({ course, options = false }: { course: CourseId; options?: boolean }) {
-  const { authEnabled, dev, staff, t } = useApp();
-  const { store, busy, busyLabel, error, notice, price, start, consent } = useCheckout();
-  const info = courseById(course);
+export function UnlockButtons({ course }: { course: CourseId }) {
+  const { dev, staff, t } = useApp();
+  const { store, price } = useCheckout();
   if (!store) return <p className="text-center font-semibold text-muted">{t("app.purchase.soon")}</p>;
   // The website points to the app while it doesn't sell (WEB_SALES).
   if (store === "app-only") return <BuyInTheApp />;
-  if (options) {
-    return (
-      <Link href="/pricing" className="btn btn-gold w-full">
-        {t("unlock.options")}
-      </Link>
-    );
-  }
-  const cost = price({ course });
-  if (!forSale(info, { dev, staff }) || cost === null) {
-    return (
-      <Link href="/pricing" className="btn btn-gold w-full">
-        {t("lesson.paywall.button")}
-      </Link>
-    );
-  }
+  // Sold on its own here, or only through Premium (before its launch, or without its price).
+  const own = forSale(courseById(course), { dev, staff }) && price({ course }) !== null;
   return (
-    <div className="flex w-full flex-col gap-3">
-      <button
-        type="button"
-        disabled={busy !== null || !authEnabled || cost === "…"}
-        onClick={() => start({ course })}
-        className="btn btn-gold w-full"
-      >
-        {busy ? busyLabel : t("unlock.buy", { level: info.level, price: cost })}
-      </button>
-      <Link href="/pricing" className="btn btn-ghost w-full">
-        {t("unlock.premium")}
-      </Link>
-      {notice && <p className="text-center text-sm font-bold text-muted">{notice}</p>}
-      {error && <p className="text-center text-sm font-bold text-bad">{error}</p>}
-      {consent}
-    </div>
+    <Link href="/pricing" className="btn btn-gold w-full">
+      {t(own ? "unlock.options" : "lesson.paywall.button")}
+    </Link>
   );
 }
 

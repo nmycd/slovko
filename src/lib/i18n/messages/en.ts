@@ -233,8 +233,6 @@ export const en = {
   "unlock.title": "Unlock {level}",
   "unlock.path": "Units {from}–10 of the {level} course: buy it once and keep it, or open every course with Premium.",
   "unlock.paywall": "Buy the {level} course once and keep it, or open every course with Premium.",
-  "unlock.buy": "Buy {level} · {price}",
-  "unlock.premium": "Every course with Premium",
   "unlock.options": "See all options",
   "report.open": "Report a problem",
   "report.title": "Report a problem",
