@@ -1,7 +1,8 @@
 import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
+import { openToGuests } from "@/lib/course/courses";
 import { canonicalOrigin, isSupabaseConfigured, supabaseUrl } from "@/lib/env";
-import { wholeSiteInShell } from "@/lib/platform";
+import { guestsPlay, wholeSiteInShell } from "@/lib/platform";
 import { signInClientOptions } from "@/lib/supabase/sign-in-key";
 
 // Sends page loads on the old vercel.app address to the same page on slovko.eu.
@@ -9,6 +10,7 @@ import { signInClientOptions } from "@/lib/supabase/sign-in-key";
 // and writes the new cookies onto both the request and the response.
 // Also sends signed-out visitors from lessons and reviews (in the app, from everything) to
 // the sign-in page, and signed-in users from the landing page to their learning path.
+// A1's unit 1 stays open to them in browsers (`openToGuests`, lib/course/courses).
 export async function proxy(request: NextRequest) {
   const moved = movedAddress(request);
   if (moved) return NextResponse.redirect(moved, 308);
@@ -47,12 +49,14 @@ export async function proxy(request: NextRequest) {
   if (signedIn && pathname === "/") return redirectTo(new URL("/learn", request.url));
 
   // The app has nothing to show without an account, so there every page but these opens on
-  // sign-in (MOBILE.md, "Start page"); browsers keep the landing page and the course path.
-  // Shells before 5 would open sign-in in Safari, so they keep the course path too.
-  const inApp = wholeSiteInShell(request.headers.get("user-agent") ?? "");
+  // sign-in (MOBILE.md, "Start page"); browsers keep the landing page, the course path and
+  // A1's unit 1. Shells before 5 would open sign-in in Safari, so they keep those too.
+  const userAgent = request.headers.get("user-agent") ?? "";
+  const inApp = wholeSiteInShell(userAgent);
   const openInApp = pathname.startsWith("/api/") || OPEN_IN_APP.some((p) => pathname === p || pathname.startsWith(`${p}/`));
+  const lesson = pathname.startsWith("/lesson/") ? pathname.slice("/lesson/".length) : null;
   const needsAccount =
-    pathname.startsWith("/lesson/") ||
+    (lesson !== null && !(openToGuests(lesson) && guestsPlay(userAgent))) ||
     pathname.startsWith("/grammar/") ||
     pathname.startsWith("/practice/") ||
     pathname === "/review" ||

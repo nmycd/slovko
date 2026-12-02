@@ -38,7 +38,7 @@ import { checkBuiltAnswer, checkForm, checkMemorized, checkSpelled, checkTyped, 
 import { playSlovak, preloadLesson, stopSlovak, type Clip } from "@/lib/audio";
 import { playedByEar, type EarKind } from "@/lib/course/by-ear";
 import { readingLines } from "@/lib/course/cast";
-import { courseById, courseOpen, type Course, type CourseId } from "@/lib/course/courses";
+import { courseById, courseOpen, openToGuests, type Course, type CourseId } from "@/lib/course/courses";
 import { comesBack, earlierKey, pickEarlier, placeEarlier, takes, withEarlier, type Earlier } from "@/lib/course/earlier";
 import {
   buildableAnswers,
@@ -61,6 +61,7 @@ import { markSeen } from "@/lib/review/store";
 import { unlockAllLessons } from "@/lib/env";
 import { dealWords, roundLetters, weightedOrder } from "@/lib/memorize-deal";
 import { getMisses, noteFirstTry } from "@/lib/misses";
+import { guestsPlay } from "@/lib/platform";
 import { forSale } from "@/lib/plans";
 import { swipeTipDone, useSwipeTip } from "@/lib/swipe-tip";
 import type { Locale, MessageKey } from "@/lib/i18n";
@@ -209,6 +210,19 @@ type PlayerProps = {
   courseLessonIds: string[];
   /** A reading lesson's words and the cards they point at (the reading hint), if any. */
   pointers?: TestCourseData;
+  /**
+   * For a lesson open to guests (A1's unit 1): the unit's lessons before it, so a guest who
+   * skipped ahead is pointed back to the first one left at the end (the optional ones left out).
+   */
+  before?: LessonBefore[];
+};
+
+/** A lesson earlier in the unit: where it is, its Slovak title and its title in each language. */
+export type LessonBefore = {
+  id: string;
+  place: { unit: number; lesson: number };
+  title: string;
+  subtitle: Record<Locale, string>;
 };
 
 /** An exercise already played: what was answered, so it can be shown again (`order`: its options as shown). */
@@ -219,7 +233,8 @@ export function LessonPlayer(props: PlayerProps) {
   const router = useRouter();
   const search = useSearchParams();
   const { ready, authEnabled, authKnown, user, profile, dev, staff } = useApp();
-  const signedOut = authEnabled && authKnown && !user;
+  // Signed out, A1's unit 1 plays in browsers (lib/course/courses); anything else asks to sign in.
+  const signedOut = authEnabled && authKnown && !user && !(openToGuests(lessonId) && guestsPlay());
 
   // The proxy already redirects signed-out visitors; this covers client-side navigation.
   useEffect(() => {
@@ -330,6 +345,7 @@ function Player({
   place,
   courseLessonIds,
   pointers,
+  before,
   card,
   from,
   step,
@@ -339,7 +355,9 @@ function Player({
   const [openCard, setOpenCard] = useState<Ref | null>(null);
   const wordPointers = useMemo(() => (pointers ? { data: pointers, openCard: setOpenCard } : null), [pointers]);
   const router = useRouter();
-  const { hasCourse, dev, completeLesson, t, locale, progress } = useApp();
+  const { hasCourse, dev, completeLesson, t, locale, progress, authEnabled, user } = useApp();
+  // Playing without an account (A1's unit 1; LessonPlayer sent anyone else to sign in).
+  const guest = authEnabled && !user;
   // Sliding along the exercise bars flips through them: followed here, on an element that
   // stays while the exercise (and the bars with it) remounts.
   const barSwipe = useBarSwipe();
@@ -492,6 +510,7 @@ function Player({
       <DoneScreen
         {...summary}
         nextId={nextId}
+        guest={guest ? { path: course.path, before: before ?? [] } : null}
         onContinue={() => router.push(course.path, { scroll: false })}
       />
     );
@@ -1374,24 +1393,35 @@ export function Screen({ children }: { children: React.ReactNode }) {
   );
 }
 
+/**
+ * The end of a lesson. A guest (`guest`, playing A1's unit 1 without an account) is also
+ * asked to sign up so the progress is kept, which they may pass by; and one who skipped
+ * ahead is pointed back to the first lesson of the unit still left, as a suggestion: "Next
+ * lesson" stays.
+ */
 function DoneScreen({
   xp,
   score,
   seconds,
   nextId,
+  guest,
   onContinue,
 }: {
   xp: number;
   score: number;
   seconds: number;
   nextId: string | null;
+  /** Signed out: the course's path (where sign-up returns to) and the unit's lessons before this one. */
+  guest: { path: string; before: LessonBefore[] } | null;
   onContinue: () => void;
 }) {
-  const { t } = useApp();
+  const { t, locale, progress } = useApp();
   const time = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+  const back = guest?.before.find((l) => !progress.completed[l.id]);
+  const backTo = encodeURIComponent(guest?.path ?? "/learn");
   return (
     <Screen>
-      <StarIcon size={96} className="animate-pop text-gold" />
+      <StarIcon size={guest ? 72 : 96} className="animate-pop text-gold" />
       <div>
         <h1 className="text-3xl">{t("lesson.done.title")}</h1>
         <p className="mt-1 text-muted">{t(score === 100 ? "lesson.done.perfect" : "lesson.done.keepUp")}</p>
@@ -1401,9 +1431,38 @@ function DoneScreen({
         <Stat label={t("lesson.stat.accuracy")} value={`${score}%`} color="var(--ok)" icon={<CheckIcon size={20} />} />
         <Stat label={t("lesson.stat.time")} value={time} color="var(--brand)" icon={<StarIcon size={20} />} />
       </div>
+      {guest && (
+        <div className="card w-full p-5 text-left">
+          <h2 className="text-lg">{t("lesson.guest.title")}</h2>
+          <p className="mt-1 text-muted">{t("lesson.guest.body")}</p>
+          <Link href={`/login?mode=signup&next=${backTo}`} className="btn mt-4 w-full">
+            {t("lesson.guest.signUp")}
+          </Link>
+          <p className="mt-3 text-center text-sm text-muted">
+            {t("login.haveAccount")}{" "}
+            <Link href={`/login?next=${backTo}`} className="font-semibold text-brand">
+              {t("login.toSignIn")}
+            </Link>
+          </p>
+        </div>
+      )}
       <div className="flex w-full flex-col gap-3">
+        {back && (
+          <div className="rounded-2xl bg-surface p-4 text-left">
+            <p className="text-sm text-muted">{t("lesson.order.body")}</p>
+            <p className="mt-2 font-serif text-lg leading-tight">{back.title}</p>
+            <p className="text-sm text-muted">
+              {t("lesson.place", back.place)} · {back.subtitle[locale]}
+            </p>
+          </div>
+        )}
+        {back && (
+          <Link href={`/lesson/${back.id}`} className="btn btn-ok w-full">
+            {t("lesson.order.go")}
+          </Link>
+        )}
         {nextId && (
-          <Link href={`/lesson/${nextId}`} className="btn btn-ok w-full">
+          <Link href={`/lesson/${nextId}`} className={`btn w-full ${back ? "btn-ghost" : "btn-ok"}`}>
             {t("lesson.next")}
           </Link>
         )}

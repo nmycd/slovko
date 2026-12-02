@@ -103,6 +103,83 @@ export function withCompletedLesson(
   };
 }
 
+/**
+ * What a guest has earned, as sent with a sign-up: the new account keeps it in its user
+ * metadata (`GUEST_PROGRESS_KEY`) until its first sign-in merges it, so a confirmation link
+ * opened in another browser still finds it (components/app-provider). Everything else a
+ * guest has (review cards, misses) follows from it or stays on the device, as an account's does.
+ */
+export type CarriedProgress = Pick<Progress, "xp" | "streak" | "streakLastDay" | "dailyXp" | "completed">;
+
+/** The user metadata key a sign-up carries a guest's progress under. */
+export const GUEST_PROGRESS_KEY = "guest_progress";
+
+/** The device's progress to carry into a new account, or null when there's nothing to carry. */
+export function carriedProgress(p: Progress): CarriedProgress | null {
+  if (p.xp <= 0 && Object.keys(p.completed).length === 0) return null;
+  const { xp, streak, streakLastDay, dailyXp, completed } = p;
+  return { xp, streak, streakLastDay, dailyXp, completed };
+}
+
+const isDay = (v: unknown): v is string => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
+const count = (v: unknown): number => (typeof v === "number" && Number.isFinite(v) && v > 0 ? Math.floor(v) : 0);
+
+/** Carried progress read back from an account's metadata (anyone may write theirs), or null if it isn't any. */
+export function readCarried(value: unknown): CarriedProgress | null {
+  if (!value || typeof value !== "object") return null;
+  const v = value as Record<string, unknown>;
+  const completed: Progress["completed"] = {};
+  if (v.completed && typeof v.completed === "object") {
+    for (const [id, c] of Object.entries(v.completed as Record<string, unknown>)) {
+      if (!c || typeof c !== "object") continue;
+      const { best, count: times, at } = c as Record<string, unknown>;
+      if (!count(times)) continue;
+      completed[id] = { best: Math.min(count(best), 100), count: count(times), ...(count(at) && { at: count(at) }) };
+    }
+  }
+  const daily = v.dailyXp as Record<string, unknown> | undefined;
+  return {
+    xp: count(v.xp),
+    streak: count(v.streak),
+    streakLastDay: isDay(v.streakLastDay) ? v.streakLastDay : null,
+    dailyXp: daily && isDay(daily.day) ? { day: daily.day, xp: count(daily.xp) } : { day: "", xp: 0 },
+    completed,
+  };
+}
+
+/**
+ * Progress with a carried copy merged in: each lesson's best and most, the most XP, the
+ * later streak and day. Safe to repeat: merging the same copy twice changes nothing.
+ */
+export function withCarried(p: Progress, c: CarriedProgress): Progress {
+  const completed = { ...p.completed };
+  for (const [id, theirs] of Object.entries(c.completed)) {
+    const mine = completed[id];
+    const at = Math.max(mine?.at ?? 0, theirs.at ?? 0);
+    completed[id] = {
+      best: Math.max(mine?.best ?? 0, theirs.best),
+      count: Math.max(mine?.count ?? 0, theirs.count),
+      ...(at > 0 && { at }),
+    };
+  }
+  const later = (c.streakLastDay ?? "") > (p.streakLastDay ?? "");
+  const sameDay = (c.streakLastDay ?? "") === (p.streakLastDay ?? "");
+  const dailyXp =
+    c.dailyXp.day > p.dailyXp.day
+      ? c.dailyXp
+      : c.dailyXp.day === p.dailyXp.day
+        ? { day: p.dailyXp.day, xp: Math.max(p.dailyXp.xp, c.dailyXp.xp) }
+        : p.dailyXp;
+  return {
+    ...p,
+    xp: Math.max(p.xp, c.xp),
+    streak: later ? c.streak : sameDay ? Math.max(p.streak, c.streak) : p.streak,
+    streakLastDay: later ? c.streakLastDay : p.streakLastDay,
+    dailyXp,
+    completed,
+  };
+}
+
 /** Dev tools: back to no progress on this device (the daily goal stays). */
 export function resetProgress() {
   progressStore.set((p) => ({ ...EMPTY_PROGRESS, dailyGoal: p.dailyGoal }));

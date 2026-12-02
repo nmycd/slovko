@@ -1393,7 +1393,10 @@ export function SpeakView({
   onResolve: (r: Resolution) => void;
   locked: boolean;
 }) {
-  const { t } = useApp();
+  const { t, authEnabled, user } = useApp();
+  // Speech-to-text needs an account (it's paid per recording, /api/stt): a guest playing
+  // A1's unit 1 is told so before speaking, not after, and skips it with "Can't speak now".
+  const guest = authEnabled && !user;
   // Recordings go to ElevenLabs only once the learner has allowed it on this device
   // (lib/speech-consent): the first press asks.
   const consented = useSpeechConsent();
@@ -1401,7 +1404,7 @@ export function SpeakView({
   // The mic stays open while the card waits for an answer, except while Slovak audio plays.
   const playing = useSlovakPlaying();
   const { recording, finishing, error: micError, level, deviceLabel, start, stop } = useRecorder(
-    !locked && !playing && consented,
+    !locked && !playing && consented && !guest,
   );
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -1481,7 +1484,11 @@ export function SpeakView({
           <p className="text-muted">{exercise.en}</p>
         </div>
       </div>
-      {asking && !consented && !locked ? (
+      {guest ? (
+        <p className="rounded-2xl bg-surface p-4 font-semibold text-muted">
+          {t("ex.mic.guest", { skip: t("lesson.cantSpeak") })}
+        </p>
+      ) : asking && !consented && !locked ? (
         // Before the first recording leaves the device: where it goes, and a yes or a not now
         // ("Can't speak now" in the footer skips the exercise either way).
         <div className="rounded-2xl border-[1.5px] border-border-strong p-4">

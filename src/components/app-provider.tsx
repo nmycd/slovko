@@ -13,20 +13,27 @@ import { localeStore, savedLocale } from "@/lib/i18n/locale-store";
 import { forgetMisses } from "@/lib/misses";
 import {
   EMPTY_PROGRESS,
+  GUEST_PROGRESS_KEY,
   clockStore,
   dayOf,
   liveStreak,
   progressStore,
+  readCarried,
+  withCarried,
   withCompletedLesson,
   withXp,
+  type CarriedProgress,
   type Progress,
 } from "@/lib/progress-store";
 import { connectReviewAccount, disconnectReviewAccount } from "@/lib/review/store";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
 
 // Learner state (XP, streak, completed lessons, native language) lives on
-// the device so guests can play right away. When signed in, it is merged with
-// the account on login, and every change is written to Supabase.
+// the device so guests can play right away (A1's unit 1, lib/course/courses). When signed
+// in, it is merged with the account on login, and every change is written to Supabase.
+// A guest's progress also rides along with their sign-up, in the new account's metadata
+// (login-form), for a confirmation link opened in another browser: the first sign-in
+// anywhere merges it in, then clears it.
 
 /**
  * `courses`: the courses the account bought on their own and still has (not refunded).
@@ -213,7 +220,7 @@ function forgetAccount(setProfile: (profile: Profile | null) => void) {
 function followSession(
   supabase: SupabaseClient,
   event: AuthChangeEvent,
-  user: Pick<User, "id"> | null,
+  user: Pick<User, "id" | "user_metadata"> | null,
   setProfile: (profile: Profile | null) => void,
 ) {
   if (event === "SIGNED_OUT") {
@@ -225,23 +232,31 @@ function followSession(
     // Another account's data still on the device (its session ended without a sign-out
     // heard here, or this sign-in replaced it) is dropped, never merged into this one.
     if (enterAccount(userId)) forgetAccount(setProfile);
+    // What the learner earned as a guest before signing up, if not merged yet (login-form).
+    const carried = readCarried(user.user_metadata?.[GUEST_PROGRESS_KEY]);
     // Deferred: Supabase calls inside this callback can deadlock the auth lock.
-    setTimeout(() => void loadAccount(supabase, userId, setProfile), 0);
+    setTimeout(() => void loadAccount(supabase, userId, setProfile, carried), 0);
   }
 }
 
 /**
- * After a sign-in: merges the device's progress with the account's, then loads its
- * profile, language and review cards. Every step waits on the network, and meanwhile the
+ * After a sign-in: merges the device's progress with the account's (and with what the
+ * learner earned as a guest before signing up, `carried`), then loads its profile, language
+ * and review cards. Every step waits on the network, and meanwhile the
  * learner may sign out, or another account sign in: after each wait nothing more is
  * written unless `userId` is still the account signed in (lib/account), or its data would
  * be left on a signed-out device and merge into the next account to sign in there.
  */
-async function loadAccount(supabase: SupabaseClient, userId: string, setProfile: (profile: Profile) => void) {
+async function loadAccount(
+  supabase: SupabaseClient,
+  userId: string,
+  setProfile: (profile: Profile) => void,
+  carried: CarriedProgress | null,
+) {
   if (!inAccount(userId)) return;
   connectAnalytics(supabase, userId);
   const [profile, courses, appStore] = await Promise.all([
-    mergeAccountProgress(supabase, userId),
+    mergeAccountProgress(supabase, userId, carried),
     ownedCourses(supabase),
     appStoreSubscribed(supabase),
   ]);
@@ -286,10 +301,16 @@ async function appStoreSubscribed(supabase: SupabaseClient): Promise<boolean> {
   return (data ?? []).some((r) => r.status === "active" || r.status === "trialing");
 }
 
-/** Loads the account's progress, merges it into the device's, and writes the result back. */
+/**
+ * Loads the account's progress, merges it into the device's (with `carried`, a guest's
+ * progress from the sign-up, first), and writes the result back. Once that's saved the
+ * account's copy of `carried` goes: merging it again would change nothing, but it rides in
+ * every session token until then.
+ */
 async function mergeAccountProgress(
   supabase: SupabaseClient,
   userId: string,
+  carried: CarriedProgress | null,
 ): Promise<(Omit<Profile, "courses" | "appStore"> & { native_language: string | null }) | null> {
   const [{ data: remote }, { data: rows }] = await Promise.all([
     supabase
@@ -305,7 +326,8 @@ async function mergeAccountProgress(
   // the answer is no longer the device's to keep.
   if (!remote || !inAccount(userId)) return null;
 
-  progressStore.set((local) => {
+  progressStore.set((device) => {
+    const local = carried ? withCarried(device, carried) : device;
     const completed = { ...local.completed };
     for (const r of rows ?? []) {
       const mine = completed[r.lesson_id];
@@ -327,7 +349,11 @@ async function mergeAccountProgress(
     };
   });
   const merged = progressStore.get();
-  await pushProgress(supabase, userId, merged, Object.keys(merged.completed));
+  const saved = await pushProgress(supabase, userId, merged, Object.keys(merged.completed));
+  if (carried && saved && inAccount(userId)) {
+    const { error } = await supabase.auth.updateUser({ data: { [GUEST_PROGRESS_KEY]: null } });
+    if (error) console.error("Clearing the carried progress failed:", error.message);
+  }
   return {
     is_premium: remote.is_premium,
     display_name: remote.display_name,
@@ -347,7 +373,8 @@ function finishedAt(r: { first_completed_at: string | null; last_completed_at: s
   return Math.max(first, last > SYNC_STAMP_FIXED ? last : 0);
 }
 
-async function pushProgress(supabase: SupabaseClient, userId: string, p: Progress, lessonIds: string[]) {
+/** Writes progress to the account; false if any of it failed. */
+async function pushProgress(supabase: SupabaseClient, userId: string, p: Progress, lessonIds: string[]): Promise<boolean> {
   const now = new Date().toISOString();
   const row = (id: string) => ({
     user_id: userId,
@@ -374,4 +401,5 @@ async function pushProgress(supabase: SupabaseClient, userId: string, p: Progres
       : Promise.resolve({ error: null }),
   ]);
   for (const r of results) if (r.error) console.error("Progress sync failed:", r.error.message);
+  return results.every((r) => !r.error);
 }

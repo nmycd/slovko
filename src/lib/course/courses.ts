@@ -98,6 +98,17 @@ export function typingStartedById(lessonId: string): boolean {
   return !unit || Number(unit[1]) >= FIRST_TYPED_UNIT;
 }
 
+/**
+ * Whether a lesson plays without an account: every lesson of A1's unit 1, in any order (the
+ * owner, 2026-12-02). In browsers only: the app asks to sign in for everything (`guestsPlay`
+ * in lib/platform). By the id alone, since the proxy has no course: A1's ids are bare and
+ * start with their unit ("u1-l3"; A2's "a2-u1-l3"). Unit 2 is free too, but needs an account.
+ * `validate:course` checks the ids agree with the units.
+ */
+export function openToGuests(lessonId: string): boolean {
+  return lessonId.startsWith("u1-");
+}
+
 /** Who's looking, as far as courses go (the flags of the same names in app-provider). */
 export type Viewer = {
   /** Dev mode: the real developers, and every signed-in tester during the tester phase. */

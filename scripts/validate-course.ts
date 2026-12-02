@@ -24,7 +24,7 @@ import {
 } from "../src/lib/course/translatable";
 import type { Exercise, Lesson, Unit } from "../src/lib/course/types";
 import { isReviewable, reviewItemId, reviewWords } from "../src/lib/review/items";
-import { courses, typingStartedById } from "../src/lib/course/courses";
+import { courses, openToGuests, typingStartedById } from "../src/lib/course/courses";
 import { FIRST_TYPED_UNIT, typingStarted } from "../src/lib/course/typing";
 import { courseArg, earlierCourses, loadUnitFile, unitNumber, type CourseFiles } from "./course-files";
 
@@ -401,6 +401,13 @@ function checkLesson(unit: Unit, lesson: Lesson, index: number) {
     typingStartedById(lesson.id) === typingStarted(lesson.id),
     `its id reads as a lesson that ${typingStartedById(lesson.id) ? "types" : "doesn't type"}, but typing.ts says the opposite: ` +
       `only lessons of A1's units before ${FIRST_TYPED_UNIT} may have ids starting "u1-" … "u${FIRST_TYPED_UNIT - 1}-" (typingStartedById in courses.ts)`,
+  );
+  // The same for the lessons open without an account (A1's unit 1, src/proxy.ts).
+  check(
+    lesson.id,
+    openToGuests(lesson.id) === (course.id === "a1" && unit.number === 1),
+    `its id reads as a lesson ${openToGuests(lesson.id) ? "open" : "closed"} to guests, but only A1's unit 1 is: ` +
+      `A1 unit 1's ids start "u1-" and no other lesson's do (openToGuests in courses.ts)`,
   );
 
   // Nothing is typed before typing starts (src/lib/course/typing.ts), writing lessons aside.

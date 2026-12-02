@@ -14,8 +14,10 @@ npm run dev                  # http://localhost:3000
 ```
 
 Every service is optional locally. With Supabase configured, lessons require
-an account (the proxy redirects signed-out visitors to /login); without it the
-app runs in guest mode (progress in localStorage). Without ElevenLabs, audio falls back to the
+an account (the proxy redirects signed-out visitors to /login), except A1's unit 1,
+which a signed-out visitor plays in a browser, its progress kept on the device until
+they sign up or in (`openToGuests` in `src/lib/course/courses.ts`); without Supabase the
+app runs in guest mode throughout (progress in localStorage). Without ElevenLabs, audio falls back to the
 browser's speech synthesis and speaking exercises can be skipped.
 
 ## Project layout

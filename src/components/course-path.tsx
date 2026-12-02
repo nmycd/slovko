@@ -18,11 +18,12 @@ import {
   StarIcon,
   TextIcon,
 } from "@/components/icons";
-import { courseById, type Course, type CourseId } from "@/lib/course/courses";
+import { courseById, openToGuests, type Course, type CourseId } from "@/lib/course/courses";
 import { isRequiredLesson } from "@/lib/course/helpers";
 import type { LessonKind, UnitOutline } from "@/lib/course/types";
 import { useStore } from "@/components/checkout";
 import { unlockAllLessons } from "@/lib/env";
+import { guestsPlay } from "@/lib/platform";
 import { clockStore } from "@/lib/progress-store";
 import { isNew } from "@/lib/review/schedule";
 import { reviewCounts, reviewWaiting } from "@/lib/review/session";
@@ -40,7 +41,7 @@ const zigzag = [0, 44, 66, 44, 0, -44, -66, -44];
 
 /**
  * "open": playable but not next in line (only with the unlock-all testing switch).
- * "ahead": a lesson further on that a Premium learner may still play: grey, but not locked.
+ * "ahead": a lesson further on that a Premium learner (or a guest, in A1's unit 1) may still play: grey, but not locked.
  */
 type NodeState = "done" | "current" | "open" | "ahead" | "locked";
 
@@ -151,25 +152,29 @@ export function CoursePath({
         .filter((u) => !(u.lessons.length > 0 && u.lessons.every((l) => l.draft)))
         .map((u) => ({ ...u, lessons: u.lessons.filter((l) => !l.draft) }));
   const signedOut = authEnabled && authKnown && !user;
-  // Lessons need an account; signed-out visitors go through sign-in and come back.
+  // Lessons need an account, but for A1's unit 1 in browsers (lib/course/courses): a guest
+  // plays those in any order. Signed-out visitors go through sign-in for the rest, and come back.
+  const guestOpen = (lessonId: string) => signedOut && openToGuests(lessonId) && guestsPlay();
   const hrefFor = (lessonId: string) =>
-    signedOut ? `/login?next=${encodeURIComponent(`/lesson/${lessonId}`)}` : `/lesson/${lessonId}`;
+    signedOut && !guestOpen(lessonId) ? `/login?next=${encodeURIComponent(`/lesson/${lessonId}`)}` : `/lesson/${lessonId}`;
   const reviewCards = useReviewCards();
   const now = useSyncExternalStore(clockStore.subscribe, clockStore.get, () => 0);
 
   // The first lesson not yet completed is "current"; everything after it is locked, or for
   // Premium learners (and owners of the course) greyed but open. Writing lessons are
   // optional, like review stops: never current, they open once reached and hold up nothing
-  // after them. So are drafts.
+  // after them. So are drafts. A guest's lessons are greyed but open too (the notice about
+  // order asks first), as a Premium learner's are.
   const allLessons = outline.flatMap((u) => u.lessons);
   const firstOpen = allLessons.findIndex((l) => isRequiredLesson(l) && !progress.completed[l.id]);
-  const later: NodeState = unlockAllLessons ? "open" : unlocked ? "ahead" : "locked";
+  const laterState: NodeState = unlockAllLessons ? "open" : unlocked ? "ahead" : "locked";
+  const later = (lessonId: string): NodeState => (laterState === "locked" && guestOpen(lessonId) ? "ahead" : laterState);
   const stateOf = (lessonId: string): NodeState => {
     const i = allLessons.findIndex((l) => l.id === lessonId);
     if (progress.completed[lessonId]) return "done";
-    if (allLessons[i] && !isRequiredLesson(allLessons[i])) return firstOpen < 0 || i < firstOpen || unlockAllLessons ? "open" : later;
+    if (allLessons[i] && !isRequiredLesson(allLessons[i])) return firstOpen < 0 || i < firstOpen || unlockAllLessons ? "open" : later(lessonId);
     if (i === firstOpen) return "current";
-    return later;
+    return later(lessonId);
   };
 
   // Each unit's share of lessons done (the optional writing lessons left out).
@@ -239,7 +244,8 @@ export function CoursePath({
         <div className="card mb-10 flex flex-col items-start gap-4 p-5 sm:flex-row sm:items-center">
           <div className="flex-1">
             <h2 className="text-lg">{t("path.signup.title")}</h2>
-            <p className="text-muted">{t("path.signup.body")}</p>
+            {/* A1's path says its unit 1 is open without an account; the other courses' don't have one. */}
+            <p className="text-muted">{t(allLessons.some((l) => guestOpen(l.id)) ? "path.signup.tryBody" : "path.signup.body")}</p>
           </div>
           <Link href="/login?mode=signup" className="btn shrink-0">
             {t("path.signup.button")}

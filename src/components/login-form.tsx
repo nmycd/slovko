@@ -8,9 +8,11 @@ import { AppleIcon } from "@/components/icons";
 import { LanguageCards, LanguageSelect } from "@/components/language-picker";
 import { Logo } from "@/components/logo";
 import { PasswordInput } from "@/components/password-input";
+import { guestDevice } from "@/lib/account";
 import { authErrorKey, recentEmailWait } from "@/lib/auth-errors";
 import { nativeProviders, signInNatively, type NativeProvider } from "@/lib/native-sign-in";
 import { isApp } from "@/lib/platform";
+import { GUEST_PROGRESS_KEY, carriedProgress } from "@/lib/progress-store";
 import { safeNext } from "@/lib/redirect";
 import { getSupabaseBrowser } from "@/lib/supabase/client";
 
@@ -20,7 +22,7 @@ const NONE: NativeProvider[] = [];
 export function LoginForm() {
   const supabase = getSupabaseBrowser();
   const params = useSearchParams();
-  const { user, locale, setLocale, t } = useApp();
+  const { ready, user, progress, locale, setLocale, t } = useApp();
   // Where to go after signing in, e.g. the lesson that sent us here.
   const next = safeNext(params.get("next"));
   const fromLesson = next.startsWith("/lesson/");
@@ -67,6 +69,10 @@ export function LoginForm() {
   // sign-in is offered there (MOBILE.md, "Sign-in"); a shell without it offers email only.
   const inApp = useSyncExternalStore(noopSubscribe, isApp, () => false);
   const native = useSyncExternalStore(noopSubscribe, nativeProviders, () => NONE);
+  // Lessons finished without an account (A1's unit 1) go into the account signed up or in to
+  // (components/app-provider): a sign-up also carries them in its metadata, for a
+  // confirmation link opened in another browser.
+  const carried = ready && guestDevice() ? carriedProgress(progress) : null;
 
   if (!supabase) {
     return (
@@ -112,8 +118,12 @@ export function LoginForm() {
         : await supabase.auth.signUp({
             email,
             password,
-            // The sign-up trigger copies this into the new profile.
-            options: { emailRedirectTo: redirectTo(), data: { native_language: locale } },
+            // The sign-up trigger copies the language into the new profile; the guest's
+            // progress waits in the metadata for the account's first sign-in (app-provider).
+            options: {
+              emailRedirectTo: redirectTo(),
+              data: { native_language: locale, ...(carried && { [GUEST_PROGRESS_KEY]: carried }) },
+            },
           });
     setBusy(false);
     // The account exists and its email went out moments ago: that email is the way on.
@@ -229,6 +239,11 @@ export function LoginForm() {
       <p className="mt-2 text-center text-muted">
         {t(mode === "reset" ? "login.reset.sub" : mode === "signin" ? "login.sub.signIn" : "login.sub.signUp")}
       </p>
+      {mode !== "reset" && carried && Object.keys(carried.completed).length > 0 && (
+        <p className="mt-3 rounded-xl bg-ok-soft px-4 py-2 text-center text-sm font-semibold text-ok-dark">
+          {t("login.keepsProgress")}
+        </p>
+      )}
 
       <form onSubmit={submit} className="mt-8 space-y-3">
         {mode === "signup" && (

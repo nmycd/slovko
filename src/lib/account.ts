@@ -45,6 +45,12 @@ export function leaveAccount() {
   } catch {}
 }
 
+/**
+ * Whether the device's progress is a guest's own: nobody signed in, and no account noted
+ * from an earlier visit (whose data it would then be, left by a session that ended unheard).
+ */
+export const guestDevice = (): boolean => current === null && noted() === null;
+
 /** The account noted on the device by an earlier visit, if any. */
 function noted(): string | null {
   try {

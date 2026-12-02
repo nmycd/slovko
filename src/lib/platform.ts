@@ -58,6 +58,16 @@ export function wholeSiteInShell(userAgent: string): boolean {
   return (shellVersion(userAgent) ?? 0) >= 5;
 }
 
+/**
+ * Whether a signed-out visitor plays the lessons open to guests (`openToGuests` in
+ * lib/course/courses, A1's unit 1) here: in browsers, and in shells before 5, which keep
+ * the course path open as browsers do. Shells from 5 open sign-in for every page
+ * (src/proxy.ts; MOBILE.md, "Start page"). Without an argument, for this page.
+ */
+export function guestsPlay(ua = userAgent()): boolean {
+  return !wholeSiteInShell(ua);
+}
+
 /** Where this page runs: "web" in a browser and on the server. */
 export function currentPlatform(ua = userAgent()): Platform {
   if (shellVersion(ua) === null) return "web";
