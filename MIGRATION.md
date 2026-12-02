@@ -12,7 +12,8 @@ from DEBT.md.
   AWS's eu-central-1 range. It runs Postgres 17.11, like the old one.
 - **Switched on 2026-11-30.** slovko.eu runs on `lmscciqhxwtfdyvymios`
   (eu-central-1), with its functions in `fra1`. Done: 1.1 to 2.7, 3.1, 3.4
-  and 3.5. Open: 3.2 and 3.3 (*Next*, at the end of this section).
+  and 3.5, and 3.2 on 2026-12-02. Open: 3.3 (*Next*, at the end of this
+  section).
   Checkpoint B was given on 2026-11-06.
 - **What the live project holds** (read-only, 2026-11-06):
   - *Schema:* `public` matches what migrations 0001–0010 build, exactly. A
@@ -158,13 +159,13 @@ from DEBT.md.
     - The final dump was deleted (3.5).
     - Latency was measured again (3.1, *Measurements*).
 - **Next:**
-  - 3.2, code, around 2026-12-02: `scripts/migrate/copy-late-rows.sh`, first
-    with `--dry-run`. It copies the old project's rows from after T0
-    (2026-11-30 20:20:57 UTC, its default), and running it twice adds
-    nothing. Tested the same evening: there were no late rows yet. A run from
-    2026-11-01 found 726 rows already in the new project and added none. A
-    scheduled task (Claude app → Scheduled, *slovko-eu-late-rows*) runs it on
-    2026-12-02.
+  - 3.2 is done, 2026-12-02. The scheduled task ran
+    `scripts/migrate/copy-late-rows.sh --dry-run` from the main checkout. The
+    old project took no rows after T0 (2026-11-30 20:20:57 UTC):
+    `answer_events` 0, `lesson_events` 0, `problem_reports` 0,
+    `contact_messages` 0, `stt_attempts` 0. Nothing was copied. The test on
+    the evening of the switch also found none. A run from 2026-11-01 found
+    726 rows already in the new project and added none.
   - 3.3, from 2026-12-14, with no rollback by then:
     - The owner deletes the old project and removes its domain and return
       URL from Apple's Services ID.
