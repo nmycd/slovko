@@ -4,39 +4,41 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { useApp } from "@/components/app-provider";
 import { GetTheAppLinks } from "@/components/get-the-app";
-import { MicIcon, RepeatIcon, SpeakerIcon } from "@/components/icons";
 import { TryIt, type Demo } from "@/components/landing-demo";
+import { LevelCheckBand } from "@/components/landing-check";
 import { ExamBand, type ExamSheet } from "@/components/landing-exam";
+import { LanguagesBand, type Showcase } from "@/components/landing-languages";
 import { SkillsBand, type GrammarSample, type ReadingSample, type ReviewSample } from "@/components/landing-skills";
 import { StoryStrip, type StoryFrame } from "@/components/landing-story";
 import { SignedInRedirect } from "@/components/signed-in-redirect";
 import { preloadLesson } from "@/lib/audio";
-import type { MessageKey } from "@/lib/i18n";
-
-const features: { icon: typeof SpeakerIcon; title: MessageKey; body: MessageKey }[] = [
-  { icon: SpeakerIcon, title: "landing.f1.title", body: "landing.f1.body" },
-  { icon: MicIcon, title: "landing.f2.title", body: "landing.f2.body" },
-  { icon: RepeatIcon, title: "landing.f3.title", body: "landing.f3.body" },
-];
+import type { Locale } from "@/lib/i18n";
+import type { ExamSummary } from "@/lib/model-test/types";
 
 export function Landing({
   demo,
   reading,
   grammar,
   review,
+  showcases,
   exam,
   story,
   moreLessons,
+  levelCheck,
   audio,
 }: {
   demo: Demo;
   reading: ReadingSample;
   grammar: GrammarSample;
   review: ReviewSample;
+  /** The languages band: an example from each native language's course. */
+  showcases: Record<Locale, Showcase>;
   /** The exam band's sample result. */
   exam: ExamSheet;
   story: StoryFrame[];
   moreLessons: number;
+  /** The free A1 level check, offered at the end. */
+  levelCheck: ExamSummary;
   /** Every clip the page can play, fetched as it opens. */
   audio: string[];
 }) {
@@ -68,19 +70,11 @@ export function Landing({
         <TryIt demo={demo} />
       </section>
 
-      <section className="mx-auto grid max-w-5xl gap-4 px-4 pb-14 sm:pb-20 sm:grid-cols-3">
-        {features.map(({ icon: Icon, title, body }) => (
-          <div key={title} className="card p-5">
-            <Icon size={28} className="text-brand" />
-            <h2 className="mt-3 text-lg">{t(title)}</h2>
-            <p className="mt-1 text-muted">{t(body)}</p>
-          </div>
-        ))}
-      </section>
-
       <SkillsBand reading={reading} grammar={grammar} review={review} />
+      <LanguagesBand showcases={showcases} />
       <ExamBand sheet={exam} />
       <StoryStrip frames={story} more={moreLessons} />
+      <LevelCheckBand check={levelCheck} />
     </>
   );
 }

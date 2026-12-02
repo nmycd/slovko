@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { Landing } from "@/components/landing";
 import type { ExamSheet } from "@/components/landing-exam";
+import type { Showcase } from "@/components/landing-languages";
 import type { GrammarSample, ReadingSample, ReviewSample } from "@/components/landing-skills";
 import type { StoryFrame } from "@/components/landing-story";
 import {
   allLessons,
+  fillSentence,
   findLesson,
   lessonVariants,
   readAnswer,
@@ -19,6 +21,7 @@ import {
 import { lessonIllustrations } from "@/lib/course/illustrations";
 import { locales, type Locale, type MessageKey } from "@/lib/i18n";
 import { sectionScore } from "@/lib/model-test/grade";
+import { examsFor } from "@/lib/model-test/summaries";
 import { modelTests } from "@/lib/model-test/tests";
 import { reviewItemId } from "@/lib/review/items";
 
@@ -135,6 +138,50 @@ function reviewSample(): ReviewSample {
   };
 }
 
+// The languages band: in each native language, an exercise from that language's course whose
+// explanation and grammar card speak to it (src/lib/course/TRANSLATING.md, "Adapt, don't
+// calque"), shown answered with `wrong`, the trap its speakers fall into: English, two
+// negatives that don't cancel out; Ukrainian, a date whose two words both change; Russian,
+// dve with a neuter noun and a plural after it; Uzbek, s before the noun, where bilan comes
+// after, and a case Uzbek lacks; Georgian, páči sa mi built like მომწონს, but páčia for more
+// than one.
+const showcaseKeys: Record<Locale, { key: string; wrong: number }> = {
+  en: { key: "u8-l4#choice-nikto-nic-nevie", wrong: 2 },
+  uk: { key: "u8-l3#fill-pohovor-je-dvadsiateho", wrong: 1 },
+  ru: { key: "u4-l5#choice-dve-mesta", wrong: 1 },
+  uz: { key: "u6-l3#choice-caj-s-citronom", wrong: 1 },
+  ka: { key: "u5-mam-rad#fill-paci-sa-mi-tvoje", wrong: 1 },
+};
+
+/** A native language's example, from its own course. Fails the build if it's gone or lost its explanation. */
+function showcase(locale: Locale): Showcase {
+  const { key, wrong } = showcaseKeys[locale];
+  const [lessonId, id] = key.split("#");
+  const found = findLesson(lessonId);
+  const ex = lessonVariants(lessonId)?.[locale].exercises.find((x) => x.id === id);
+  if (!found || (ex?.type !== "choice" && ex?.type !== "fill") || !ex.why || !ex.rule || wrong === ex.answer || !ex.options[wrong]) {
+    throw new Error(`Landing: no explained exercise ${key} in ${locale}`);
+  }
+  const solution = ex.type === "fill" ? fillSentence(ex.before, ex.options[ex.answer], ex.after) : ex.options[ex.answer];
+  return {
+    exercise: ex,
+    wrong,
+    solution,
+    level: found.course.level,
+    unit: found.unit.number,
+    audio: [...new Set([...speakableTexts(ex), ...speakableTexts(ex.rule.card)])],
+  };
+}
+
+// The band at the end: the A1 level check, free for everyone.
+const levelCheckId = "a1-mock-1";
+
+function levelCheck() {
+  const check = examsFor("A1").find((e) => e.id === levelCheckId);
+  if (!check?.free || check.draft) throw new Error(`Landing: ${levelCheckId} isn't free and open`);
+  return check;
+}
+
 // The exam band's result sheet: A2 mock 1's parts and their points, with a sample learner's
 // score in each (56 of 70: past the two-thirds line, not perfect).
 const examTest = "a2-mock-1";
@@ -197,9 +244,11 @@ export default function LandingPage() {
       reading={reading}
       grammar={grammar}
       review={reviewSample()}
+      showcases={Object.fromEntries(locales.map((l) => [l, showcase(l)])) as Record<Locale, Showcase>}
       exam={examSheet()}
       story={frames}
       moreLessons={more}
+      levelCheck={levelCheck()}
       audio={audio}
     />
   );

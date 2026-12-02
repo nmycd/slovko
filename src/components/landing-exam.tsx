@@ -21,7 +21,7 @@ const points: MessageKey[] = ["landing.exam.point1", "landing.exam.point2", "lan
 export function ExamBand({ sheet }: { sheet: ExamSheet }) {
   const { t } = useApp();
   return (
-    <section className="py-14 sm:py-20">
+    <section className="bg-surface py-14 sm:py-20">
       <div className="mx-auto grid max-w-5xl items-center gap-10 px-4 md:grid-cols-2 md:gap-14">
         <div className="md:order-2">
           <p className="text-sm font-semibold text-brand">{t("landing.exam.eyebrow")}</p>
