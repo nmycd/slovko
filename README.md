@@ -1,8 +1,8 @@
 # Slovko
 
-A Duolingo-style web app for learning Slovak. The course follows the CEFR A1
-syllabus order of *Krížom-krážom Slovenčina A1*; the lesson content is
-original.
+A Duolingo-style web app for learning Slovak, in three courses: A1, A2 and B1.
+Each follows the syllabus order of its *Krížom-krážom Slovenčina* textbook
+(A1, A2, B1); the lesson content is original.
 
 **Stack:** Next.js 16 (App Router, Cache Components) · Tailwind 4 · Supabase
 (auth + Postgres) · Stripe (Premium subscriptions, single courses) · ElevenLabs (TTS + STT)
@@ -24,9 +24,9 @@ browser's speech synthesis and speaking exercises can be skipped.
 
 | Path | What |
 | --- | --- |
-| `src/lib/course/` | Course content: one file per unit in `units/`, following Krížom-krážom A1 (Lekcia 1–10). Server-only; the browser receives one lesson at a time. |
-| `src/lib/course/translations/` | Ukrainian and Russian versions of every translation and explanation (one JSON catalog per unit and language). |
-| `src/lib/i18n/` | Interface strings in uk / en / ru, and the learner's language (device + account). |
+| `src/lib/course/` | Course content, one file per unit: A1 in `units/`, following Krížom-krážom A1 (Lekcia 1–10), A2 in `a2/units/` and B1 in `b1/units/`. Server-only; the browser receives one lesson at a time. |
+| `src/lib/course/translations/` | Ukrainian, Russian, Uzbek and Georgian versions of every translation and explanation (one JSON catalog per unit and language); A2's and B1's are in `a2/translations/` and `b1/translations/`. |
+| `src/lib/i18n/` | Interface strings in uk / en / ru / uz / ka, and the learner's language (device + account). |
 | `src/lib/answers.ts` | Answer checking: accent-insensitive typing with typo tolerance, and speech graded word by word with the recogniser's quirks forgiven. |
 | `src/components/lesson/` | Lesson player and the exercise types: intro and grammar cards, choice, fill, build, listen, match, speak. |
 | `src/components/app-provider.tsx` | Auth session, XP, streak, completed lessons; syncs to Supabase when signed in. |
@@ -40,16 +40,17 @@ browser's speech synthesis and speaking exercises can be skipped.
 
 ## Native languages
 
-Learners pick Українська, English or Русский: at sign-up, in the footer, or on
-their profile. It sets the interface language and the language of every
+Learners pick Українська, English, Русский, Oʻzbekcha or ქართული: at sign-up,
+in the footer, or on their profile. It sets the interface language and the language of every
 translation and grammar explanation in the course (the Slovak and its audio
 are shared). The choice is stored on the device and, when signed in, in
 `profiles.native_language`.
 
-- Interface strings: `src/lib/i18n/messages/{en,uk,ru}.ts` (the type checker
-  makes uk and ru define every English key).
-- Course: English lives in the unit files; Ukrainian and Russian in
-  `src/lib/course/translations/`. See
+- Interface strings: `src/lib/i18n/messages/{en,uk,ru,uz,ka}.ts` (the type
+  checker makes the other four define every English key).
+- Course: English lives in the unit files; Ukrainian, Russian, Uzbek and
+  Georgian in `src/lib/course/translations/` (A2's and B1's in their course's
+  own `translations/`). See
   [src/lib/course/TRANSLATING.md](src/lib/course/TRANSLATING.md).
 
 ## Adding lessons
@@ -61,10 +62,10 @@ taken from the textbook). Then check your unit:
 ```bash
 npm run course:ids              # give new exercises their ids
 npm run validate:course -- u3   # one unit; omit the argument for the whole course
-npm run i18n:sync               # after changing English text: update the uk/ru catalogs
+npm run i18n:sync               # after changing English text: update the uk/ru/uz/ka catalogs
 ```
 
-The validator also checks the Ukrainian and Russian catalogs: missing or
+The validator also checks the four translated catalogs: missing or
 stale translations (the English changed since) are errors.
 
 Every Slovak string in the course is automatically allowed for TTS.
@@ -137,8 +138,8 @@ Set `ELEVENLABS_API_KEY`, and pick a native Slovak voice from the Voice
 Library for `ELEVENLABS_VOICE_ID`. Defaults: `eleven_multilingual_v2` for TTS,
 `scribe_v2` for STT.
 
-Pre-generate all course audio into Supabase Storage (about 21,000 characters
-for the whole course; re-runs only generate new or changed phrases):
+Pre-generate all course audio into Supabase Storage (B1's alone was about
+193,000 characters; re-runs only generate new or changed phrases):
 
 ```bash
 npm run generate:audio -- --dry-run   # what's missing and what it costs

@@ -10,7 +10,7 @@ What's unfinished, half-done or waiting on someone. Two kinds:
 Jobs that come back on a schedule, such as renewing Apple's client secret, are
 in [MAINTENANCE.md](MAINTENANCE.md).
 
-Production is https://slovko.eu (Vercel Hobby, deploys every push to
+Production is https://slovko.eu (Vercel Pro, deploys every push to
 `main`); the old https://slovko-eight.vercel.app sends page loads there. After
 changing a Vercel environment variable, redeploy.
 

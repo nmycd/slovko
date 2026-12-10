@@ -31,8 +31,7 @@ A level's model test, once its units exist, has a procedure of its own:
 
 ### More than one course
 
-A1 and A2 are live; B1's ten units are written and translated, kept to staff
-until launch. Every stage runs the same
+A1, A2 and B1 are live (B1 since 29 October 2026). Every stage runs the same
 way for a later course, with `--course a2` or `--course b1` on each script (A1
 without it) and the course's own files:
 
@@ -68,9 +67,13 @@ review, extra practice and grammar review:
   Everyone else sees its tab say "coming soon".
 - `earlyAccess: "staff"`: the real developers only (`app_metadata.dev`, which
   only the service role can set), never testers. Everyone else, testers
-  included, sees its tab say "coming soon". **B1 is kept to staff.**
-  Letting testers in before launch is one line: `earlyAccess: "dev"` on B1's
-  entry.
+  included, sees its tab say "coming soon". B1 was kept to staff this way
+  while it was written, until testers got in on 2026-10-27, two days before
+  its launch. Letting testers in before launch is one line:
+  `earlyAccess: "dev"` on the course's entry.
+
+Every course is launched now, so no entry sets `earlyAccess`; it's there for
+the next one.
 
 Launching is one line: `launched: true` on the course's entry. The pricing page
 then lists it among Premium's perks.
@@ -206,10 +209,10 @@ and dictations only, and memorize rounds appear nowhere else.
 
 ### Graded reading
 
-> **Tentative.** A design from October 2026. A1 unit 7's end text is open to every
-> learner; A1's other texts (thirty-nine, four a unit), A2's (fifty, five a unit)
-> and B1's (sixty, six a unit) are drafts waiting for the owner's approval. Expect
-> the rules below to change.
+> **Tentative.** A design from October 2026. The 150 texts of units 1–10 are
+> approved and live since 9 November 2026: A1's forty (four a unit), A2's fifty
+> (five a unit) and B1's sixty (six a unit). The only drafts left are the sixteen
+> lessons of A2's unit 11, four of them texts. Expect the rules below to change.
 
 The textbook ends most lessons with a text to read and questions about it
 ("Čítajte a odpovedajte": A1 lesson 7 has a singer's day and ten yes/no items).
@@ -1109,6 +1112,10 @@ For A2 and B1, the first two with `--course a2` and `--course b1` as well. The
 last checks that the site still suits the phone app; for a change to the
 interface, also go through [MOBILE.md](MOBILE.md), "Checking a change".
 
+CI runs the same checks on every push to `main`
+([checks.yml](.github/workflows/checks.yml)), with `model-test:check -- --all`
+and `morph:check`. A red run doesn't stop the deploy, so run them before pushing.
+
 Then commit and push to `main`: Vercel deploys it. Commits are authored as
 `nmycd` (see the repo history).
 
@@ -1243,7 +1250,7 @@ These follow from the content; there's nothing to run.
   grammar card is indexed at build time and served as `/api/dictionary`, which
   the search on /learn fetches when first used. New content is searchable after
   the next deploy. It holds every course; the search shows the courses a learner
-  can see (B1 for staff only, until launch), and names each result's course
+  can see (a course that isn't launched only for its early access), and names each result's course
   once there's more than one.
 - **Word review deck.** Every intro card of up to three words (not a list), or
   each word of a card that names several (`words`), becomes a review item, reviewed both ways (recognition and recall) with FSRS
@@ -1327,7 +1334,10 @@ Gaps in the pipeline, most also tracked in [DEBT.md](DEBT.md):
   Ukrainian and Russian readers are reviewing, and Uzbek and Georgian are
   planned (A1's; A2's and B1's have had no native reader yet). A Slovak teacher
   should still review the Slovak before launch.
-- **Automation.** No CI runs the stage 10 checks; they're run by hand.
+- **Automation.** CI has run the stage 10 checks on every push to `main` since
+  2026-11-06, but a red run doesn't stop Vercel's deploy, a docs-only push
+  skips it, and `course:coverage` isn't in it: its textbook parts need the
+  local `research/`.
 - **Free production.** No exercise asks the learner to type a Slovak sentence
   from scratch, so the gate's "taught" means seen and assembled from tiles, not
   produced.
