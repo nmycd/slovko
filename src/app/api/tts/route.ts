@@ -64,11 +64,12 @@ export async function GET(request: Request) {
   }
 
   // A line of a model test's recording, in its voice: only from the cache, like a draft reading.
-  const voices = exercise === null ? testLineVoices.get(text) : undefined;
-  if (voices) {
-    const asked = params.get("voice");
-    const voice = asked === "second" || asked === "third" ? asked : "main";
-    if (!voices.has(voice)) return Response.json({ error: "Unknown phrase" }, { status: 400 });
+  // Only in a voice the test says it in: a lesson's card with the same words, in the course
+  // voice, goes on below (the A1 level check's waitress asks "Spolu alebo osobitne?" in the
+  // second voice, as A1's unit 6 card does in the course voice).
+  const asked = params.get("voice");
+  const voice = asked === "second" || asked === "third" ? asked : "main";
+  if (exercise === null && testLineVoices.get(text)?.has(voice)) {
     const clip = await readCachedAudio(text, voiceIdOf(voice));
     return clip ? audio(clip, "public, max-age=31536000, immutable") : Response.json({ error: "Audio not available" }, { status: 503 });
   }
