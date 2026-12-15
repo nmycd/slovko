@@ -1,11 +1,19 @@
 # Slovko
 
 ## Description
+* This is a language learning app for Slovakian, meant to be distributed commercially.
+* From tech point of view this is a fairly simple webapp whose main functionality is a sequence of units/lessons/exercises. Exercises come in 13 different types, with much more emphasis on grammar and reading than existing gamified language apps like Duolingo.
+* We use ElevenLabs API for text-to-speech generation and speech-to-text recognition.
+* An FSRS spaced repetition system is embedded into the course: words are added to the user's deck upon encounter. The word review exercises are aware of user's prior proficiency with particular words, allowing for a dynamic word-review difficulty: from multiple-choice-recogntion to writing-word-from-meaning.
+
+The contents of the course have been written by an agent based on a few provided textbooks. Five source (learner) languages are supported: English, Ukrainian, Russian, Uzbek, Georgian. Iterating on the prompt with which Claude writes a language course compromised a major part of my work. The current pipeline involves several rounds of reviews, post-writing additions and rebalances/rearrangements. See CONTENT-PIPELINE.md for details. 
+
+This approach of vibe-writing has non-immediately-obvious benefits. One thing Claude can do which human writers (reasonably) can't is provide a specific contextual explanation for every mistake a learning can make in each of thousands of exercises. Another one is the extent to which Claude's explanations are tuned to the learner's native language (a demo of this can be found on the landing page). 
+
 
 ## Verification
-A few words on verification:
 
-This is a webapp, and hence very simple.
+This is just a webapp, and rather simple one at that.
 1) I started with independent fresh-context audits by Fable 5.2, Astra 6.1, Neon. Only the first round by Astra surfaced some mild vulnerabilities, which Opus then fixed. 
 2) The app is simple. There are like 3 user states: {guest, signed-in, premium} and no more than a handful of views: {landing page, account page, /learn, tests, lessons}. I just manually tried going through every possibility in the product States X Pages to make sure everything functions as expected.
 3) Then there was the matter of verifying content. Things like: audio recording and illustrations being wired to the right exercises. My partner on this project manually went through all of A1 and A2 and majority of B1 to check this. This surfaced a few instances of unvoiced text, which we fixed.
