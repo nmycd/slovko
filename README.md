@@ -1,5 +1,20 @@
 # Slovko
 
+## Description
+
+## Verification
+A few words on verification:
+
+This is a webapp, and hence very simple.
+1) I started with independent fresh-context audits by Fable 5.2, Astra 6.1, Neon. Only the first round by Astra surfaced some mild vulnerabilities, which Opus then fixed. 
+2) The app is simple. There are like 3 user states: {guest, signed-in, premium} and no more than a handful of views: {landing page, account page, /learn, tests, lessons}. I just manually tried going through every possibility in the product States X Pages to make sure everything functions as expected.
+3) Then there was the matter of verifying content. Things like: audio recording and illustrations being wired to the right exercises. My partner on this project manually went through all of A1 and A2 and majority of B1 to check this. This surfaced a few instances of unvoiced text, which we fixed.
+4) Lastly, there is a matter of whether the generated course contents are good. Which is vague, and concerns such aspects as interestingness, difficulty, variety. Our plan is to enroll free testers from facebook (who are self-motivated to learn the language) and collect analytics of their usage and make adjustments based on that. 
+
+
+Claude-maintained repo description follows after this.
+----------------------------
+
 A Duolingo-style web app for learning Slovak, in three courses: A1, A2 and B1.
 Each follows the syllabus order of its *Krížom-krážom Slovenčina* textbook
 (A1, A2, B1); the lesson content is original.
