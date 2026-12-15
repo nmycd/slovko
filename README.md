@@ -6,7 +6,7 @@
 * We use ElevenLabs API for text-to-speech generation and speech-to-text recognition.
 * An FSRS spaced repetition system is embedded into the course: words are added to the user's deck upon encounter. The word review exercises are aware of user's prior proficiency with particular words, allowing for a dynamic word-review difficulty: from multiple-choice-recogntion to writing-word-from-meaning.
 
-The contents of the course have been written by an agent based on a few provided textbooks. Five source (learner) languages are supported: English, Ukrainian, Russian, Uzbek, Georgian. Iterating on the prompt with which Claude writes a language course compromised a major part of my work. The current pipeline involves several rounds of reviews, post-writing additions and rebalances/rearrangements. See CONTENT-PIPELINE.md for details. 
+The contents of the course have been written by an agent based on a few provided textbooks. Five source (learner) languages are supported: English, Ukrainian, Russian, Uzbek, Georgian.The current pipeline involves several rounds of reviews, post-writing additions and rebalances/rearrangements. See CONTENT-PIPELINE.md for details. Iterating on the prompt with which Claude writes a language course comprised a major part of my work (as can be seen by the number of commits to CONTENT-PIPELINE.md). 
 
 This approach of vibe-writing has non-immediately-obvious benefits. One thing Claude can do which human writers (reasonably) can't is provide a specific contextual explanation for every mistake a learning can make in each of thousands of exercises. Another one is the extent to which Claude's explanations are tuned to the learner's native language (a demo of this can be found on the landing page). 
 
