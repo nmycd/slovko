@@ -410,8 +410,9 @@ The plan, the decisions (2026-10-27) and what the app does differently:
      `vercel logs` returned nothing. Premium monthly not yet tried.
   8. Done 2026-12-17: the sandbox's test webhook endpoint `we_1UYVkiBFKEU0K2zyZRAbYZRx`
      is disabled (not deleted; through the API with the sandbox key, on the owner's yes).
-     With Vercel on the live secret its events failed; Stripe wrote on 2026-12-14's two (the
-     staff accounts' test-mode Premium renewing), and would have stopped on 2026-12-23.
+     With Vercel on the live secret its events failed: Stripe emailed about two from
+     2026-12-14 (most likely the staff accounts' test-mode Premium renewing), and would have
+     stopped sending on 2026-12-23.
   9. Launch day: *End the tester phase*.
 
   What learners see under Managed Payments: "Sold through Link" at checkout and on receipts,
